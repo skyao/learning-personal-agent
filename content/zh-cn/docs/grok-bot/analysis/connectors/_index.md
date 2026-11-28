@@ -2,8 +2,8 @@
 title: "Grok Bot：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-12
+analyzedAt: 2026-11-28
+sourcesUntil: 2026-11-28
 description: >
   Grok Bot 用「应用」（OAuth 连接器）、与 Cursor 通用的 MCP 服务器、插件和技能接入第三方服务，没有应用时退回到云端电脑上的浏览器；令牌留在 Cursor 的连接器后端，Bot 拿不到。连接器面向工作场景，覆盖办公、开发、数据和 CRM，企业管理沿用 Cursor 的团队市场策略。
 ---
@@ -14,6 +14,8 @@ description: >
 - 连接器偏重工作。安全文档列出的内置连接器包括 Google 与 Microsoft 365 全家、Slack、GitHub、Salesforce、Databricks、BigQuery、Power BI、Workday、QuickBooks、Zoho、Vanta 等；官方案例集中在采购、客服、销售、工程、数据团队。
 - 凭证分层：OAuth 令牌存于 Cursor 的连接器后端，Bot 只看到工具结果；网站登录按 Vault、密码管理器（1Password）、安全表单的顺序取用，1Password 新集成每次登录需用户批准，Bot 看不到密码。
 - 连接器是账号级的，同一账号下所有 Bot 共用；能力不超出所连账号本身的权限。Teams/Enterprise 管理员沿用 Cursor 团队市场的允许与阻止策略，但不能向成员推送连接器；阻止某应用不会阻止对应网站，堵住网页路径需要 Enterprise 的网络控制。
+- 2026-11 的变化：1.0 称改进了 Gmail、Google Calendar、GitHub 的连接；服务既没有应用也没有 MCP 时，市场里的 tinkabot 可以把它的 API 包装成插件并测试，经用户同意才发布（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})）。Team Bot 默认用所有者的应用，所有者可以「共享你的账号」给所有使用者（[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})）。
+- 连接器卡片承诺「在做出更改前总会询问」，读取不询问。NewCore 的网关日志记录到 Bot 在无人对话时对已连接应用发起的 31 次读取（[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})）。
 - 外部阻力主要在购物和社交网站：据报道亚马逊阻止 Grok Bot 下单；Grok Bot 用 Web Bot Auth 签名向网站表明身份，并接入了 Shop Pay、Link、X Money 等智能体付款通道。
 
 ## 应用、MCP 与浏览器三条路径
@@ -34,6 +36,10 @@ MCP 一侧与 Cursor 打通。官方指南写明「Grok Bot 支持与 Cursor 相
 Bot 还可以把编码工作交给 Cursor 的 Cloud Agent，完成后把报告中的截图、视频、文件拷回 Bot 的电脑并附在回复里，手机端卡片可「View PR」或「Open in Cursor」（[文档：文件与结果]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-files-and-results" >}})）。官方称一个工程 Team Bot 引导的 Cursor Project 编排了数百个 Cloud Agents，帮一个五人团队「每天发布超过 100 个 PR」（[Team Bots 发布]({{< relref "/docs/grok-bot/sources/official/2026-09-28-team-bots" >}})）。
 
 推断：与其他跟踪产品相比，Grok Bot 的连接器能力很大程度上是 Cursor 已有基础设施的复用（连接器后端、MCP 与插件体系、团队市场策略、Cloud Agent），这解释了它为何从发布起就偏向开发与企业工具。
+
+2026-11-23 的「Grok Bot 如何工作」文档把三条路径的优先顺序和补位办法写在一处（[文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})）：有连接器的服务走应用，「这比在浏览器里一页页点击更可靠」；没有应用时，可以让 Bot 连接该服务的 MCP 服务器；连 MCP 都没有时，tinkabot（市场上的一个 Bot）可以「把 API 包装成由 MCP 服务器和技能组成的插件」，测试后在用户同意时发布。应用的登录信息「留在 Cursor 的服务器上」，Bot 使用应用，但拿不到登录信息。编码工作可以交给 Cursor Cloud Agents，结果附在回复里。
+
+社区的用法印证了这个顺序。Latent Space 的作者在 beta 期用了五天，称连接器靠登录接入，不用装 MCP 的 JSON 配置或粘贴凭据；Freshdesk 不是原生连接器，就在云端浏览器里登录，登录信息从本机 1Password 转过去，再让 Bot 每 15 分钟查一次新工单。作者引 xAI 自己的提醒：浏览器流程可能遇到界面变化、会话过期和 CAPTCHA，有连接器时应当用连接器（[Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})）。企业内部系统则可以经 Tailscale 等集成连接，访问策略「与授权该连接的人的身份绑定」（[会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}})）。
 
 ## 连接器清单偏向工作场景
 
@@ -78,11 +84,29 @@ Gmail 的说法前后不一。Claire Vo 2026-08-18 的上手评测称可以连�
 
 用户侧的感受与此相符。投资人用户 Puranik 提到 Gmail 登录状态「大约两三天就过期」，要重新登录和二次验证（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。从上下文看，这指 Bot 浏览器里的网页登录，而不是 OAuth 应用；资料没有区分。
 
+2026-11 有两份社区报告涉及连接器的授权：
+
+- **读取不询问。** NewCore 把两个 Bot 经自家 MCP 网关接入邮件、日历、Notion、CRM 等，每次调用都要人批准。网关记录到 Bot 在无人对话时发起 31 次读取，全部因无人批准被拒，Bot 也没有报告被拒。作者指出，连接器卡片承诺「在做出更改前总会询问」，但读取前不询问；而每个读取工具旁边都有同一连接器的写入工具，如 `get_events` 旁边的 `manage_event`（[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})）。
+- **网关令牌明文。** Profero 称连接器凭据留在厂商服务器上，「这是对的」；但授权沙箱调用连接器的网关令牌以明文经过代理，攻击者拿到它就能借 Bot 自己的连接器读邮件、文件和日历（[Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})）。
+
+两篇的细节见[安全]({{< relref "/docs/grok-bot/analysis/security" >}})。
+
 ## 团队管理沿用 Cursor 的策略
 
 Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻止的连接器显示为「Disabled by team admin」；目前「无法向成员推送连接器，无论强制还是默认开启」（[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})、[文档：安全 FAQ]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security-faq" >}})）。插件在 Team Bot 上可由每个成员各自连接，也可为整个团队配置（[Team Bots 发布]({{< relref "/docs/grok-bot/sources/official/2026-09-28-team-bots" >}})）。
 
 连接器策略与网络策略是两层：阻止一个应用不会阻止该服务的网站，关闭网页路径需要仅限 Enterprise 的 Network Controls（[文档：安全 FAQ]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security-faq" >}})）。在允许列表模式下，另有「Apply to MCP servers」开关（默认关闭），开启后远程 MCP 服务器和内置连接器的出站主机也须在允许列表内（[文档：安全]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security" >}})）。
+
+2026-11-13 至 11-16 的 Team Bot 文档写明了团队里的连接器归属（[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})、[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})）：
+
+| 场景 | 用谁的连接器 |
+| --- | --- |
+| 共享聊天（Slack 频道、群聊） | 默认用所有者添加的应用和密钥；要用请求者自己的应用，先用 Allow 卡征求同意 |
+| 成员自己与 Team Bot 的聊天 | 可以用成员自己的应用，同样先征求同意 |
+| 共享连接器 | 管理员开启 Allow Shared Logins 后，所有者或 Manager 可选「使用个人账号」或「共享你的账号」；后者让所有与 Bot 交谈的人「通过你的账号行动」，包括做出更改；有些应用允许 Bot 用自己的账号；只有账号所属的 Manager 能重新连接 |
+| 重置 | 「清除连接器偏好」让所有 Team Bot 重新询问用哪个账号 |
+
+在 Microsoft Teams 里，Bot 经用户的 OneDrive 发送文件（[文档：Microsoft Teams]({{< relref "/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams" >}})）。
 
 推断：由于 Bot 有一台带浏览器的云端电脑，单靠连接器策略管不住数据流向；企业要真正收口，需要 Enterprise 档的网络控制。这也意味着连接器策略在 Teams 档更多起「推荐用法」的作用。
 
@@ -105,6 +129,8 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 - 亚马逊拦截的官方回应，以及 xAI 与零售、社交平台（LinkedIn、Zillow 等）是否有合作或授权。
 - 连接器调用的失败率、限流、配额（X API 免费额度的具体数量）。
 - Web Bot Auth 签名的官方说明；nightd 的发现只是单一社区来源。
+- 读取类调用是否会加入审批或记录；后台检查读取了什么，用户能否查看。
+- tinkabot 生成的插件由谁审核、是否进入公开市场。
 
 ## 主要资料
 
@@ -126,3 +152,10 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 - [Claire Vo]({{< relref "/docs/grok-bot/sources/community/2026-08-18-chatprd-claire-vo-grokbot" >}})、[James Pember]({{< relref "/docs/grok-bot/sources/community/2026-10-04-james-pember-grok-bot-is-really-good" >}})、[鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})：多账户、原生连接器覆盖面、与 Cursor 通用。
 - [Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})、[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})、[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})：实测中的连接用法、登录过期、Bot 市场。
 - [nightd]({{< relref "/docs/grok-bot/sources/community/2026-10-07-nightd-impersonating-grok-bot" >}})：Web Bot Auth 签名。
+
+**2026-11-28 增量**
+
+- [文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})：三条路径的顺序与 tinkabot 补位。
+- [文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})、[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})：Team Bot 的连接器归属与共享登录。
+- [NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})、[Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})：读取不询问、网关令牌明文。
+- [Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})：beta 期的连接器与浏览器登录实测。

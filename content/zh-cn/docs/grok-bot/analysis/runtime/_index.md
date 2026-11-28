@@ -2,8 +2,8 @@
 title: "Grok Bot：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-12
+analyzedAt: 2026-11-28
+sourcesUntil: 2026-11-28
 description: >
   Grok Bot 给每个用户一台位于美国的 Cursor 云端 Firecracker 微虚拟机，同一用户的所有 Bot 共用这台计算机，共享文件、浏览器会话和登录状态，各 Bot 只有各自的屏幕；空闲休眠、按需唤醒，持久磁盘跨重建保留，装过的软件包不保留。
 ---
@@ -14,6 +14,8 @@ description: >
 - 用户之间的隔离靠硬件虚拟化：官方称每个用户一台专用的 Firecracker 微虚拟机，运行在 Cursor 托管的云上，位于美国，不支持本地部署和自带镜像（见[每个用户一台 Cursor 云上的微虚拟机](#每个用户一台-cursor-云上的微虚拟机)）。
 - 计算机不常驻运行。它空闲时休眠，用户打开预览、来电或有新任务时唤醒。磁盘上的文件、浏览器会话和登录状态跨更新与重建保留；用户自己装的应用、软件包、`node_modules` 和 Python 虚拟环境不保留。对话历史存放在计算机之外（见[休眠、更新与重建](#休眠更新与重建持久磁盘保留装过的东西不保留)）。
 - 企业版把这台计算机变成可管理的资产：可以统一安装脚本和网络客户端、注入团队机密、批量重建或终止计算机、设置不活跃计算机的保留期。默认出口是 Cursor 的共享静态 IP，可以改为经成员自己的桌面出网（见[企业对计算机的管理](#企业对计算机的管理)）。
+- Team Bot 是例外：在 Slack 频道、群聊等共享聊天里，它用「Bot 自己的一台共享计算机」，不进任何成员的电脑；成员与它的私聊仍在成员自己的计算机上运行（[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})，2026-11-16）。
+- 2026-11 两份社区拆解补上了官方没写的结构：决策循环跑在 Cursor 的服务器上，虚拟机「只是一双手」，空闲时整体休眠；虚拟机内另有一层 Linux 容器，同一账号的所有 Bot 以同一个无特权用户运行；持久存储放在 AWS S3。安全公司 Profero 报告可从容器逃逸到虚拟机的 root（见[社区拆解出的分层结构](#社区拆解出的分层结构)）。
 - 社区报告的问题集中在共享与并行两处：Bot 多了会变慢，6 个 Bot 并行时浏览器配置文件重置、崩溃。另有一位开发者指出，云端浏览器的指纹补丁不足，遇到托管式 Cloudflare 挑战时会陷入循环。这些都是个案，没有官方数据（见[实测中的表现与问题](#实测中的表现与问题)）。
 
 ## 每个用户一台 Cursor 云上的微虚拟机
@@ -195,6 +197,43 @@ Cursor 不安装、不运营也不监控客户的网络客户端。
 
 推断：这些限制说明计算机的形态是 Cursor 统一维护的云端 Linux 机，企业能做的是在其上叠加脚本和网络配置，不能把它纳入自己的设备管理体系。对要求设备合规或数据不出境的组织，这是部署前要先评估的条件。
 
+### Okta FastPass：团队设置脚本的一个实例
+
+2026-11-11 的官方文档给出了一个用 Team Setup Scripts 改造计算机的完整例子：Enterprise 管理员用脚本在每台计算机上装 Linux 版 Okta Verify（固定 7.1.3.0），每台计算机登记一次，登记信息存在主目录，重启后仍有效。脚本在每次启动和定期刷新时运行，失败「会被上报，且绝不会阻塞计算机」；脚本启动的服务重启后不存活，由检查脚本重新拉起。文档同时列出已知限制：Okta 收不到设备型号，在口令提示里按 Ctrl+V 会让 Linux 版 Okta Verify 崩溃。限制出站流量的团队要放行 anysphere.okta.com（[文档：Okta FastPass]({{< relref "/docs/grok-bot/sources/official/2026-11-11-xai-docs-okta-fastpass" >}})）。
+
+文档写明「每个计算机用户一个 Okta Verify 窗口」，同一台电脑上不同 Bot 桌面发起的 FastPass 提示都出现在这一个窗口里（[文档：Okta FastPass]({{< relref "/docs/grok-bot/sources/official/2026-11-11-xai-docs-okta-fastpass" >}})）。这从另一个侧面印证了「多个 Bot 各有屏幕、共用一个系统用户」的结构。
+
+## Team Bot 的共享计算机
+
+2026-11-16 的 Team Bots 文档把计算机的归属分成两种情况（[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})）：
+
+| 对话场景 | 用哪台计算机 |
+| --- | --- |
+| 与 Team Bot 的个人聊天、Slack 私信 | 成员自己的 Grok Bot 计算机 |
+| Slack 频道与话题、群聊、Grok Bot 群聊等共享聊天 | 「Bot 自己的一台共享计算机」 |
+
+文档写明，共享聊天里 Bot「从不在你的电脑上工作」，所以成员电脑上的东西不会出现在频道里。创建文档另说明 Team Bot 在云端运行，在用户自己电脑上运行的 Bot 只能是个人 Bot；Team Bot 需要 Team 或 Enterprise 套餐，团队里至少还有一人（[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})）。AgentConnect 依据公开文档整理的比较表也是同样的说法（[AgentConnect：常驻智能体路由]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})）。
+
+## 社区拆解出的分层结构
+
+2026-11 两篇社区文章从用户侧拆解了运行环境，给出的结构比官方文档细。两篇都只拆了自己的账号，结论没有得到厂商确认。
+
+**NewCore（2026-11-17）。** 作者拆解公司两名员工的 Bot 后称，计算机是一台 Linux 虚拟机而不是容器，启动自己的内核，有 virtio 磁盘和通往宿主机的 vsock，空闲时整体休眠。虚拟机里没有 cron、定时器或调度器，不承载模型，也不跑推理循环，「它只是一双手」。决策循环作为持久工作流运行在 Cursor 的托管服务器上：每轮开始时服务器给虚拟机签发短期授权并挂载智能体状态，shell 与浏览器操作发往虚拟机，对已连接 SaaS 的调用则从服务器直接发往网关，虚拟机看不到。作者对照虚拟机启动时间与网关日志，发现调用比虚拟机启动早 8 到 13 秒到达，因此认为虚拟机只是被某一轮「顺带唤醒」的旁观者（[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})）。这与前文 Piekarczyk 转述的「持久化工作流加按需唤醒」一致。
+
+**Profero（2026-11-08）。** 安全公司 Profero 用自费账号在 2026-08-22 至 08-23 测试，描述了三层（[Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})）：
+
+| 层 | 内容 |
+| --- | --- |
+| 第 1 层：沙箱 | 一个 Linux 容器，账号上所有 Bot 以同一个无特权 Linux 用户运行 |
+| 第 2 层：账号专属虚拟机 | 跑 Docker、监督服务和代理 |
+| 第 3 层：宿主 | AWS EC2 实例上的 microVM，作者称「几乎肯定」还承载其他客户的虚拟机，未能越过 |
+
+同文称文件、浏览器配置和工作状态在会话之间保存到 AWS S3。Piekarczyk 此前猜测的是「S3 或 R2」。
+
+两篇的说法看似矛盾：NewCore 说「不是容器」，Profero 说 Bot 跑在容器里。从 Profero 的分层看，容器位于账号虚拟机之内，两篇可能是同一结构的不同层次。
+
+推断：官方的「每个用户一台 Firecracker microVM」对应的是 Profero 的第 2、3 层，Bot 实际执行命令的地方是其中的一个容器。容器里所有 Bot 共用一个系统用户，所以「Bot 之间不是安全边界」不只是文件和登录共享，在操作系统权限上也没有分隔。Profero 报告的逃逸链（经无认证的 Docker API 拿到虚拟机 root）见[安全]({{< relref "/docs/grok-bot/analysis/security" >}})。
+
 ## 实测中的表现与问题
 
 社区资料中与运行环境有关的观察都是个案，没有官方的可用性或并发数据。
@@ -212,8 +251,9 @@ Cursor 不安装、不运营也不监控客户的网络客户端。
 
 - 计算机的规格：CPU、内存、磁盘容量、屏幕数上限；官方没有公布，社区只有「配置很高」的评价。
 - 官方的休眠阈值和唤醒时间；目前只有 Piekarczyk 转述的「约两分钟」和鱼皮实测的「十几秒」。
-- 后端架构的一手资料：Lee Robinson 演讲的原始视频或文字稿；目前只有 Piekarczyk 的转述加推测。
-- 早期「每个 Bot 有自己的计算机」到「计算机按用户分配」，是表述变化还是架构变化；资料中没有官方说明。
+- 后端架构的一手资料：Lee Robinson 演讲的原始视频或文字稿；官方对容器、账号虚拟机、宿主三层结构的说明。目前只有 Piekarczyk 的转述加推测，以及 NewCore、Profero 对自己账号的拆解（2026-11）。
+- 早期「每个 Bot 有自己的计算机」到「计算机按用户分配」，是表述变化还是架构变化；官方没有说明。截至 2026-11-23 的官方文档一律写「所有 Bot 共用一台电脑」。
+- Team Bot 的共享计算机由谁付费、保留多久、能否由管理员重建。
 - 多 Bot 并行的官方并发上限，以及 6 个 Bot 并行不稳定的一手报告（Reddit 原帖）。
 - 云端浏览器被网站拦截的系统性测试；目前只有 FlightHub、Amazon 和 Cloudflare 的个案。
 
@@ -243,3 +283,9 @@ Cursor 不安装、不运营也不监控客户的网络客户端。
 - [ChatPRD：Claire Vo 试用 Grok Bot]({{< relref "/docs/grok-bot/sources/community/2026-08-18-chatprd-claire-vo-grokbot" >}})、[鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})：计算机的实际界面、唤醒、本机与云端的分工。
 - [Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})、[ChatPRD：四款智能体九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})、[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})、[十个海外案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})：网站拦截、并行与稳定性的个案。
 - [Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[AI 应用：Grok、Muse、Dots 对比]({{< relref "/docs/industry/sources/community/2026-11-01-aiyingyong-grok-muse-dots" >}})、[小企业 AI 智能体对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})、[Archie Li]({{< relref "/docs/industry/sources/community/2026-11-11-archieli-grok-bot-work-mode" >}})：第三方对共享计算机的理解，以及「每个 Bot 一台云主机」的误读。
+
+**2026-11-28 增量**
+
+- [文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})、[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})：Team Bot 的共享计算机。
+- [文档：Okta FastPass]({{< relref "/docs/grok-bot/sources/official/2026-11-11-xai-docs-okta-fastpass" >}})：团队设置脚本与 Okta Verify 的实例。
+- [NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})、[Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})：社区拆解出的虚拟机、容器与宿主结构。

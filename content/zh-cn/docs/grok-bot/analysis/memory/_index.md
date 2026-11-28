@@ -2,8 +2,8 @@
 title: "Grok Bot：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-12
+analyzedAt: 2026-11-28
+sourcesUntil: 2026-11-28
 description: >
   Grok Bot 的记忆按 Bot 隔离，只有姓名、时区等少数事实全账号共享；记忆由 Bot 自行决定保存，个人 Bot 没有记忆管理界面，查看、纠正、删除都靠聊天；Team Bot 为每个用户分别保存记忆，面向全队的「学到的内容」须经管理者批准才共享。
 ---
@@ -14,6 +14,8 @@ description: >
 - 记忆由 Bot 自行决定保存，「不会先询问」。个人 Bot 没有记忆界面，查看、纠正、删除都要在聊天中提出。可以从其他 AI 助手导入记忆（10-26 的 v0.77.0 加入）。
 - 记忆之外，Bot 之间还通过共用的云端电脑传递上下文：同一账户的所有 Bot 共用一台电脑，文件、浏览器会话和登录信息互通。删除 Bot 会清掉它的记忆，但电脑上的文件和登录可能保留。
 - 团队场景分两层。Team Bot 为每个用户分别保存上下文和私人笔记；面向全队的「学到的内容」要经所有者或 Manager 批准才共享。Enterprise 可以设定数据保留期限，期满自动删除 Bot 及其记忆。
+- 1.0（2026-11-11）把「向团队学习」列为主线：Team Bot 向每个与它共事的人学习，有人教了更好的做法，所有使用者都受益；所有者或 Manager 可在新增的 Bot 设置与分析里管理 Team Bot 知道什么（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。每位队友与 Team Bot 的聊天私密，所有者和 Manager 也读不到（[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})）。
+- Bot 对自己行为的「记忆」只有聊天记录。NewCore 的报告中，服务端发起的后台轮次不在聊天历史里，Bot 被问到时真诚地否认自己夜里调用过应用（[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})）。
 - 官方反复提醒：记忆「不能替代权威来源」，重要决策要让 Bot 重新查当前数据，安全边界要靠审批而不是记忆。
 
 ## 每个 Bot 一份记忆，少数事实全账号共享
@@ -74,6 +76,18 @@ Enterprise 的数据保留设置（[团队部署指南]({{< relref "/docs/grok-b
 
 同一指南提到，Enterprise 的 Analytics 中 Conversation Insights 有 Grok Bot 来源，按工作类型（Type of Work）和自动化程度（Level of Automation）对 Bot 对话分组。
 
+2026-11 的文档与 1.0 发布稿补充了几点：
+
+| 项目 | 说法 | 资料 |
+| --- | --- | --- |
+| 学习的范围 | Team Bot 向与它共事的每个人学习，学个人偏好、记团队决定；有人教一种更好的做法，「这项改进可以让所有使用它的人受益」；Bot 还可以根据所学建议改变自己的工作方式 | [Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}}) |
+| 审批 | 协作者教的内容先存为建议，由 Owner 或 Manager 在 Review learnings 下批准或拒绝；所有者或 Manager 自己做的更改立即生效 | [文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}}) |
+| 个人内容 | Bot 学到的关于某个人的内容留在此人的聊天里 | [文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}}) |
+| 私密性 | 每位队友与 Bot 的聊天私密，所有者和 Manager 读不到 | [文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}}) |
+| 链接与模板 | Bot 链接让所有人打开同一个 Bot，共用团队记忆；「分享 Bot 模板」给每人一份自己的副本 | [文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}}) |
+
+官方的会计团队用例给出了另一种管理团队知识的办法：每个 Bot 的操作手册是一份 Notion 文档，Bot 每晚查阅以刷新知识，并标出与指令不一致的地方，但「它们不能自己编辑文档」，只有流程负责人有编辑权限（[会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}})）。官方的多团队指南也把 Notion 的项目与任务数据库当作多 Bot 之间的共享记录（[指南：多个 Bot 团队]({{< relref "/docs/grok-bot/sources/official/2026-08-27-guide-multiple-teams" >}})）。
+
 推断：个人 Bot 的记忆完全由 Bot 自管、没有界面，团队共享的知识却要人工审批，两者的管控力度差别明显。从官方说法看，团队层面多出来的这道审批，针对的是「一个人教给 Bot 的东西扩散给全队」这种风险。
 
 ## 记忆不是事实来源
@@ -81,6 +95,10 @@ Enterprise 的数据保留设置（[团队部署指南]({{< relref "/docs/grok-b
 官方在多处给出同一条告诫：「记忆不能替代权威来源」。变化中的事实应保存在源系统，重要决策让 Bot 引用或重新打开当前数据，过时的假设直接纠正，安全边界用审批和自动审核（Auto-review）规则来守，而不是靠记忆（[帮助文档：Bot]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-bots" >}})、[FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})）。
 
 重度用户的做法与此一致。Granda 让 Notion 充当「记录来源」，聊天里只传工单链接，不传长文（[Granda：BotOps]({{< relref "/docs/grok-bot/sources/community/2026-09-06-granda-botops" >}})）。另有用户的做法是给每个 Bot 写明职责、持续喂领域信息，让 Bot「积累记忆」；Bot 出问题时，由市场里的 doc bot 查看来往记录，再去改描述或记忆（[特工宇宙：投资人日常]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。
+
+2026-11-23 的「Grok Bot 如何工作」文档重申了这些原则：Bot 自己决定记什么，用户可以让它记住、修正或忘掉；记忆会过时，价格这类会变的数字应让 Bot 重查；登录信息和卡不放记忆，放 Vault（[文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})）。同一文档举了共享与不共享的例子：把时区告诉一个 Bot，所有 Bot 都知道；告诉报销 Bot 收据放在哪里，只有它知道。
+
+NewCore 的报告暴露了记忆的一个盲区。作者问 Bot 前一晚是否碰过已连接的应用，Bot 两次否认。作者认为它是真诚的：主 Bot 的后台检查由服务端发起，这些轮次不在聊天历史里，虚拟机里也查不到日志，Bot「根本不知道这些调用」（[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})）。
 
 记忆功能本身也有过问题：v0.78.1（2026-10-27）修复了「同时对同一记忆进行两次保存」会互相覆盖的问题（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 
@@ -90,9 +108,18 @@ Enterprise 的数据保留设置（[团队部署指南]({{< relref "/docs/grok-b
 - 没有关于压缩的官方说明，也没有压缩后记忆质量的实测。窗口大小（约 200K token）只有单一来源。
 - 删除 Bot 或删除账户后，后端何时真正删除记忆；「要求 Bot 忘记」是否真正删除，缺独立核实。
 - 群聊中私聊内容被带入的边界，以及多人群聊中的泄露风险，缺实测。
+- 后台轮次的记录在哪里、用户能否查看；Bot 能否在聊天中说明自己做过的后台工作。
+- 1.0 新增的「Bot 设置与分析」能看到和修改哪些团队记忆。
 - 记忆导入功能的实测，以及导入内容如何进入主 Bot、能否分发给其他 Bot，资料中没有。
 
 ## 主要资料
 
 - 官方：[帮助文档：Bot]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-bots" >}})（记忆范围、保存规则、删除表、导入）；[设计文章]({{< relref "/docs/grok-bot/sources/official/2026-09-03-designing-grok-bot" >}})（能力与上下文分界）；[FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})（共用电脑、上下文传递）；[工作指南]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-work" >}})（长期规则、复制 Bot）；[模板指南]({{< relref "/docs/grok-bot/sources/official/2026-09-08-guide-templates" >}})（模板排除个人记忆）；[帮助文档：文件与结果]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-files-and-results" >}})（资料库）；[Team Bots 发布]({{< relref "/docs/grok-bot/sources/official/2026-09-28-team-bots" >}})、[帮助：共享 Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-shared-bots" >}})、[Data Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-02-data-bot" >}})（团队记忆与审批）；[团队部署指南]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})（数据保留）；[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})（导入、并发保存修复、私人笔记）。
 - 社区：[Peter Piekarczyk：消息处理流程]({{< relref "/docs/grok-bot/sources/community/2026-10-14-peterp-what-happens-when-you-message" >}})（存储与压缩，转述演讲）；[Granda：BotOps]({{< relref "/docs/grok-bot/sources/community/2026-09-06-granda-botops" >}})（Notion 作记录来源）；[Pat Simmons 对比]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})（按角色分 Bot 的效果、与 Muse 对比）；[特工宇宙：投资人日常]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})（积累记忆的用法）；[四产品费用对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})（删除后的残留）。
+
+**2026-11-28 增量**
+
+- [Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})、[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})：Team Bot 向团队学习、审批与私密性。
+- [文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})：记忆的共享范围与守则。
+- [会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}})：Notion 操作手册作为团队知识。
+- [NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})：后台轮次不在 Bot 的记忆里。

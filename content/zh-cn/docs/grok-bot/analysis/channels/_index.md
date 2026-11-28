@@ -2,17 +2,18 @@
 title: "Grok Bot：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-12
+analyzedAt: 2026-11-28
+sourcesUntil: 2026-11-28
 description: >
-  Grok Bot 以自有的桌面和手机应用为主入口，用类似消息应用的聊天线程与多个 Bot 对话，另向外延伸到 X（X Chat 与帖子中 @bot）、Slack 和 Microsoft Teams；Bot 可认领一个永久的 mail.grokbot.com 邮箱，但非用户当场要求的外发邮件一律停在草稿，没有无人值守发送。
+  Grok Bot 以自有的桌面和手机应用为主入口，用类似消息应用的聊天线程与多个 Bot 对话，另向外延伸到 X（X Chat 与帖子中 @bot）、Slack 和 Microsoft Teams，1.0 起还能加入 Meet、Zoom、Teams 会议；Bot 可认领一个永久的 mail.grokbot.com 邮箱，但非用户当场要求的外发邮件一律停在草稿，没有无人值守发送。
 ---
 
 ## 概要
 
 - 主入口是 Grok Bot 自己的应用：桌面端（macOS、Windows、Linux）和 iPhone、Android 应用，界面是类似 iMessage 的聊天线程，用户同时与多个 Bot 及 Bot 群组对话；文字之外有听写、语音聊天和语音备忘（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。
 - 与 X 的结合是 Grok Bot 独有的渠道：可在 X Chat 里与同一批 Bot 聊天，也可在 X 帖子中标记 @bot 把帖子交给自己的主 Bot；后者截至 2026-10-07 的资料不对澳大利亚、英国、欧盟等地区的账号开放（[@bot 文档]({{< relref "/docs/grok-bot/sources/official/2026-10-07-xai-docs-tag-on-x" >}})）。
-- 团队场景走 Slack 和 Microsoft Teams：共享 Bot 有自己的 Slack 应用和账号名，可在频道、线程、私信中被提及；Slack 的规则写得最细（账号关联、未关联成员的受限使用、@here 不 ping 人）。
+- 团队场景走 Slack 和 Microsoft Teams：共享 Bot 有自己的 Slack 应用和账号名，可在频道、线程、私信中被提及；Slack 的规则写得最细（账号关联、未关联成员的受限使用、@here 不 ping 人）。Microsoft Teams 在 2026-11-12 有了专门文档：需要团队管理员启用，并由 Teams 管理员在 Teams 管理中心逐个批准 Bot（[文档：Microsoft Teams]({{< relref "/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams" >}})）。
+- 1.0（2026-11-11）新增会议渠道：Bot 可加入 Google Meet、Zoom、Microsoft Teams 通话，旁听、记笔记、在会议聊天里回答问题，会后发摘要和待办；以「Bot 名（某人的 Bot）- transcribing」的名字入会，要由主持人放行（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})、[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。
 - Bot 可以有自己的邮箱：每个用户可在 mail.grokbot.com 下认领一个永久地址，供所有自己的 Bot 使用；但例程等非用户当场发起的外发邮件一律停在草稿，官方写明「没有无人值守发送的选项」（[Agent Email 帮助]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-agent-email" >}})）。
 - 对外沟通默认以草稿为闸门：邮件和 Slack 消息默认先出可编辑草稿卡，群聊中不出现审批卡、密钥请求和草稿。打电话的能力，官方更新日志与 11-10 的用户比较说法不一。
 
@@ -53,7 +54,20 @@ description: >
 - 共享给整个组织的 Bot，未关联账号的工作区正式成员也可在频道线程中提及它，每个线程提示一次 **some features will be limited**；私信仍须先连接。Teams 文档写明 Slack Workspace Access 默认开启（[Teams 与 Enterprise 文档]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。
 - 个人 Bot 也可在 Slack 私信中接请求，但回复落在应用聊天而不是 Slack（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。
 
-更新日志补充了团队 Bot 在 Slack 中的行为：记录每条帖子由谁请求、在共享对话中发送前检查帖子对相应人员是否可见、可提及 Slack 用户组，而「@here 和 @channel 仍不会 ping 任何人」；未关联账号的人不能借所有者的 Bot 使用所有者的登录信息或私人数据。Microsoft Teams 只在更新日志中以修复条目出现（管理员登录失败提示、移除重连后不再留下重复项等，标注 [Teams]），设置清单含「Slack 或 Microsoft Teams」步骤（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+更新日志补充了团队 Bot 在 Slack 中的行为：记录每条帖子由谁请求、在共享对话中发送前检查帖子对相应人员是否可见、可提及 Slack 用户组，而「@here 和 @channel 仍不会 ping 任何人」；未关联账号的人不能借所有者的 Bot 使用所有者的登录信息或私人数据。截至 11-06，Microsoft Teams 只在更新日志中以修复条目出现（管理员登录失败提示、移除重连后不再留下重复项等，标注 [Teams]），设置清单含「Slack 或 Microsoft Teams」步骤（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+
+2026-11-13 的创建文档补充了 Slack 的两条规则：在线程里，Bot 代表提及它的那位队友行动，「并可以把工作交给那个人自己的 Bot」；共享给团队或指定的人时，只有这些人能提及它，个人 Bot 只与所有者对话（[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})）。
+
+2026-11-12 的 Microsoft Teams 文档给出了完整的接入流程（[文档：Microsoft Teams]({{< relref "/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams" >}})）：
+
+| 环节 | 规则 |
+| --- | --- |
+| 前提 | 已发布的 Team Bot；操作者是所有者或 Manager；团队管理员在 Grok Bot 页 Shared Bots 下启用 Microsoft Teams（用 Teams 管理员或全局管理员账号授权，可撤销）；使用 Teams 的组织的 Microsoft 账号 |
+| 批准 | 每个 Bot 仍要由 Teams 管理员在 Teams 管理中心批准；「Microsoft 不会通知他们」，须把对话框里的链接发给管理员；组织不允许自定义应用时，要下载应用包交管理员上传；批准后 Teams 自行完成设置，最长约一小时 |
+| 使用 | 可在频道里提及、加进群聊、私聊；Bot 读取自己所在的话题串和已加入团队的频道及帖子附件；文件经用户的 OneDrive 发送，在频道或群聊里索要文件会被要求改到私聊；用户首次发消息会收到只有自己可见的「关联账号」卡片 |
+| 变更与移除 | 改名或换头像要「在 Teams 中更新」，可能再次需要管理员批准；删除 Bot 同时从 Teams 移除；断开 Microsoft 账号会断开该组织下用户的所有 Bot，但已在 Teams 里的 Bot「仍会在那里继续回答」 |
+
+文档另附一张常见故障表：未启用、Bot 仍是草稿、等待批准、被拒、组织不允许自定义应用、被应用策略阻止、连接过期、设置中（[文档：Microsoft Teams]({{< relref "/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams" >}})）。UC Today 在 Ignite 次日的比较中写道，Claude Duet 和 Tasks in Gemini「活在自己的应用里」，完全不进 Teams；Grok Bot 的 Team Bot 可在 Teams 频道被 @，但每个 Bot 都要 Teams 管理员批准（[UC Today：Autopilot 与个人智能体]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）。
 
 使用例：xAI 内部的 Data Bot 被加入团队 Slack 频道，「回答问题，并主动为进行中的工作做出贡献」（[Data Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-02-data-bot" >}})）；James Pember 称 Bot 已在 Slack 中替他分流产品问题和 bug，是「生产力第一道防线」（[James Pember]({{< relref "/docs/grok-bot/sources/community/2026-10-04-james-pember-grok-bot-is-really-good" >}})）。
 
@@ -76,6 +90,17 @@ description: >
 
 推断：邮箱给了 Bot 一个独立于用户的对外身份，用来注册服务和收验证码；永久不可改、不可回收、一人一个，加上外发强制草稿和新联系人上限，看起来是为了防止地址被滥用来群发。
 
+## 会议：加入 Meet、Zoom、Teams 通话
+
+会议功能随 1.0 推出（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})），2026-11-23 的文档写明了用法（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})）：
+
+- **入会。** 用户贴会议链接并批准卡片，Bot 以「Bot 名（某人的 Bot）- transcribing」的名字加入，由主持人放行。跟随日历的 Bot 可以自行加入已安排的会议；例程也可以派 Bot 入会，这时 Bot 只做笔记，不在会议聊天里回答。
+- **会中。** Bot 旁听、做笔记，在会议聊天里回答问题。有人索要 Bot 手里尚未发出的内容时，Bot 告诉用户是谁在问并提出代发，「不会在会议中分享你的凭据」。会议室设备发来的请求视为来自房间；Zoom 私聊会私下回答。
+- **会后。** 在聊天里发摘要和待办，更长的报告放在 Pages；用户可以随时索要过去会议的摘要或转录。会议使用发起会议者的设置。
+- **控制。** 可在 Upcoming 中禁用交互、取消或让 Bot 退出。Enterprise 管理员可在团队仪表盘 Grok Bot 页的 Bot Capabilities 下开关全员 Bot 入会。
+
+开放范围两处说法不一：1.0 发布稿写 Team、Enterprise 和 Ultra（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})），会议文档写 Team、Enterprise、Ultra 和 Super（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})）。
+
 ## 电话与车载：资料较少的渠道
 
 - **电话**：更新日志 11-06 的条目有「通话卡片」「无人接听」、实时转写，以及「要把文本分享给正在进行的电话，卡片会询问『将此发送到你的通话？』」，说明 Bot 已有对外通话的能力（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。而特工宇宙 11-10 转述的投资人使用比较称 Grok Bot「和 Muse 能力相近，能对话，但不能替人打电话」（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。两者并存：官方没有发布稿或帮助文档说明电话功能的开放范围，可能尚未对所有用户开放。
@@ -85,7 +110,7 @@ description: >
 
 - 电话功能的官方说明：开放范围、能否拨打商家或个人、如何向对方披露 AI 身份、是否计入用量；特工宇宙「不能替人打电话」的说法与更新日志不一致。
 - X Chat 与 @bot 的使用情况、逐步推出的进度，以及地区排除的原因。
-- Microsoft Teams 渠道的帮助文档（目前只在更新日志中出现）。
+- 会议功能的开放档位（Super 是否包含）；会议转录的保存期限、参会者是否知情并同意。
 - Tesla 车载集成的形态与范围（只有 Not a Tesla App 一句转述，其引用的原报道未收）。
 - 短信、iMessage、WhatsApp 等渠道：库中未见 Grok Bot 支持的说法，也没有资料说明不支持的原因。
 - Android 分享面板只收文本、iPhone 推送逐步推出等移动端限制的后续变化。
@@ -116,3 +141,10 @@ description: >
 - [鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})：Bot 邮箱的用途
 - [特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})：「不能替人打电话」的用户说法
 - [Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})：平台覆盖
+
+**2026-11-28 增量**
+
+- [文档：Microsoft Teams]({{< relref "/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams" >}})：Microsoft Teams 接入流程与故障表。
+- [文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})、[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})：会议渠道。
+- [文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})：Slack 的访问规则。
+- [UC Today：Autopilot 与个人智能体]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})：各家进不进 Teams 的对照。

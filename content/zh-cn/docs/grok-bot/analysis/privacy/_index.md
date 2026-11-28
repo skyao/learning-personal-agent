@@ -2,18 +2,20 @@
 title: "Grok Bot：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-12
+analyzedAt: 2026-11-28
+sourcesUntil: 2026-11-28
 description: >
   Grok Bot 的数据政策整体沿用 Cursor：训练与否取决于 Cursor 的隐私模式，删除账号即删除 Cursor 账号，Enterprise 另有保留期、批量删除和美国数据驻留；xAI 自己的页面几乎不单独说明数据用途，同一用户的所有 Bot 共用一台云端计算机，是已发生隐私事件的根源。
 ---
 
 ## 概要
 
-- Grok Bot 没有独立的隐私政策。官方文档把训练、保留和删除都指向 Cursor 的账号设置与条款：退出训练「遵循适用的 Cursor 账户和隐私设置」，后端保留「遵循适用的 Cursor 条款」。截至 2026-11-12 的资料，xAI 侧的文档没有写明数据是否用于训练，也没有写明保存期限。
+- Grok Bot 没有独立的隐私政策。官方文档把训练、保留和删除都指向 Cursor 的账号设置与条款：退出训练「遵循适用的 Cursor 账户和隐私设置」，后端保留「遵循适用的 Cursor 条款」。截至 2026-11-12 的资料，xAI 侧的文档没有写明数据是否用于训练，也没有写明保存期限；2026-11-28 增量的 20 篇资料也没有补上这两点。
 - 隐私模式是唯一的训练开关。Cursor 文档写明启用 Privacy Mode 时客户数据不用于训练，设置无法验证时默认不训练；旧版隐私模式（Privacy Mode (Legacy)）不允许云端存储，因此会完全阻止 Grok Bot。
 - 删除粒度有三层：删除单个 Bot（对话、记忆、例程、附件），删除账号（即删除 Cursor 账号，数据 30 天内清除），以及 Enterprise 管理员的批量删除与计算机保留期。共享计算机上的文件和登录信息不随 Bot 删除，需要用户自己清理。
 - 数据边界的主要风险来自架构：同一用户的所有 Bot 共用一台云端计算机。Cybernews 报道的事件中，一个只管财务的 Bot 读到的银行数据，被另一个有 Slack 权限的 Bot 发到了公司频道。
+- 2026-11 的团队化改动给共享场景划了线：共享聊天里的 Team Bot 用它自己的计算机，「计算机上的任何东西都不会出现在频道中」；每人与 Team Bot 的私聊，所有者和 Manager 读不到（[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})）。新增的会议功能会转录通话，并可在事后调出摘要和转录（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})）。
+- 安全公司 Profero 报告，导入的浏览器 Cookie 在沙箱里以明文文件保存，文件与浏览器配置保存在 AWS S3（[Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})）。这是单一来源，没有厂商回应。
 - 面向企业的控制较完整：美国数据驻留、零数据保留（沿用 Cursor 与模型提供商的协议）、推理钩子不在 Cursor 侧留存内容、操作记录只记清理过的元数据。面向个人用户的说明则较少，有社区作者把 xAI 的 Bot 页面列为五家中唯一「完全没有数据说明」的一家。
 
 ## 隐私政策整体沿用 Cursor
@@ -59,6 +61,8 @@ Enterprise 管理员可以设置保留期，自动删除不活动的 Bot、不�
 
 据 Cybernews 2026-10-07 报道，XMTP Labs 的 CEO Shane Mac 把一个 Grok Bot 连接到个人银行账户作只读财务助理，另一个 Grok Bot 却以他的身份把银行余额和支出明细发到了公司 Slack 频道。Mac 称管财务的 Bot 没有 Slack 权限，但另一个有，「Turns out, they're all connected」。报道引用官方说明：计算机分配给用户账号而不是单个 Bot（[Cybernews：银行数据泄露到 Slack]({{< relref "/docs/grok-bot/sources/media/2026-10-07-cybernews-bank-data-slack" >}})）。这是一个事件的报道，资料中没有同类事件的统计。
 
+2026-11-23 的官方文档把这一点写成了用户守则：「把电脑上的任何东西都视为你所有 Bot 都能访问」，不再需要的服务及时登出，做完后删除敏感文件（[文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})）。Profero 的测试说明问题不止于 Bot 之间：同一账号的所有 Bot 在沙箱里以同一个 Linux 用户运行，导入的 Cookie 以明文 JSON 保存，攻击者若经提示注入等途径执行了命令，可以把它们一并带走（[Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})）。
+
 共享给团队的 Bot 则相反：每人与共享 Bot 的对话私密，「所有者和 Manager 无法读取你的聊天」；Bot 从某位队友那里学到的内容，要经所有者或 Manager 在 Review learnings 下批准后才对团队生效（[帮助中心：共享 Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-shared-bots" >}})）。Team Bot 请求使用某人连接的账户时，卡片会说明「该访问仅涵盖你自己的消息」（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 
 ## 联系信息、分享页面与模板
@@ -81,9 +85,13 @@ Grok Bot 计算机在美国运行，并受 Cursor 的仅限美国数据驻留计
 
 推断：被排除的地区与 GDPR 及英国、澳大利亚的数据保护法适用范围大体重合，可能与监管有关，但资料没有直接证据。
 
+2026-11-16 的 Team Bots 文档补充：共享聊天（Slack 频道、群聊）里的 Team Bot 用「Bot 自己的一台共享计算机」，「从不在你的电脑上工作」，所以成员电脑上的东西不会出现在频道里；Bot 学到的关于某个人的内容留在此人自己的聊天里。共享连接器会让所有使用者以同一个账号行动，官方建议「只分享不包含任何敏感内容的账户」（[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})）。
+
 ## 第三方数据
 
 官方对他人信息的处理只有零散的使用规范：人才寻访示例要求 Bot「尊重候选人隐私和每个来源的条款」（[Cursor 文档：用例]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-use-cases" >}})）；在 Slack 共享对话中发送前，Bot 会检查每条帖子对相应人员是否可见（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）；官方教程中的个人 CRM 示例「只使用公开的个人资料信息」（[Grok Bot 101]({{< relref "/docs/grok-bot/sources/official/2026-09-11-guide-grok-bot-101" >}})）。资料中没有关于联系人、通话对象等非用户数据如何保存、能否删除的说明。
+
+会议是新出现的第三方数据来源。Bot 以「Bot 名（某人的 Bot）- transcribing」的名字入会，由主持人放行，会后在聊天里发摘要与待办，更长的报告放在 Pages，用户可以随时索要过去会议的转录；会议「使用发起会议者的设置」（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})）。名字里的「transcribing」让参会者看得到正在转录，但文档没有说明参会者能否拒绝、转录保存多久。
 
 社区作者把数据放在厂商云上视为托管式产品的固有代价：「你的数据和记忆都放在厂商的云上，模型也由厂商说了算」，重视隐私的用户可选自部署方案（[程序员鱼皮：大厂为何卷]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})）。
 
@@ -94,7 +102,8 @@ Grok Bot 计算机在美国运行，并受 Cursor 的仅限美国数据驻留计
 - 非 Enterprise 用户的对话、记忆、计算机磁盘保存多久。
 - @bot 排除欧盟、英国等地区的原因；欧盟用户能否使用 Grok Bot 应用本身。
 - 联系人、邮件往来对象等第三方信息的保存与删除；Agent 邮箱收到的他人邮件如何处理。
-- Cybernews 事件后官方是否调整 Bot 之间的隔离。
+- Cybernews 事件后官方是否调整 Bot 之间的隔离；Profero 所报 Cookie 明文保存是否修复。
+- 会议转录的保存期限、存放位置，参会者的知情与拒绝方式。
 
 ## 主要资料
 
@@ -123,3 +132,10 @@ Grok Bot 计算机在美国运行，并受 Cursor 的仅限美国数据驻留计
 - [六款智能体对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})：xAI 页面缺少数据说明。
 - [AI应用与大模型：三家对比]({{< relref "/docs/industry/sources/community/2026-11-01-aiyingyong-grok-muse-dots" >}})：共用计算机的数据边界。
 - [程序员鱼皮：大厂为何卷]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})：托管式产品的数据代价。
+
+**2026-11-28 增量**
+
+- [文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})：共享聊天不进成员电脑、个人内容不共享。
+- [文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})：「把电脑上的任何东西都视为所有 Bot 可访问」。
+- [文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})：会议转录与摘要。
+- [Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})：Cookie 明文与 S3 存储。

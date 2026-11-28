@@ -2,8 +2,8 @@
 title: "Grok Bot：模型"
 linkTitle: "模型"
 weight: 70
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-12
+analyzedAt: 2026-11-28
+sourcesUntil: 2026-11-28
 description: >
   Grok Bot 不绑定单一模型，由系统为每个任务挑选后端模型（xAI 第一方模型或子处理方名单上的第三方模型）。用户看不到、选不了，也屏蔽不了某个模型。具体用的是哪个模型，第三方说法互相矛盾：有说 Grok 4.7 的，也有说 Claude Opus 5.5 的。
 ---
@@ -84,6 +84,15 @@ Peter Piekarczyk 的博客文章大部分转述自 Cursor 的 Lee Robinson 关�
 
 资料没有说明图像、视频、语音分别由哪个模型或服务提供。
 
+## 2026-11 的资料：仍不点名模型
+
+2026-11-28 增量的 20 篇资料都没有给出 Grok Bot 用的模型型号。相关的只有几处：
+
+- **1.0 发布稿**只说浏览器使用和文档写作更快、更可靠，完成任务所需的资源减少（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。
+- **「Grok Bot 如何工作」文档**写明 Bot 可以把编码工作交给 Cursor Cloud Agents，结果附在回复里（[文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})），与前文「编码交给专用运行框架」一致。
+- **The X Subscription 发布稿**说的是 Grok 模型用量池在 Grok 和 Cursor 之间共享；第三方模型在 Premium 及以上档位「仍可在 Cursor 中使用」，按 API 标价单独计费（[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})）。这条说的是 Cursor，没有说 Grok Bot 能否用第三方模型或如何计费。
+- **Latent Space 的作者**在 beta 期称 Grok Bot 没有模型选择器，「Grok Bot 在幕后做路由决定」，想为简单工作选小而快的模型而做不到（[Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})）。他的办法是在 Bot 的虚拟机里装上 Claude Code、Codex 和 Grok Build CLI，让一个「智能体工程师」Bot 按任务分派：视觉、设计和前端给 Claude Code，调试和细致读码给 Codex，简单任务给 Grok Build CLI。这是用户自己在 Bot 的计算机上搭的路由，不是 Grok Bot 自身的模型选择。
+
 ## 资料缺口
 
 - 第一方模型的名称与版本（Grok 4.7 是否、何时用于 Grok Bot），以及第一方与第三方模型的分配规则或比例。
@@ -116,3 +125,8 @@ Peter Piekarczyk 的博客文章大部分转述自 Cursor 的 Lee Robinson 关�
 - [AI for Mortals]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})、[湾区OPC指南]({{< relref "/docs/industry/sources/community/2026-10-23-wanqu-opc-how-to-choose" >}})、[AI问消]({{< relref "/docs/industry/sources/community/2026-11-09-aiwenxiao-personal-agent-family-tree" >}})：Grok 4.7 说法
 - [Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})：官方未说明是否运行 Grok 4.7
 - [Archieli]({{< relref "/docs/industry/sources/community/2026-11-11-archieli-grok-bot-work-mode" >}})、[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})：用户视角的「不需选模型」、外层 Bot 调度 Cursor
+
+**2026-11-28 增量**
+
+- [Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})、[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})：1.0、编码委派与订阅中的模型说法。
+- [Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})：无模型选择器与用户自建的编码路由。

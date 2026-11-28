@@ -2,8 +2,8 @@
 title: "Grok Bot：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-12
+analyzedAt: 2026-11-28
+sourcesUntil: 2026-11-28
 description: >
   Grok Bot 不单独收费，捆绑在 X、Cursor 和 SuperGrok 的订阅里，用量超出部分按量计费，同时以 Team Bots 和 Enterprise 功能面向企业；规模数字只有官方的「数千家组织」「数百万个 Bot」和第三方的日活估计，Musk 在 2026-11-01 承认服务成本相对收入「高得不可持续」并收紧了用量。
 ---
@@ -14,6 +14,8 @@ description: >
 - 规模数据都不是官方的用户数或收入：官方只说「数千家组织采用」「过去几周创建了数百万个 Bot」；日活「9 月初不足 10 万、10 月底超过 60 万」出自第三方追踪，经财联社和中文自媒体转述。
 - 成本压力有明确的一手记录：据 TechCrunch，Musk 2026-11-01 在 X 上称提供 Grok Bot 服务的成本相对收入「高得不可持续」，随后收紧了每周用量限制。
 - 官方用大量内部用例（客服、采购、数据分析、销售）证明商业价值，数字都是厂商自述：客服工单量增长 175% 未加人手，采购找出超过 100,000 美元的节省。
+- 1.0（2026-11-11）把重心明确转向团队：Team Bot、会议、主动跟进项目都面向 Team 与 Enterprise。同期官方发布了会计团队用五个 Team Bot 的用例，称没有这些 Bot「需要把我们团队的人数增加一倍以上」（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}})）。UC Today 指出各家智能体都缺客户证据，Grok Bot 的厂商引用的是内部使用（[UC Today：Autopilot 与个人智能体]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）。
+- 第三方的交易数据首次出现：据风控公司 Forter 自家网络，近 7 天（11-19 至 11-25）智能体订单中「Grok（xAI）」占 21%，排在 Muse（52%）之后；平均订单 271 美元，高于全部智能体的 230 美元。Forter 没有说明「Grok」是否就是 Grok Bot（[Forter：购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})）。
 - Grok Bot 依托 SpaceX 对 Cursor 的收购：账号、计费和文档都在 Cursor 体系内；SpaceX 文件称 AI 占公司收入 52%，但资料中没有 Grok Bot 单独的收入。
 
 ## 不单独收费，随订阅捆绑、超额按量计费
@@ -43,6 +45,18 @@ Team Bots 是企业侧的核心形态：管理员可以发布、共享和限制 
 | 数据分析 | Data Bot 上周承担了约 70 小时原本落到数据科学团队的工作（作者估计） | [Data Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-02-data-bot" >}}) |
 | 工程 | 一个五人团队每天发布超过 100 个 PR，几周内推出 Team Bots | [Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-09-28-team-bots" >}}) |
 
+2026-11-16 的会计团队用例是篇幅最长的一篇（[会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}})）。SpaceXSI 会计团队用五个 Team Bot（Provisioning、Billing、Billing Support、Cash Applications、Collections）各自端到端负责一项流程，官方自述的效果：
+
+| 指标 | 官方称的效果 |
+| --- | --- |
+| 人力 | 「我们估计」没有这五个 Bot，这些工作需要把团队人数增加一倍以上 |
+| 开票 | 从约 24 小时缩短到几分钟 |
+| 账单支持 | Billing Support Bot 每天为整个会计团队腾出约八小时 |
+| 收款核对 | 原需会计三到四小时的流程，Bot 约 30 分钟完成 |
+| 上线周期 | Collections Bot 训练约三个月（面向客户的沟通有额外安全要求）；Billing Support Bot 四到五周 |
+
+文章给出的上线方法是三周：第一周建知识库并观察，第二周 Bot 提议、人批准，第三周 Bot 独立做常规工作并上报异常。官方的说法是 Bot 需要的文档、入职培训和持续辅导「与新人并无二致」，目标是「处理更多工作，而不必以同样的速度增加人头」。数字都是估计，没有说明测量方法。
+
 推断：这些文章的作用更接近企业销售材料，重点是「省人、省钱」的单位经济，而不是个人用户场景；这与多略功导的判断一致：数字员工在「职责明确、任务重复、结果容易验收」的场景更容易先成立（[多略功导]({{< relref "/docs/industry/sources/community/2026-11-08-duolue-business-essence" >}})）。
 
 ## 规模：只有第三方日活与官方的模糊说法
@@ -54,6 +68,8 @@ Team Bots 是企业侧的核心形态：管理员可以发布、共享和限制 
 | 日活 | 9 月初不足 10 万，10 月 26 日超过 60 万 | 黑咖啡转述财联社 10 月 31 日报道（[黑咖啡]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})）；多略功导写作「据第三方追踪」「10 月底超过 60 万」（[多略功导]({{< relref "/docs/industry/sources/community/2026-11-08-duolue-business-essence" >}})） |
 | 下载与付费 | 上线两个月全球下载 220 万+、周付费用户 80 万 | 自媒体科普文章，收录说明写明文中数字未给出处（[AI问消]({{< relref "/docs/industry/sources/community/2026-11-09-aiwenxiao-personal-agent-family-tree" >}})） |
 | 用户讨论声量 | 声量份额 25.0%、好感 0.485、综合 57.9，12 款中第 3；直接比较中 69% 的帖子选 Grok Bot 而非 dots | Enterpret Feedback Bench，2026-08-31 至 11-01 共 277,038 条公开帖子；文中称其「高分来自触达」（[Enterpret]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})） |
+
+| 智能体订单份额 | 近 7 天（11-19 至 11-25）21%，第二，Muse 52%、ChatGPT 18%；90 天（08-28 至 11-25）订单 14%、支出 17%，ChatGPT 为 27%；平均订单 271 美元，全部智能体为 230 美元 | Forter 自家商户网络的数据，活页指南，取文快照 11-26；表中写作「Grok（xAI）」，未说明是否等于 Grok Bot；Forter 自 2026-09-01 起检测到其订单，结账方式为「商店页面」（[Forter：购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})）；黑五页重复同一组数字（[Forter：黑五智能体订单]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})） |
 
 两个日活数字同出一源（财联社 / 第三方追踪），不是相互独立的证据。「周付费用户 80 万」没有出处，日活 60 万与周付费 80 万放在一起也难以对上，不应采信。
 
@@ -83,6 +99,16 @@ Musk 还在 2026-10-15 回复亚马逊拦截 Grok 购物 Bot 一事时说「也�
 
 以上都是资料作者的观点，不是数据。
 
+## 1.0：从个人队友到团队成员
+
+1.0 发布稿把战略写成一句话：Grok Bot「最初是一种把工作交给 AI 队友的方式」，现在的队友理解团队正在做的工作和做这些工作的人，「能像任何同事一样做出贡献」（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。三项主要改进（多人协作、主动、能力提升）中，多人协作和主动都面向团队：Team Bot 向所有使用者学习，会议功能面向 Team、Enterprise 与 Ultra。
+
+订阅侧的捆绑在 10-12 已经完成：The X Subscription 把 Grok、Grok Bot、Cursor 和 X Premium 合为一个订阅，称这是「第一次」一个 AI 订阅覆盖「从思考和创作到构建和分享的完整路径」，每个新档位比所替代的套餐提供「更高的每美元用量」（[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})）。
+
+第三方对这一方向的评价不一。UC Today 在 Microsoft Ignite 次日把 Grok Bot 与 Autopilot、dots、Duet、Tasks in Gemini 并列比较，认为买方的分界线是身份：「真正区分彼此的是：智能体到达时知道什么，以及它向谁负责」；Grok Bot 已面向团队提供，但没有每个 Bot 独立的目录身份（[UC Today：Autopilot 与个人智能体]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）。Latent Space 的作者在 beta 期用了五天，认为它适合作工程师的「数字幕僚长」，处理行政、总结、项目与任务管理，「也怀疑 Grok Bot 在短期内会撰写你大部分 PR」（[Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})）。
+
+推断：Musk 11-01 承认成本过高之后，1.0 没有调价，而是把新功能放进 Team、Enterprise 与高档个人套餐。从这些安排看，xAI 可能希望靠团队席位提高单用户收入，而不是在个人档位上提价。资料中没有收入数字，这一点无法验证。
+
 ## 资料缺口
 
 - 官方的用户数、日活、付费人数、Grok Bot 单独的收入；「数千家组织」「数百万个 Bot」的口径。
@@ -90,7 +116,8 @@ Musk 还在 2026-10-15 回复亚马逊拦截 Grok 购物 Bot 一事时说「也�
 - 11-01 收紧用量后的官方说明：新限额、是否调价、是否有补偿。
 - 单个用户的服务成本、各档订阅中 Grok Bot 的成本占比；Enterprise 定价。
 - SpaceX 收购 Cursor 的金额与条款的一手出处；SpaceX 文件中 AI 收入的构成。
-- 企业客户（Legora、Supermicro、ServiceTitan 等）的独立案例或采访。
+- 企业客户（Legora、Supermicro、ServiceTitan 等）的独立案例或采访；会计用例数字的测量方法。
+- Forter 数据中「Grok（xAI）」的范围（Grok Bot、Grok 应用内购物还是两者合计）；xAI 自己的交易或商务数据。
 
 ## 主要资料
 
@@ -114,3 +141,10 @@ Musk 还在 2026-10-15 回复亚马逊拦截 Grok 购物 Bot 一事时说「也�
 - [黑咖啡]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})、[多略功导]({{< relref "/docs/industry/sources/community/2026-11-08-duolue-business-essence" >}})：日活转述与单位经济框架。
 - [Enterpret]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})：用户讨论声量与用量限制抱怨。
 - [AppGrowing]({{< relref "/docs/industry/sources/community/2026-10-28-appgrowing-user-acquisition" >}})：投放状态。
+
+**2026-11-28 增量**
+
+- [会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}})：会计团队五个 Team Bot 的自述数字。
+- [Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})：1.0 的团队化与订阅捆绑。
+- [Forter：购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[Forter：黑五智能体订单]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})：Forter 智能体订单份额。
+- [UC Today：Autopilot 与个人智能体]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})、[Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})：第三方对定位与客户证据的评价。

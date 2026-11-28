@@ -11,7 +11,7 @@
 | muse | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
 | dots | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 |
 | claude-duet | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | — | — | 11-12 | — | 11-12 | — | 11-12 |
-| grok-bot | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 |
+| grok-bot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
 | manus-cue | 11-10 | 11-10 | — | 11-10 | 11-10 | 11-10 | — | — | 11-10 | — | 11-10 | 11-10 | 11-10 |
 | lingguang | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | — | — | — | 11-10 | — | — | 11-10 | 11-10 |
 | today | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
@@ -73,13 +73,13 @@
 | 2026-11-13 | claude-duet | 发布一个月以上的长期使用与复测；Claire Vo 四智能体节目的评分 | /docs/industry/sources/community/2026-10-28-claire-vo-four-agents 只有任务清单 |
 | 2026-11-13 | muse | 商家电话的官方说明：正式开放后是否仍有真人代打、如何披露 AI 身份、是否计入每周额度 | 11-12 只有 Wang 的 X 帖与 TechCrunch、Engadget、All Things Muse 报道 |
 | 2026-11-13 | grok-bot | 官方用户数、付费人数、收入；日活「超过 60 万」的一手出处 | 目前只有财联社经黑咖啡全景转述；官方只说「数千家组织」「数百万个 Bot」 |
-| 2026-11-13 | grok-bot | The X Subscription 官方价格页、各档 Grok Bot 额度、11-01 收紧后的新限额 | /docs/grok-bot/sources/media/2026-11-02-techcrunch-throttles-limits；第三方价格口径不一 |
-| 2026-11-13 | grok-bot | 计算机规格、休眠阈值、并发上限；「每个 Bot 一台」改为「按用户一台」是措辞还是架构变化 | 发布稿与 11-05 文档说法不一 |
+| 2026-11-13 | grok-bot | The X Subscription 官方价格页、各档 Grok Bot 额度、11-01 收紧后的新限额 | /docs/grok-bot/sources/media/2026-11-02-techcrunch-throttles-limits；第三方价格口径不一。2026-11-28 增量：/docs/grok-bot/sources/official/2026-10-12-x-subscription 已给官方月价与团队席位规则；各档 Grok Bot 额度、新限额仍缺 |
+| 2026-11-13 | grok-bot | 计算机规格、休眠阈值、并发上限；「每个 Bot 一台」改为「按用户一台」是措辞还是架构变化 | 发布稿与 11-05 文档说法不一。2026-11-28 增量：11-23 官方文档仍写所有 Bot 共用一台；NewCore、Profero 拆解出容器、账号虚拟机、宿主三层，规格与官方说明仍缺 |
 | 2026-11-13 | grok-bot | 第一方模型名称与路由规则、子处理方名单；马斯克 10-07 X 帖原文 | 第三方说法有 Grok 4.7 与 Claude Opus 5.5 两种 |
 | 2026-11-13 | grok-bot | xAI 与 Cursor 之间的数据流向；个人用户默认训练设置与保存期限 | 隐私条款都指向 Cursor |
-| 2026-11-13 | grok-bot | 厂商对 Slack 银行数据事件、Web Bot Auth 签名问题、亚马逊拦截的回应；漏洞赏金与独立审计 | /docs/grok-bot/sources/media/2026-10-07-cybernews-bank-data-slack、/docs/grok-bot/sources/community/2026-10-07-nightd-impersonating-grok-bot |
+| 2026-11-13 | grok-bot | 厂商对 Slack 银行数据事件、Web Bot Auth 签名问题、亚马逊拦截的回应；漏洞赏金与独立审计 | /docs/grok-bot/sources/media/2026-10-07-cybernews-bank-data-slack、/docs/grok-bot/sources/community/2026-10-07-nightd-impersonating-grok-bot。2026-11-28 增量：又多 Profero 漏洞链、NewCore 后台读取两份报告，仍无厂商回应 |
 | 2026-11-13 | grok-bot | 存卡付款是否逐笔批准 | Vault 文档与帮助文档称无此设置，更新日志 v0.75.8、v0.78.1 称每笔购买需批准 |
-| 2026-11-13 | grok-bot | 电话功能官方说明、Microsoft Teams 渠道帮助文档、Tesla 车载集成形态 | 更新日志 11-06 有通话卡片；特工宇宙 11-10 称不能打电话 |
+| 2026-11-13 | grok-bot | 电话功能官方说明、Microsoft Teams 渠道帮助文档、Tesla 车载集成形态 | 更新日志 11-06 有通话卡片；特工宇宙 11-10 称不能打电话。2026-11-28 增量：Teams 文档已补（/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams），电话与 Tesla 仍缺 |
 | 2026-11-13 | grok-bot | 用户自己的实测（`exploration/` 为空）、数周以上长期使用记录；电商上架、6 Bot 团队两篇 Reddit 原帖 | 目前只有施言转述 |
 | 2026-11-13 | manus-cue | 发布一个月以上的实测与复测；用户自己的实测（`exploration/` 为空）；电话代接、扫码点单、付款、iMessage 等四个消息平台的实测 | 目前只有 2026-09-29 的 xiangxiang103 与硅星人两份 |
 | 2026-11-13 | manus-cue | cue.im 官网首页与常见问题（六十多个示例任务、审批设置说明） | 单页应用，文字在 `/assets/home-*.js` 包里，需浏览器取文；目前只能经 xiangxiang103 转述 |
@@ -113,6 +113,11 @@
 | 2026-11-13 | workbuddy | 桌面客户端、微信助理、PPT/表格生成的独立实测；长期使用反馈；腾讯对排队与日期错误的回应 | 目前只有 /docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on |
 | 2026-11-13 | workbuddy | 国际版连接器清单（Canva、GitHub、Morningstar、Notion）的出处；腾讯官网 WorkBuddy 系列后两篇 | /docs/workbuddy/sources/official/2026-10-12-tencent-six-apps |
 | 2026-11-13 | workbuddy | 腾讯 Handy Bot 与 WorkBuddy 的关系；移动端 App 的平台与上线时间 | 黑咖啡全景解读提到 Handy Bot 在微信内测试 |
+| 2026-11-28 | grok-bot | 厂商对 Profero 八个漏洞的回应与修复；Cursor 漏洞赏金平台上的处理记录 | /docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot 称 75 天无回复 |
+| 2026-11-28 | grok-bot | 主 Bot 后台检查的触发规则、是否计入用量；个人用户能否关闭；后台轮次的记录在哪里 | xAI 支持 11-05、11-12 两封答复与 11-19 initiative 文档说法不一，见 /docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests |
+| 2026-11-28 | grok-bot | 会议功能的开放档位（是否含 Super）；会议转录保存期限与参会者同意 | /docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0 与 /docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings 档位不一 |
+| 2026-11-28 | grok-bot | 1.0 之后的独立实测与长期使用记录；Team Bot 在真实团队中的使用报告 | 目前 Team Bot 的效果只有官方会计用例与 Data Bot 等内部用例 |
+| 2026-11-28 | grok-bot | Forter 数据中「Grok（xAI）」的范围；xAI 自己的交易数据 | /docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked |
 | 2026-11-14 | poke | 用户数、付费人数、收入；「数十万人」与两种「1 亿条消息」口径的一手说明；Cognition 交易金额与结构 | /docs/poke/sources/official/2026-07-23-cognition-welcoming-interaction、/docs/poke/sources/media/2026-06-04-techcrunch-apple-messages-for-business |
 | 2026-11-14 | poke | 运行环境、具体模型、记忆的形成与查看删除；数据是否用于训练、保存期限 | 资料只有「always-on cloud agents」「按任务选模型」等一句话说法；隐私政策按 tracking.md 未收 |
 | 2026-11-14 | poke | 审批模型（哪些动作需批准、Poke Human 代付是否逐笔确认）、提示注入防护；SOC 2 范围与日期；漏洞赏金 | 新闻稿只列认证名称；发布说明 2025-11-03 有「反复批准循环」修复 |
@@ -275,3 +280,7 @@
 | 2026-11-28 | /docs/muse/sources/community/2026-10-14-detect-muse-ai-agent | 页面日期 10-14，正文含 11-14、11-16 的内容 | 无需改：updatedAt 为 2026-11-16，dateNote 已说明 |
 | 2026-11-28 | /docs/muse/sources/media/2026-10-31-verge-diy-muse-charm、/docs/muse/sources/media/2026-10-12-36kr-wang-openclaw-origin 等 muse 目录下 22 篇 | frontmatter 没有 products 字段 | 无需改：collect-sources 只要求 industry 资料列 products，产品目录下的资料按目录归属 |
 | 2026-11-28 | /docs/muse/sources/community/2026-11-27-thesalon-muse-walmart-black-friday | 内容摘要称作者「经沃尔玛 Agent Gateway 买了两台打印机」，正文只写 Muse 关掉浏览器结账、请作者一键连接 ShopPay，没有写明最终走的是 Agent Gateway 还是 ShopPay 路径；保留理由「网关结账两种路径的对照」也据此而来 | 2026-11-28 摘要改为「经沃尔玛连接器」，保留理由注明正文未写明结账路径 |
+| 2026-11-28 | /docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked、/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026 | products 含 grok-bot，但原文只写「Grok（xAI）」，「Grok Bot」出现 0 次，可能含 Grok 应用内购物；同表的 ChatGPT 未对应 dots，两者归属口径不一致；products 依据弱 | 待用户决定；分析中注明「未说明是否等于 Grok Bot」 |
+| 2026-11-28 | /docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026 | dateNote 称数字为 2026-11-26 取文时的快照，同一句又写「网络周截至 11 月 27 日为去年 105 倍」，取文日期早于数据截止日 | 待收集一侧核对取文日期或时区 |
+| 2026-11-28 | /docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota | 标题写减少 50%，正文 568→274 为 52%，图注剩余 42%、用量 58% | 无需改：收录说明已注明标题与正文的差异；分析采用正文数字 |
+| 2026-11-28 | /docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests、/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing | 两篇作者都是同类产品厂商（MCP 网关、常驻智能体平台），结论带产品立场 | 无需改：NewCore 收录说明已注明；分析中写明作者立场 |

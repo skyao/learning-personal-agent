@@ -2,8 +2,8 @@
 title: "Grok Bot：设备"
 linkTitle: "设备"
 weight: 60
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-12
+analyzedAt: 2026-11-28
+sourcesUntil: 2026-11-28
 description: >
   Grok Bot 的工作在每位用户一台的云端计算机上完成。桌面端（macOS、Windows、Linux）和手机端（iPhone、Android）只用来聊天、审核和审批，两端看到的是同一批 Bot 和同一台云端计算机。桌面电脑还可以作为 Bot 的本地执行端和网络出口。资料中没有手表、眼镜或专用硬件。
 ---
@@ -14,6 +14,8 @@ description: >
 - 手机与桌面连接的是同一批 Bot、对话、例程和同一台云端计算机，因此登录状态两端通用。但示范教学、测试例程、更新计算机仍只能在桌面端做；手机端 1.19.0 起也不能新建群聊。
 - 用户自己的桌面电脑有两个额外角色。一是作为 Bot 的本地执行端：Bot 可在上面运行命令、复制文件，每台电脑可分别设为「始终允许」「每次询问」「从不允许」。二是作为网络出口：开启后，Bot 云端计算机的网页流量经桌面转出。
 - 通知按设备做了分工和去重：用户正在用桌面时，提醒先发到桌面，约 3 分钟后才推送到手机。
+- 本地执行端只属于个人 Bot。Team Bot 在云端运行，不能在用户自己的电脑上工作（[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})）。
+- 2026-11 有用户把手机当作触发源：手机的到达与离开事件经 webhook 唤醒 Bot，原始 GPS 轨迹不上云（[Timeline：位置触发 Bot]({{< relref "/docs/grok-bot/sources/community/2026-11-21-timeline-grok-bot-symbiosis" >}})、[Timeline：按位置省额度]({{< relref "/docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota" >}})）。这是用户自己搭的做法，不是官方功能。
 - 资料中没有手表、眼镜或专用硬件。设备以外唯一的终端线索是 Tesla 车辆集成，资料只有一句话。
 
 ## 桌面与手机：同一台云端计算机的两个入口
@@ -75,6 +77,12 @@ xAI 的入门指南从用户角度说明了「同一台计算机」的效果。�
 
 设置也分账号级和设备级：个人的 Auto-review 规则保存到账号，「相同的规则会应用于每台桌面和 iPhone」（[设置]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-settings" >}})）。
 
+2026-11-19 的主动出手文档写明，通知开关在手机上位于 Bot 的配置文件里，在桌面端则要让 Bot 自己关闭通知（[文档：主动出手]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}})）。
+
+## 手机位置作为触发源（用户自建）
+
+位置应用 Timeline 的开发者在 2026-11-21、11-23 的两篇文章里，把手机的到达与离开事件（iOS 的访问检测）经签名 webhook 接进 Grok Bot，用来触发例程（[Timeline：位置触发 Bot]({{< relref "/docs/grok-bot/sources/community/2026-11-21-timeline-grok-bot-symbiosis" >}})、[Timeline：按位置省额度]({{< relref "/docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota" >}})）。作者只发解析后的停留点，原始 GPS 轨迹不上云；保留投递日志，可以查看每次唤醒的载荷，一键撤销访问。作者列出的局限都来自设备侧：iOS 的访问检测为了省电会延迟几分钟，不适合即时用途；手机没电时收不到离开事件；Bot 的 macOS 集成（Messages、Notes、Reminders）依赖 MacBook，笔记本休眠时 Bot 不知道用户在不在。作者也提到 OwnTracks、Home Assistant 或快捷指令可以做同样的事。
+
 ## 企业部署：无法由管理员关闭更新
 
 部署文档写明，安装包只有 macOS `.dmg`、Windows Setup `.exe` 和 Linux 的 `.deb`、`.rpm`、AppImage，「没有 MSI 或 PKG」（[部署文档]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-deployment" >}})）。更新策略如下：
@@ -121,3 +129,9 @@ Not a Tesla App 在 2026-10-15 的报道中提到，上个月特斯拉在车辆�
 社区
 
 - [鱼皮：大厂为什么都在卷]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})：多端同步的用户描述
+
+**2026-11-28 增量**
+
+- [文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})：Team Bot 只在云端运行。
+- [文档：主动出手]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}})：手机与桌面的通知开关。
+- [Timeline：位置触发 Bot]({{< relref "/docs/grok-bot/sources/community/2026-11-21-timeline-grok-bot-symbiosis" >}})、[Timeline：按位置省额度]({{< relref "/docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota" >}})：手机位置作为触发源。
