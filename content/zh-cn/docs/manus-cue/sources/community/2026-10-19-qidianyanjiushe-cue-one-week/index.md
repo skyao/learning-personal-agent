@@ -3,7 +3,7 @@ title: "Cue一周实测｜给AI配了身份证，却还做不到“随时可用�
 linkTitle: "奇点研究社：Cue 一周实测"
 date: 2026-10-19
 sourceUrl: "https://mp.weixin.qq.com/s/XWTrF1z1tr8vHGP2xDusaw"
-altUrls: ["https://mp.weixin.qq.com/s?__biz=MzA4MDg1NTUyMQ==&mid=2451970146&idx=1&sn=65e683366529faf23f3fbea55379d483", "https://www.huxiu.com/article/4898743.html"]
+altUrls: ["https://mp.weixin.qq.com/s?__biz=MzA4MDg1NTUyMQ==&mid=2451970146&idx=1&sn=65e683366529faf23f3fbea55379d483", "https://www.huxiu.com/article/4898743.html", "https://www.36kr.com/p/4032555073771393"]
 author: "Rosa"
 publisher: "奇点研究社"
 language: zh
