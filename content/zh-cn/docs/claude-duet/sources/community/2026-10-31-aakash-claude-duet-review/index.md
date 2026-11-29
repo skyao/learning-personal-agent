@@ -4,6 +4,7 @@ linkTitle: "Aakash Gupta：一周实测"
 date: 2026-10-31
 originalTitle: "Claude Duet: Anthropic's unified personal agent"
 sourceUrl: "https://www.aibyaakash.com/p/claude-duet-review"
+altUrls: ["https://aakashgupta.medium.com/i-gave-claude-duet-the-same-jobs-i-gave-every-other-personal-agent-4680f22722ac"]
 author: "Aakash Gupta"
 publisher: "AI by Aakash（Substack 通讯）"
 language: en
