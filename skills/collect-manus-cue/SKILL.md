@@ -13,7 +13,7 @@ description: 收集 Manus Cue（Manus / Butterfly Effect）的资料时使用：
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/manus-cue/` |
 | 发布日期 | 2026-09-28（与 Manus 2.0 同日，抢先体验，凭邀请码） |
-| 最后收集日期 | 2026-11-28（22:16 轮次：无新资料；已收奇点研究社实测页补 36氪转载 altUrls；App Store 26.19.6（约 11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，与上轮一致）；2026-11-28（10:16 轮次：无新资料；博客最新仍为 11-20 游戏类文章，帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价页）；2026-11-28（美东；增量：App Store 原文更新——内购新增 Cue Plus 20 美元、Cue Max 2000 美元一档不再列出、语言新增 Hebrew，旧译文移除待重译；补收 9–10 月实测 3 篇——社区：网易号念洲「第一轮实测」（原腾讯云版有反爬未收）、奇点研究社「Cue一周实测」（10-19，虎嗅转载）；媒体：极果（凤凰网大风号，节选 Cue 部分）；博客、帮助中心无 Cue 新文；Google Play 11-27 更新只改日期；11 月未见媒体新报道）；2026-11-10（增量：博客 sitemap 与帮助中心无新 Cue 资料；App Store 26.18.14（11-08）只是修复；媒体未见 11 月新报道）；2026-11-05（第一轮：官方 7 篇、媒体 2 篇、社区 1 篇；其中 5 篇是对照旧笔记 learning-ai-agent 的 Cue 资料索引补收的） |
+| 最后收集日期 | 2026-11-29（新收 3 篇：社区 2——jxxy 韩章 Cue 上手教程（9-29 X 长文转载）、Rank Agents 文档型评测（11-20，★）；媒体 1——innovaTopia 日文实测（11-28，★）；博客最新仍为 11-20 游戏类文章；帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价；App Store 26.19.6（11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，介绍文字无变化）；2026-11-28（22:16 轮次：无新资料；已收奇点研究社实测页补 36氪转载 altUrls；App Store 26.19.6（约 11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，与上轮一致）；2026-11-28（10:16 轮次：无新资料；博客最新仍为 11-20 游戏类文章，帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价页）；2026-11-28（美东；增量：App Store 原文更新——内购新增 Cue Plus 20 美元、Cue Max 2000 美元一档不再列出、语言新增 Hebrew，旧译文移除待重译；补收 9–10 月实测 3 篇——社区：网易号念洲「第一轮实测」（原腾讯云版有反爬未收）、奇点研究社「Cue一周实测」（10-19，虎嗅转载）；媒体：极果（凤凰网大风号，节选 Cue 部分）；博客、帮助中心无 Cue 新文；Google Play 11-27 更新只改日期；11 月未见媒体新报道）；2026-11-10（增量：博客 sitemap 与帮助中心无新 Cue 资料；App Store 26.18.14（11-08）只是修复；媒体未见 11 月新报道）；2026-11-05（第一轮：官方 7 篇、媒体 2 篇、社区 1 篇；其中 5 篇是对照旧笔记 learning-ai-agent 的 Cue 资料索引补收的） |
 | 实测材料 | 没有：旧笔记 learning-ai-agent 的 `agents/personal/cue/` 是 2026-10-21 至 10-26 的资料阅读与实验方案，作者注明没有账号实测，不迁入 |
 
 从一开始就按新流程：外文原文存 `original.md`，资料页只写摘要与保留理由，不翻译。
@@ -89,6 +89,20 @@ description: 收集 Manus Cue（Manus / Butterfly Effect）的资料时使用：
 | sumus.im、hokai.io、heycue.io、catdoes.com、cognitivetoday、digitalapplied 对照文等 | 不收：SEO 或工具站博客、复述官方说明；cognitivetoday 的「CUE by Manus」是另一款手势控制设备；digitalapplied 多产品对照属行业综合，由行业综合一侧判断 |
 | GitHub agent-tincan PR #270「add Manus Cue setup and Catch Hook guidance」 | 不收：第三方项目的接入代码改动，不是关于 Cue 的文章 |
 | 帮助中心：取消订阅、退款、Mail Manus、账号删除、数据保留中的 Cue 小节 | 不收：账号与计费操作类内容。要点：取消号码订阅与退款是两个步骤；发布初期已用和未用的号码都可退款；智能体邮箱在 Manus 的 Settings > Email 中删除；Cue 与 Manus 共用同一账号和数据，不能只删除 Cue 账号 |
+| zentor.ai「What Is Manus Cue?」（2026-10-02，2026-11-13 更新） | 仍不收：11-13 只是刷新，内容仍是 10-01 Mac 小测试与场馆短名单，同类观察已收在 xiangxiang103 的实测中；厂商博客带自家产品推广 |
+| DGF Corporations「Cue Audit」（2026-11-08） | 不收：自称 tabletop audit，未建账号、未跑任务；前后矛盾（既称未部署，又称已在自家业务中用过）；多为发布文复述加观点判断，带获客 CTA |
+| spke.com「Replaced Before You Learn It ①」（2026-09-29） | 不收：复述发布文 |
+| worthview.com「Manus Cue Explained」（2026-09-29） | 不收：复述发布文，无实测 |
+| paragraph.com「Manus Cue Explained」（LeverUp，2026-09-29） | 不收：复述发布文 |
+| theoutpost.ai「Manus 2.0 Launches AI Agent Platform With Cue App」（2026-09-29） | 不收：复述发布文 |
+| aireport.net「Manus 2.0 and Cue Explained」（更新于 2026-11-29） | 不收：AI 生成聚合，主体是 Cascade 与融资新闻，Cue 只有一节复述 |
+| 新浪财经「Meta事件后Manus创始人首次亮相」（2026-11-10，Web Summit 采访张涛） | 不收：Cue 只有几句复述，主体是公司与组织变化 |
+| 36氪「Manus新功能一手实测，10分钟8页PPT」（量子位，2026-11-28） | 不收：测的是 Manus 本体幻灯片功能，不提 Cue |
+| veridrop.org「manus.ai OpenAI 中转站 gpt-6-luna 实测」（2026-10-29） | 不收：测的是 Manus API 中转站，不是 Cue |
+| appbrain.com「Cue by Manus」 | 不收：应用数据聚合页，只有评分与下载量 |
+| toolworthy.ai「Cue by Manus Review」（2026-11-28 更新） | 仍不收：SEO 工具站，复述发布文与官方页面，无实测（与既有判断一致） |
+| 帮助中心新增：Pro 礼品卡（18529982，11-20）、Black Friday 优惠（18542127，11-24） | 不收：Manus 本体促销，不提 Cue |
+| Manus 博客 11-20 三篇游戏类文章（多人游戏、3D 游戏、AI 角色生成器） | 不收：Game Dev（Manus 本体功能），与 Cue 无关 |
 
 ## 已知问题
 
@@ -98,6 +112,8 @@ description: 收集 Manus Cue（Manus / Butterfly Effect）的资料时使用：
 - 电话号码价格：App Store 内购列表（2026-11-05）各国号码均为 9.99 美元；xiangxiang103 在发布次日看到美国号码 0.99 美元/月，53AI 博主称首批 0.99 美元、之后 9.99 美元，可能是早期优惠。App Store 还列出 Cue Pro 100 美元、Cue Max 200 美元与 2000 美元、Cloud Computer 39 美元，不写计费周期；应用介绍说获得资格后免费附带 Plus。
 - 电话号码价格的第三个数字：硅星人实测（`media/2026-09-29-guixingren-manus-2-cue`）第 1 张截图是 Cue 注册引导的「Choose my number」界面，新加坡 +65 号码标「USD 3.99 / month」（文章发于 2026-09-29，截图时间未写明）。与 App Store 内购的 9.99 美元、xiangxiang103 看到的美国号码 0.99 美元/月都不同，可能因国家或时期而异；截图里的价格没有写进该页摘要，分析时对照（2026-11-28 补图时发现）。
 - Google Play 介绍文字会随版本改动（例如 10-08 版写「depending on availability」，11-04 版已删）。
+- 电话分两种（innovaTopia 2026-11-28 日文实测）：标准「Cue の電話」是各智能体共用的外呼专线，每周额度内最多 125 分钟、不另收费；要接听、回拨或在对应地区收发短信，需另按月租用「専用電話」号码。此前 App Store 内购只列出 9.99 美元的号码价格，未区分两种。
+- Cue 设置里「Cue に関する広告」默认开启，开启后会与营销方共享个人信息用于站外广告（innovaTopia 2026-11-28 实测）。
 
 ## 命名约定
 
