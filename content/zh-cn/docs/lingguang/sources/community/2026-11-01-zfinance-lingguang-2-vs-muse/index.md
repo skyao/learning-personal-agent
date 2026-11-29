@@ -3,7 +3,7 @@ title: "实测灵光 2.0：对标 Muse 背后，中美 Personal Agent 的底层�
 linkTitle: "Z Finance：三大场景实测"
 date: 2026-11-01
 sourceUrl: "https://www.woshipm.com/evaluating/6487428.html"
-altUrls: ["https://www.woshipm.com/operate/6487428.html"]
+altUrls: ["https://www.woshipm.com/operate/6487428.html", "https://news.qq.com/rain/a/20261031A0C33K00"]
 author: "Z Finance"
 publisher: "人人都是产品经理"
 language: zh

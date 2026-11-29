@@ -3,6 +3,7 @@ title: "个人灵光 2.0 实测：个人 AI 助理的机会和门槛｜AI 上新
 linkTitle: "极客公园：权限、责任与忠诚"
 date: 2026-10-31
 sourceUrl: "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653115761&idx=1&sn=58624dc451e8d995fddf0cdd7c31ae23"
+altUrls: ["https://weibo.com/ttarticle/x/m/geoshow/id/2309405360845403324454?domain=local"]
 reprintUrl: "https://www.huxiu.com/article/4901936.html"
 author: "汤一涛（编辑：靖宇）"
 publisher: "极客公园（虎嗅转载）"

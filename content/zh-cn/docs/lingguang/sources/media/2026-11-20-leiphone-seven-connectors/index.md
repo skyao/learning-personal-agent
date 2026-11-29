@@ -3,6 +3,7 @@ title: "灵光开放生态再扩容：新增企业微信、腾讯文档等7项�
 linkTitle: "雷峰网：连接服务增至 54 项"
 date: 2026-11-20
 sourceUrl: "https://www.leiphone.com/category/industrynews/walzAUin5QxPaCOQ.html"
+altUrls: ["https://news.pedaily.cn/202611/572165.shtml"]
 author: "Nemo"
 publisher: "雷峰网"
 language: zh
