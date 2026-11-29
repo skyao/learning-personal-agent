@@ -13,7 +13,7 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/muse/` |
 | 发布日期 | 2026-09-08（美国） |
-| 最后收集日期 | 2026-11-28（22:16 轮次：新收社区 4 篇——えま确认边界实测（11-29 JST，OpenTable 最终按钮前无确认、Threads 测试帖无删除功能）、えま云浏览器双出口实测（11-28 JST，Environment 1 Cloudflare AS13335、Environment 2 plala/AS4713）、aihomebuilding 撤销梯子分析（11-28）、museexplained Muse 专属邮箱核查（11-22）；官方无新文）；2026-11-28（10:16 轮次：新收 3 篇——媒体 1 篇（allthingsmuse 购物订单取消，CNBC 2026-11-27 报道为底稿，CNBC 原文地址未核实未填 basedOnUrl）、社区 2 篇（museexplained 英国责任上限 ★、The AI Salon 沃尔玛黑五实测）；官方无新文）；2026-11-27（22:16 轮次：muse 2 篇、industry 1 篇——社区 2 篇：えま《Museはどうやって稼ぐのか》（11-28 JST，财报电话会官方表述的手续费模式独立分析）；Isle of Man 信息专员《Consumer facing agentic AI》（11-27，★，英国 ICO 自愿监测与报告安排、GPA 决议）；industry 1 篇：OpenClaw《Introducing ShellBench》（11-24，100 个日常任务基准，Muse Wonder Full 47.4%）） |
+| 最后收集日期 | 2026-11-29（10:16 轮次：新收社区 2 篇——aihomebuilding 数字遗产分析（11-28，Catherine Chen）、えま购物指令写法对照实测（11-29 JST）；官方无新文；Wardle OBTS 演讲幻灯片与录像仍未发布）；2026-11-28（22:16 轮次：新收社区 4 篇——えま确认边界实测（11-29 JST，OpenTable 最终按钮前无确认、Threads 测试帖无删除功能）、えま云浏览器双出口实测（11-28 JST，Environment 1 Cloudflare AS13335、Environment 2 plala/AS4713）、aihomebuilding 撤销梯子分析（11-28）、museexplained Muse 专属邮箱核查（11-22）；官方无新文）；2026-11-28（10:16 轮次：新收 3 篇——媒体 1 篇（allthingsmuse 购物订单取消，CNBC 2026-11-27 报道为底稿，CNBC 原文地址未核实未填 basedOnUrl）、社区 2 篇（museexplained 英国责任上限 ★、The AI Salon 沃尔玛黑五实测）；官方无新文）；2026-11-27（22:16 轮次：muse 2 篇、industry 1 篇——社区 2 篇：えま《Museはどうやって稼ぐのか》（11-28 JST，财报电话会官方表述的手续费模式独立分析）；Isle of Man 信息专员《Consumer facing agentic AI》（11-27，★，英国 ICO 自愿监测与报告安排、GPA 决议）；industry 1 篇：OpenClaw《Introducing ShellBench》（11-24，100 个日常任务基准，Muse Wonder Full 47.4%）） |
 | 页面格式 | 与所有产品一致，见 collect-sources 的 source-page.md「页面正文」。第一阶段直接翻译的旧页面已于 2026-11-06 补上内容摘要、保留理由和分隔线（用户 2026-11-06 要求） |
 
 ## 收录范围
@@ -661,6 +661,22 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 | openaimaster、neoteo、enghyu 特化模型稿 | 不收：已收官方 11-06 研究博客的复述 |
 | museexplained 窗口外未评估页（Ember 成本 11-17、OpenRouter／Vercel Ember 计费 11-23、邮箱指南 11-22、试穿 11-20、早期安全事故 11-19） | 窗口外发现，未评估；其中 Ember 类按模型资料收录原则不收，其余待后续轮次决定是否回填 |
 
+| aihomebuilding「When You Die, Your Agent Keeps Working. Nobody Wrote the Off Switch.」（Catherine Chen，2026-11-28） | 收：社区类；数字遗产独立分析：通读 Meta 帮助页与 RUFADAA 对照，无遗产联系人、无停用开关、订阅继续扣费；作者明言尚无真实案例、结论为推断；不触发 ★（无一手实测、无新事件） |
+| えま「Museで買い物を頼むとき、指示文で結果はどれだけ変わるか」（2026-11-29 JST） | 收：社区类；同一商品三种问法的购物对照实测，5 项固定需求逐项计分，最便宜全条件候选 12.99 美元；三向对比表图已本地化 |
+| えま「Museのスペース活用事例集」（2026-11-28 JST） | 不收：用法指南，无实测记录；内容据官方文档整理 |
+| えま「筋トレアプリをプロンプト一発で作る方法」（2026-11-28 JST） | 不收：提示词模板，作者自承未保证完成品、未展示实际建成结果，无真实执行记录 |
+| えま「Muse Codeの3Dモデル生成」（2026-11-29 JST） | 不收：Muse Code 内容，不在收录范围 |
+| allthingsmuse「Shopping Is Muse's Most Common Use Case, Meta Says」（Icarus，2026-11-28） | 不收：已收资料的综合，无新信息；核心数据出自已决定不收的 Q3 财报电话会 |
+| allthingsmuse「Meta Declined the UK Financial Regulator's Offer to Test Muse Jointly Before Its Launch」（Icarus，2026-11-26） | 不收：已收 WIRED 11-26 原文的转述，无新信息 |
+| allthingsmuse「Montana Attorney General Leads Multistate Investigation Into Muse Over Privacy Reports」（Icarus，2026-11-26） | 不收：蒙大拿州司法部 11-23 通稿的转述，通稿原文已收 |
+| allthingsmuse「Muse for Executive Assistants」（2026-11-29） | 不收：Academy 提示词模板式用法课，无真实执行记录（与 People Ops、Creators 同判） |
+| The Verge、Neowin、aionpulse、dealroom、openaimaster、messyfounder 等亚马逊谈判转述稿（2026-11-25/26） | 不收：均为已收 TechCrunch 11-25 稿（转述 Fortune 11-25 独家）同一事件的转述，无新信息 |
+| impresivai「Meta puts Muse AI in Instagram DMs amid privacy probe」（2026-11-27） | 不收：TechCrunch 11-24 报道与蒙大拿调查的合成转述，无新信息 |
+| urdupoint、news101、findamnow 等沃尔玛黑五转述稿（2026-11-23/28） | 不收：与已收 The Verge、TechCrunch 沃尔玛报道同一事件的转述，无新信息 |
+| digestai.news「Agents & tools AI news this week」（截至 2026-11-29） | 不收：周度汇总页，无一手内容 |
+| petertheil「Meta debuts Muse Code to take on Anthropic and OpenAI」（2026-11-28） | 不收：Muse Code 发布，不在收录范围 |
+| JD Sports 接入 Muse 报道（Simply Wall St，2026-11-25 前后） | 不收：JD Sports 11-24 伦敦证交所公告的二手转述；公告内容已由已收 FourWeekMBA 英国上线稿覆盖 |
+
 ## 对照旧笔记的判断（2026-11-06）
 
 旧笔记 learning-ai-agent 的 Muse 部分引用而本笔记没有的来源，逐条判断如下（上表已判断的 Forkast、aiweekly、Tech Jacks、Gizmodo、TNW、IT之家转述、DigitalToday、Malwarebytes、dig.watch、Fox News、Subscription Insider、Reuters 人工客服、Muse Spark Open、Windows 博客、David Senra 访谈不重复）：
@@ -755,6 +771,7 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 - 2026-11-26：Wells Fargo 份额核查页原地址（/guide/muse-wells-fargo-share-figure-check/）返回 GitHub Pages 404，且已不在该站 sitemap 中，页面或已迁移／删除；已收页面的 sourceUrl 暂未改动，待发现新地址再更新。
 - 2026-11-27：四页承诺的复查仍未出现：手表页最后核查仍为 11-11（承诺 11-19）、Expedia 页仍为 11-09（承诺 11-17）、电话台账页仍为 11-13（承诺 11-20，正确地址为 /guide/muse-can-call-businesses-paid-subscribers/）；Wells Fargo 旧地址仍 404，新地址未找到。Wonder 训练模型核查页承诺的 11 月 16 日复查亦未出现。
 - 2026-11-27（22:16 轮次）：sitemap lastmod 复核，四页承诺复查仍未出现；Wells Fargo 旧地址仍 404。
+- 2026-11-29（10:16 轮次）：sitemap lastmod 复核，四页承诺复查仍未出现（手表页 11-12、Expedia 页 11-10、电话台账页 11-14、Wonder 训练模型页 11-09）；Wells Fargo 页仍不在 sitemap 中。
 - 2026-11-26：新增亚马逊谈判核查页（/guide/amazon-meta-muse-shopping-blockade-talks/，JSON-LD 标 11-26，最后核查 11-25），Promise Ledger 承诺 12 月 9 日复查协议／条款／时间表三项。
 
 - 旧根地址已 404，文章移至 `/guide/` 新地址（如手表页现为 `/guide/muse-on-apple-watch-and-wear-os/`）；仓库已收的两页 sourceUrl 本来就是 `/guide/` 形式，无需修复。
@@ -778,6 +795,7 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 
 - 2026-11-27：BFCM 活页为滚动窗口、每日刷新，媒体最新引用为 51%／219 美元（截至 11-24 的一周）；库中快照为 2026-11-26（52%／220 美元，近 7 天 11-19–25），本轮不更新库中页面，只在报告中注明最新数字。
 - 2026-11-27（22:16 轮次）：媒体最新引用仍为 51%／219 美元（截至 11-24 的一周，CNBC）；库中快照不更新，只在报告中注明。
+- 2026-11-29（10:16 轮次）：媒体最新引用为 50%（11-17–23 一周，Forter 页 11-23 更新）／CNBC 取 51%（截至 11-22 的一周）；库中快照仍为 2026-11-26（52%／220 美元），本轮不更新。
 
 ## 命名约定
 
