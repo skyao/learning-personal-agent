@@ -1,0 +1,24 @@
+---
+title: "Claude Duet 推广额度"
+linkTitle: "帮助：推广额度"
+date: 2026-11-23
+originalTitle: "Claude Duet promotional credit"
+sourceUrl: "https://support.claude.com/en/articles/18518702-claude-duet-promotional-credit"
+author: "未署名"
+publisher: "Anthropic"
+language: en
+fidelity: 全文
+translation: 待翻译
+collectedAt: 2026-11-29
+dateNote: "帮助文档不标发布日期；推广自 2026-11-23 起，2026-11-27 已有媒体引用该页，日期按推广起始日记"
+tags: [开放与价格]
+products: [claude-duet]
+---
+
+{{< source-info >}}
+
+**收录说明**：通过 developerscodex 2026-11-27 一文的引用发现该帮助页；直接下载全文，删去文末相关文章列表。页面未标注发布日期。原文全文存于本目录的 original.md，网站上不显示，待翻译。
+
+**内容摘要**：2026 年 11 月 23 日至 12 月 31 日期间，符合条件的美国 Claude Duet 用户获得推广额度，每周 500 美元、总额最高 3,000 美元，无需申领，在设置中的用量页查看余额。资格限定在 11 月 23 日之前同时拥有 Duet 与付费套餐的美国账户，Pro、Max、Ultra 个人套餐与 Team 包含在内，Enterprise 不包含，名单在 11 月 23 日之前关闭，之后无法加入。额度按用户本人的每周重置周期发放，未用完的部分不累积，最后一周的额度保留至 12 月 31 日。额度覆盖 Duet 内的大部分工作，包括其自有任务中的编码，按标准 API 费率计，不覆盖 Cowork、Duet 发起的 Claude Code 会话、fast mode、Fable 及需用量额度的长上下文；额度先于套餐额度使用，用完后改用套餐额度。
+
+**保留理由**：首次披露的 Duet 推广额度政策官方细则，含资格、Team 归属与覆盖范围；此前媒体只提到额度数字，未见官方条款全文。
