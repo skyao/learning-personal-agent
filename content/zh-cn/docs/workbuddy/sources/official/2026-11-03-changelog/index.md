@@ -3,6 +3,7 @@ title: "WorkBuddy 更新日志"
 linkTitle: "更新日志"
 date: 2026-11-27
 sourceUrl: "https://www.workbuddy.cn/docs/workbuddy/Changelog"
+altUrls: ["https://www.codebuddy.cn/docs/workbuddy/Changelog"]
 author: "未署名"
 publisher: "腾讯（WorkBuddy 官方文档）"
 language: zh
