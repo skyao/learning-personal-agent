@@ -13,7 +13,7 @@ description: 收集 Instinct（Spear Street Technology，创始人 Noah Shinn）
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/instinct/` |
 | 时间线 | 2025 年创立；2026-02 起私人测试（邀请制，至 2026-11 仍未公开开放）；2026-08 下旬在湾区走红，08-27 前后 2.5 亿美元 B 轮（25 亿美元估值）；09-28 宣布 10 亿美元 C 轮（100 亿美元估值） |
-| 最后收集日期 | 2026-11-28（22:16 轮次：补收 5 篇 ★ 3 篇——Refractal 安全实测（11-10，★）、Gérouville-Farrell Avanti 密码重置事故（11-09，★）、dev.to 隐性代价条款对照（11-24，★）、BusinessNext 中文实测（10-02）、quidproquo 条款对照（11-20）；均为此前漏网；未见官方回应）；2026-11-28（10:16 轮次：无新资料；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry 更新），Verge 10/11 月 sitemap 无新文，官网博客仍无帖子）；2026-11-28（美东；增量：媒体 3 篇——TechCrunch 专属邮箱（09-09）、Instinct Selections 商品推荐（09-30）、The Verge Allison Johnson 上手实测（10-09），都是此前检索漏掉的；官网首页原文更新（入口改为「Text Instinct」）；补查 11 月：合作方公告 2 篇——Zocdoc 预约挂号合作新闻稿（10-29，Wayback 快照）、Plaid 金融账户连接博客（11-18））；2026-11-10（增量：补收媒体 1 篇——TechCrunch 群聊上线（10-05）；社区 1 篇——Z Finance 的 Noah Shinn 访谈中文整理（09-30），两篇都是第一轮检索漏掉的）；2026-11-05（美东；第一轮：官方 1 篇、媒体 5 篇） |
+| 最后收集日期 | 2026-11-29（10:16 轮次：新收 2 篇 ★ 2 篇——Greg Taieb 75 天长测（11-04，★）、CNN Resy 订餐封号报道（09-23，★，9 月漏网补收）；dev.to 隐性代价文 11-26 更新已在 11-28 轮收录，无需改动；官网首页与博客无变化；未见官方对 Refractal、Avanti 事件的回应）；2026-11-28（22:16 轮次：补收 5 篇 ★ 3 篇——Refractal 安全实测（11-10，★）、Gérouville-Farrell Avanti 密码重置事故（11-09，★）、dev.to 隐性代价条款对照（11-24，★）、BusinessNext 中文实测（10-02）、quidproquo 条款对照（11-20）；均为此前漏网；未见官方回应）；2026-11-28（10:16 轮次：无新资料；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry 更新），Verge 10/11 月 sitemap 无新文，官网博客仍无帖子）；2026-11-28（美东；增量：媒体 3 篇——TechCrunch 专属邮箱（09-09）、Instinct Selections 商品推荐（09-30）、The Verge Allison Johnson 上手实测（10-09），都是此前检索漏掉的；官网首页原文更新（入口改为「Text Instinct」）；补查 11 月：合作方公告 2 篇——Zocdoc 预约挂号合作新闻稿（10-29，Wayback 快照）、Plaid 金融账户连接博客（11-18））；2026-11-10（增量：补收媒体 1 篇——TechCrunch 群聊上线（10-05）；社区 1 篇——Z Finance 的 Noah Shinn 访谈中文整理（09-30），两篇都是第一轮检索漏掉的）；2026-11-05（美东；第一轮：官方 1 篇、媒体 5 篇） |
 | 实测材料 | 没有：旧笔记 learning-ai-agent 没有 Instinct 目录 |
 
 ## 背景
@@ -109,6 +109,32 @@ description: 收集 Instinct（Spear Street Technology，创始人 Noah Shinn）
 | Instinct 使用条款 11-17 修订（据 katteb、myclaw 转述：目前免费，保留以后收费的权利） | 不收：法律文档；有可靠媒体报道条款变化时再收 |
 | 新加坡 CSA 等机构关于个人 AI 智能体的提示（11-06） | 属行业综合，留给行业综合检索 |
 | letsdatascience、progressiverobot、runtimewire、dapta、cellcog、hundredlabs、myclaw、eesel 等 | 不收：聚合站与 SEO 站 |
+
+## 2026-11-29 增量收集
+
+| 资料 | 判断 |
+| --- | --- |
+| Greg Taieb「I entrusted part of my daily life to an AI for 75 days」（11-04，gregtaieb.com） | 收（community，★）：75 天一手长测，约十场 padel 全程代办与多起带真实代价的失误 |
+| CNN「Now AI is trying to gobble up dinner reservations」（T.M. Brown，09-23） | 收（media，★）：9 月漏网补收；Resy 订餐封号事件的一手报道，含当事人引语与 Resy 表态，另记 Jason Yeh 东京订位 200 美元取消费 |
+| dev.to 隐性代价文 11-26 更新（新增「谁出钱」一节） | 已收：11-28 轮存档的 original.md 已含该节，与原站现版比对仅抽取残留差异，无需改动 |
+| TechCrunch 标签最新 11-21 短信合集 | 已在 industry，不重复 |
+| The Verge、WIRED 11 月 sitemap | 无新文 |
+| 官网首页、/blog | 无变化（首页仍为「Text Instinct」入口，博客仍「No posts yet」） |
+| 美联航 11-11 禁止未授权智能体订票（TechCrunch 11-12、USA Today 等） | 留给 industry：针对全部个人智能体，点名 Muse 与 Dots，未点名 Instinct |
+| Forter「Agentic BFCM 2026」（Instinct 占订单 6%） | 留给 industry：多产品购物数据 |
+| NTx Ventures Stripe Link 黑五数据（11-29） | 留给 industry：多产品支付数据 |
+| Instagram 三智能体黑五购物实测视频（Jennifer Kattula McGuinness，11-24） | 留给 industry：多产品视频对比，难取全文 |
+| Olivia Moore 11-27 X 帖（家庭节日购物、Trusted Connections） | 暂不收：单条 X 帖无法直接取文；唯一报道 i10x.ai 为 AI 生成聚合站；等可靠媒体报道后再收 |
+| i10x.ai 家庭购物条款解读 | 不收：AI 生成聚合站 |
+| ecorpit.com 条款修订分析（11-23 更新） | 不收：不知名条款解读站，非可靠媒体；条款变化等可靠媒体报道后再收（沿用 11-28 规则） |
+| katteb.com Instinct 指南（事实核查 11-22） | 不收：AI 生成指南站，二手汇总；其提到的 CNN Resy 事件属实，已按 CNN 原文补收 |
+| tzedek.me 解说文、top5apps.ai 榜单评测、aiassistantlist.com 繁中评测页 | 不收：二手汇总 / SEO 榜单站 / 产品目录式汇总，无一手实测 |
+| thenextgentechinsider、evermx、AIReport.NET C 轮旧闻翻新 | 不收：AI 生成搬运或聚合站，复述 8–9 月旧闻，无新信息 |
+| rogueagentswatch 事件索引、OECD.AI 事件条目 | 不收：二手索引/汇总，无新信息 |
+| ACLSS《Who funds Instinct?》报告（11-25，阿语） | 不收：政治倡导报告，非产品资料；dev.to 已收篇已核查其主张 |
+| Asharq、EgyIn、Elwatan 阿语报道（11-22） | 暂不收：未取原文；据 dev.to 转述为简短产品介绍与一般安全提醒，无一手实测 |
+| Zocdoc 复述稿（digitalhealthnews、ramaonhealthcare、medspark、ravenclip、healthitanswers） | 不收：复述 10-29 新闻稿，无新信息 |
+| Fierce Healthcare Zocdoc 稿、WhatsApp 中断各稿（moneycontrol、indianexpress、digit、martechai） | 已判过（11-28），不收 |
 
 ## 命名约定
 
