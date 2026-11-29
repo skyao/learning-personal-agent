@@ -16,7 +16,7 @@ products: [muse]
 
 {{< source-info >}}
 
-**收录说明**：2026-11-06 复核：会议日程页显示演讲安排在 2026-11-20 16:15–16:40（HST），标题为「TODO: Hack AI」；会议演讲页的摘要只有一句「Andy told me to "Hack AI!" What did I find that was worthy of an #OBTS talk? Come find out!」，没有提到 Muse，也还没有幻灯片或录像。演讲尚未举行，本页仍只记录会议链接；会后有幻灯片、文字稿或博客时补全，并按实际发布日期调整目录名。
+**收录说明**：2026-11-06 复核：会议日程页显示演讲安排在 2026-11-20 16:15–16:40（HST），标题为「TODO: Hack AI」；会议演讲页的摘要只有一句「Andy told me to "Hack AI!" What did I find that was worthy of an #OBTS talk? Come find out!」，没有提到 Muse，也还没有幻灯片或录像。演讲尚未举行，本页仍只记录会议链接；会后有幻灯片、文字稿或博客时补全，并按实际发布日期调整目录名。2026-11-29 复核：会议 talks.json 仍显示该演讲的 slides 与 recording 为空，尚无幻灯片或录像。
 
 **内容摘要**：本页暂时没有正文，只有 Objective by the Sea v9 会议主页的链接。2026-11-06 复核时，会议日程显示演讲安排在 2026-11-20 16:15–16:40（HST），标题为「TODO: Hack AI」；会议演讲页的摘要没有提到 Muse，幻灯片和录像尚未发布。Wardle 计划在该会议上详述 Muse 漏洞这一信息，来自 Ars Technica 2026-09-21 的报道。
 
