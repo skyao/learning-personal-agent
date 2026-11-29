@@ -13,7 +13,7 @@ description: 收集 Microsoft Autopilot（原 Microsoft Scout，微软）的资�
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/microsoft-autopilot/`（2026-11-10 建立） |
 | 时间线 | 2026-06-02 Build 2026 以 Microsoft Scout 之名发布，是微软首个「Autopilot」类智能体，经 Frontier 计划实验性提供；2026-09-25 微软博客称其为 Autopilot（formerly Scout），同月底扩大私有预览 |
-| 最后收集日期 | 2026-11-28（10:16 轮次：无新资料；Learn 文档集各页 updated_at 仍为 11-24/11-17/11-20，Ignite 相关媒体稿均为 11-17 公告的复述，未见新 MC 公告）；2026-11-28（美东；Ignite 后增量：官方 17 篇——新 Autopilot Learn 文档集 12 篇、MC1557730、Tech Community Shahine 博文、Copilot 博客 Ignite 主稿、Book of News、产品页；媒体 3 篇，industry 1 篇；见「第三轮判断记录」；Scout 文档集与 MC1479277、MC1546354 无变化）；2026-11-14（按 analyze/progress.md 的资料缺口补收：官方 4 篇、媒体 2 篇，见「第二轮判断记录」；Ignite 11-17 至 20 尚未举行）；2026-11-10（增量复查：无新资料；Ignite 2026-11-17 至 20 举行，下一轮重点看 Autopilot 公告）；2026-11-10（美东；第一轮：官方 17 篇、媒体 6 篇、社区 4 篇；Learn 文档 12 篇全收，旧笔记 learning-ai-agent 的 copilot-autopilot 引用来源已逐条对照） |
+| 最后收集日期 | 2026-11-28（22:16 轮次：补收 7 篇 ★ 3 篇——Copilot Credits Guide 定价披露（★，11 月版，页面未标日期、按收集日期记）、Inside Track 内部推广（11-19，★）、Learn M365 Resources for Agents（11-17）、Mechanics 实机演示文字稿（11-20，★，字幕整理）、WindowsForum Frontier 综述（11-17）、CuttingEdge DevOps 启用前核查（11-18）、empowering.cloud 新 Copilot 详解（09-27，作者实为 Tom Arbuthnot）；MC1479273 存档直链仍未找到，本轮不收；见「第四轮判断记录」）；2026-11-28（10:16 轮次：无新资料；Learn 文档集各页 updated_at 仍为 11-24/11-17/11-20，Ignite 相关媒体稿均为 11-17 公告的复述，未见新 MC 公告）；2026-11-28（美东；Ignite 后增量：官方 17 篇——新 Autopilot Learn 文档集 12 篇、MC1557730、Tech Community Shahine 博文、Copilot 博客 Ignite 主稿、Book of News、产品页；媒体 3 篇，industry 1 篇；见「第三轮判断记录」；Scout 文档集与 MC1479277、MC1546354 无变化）；2026-11-14（按 analyze/progress.md 的资料缺口补收：官方 4 篇、媒体 2 篇，见「第二轮判断记录」；Ignite 11-17 至 20 尚未举行）；2026-11-10（增量复查：无新资料；Ignite 2026-11-17 至 20 举行，下一轮重点看 Autopilot 公告）；2026-11-10（美东；第一轮：官方 17 篇、媒体 6 篇、社区 4 篇；Learn 文档 12 篇全收，旧笔记 learning-ai-agent 的 copilot-autopilot 引用来源已逐条对照） |
 
 ## 背景
 
@@ -75,7 +75,15 @@ description: 收集 Microsoft Autopilot（原 Microsoft Scout，微软）的资�
 - 已收官方：Tech Community「Autopilot: meet your trusted personal teammate」（Omar Shahine，页面显示 11-17，文末写 Published Nov 13）；Copilot 博客 Ignite 主稿（Spataro，11-17）；Book of News；产品页。十一月「What's New in Microsoft Copilot」汇总截至 11-28 未见发布。
 - 已收媒体：TestingCatalog（11-17，含 Shahine 推文：团队「7 个月 11 天前」从零起步）、The Neuron（11-17，Corey Noles 现场稿，Autopilot 与 Today 的分工）、Redmondmag（11-20，Chris Paoli，转述 Adam Sheppard 的 Microsoft Mechanics 演示与管理中心新设置）。industry：UC Today（11-18，Rob Scott，Autopilot 与 dots、Claude Duet、Gemini Tasks、Grok Bot 比较）。
 - 放弃：SiliconANGLE 11-18（Ignite 整体报道，Autopilot 一段转述 Spataro，内容已在官方主稿中）；UC Today 的 Day 2 与 Ignite 汇总两篇（Autopilot 只有一两句）；Geeky Gadgets、AI Weekly（转述 SiliconANGLE）、explainx、powerdrill、openaimaster（SEO 或转述）；witivio、2-data、orchestry、plainconcepts、powerplatformengineer（合作伙伴博客，转述 Book of News）；computing.co.uk（09-25 改名稿，直接下载只得到约 6 KB 空页）。
-- 未收、可再看：Microsoft Mechanics 的 Autopilot 演示视频（Adam Sheppard；有官方字幕时可按「字幕整理」收）；Digital Trends 的 Ignite 报道（检索摘要提到 Copilot Credits 计费，未取文）。
+- 未收、可再看：Digital Trends 的 Ignite 报道（检索摘要提到 Copilot Credits 计费，未取文）。
+
+## 第四轮判断记录（2026-11-28 22:16 轮次）
+
+- Microsoft Mechanics 演示视频已收（2026-11-20，Adam Sheppard）：页面内含完整官方文字稿，按「字幕整理」收；文字稿中无 Concur 与 $15 迷你吧（可能只在视频画面中），摘要按文字稿改写；「最常用 AI 模型」亦不在文字稿中。
+- 新增官方资料源：Copilot Credits Guide（microsoft.com/licensing/guidance/CopilotCreditsGuide，2026 年 11 月版，首次公布 Autopilot 定价，页面未标日期、按收集日期记）与 Learn「Microsoft 365 Resources for Agents」服务描述页（11-17，Autopilot 公开预览日期 2026-11-24）。
+- Inside Track 11-19 文核查：「发起人列为其经理」「部署指南计划 2027 年初分享」两点不在原文中，出自 WindowsForum 11-19 更新的转述，已从 Inside Track 摘要删去、保留在 WindowsForum 摘要中并注明出处。
+- empowering.cloud「The New Copilot Explained」（09-27）作者实为 Tom Arbuthnot（非检索摘要所称 Steve Goodman），正文无亲赴现场的第一人称表述；原站返回 403，取自 Wayback 快照 20260928035135。
+- 漏收 MC：MC1479273「Looking ahead: Microsoft Scout desktop app」（09-25），存档站 mc.merill.net 无检索入口、未找到存档页直链，本轮不收；内容实质已由 empowering.cloud 与 aguilera.ch 两处二手来源交叉证实（Autopilot 9/30 扩大私测、目标年底前广泛可用；Scout 桌面应用同日进入维护模式），下轮再核存档直链。
 
 ## 已知问题
 
