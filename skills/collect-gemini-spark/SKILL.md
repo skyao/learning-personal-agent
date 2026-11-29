@@ -14,7 +14,7 @@ description: 收集 Gemini Spark（Google，2026-10 起改称 Gemini 的 Task �
 | 产品目录 | `content/zh-cn/docs/gemini-spark/` |
 | 发布日期 | 2026-05-19（Google I/O；先给受信测试者，随后美国 AI Ultra Beta） |
 | 改名 | 2026-10 起界面改称「Task」：网页版约 10-01（Chrome Unboxed），Android 约 10-12（9to5Google）；Google 没有发正式公告，产品页和 Spark 更新日志随后下线或跳转 |
-| 最后收集日期 | 2026-11-28（22:16 轮次：补收媒体 3 篇 ★ 2 篇——TechRadar 11-20 免费 Tasks 五任务实测 ★、Lifehacker 11-24 实测 ★（两篇原站 URL 均已通过转载页链接定位并按原文全文收）、TechRadar 08-05 Chrome 内 Spark 实测（补收）；ZDNET 11-18 无快照、二手规则需用户同意，本轮不收；YouTube Upaya Academy 视频（AI 生成旁白）不收）；2026-11-28（10:16 轮次：无新资料；Keyword RSS 11-20 后无 Task 新文章，总发布说明的 Task 条目仍为 11-17/11-19，11-20 Connected Apps 文只顺带提任务不收）；2026-11-28（美东；增量：11-17 Task 免费开放——官方新收 10 篇：博客 2 篇（免费开放、Mac computer use）、总发布说明 11-17/11-19 节选、新产品页 overview/productivity、新帮助页 6 篇（远程计算机、邮件、短信、购买与付款、权限、代打电话）；帮助页 5 篇原文更新（任务总览、计划、技能、自定义应用、模型与档位）；媒体只复述公告，未收）；2026-11-10（增量：博客 RSS 无 Spark/Task 新文章；帮助页 tasks 与 schedules 删去「选择加入 Personal Intelligence」一条，原文与译文同步删除；媒体未见新资料）；2026-11-05（美东；第一轮：官方 14 篇、媒体 5 篇、社区 1 篇，其中 12 篇是旧笔记 learning-ai-agent 的 Gemini Spark 资料索引引用过的） |
+| 最后收集日期 | 2026-11-29（10:16 轮次：新收 2 篇——Techno360 11-19 印度实测（补收，上轮漏收）、heysidekick 11-25 Tasks 与 Google Tasks 辨析；官方无新内容：Keyword RSS 11-24 前无 Task 新文，总发布说明最新 Task 条目仍为 11-17/11-19，帮助页 tasks-and-workflows 与 11-28 存档比对无实质变化；ZDNET 11-18 仍无快照、Inc. 11-18 仍读不到，本轮不收；YouTube Upaya Academy 五任务实测视频无官方文字稿，不收）；2026-11-28（22:16 轮次：补收媒体 3 篇 ★ 2 篇——TechRadar 11-20 免费 Tasks 五任务实测 ★、Lifehacker 11-24 实测 ★（两篇原站 URL 均已通过转载页链接定位并按原文全文收）、TechRadar 08-05 Chrome 内 Spark 实测（补收）；ZDNET 11-18 无快照、二手规则需用户同意，本轮不收；YouTube Upaya Academy 视频（AI 生成旁白）不收）；2026-11-28（10:16 轮次：无新资料；Keyword RSS 11-20 后无 Task 新文章，总发布说明的 Task 条目仍为 11-17/11-19，11-20 Connected Apps 文只顺带提任务不收）；2026-11-28（美东；增量：11-17 Task 免费开放——官方新收 10 篇：博客 2 篇（免费开放、Mac computer use）、总发布说明 11-17/11-19 节选、新产品页 overview/productivity、新帮助页 6 篇（远程计算机、邮件、短信、购买与付款、权限、代打电话）；帮助页 5 篇原文更新（任务总览、计划、技能、自定义应用、模型与档位）；媒体只复述公告，未收）；2026-11-10（增量：博客 RSS 无 Spark/Task 新文章；帮助页 tasks 与 schedules 删去「选择加入 Personal Intelligence」一条，原文与译文同步删除；媒体未见新资料）；2026-11-05（美东；第一轮：官方 14 篇、媒体 5 篇、社区 1 篇，其中 12 篇是旧笔记 learning-ai-agent 的 Gemini Spark 资料索引引用过的） |
 | 实测材料 | 没有：旧笔记的 `agents/personal/gemini-spark/` 是 2026-10-21 至 10-26 的资料阅读与验证方案，没有账号实测，不迁入 |
 
 ## 收录范围
@@ -98,6 +98,24 @@ description: 收集 Gemini Spark（Google，2026-10 起改称 Gemini 的 Task �
 | online-tech-tips、letsdatascience、findskill、toolnavs、aitoolranked、technobezz、ppc.land 等 | 不收：聚合站与 SEO 改写 |
 
 - 帮助中心按客户端标识返回不同平台步骤的情况因页而异：本轮比对时，google-photos-workflows 和 gemini-models 用 curl 默认标识与旧存档一致，其余页面浏览器标识与默认标识结果相同。比对时两种都下载，选与旧存档差异少的。新页面一律用浏览器标识（Computer 视图）。
+
+## 2026-11-29 增量收集
+
+| 资料 | 判断 |
+| --- | --- |
+| Techno360「Gemini Tasks Free in India & US」（Ramakanth Reddy，11-19） | 收（补收，上轮漏收）：两项一手实测（手机比价成表、每日新闻定时），附印度免费版与美国专属功能对照表；图片懒加载，抽取前把 `data-src` 换回 `src` |
+| heysidekick「Tasks in Gemini vs Google Tasks」（Mandeep Singh，11-25） | 收：独立分析，辨析智能体与待办清单，指出批量删除无需确认的帮助页细节；作者开发 Google Tasks 应用 Sidekick，文末推广已略去 |
+| Keyword RSS 11-24 金州勇士、11-23 Canvas、11-18 低内存 Android、11-19 迁移历史 | 不收：均不讲任务 |
+| 总发布说明 | 无 11-19 之后的新 Task 条目；帮助页 tasks-and-workflows 与 11-28 存档比对，去链接形式差异后无实质变化 |
+| 9to5Google（11-17）、Android Central（11-18）、Android Police（11-17）、PhoneArena（11-18）、TechCrunch（11-17）、Thurrott（11-18） | 不收：复述 11-17 公告，无实测 |
+| ZDNET 11-18 | 仍不收：Wayback available 接口查两个可能地址均无快照，CDX 查询 504；一手全文仍不可读 |
+| Inc.（Aaron Mok，11-18） | 不收：只下载到 769 字节验证页，仍读不到；标题与摘要看是用法规指南，无实测迹象 |
+| YouTube Upaya Academy「Gemini Tasks Tested: Only 3 of 5 Jobs Got Done」（实测 11-23，约 11-27 发布） | 不收：无官方文字稿；timedtext 接口未返回字幕轨道，视频描述页的章节摘要不是完整文字稿 |
+| explainx.ai（11-17）、thedeveloperstory（11-22）、dev.to（haroonch）、emergent.sh、ainu.se、asiadaily.org、howtoai.com | 不收：公告复述或聚合改写，无一手实测 |
+| neoteo.com（11-24 实测述评） | 不收：二手汇总已收的 Lifehacker 原文，无新信息 |
+| welpmagazine（11-18） | 不收：自述基于 9to5Google 与 Android Central 的二手整理 |
+| threatcluster.io | 不收：新闻聚类页 |
+| seoml.com（11-19，中文）、vibefix.work（中文） | 不收：整理或复述官方博客，无一手实测、无新事实 |
 
 ## 命名约定
 
