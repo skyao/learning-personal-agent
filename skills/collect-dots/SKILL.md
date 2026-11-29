@@ -13,7 +13,7 @@ description: 收集 OpenAI dots（ChatGPT 中始终在线的个人智能体）�
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/dots/` |
 | 发布日期 | 2026-09-29（OpenAI DevDay 2026 前后发布） |
-| 最后收集日期 | 2026-11-28（22:16 轮次：补收媒体 1 篇 ★——9to5Mac 11-19，Plus 用户开始测试 dots、Business Standard 全面开放；发布说明 11-19–20 三条 dots 条目一手全文暂取不到（Wayback 11-19 后无快照），记入报告待下轮；ZDNET 11-18 免费档限制数字无快照、二手规则需用户同意，本轮不收）；2026-11-28（10:16 轮次：无新资料；What's new 首页仍停在 11-09–13 周，论坛检索未见模型切换相关新帖）；2026-11-28（美东；增量：官方 5 篇——ChatGPT Wallet 发布文、帮助文章 20001654、发布说明 11-13 条目，What's new 首页 11-09–13 周「自定义指令」与补收的 10-12–16 周「iOS 小组件与快捷指令」；媒体、社区 0 篇）；2026-11-10（增量：What’s new 11 月 2–6 日周汇总 1 篇，全文就是一条 dots 更新：GPT-6.1 Terra 成为驱动模型之一、Enterprise/Edu/Healthcare 可开启、11-18 起计费）；2026-11-06（对照旧笔记补收社区 1 篇：Cyera）；2026-11-05（第一轮完成：官方、媒体、社区）。第二轮起按新流程：原文存 `original.md`，资料页只写摘要与保留理由，不翻译 |
+| 最后收集日期 | 2026-11-29（10:16 轮次：无新资料；What's new 首页仍停在 11-17 GPT-6.2，无新 dots 条目；learn 文档 9 页比对无实质变化；发布说明 11-19–20 三条 dots 条目仍无 Wayback 快照；ZDNET 11-18 文仍不收；媒体均为 11-19 Plus 测试事件的重复报道，已收 9to5Mac）；2026-11-28（22:16 轮次：补收媒体 1 篇 ★——9to5Mac 11-19，Plus 用户开始测试 dots、Business Standard 全面开放；发布说明 11-19–20 三条 dots 条目一手全文暂取不到（Wayback 11-19 后无快照），记入报告待下轮；ZDNET 11-18 免费档限制数字无快照、二手规则需用户同意，本轮不收）；2026-11-28（10:16 轮次：无新资料；What's new 首页仍停在 11-09–13 周，论坛检索未见模型切换相关新帖）；2026-11-28（美东；增量：官方 5 篇——ChatGPT Wallet 发布文、帮助文章 20001654、发布说明 11-13 条目，What's new 首页 11-09–13 周「自定义指令」与补收的 10-12–16 周「iOS 小组件与快捷指令」；媒体、社区 0 篇）；2026-11-10（增量：What’s new 11 月 2–6 日周汇总 1 篇，全文就是一条 dots 更新：GPT-6.1 Terra 成为驱动模型之一、Enterprise/Edu/Healthcare 可开启、11-18 起计费）；2026-11-06（对照旧笔记补收社区 1 篇：Cyera）；2026-11-05（第一轮完成：官方、媒体、社区）。第二轮起按新流程：原文存 `original.md`，资料页只写摘要与保留理由，不翻译 |
 | 页面格式 | 与所有产品一致，见 collect-sources 的 source-page.md「页面正文」。第一轮直接翻译的旧页面已于 2026-11-06 补上内容摘要、保留理由和分隔线（用户 2026-11-06 要求）；其中 learn.chatgpt.com 的 9 页文档已于 2026-11-28 补存 `original.md` |
 | 实测材料 | 用户确认没有（2026-11-05） |
 
@@ -165,3 +165,20 @@ community.openai.com 的 Dots 分类帖子量大，以 bug 报告和功能请求
 | Commerce Partner Playbook | 不收（用户 2026-11-28 决定） |
 
 今后这 9 页的比对：抽取新版存为临时文件，与 `original.md` 做 diff；有新增或改写时按 source-page.md 的「原文更新」处理。界面示意组件的整理方式会让 diff 出现噪声，先看标题列表和 Teams、套餐、地区这类关键词的变化。
+
+## 2026-11-29 增量收集
+
+| 资料 | 判断 |
+| --- | --- |
+| What's new 首页 | 无新 dots 条目：最新仍为 11-17 GPT-6.2（已判不收），11-09–13 周「自定义指令」与 10-12–16 周「iOS 小组件」已收，无 11-16–20 / 11-23–27 周汇总 |
+| learn.chatgpt.com 的 dots 文档 6 页与企业文档 3 页 | 比对无实质变化：9 页标题列表与 Teams、套餐、地区、Wallet 等关键词均与 2026-11-28 存档一致；diff 差异全部是抽取噪声（相对/绝对链接、界面示意组件的展开方式）；dots-security 多出的「Sign in to continue」标题是 Blossom Bank 登录表示例的抽取伪影，非新增章节 |
+| 发布说明 11-19–20 三条 dots 条目 | 仍取不到：CDX 复查 11-01–11-29 无任何快照（此前可用的 20261118015603 也未在本次 CDX 返回中出现）；直连 help.openai.com 返回 301 空响应。继续待下轮 |
+| ZDNET 11-18 免费档限制数字一文 | 仍不收：本轮未找到该文有效链接与快照，一手全文仍不可读，二手规则需用户同意 |
+| Engadget「OpenAI is testing Dots personal agents on its $20 per month Plus tier」（11-19） | 不收：与已收 9to5Mac 11-19 同一事件的重复报道（Tibo X 帖：Plus 小范围测试、Business Standard 全面开放），无新增信息 |
+| IT之家「OpenAI 邀部分 Plus 用户体验 dots，移动版 ChatGPT 将为其设独立标签页」（11-20） | 不收：同事件重复报道；其中移动端新体验（dot 独立标签页）细节转述自发布说明 11-19「New mobile experience for ChatGPT」条目，待该条目一手全文可取时再收，不单独收二手稿 |
+| economy-media.com、remio.ai 的 11-19 事件报道 | 不收：同事件重复报道；economy-media 明确注明「first reported by Engadget」；remio 为 AI 生成的分析式复述 |
+| dev.to「OpenAI DevDay 2026: Dots, GPT-6.1 Sol, Ultrafast」（Paullovelace，约 11-26） | 不收：DevDay 复述稿，日期混乱（称 DevDay 2026 为 11-24，实为 09-29 发布），无新信息 |
+| gmelius.com「Everything You Need to Know About Dots by ChatGPT」 | 不收：无实测的汇总指南，复述官方文档与发布信息 |
+| explainx.ai「ChatGPT Dots Mobile Tab: Plus & Business」（11-19 事件） | 不收：聚合站，已判不收；内容为发布说明条目与 Tibo 帖子的综合转述，无实测 |
+| 社区论坛 11-25–11-27 新帖：1420952 自定义动画头像功能请求、1420930 Dot 卡住、1421777「把 Dot 当包挂件」 | 不收：功能请求与 bug 报告；1421777 为趣味建议帖 |
+| 社区论坛 11-20–11-22 帖子：1418587「Dot 只创建了 Cloud 标注的 Codex 任务」（实测观察）、1418663 Dot 无响应、1419517 Dot 能读本地 Codex 线程但不能发消息 | 不收：机制类观察与 bug 报告，非模型相关，按社区论坛规则处理 |
