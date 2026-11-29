@@ -3,7 +3,7 @@ title: "个人灵光 2.0 实测：个人 AI 助理的机会和门槛｜AI 上新
 linkTitle: "极客公园：权限、责任与忠诚"
 date: 2026-10-31
 sourceUrl: "https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653115761&idx=1&sn=58624dc451e8d995fddf0cdd7c31ae23"
-altUrls: ["https://weibo.com/ttarticle/x/m/geoshow/id/2309405360845403324454?domain=local"]
+altUrls: ["https://weibo.com/ttarticle/x/m/geoshow/id/2309405360845403324454?domain=local", "https://eyas.cc/en/stories/64225974-e7f2-594d-b270-f8d30f51d46b", "https://www.163.com/dy/article/LAJ4D5K705119FMA.html"]
 reprintUrl: "https://www.huxiu.com/article/4901936.html"
 author: "汤一涛（编辑：靖宇）"
 publisher: "极客公园（虎嗅转载）"
@@ -18,7 +18,7 @@ products: [lingguang]
 
 {{< source-info >}}
 
-**收录说明**：原文在微信公众号，依据虎嗅的转载存档，虎嗅页首的「本文来自微信公众号」一行未收入，文末极客公园自己的「极客一问」保留。超过 600 KB 的图片已缩小。
+**收录说明**：原文在微信公众号，依据虎嗅的转载存档，虎嗅页首的「本文来自微信公众号」一行未收入，文末极客公园自己的「极客一问」保留。超过 600 KB 的图片已缩小。英文译本（AISignal）与网易订阅转载见 altUrls。
 
 **内容摘要**：作者用两天实测灵光 2.0，并与千问对比，按私人助理的四个条件（信息、权限、责任、忠诚）组织全文。权限上，看和盯表现不错，但让它在钉钉发群消息、在飞书回复时被灵光自身的安全策略拦截，米家授权后小米接口连续限流，进不了淘宝购物车（千问可以），支付只能跳转支付宝。责任上，文章引用《灵光用户服务协议》（2026 年 5 月 29 日版本）第 1.3 条：Agent 协助完成的操作视为用户本人的操作，后果和风险由用户承担。忠诚上，同一个比价问题千问只查淘宝，灵光比对了京东和淘宝；文章还对比了 Muse 的商业模式与订阅档位，指出蚂蚁尚未公开灵光 2.0 的商业模式。
 
