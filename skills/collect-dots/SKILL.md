@@ -13,7 +13,7 @@ description: 收集 OpenAI dots（ChatGPT 中始终在线的个人智能体）�
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/dots/` |
 | 发布日期 | 2026-09-29（OpenAI DevDay 2026 前后发布） |
-| 最后收集日期 | 2026-11-29（22:16 轮次：无新资料；What's new 首页仍停在 11-17 GPT-6.2，无 11-16–20／11-23–27 周汇总；learn 文档 9 页比对无实质变化（差异均为界面示意组件展开噪声；dots-security 的「Sign in to continue」仍为 Blossom Bank 登录表示例伪影）；发布说明 11-19–20 三条 dots 条目 CDX 复查仍无可用快照（11-01–11-29 仅一条 301 捕获 20261112165020）；论坛 11-28–30 新帖均为 bug 报告与功能建议；ZDNET 11-18 文仍未找到有效链接）；2026-11-29（10:16 轮次：无新资料；What's new 首页仍停在 11-17 GPT-6.2，无新 dots 条目；learn 文档 9 页比对无实质变化；发布说明 11-19–20 三条 dots 条目仍无 Wayback 快照；ZDNET 11-18 文仍不收；媒体均为 11-19 Plus 测试事件的重复报道，已收 9to5Mac）；2026-11-28（22:16 轮次：补收媒体 1 篇 ★——9to5Mac 11-19，Plus 用户开始测试 dots、Business Standard 全面开放；发布说明 11-19–20 三条 dots 条目一手全文暂取不到（Wayback 11-19 后无快照），记入报告待下轮；ZDNET 11-18 免费档限制数字无快照、二手规则需用户同意，本轮不收）；2026-11-28（10:16 轮次：无新资料；What's new 首页仍停在 11-09–13 周，论坛检索未见模型切换相关新帖）；2026-11-28（美东；增量：官方 5 篇——ChatGPT Wallet 发布文、帮助文章 20001654、发布说明 11-13 条目，What's new 首页 11-09–13 周「自定义指令」与补收的 10-12–16 周「iOS 小组件与快捷指令」；媒体、社区 0 篇）；2026-11-10（增量：What’s new 11 月 2–6 日周汇总 1 篇，全文就是一条 dots 更新：GPT-6.1 Terra 成为驱动模型之一、Enterprise/Edu/Healthcare 可开启、11-18 起计费）；2026-11-06（对照旧笔记补收社区 1 篇：Cyera）；2026-11-05（第一轮完成：官方、媒体、社区）。第二轮起按新流程：原文存 `original.md`，资料页只写摘要与保留理由，不翻译 |
+| 最后收集日期 | 2026-11-30（10:16 轮次：新收官方 2 篇——发布说明 11-19「New mobile experience for ChatGPT」「Health on Android, desktop, dots and sites」两条 dots 条目，Wayback 终于有 200 快照（11-19、11-20、11-29 均有），按节选收；11-20「ChatGPT Space」条目只一句提到 dot，不收；What's new 首页仍停在 11-17 GPT-6.2，无 11-16–20／11-23–27 周汇总；learn 文档 9 页比对无实质变化；help.openai.com 直连本轮返回 200 与完整页面（此前 403/301）；ZDNET 11-18 文仍未找到有效链接）；2026-11-29（22:16 轮次：无新资料；What's new 首页仍停在 11-17 GPT-6.2，无 11-16–20／11-23–27 周汇总；learn 文档 9 页比对无实质变化（差异均为界面示意组件展开噪声；dots-security 的「Sign in to continue」仍为 Blossom Bank 登录表示例伪影）；发布说明 11-19–20 三条 dots 条目 CDX 复查仍无可用快照（11-01–11-29 仅一条 301 捕获 20261112165020）；论坛 11-28–30 新帖均为 bug 报告与功能建议；ZDNET 11-18 文仍未找到有效链接）；2026-11-29（10:16 轮次：无新资料；What's new 首页仍停在 11-17 GPT-6.2，无新 dots 条目；learn 文档 9 页比对无实质变化；发布说明 11-19–20 三条 dots 条目仍无 Wayback 快照；ZDNET 11-18 文仍不收；媒体均为 11-19 Plus 测试事件的重复报道，已收 9to5Mac）；2026-11-28（22:16 轮次：补收媒体 1 篇 ★——9to5Mac 11-19，Plus 用户开始测试 dots、Business Standard 全面开放；发布说明 11-19–20 三条 dots 条目一手全文暂取不到（Wayback 11-19 后无快照），记入报告待下轮；ZDNET 11-18 免费档限制数字无快照、二手规则需用户同意，本轮不收）；2026-11-28（10:16 轮次：无新资料；What's new 首页仍停在 11-09–13 周，论坛检索未见模型切换相关新帖）；2026-11-28（美东；增量：官方 5 篇——ChatGPT Wallet 发布文、帮助文章 20001654、发布说明 11-13 条目，What's new 首页 11-09–13 周「自定义指令」与补收的 10-12–16 周「iOS 小组件与快捷指令」；媒体、社区 0 篇）；2026-11-10（增量：What’s new 11 月 2–6 日周汇总 1 篇，全文就是一条 dots 更新：GPT-6.1 Terra 成为驱动模型之一、Enterprise/Edu/Healthcare 可开启、11-18 起计费）；2026-11-06（对照旧笔记补收社区 1 篇：Cyera）；2026-11-05（第一轮完成：官方、媒体、社区）。第二轮起按新流程：原文存 `original.md`，资料页只写摘要与保留理由，不翻译 |
 | 页面格式 | 与所有产品一致，见 collect-sources 的 source-page.md「页面正文」。第一轮直接翻译的旧页面已于 2026-11-06 补上内容摘要、保留理由和分隔线（用户 2026-11-06 要求）；其中 learn.chatgpt.com 的 9 页文档已于 2026-11-28 补存 `original.md` |
 | 实测材料 | 用户确认没有（2026-11-05） |
 
@@ -38,7 +38,7 @@ description: 收集 OpenAI dots（ChatGPT 中始终在线的个人智能体）�
 | ChatGPT Learn「What's new」 | `learn.chatgpt.com/docs/whats-new/dots-<月>-<日>-2026`；栏目首页 `/docs/whats-new` | dots 专稿（每篇一页）；另有每周汇总和 DevDay 页 | 直接下载；每周汇总与 DevDay 页中的 dots 部分只是专稿和发布文的摘要，不收。**有些周只在栏目首页写一个周标题和几条条目，没有周汇总页（地址 404）**：每轮都要抽取首页，按周标题逐条看 dots 条目，没有专稿的按「节选」收，`sourceUrl` 用首页加周锚点（如 `#november-9-13-2026`），date 取该周第一天（2026-11-28 发现 10-12–16 周的条目此前漏收） |
 | ChatGPT Learn 企业文档 | `learn.chatgpt.com/codex/enterprise/<页>` | dots-security、dots-admin-guide、cloud-local-access | 直接下载 |
 | OpenAI 官网 | `openai.com/index/` | 发布文、安全文、DevDay 回顾、模型发布 | 直接下载和网页抓取工具都返回 403；改用 Wayback 快照（见 collect-sources 的 source-page.md） |
-| 帮助中心 | `help.openai.com/en/articles/<编号>`；有官方简体中文版 `/zh-hans-cn/` | 入门 20001530、隐私安全 FAQ 20001529、工作区管理 20001554、ChatGPT Wallet 20001654；发布说明中的 dots 条目 | 直接下载和网页抓取工具都返回 403；改用 Wayback 快照。发布说明（6825453）的快照用 `id_` 地址下载时返回 gzip 压缩内容，curl 要加 `--compressed` 或下载后 `zcat`，否则 extract.py 报 `NoneType` 错误（2026-11-28）；11-21 以后的快照都是 403/302，可用的最新一份是 20261118015603 |
+| 帮助中心 | `help.openai.com/en/articles/<编号>`；有官方简体中文版 `/zh-hans-cn/` | 入门 20001530、隐私安全 FAQ 20001529、工作区管理 20001554、ChatGPT Wallet 20001654；发布说明中的 dots 条目；移动端新体验指南 20001723 | 直接下载和网页抓取工具此前都返回 403，改用 Wayback 快照；2026-11-30 起直连返回 200 与完整页面，发布说明仍以快照存档（固定版本）。发布说明（6825453）的快照用 `id_` 地址下载时返回 gzip 压缩内容，curl 要加 `--compressed` 或下载后 `zcat`，否则 extract.py 报 `NoneType` 错误（2026-11-28）；11-19 之后有 200 快照（11-19、11-20、11-22、11-23、11-24、11-26、11-27、11-28、11-29），11-19 条目 11-19 20:16 快照已有 Health、尚无移动端新体验，11-20 23:43 快照已有两条 |
 | 部署安全中心 | `deploymentsafety.openai.com` | 模型系统卡 | 直接下载 |
 | 开发者社区 | `community.openai.com`，有「Dots」分类；搜索接口 `/search.json?q=...`，帖子 `/t/<id>.json` | 用户的 bug 报告、功能请求；OpenAI_Support 的回复；版主 VeitB（Leader，非员工）转帖官方更新 | 直接下载；用户主页 `/u/<name>.json` 的 `title` 可区分「OpenAI Staff」与社区版主 |
 
@@ -109,6 +109,10 @@ community.openai.com 的 Dots 分类帖子量大，以 bug 报告和功能请求
 - 示例提示在页面中以卡片和可复制文本各出现一次，只保留一次。
 - 页内相对链接 `/codex/...` 改为 `https://learn.chatgpt.com/codex/...`。
 - 图片在 `/images/codex/dots/` 下，直接下载。
+
+### /tmp 空间
+
+- `/tmp` 是 512M tmpfs，12 个产品并行收集时各建 venv（每份约 40M）会把它占满；2026-11-30 轮次中途报 `No space left on device`，删了 venv 与 HTML 缓存才继续。抽取环境可复用系统 Python 与已装依赖，或把缓存放家目录。
 
 ## 逐篇判断
 
@@ -196,3 +200,24 @@ community.openai.com 的 Dots 分类帖子量大，以 bug 报告和功能请求
 | hey-julia.de「What Are ChatGPT Dots? A Guide for Small Business Owners」 | 不收：无实测的汇总指南，复述官方文档与发布信息 |
 | 社区论坛 11-28–11-30 新帖：1422823 Dot 失去 Windows 端 Computer Use 能力、1422681「Living Desktop」设想、1422133 Dot 浏览器内缺应用栏、1421848 图片相关 bug | 不收：bug 报告与功能建议 |
 | 社区论坛 1421777、1421573（11-27） | 不收：已判不收（趣味建议帖、功能请求），见 11-29 轮次记录 |
+
+## 2026-11-30 增量收集
+
+| 资料 | 判断 |
+| --- | --- |
+| 发布说明 11-19「New mobile experience for ChatGPT」 | 节选收：dot 获移动端独立标签页；Pro 18+ 优先、一小部分 Plus 用户可见；排除 EEA、英国、瑞士、韩国。11-19 20:16 快照尚无此条，11-20 23:43 快照已有；取 11-29 05:28 快照存档，条目末尾多一行指向帮助文章 20001723 的链接 |
+| 发布说明 11-19「Health on Android, desktop, dots and sites」 | 节选收：Health 扩展到 dots，dot 可据 Health Connect 与医疗记录给出主动建议；Health 向美国 Free、Go、Plus、Pro 开放，dots 仍限 Pro。11-19 20:16 快照已有，文字与 11-29 快照一致 |
+| 发布说明 11-20「ChatGPT Space is rolling out to Plus」 | 不收：全条只一句提到 dot（可邀请 dot 协作），按 tracking.md「只顺带一句提到」规则处理，列入报告由用户判断 |
+| 发布说明 11-23「GPT-6.2, now in the chat tab」 | 不收：模型发布，全文不提 dots |
+| 帮助文章 20001723「Using the new experience in the ChatGPT mobile app」 | 不收：移动端新体验通用指南，全文只一句提到 dot（有 dot 选它的标签页），同上按「只顺带一句提到」处理 |
+| What's new 首页 | 无新 dots 条目：最新仍为 11-17 GPT-6.2（已判不收），无 11-16–20／11-23–27 周汇总。注意首页「November 2–6, 2026」一节的 data-anchor-id 是「november-26-2026」，不要误认为新增了 11-26 的周 |
+| learn.chatgpt.com 的 dots 文档 6 页与企业文档 3 页 | 比对无实质变化：9 页标题列表与 Teams、套餐、地区、Wallet 等关键词计数均与 2026-11-28 存档一致；dots-security 多出的「Sign in to continue」标题仍是 Blossom Bank 登录表示例的抽取伪影 |
+| 帮助中心直连 | 新发现：本轮 curl 直连 help.openai.com 返回 200 与完整页面（684 KB，含 11-19 条目），此前为 403/301。发布说明仍以 Wayback 快照存档（固定版本），不再默认断言直连不可用 |
+| Neowin、AIBase、IT之家、钛媒体 11-20 移动端改版报道 | 不收：同一事件的重复报道与分析评论；官方发布说明条目已收，无新一手信息 |
+| datastudios.org「ChatGPT dots reach Business Standard and a Plus test」 | 不收：二手整理；核心事实（Plus 测试、Business Standard 开放）已由已收 9to5Mac 与本轮官方条目覆盖；另指出截至 11-21 官方文档仍未列出新档位 |
+| Engadget 11-19 Plus 测试报道、explainx.ai 移动端页 | 不收：已判过（同一事件重复报道／聚合站） |
+| tailkits、aiassistantlist、museaicodes、squad.so 的 dots 指南／定价页 | 不收：AI 生成的案头整理／目录站，无实测（tailkits 自述未创建 dot）；aiassistantlist 11-20 更新版仍写 Plus 无 dot，已过时 |
+| dev.to、clawdbytes、clauneck、aireport、ailearningresources、blumify 的 DevDay 2026 复述稿（称 DevDay 为 11-24） | 不收：9 月 29 日主题演讲的复述，无新 dots 信息；日期有误——Simon Willison 直播帖 URL 与内容均为 2026-09-29，证实 DevDay 2026 在 9 月 29 日，11-24 之说不成立 |
+| Simon Willison「OpenAI DevDay 2026 live blog」（09-29） | 不收：窗口外（09-29），且 dots 发布内容已有官方发布文与 CNBC 直播稿覆盖 |
+| ZDNET 11-18 免费档限制数字一文 | 仍不收：本轮检索仍未找到该文有效链接与快照，一手全文仍不可读 |
+| 社区论坛 11-26–11-30 新帖：1422878 跨产品自主协作提问、1423042 Windows 端 HTTP 预览缺失、1422809「Silos of Brilliance」随笔、1421036 建 dot 失败、1422823 Windows 端无法粘贴、1422932 Codex 语音按钮拨 dot、1422342／1422350 Dota 2 教练功能请求、1421267 Chat 与 Work 合并反馈 | 不收：提问、bug 报告、功能请求与观点文，均无模型相关实测观察 |
