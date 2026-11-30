@@ -13,7 +13,7 @@ description: 收集 Manus Cue（Manus / Butterfly Effect）的资料时使用：
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/manus-cue/` |
 | 发布日期 | 2026-09-28（与 Manus 2.0 同日，抢先体验，凭邀请码） |
-| 最后收集日期 | 2026-11-29（22:16 轮次：无新资料；博客最新仍为 11-20 游戏类文章；帮助中心 130 篇全量核对，11-10 之后更新的 7 篇（Black Friday、礼品卡、积分与支付类）正文均不提 Cue，会员定价页最新修改仍为 11-10；App Store 仍为 26.19.6（11-28，仅 Bug Fixes），介绍文字无变化，不更新页面；Google Play Updated Nov 29，介绍文字与已收页逐词一致，只改日期，不更新页面；Mac 桌面版 Homebrew cask 到 1.2.6，只有版本号，不收）；2026-11-29（新收 3 篇：社区 2——jxxy 韩章 Cue 上手教程（9-29 X 长文转载）、Rank Agents 文档型评测（11-20，★）；媒体 1——innovaTopia 日文实测（11-28，★）；博客最新仍为 11-20 游戏类文章；帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价；App Store 26.19.6（11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，介绍文字无变化）；2026-11-28（22:16 轮次：无新资料；已收奇点研究社实测页补 36氪转载 altUrls；App Store 26.19.6（约 11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，与上轮一致）；2026-11-28（10:16 轮次：无新资料；博客最新仍为 11-20 游戏类文章，帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价页）；2026-11-28（美东；增量：App Store 原文更新——内购新增 Cue Plus 20 美元、Cue Max 2000 美元一档不再列出、语言新增 Hebrew，旧译文移除待重译；补收 9–10 月实测 3 篇——社区：网易号念洲「第一轮实测」（原腾讯云版有反爬未收）、奇点研究社「Cue一周实测」（10-19，虎嗅转载）；媒体：极果（凤凰网大风号，节选 Cue 部分）；博客、帮助中心无 Cue 新文；Google Play 11-27 更新只改日期；11 月未见媒体新报道）；2026-11-10（增量：博客 sitemap 与帮助中心无新 Cue 资料；App Store 26.18.14（11-08）只是修复；媒体未见 11 月新报道）；2026-11-05（第一轮：官方 7 篇、媒体 2 篇、社区 1 篇；其中 5 篇是对照旧笔记 learning-ai-agent 的 Cue 资料索引补收的） |
+| 最后收集日期 | 2026-11-30（10:16 轮次：无新资料；博客最新仍为 11-20 三篇游戏类文章，createdAt/updatedAt 最大均为 11-20；帮助中心 JSON 全量核对仍为 130 篇，11-10 之后更新的 8 篇与上轮一致、无新增；App Store 26.19.7（11-30）仅 Bug Fixes，内购列表与 11-28 版一致，不更新页面；Google Play Updated Nov 29，与上轮一致，介绍文字无变化；Homebrew cask 仍为 1.2.6）；2026-11-29（22:16 轮次：无新资料；博客最新仍为 11-20 游戏类文章；帮助中心 130 篇全量核对，11-10 之后更新的 7 篇（Black Friday、礼品卡、积分与支付类）正文均不提 Cue，会员定价页最新修改仍为 11-10；App Store 仍为 26.19.6（11-28，仅 Bug Fixes），介绍文字无变化，不更新页面；Google Play Updated Nov 29，介绍文字与已收页逐词一致，只改日期，不更新页面；Mac 桌面版 Homebrew cask 到 1.2.6，只有版本号，不收）；2026-11-29（新收 3 篇：社区 2——jxxy 韩章 Cue 上手教程（9-29 X 长文转载）、Rank Agents 文档型评测（11-20，★）；媒体 1——innovaTopia 日文实测（11-28，★）；博客最新仍为 11-20 游戏类文章；帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价；App Store 26.19.6（11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，介绍文字无变化）；2026-11-28（22:16 轮次：无新资料；已收奇点研究社实测页补 36氪转载 altUrls；App Store 26.19.6（约 11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，与上轮一致）；2026-11-28（10:16 轮次：无新资料；博客最新仍为 11-20 游戏类文章，帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价页）；2026-11-28（美东；增量：App Store 原文更新——内购新增 Cue Plus 20 美元、Cue Max 2000 美元一档不再列出、语言新增 Hebrew，旧译文移除待重译；补收 9–10 月实测 3 篇——社区：网易号念洲「第一轮实测」（原腾讯云版有反爬未收）、奇点研究社「Cue一周实测」（10-19，虎嗅转载）；媒体：极果（凤凰网大风号，节选 Cue 部分）；博客、帮助中心无 Cue 新文；Google Play 11-27 更新只改日期；11 月未见媒体新报道）；2026-11-10（增量：博客 sitemap 与帮助中心无新 Cue 资料；App Store 26.18.14（11-08）只是修复；媒体未见 11 月新报道）；2026-11-05（第一轮：官方 7 篇、媒体 2 篇、社区 1 篇；其中 5 篇是对照旧笔记 learning-ai-agent 的 Cue 资料索引补收的） |
 | 实测材料 | 没有：旧笔记 learning-ai-agent 的 `agents/personal/cue/` 是 2026-10-21 至 10-26 的资料阅读与实验方案，作者注明没有账号实测，不迁入 |
 
 从一开始就按新流程：外文原文存 `original.md`，资料页只写摘要与保留理由，不翻译。
@@ -114,6 +114,15 @@ description: 收集 Manus Cue（Manus / Butterfly Effect）的资料时使用：
 | pkgstory.dev manus-cue（Homebrew cask，1.2.6，11-29） | 不收：只有版本号（2026-11-29 22:16 轮次核对：1.2.4–1.2.6 为 11-27–11-29 的三次更新） |
 | aitube.vip「实测：Manus 都有什么变化」（2026-11-16） | 不收：AI 资源站的 2.0 汇总，Cue 一节复述发布文；实测的是 Manus 本体游戏开发 |
 | instantmaxai.com Manus Studio 实测（电脑王阿達，11-27） | 不收：测的是 Manus Studio（Manus 本体），不提 Cue |
+| agentmsgr.com「Cue by Manus: What It Is, What It Does and How to Get In」（2026-11-13 更新） | 不收：官方资料汇总，无实测；带自家 AgentMsgr 群聊产品引流 |
+| 80aj.com「Manus双线产品实测对比：Muse与Cue……」（2026-11-27） | 不收：AI 内容站对 Linux.do 短帖的改写，无原文链接、无一手证据；原帖（linux.do/t/topic/3257346）只有几行印象（节点分布、休眠、多 Agent 开会），无实质实测过程 |
+| Linux.do 11-23 起多帖讨论 Cue（「测试了下 Manus 的 Cue」「佬们cue 怎么样」等） | 不收：论坛短帖与问答，无完整实测文章；其中把云电脑改作代理节点的帖子涉及滥用服务，不收 |
+| Threads BarryChow（@hashflowdefi，2026-11-26） | 不收：单条社交帖，智能体自述的云电脑配置，未核实，带邀请码引流 |
+| 36氪「OpenAI营收预期缩水，Manus却融资5亿美元」（约 2026-11-29） | 不收：公司新闻（Manus 新一轮融资超 5 亿美元、估值约 40 亿美元），Cue 只有几句复述 |
+| tandiu.cn「Cue(Manus) review」（数据更新 2026-11-30） | 不收：AI 生成的产品数据库页，价格数据与 App Store 官方不符（Cue Max 写 2000 美元/月、Pro 写 1000 美元/月、Cloud Computer 写 65 美元/月） |
+| appbrain.com「Cue by Manus」（更新 2026-11-26） | 不收：应用数据聚合页，只有评分与下载量（与既有判断一致；注：其显示 Google Play 4.37 分、2820 条评价、10 万+安装，11-26 更新） |
+| appshunter.io「Open Minis vs Cue by Manus」 | 不收：应用数据对照页，无实测 |
+| toolworthy.ai「Cue by Manus Review」（2026-11-28 更新） | 仍不收：SEO 工具站，复述发布文与官方页面，无实测（与既有判断一致） |
 
 ## 已知问题
 
