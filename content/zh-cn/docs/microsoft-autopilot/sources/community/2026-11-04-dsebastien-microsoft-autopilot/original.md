@@ -1,11 +1,15 @@
 来源：https://www.dsebastien.net/microsoft-autopilot/
-取文：2026-11-10，直接下载
+取文：2026-11-29，直接下载（extract.py auto；页面 article:modified_time 为 2026-11-27）
 
 Microsoft Autopilot
 
-In short
+Microsoft Autopilot is [Microsoft](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Microsoft)'s "persistent, proactive and personal agent that keeps working even when you're not". You give it a name, a role and a goal, and it works inside your Microsoft 365 tenant without waiting for prompts: it watches channels, follows up on threads, runs recurring work and picks projects back up days later. Microsoft's example is a full supplier review: scheduling, prep, the meetings, follow-ups and stakeholder outreach.
 
-Microsoft Autopilot is Microsoft's "persistent, proactive and personal agent that keeps working even when you're not". You give it a name, a role and a goal, and it works inside your Microsoft 365 tenant without waiting for prompts: it watches channels, follows up on threads, runs recurring work and
+It started as **Microsoft Scout**, a desktop app announced at Build on 2 June 2026. On 25 September 2026, Microsoft renamed it Autopilot, moved it to the cloud and folded it into "the new Copilot". It's in private preview.
+
+The interesting part for me: under the hood, it runs on [OpenClaw](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/OpenClaw). A big vendor shipping the open-source agent that started the whole category, and sending fixes back upstream.
+
+Who it's for: companies on Microsoft 365. It's work-only and enterprise-governed. No personal Microsoft accounts.
 
 ## From Scout to Autopilot
 
@@ -44,7 +48,7 @@ Scout was "powered by OpenClaw"; the OpenClaw Foundation says Autopilot "runs on
 What Microsoft contributed upstream, per the OpenClaw blog:
 
 - **Policy conformance**: a Policy plugin that compares what an operator requires with the actual configuration and records the results. Microsoft committed to it at Build; it's being extended to model providers, networks, MCP servers and secrets
-- **Windows**: the `openclaw-windows-node` companion, with guided setup, a native chat with inline approvals, model selection, and a sandbox backend based on [Microsoft eXecution Container (MXC)](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Microsoft+eXecution+Container+(MXC)?ref=dsebastien.net)
+- **Windows**: the `openclaw-windows-node` companion, with guided setup, a native chat with inline approvals, model selection, and a sandbox backend based on [Microsoft eXecution Container (MXC)](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Microsoft+eXecution+Container+(MXC))
 - **Reliability**: queue prioritization, scheduler and database-recovery fixes, a guard against repeated tool loops after compaction, lower session-store memory, and telling "definitely did not run" apart from "unknown outcome" commands
 - **Integrations and safety**: secret redaction in execution-approval prompts, an Azure OpenAI provider, iMessage approvals, native polls, message routing checks
 
@@ -107,7 +111,7 @@ Documented for Scout: it may misread ambiguous instructions, multi-step tasks ma
 
 ## How it compares
 
-Autopilot is the odd one among the hosted agents. It's the only one built on an open-source runtime (with contributions going back upstream), the only one where every agent gets its own directory identity (OpenAI's specialist dots, which also get their own identity, are still in enterprise pilots), the only one billed purely on usage, and it lives inside Microsoft 365 surfaces (Teams, Outlook, documents) instead of a separate app. [Dots](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Dots+(AI)?ref=dsebastien.net), [Meta Muse](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Meta+Muse), [Grok Bot](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Grok+Bot), [Gemini Task](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Gemini+Spark) and [Claude Duet](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Claude+Duet) all sell to individuals first. The full comparison table is in [Claude Duet](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Claude+Duet).
+Autopilot is the odd one among the hosted agents. It's the only one built on an open-source runtime (with contributions going back upstream), the only one where every agent gets its own directory identity (OpenAI's specialist dots, which also get their own identity, are still in enterprise pilots), the only one billed purely on usage, and it lives inside Microsoft 365 surfaces (Teams, Outlook, documents) instead of a separate app. [Dots](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Dots+(AI)), [Meta Muse](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Meta+Muse), [Grok Bot](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Grok+Bot), [Gemini Task](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Gemini+Spark) and [Claude Duet](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Claude+Duet) all sell to individuals first. The full comparison table is in [Claude Duet](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Claude+Duet).
 
 ## My take
 
