@@ -13,7 +13,7 @@ description: 收集 Poke（The Interaction Company of California，2026-07 起�
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/poke/`（2026-11-09 建立） |
 | 时间线 | 2025-09-08 公开发布并宣布 1500 万美元种子轮（General Catalyst 领投，估值 1 亿美元；据官方新闻稿与领投方文章）；2026-03 TechCrunch 称「publicly launched in March」，与 2025-09 的发布说法并存，按原文照录不作判断；2026-04-08 TechCrunch 报道追加 1000 万美元、投后估值 3 亿美元；2026-06-04 成为首个获准上 Apple Messages for Business 的 AI 智能体；2026-07-23 Cognition 宣布「welcoming」The Interaction Company，产品照常运营；2026-11-17 发布说明与首页推广 Cognition 的 Devin Bots（在 Apple Messages 上向 Poke 争取免费额度） |
-| 最后收集日期 | 2026-11-29（10:16 轮次：poke 目录无新资料，industry 新收 3 篇——Hallie 短信渠道对照与主动发消息对照（11-26，两篇同系列）、AgentMsgr Poke 替代品对照与 X 去留统计（11-25 更新）；官方 12 页逐页比对无实质变化，价格仍为 $0/$19/$199，发布说明最新仍为 11-17 Devin Bots；首页推文轮播新增数条用户推荐语，属宣传材料，不作更新）；2026-11-28（22:16 轮次：补收社区 3 篇——Sulat Devin Bots 换额度实测（11-19）、LINUX DO 砍价失败帖（11-19）、dev.to Shinka Spool 独立谈判实测（11-22，报价梯度相同但非同一经历，另收一页）；活动已于 11-23 结束；官方 12 页逐页比对无实质变化）；2026-11-28（10:16 轮次：无新资料；12 个官方页面逐页比对无实质变化，价格仍为 $0/$19/$199，发布说明最新仍为 11-17 Devin Bots）；2026-11-28（美东；增量：官方 2 篇原文更新——发布说明页首新增 11-17「Devin Bots」条目、首页横幅改为「Introducing Devin Bots」并新增推广卡片，均改回待翻译；其余 10 个官方页面无实质变化；媒体与社区未见 11 月新报道）；2026-11-10（增量：官网、价格页与文档比对无实质变化；媒体未见 11 月新报道）；2026-11-09（美东；第一轮：官方 13 篇、媒体 4 篇、社区 1 篇，industry 1 篇；旧笔记 learning-ai-agent 的 Poke 资料索引已逐条对照，隐私声明按 tracking.md 不收） |
+| 最后收集日期 | 2026-11-29（22:16 轮次：poke 目录无新资料；官方 12 页逐页比对无实质变化，价格仍为 $0/$19/$199，发布说明最新仍为 11-17 Devin Bots；首页推文轮播又新增数条用户推荐语，属宣传材料，不作更新；kblip 汇总链接已找到（2026-11-11），但为聚合摘要、无 Reddit 原帖链接与各产品结果，不收，原帖仍未找到；见「2026-11-29 判断记录（22:16 轮次）」）；2026-11-29（10:16 轮次：poke 目录无新资料，industry 新收 3 篇——Hallie 短信渠道对照与主动发消息对照（11-26，两篇同系列）、AgentMsgr Poke 替代品对照与 X 去留统计（11-25 更新）；官方 12 页逐页比对无实质变化，价格仍为 $0/$19/$199，发布说明最新仍为 11-17 Devin Bots；首页推文轮播新增数条用户推荐语，属宣传材料，不作更新）；2026-11-28（22:16 轮次：补收社区 3 篇——Sulat Devin Bots 换额度实测（11-19）、LINUX DO 砍价失败帖（11-19）、dev.to Shinka Spool 独立谈判实测（11-22，报价梯度相同但非同一经历，另收一页）；活动已于 11-23 结束；官方 12 页逐页比对无实质变化）；2026-11-28（10:16 轮次：无新资料；12 个官方页面逐页比对无实质变化，价格仍为 $0/$19/$199，发布说明最新仍为 11-17 Devin Bots）；2026-11-28（美东；增量：官方 2 篇原文更新——发布说明页首新增 11-17「Devin Bots」条目、首页横幅改为「Introducing Devin Bots」并新增推广卡片，均改回待翻译；其余 10 个官方页面无实质变化；媒体与社区未见 11 月新报道）；2026-11-10（增量：官网、价格页与文档比对无实质变化；媒体未见 11 月新报道）；2026-11-09（美东；第一轮：官方 13 篇、媒体 4 篇、社区 1 篇，industry 1 篇；旧笔记 learning-ai-agent 的 Poke 资料索引已逐条对照，隐私声明按 tracking.md 不收） |
 
 ## 背景
 
@@ -73,3 +73,10 @@ description: 收集 Poke（The Interaction Company of California，2026-07 起�
 ## 命名约定
 
 - 目录名用 `poke`。
+
+## 2026-11-29 判断记录（22:16 轮次）
+
+- 官方 12 页逐页比对：文档 8 页、Cognition 公告无变化；发布说明最新仍为 11-17 Devin Bots；价格仍为 $0/$19/$199（价格页差异为手机版套餐区块与 SVG 对勾抽取问题，属已知抽取差异）；FAQ 差异仅 `?ultra=` 与 `?ultra` 的链接形式；新闻稿差异全是站点头尾与创始人照片缩略图地址；首页文字行比对仅新增推文轮播推荐语（Adonis、Bryn、Antonio、Paarug Sethi、Geoffrey Litt、Robert Scoble 等用户推文），属宣传材料，不作更新。
+- kblip 汇总跟进（上轮遗留）：原文链接已找到，`kblip.com/social/reddit-rerun-gives-8-personal-ai-agents-real-phone-numbers-Yaw2E7D`（2026-11-11），但页面为聚合摘要，未给出 Reddit 原帖链接，也未写明 8 个产品中哪 4 个通过、Poke 是否通过，不收；Reddit 原帖仍未找到，继续记下轮跟进。
+- 放弃：techtimes、memeburn 的 6 月 Apple 批准报道（窗口外；同一事件已收 TechCrunch 6-04 一篇）；notis.ai 评测（10-27 更新，竞品厂商自推对比页，窗口外）；explainx 收购分析、remio、cryptobriefing、probackend（7 月收购报道的转述/SEO，窗口外）；dailyaibrief Devin Bots 新闻（只顺带提及 Poke，上轮已判）；rightaichoice、assistantbenchmark、agentcomparison、chochilino、viro.app（目录站/厂商自推综合稿）；therundown.ai 工具概览（8-31 评审，无一手实测，窗口外）；techbuzz、aichief（4 月转述 TechCrunch）。
+- 供 industry 轮次注意：TechCrunch 11 月短信类智能体合集「Here are the top AI agents that can live in your text messages」已有新版（gigantum、foxvector 有转载镜像），上轮 industry 收的是 10-24 版，本轮未核对新版内容，未收。
