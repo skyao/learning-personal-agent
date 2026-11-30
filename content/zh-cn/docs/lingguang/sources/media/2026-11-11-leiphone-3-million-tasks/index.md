@@ -3,7 +3,7 @@ title: "灵光2.0上线两周，累计托管事务量突破300万"
 linkTitle: "雷峰网：托管事务破 300 万"
 date: 2026-11-11
 sourceUrl: "https://www.leiphone.com/category/industrynews/588lnnPVveccwufm.html"
-altUrls: ["https://www.pingwest.com/a/319460", "https://www.bjnews.com.cn/detail/1794413944129362.html", "https://finance.sina.com.cn/roll/2026-11-11/doc-iniyipkf1998732.shtml"]
+altUrls: ["https://www.pingwest.com/a/319460", "https://www.bjnews.com.cn/detail/1794413944129362.html", "https://finance.sina.com.cn/roll/2026-11-11/doc-iniyipkf1998732.shtml", "https://www.163.com/tech/article/LBF81ABO00099BK0.html", "https://www.sohu.com/a/1100002535_115060"]
 author: "Nemo"
 publisher: "雷峰网"
 language: zh
