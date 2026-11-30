@@ -13,7 +13,7 @@ description: 收集 Claude Duet（Anthropic）的资料时使用：Claude Duet �
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/claude-duet/` |
 | 发布日期 | 2026-10-21（研究预览，美国 Pro、Max、Ultra，候补名单） |
-| 最后收集日期 | 2026-11-29（新收官方 2 篇、社区 3 篇：1Password 接入支持文档（11-05）、推广额度帮助页（11-23，每周 $500、总额最高 $3,000）、Susan Sly 四天实测对比（11-27）、TechRounder 安全分析（10-22，补收）、AI超元域中文实测复盘（10-29，补收）；入门帮助页与产品页无变化，发布说明 11 月仍无 Duet 条目；ssdnodes 的 1Password 说法已有 1Password 官方出处，核查结案）；2026-11-28（22:16 轮次：新收社区 4 篇——mikemurphy.ai 三端设置实测（11-25）、automateherlife 首日实测（按页面元数据记 11-11）、taylorarndt 盲人开发者拆解（11-13）、4spotconsulting 录屏实测（11-18，后半篇为自家推销）；官方无变化；ssdnodes 称 1Password 登录填充已可在 Duet 使用，未见官方出处，下轮核查官方帮助页）；2026-11-28（10:16 轮次：补收 2 篇——媒体 1 篇（The Verge 11-13 一周上手实测）、社区 1 篇（DEV 11-14 主动触发与控制权分析）；官方无新文）；2026-11-28（美东；增量：入门帮助页（11-26 修改）与产品页原文更新——开放地区扩大到印度、印度尼西亚、巴西、日本，入门页可由现有用户邀请、不再提 Team，按新版覆盖、旧译文移除待重译；新收官方 1 篇（托管浏览器如何标识自己的帮助页）、社区 2 篇（No Code MBA 上手、Natalie Walls 第一天）、行业综合 1 篇（AgentConnect 架构比较）；发布说明 11 月仍无 Duet 条目）；2026-11-10（增量：官方渠道无新稿，发布说明 11 月没有 Duet 条目；入门帮助页原文更新，按新版覆盖，旧译文移除待重译；媒体与社区未见新资料）；2026-11-06（第一轮 2026-11-05：官方 7 篇、社区 2 篇；2026-11-06 对照旧笔记补收官方 1 篇、社区 2 篇，行业综合 2 篇；媒体仍没有符合条件的） |
+| 最后收集日期 | 2026-11-29（22:16 轮次：无新资料；入门帮助页 dateModified 仍为 2026-11-26、推广额度页与产品页原文无实质变化（差异为相关文章区块与抽取格式噪声）；发布说明 11 月新增条目（11-05／06／12／17／20／24）均无 Duet；digitalmatters 月度汇总未变，Claude Code 手机管控一点仍只有 Sutton 11-06 的 X 帖为源，不收；Medium 六任务对照实测全文取不到，暂不收；六产品两周实测一篇（Zoya Vasquez，11-13）属 industry 范围，已报父 agent）；2026-11-29（新收官方 2 篇、社区 3 篇：1Password 接入支持文档（11-05）、推广额度帮助页（11-23，每周 $500、总额最高 $3,000）、Susan Sly 四天实测对比（11-27）、TechRounder 安全分析（10-22，补收）、AI超元域中文实测复盘（10-29，补收）；入门帮助页与产品页无变化，发布说明 11 月仍无 Duet 条目；ssdnodes 的 1Password 说法已有 1Password 官方出处，核查结案）；2026-11-28（22:16 轮次：新收社区 4 篇——mikemurphy.ai 三端设置实测（11-25）、automateherlife 首日实测（按页面元数据记 11-11）、taylorarndt 盲人开发者拆解（11-13）、4spotconsulting 录屏实测（11-18，后半篇为自家推销）；官方无变化；ssdnodes 称 1Password 登录填充已可在 Duet 使用，未见官方出处，下轮核查官方帮助页）；2026-11-28（10:16 轮次：补收 2 篇——媒体 1 篇（The Verge 11-13 一周上手实测）、社区 1 篇（DEV 11-14 主动触发与控制权分析）；官方无新文）；2026-11-28（美东；增量：入门帮助页（11-26 修改）与产品页原文更新——开放地区扩大到印度、印度尼西亚、巴西、日本，入门页可由现有用户邀请、不再提 Team，按新版覆盖、旧译文移除待重译；新收官方 1 篇（托管浏览器如何标识自己的帮助页）、社区 2 篇（No Code MBA 上手、Natalie Walls 第一天）、行业综合 1 篇（AgentConnect 架构比较）；发布说明 11 月仍无 Duet 条目）；2026-11-10（增量：官方渠道无新稿，发布说明 11 月没有 Duet 条目；入门帮助页原文更新，按新版覆盖，旧译文移除待重译；媒体与社区未见新资料）；2026-11-06（第一轮 2026-11-05：官方 7 篇、社区 2 篇；2026-11-06 对照旧笔记补收官方 1 篇、社区 2 篇，行业综合 2 篇；媒体仍没有符合条件的） |
 | 实测材料 | 用户确认没有（2026-11-05） |
 
 从一开始就按新流程：原文存 `original.md`，资料页只写摘要与保留理由，不翻译。
@@ -140,6 +140,23 @@ anthropic.com 的 news 下没有 Claude Duet 页面（`/news/claude-duet` 返回
 | TechTarget、SiliconANGLE、VentureBeat、Computerworld 的发布报道（10-21/22） | 不收：复述发布文，没有新信息（检索时重见，补记） |
 | Karan Ahuja 的 X 帖（扩张公告，status 2125754729280192923） | 不收：单条社交媒体帖，实质内容已被帮助页与产品页覆盖 |
 | Hacker News 检索 | 本轮无新帖；11-25 的 AgentConnect 一文已收（industry） |
+
+## 2026-11-29（22:16 轮次）增量收集
+
+| 资料 | 判断 |
+| --- | --- |
+| 入门帮助页 17631495 | 无变化：dateModified 仍为 2026-11-26，原文与 11-28 存档逐行一致 |
+| 推广额度帮助页 18518702 | 无实质变化：差异仅为文末「Related Articles」区块 |
+| 产品页 | 无实质变化：差异均为抽取格式噪声（图片标记、列表符号） |
+| 发布说明 12138966 | 11 月仍无 Duet 条目：11-05／06／12／17／20／24 六条均为其他功能（月度回顾、artifacts 安装、文件互传、移动端改版、Computer use、会议、支出标签、企业管控、Personal Finance）；dateModified 2026-11-24 来自上述条目 |
+| claude.com sitemap | 无新 Duet 文章：仍只有发布文与安全隐私文两篇英文原文 |
+| digitalmatters.me「Claude Duet Update: What's New One Month In」（11-24） | 不收（维持 11-28 判断）：内容未变；其中 Claude Code 手机管控一点仍只有 Duet 负责人 Sutton 11-06 的 X 帖为源，单条社交媒体帖不另收 |
+| Medium「I Tested Grok Bot and Claude Duet on 6 Real Work Tasks」（raghavendran_c，11-28） | 暂不收：六任务对照实测值得收，但全文取不到（直接下载传输中断、Wayback 无快照、页面文本抓取只有开头）；作者明言两智能体权限不对等（Duet 看不到工作收件箱与日历），Grok 25/30、Duet 16/30；需要时请用户在浏览器中复制正文 |
+| Medium「Claude Duet vs Grok Bot vs OpenBot」（Aditya R Sharma，11 月） | 不收：作者自营竞品 OpenBot 并自承偏见，内容多为文档与他人帖子的综合，非一手实测 |
+| vestra.ai「Vestra vs Claude Duet」（11-28 核查） | 不收：竞品厂商自家对照页，无一手实测 |
+| thevergetoday.pages.dev 的 The Verge 上手文镜像 | 不收：已收 The Verge 11-13 原文的转载镜像 |
+| Medium「I Built the Same 3 Agents in Grok Bot, ChatGPT Dots and Claude Duet」（Zoya Vasquez，11-13） | 属 industry 范围，已报父 agent：六产品同任务两周实测，全文可经页面文本抓取取得；含 dots 向已付款客户重发提醒的安全事件、Duet 定时检查（数小时一次、无事件触发）等新事实；Locul 为新出现产品名 |
+| Hacker News 检索 | 本轮无新帖；fig.blue 一文已于 2026-11-05 收录 |
 
 ## 命名约定
 
