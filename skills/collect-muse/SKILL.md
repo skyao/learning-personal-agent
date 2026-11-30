@@ -13,7 +13,7 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/muse/` |
 | 发布日期 | 2026-09-08（美国） |
-| 最后收集日期 | 2026-11-29（10:16 轮次：新收社区 2 篇——aihomebuilding 数字遗产分析（11-28，Catherine Chen）、えま购物指令写法对照实测（11-29 JST）；官方无新文；Wardle OBTS 演讲幻灯片与录像仍未发布）；2026-11-28（22:16 轮次：新收社区 4 篇——えま确认边界实测（11-29 JST，OpenTable 最终按钮前无确认、Threads 测试帖无删除功能）、えま云浏览器双出口实测（11-28 JST，Environment 1 Cloudflare AS13335、Environment 2 plala/AS4713）、aihomebuilding 撤销梯子分析（11-28）、museexplained Muse 专属邮箱核查（11-22）；官方无新文）；2026-11-28（10:16 轮次：新收 3 篇——媒体 1 篇（allthingsmuse 购物订单取消，CNBC 2026-11-27 报道为底稿，CNBC 原文地址未核实未填 basedOnUrl）、社区 2 篇（museexplained 英国责任上限 ★、The AI Salon 沃尔玛黑五实测）；官方无新文）；2026-11-27（22:16 轮次：muse 2 篇、industry 1 篇——社区 2 篇：えま《Museはどうやって稼ぐのか》（11-28 JST，财报电话会官方表述的手续费模式独立分析）；Isle of Man 信息专员《Consumer facing agentic AI》（11-27，★，英国 ICO 自愿监测与报告安排、GPA 决议）；industry 1 篇：OpenClaw《Introducing ShellBench》（11-24，100 个日常任务基准，Muse Wonder Full 47.4%）） |
+| 最后收集日期 | 2026-11-29（22:16 轮次：新收社区 2 篇——えま文件格式实测（11-30 JST，PDF／幻灯片／表格／Word 四种格式均可生成并打开核对）、えま黑五复盘（11-30 JST，Forter 53% 与店家分化对照）；官方无新文；Forter 活页更新至 11 月 22–28 日 53%／229 美元，库中快照仍为 11-26（52%／220 美元），本轮不更新）；2026-11-29（10:16 轮次：新收社区 2 篇——aihomebuilding 数字遗产分析（11-28，Catherine Chen）、えま购物指令写法对照实测（11-29 JST）；官方无新文；Wardle OBTS 演讲幻灯片与录像仍未发布）；2026-11-28（22:16 轮次：新收社区 4 篇——えま确认边界实测（11-29 JST，OpenTable 最终按钮前无确认、Threads 测试帖无删除功能）、えま云浏览器双出口实测（11-28 JST，Environment 1 Cloudflare AS13335、Environment 2 plala/AS4713）、aihomebuilding 撤销梯子分析（11-28）、museexplained Muse 专属邮箱核查（11-22）；官方无新文）；2026-11-28（10:16 轮次：新收 3 篇——媒体 1 篇（allthingsmuse 购物订单取消，CNBC 2026-11-27 报道为底稿，CNBC 原文地址未核实未填 basedOnUrl）、社区 2 篇（museexplained 英国责任上限 ★、The AI Salon 沃尔玛黑五实测）；官方无新文）；2026-11-27（22:16 轮次：muse 2 篇、industry 1 篇——社区 2 篇：えま《Museはどうやって稼ぐのか》（11-28 JST，财报电话会官方表述的手续费模式独立分析）；Isle of Man 信息专员《Consumer facing agentic AI》（11-27，★，英国 ICO 自愿监测与报告安排、GPA 决议）；industry 1 篇：OpenClaw《Introducing ShellBench》（11-24，100 个日常任务基准，Muse Wonder Full 47.4%）） |
 | 页面格式 | 与所有产品一致，见 collect-sources 的 source-page.md「页面正文」。第一阶段直接翻译的旧页面已于 2026-11-06 补上内容摘要、保留理由和分隔线（用户 2026-11-06 要求） |
 
 ## 收录范围
@@ -676,6 +676,13 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 | digestai.news「Agents & tools AI news this week」（截至 2026-11-29） | 不收：周度汇总页，无一手内容 |
 | petertheil「Meta debuts Muse Code to take on Anthropic and OpenAI」（2026-11-28） | 不收：Muse Code 发布，不在收录范围 |
 | JD Sports 接入 Muse 报道（Simply Wall St，2026-11-25 前后） | 不收：JD Sports 11-24 伦敦证交所公告的二手转述；公告内容已由已收 FourWeekMBA 英国上线稿覆盖 |
+| えま「MuseでPDFやスライド、表計算ファイルは作れる？」（2026-11-30 JST） | 收：社区类；四种文件格式各做一次并开文件逐项核对的一手实测，表格计算式真实计算并验证改写后重算 |
+| えま「Museの買い物、エージェント注文で過半数に」（2026-11-30 JST） | 收：社区类；以 Forter 11-29 更新数据（53%／229 美元）为核心的黑五复盘独立分析，另汇总 Adobe、Shopify 总裁表态与 eBay 规约细节 |
+| えま「AIに書かせた文章が読みにくいとき、直すのは文章ではなく頼み方だった」（2026-11-30 JST） | 不收：正文通篇未说明使用的是 Muse（仅站内推荐出现 Muse），为通用提示词技巧实测，非 Muse 专属实测 |
+| allthingsmuse「Muse Placed 53% of Agentic Orders on Forter's Network During Black Friday Week」（2026-11-29） | 不收：库中 Forter 活页的转述，无新信息；活页数字更新（53%）已由えま黑五复盘篇覆盖，库中快照不更新 |
+| martechai 亚马逊谈判稿（2026-11-29） | 不收：已收 TechCrunch 11-25 稿同一事件的转述，无新信息 |
+| aitoolranked Forter 黑五稿（2026-11-29） | 不收：Forter 数据页的聚合转述，无一手内容 |
+| Forter 活页更新（2026-11-29：近 7 天 53%／90 天 47%／平均订单 229 美元） | 本轮不更新库中快照（2026-11-26：52%／220 美元）；变化幅度小，按此前轮次做法只在报告中注明 |
 
 ## 对照旧笔记的判断（2026-11-06）
 
