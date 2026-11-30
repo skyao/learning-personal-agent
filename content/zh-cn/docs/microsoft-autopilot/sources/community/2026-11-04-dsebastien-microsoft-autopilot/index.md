@@ -8,7 +8,7 @@ author: "Sébastien Dubois"
 publisher: "dsebastien.net"
 language: en
 fidelity: 全文
-translation: 待翻译
+translation: 已翻译
 collectedAt: 2026-11-29
 updatedAt: "2026-11-27"
 dateNote: "页面 article:modified_time 为 2026-11-27；除导言外正文与 11-10 存档一致"
@@ -18,7 +18,7 @@ products: [microsoft-autopilot]
 
 {{< source-info >}}
 
-**收录说明**：个人博客的条目式综述，梳理 Scout 到 Autopilot 的时间线并列出参考来源。直接下载；删去了作者卡片、订阅与社区推广区块、文末「Related」「Keep reading」，图片收入 images/。**2026-11-29 发现原文更新（页面修改时间 2026-11-27）：导言补全——11-10 存档的导言只存到「In short」摘要框的截断版（原文如此，断在 "runs recurring work and"），现按当前页面补全导言首段并补入其后三段（Scout 更名经过、OpenClaw 看点、适用对象）；其余正文与 11-10 存档一致。旧译文保留，导言部分待补译（旧译文导言亦截断在「并……」）。**
+**收录说明**：个人博客的条目式综述，梳理 Scout 到 Autopilot 的时间线并列出参考来源。直接下载；删去了作者卡片、订阅与社区推广区块、文末「Related」「Keep reading」，图片收入 images/。
 
 **内容摘要**：文章按时间线梳理 Scout 到 Autopilot：2026 年 3 月 31 日 Omar Shahine 转任负责 Microsoft 365 个人助手的新角色，5 月 4 日 GeekWire 报道内部已有 3,000 多名日活用户，6 月 2 日 Build 发布 Scout，9 月 25 日更名为 Autopilot，私有预览自月底开始。作者指出更名不只是改名：Scout 是面向 Windows 11 和 macOS 12 或更高版本的桌面应用，Autopilot 则是云端托管；Scout 的模型调用经由 GitHub Copilot，Responsible AI FAQ 称数据驻留、保留、敏感度标签执行和 eDiscovery 不适用于该处理路径，Autopilot 对应条款尚未发布。计费为 usage-based billing，未公布价格，也没有正式可用日期。作者的看法是：微软在底层采用 OpenClaw 是该领域最值得注意的事，每个智能体独立身份的做法正确，但数据路径令欧洲公司担忧；他还单列了文中信息的局限，如 Autopilot 的事实仅来自 9 月 25 日一篇微软博文加媒体报道，要求、价格和数据驻留条款均未发布。
 
@@ -30,7 +30,13 @@ Microsoft Autopilot
 
 简而言之
 
-Microsoft Autopilot 是微软的「持续在线、主动且个人化的智能体，即使你不在也会继续工作」。你给它一个名字、一个角色和一个目标，它就会在你的 Microsoft 365 租户内工作，无需等待提示：它监视频道、跟进线程、运行周期性工作，并……
+Microsoft Autopilot 是微软的「持续在线、主动且个人化的智能体，即使你不在也会继续工作」。你给它一个名字、一个角色和一个目标，它就会在你的 Microsoft 365 租户内工作，无需等待提示：它监视频道、跟进线程、运行周期性工作，并会在几天后重新拾起项目。微软举的例子是一次完整的供应商评审：排期、准备、会议、跟进和利益相关方联络。
+
+它最初是 **Microsoft Scout**，一款在 2026 年 6 月 2 日 Build 大会上发布的桌面应用。2026 年 9 月 25 日，微软将其更名为 Autopilot，迁移到云端，并纳入「新 Copilot」。目前处于私有预览阶段。
+
+对我来说最有意思的部分是：它的底层运行在 OpenClaw 上。一家大厂商推出了开创整个品类的开源智能体，还把修复回馈给上游。
+
+适用对象：使用 Microsoft 365 的公司。仅用于工作，由企业管理。不支持个人 Microsoft 账户。
 
 ## 从 Scout 到 Autopilot
 
