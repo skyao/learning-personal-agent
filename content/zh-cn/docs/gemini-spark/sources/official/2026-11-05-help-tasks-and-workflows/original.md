@@ -1,5 +1,5 @@
 来源：https://support.google.com/gemini/answer/17094507?hl=en
-取文：2026-11-28，直接下载（浏览器标识）
+取文：2026-11-30，直接下载（浏览器标识）；新增「Memory in Gemini tasks」一节，其余与 2026-11-28 存档一致
 
 You can now start tasks in the same place you start a chat. Assign Gemini tasks to automate complex workflows and manage schedules for ongoing tasks. Gemini can help handle tasks, using info from sources like Connected Apps, skills, chats, websites you’re signed into, Personal Intelligence, location, and more. Just tell Gemini your specific goals and when you want tasks completed.
 
@@ -236,6 +236,10 @@ In the Gemini app on Mac
    - On a Mac, you can also open the Gemini app ![](images/img-04-4a5c21.png).
 2. Below the text box, click **Task**.
 3. Follow the on-screen instructions.
+
+## Memory in Gemini tasks
+
+When memory is turned on, Gemini can save relevant info from your tasks to personalize future responses. [Learn how to manage memory in Gemini tasks](https://support.google.com/gemini/answer/18920874).
 
 ## What Gemini can use to work on your tasks
 
