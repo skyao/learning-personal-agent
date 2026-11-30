@@ -13,7 +13,7 @@ description: 收集 Instinct（Spear Street Technology，创始人 Noah Shinn）
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/instinct/` |
 | 时间线 | 2025 年创立；2026-02 起私人测试（邀请制，至 2026-11 仍未公开开放）；2026-08 下旬在湾区走红，08-27 前后 2.5 亿美元 B 轮（25 亿美元估值）；09-28 宣布 10 亿美元 C 轮（100 亿美元估值） |
-| 最后收集日期 | 2026-11-29（10:16 轮次：新收 2 篇 ★ 2 篇——Greg Taieb 75 天长测（11-04，★）、CNN Resy 订餐封号报道（09-23，★，9 月漏网补收）；dev.to 隐性代价文 11-26 更新已在 11-28 轮收录，无需改动；官网首页与博客无变化；未见官方对 Refractal、Avanti 事件的回应）；2026-11-28（22:16 轮次：补收 5 篇 ★ 3 篇——Refractal 安全实测（11-10，★）、Gérouville-Farrell Avanti 密码重置事故（11-09，★）、dev.to 隐性代价条款对照（11-24，★）、BusinessNext 中文实测（10-02）、quidproquo 条款对照（11-20）；均为此前漏网；未见官方回应）；2026-11-28（10:16 轮次：无新资料；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry 更新），Verge 10/11 月 sitemap 无新文，官网博客仍无帖子）；2026-11-28（美东；增量：媒体 3 篇——TechCrunch 专属邮箱（09-09）、Instinct Selections 商品推荐（09-30）、The Verge Allison Johnson 上手实测（10-09），都是此前检索漏掉的；官网首页原文更新（入口改为「Text Instinct」）；补查 11 月：合作方公告 2 篇——Zocdoc 预约挂号合作新闻稿（10-29，Wayback 快照）、Plaid 金融账户连接博客（11-18））；2026-11-10（增量：补收媒体 1 篇——TechCrunch 群聊上线（10-05）；社区 1 篇——Z Finance 的 Noah Shinn 访谈中文整理（09-30），两篇都是第一轮检索漏掉的）；2026-11-05（美东；第一轮：官方 1 篇、媒体 5 篇） |
+| 最后收集日期 | 2026-11-29（22:16 轮次：无新资料；官网首页与 11-05 收录版比对无变化，/blog 仍「No posts yet」；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry）；Verge、WIRED 11 月 sitemap 无新文；未见官方对 Refractal、Avanti 事件的回应；getleadwave 公司档案、Instagram/YouTube 造势短视频均不收）；2026-11-29（10:16 轮次：新收 2 篇 ★ 2 篇——Greg Taieb 75 天长测（11-04，★）、CNN Resy 订餐封号报道（09-23，★，9 月漏网补收）；dev.to 隐性代价文 11-26 更新已在 11-28 轮收录，无需改动；官网首页与博客无变化；未见官方对 Refractal、Avanti 事件的回应）；2026-11-28（22:16 轮次：补收 5 篇 ★ 3 篇——Refractal 安全实测（11-10，★）、Gérouville-Farrell Avanti 密码重置事故（11-09，★）、dev.to 隐性代价条款对照（11-24，★）、BusinessNext 中文实测（10-02）、quidproquo 条款对照（11-20）；均为此前漏网；未见官方回应）；2026-11-28（10:16 轮次：无新资料；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry 更新），Verge 10/11 月 sitemap 无新文，官网博客仍无帖子）；2026-11-28（美东；增量：媒体 3 篇——TechCrunch 专属邮箱（09-09）、Instinct Selections 商品推荐（09-30）、The Verge Allison Johnson 上手实测（10-09），都是此前检索漏掉的；官网首页原文更新（入口改为「Text Instinct」）；补查 11 月：合作方公告 2 篇——Zocdoc 预约挂号合作新闻稿（10-29，Wayback 快照）、Plaid 金融账户连接博客（11-18））；2026-11-10（增量：补收媒体 1 篇——TechCrunch 群聊上线（10-05）；社区 1 篇——Z Finance 的 Noah Shinn 访谈中文整理（09-30），两篇都是第一轮检索漏掉的）；2026-11-05（美东；第一轮：官方 1 篇、媒体 5 篇） |
 | 实测材料 | 没有：旧笔记 learning-ai-agent 没有 Instinct 目录 |
 
 ## 背景
@@ -135,6 +135,20 @@ description: 收集 Instinct（Spear Street Technology，创始人 Noah Shinn）
 | Asharq、EgyIn、Elwatan 阿语报道（11-22） | 暂不收：未取原文；据 dev.to 转述为简短产品介绍与一般安全提醒，无一手实测 |
 | Zocdoc 复述稿（digitalhealthnews、ramaonhealthcare、medspark、ravenclip、healthitanswers） | 不收：复述 10-29 新闻稿，无新信息 |
 | Fierce Healthcare Zocdoc 稿、WhatsApp 中断各稿（moneycontrol、indianexpress、digit、martechai） | 已判过（11-28），不收 |
+
+## 2026-11-29 增量收集（22:16 轮次）
+
+| 资料 | 判断 |
+| --- | --- |
+| 官网首页、/blog | 无变化（首页仍为「Text Instinct」入口，博客仍「No posts yet」） |
+| TechCrunch 标签最新 11-21 短信合集 | 已在 industry，不重复 |
+| The Verge、WIRED 11 月 sitemap | 无新文 |
+| 未见官方对 Refractal、Avanti 事件的回应 | 继续观察 |
+| getleadwave.io「Instinct in 2026」公司档案 | 不收：AI 生成的公司档案站，二手汇总，无一手信息 |
+| katteb.com Instinct 指南（事实核查 11-22）、aiassistantlist.com 繁中评测页 | 不收：已判过（11-29 10:16 轮次） |
+| Instagram、YouTube 造势短视频（SparX、jonathan.mischke 等，11-25–29） | 不收：hype 剪辑/口播，无一手实测 |
+| Olivia Moore 11-27 X 帖后续 | 仍无可靠媒体报道，暂不收（沿用 11-29 10:16 轮次判断） |
+| dev.to 隐性代价文 | 11-26 更新已在 11-28 轮收录，无需改动 |
 
 ## 命名约定
 
