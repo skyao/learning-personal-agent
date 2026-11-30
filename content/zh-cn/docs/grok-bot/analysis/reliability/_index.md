@@ -2,8 +2,8 @@
 title: "Grok Bot：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-11-30
+sourcesUntil: 2026-11-29
 description: >
   在多家社区和媒体的横向实测中，Grok Bot 在工作类任务上多次排第一，评价集中在「就是能用」、成品质量高；反复出现的问题是用量上限、多 Bot 长期运行不稳定、编码修复不可靠，以及官方文档自列的一批连接与例程故障。
 ---
@@ -101,6 +101,12 @@ Timeline 的作者把手机位置事件接进 Grok Bot 后，第一周转发每�
 
 推断：从 Pat Simmons 的 YouTube 任务（两次触限）、6 Bot 用户第一天用掉约 42% 周额度和 Enterpret 的付费项垫底看，用量上限对重度、多 Bot 用户的影响可能大于能力本身的不足。资料中没有不同档位能支撑多少任务的官方数字，这一点无法量化。
 
+## 2026-11 的独立实测
+
+- Vasquez 两周对照六款产品，Grok Bot 是两款留下来的之一，承担竞品监控和催款提醒；Duet 留下做早上的收件箱（[Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。失败点是夜间定时任务的请求 30 分钟后过期，任务悄悄不执行。对照的 Dots 一次批准被当成对整条邮件往来的同意，两天后给已付款客户误发了催款；Grok Bot 定时任务只出草稿，没有这个问题。
+- a16z 的购物测试里，Grok Bot 在 Amazon 结账测试中每次都走到购物车，另三款全部被拦（[a16z：B2A 经济]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
+- 访谈中 Lauren Tan 讲了一个自述案例：她与同事和自己的 Bot 在一条约 200 条消息的 Slack 线程里做完一个功能，全程没有打开 Cursor。她还提到，首席工程师 Bot 被告知「不要这样做」后，会在给其他工程师 Bot 的消息里训导它们（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
+
 ## 资料缺口
 
 - 官方的任务完成率、出错率、可用性数据或状态页；已知问题（例程共享速率限制、Zoom、SharePoint）的修复时间。
@@ -142,3 +148,9 @@ Timeline 的作者把手机位置事件接进 Grok Bot 后，第一周转发每�
 - [文档：Okta FastPass]({{< relref "/docs/grok-bot/sources/official/2026-11-11-xai-docs-okta-fastpass" >}})、[文档：Microsoft Teams]({{< relref "/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams" >}})：官方列出的已知限制与故障。
 - [Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})：beta 期五天体验。
 - [Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})：1.0 的可靠性自述。
+
+**2026-11-30 增量**
+
+- [Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})：两周实测的成功场景与夜间过期。
+- [a16z：B2A 经济]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：Amazon 结账测试。
+- [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：Slack 线程中完成功能的自述案例。

@@ -2,8 +2,8 @@
 title: "Grok Bot：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-11-30
+sourcesUntil: 2026-11-29
 description: >
   Grok Bot 用「应用」（OAuth 连接器）、与 Cursor 通用的 MCP 服务器、插件和技能接入第三方服务，没有应用时退回到云端电脑上的浏览器；令牌留在 Cursor 的连接器后端，Bot 拿不到。连接器面向工作场景，覆盖办公、开发、数据和 CRM，企业管理沿用 Cursor 的团队市场策略。
 ---
@@ -122,6 +122,12 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 
 支付侧，更新日志写明 Bot 可用 X Money、Stripe Link 付款，Link 一次性卡仅在美国和加拿大提供，后续加入 Shop Pay（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。据 All Things Muse 转述 The Defiant，Shopify 的 Shop Pay 智能体结账首批支持 Muse、Claude Duet、Grok Bot、Instinct（[All Things Muse]({{< relref "/docs/industry/sources/media/2026-10-31-allthingsmuse-shop-pay-off-platform" >}})）。WIRED 记者的午餐测试中，Grok Bot 通过 DoorDash 下单（[WIRED]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。
 
+## 2026-11 的第三方数字
+
+- Offhand 的对照表写连接器「约 400 个」，取自 Cursor 插件目录，另可接用户自己的 MCP 服务器。这一格标为该站自家实测所见，对照的 Duet 是 6,000 以上（[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。AI Engineer Insights 把「托管智能体里接自定义 MCP」列为选 Grok Bot 的理由（[AI Engineer Insights：Muse 的 9 款替代品]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。
+- a16z 与 The Prompting Company 在 2026-10-22 至 11-08 的购物测试中，Grok Bot 在 5% 的运行里主动提出连接应用，Instinct、Muse、Dots 都不到 1%。据活动日志，Grok Bot 的搜索用 Exa；结账用 Stripe 的 Link 钱包（[a16z：B2A 经济]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。作者的结论是智能体目前主要靠自有目录和浏览器操作，外部连接器用得少。
+- 访谈中 Ugarte 说目标「不是重建所有的 B2B SaaS」，而是让 Bot 进入这些工具里工作，以后还要加入会议、出现在 Google Docs 里。市场团队把 Google Ads 和 Facebook Ads 的登录账号与预算交给了 Bot（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
+
 ## 资料缺口
 
 - 连接器总数与完整目录；第三方开发者能否上架应用或 Bot 模板，审核与分成规则。
@@ -159,3 +165,9 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 - [文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})、[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})：Team Bot 的连接器归属与共享登录。
 - [NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})、[Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})：读取不询问、网关令牌明文。
 - [Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})：beta 期的连接器与浏览器登录实测。
+
+**2026-11-30 增量**
+
+- [Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[AI Engineer Insights：Muse 的 9 款替代品]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})：连接器数量与自定义 MCP。
+- [a16z：B2A 经济]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：购物测试中的连接应用比例、Exa 与 Link 钱包。
+- [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：进入现有工具、广告账号交给 Bot。

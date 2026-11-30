@@ -2,10 +2,10 @@
 title: "Grok Bot 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-11-30
+sourcesUntil: 2026-11-29
 description: >
-  Grok Bot 是 xAI（SpaceXAI）推出、运行在 Cursor 托管云上的常驻 Bot 团队，主打工作场景，随 X、Cursor、SuperGrok 套餐提供，2026-11-11 的 1.0 转向团队协作；分析覆盖截至 2026-11-28 收集的 72 篇 Grok Bot 资料和 39 篇行业资料。
+  Grok Bot 是 xAI（SpaceXAI）推出、运行在 Cursor 托管云上的常驻 Bot 团队，主打工作场景，随 X、Cursor、SuperGrok 套餐提供，2026-11-11 的 1.0 转向团队协作；分析覆盖截至 2026-11-29 收集的 73 篇 Grok Bot 资料和 44 篇行业资料。
 ---
 
 ## 概要
@@ -17,7 +17,7 @@ description: >
 - 2026-11-11 的 Grok Bot 1.0 没有换底层，也没有调价，而是把产品推向团队：Team Bot 向所有使用者学习，进入 Slack、Microsoft Teams 和视频会议，主动跟进项目、与其他 Bot 协调。Team Bot 在共享聊天里用自己的一台计算机，不进成员的电脑。（[交互渠道](channels/)、[记忆与上下文](memory/)、[持续执行](continuous-execution/)）
 - 2026-11 又有两份社区安全报告，都没有厂商回应。Profero 报告可从沙箱逃逸到虚拟机 root，2026-08-24 报告的八个漏洞 75 天后仍未修复。NewCore 记录到 Bot 在无人对话时自行读取已连接应用 31 次，用户拒绝后仍在继续，Bot 自己也不知道这些调用。（[安全](security/)）
 - 没有单独订阅，一直是套餐权益。2026-10-12 起新客户从 The X Subscription 的 Premium（每月 30 美元，官方发布稿价格）起步，用量与 Cursor、Grok 共用每周池。2026-11-01 Musk 以服务成本「高得不可持续」为由收紧限额，用量上限是用户最集中的不满。（[开放与价格](access-pricing/)、[商业与规模](business/)）
-- 工作类横向实测中多次排第一，「就是能用」、成品可交付是最一致的评价。弱项是日常生活任务、多 Bot 长期运行的稳定性和编码修复。（[实际效果与可靠性](reliability/)）
+- 工作类横向实测中多次排第一，「就是能用」、成品可交付是最一致的评价。弱项是日常生活任务、多 Bot 长期运行的稳定性和编码修复。11 月一位用户两周对照六款产品后，留下 Grok Bot 做「有变化才出声」的监控和催款草稿，问题是夜间请求 30 分钟过期后任务悄悄不执行。（[实际效果与可靠性](reliability/)、[持续执行](continuous-execution/)）
 - 用户看不到、也选不了模型：系统按任务在 xAI 第一方模型和第三方模型间路由。第三方对底层模型的说法互相矛盾。（[模型](models/)）
 
 ## 定位
@@ -60,6 +60,7 @@ description: >
 | 2026-11-06 | 更新日志最新版本 v0.79.3（本库所收版本） | [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}}) |
 | 2026-11-11 | Grok Bot 1.0：多人协作、主动、能力提升；Team Bot 面向 Team 与 Enterprise，会议面向 Team、Enterprise 与 Ultra | [Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}}) |
 | 2026-11-12 | Microsoft Teams 渠道文档；同日 xAI 支持答复 NewCore，管理员可关闭 Proactive messages | [文档：Microsoft Teams]({{< relref "/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams" >}})、[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}}) |
+| 2026-11-14 | YC 发表核心团队访谈：三条设计原则、内部各职能的 Team Bot 用法、信任分三步 | [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}}) |
 | 2026-11-16 | 官方发布会计团队五个 Team Bot 的用例 | [会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}}) |
 | 2026-11-17 | NewCore 公开 Bot 在无人对话时读取已连接应用的记录 | [NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}}) |
 | 2026-11-19 | 主动出手文档：关闭通知不等于关闭检查 | [文档：主动出手]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}}) |
@@ -98,3 +99,4 @@ description: >
 - 电话功能的官方说明；Tesla 车载集成的形态；会议转录的保存与参会者同意。
 - 用户自己的实测（`exploration/` 为空）、1.0 之后的独立实测和数周以上的长期使用记录。
 - Forter 数据中「Grok（xAI）」是否等于 Grok Bot。
+- 核心团队访谈的录制日期：访谈称 Team Bots「大约两周前」推出，官方 Team Bots 公开 beta 是 2026-09-28，与 11-14 的发表日相差一个多月。

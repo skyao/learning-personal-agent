@@ -2,8 +2,8 @@
 title: "Grok Bot：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-11-30
+sourcesUntil: 2026-11-29
 description: >
   Grok Bot 给每个用户一台位于美国的 Cursor 云端 Firecracker 微虚拟机，同一用户的所有 Bot 共用这台计算机，共享文件、浏览器会话和登录状态，各 Bot 只有各自的屏幕；空闲休眠、按需唤醒，持久磁盘跨重建保留，装过的软件包不保留。
 ---
@@ -247,6 +247,15 @@ Cursor 不安装、不运营也不监控客户的网络客户端。
 
 推断：浏览器配置文件重置、并行变慢、屏幕被占满导致操作失败（更新日志中的那条修复），都指向同一个设计取舍：一个用户的所有 Bot 挤在一台计算机上。官方后续的修复集中在登录状态保留、屏幕释放和崩溃恢复，与这些报告的问题对得上，但资料不足以判断问题是否已经解决。
 
+## 核心团队的说法：Bot 是组织单位，给它一台电脑
+
+2026-11-14 发表的 YC 访谈里，核心团队成员 Roman Ugarte 讲了三条设计原则：工作以 Bot 而不是聊天或文件为组织单位；Bot 用和人相同的工具，有自己的电脑，「我们每天工作并不是靠 MCP」；Bot 始终在线，主动带着想法或可分担的事来找人。产品最初是约七周做出的内部原型（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
+
+- 编码任务中 Bot 可以启动 Cursor Cloud Agent。后者另有自己的虚拟机，可在上面运行 Grok Bot 应用做原型，带回视频和截图。
+- 桌面应用是 Electron。团队用依赖图检查（写成 lint 规则）禁止主进程与渲染进程的代码互相导入，把性能规则交给静态分析而不是代码评审。
+
+访谈说的「自己的电脑」与文档「每个用户一台、所有 Bot 共用」写法不同。同期的独立实测确认是共用：为一个 Bot 登录的账户，所有 Bot 都能用（[Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。推断：访谈说的是 Bot 有一台电脑可用，不是每个 Bot 一台。
+
 ## 资料缺口
 
 - 计算机的规格：CPU、内存、磁盘容量、屏幕数上限；官方没有公布，社区只有「配置很高」的评价。
@@ -289,3 +298,8 @@ Cursor 不安装、不运营也不监控客户的网络客户端。
 - [文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})、[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})：Team Bot 的共享计算机。
 - [文档：Okta FastPass]({{< relref "/docs/grok-bot/sources/official/2026-11-11-xai-docs-okta-fastpass" >}})：团队设置脚本与 Okta Verify 的实例。
 - [NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})、[Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})：社区拆解出的虚拟机、容器与宿主结构。
+
+**2026-11-30 增量**
+
+- [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：三条设计原则、Cursor Cloud Agent、Electron 桌面应用。
+- [Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})：共用计算机下登录状态对所有 Bot 开放。

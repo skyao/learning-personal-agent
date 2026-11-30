@@ -2,8 +2,8 @@
 title: "Grok Bot：模型"
 linkTitle: "模型"
 weight: 70
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-11-30
+sourcesUntil: 2026-11-29
 description: >
   Grok Bot 不绑定单一模型，由系统为每个任务挑选后端模型（xAI 第一方模型或子处理方名单上的第三方模型）。用户看不到、选不了，也屏蔽不了某个模型。具体用的是哪个模型，第三方说法互相矛盾：有说 Grok 4.7 的，也有说 Claude Opus 5.5 的。
 ---
@@ -93,6 +93,8 @@ Peter Piekarczyk 的博客文章大部分转述自 Cursor 的 Lee Robinson 关�
 - **The X Subscription 发布稿**说的是 Grok 模型用量池在 Grok 和 Cursor 之间共享；第三方模型在 Premium 及以上档位「仍可在 Cursor 中使用」，按 API 标价单独计费（[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})）。这条说的是 Cursor，没有说 Grok Bot 能否用第三方模型或如何计费。
 - **Latent Space 的作者**在 beta 期称 Grok Bot 没有模型选择器，「Grok Bot 在幕后做路由决定」，想为简单工作选小而快的模型而做不到（[Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})）。他的办法是在 Bot 的虚拟机里装上 Claude Code、Codex 和 Grok Build CLI，让一个「智能体工程师」Bot 按任务分派：视觉、设计和前端给 Claude Code，调试和细致读码给 Codex，简单任务给 Grok Build CLI。这是用户自己在 Bot 的计算机上搭的路由，不是 Grok Bot 自身的模型选择。
 
+2026-11 下旬的两篇对照同样没有点名：Offhand 的模型一格写「未说明，由 Cursor 选择」（[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）；AI Engineer Insights 转述官方安全页，称每个请求路由到第一方或第三方模型，所用模型不显示（[AI Engineer Insights：Muse 的 9 款替代品]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。核心团队访谈只提到「模型团队和框架团队」在考虑安全，也没有说用哪个模型（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
+
 ## 资料缺口
 
 - 第一方模型的名称与版本（Grok 4.7 是否、何时用于 Grok Bot），以及第一方与第三方模型的分配规则或比例。
@@ -130,3 +132,7 @@ Peter Piekarczyk 的博客文章大部分转述自 Cursor 的 Lee Robinson 关�
 
 - [Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})、[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})：1.0、编码委派与订阅中的模型说法。
 - [Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})：无模型选择器与用户自建的编码路由。
+
+**2026-11-30 增量**
+
+- [Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[AI Engineer Insights：Muse 的 9 款替代品]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：均未点名模型。

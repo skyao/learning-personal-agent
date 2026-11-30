@@ -2,8 +2,8 @@
 title: "Grok Bot：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-11-30
+sourcesUntil: 2026-11-29
 description: >
   Grok Bot 以自有的桌面和手机应用为主入口，用类似消息应用的聊天线程与多个 Bot 对话，另向外延伸到 X（X Chat 与帖子中 @bot）、Slack 和 Microsoft Teams，1.0 起还能加入 Meet、Zoom、Teams 会议；Bot 可认领一个永久的 mail.grokbot.com 邮箱，但非用户当场要求的外发邮件一律停在草稿，没有无人值守发送。
 ---
@@ -106,6 +106,12 @@ description: >
 - **电话**：更新日志 11-06 的条目有「通话卡片」「无人接听」、实时转写，以及「要把文本分享给正在进行的电话，卡片会询问『将此发送到你的通话？』」，说明 Bot 已有对外通话的能力（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。而特工宇宙 11-10 转述的投资人使用比较称 Grok Bot「和 Muse 能力相近，能对话，但不能替人打电话」（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。两者并存：官方没有发布稿或帮助文档说明电话功能的开放范围，可能尚未对所有用户开放。
 - **车载**：Not a Tesla App 2026-10-15 的报道提到「上个月 Tesla 将 Grok Bot 集成到其车辆中」，只有一句（[Not a Tesla App]({{< relref "/docs/grok-bot/sources/media/2026-10-15-notateslaapp-amazon-blocked" >}})）。库中没有车载使用方式的资料。
 
+## 2026-11 的补充：X 私信、Slack 用法与电话
+
+- 访谈主持人 Garry Tan 提到 Grok Bot「已经内置在 X 的默认私信里」（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
+- Lauren Tan 主要在 Slack 线程和 X 上与 Bot 工作。Bot 有各自的 Slack 身份，Bot 之间也在 Slack 里对话，人能看到；只为个人服务的 Bot（如帮她选午餐的）不加入 Slack。客户成功团队把 Team Bot 放进 Slack，处理每分钟数百条客户消息，分流给合适的负责人（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
+- Offhand 对照表的电话一格写「可在应用内呼叫它，它替你给企业打电话，仅限美国」；@bot on X 不在欧洲经济区、英国和澳大利亚提供（[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。这补上了电话渠道的一点信息，但它转述自厂商页面，没有给出处页。
+
 ## 资料缺口
 
 - 电话功能的官方说明：开放范围、能否拨打商家或个人、如何向对方披露 AI 身份、是否计入用量；特工宇宙「不能替人打电话」的说法与更新日志不一致。
@@ -148,3 +154,8 @@ description: >
 - [文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})、[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})：会议渠道。
 - [文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})：Slack 的访问规则。
 - [UC Today：Autopilot 与个人智能体]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})：各家进不进 Teams 的对照。
+
+**2026-11-30 增量**
+
+- [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：X 默认私信、Slack 中的 Bot 身份与客户成功用法。
+- [Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：电话仅限美国、@bot 的地区限制。

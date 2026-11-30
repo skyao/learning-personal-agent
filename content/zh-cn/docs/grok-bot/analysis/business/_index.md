@@ -2,8 +2,8 @@
 title: "Grok Bot：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-11-30
+sourcesUntil: 2026-11-29
 description: >
   Grok Bot 不单独收费，捆绑在 X、Cursor 和 SuperGrok 的订阅里，用量超出部分按量计费，同时以 Team Bots 和 Enterprise 功能面向企业；规模数字只有官方的「数千家组织」「数百万个 Bot」和第三方的日活估计，Musk 在 2026-11-01 承认服务成本相对收入「高得不可持续」并收紧了用量。
 ---
@@ -109,6 +109,25 @@ Musk 还在 2026-10-15 回复亚马逊拦截 Grok 购物 Bot 一事时说「也�
 
 推断：Musk 11-01 承认成本过高之后，1.0 没有调价，而是把新功能放进 Team、Enterprise 与高档个人套餐。从这些安排看，xAI 可能希望靠团队席位提高单用户收入，而不是在个人档位上提价。资料中没有收入数字，这一点无法验证。
 
+## 核心团队访谈：内部采用与小企业
+
+访谈给出的是用例和团队自述，没有用户数或收入（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）：
+
+- 内部用法覆盖多个职能：市场团队让 Bot 管 Google Ads、Facebook Ads 的 A/B 测试，与设计 Bot 协作；数据团队的 Databot 回答分析请求；客户成功团队用 Team Bot 分流每分钟数百条客户消息；另有支持和供应商采购。
+- 主持人转述，最早着迷的用户里有小企业，因为它们最难招人。Ugarte 称大小企业都对「Bot 有身份」感兴趣，让最懂问题的领域专家把 Bot 当学徒带。
+- 团队称内部反馈呈「钟形曲线」：最拥抱 AI 和最不拥抱 AI 的人都喜欢 Grok Bot。没有获得内部产品市场契合的功能不发布。
+- 访谈称团队成员 Lauren Tan 每月提交约 4,000 个 PR。这是她在 Cursor 上的工程产出，不是 Grok Bot 的产品数据。
+
+## 购物测试中的 Grok Bot
+
+a16z 与 The Prompting Company 在 2026-10-22 至 11-08 对 Grok Bot、Muse、Instinct、Dots 做了 11,307 次运行，共 1,270 个提示（[a16z：B2A 经济]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）：
+
+- Grok Bot 在 17.5% 的运行中链接到 Amazon，另三款都不超过 1.6%；Muse 偏向 Walmart（26%）和 Best Buy（22%）。作者预计这类偏好会随零售合作加强。
+- 在一组 Amazon 结账测试里，Grok Bot 每次都走到了购物车，另三款全部被拦截。
+- 一次运行中，Grok Bot 放弃 200 美元的 Sonos 链接，改选 250 美元的授权经销商，理由是保修。
+
+测试本身以四款合计的统计为主，Grok Bot 不是主要对象，单列的数字只有上面几项。
+
 ## 资料缺口
 
 - 官方的用户数、日活、付费人数、Grok Bot 单独的收入；「数千家组织」「数百万个 Bot」的口径。
@@ -148,3 +167,8 @@ Musk 还在 2026-10-15 回复亚马逊拦截 Grok 购物 Bot 一事时说「也�
 - [Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})：1.0 的团队化与订阅捆绑。
 - [Forter：购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[Forter：黑五智能体订单]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})：Forter 智能体订单份额。
 - [UC Today：Autopilot 与个人智能体]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})、[Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})：第三方对定位与客户证据的评价。
+
+**2026-11-30 增量**
+
+- [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：内部用例、小企业、产品纪律。
+- [a16z：B2A 经济]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：购物测试中 Grok Bot 的商家偏好与结账结果。

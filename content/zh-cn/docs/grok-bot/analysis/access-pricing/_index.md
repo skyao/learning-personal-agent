@@ -2,8 +2,8 @@
 title: "Grok Bot：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-11-30
+sourcesUntil: 2026-11-29
 description: >
   Grok Bot 没有单独的订阅，一直作为套餐权益提供：先随 Cursor 与 SuperGrok 套餐，2026-10-12 起新客户改从 The X Subscription 的 Premium（每月 30 美元）、Super（100 美元）、Ultra（200 美元）入手，用量与 Cursor、Grok 应用共用每周池；2026-11-11 的 1.0 把 Team Bot 和会议限定在 Team、Enterprise 等档位。用量上限是用户最集中的抱怨，11 月初 Musk 以成本「高得不可持续」为由收紧了限额。
 ---
@@ -129,6 +129,8 @@ Grok Bot 没有单独订阅，因此也没有单独的退款路径。The X Subsc
 
 LaoZhang AI Blog 指出，Muse、Duet、Grok Bot、dots 四款都没有公布每个价格能买到多少智能体工作。按入门价比较，Muse 0 美元，Duet 20 美元，Grok Bot 30 美元，dots 100 美元（[四款智能体入门成本]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})）。AI应用与大模型提醒，Grok Bot 涉及套餐捆绑，不能把整份套餐收入都算到 Bot 头上（[AI应用与大模型]({{< relref "/docs/industry/sources/community/2026-11-01-aiyingyong-grok-muse-dots" >}})）。
 
+2026-11 下旬的几篇第三方对照与官方价格一致：Premium 每月 30 美元、Super 100 美元、Ultra 200 美元，含每周用量，超出部分按 token 成本计费（[AI Engineer Insights：Muse 的 9 款替代品]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[Timeline：如何搭建个人 AI 助手]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})、[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。Timeline 一文称 2026-10 起 xAI 停止独立的 SuperGrok 注册，与 10-12 的 X Subscription 发布对得上。AI Engineer Insights 同一页里既写「2026-08-11 以 beta 发布」，又写「已面向 Teams 与 Enterprise 全面开放」，两种口径并存。
+
 ## 资料缺口
 
 - x.ai/pricing 定价页本身（10-12 发布稿已给出月价，年付价格、税费和各地区价格仍只有第三方说法）。
@@ -169,3 +171,7 @@ LaoZhang AI Blog 指出，Muse、Duet、Grok Bot、dots 四款都没有公布每
 - [The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})：The X Subscription 官方价格、团队席位与切换。
 - [Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})、[文档：Okta FastPass]({{< relref "/docs/grok-bot/sources/official/2026-11-11-xai-docs-okta-fastpass" >}})、[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})、[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})：1.0 后各功能的档位。
 - [Timeline：按位置省额度]({{< relref "/docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota" >}})：例程消耗周额度的用户账目。
+
+**2026-11-30 增量**
+
+- [AI Engineer Insights：Muse 的 9 款替代品]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[Timeline：如何搭建个人 AI 助手]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})、[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})：第三方价格与官方一致。

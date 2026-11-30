@@ -2,8 +2,8 @@
 title: "Grok Bot：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-11-30
+sourcesUntil: 2026-11-29
 description: >
   Grok Bot 的安全设计以「Bot 以成员身份行事 + 独立审查模型 Auto Review + 审批卡」为核心，凭证经 Vault 与安全表单填入而不让模型看到；但同一用户的所有 Bot 共用一台云端电脑，官方明说 Bot 之间不是安全边界，已发生把银行数据发到公司 Slack 的事件和 Web Bot Auth 签名可被伪造的漏洞报告；2026-11 又有安全公司报告从沙箱逃逸到虚拟机 root 的漏洞链（八个漏洞，75 天未修复、厂商未回复），以及 Bot 在无人对话时自行读取已连接应用的记录。
 ---
@@ -186,6 +186,17 @@ NewCore 是做 MCP 网关的公司，文章结论部分带有产品推广，调�
 
 推断：这份报告和 Profero 的报告指向同一个问题。Auto Review 和审批卡只管写操作，读取默认放行；而主动功能让 Bot 在用户不在场时自己决定去读什么，用户在聊天里也看不到这些后台轮次。目前读取量可能只能靠外部网关来观察和限制。
 
+## 核心团队谈身份、信任与多人协作
+
+2026-11-14 的访谈给出了团队自己的思路，没有机制细节（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）：
+
+- Ugarte 说身份与权限是「全行业的问题」，还没有人有银弹。Grok Bot 的做法是像对待新员工：给一台电脑和凭证，按角色和入职时间限定范围，随着信任建立再扩大。Bot 有负责人、管理员，可邀请协作者。
+- 信任分三步：先只读（例如数据团队的 Databot 只有数据库读权限，在 Slack 里回答分析请求），再能行动、从头到尾承担任务，最后拥有一整份工作职责。Ugarte 说「第三步我们离得还很远」。
+- 多人线程是尚未解决的问题：Bot 不知道该听谁的、谁是领域专家、谁有决策权。Ugarte 的说法是「模型不是这么训练的，框架也不是这么搭建的」。
+- Lauren Tan 让自己的 agent 自行合并 PR、不读内容，靠代码库里的护栏、静态分析和 agents.md；基础设施和数据库部署仍保留人工。这是她个人的工程工作流，不是 Grok Bot 的产品设置。
+
+独立实测的描述与 Auto Review 一致：默认由 Grok Bot 自己判断哪些动作安全，大多数动作不问用户；可以用自然语言加规则，如「发送任何外部邮件前先问我」，也可以把检查整个关掉（[Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。Offhand 对照表写作「审查标记时由模型检查风险动作，加上你的规则」，登录和付款时把电脑交给用户接管（[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。
+
 ## 资料缺口
 
 - 厂商对 Profero 漏洞链和 NewCore 后台读取报告的回应、修复时间；个人用户能否自己关闭后台检查。
@@ -227,3 +238,8 @@ NewCore 是做 MCP 网关的公司，文章结论部分带有产品推广，调�
 - [文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})、[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})：Team Bot 角色、共享连接器与审批。
 - [文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})、[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})：11 月重述的 Auto Review 与凭证规则。
 - [文档：Okta FastPass]({{< relref "/docs/grok-bot/sources/official/2026-11-11-xai-docs-okta-fastpass" >}})、[会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}})、[UC Today：Autopilot 与个人智能体]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})：Okta、会计权限设计、目录身份对照。
+
+**2026-11-30 增量**
+
+- [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：核心团队谈身份、信任阶梯、多人线程。
+- [Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})、[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：默认自判、自然语言规则、接管登录与付款。

@@ -2,8 +2,8 @@
 title: "Grok Bot：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-11-30
+sourcesUntil: 2026-11-29
 description: >
   Grok Bot 的记忆按 Bot 隔离，只有姓名、时区等少数事实全账号共享；记忆由 Bot 自行决定保存，个人 Bot 没有记忆管理界面，查看、纠正、删除都靠聊天；Team Bot 为每个用户分别保存记忆，面向全队的「学到的内容」须经管理者批准才共享。
 ---
@@ -102,6 +102,12 @@ NewCore 的报告暴露了记忆的一个盲区。作者问 Bot 前一晚是否�
 
 记忆功能本身也有过问题：v0.78.1（2026-10-27）修复了「同时对同一记忆进行两次保存」会互相覆盖的问题（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 
+## 2026-11 的补充：教任务与「代码库就是记忆」
+
+- 「教任务」（Teach a Task）可录下用户最长 10 分钟的操作，转成可复用的技能。一位用户只录了一次自己查看三家竞品定价页的过程，之后交给例程（[Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。
+- 第三方对照表把记忆写为「每个 Bot 各一份」，与官方文档一致（[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。
+- 访谈中核心团队成员 Lauren Tan 说「你的代码库就是一种记忆」：工程项目的上下文放在 Slack 线程和代码库里的技能、agents.md 中，不全靠 Bot 记忆。多个 Bot 怎么分工由用户决定，可以按客户横向分，也可以按职能纵向分（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
+
 ## 资料缺口
 
 - 记忆的存放位置、保存期限，以及是否用于训练，都缺官方说明。帮助文档只写「后端保留遵循适用的 Cursor 条款」；存储细节只有 Peter Piekarczyk 的二手整理。
@@ -123,3 +129,9 @@ NewCore 的报告暴露了记忆的一个盲区。作者问 Bot 前一晚是否�
 - [文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})：记忆的共享范围与守则。
 - [会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}})：Notion 操作手册作为团队知识。
 - [NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})：后台轮次不在 Bot 的记忆里。
+
+**2026-11-30 增量**
+
+- [Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})：教任务。
+- [Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：每个 Bot 各一份记忆。
+- [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：代码库作为项目上下文、多 Bot 的分工方式。

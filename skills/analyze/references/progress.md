@@ -13,7 +13,7 @@
 | muse | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 11-28 | 12-03 | 12-04 | 12-04 | 12-04 | 12-03 |
 | dots | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 |
 | claude-duet | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | — | 12-03 | — | 12-03 | — | 12-03 |
-| grok-bot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
+| grok-bot | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-28 | 11-29 | 11-29 | 11-28 | 11-29 | 11-29 | 11-29 |
 | manus-cue | 11-10 | 11-10 | — | 11-10 | 11-10 | 11-10 | — | — | 11-10 | — | 11-10 | 11-10 | 11-10 |
 | lingguang | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | — | — | — | 11-10 | — | — | 11-10 | 11-10 |
 | today | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
@@ -173,6 +173,8 @@
 | 2026-12-04 | claude-duet | 与本机的连接：「Message to Claude」转交电脑上的 Claude 会话、引导中「连接你的计算机」、桌面应用入口的官方说明；产品负责人所说「全局编排器」的进展 | /docs/claude-duet/sources/community/2026-11-18-claude-duet-review-4spot、/docs/claude-duet/sources/community/2026-11-11-nocode-mba-duet-review；Karan Ahuja 的 X 帖经 /docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs 转述 |
 | 2026-12-04 | claude-duet | 定时任务与巡检的规则：无人回应多久暂停、如何恢复；定时任务能否用自定义连接器；排定任务中哪些步骤可不经确认执行；检查频率上限 | /docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day（产品简介「约一周」原文未收）、/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet、/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks |
 | 2026-12-04 | claude-duet | 推广额度的使用情况与 12-31 之后的安排；美国以外地区是否有对应补偿；限额重置加到四次的官方说明 | /docs/claude-duet/sources/official/2026-11-23-help-promotional-credit、/docs/claude-duet/sources/community/2026-12-02-jovin-duet-usage-resets |
+| 2026-11-30 | grok-bot | 夜间请求过期后如何告知用户（实测作者事后才发现任务未执行）；「下次始终允许」规则的管理位置 | /docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet |
+| 2026-11-30 | grok-bot | 核心团队访谈的录制日期；连接器数量（Offhand「约 400」是自家实测所见）与电话「仅限美国」的官方出处 | /docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers、/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side |
 
 ## 分析中发现的资料页问题
 
@@ -320,3 +322,6 @@
 | 2026-12-04 | /docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared | products 含 gemini-spark，但原文「Spark」「Task」出现 0 次，只讲 Gemini 应用整体的订阅倍数与定时操作；写于 11-15，「定时操作属于付费档」在 11-17 后已过时 | 待收集一侧判断是否保留 gemini-spark；分析中作为 Gemini 整体口径引用并注明过时 |
 | 2026-12-04 | /docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks | tags 只有「安全」，正文还涉及记忆与上下文（Task 线程与 Google Tasks 清单之别）、连接器（Workspace 单一连接）、开放与价格（地区限制） | 待收集一侧补标签 |
 | 2026-12-04 | /docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan | 12-03 更新版仍写 Tasks in Gemini 只在 AI Pro 与 Ultra 上、「免费应用或 AI Plus 上没有」，与官方 11-17 六国免费、12-02 起 190 国免费不符；收录说明未提示 | 待收集一侧在收录说明注明该说法与官方不符；Gemini Spark 分析中注明 |
+| 2026-11-30 | /docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers | 访谈称 Team Bots「大约两周前」推出，官方 Team Bots 公开 beta 是 2026-09-28，页面日期 11-14 可能是发表日而非录制日；dateNote 未说明录制时间 | 待收集一侧核对录制日期，补进 dateNote |
+| 2026-11-30 | /docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers | tags 只有「持续执行、运行环境」，正文大量涉及安全（身份与信任）、交互渠道（Slack、X 私信）、商业与规模（内部用例） | 待收集一侧补标签 |
+| 2026-11-30 | /docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers | 转录稿有多处疑误（Slack chart、shared launch bot 等），译注已逐处标出；同姓的 Lauren Tan（团队）与 Garry Tan（主持人）在摘要里都写作「Tan」 | 无需改：译注已标；分析中写全名区分 |
