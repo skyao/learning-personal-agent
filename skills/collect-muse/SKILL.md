@@ -13,7 +13,7 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/muse/` |
 | 发布日期 | 2026-09-08（美国） |
-| 最后收集日期 | 2026-11-29（22:16 轮次：新收社区 2 篇——えま文件格式实测（11-30 JST，PDF／幻灯片／表格／Word 四种格式均可生成并打开核对）、えま黑五复盘（11-30 JST，Forter 53% 与店家分化对照）；官方无新文；Forter 活页更新至 11 月 22–28 日 53%／229 美元，库中快照仍为 11-26（52%／220 美元），本轮不更新）；2026-11-29（10:16 轮次：新收社区 2 篇——aihomebuilding 数字遗产分析（11-28，Catherine Chen）、えま购物指令写法对照实测（11-29 JST）；官方无新文；Wardle OBTS 演讲幻灯片与录像仍未发布）；2026-11-28（22:16 轮次：新收社区 4 篇——えま确认边界实测（11-29 JST，OpenTable 最终按钮前无确认、Threads 测试帖无删除功能）、えま云浏览器双出口实测（11-28 JST，Environment 1 Cloudflare AS13335、Environment 2 plala/AS4713）、aihomebuilding 撤销梯子分析（11-28）、museexplained Muse 专属邮箱核查（11-22）；官方无新文）；2026-11-28（10:16 轮次：新收 3 篇——媒体 1 篇（allthingsmuse 购物订单取消，CNBC 2026-11-27 报道为底稿，CNBC 原文地址未核实未填 basedOnUrl）、社区 2 篇（museexplained 英国责任上限 ★、The AI Salon 沃尔玛黑五实测）；官方无新文）；2026-11-27（22:16 轮次：muse 2 篇、industry 1 篇——社区 2 篇：えま《Museはどうやって稼ぐのか》（11-28 JST，财报电话会官方表述的手续费模式独立分析）；Isle of Man 信息专员《Consumer facing agentic AI》（11-27，★，英国 ICO 自愿监测与报告安排、GPA 决议）；industry 1 篇：OpenClaw《Introducing ShellBench》（11-24，100 个日常任务基准，Muse Wonder Full 47.4%）） |
+| 最后收集日期 | 2026-11-30（10:16 轮次：新收 3 篇——媒体 2 篇（路透社节日购物实测 11-30 ★，经 wixx.com 全文转载；Stocktwits 下载量破 2000 万 11-30，J.P. Morgan／Sensor Tower 第三方估计）、社区 1 篇（aihomebuilding 18 岁门槛与孩子 11-29）；官方无新文（Newsroom AI 标签页最新仍为 11-18 Loblaw；muse.ai/blog 与研究博客列表页直接下载失败，改用检索核对，11 月仍仅 11-09 Ember 与 11-06 特化模型两篇；gradually.ai 变更日志最新仍为 11-24 英国上线稿）；Instagram DM 11-24 TechCrunch 原文已在库中；Forter 活页窗口滚至 11-23–29，53%／229 美元、90 天 47%／237 美元，库中快照不更新）；2026-11-29（22:16 轮次：新收社区 2 篇——えま文件格式实测（11-30 JST，PDF／幻灯片／表格／Word 四种格式均可生成并打开核对）、えま黑五复盘（11-30 JST，Forter 53% 与店家分化对照）；官方无新文；Forter 活页更新至 11 月 22–28 日 53%／229 美元，库中快照仍为 11-26（52%／220 美元），本轮不更新）；2026-11-29（10:16 轮次：新收社区 2 篇——aihomebuilding 数字遗产分析（11-28，Catherine Chen）、えま购物指令写法对照实测（11-29 JST）；官方无新文；Wardle OBTS 演讲幻灯片与录像仍未发布）；2026-11-28（22:16 轮次：新收社区 4 篇——えま确认边界实测（11-29 JST，OpenTable 最终按钮前无确认、Threads 测试帖无删除功能）、えま云浏览器双出口实测（11-28 JST，Environment 1 Cloudflare AS13335、Environment 2 plala/AS4713）、aihomebuilding 撤销梯子分析（11-28）、museexplained Muse 专属邮箱核查（11-22）；官方无新文）；2026-11-28（10:16 轮次：新收 3 篇——媒体 1 篇（allthingsmuse 购物订单取消，CNBC 2026-11-27 报道为底稿，CNBC 原文地址未核实未填 basedOnUrl）、社区 2 篇（museexplained 英国责任上限 ★、The AI Salon 沃尔玛黑五实测）；官方无新文）；2026-11-27（22:16 轮次：muse 2 篇、industry 1 篇——社区 2 篇：えま《Museはどうやって稼ぐのか》（11-28 JST，财报电话会官方表述的手续费模式独立分析）；Isle of Man 信息专员《Consumer facing agentic AI》（11-27，★，英国 ICO 自愿监测与报告安排、GPA 决议）；industry 1 篇：OpenClaw《Introducing ShellBench》（11-24，100 个日常任务基准，Muse Wonder Full 47.4%）） |
 | 页面格式 | 与所有产品一致，见 collect-sources 的 source-page.md「页面正文」。第一阶段直接翻译的旧页面已于 2026-11-06 补上内容摘要、保留理由和分隔线（用户 2026-11-06 要求） |
 
 ## 收录范围
@@ -683,6 +683,20 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 | martechai 亚马逊谈判稿（2026-11-29） | 不收：已收 TechCrunch 11-25 稿同一事件的转述，无新信息 |
 | aitoolranked Forter 黑五稿（2026-11-29） | 不收：Forter 数据页的聚合转述，无一手内容 |
 | Forter 活页更新（2026-11-29：近 7 天 53%／90 天 47%／平均订单 229 美元） | 本轮不更新库中快照（2026-11-26：52%／220 美元）；变化幅度小，按此前轮次做法只在报告中注明 |
+| Reuters「Can an AI shopping assistant make Santa's job easier?」（Arriana McLymore，2026-11-30） | 收：媒体类，★；节日购物一手实测（200 美元预算、11 次结账失败、到货 2/5），亚马逊／Target／Kohl's／Ulta／沃尔玛五家拦截方式与回应；路透社原站 401、Wayback 无快照，改用 wixx.com 全文转载（转载全文） |
+| Stocktwits「Meta's Alexandr Wang Flags Muse Growth」（Yuvraj Malik，2026-11-30） | 收：媒体类；下载量破 2000 万（J.P. Morgan 报告引 Sensor Tower，第三方估计、非官方口径）、前 1000 万近 40 天、后 1000 万约 28 天、11-22 单日 60 万次纪录；不触发 ★（非官方披露） |
+| aihomebuilding「Muse Is 18+. Your Kid Just Needs Your Unlocked Phone.」（Elena Vasquez，2026-11-29） | 收：社区类；年龄门槛独立分析：商店分级与条款矛盾（美国 Teen／英国 PEGI 12 对 18+）、无家长控制、审批无 PIN 或生物识别记录、记忆文件与非用户数据、Charm 玩具形态；作者声明无公开误用案例、路径为推理非实测；不触发 ★（与 11-15 健康数据审计同判） |
+| allthingsmuse「Muse Bought Holiday Gifts in a Reuters Test」（Icarus，2026-11-30） | 不收：已收 wixx.com 路透社全文转载同一事件的摘要，无新信息 |
+| aifrontierpost「Meta's Muse placed 53% of AI agents' Black Friday orders — and passed 20 million downloads」（2026-11-30） | 不收：Stocktwits 20M 下载与 Forter 53% 的合成转述，无新信息 |
+| えま Notion 連携ガイド／Slack 連携ガイド（2026-11-30 JST） | 不收：作者明言未连接、非实测，官方文档仕様紹介（用法指南） |
+| allthingsmuse「Muse for Journalists and Newsrooms」（2026-11-30） | 不收：Academy 提示词模板式用法课，无真实执行记录（与 People Ops、Creators 同判） |
+| allthingsmuse「Coached by Muse: Revenge by 55」（2026-11-24） | 不收：幻想足球日记，无可核查的 Muse 执行记录（与 11-10 同系列同判） |
+| allthingsmuse「Building a Media Brand with Muse: Issue #8」（2026-11-20） | 不收：窗口外；站点自身运营周记（与 Issue #6、#7 同判） |
+| MacRumors「Meta's Muse AI Agent Comes to Instagram DMs」（Juli Clover，2026-11-24） | 不收：已收 TechCrunch 同一事件，新增仅食谱清单等示例细节 |
+| explainx.ai、openaimaster.ai、pondero.ai、datastudios.org、vblogz 的 Instagram DM 稿（2026-11-24/26） | 不收：二手解说或案头整理，无一手实测；TechCrunch 原文已收 |
+| explainx.ai 电话代打解说（11-12，11-21 更新，11-24 更新） | 不收：无实测的解说，该事件已有 4 篇已收资料覆盖（与 11-21 轮次已判同类行同判） |
+| fatjoe.com「Meta Muse Stats November 2026」 | 不收：已收事件与财报口径的统计拼贴，无一手内容（与 11-19 轮次已判同类行同判） |
+| Forter 活页更新（2026-11-30：窗口 11-23–29，53%／90 天 47%／平均订单 229 美元，90 天均单 237 美元） | 本轮不更新库中快照（2026-11-26：52%／220 美元）；变化幅度小，按此前轮次做法只在报告中注明 |
 
 ## 对照旧笔记的判断（2026-11-06）
 
@@ -759,6 +773,7 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 - 2026-11-05 补跑：muse.ai/blog 列表页无新文章（最新仍为 11-02 赏金回顾）；Newsroom AI 标签页 11 月仅语音稿一篇。
 - 2026-11-27：列表页直接下载失败（curl exit 56，0 字节），browser.open 被控制平面拦截（control_plane_destination_blocked，勿重复请求）；改用检索核对，11 月仍仅 11-09 Ember（模型发布，不收）与 11-06 特化模型两篇，无新帖。muse.ai/blog 同日 browser.open 同样被拦截，改用检索核对，gradually.ai 的 Muse Changelog 显示 11 月无新博文（最新仍为 11-02 赏金回顾）。
 - 2026-11-27（22:16 轮次）：检索复核，11 月仍仅 11-09 Ember 与 11-06 特化模型两篇，无新帖；Newsroom 主站最新为 11-27 Instagram for TV（与 Muse 无关），英国上线两篇官方稿已在库中。
+- 2026-11-30：列表页直接下载失败（curl 000，0 字节），muse.ai/blog 同样失败；改用检索核对，11 月仍仅 11-09 Ember（模型发布，不收）与 11-06 特化模型两篇，无新帖；gradually.ai 的 Muse Changelog 显示最新仍为 11-24 英国上线稿。
 
 ### about.fb.com 抽取脚本
 
@@ -783,6 +798,10 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 
 - 旧根地址已 404，文章移至 `/guide/` 新地址（如手表页现为 `/guide/muse-on-apple-watch-and-wear-os/`）；仓库已收的两页 sourceUrl 本来就是 `/guide/` 形式，无需修复。
 - 该站三页承诺的复查（手表 11-19、Expedia 11-17、电话台账 11-20）截至 11-23 均未出现：手表页最后核查仍为 11-11、Expedia 页仍为 11-09、电话台账仍为 11-13；Wells Fargo 页承诺的 11-23 复查亦未出现（最后核查仍为 11-17，11-23 轮次核对）。
+
+### allthingsmuse（2026-11-30）
+
+- `/sitemap.xml` 返回 404 页，无站点地图；首页列出最新 4 篇，可据此核对当轮新文。
 
 ### えまのMuse活用ガイド（2026-11-22）
 
