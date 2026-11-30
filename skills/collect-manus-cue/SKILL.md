@@ -13,7 +13,7 @@ description: 收集 Manus Cue（Manus / Butterfly Effect）的资料时使用：
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/manus-cue/` |
 | 发布日期 | 2026-09-28（与 Manus 2.0 同日，抢先体验，凭邀请码） |
-| 最后收集日期 | 2026-11-29（新收 3 篇：社区 2——jxxy 韩章 Cue 上手教程（9-29 X 长文转载）、Rank Agents 文档型评测（11-20，★）；媒体 1——innovaTopia 日文实测（11-28，★）；博客最新仍为 11-20 游戏类文章；帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价；App Store 26.19.6（11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，介绍文字无变化）；2026-11-28（22:16 轮次：无新资料；已收奇点研究社实测页补 36氪转载 altUrls；App Store 26.19.6（约 11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，与上轮一致）；2026-11-28（10:16 轮次：无新资料；博客最新仍为 11-20 游戏类文章，帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价页）；2026-11-28（美东；增量：App Store 原文更新——内购新增 Cue Plus 20 美元、Cue Max 2000 美元一档不再列出、语言新增 Hebrew，旧译文移除待重译；补收 9–10 月实测 3 篇——社区：网易号念洲「第一轮实测」（原腾讯云版有反爬未收）、奇点研究社「Cue一周实测」（10-19，虎嗅转载）；媒体：极果（凤凰网大风号，节选 Cue 部分）；博客、帮助中心无 Cue 新文；Google Play 11-27 更新只改日期；11 月未见媒体新报道）；2026-11-10（增量：博客 sitemap 与帮助中心无新 Cue 资料；App Store 26.18.14（11-08）只是修复；媒体未见 11 月新报道）；2026-11-05（第一轮：官方 7 篇、媒体 2 篇、社区 1 篇；其中 5 篇是对照旧笔记 learning-ai-agent 的 Cue 资料索引补收的） |
+| 最后收集日期 | 2026-11-29（22:16 轮次：无新资料；博客最新仍为 11-20 游戏类文章；帮助中心 130 篇全量核对，11-10 之后更新的 7 篇（Black Friday、礼品卡、积分与支付类）正文均不提 Cue，会员定价页最新修改仍为 11-10；App Store 仍为 26.19.6（11-28，仅 Bug Fixes），介绍文字无变化，不更新页面；Google Play Updated Nov 29，介绍文字与已收页逐词一致，只改日期，不更新页面；Mac 桌面版 Homebrew cask 到 1.2.6，只有版本号，不收）；2026-11-29（新收 3 篇：社区 2——jxxy 韩章 Cue 上手教程（9-29 X 长文转载）、Rank Agents 文档型评测（11-20，★）；媒体 1——innovaTopia 日文实测（11-28，★）；博客最新仍为 11-20 游戏类文章；帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价；App Store 26.19.6（11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，介绍文字无变化）；2026-11-28（22:16 轮次：无新资料；已收奇点研究社实测页补 36氪转载 altUrls；App Store 26.19.6（约 11-28）仅 Bug Fixes，不更新页面；Google Play Updated Nov 27，与上轮一致）；2026-11-28（10:16 轮次：无新资料；博客最新仍为 11-20 游戏类文章，帮助中心 130 篇中提到 Cue 的最新修改仍为 11-10 会员定价页）；2026-11-28（美东；增量：App Store 原文更新——内购新增 Cue Plus 20 美元、Cue Max 2000 美元一档不再列出、语言新增 Hebrew，旧译文移除待重译；补收 9–10 月实测 3 篇——社区：网易号念洲「第一轮实测」（原腾讯云版有反爬未收）、奇点研究社「Cue一周实测」（10-19，虎嗅转载）；媒体：极果（凤凰网大风号，节选 Cue 部分）；博客、帮助中心无 Cue 新文；Google Play 11-27 更新只改日期；11 月未见媒体新报道）；2026-11-10（增量：博客 sitemap 与帮助中心无新 Cue 资料；App Store 26.18.14（11-08）只是修复；媒体未见 11 月新报道）；2026-11-05（第一轮：官方 7 篇、媒体 2 篇、社区 1 篇；其中 5 篇是对照旧笔记 learning-ai-agent 的 Cue 资料索引补收的） |
 | 实测材料 | 没有：旧笔记 learning-ai-agent 的 `agents/personal/cue/` 是 2026-10-21 至 10-26 的资料阅读与实验方案，作者注明没有账号实测，不迁入 |
 
 从一开始就按新流程：外文原文存 `original.md`，资料页只写摘要与保留理由，不翻译。
@@ -43,6 +43,7 @@ description: 收集 Manus Cue（Manus / Butterfly Effect）的资料时使用：
 
 - `help.cue.im`、`docs.cue.im` 不存在（2026-11-05）。
 - 帮助中心里讲 Cue 的内容大多不在分类列表中，而是散在通用文章里的「Cue」小节（会员定价、Skills、取消订阅、退款、Mail Manus、账号删除、数据保留），另有专讲 Cue 的「Can I connect multiple messaging agents at once in Cue?」。分类列表找不到时，用网页检索 `site:help.manus.im Cue`，或对照旧笔记 learning-ai-agent 的 `agents/personal/cue/references/`。
+- 帮助中心各分类页有 JSON 接口：`https://help.manus.im/en/collections/<id>.json`，返回 `articleCount` 与 `articleSummaries`（含 `lastUpdatedDate`、`url`）；billing 与 feature 两个分类下有子分类，需再拉子分类 JSON 才能全量。2026-11-29 轮次用此法全量核对为 130 篇，与帮助中心首页一致；11-10 之后更新的文章逐篇下载正文核对是否提到 Cue。
 - 帮助中心和博客有中文版（`help.manus.im/zh-CN/…`、`manus.im/zh-cn/blog/…`），按同一内容的不同语言版本处理，记入 `altUrls`。
 - 以后检查新官方资料：Manus 博客列表与 Wayback CDX（`url=manus.im/blog/&matchType=prefix`），帮助中心各分类中带「Cue」的文章。
 - 博客列表页 `manus.im/blog` 的内嵌数据里，每篇有 `recordUid`（slug）和 `createdAt` / `updatedAt`（`"seconds":"$n<Unix 秒>"`），用正则一次列出按日期排序的文章，比逐篇下载省事。`manus.im/sitemap.xml` 没有 lastmod。博客每页导航都有指向 cue.im 的链接，按「Cue」计数时每页至少 2 次，不能当作提到 Cue 的依据（2026-11-28）。
@@ -103,6 +104,16 @@ description: 收集 Manus Cue（Manus / Butterfly Effect）的资料时使用：
 | toolworthy.ai「Cue by Manus Review」（2026-11-28 更新） | 仍不收：SEO 工具站，复述发布文与官方页面，无实测（与既有判断一致） |
 | 帮助中心新增：Pro 礼品卡（18529982，11-20）、Black Friday 优惠（18542127，11-24） | 不收：Manus 本体促销，不提 Cue |
 | Manus 博客 11-20 三篇游戏类文章（多人游戏、3D 游戏、AI 角色生成器） | 不收：Game Dev（Manus 本体功能），与 Cue 无关 |
+| 帮助中心 11-16/11-17 更新的积分与支付类文章 4 篇（13570051、11711097、12268225、11813630、11711089） | 不收：Manus 本体计费内容，正文均不提 Cue（2026-11-29 22:16 轮次逐篇下载核对） |
+| 柴亮太のAI最前線「ManusのCueに何を任せる？」（ai.ros.co.jp，2026-11-29，日文） | 不收：评论文章，作者明确未登录 Cue、未实测；依据已收的官方资料、隐私政策与 innovaTopia 实测展开委任边界的讨论，无新事实；兼带自家 MyCall 产品引流 |
+| digitaledgelab2026.blogspot.com「Manus Cue: The AI Agent With Its Own Phone, Email and Wallet」（11 月） | 不收：依据官方资料整理的二手指南，无自己的实测 |
+| vestra.ai「Always-on AI agents compared」（11-29）、「Can an AI agent have its own phone number and email?」（11-23） | 不收：竞品厂商的多产品对照，属 industry 范围，已报主对话由 industry 轮次判断 |
+| rankagents.app「Grok Bot alternatives, November 2026」（11-23） | 不收：Grok Bot 替代品指南，Cue 只占一节，转述官方页面；属多产品对照，已报主对话 |
+| 10ex.ai「Every Personal AI Agent That Launched in 2026」 | 不收：多产品上线时间线汇总，属 industry 范围，已报主对话 |
+| mausbot.com「Cue by Manus alternative: open source, no invite code」 | 不收：开源竞品 MausBot 的推广对照页 |
+| pkgstory.dev manus-cue（Homebrew cask，1.2.6，11-29） | 不收：只有版本号（2026-11-29 22:16 轮次核对：1.2.4–1.2.6 为 11-27–11-29 的三次更新） |
+| aitube.vip「实测：Manus 都有什么变化」（2026-11-16） | 不收：AI 资源站的 2.0 汇总，Cue 一节复述发布文；实测的是 Manus 本体游戏开发 |
+| instantmaxai.com Manus Studio 实测（电脑王阿達，11-27） | 不收：测的是 Manus Studio（Manus 本体），不提 Cue |
 
 ## 已知问题
 
