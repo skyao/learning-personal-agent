@@ -13,7 +13,7 @@ description: 收集 Grok Bot（SpaceXAI / xAI，经 Cursor 交付）的资料时
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/grok-bot/` |
 | 发布日期 | 2026-08-11（beta） |
-| 最后收集日期 | 2026-11-29（22:16 轮次：无新资料；更新日志已核实——Wayback 11-26 快照最新仍为 v1.3.0（11-24），11-24 之后无新版本，此前「v1.3.0 之后未核实」项结案；docs.x.ai 侧边栏无新页，29 页原文词级比对全部无变化（proxies 仅缩写展开与标题行，无实质变化，不更新）；帮助页仍无法比对——cursor.com/help 现跳到 grok.com 首页，Wayback 本轮临时离线；x.ai 新闻 CDX 11-24–11-29 无新 Grok Bot 稿；HN 窗口内无新帖；用法额度提升（11-26，X 帖）只见二手报道，未收）；2026-11-29（10:16 轮次：新收 1 篇——YC Lightcone 核心团队访谈（11-14，窗口外补收，★）；docs.x.ai 侧边栏无新页，29 页原文词级比对全部无变化；更新日志仍未核实——原站改回 Cloudflare 验证页（403），Wayback 最新快照 11-22，早于已收 v1.3.0（11-24）；HN 窗口内无新帖；Timeline 六产品比较一篇报 industry 处理）；2026-11-28（22:16 轮次：窗口内无新资料；更新日志已核实——x.ai/changelog/bot 可直访，最新仍 v1.3.0（11-24），与已收页一致，无需更新，此前未核实项结案；industry 转入 Zoya Vasquez 六产品同题两周实测（11-13，★））；2026-11-28（10:16 轮次：无新资料；docs.x.ai 侧边栏无新页，HN 无新帖；更新日志未核实——x.ai/changelog/bot 现返回 Cloudflare 验证页，Wayback CDX 临时离线）；2026-11-28（美东；增量：官方新收 11 篇——新闻 3 篇（Grok Bot 1.0、会计团队用例、X Subscription 套餐）、指南 1 篇（multiple teams，原站可下载后补收）、docs.x.ai 新页 7 篇；社区 5 篇——NewCore 越权访问调查、Profero 安全研究、Timeline 作者 2 篇、Latent Space 五天实测；docs.x.ai 20 页原文更新、旧译文删去待重译；更新日志更新到 v1.3.0（11-24），保留旧译文待补译；帮助页迁到 grok.com 被 Cloudflare 拦截，本轮未比对）；2026-11-10（用户发来公众号文章 1 篇：未来已来AI物语「Grok Bot / Personal Agent 是什么？」11-09，收入 community）；2026-11-10（增量：更新日志更新到 v0.79.3（11-06），目录改为 2026-11-06-changelog，译文只覆盖到 v0.78.1、新增部分待补译；Cursor 文档 teams 与帮助页 shared-bots 原文更新，旧译文移除待重译；x.ai 新闻无新的 Grok Bot 稿件）；2026-11-06（第一轮 2026-11-05：官方 36 篇、媒体 3 篇、社区 5 篇；2026-11-06 对照旧笔记补收官方 11 篇：docs.x.ai 文档 10 篇、更新日志 1 篇） |
+| 最后收集日期 | 2026-11-30（10:16 轮次：无新资料；更新日志仍无新版本——原站仍 403，Wayback 最新快照仍为 11-26，v1.3.0（11-24）之后无新版本，搜索引擎缓存的更新日志页也显示最新 v1.3.0；docs.x.ai 侧边栏仍 32 个链接、无新页，29 页 .md 原文词级比对全部无实质变化（proxies 仅缩写展开、列表序号与代码块标注）；x.ai 新闻 CDX 11-26–11-30 无新稿；x.ai 指南 CDX 无新 slug；帮助页仍 308 跳 grok.com，Wayback 无 grok.com 帮助页快照、CDX 504；HN 窗口内无新帖；用量额度提升（11-26 X 帖）仍只有 X 帖与二手报道，未入更新日志与文档，继续不收；Musk 11-27 X 回复称更高用量套餐将推出，亦只有 X 回复，不收；新发现 grok.com/release-notes 有 Grok Bot 小节（9-19、9-26、10-03 三期），整页为 Grok 周报、未收，待 Sky 决定）；2026-11-29（22:16 轮次：无新资料；更新日志已核实——Wayback 11-26 快照最新仍为 v1.3.0（11-24），11-24 之后无新版本，此前「v1.3.0 之后未核实」项结案；docs.x.ai 侧边栏无新页，29 页原文词级比对全部无变化（proxies 仅缩写展开与标题行，无实质变化，不更新）；帮助页仍无法比对——cursor.com/help 现跳到 grok.com 首页，Wayback 本轮临时离线；x.ai 新闻 CDX 11-24–11-29 无新 Grok Bot 稿；HN 窗口内无新帖；用法额度提升（11-26，X 帖）只见二手报道，未收）；2026-11-29（10:16 轮次：新收 1 篇——YC Lightcone 核心团队访谈（11-14，窗口外补收，★）；docs.x.ai 侧边栏无新页，29 页原文词级比对全部无变化；更新日志仍未核实——原站改回 Cloudflare 验证页（403），Wayback 最新快照 11-22，早于已收 v1.3.0（11-24）；HN 窗口内无新帖；Timeline 六产品比较一篇报 industry 处理）；2026-11-28（22:16 轮次：窗口内无新资料；更新日志已核实——x.ai/changelog/bot 可直访，最新仍 v1.3.0（11-24），与已收页一致，无需更新，此前未核实项结案；industry 转入 Zoya Vasquez 六产品同题两周实测（11-13，★））；2026-11-28（10:16 轮次：无新资料；docs.x.ai 侧边栏无新页，HN 无新帖；更新日志未核实——x.ai/changelog/bot 现返回 Cloudflare 验证页，Wayback CDX 临时离线）；2026-11-28（美东；增量：官方新收 11 篇——新闻 3 篇（Grok Bot 1.0、会计团队用例、X Subscription 套餐）、指南 1 篇（multiple teams，原站可下载后补收）、docs.x.ai 新页 7 篇；社区 5 篇——NewCore 越权访问调查、Profero 安全研究、Timeline 作者 2 篇、Latent Space 五天实测；docs.x.ai 20 页原文更新、旧译文删去待重译；更新日志更新到 v1.3.0（11-24），保留旧译文待补译；帮助页迁到 grok.com 被 Cloudflare 拦截，本轮未比对）；2026-11-10（用户发来公众号文章 1 篇：未来已来AI物语「Grok Bot / Personal Agent 是什么？」11-09，收入 community）；2026-11-10（增量：更新日志更新到 v0.79.3（11-06），目录改为 2026-11-06-changelog，译文只覆盖到 v0.78.1、新增部分待补译；Cursor 文档 teams 与帮助页 shared-bots 原文更新，旧译文移除待重译；x.ai 新闻无新的 Grok Bot 稿件）；2026-11-06（第一轮 2026-11-05：官方 36 篇、媒体 3 篇、社区 5 篇；2026-11-06 对照旧笔记补收官方 11 篇：docs.x.ai 文档 10 篇、更新日志 1 篇） |
 | 实测材料 | 用户确认没有（2026-11-05） |
 
 从一开始就按新流程：原文存 `original.md`，资料页只写摘要与保留理由，不翻译。
@@ -50,6 +50,8 @@ description: 收集 Grok Bot（SpaceXAI / xAI，经 Cursor 交付）的资料时
 - docs.x.ai 的 `.md` 版本现在文首有分组标签（`#### Use Grok Bot` 等）、站内链接是相对路径、文末有「## Related pages」。存档时去掉分组标签和相关页面列表，相对链接补成 `https://docs.x.ai/...`。比对新旧原文要用词级比对并去掉链接地址（行级 diff 全是换行与链接噪声），缩写展开（doesn't→does not）不算实质变化。
 - `cursor.com/help/grok-bot/<page>` 308 跳转到 `grok.com/help/grok-bot/<page>`，再跳到 grok.com 首页并返回 Cloudflare 验证页（403），换客户端标识也一样；Wayback 没有 grok.com 帮助页的快照（cursor.com 帮助页最晚的快照是 11-07 到 11-11）。2026-11-28 本轮未能比对帮助页，下轮再试 Wayback。
 - 更新日志的目录名约定是 `<最新条目日期>-changelog`，但分析页已用 relref 引用 `2026-11-06-changelog`，收集一侧不能改分析页，所以目录名固定不再改，只更新 `date`、标题和内容。
+
+- `grok.com/release-notes`（2026-11-30 发现）：Grok 的周报页面，9-19、9-26、10-03 三期有 Grok Bot 小节（grok.com 网页版可用，先限 SuperGrok Heavy、10-03 扩到 SuperGrok Plus，及侧栏、审批、通话等细节）；整页主体是 Grok，Grok Bot 只占小节，本轮未收入，待 Sky 决定是否按小节收。页面为 Next.js 内嵌数据，直接下载后从 RSC 数据中提取；本轮所见最新一期为 10-03。
 
 - x.ai 新闻页的正文从 H1 之后开始，到「## Try Grok Bot today」为止；去掉「Back to news」、下载与联系销售按钮，视频占位 `[](….mp4)` 改为链接行。脚本加载的交互组件（如发布文中按团队展开的示例）静态页面里没有，标「（以下内容无法获取）」。
 - Cursor 文档与帮助页的正文到「## Related…」或「## Was this article helpful?」为止。折叠式 FAQ 的问题文字在标题里的 `<button>` 中，`extract.py` 已在 2026-11-05 改为保留这类按钮的文字。
@@ -165,6 +167,29 @@ description: 收集 Grok Bot（SpaceXAI / xAI，经 Cursor 交付）的资料时
 | botworksjapan.com「Grok Bot news」 | 不收：X 帖传闻聚合页， self 标注 Rumor、未证实 |
 | thedaily.fm「Grok Bot Daily」播客 | 不收：依据 X 帖做的 AI 日播，无自己的实测或新事实 |
 | statusgator.com、gamequant.io 状态/排名页 | 不收：服务状态与应用商店排名数据页，不是文章 |
+| HN Algolia「Grok Bot」 | 窗口内无新帖；11-25 的 agentconnect.md 一文已于 11-28 判不收 |
+
+## 2026-11-30（10:16 轮次）
+
+| 资料 | 判断 |
+| --- | --- |
+| 更新日志 `x.ai/changelog/bot` | 无新版本：原站仍 Cloudflare 验证页（403）；Wayback 最新快照仍为 2026-11-26（与上轮相同）；搜索引擎缓存的更新日志页亦显示最新 v1.3.0（11-24） |
+| docs.x.ai 29 页原文 | 词级比对（去链接地址、分组标签、相关页面）全部无实质变化；proxies 只有缩写展开（doesn't→does not）、列表序号与代码块语言标注的改动，不更新 |
+| docs.x.ai 侧边栏 | 仍 32 个链接 = 已收 29 页 + 不收的 deep-links、mobile、troubleshooting，无新页 |
+| x.ai 新闻 | 窗口内无新稿：CDX 查 11-26–11-30 无新文章快照（CDX 索引可能滞后） |
+| x.ai 指南 | CDX 查 11-26–11-30 无新 slug；所列均为已知指南或按岗位分类页 |
+| `cursor.com/help/grok-bot` 帮助页 | 仍 308 跳转；Wayback 无 grok.com 帮助页快照，CDX 本轮 504；未比对，下轮再试 |
+| 用量额度提升（Sam Sokolin X 帖，11-26）与 Musk 11-27 X 回复（更高用量套餐将推出） | 不收：仍只有 X 帖与二手报道（i10x.ai、teslanorth、superchargeddaily、elonosphere、appfor.ai、cellcog.ai 均转述 X 帖）；未入更新日志与文档；X 帖不单独收；若之后进入更新日志或文档再收 |
+| grok.com/release-notes（Grok 周报，9-19、9-26、10-03 三期有 Grok Bot 小节：grok.com 网页版可用，先限 SuperGrok Heavy、10-03 扩到 SuperGrok Plus，及侧栏、审批、通话等细节） | 不收整页：页面主体是 Grok 的周报，Grok Bot 只占小节，整页收进 grok-bot 目录会失真，且三期均在 9–10 月；已记为新发现渠道，待 Sky 决定是否按小节收 |
+| superchargeddaily 1.3.0 一文（11-27 更新版，新增用量提升内容） | 不收：转述已收更新日志 v1.3.0 与 X 帖的二手分析 |
+| teslanorth 两篇（11-26 用量提升、11-27 更高用量套餐） | 不收：转述 X 帖的二手报道 |
+| i10x.ai 用量提升分析（11-27） | 不收：依据 Sokolin 两条 X 帖做的二手分析与自行换算，无自己的实测 |
+| elonosphere、appfor.ai、cellcog.ai 用量/定价文 | 不收：转述 X 帖的二手报道（cellcog.ai 为定价聚合页） |
+| thedaily.fm「Grok Bot Daily」播客（11-27、11-29、11-30 三期） | 不收：依据 X 帖做的 AI 日播，无自己的实测或新事实 |
+| grokmag.com Grok 新闻月志 | 不收：Grok 全线新闻聚合；所列 Grok Bot 条目均为已收或已判过的内容（NewCore、1.0、用量限制）；Grok 4.8 属模型新闻，按模型原则不收 |
+| allgrokbot.com 更新追踪页 | 不收：更新日志聚合站，最新只到 v0.79.3（11-06），已过时 |
+| jonathanmontoya.com 十月更新汇总（11-09 核对） | 不收：依据更新日志整理的二手汇总，且称最新仍为 v0.78.1，已过时 |
+| tsnmedia.org Grok Bot 1.0 一文（约 11-12） | 不收：已收 1.0 官方稿与更新日志的二手转述，无新信息 |
 | HN Algolia「Grok Bot」 | 窗口内无新帖；11-25 的 agentconnect.md 一文已于 11-28 判不收 |
 
 ## 命名约定
