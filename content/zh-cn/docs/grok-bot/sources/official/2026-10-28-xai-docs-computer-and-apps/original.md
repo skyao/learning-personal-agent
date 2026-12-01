@@ -1,5 +1,5 @@
-来源：https://docs.x.ai/grok-bot/computer-and-apps
-取文：2026-11-28，直接下载（站点提供的 Markdown 版本 https://docs.x.ai/grok-bot/computer-and-apps.md）
+来源：https://docs.grok.com/grok-bot/computer-and-apps
+取文：2026-11-30，直接下载（站点提供的 Markdown 版本 https://docs.grok.com/grok-bot/computer-and-apps.md）
 
 # Use the computer and apps
 
@@ -27,7 +27,7 @@ surfaces, not separate security boundaries.
 
 Between users, isolation is strict: each user's computer is dedicated and
 hardware-isolated. See
-[How users are isolated](https://docs.x.ai/grok-bot/teams-and-enterprises#how-users-are-isolated).
+[How users are isolated](https://docs.grok.com/grok-bot/teams-and-enterprises#how-users-are-isolated).
 
 ## Watch computer work
 
@@ -39,14 +39,14 @@ your laptop does not stop cloud work.
 
 ## Take over for a sensitive step
 
-To sign in, a Bot uses a login saved in [Vault](https://docs.x.ai/grok-bot/vault) first, then a
+To sign in, a Bot uses a login saved in [Vault](https://docs.grok.com/grok-bot/vault) first, then a
 connected password manager such as [1Password](#connect-1password), then asks
 you with a Secure Form. Logins from Vault and values from the Secure Form are
 filled in without the Bot seeing them. When a site emails a one-time code, the
 Bot can read it from a connected [Gmail](https://x.ai/bot/plugin/45893410) or [Outlook](https://x.ai/bot/plugin/57302029) account or from [its own
 inbox](#give-your-bots-an-email-address). At checkout, it can use a card saved
 in Vault, a card you enter in a Secure Form, or a connected wallet such as Link,
-X Money, or Shop Pay; see [Pay for things](https://docs.x.ai/grok-bot/vault#pay-for-things).
+X Money, or Shop Pay; see [Pay for things](https://docs.grok.com/grok-bot/vault#pay-for-things).
 
 The Bot hands you the computer when a form can't do the step:
 
@@ -61,7 +61,7 @@ Bot to continue. Never paste passwords or one-time codes into ordinary chat. For
 an API key or other secret, enter it in the secure secret card when the Bot
 asks: the field is masked, and the value isn't written into the chat or shown to
 the Bot. See [API keys and other
-secrets](https://docs.x.ai/grok-bot/vault#api-keys-and-other-secrets).
+secrets](https://docs.grok.com/grok-bot/vault#api-keys-and-other-secrets).
 
 ## Sign in once
 
@@ -112,7 +112,9 @@ the bottom of **Connect apps**. Enter a **Name**, then pick a **Type**:
 **Remote HTTPS** takes a **Server URL**, with optional **HTTP headers** and an
 OAuth **Client ID** (a **Client secret** field appears once you enter one);
 **Command** takes a **Command** and its **Arguments**. Choose **Add plugin** to save it.
-If your team admin's MCP policy blocks the server, it can't be saved.
+If your team admin's MCP policy blocks the server, it can't be saved. For a full
+list of supported MCP transports, authentication methods, and interactive MCP
+Apps (`ui://`), see [MCP support](https://docs.grok.com/grok-bot/mcp).
 
 When a Bot reaches a sign-in page for a site that has an app, it uses that app
 if it's connected, or offers the app's **Connect** card so you can connect it
@@ -123,16 +125,16 @@ you are signed out, so reinstalling it means signing in again. Apps your team
 requires can't be removed.
 
 * **Apps are account-wide.** A connected app is available to every Bot you run.
-  A teammate's [Team Bot](https://docs.x.ai/grok-bot/team-bots) asks before it uses your
+  A teammate's [Team Bot](https://docs.grok.com/grok-bot/team-bots) asks before it uses your
   accounts.
 * **App logins stay off the computer.** OAuth tokens are held on Cursor's
   connector backend, and the Bot invokes tools without receiving them.
 * **Team policy applies.** An app blocked by your team's
-  [connector policy](https://docs.x.ai/grok-bot/teams-and-enterprises#connector-policy) shows
+  [connector policy](https://docs.grok.com/grok-bot/teams-and-enterprises#connector-policy) shows
   **Disabled by team admin**; ask your admin to enable it. Blocking an app
   doesn't block that service's website. Closing that second path takes
   **Network Controls**, which is Enterprise only. See [Network
-  policy](https://docs.x.ai/grok-bot/security#network-policy).
+  policy](https://docs.grok.com/grok-bot/security#network-policy).
 
 The **Email** app is different: it gives your Bots [their own email
 address](#give-your-bots-an-email-address) instead of connecting an account you
@@ -162,7 +164,7 @@ sharing.
   bot that has to be invited. It can post only in channels that user can post
   in. To use another Slack workspace, connect that workspace. This is separate
   from a Slack message that [starts a
-  routine](https://docs.x.ai/grok-bot/skills-routines-and-automations#trigger-work-from-an-event).
+  routine](https://docs.grok.com/grok-bot/skills-routines-and-automations#trigger-work-from-an-event).
 * **Gmail:** the app can search and read mail, draft and send, and apply labels
   on the connected mailbox. A [Gmail](https://x.ai/bot/plugin/45893410) draft card shows your Gmail signature under
   the message, and a draft the Bot saves in Gmail keeps that signature, so the
@@ -185,13 +187,14 @@ sharing.
   apps, so a company Google block uses [the steps
   below](#if-google-says-an-admin-needs-to-review-grok). A team admin can enter
   the team's own Google OAuth client ID and secret in the plugin's team setup
-  on the dashboard's [Plugins & MCPs page](https://cursor.com/dashboard/plugins);
+  on the dashboard's [Plugins & MCPs page](https://grok.com/dashboard/plugins);
   members then sign in under that client instead.
 * **Databricks Genie:** a team admin sets it up before members can connect it.
   The admin registers an OAuth app connection in the Databricks account, then
   enters the workspace URL, client ID, and client secret (left blank for a
-  public client) in the plugin's team setup on the dashboard's [Plugins & MCPs
-  page](https://cursor.com/dashboard/plugins). Each member then signs in with
+  public client) in the plugin's team setup on the dashboard's
+  [Plugins & MCPs page](https://grok.com/dashboard/plugins).
+  Each member then signs in with
   their own Databricks account, and the Bot asks Genie questions in natural
   language against the data that account can query.
 * **Asana:** needs no admin setup. The Bot works in the workspaces and projects
@@ -202,7 +205,7 @@ sharing.
   in again and choose the other region.
 * **Shop Pay:** a wallet. Connect it and sign in to Shop, and the Bot can check
   out with Shop Pay on Shopify stores. See [Pay for
-  things](https://docs.x.ai/grok-bot/vault#pay-for-things).
+  things](https://docs.grok.com/grok-bot/vault#pay-for-things).
 
 ### Connect a second account
 
@@ -245,7 +248,7 @@ If the page says **Access blocked**, Google refused the sign-in. A personal
 when Grok is not on the allowlist, or when the admin has blocked third-party
 apps. Ask the Google admin to trust **Grok** with the steps above. Changing
 browsers or connecting the app again does not clear a Google admin block. If the
-page still says access is blocked, [contact support](https://docs.x.ai/grok-bot/troubleshooting)
+page still says access is blocked, [contact support](https://docs.grok.com/grok-bot/troubleshooting)
 with the Google account email and a screenshot of the blocked page.
 
 ### If Microsoft says an admin needs to approve Grok Bot
@@ -357,7 +360,7 @@ asks. The old vault stays in 1Password.
   integration”, the admin needs to finish the Delegated sign-in.
 
 For more setup help, see
-[Connect plugins](https://grok.com/help/grok-bot/connect-plugins).
+[A plugin will not install or authenticate](https://docs.grok.com/grok-bot/troubleshooting#a-plugin-will-not-install-or-authenticate).
 
 ## Give your Bots an email address
 
@@ -399,7 +402,7 @@ that should act only for certain senders.
   one is deleted.
 * **Yours, not one Bot's.** All your Bots can use the address in your own chats
   and routines. It isn't used in Slack threads or in chats where someone else is
-  talking to the Bot, and a [Team Bot](https://docs.x.ai/grok-bot/team-bots) doesn't have a
+  talking to the Bot, and a [Team Bot](https://docs.grok.com/grok-bot/team-bots) doesn't have a
   team address.
 * **Reading mail.** Anyone can send mail to the address. Mail that fails the
   spam or virus scan is kept without its body or attachments, and it never
@@ -410,13 +413,13 @@ that should act only for certain senders.
   beyond those limits are skipped.
 * **Acting on mail.** New mail doesn't start a chat or wake a Bot on its own. To
   act on it, set up a
-  [routine](https://docs.x.ai/grok-bot/skills-routines-and-automations#trigger-work-from-an-event)
+  [routine](https://docs.grok.com/grok-bot/skills-routines-and-automations#trigger-work-from-an-event)
   that watches for mail from anyone, from specific addresses, or from a whole
   domain such as `*@example.com`. By default, the routine only runs for mail
   from senders that pass standard email authentication checks, and routines
   can't filter by subject.
 * **Sending mail.** When you ask a Bot in chat to send an email, it goes out
-  once [Auto Review](https://docs.x.ai/grok-bot/approvals-security-and-privacy#configure-auto-review)
+  once [Auto Review](https://docs.grok.com/grok-bot/approvals-security-and-privacy#configure-auto-review)
   allows it; if Auto Review needs you, you see an approval card first. Email
   from a routine, or from any other turn you didn't start with that request,
   waits as a draft until you press **Send**, and there's no option for
@@ -443,7 +446,7 @@ If you delete your Grok Bot account, your mail and attachments are deleted, and
 the address is retired.
 
 On a Cursor team, agent email is off by default; an admin turns on [Agent
-Email](https://docs.x.ai/grok-bot/teams-and-enterprises#agent-email) before members can claim an
+Email](https://docs.grok.com/grok-bot/teams-and-enterprises#agent-email) before members can claim an
 address. If an admin turns it off later, Bots lose their email tools and email
 routines stop running, but mail sent to existing addresses is still received and
 kept, and members keep their addresses.
@@ -506,7 +509,7 @@ The app and the computer update separately.
 
 Conversations are stored outside the computer, so they survive even a reset.
 If Bots recently disappeared, or saving failed, [contact
-support](https://docs.x.ai/grok-bot/troubleshooting) before you use **Recover** or **Reset**.
+support](https://docs.grok.com/grok-bot/troubleshooting) before you use **Recover** or **Reset**.
 
 When the computer is unreachable, work from the least destructive option first:
 
@@ -529,7 +532,7 @@ resets can interrupt a restore that is still finishing. **Reconnecting** and
 Background**. An **Update** can also take a few minutes; if it says **Update
 still running**, keep waiting. If **Recover** or **Reset** fails, use **Retry
 Recovery** or **Retry Reset** once, then stop and [contact
-support](https://docs.x.ai/grok-bot/troubleshooting).
+support](https://docs.grok.com/grok-bot/troubleshooting).
 
 If the computer's files aren't backed up yet, **Update** says they aren't ready
 and nothing changes; wait a moment and try again rather than resetting. If
@@ -538,7 +541,7 @@ updated**, let that Bot finish, then choose **Update** again.
 
 A Bot cannot finish a turn while the computer says **Reconnecting** or
 **Couldn't reach Grok Bot's computer**. Fix the connection with the steps above,
-then send the message again. See [Troubleshooting](https://docs.x.ai/grok-bot/troubleshooting)
+then send the message again. See [Troubleshooting](https://docs.grok.com/grok-bot/troubleshooting)
 for missing chats and when to contact support.
 
 ## Your local computer is separate
@@ -551,4 +554,4 @@ per-command approval with **Ask every time** by default, or **Always allow** or
 the cloud computer.
 
 Review local-computer permissions in
-[Approvals, security, and privacy](https://docs.x.ai/grok-bot/approvals-security-and-privacy#control-access-to-your-local-computer).
+[Approvals, security, and privacy](https://docs.grok.com/grok-bot/approvals-security-and-privacy#control-access-to-your-local-computer).
