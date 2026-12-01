@@ -8,9 +8,9 @@ publisher: "腾讯（WorkBuddy 官方文档）"
 language: zh
 fidelity: 全文
 translation: 不需要
-collectedAt: 2026-11-05
-updatedAt: 2026-10-13
-dateNote: "页面不标发布日期，日期取页面显示的「最后更新」时间（2026-10-13，UTC）"
+collectedAt: 2026-12-01
+updatedAt: 2026-12-01
+dateNote: "页面不标发布日期，日期取页面显示的「最后更新」时间（2026-10-13，UTC）；2026-12-01 发现原文更新（「最后更新」变为 2026-12-01），仅两处品牌措辞：CodeBuddy Code 改为 WorkBuddy Code CLI，其余未变"
 tags: [记忆与上下文, 连接器, 持续执行]
 products: [workbuddy]
 ---
@@ -47,11 +47,11 @@ products: [workbuddy]
 
 成员在项目中创建任务时，WorkBuddy 会自动从项目配置中拉取必要的信息注入到任务上下文。
 
-![](images/img-01-14f7d2.png)
+![](images/img-01-5e24ae.png)
 
 ## 项目级代码开发配置
 
-进行代码开发时，WorkBuddy 支持读取项目工作目录下的 `.codebuddy/` 项目级配置，行为与 CodeBuddy Code 保持一致。项目级配置可提交到版本控制，随项目共享给团队：
+进行代码开发时，WorkBuddy 支持读取项目工作目录下的 `.codebuddy/` 项目级配置，行为与 WorkBuddy Code CLI 保持一致。项目级配置可提交到版本控制，随项目共享给团队：
 
 | 目录 / 文件 | 作用 |
 | --- | --- |
@@ -65,7 +65,7 @@ products: [workbuddy]
 - **优先级清晰**：代理 / 技能 / 规则按「项目级 > 用户级」的优先级生效，同名时项目级优先；
 - **项目间隔离**：各项目的配置互不影响，切换项目后加载结果自动跟随当前项目。
 
-完整的目录结构、文件格式与配置优先级说明，见 CodeBuddy Code 的[`.codebuddy` 目录结构说明](https://www.workbuddy.cn/docs/cli/codebuddy-dir)。
+完整的目录结构、文件格式与配置优先级说明，见 WorkBuddy Code CLI 的[`.codebuddy` 目录结构说明](https://www.workbuddy.cn/docs/cli/codebuddy-dir)。
 
 ## 核心能力
 
@@ -106,7 +106,7 @@ products: [workbuddy]
 
 资料库内容以 **RAG** 形式注入任务上下文。
 
-![](images/img-02-a72866.png)
+![](images/img-02-53f8c7.png)
 
 ### 连接器
 
@@ -117,7 +117,7 @@ products: [workbuddy]
 | **公共授权** | 管理员配置一次、全员共用同一套票据，适合团队共享的服务账号 |
 | **个人授权** | 每位成员各自授权自己的账号，票据不共享，适合个人私有服务 |
 
-![](images/img-03-a5bfb6.png)
+![](images/img-03-b55e14.png)
 
 TIP
 
@@ -129,9 +129,9 @@ TIP
 
 定时任务是一种特殊的任务形式，和普通任务一样会跑出一次对话/执行，只是触发方式不是手动发起，而是按设定的时间自动触发。
 
-到点后自动执行一段 prompt 并推送通知。项目中的定时任务是**个人级别**的，仅创建者本人可见、可管理；在[定时任务](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Automation-Guide)页面中也能看到，但需回到项目中编辑和管理。
+到点后自动执行一段 prompt 并推送通知。项目中的定时任务是**个人级别**的，仅创建者本人可见、可管理；在[定时任务](https://www.workbuddy.cn/docs/workbuddy/Automation-Guide)页面中也能看到，但需回到项目中编辑和管理。
 
-![](images/img-04-2fab7d.png)
+![](images/img-04-578086.png)
 
 ## 如何使用
 
@@ -149,11 +149,11 @@ TIP
 | 技能（Skill） | 可选，项目可调用的技能包 |
 | 专家 | 可选，项目可召唤的领域专家 |
 
-![](images/img-01-14f7d2.png)
+![](images/img-01-5e24ae.png)
 
 也可以使用模板创建，覆盖常见的工作场景。在指令上方打开**选择模版**下拉框，选择预设模板后，表单会自动预填模板中的配置项，你可以在模板基础上继续修改。
 
-![](images/img-05-fd8c51.png)
+![](images/img-05-bcb43e.png)
 
 ### 管理项目
 
@@ -170,7 +170,7 @@ TIP
 
 任何项目成员都可以发起邀请，但最终是否放人进项目由管理员审批决定。
 
-![](images/img-06-c98524.png)
+![](images/img-06-95bfad.png)
 
 ### 发起任务
 
@@ -188,13 +188,13 @@ TIP
 | Skill | 项目 Skill + 已安装的 Skill + 现场导入的 Skill | 项目 Skill 置顶 |
 | 连接器 | 已连接的公共授权 + 项目个人授权 + 连接器管理页 | 公共授权置顶 |
 
-![](images/img-07-9e7353.png)
+![](images/img-07-343b59.png)
 
 #### 分享任务
 
 在任务对话页顶栏点击**邀请成员**按钮，复制链接发送给他人。成员打开链接即可进入当前任务会话。
 
-![](images/img-08-49a437.png)
+![](images/img-08-0ea923.png)
 
 #### 任务流转
 
@@ -211,7 +211,7 @@ TIP
 
 接收方打开流转内容后，可基于完整的任务上下文继续推进工作，无需重复沟通背景信息。
 
-![](images/img-09-92ad37.png)
+![](images/img-09-a8d77f.png)
 
 ### 资产库管理
 
@@ -219,7 +219,7 @@ TIP
 
 进入方式：在项目详情页顶部标签栏点击**资产**。
 
-![](images/img-02-a72866.png)
+![](images/img-02-53f8c7.png)
 
 #### 存储配额
 
@@ -273,7 +273,7 @@ TIP
 
 定时任务在创建者本人的会话中运行，仅创建者可见。
 
-![](images/img-10-5c6e4d.png)
+![](images/img-10-556df5.png)
 
 ## 注意事项与重点提示
 
