@@ -5,10 +5,10 @@ Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026
 
 AI agents now shop for people: they fill the cart, enter the shipping and payment details and check out. Agentic BFCM is their part of Black Friday and Cyber Monday, November 27–30, 2026. This page follows it live from inside Forter's global network of merchants: how many orders agents place against last year's peak season, which agents place them, what they spend, how they check out, and what a store needs ready before the weekend.
 
-By Forter Intelligence · Updated Nov 30, 2026 · Live data from Forter's global network of merchants · [About the data](#about-the-data)
+By Forter Intelligence · Updated Dec 1, 2026 · Live data from Forter's global network of merchants · [About the data](#about-the-data)
 
-- **116×** agentic orders vs. a year earlier, so far this Cyber Week on Forter’s network (Nov 26 – Nov 30, 2026)
-- **$217** the average agentic order this peak season, against $98 for direct purchases
+- **205×** agentic orders vs. peak season 2025, so far this Cyber Week on Forter’s network (Nov 26 – Dec 1, 2026)
+- **$221** the average agentic order this peak season, against $98 for direct purchases
 - **16.0×** agentic orders against the first week of the latest 90 days (Sep 1 – Nov 29, 2026)
 - **20%** of agentic orders checked out through a commerce protocol in the week of Nov 23, 2026
 
@@ -20,9 +20,9 @@ That's a narrower measure than the AI numbers most holiday reports quote. AI-ref
 
 ## Agentic orders over BFCM 2026, against 2025
 
-- Agentic orders so far this Cyber Week (Nov 26 – Nov 30, 2026): **116×** vs. a year earlier.
-- The average agentic order: **$217**, against $98 for direct purchases.
-- All the volume Forter approved over the same days, agents and people: $9.3B, +18% on 2025.
+- Agentic orders so far this Cyber Week (Nov 26 – Dec 1, 2026): **205×** vs. peak season 2025.
+- The average agentic order: **$221**, against $98 for direct purchases.
+- All the volume Forter approved over the same days, agents and people: $11.1B, +19% on 2025.
 
 Forter's [live BFCM dashboard](https://ai.forter.com/peak-season) charts them day by day, with each agent's share of the season's orders, the industries agents buy in and the fraud rings working the season.
 
@@ -55,7 +55,7 @@ The [AI shopping agents guide](https://ai.forter.com/ai-shopping-agents) has eac
 
 ## What AI agents spend per order
 
-This peak season the average agentic order on Forter's network is $217, against $98 for direct purchases.
+This peak season the average agentic order on Forter's network is $221, against $98 for direct purchases.
 
 Over the latest 90 days it's $237 (Sep 1 – Nov 29, 2026).
 
@@ -89,7 +89,7 @@ The part of Black Friday and Cyber Monday that AI agents handle themselves: orde
 
 ### How many orders do AI agents place over BFCM?
 
-On Forter’s network, agentic orders are at 116× vs. a year earlier, so far this Cyber Week (Nov 26 – Nov 30, 2026).
+On Forter’s network, agentic orders are at 205× vs. peak season 2025, so far this Cyber Week (Nov 26 – Dec 1, 2026).
 
 ### Which AI agents shop on Black Friday?
 
@@ -97,7 +97,7 @@ The agents placing orders on Forter’s network over the last 7 days (Nov 23 –
 
 ### Do AI agents spend more per order than other shoppers?
 
-This peak season the average agentic order on Forter’s network is $217, against $98 for direct purchases.
+This peak season the average agentic order on Forter’s network is $221, against $98 for direct purchases.
 
 ### Should stores block AI agents during BFCM?
 
