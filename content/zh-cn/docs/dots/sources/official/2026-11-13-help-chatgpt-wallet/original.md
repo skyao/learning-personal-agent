@@ -1,5 +1,5 @@
 来源：https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet
-取文：2026-11-28，Wayback 快照 20261114143852
+取文：2026-12-01，直接下载
 
 ## Making purchases with ChatGPT Wallet
 
@@ -135,7 +135,7 @@ If **Add card** is disabled, correct any errors shown for the card number, expir
 
 ### Can I use a debit card with ChatGPT Wallet?
 
-No. ChatGPT Wallet doesn’t support debit cards. Use an eligible US-issued credit card instead.
+Some US-issued debit cards are supported, but Chase debit cards aren’t.
 
 ### Can I add a virtual card?
 

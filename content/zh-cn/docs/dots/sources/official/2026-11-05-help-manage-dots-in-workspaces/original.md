@@ -1,9 +1,9 @@
 来源：https://help.openai.com/en/articles/20001554-manage-dots-in-chatgpt-workspaces
-取文：2026-11-30，直接下载
+取文：2026-12-01，直接下载
 
 Learn how to manage dots access, personal dots, computer capabilities, connected apps, and messaging in your eligible ChatGPT workspace.
 
-Updated: 9 days ago
+Updated: 7 hours ago
 
 ## Overview
 
@@ -81,7 +81,7 @@ Phone messaging through iMessage, RCS, or WhatsApp is unavailable for Enterprise
 
 ## Managing personal dots
 
-Workspace owners and admins can review all personal dots created in their workspace. Each dot’s details include its creator, active or paused status, saved cost tier, and service account identity or dot ID. The inventory also shows Slack connection status. Where an attached-computer list is shown, it does not indicate whether those computers are currently online.
+Workspace owners and admins can review all personal dots created in their workspace. Each dot’s details include its creator, active or paused status, and service account identity or dot ID. The inventory also shows Slack connection status. Where an attached-computer list is shown, it does not indicate whether those computers are currently online.
 
 ### Pausing and resuming a personal dot
 
@@ -103,7 +103,7 @@ Deleting a dot starts deletion of its own information; it does not delete separa
 
 Workspace analytics shows total active dot users and enabled-dot counts. Enabled dots are dots that are not paused; an enabled-dot count is different from an active-user count. For daily active users (DAU), a member must send at least one message to their dot that day. Background work without a user message does not count.
 
-Workspace audit logs capture admin actions, including pause, resume, delete, management actions, and saved-tier changes. To investigate an admin pause, use the dot ID shown in the dot’s details to find the matching audit event. For authorized access to workspace compliance logs, see [OpenAI Compliance Platform for](https://help.openai.com/articles/9261474) [Enterprise](https://help.openai.com/articles/9261474) [and Edu](https://help.openai.com/articles/9261474).
+Workspace audit logs capture admin actions, including pause, resume, delete, and management actions. To investigate an admin pause, use the dot ID shown in the dot’s details to find the matching audit event. For authorized access to workspace compliance logs, see [OpenAI Compliance Platform for](https://help.openai.com/articles/9261474) [Enterprise](https://help.openai.com/articles/9261474) [and Edu](https://help.openai.com/articles/9261474).
 
 ## Managing access
 
