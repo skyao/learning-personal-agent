@@ -3,6 +3,7 @@ title: "Today AI从主要应用商店暂时下架"
 linkTitle: "凤凰网：应用商店下架"
 date: 2026-11-29
 sourceUrl: "https://feng.ifeng.com/c/8yRhpmud4kL"
+altUrls: ["https://www.163.com/dy/article/LCTGFS8N0511A6N9.html"]
 author: "鞭牛士"
 publisher: "凤凰网大风号"
 language: zh
