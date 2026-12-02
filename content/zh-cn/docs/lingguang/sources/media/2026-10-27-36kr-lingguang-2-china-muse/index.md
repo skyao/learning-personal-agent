@@ -3,7 +3,7 @@ title: "中国版Muse来了！蚂蚁灵光2.0领跑Personal Agent赛道"
 linkTitle: "36氪：中国版 Muse 来了"
 date: 2026-10-27
 sourceUrl: "https://mp.weixin.qq.com/s/mf81Ict8nT4dwXCwyMyksA"
-altUrls: ["https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248907329&idx=1&sn=a454cb42901e9e8cdf54d3e8c56cbb4f"]
+altUrls: ["https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248907329&idx=1&sn=a454cb42901e9e8cdf54d3e8c56cbb4f", "https://www.36kr.com/p/4043978243953537"]
 author: "王熠"
 publisher: "36氪"
 language: zh

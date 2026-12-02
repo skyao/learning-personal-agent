@@ -3,7 +3,7 @@ title: "围墙、挤压、起步滞后：以灵光为样本，寻找国内Person
 linkTitle: "围墙挤压下的灵光解法"
 date: 2026-11-29
 sourceUrl: "https://www.163.com/dy/article/LCU0HGFU05198NMR.html"
-altUrls: ["https://www.cjcn.com.cn/news/show-498891.html"]
+altUrls: ["https://www.cjcn.com.cn/news/show-498891.html", "https://sydney.dangyiwang.com/content-1026611340465002"]
 author: "华尔街见闻"
 publisher: "华尔街见闻（网易号）"
 language: zh
