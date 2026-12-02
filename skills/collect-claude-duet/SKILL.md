@@ -13,7 +13,7 @@ description: 收集 Claude Duet（Anthropic）的资料时使用：Claude Duet �
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/claude-duet/` |
 | 发布日期 | 2026-10-21（研究预览，美国 Pro、Max、Ultra，候补名单） |
-| 最后收集日期 | 2026-12-01（10:16 轮次：无新资料；入门帮助页 dateModified 仍为 2026-11-26，推广额度页与产品页无实质变化；发布说明 11-30 新增条目为 Projects beta，与 Duet 无关；sitemap 无新文；Medium 六任务对照仍取不到全文（属 industry 范围）；Gadgets 360 12-01 称 Duet 已在印度进入研究预览，产品页已列印度为开放地区，不另收）；2026-11-30（22:16 轮次：新收官方 1 篇——Claude Academy 教程（页面无日期，按补收处理，date 取收集日期）；新发现官方渠道 Claude Academy（academy.claude.com），已补入官方渠道表；官方既有页面无实质变化（入门帮助页 dateModified 仍为 2026-11-26；发布说明 11-30 新增条目为 Projects beta，与 Duet 无关）；Medium 六任务对照全文仍取不到，继续遗留）；2026-11-30（10:16 轮次：无新资料；入门帮助页 dateModified 仍为 2026-11-26、推广额度页与产品页原文无实质变化、发布说明 11 月仍无 Duet 条目、sitemap 无新文；Medium 六任务对照仍取不到全文（已确认正确地址，属 industry 范围）；新见 ailimitwatch、ssdnodes 额度页、hey-julia.de 指南、automater.ai、aicodewith.ai 等均为二手整理或 X 帖转述，不收；官方 LinkedIn 月度回顾 Duet 一节只是发布复述）；2026-11-29（22:16 轮次：无新资料；入门帮助页 dateModified 仍为 2026-11-26、推广额度页与产品页原文无实质变化（差异为相关文章区块与抽取格式噪声）；发布说明 11 月新增条目（11-05／06／12／17／20／24）均无 Duet；digitalmatters 月度汇总未变，Claude Code 手机管控一点仍只有 Sutton 11-06 的 X 帖为源，不收；Medium 六任务对照实测全文取不到，暂不收；六产品两周实测一篇（Zoya Vasquez，11-13）属 industry 范围，已报父 agent）；2026-11-29（新收官方 2 篇、社区 3 篇：1Password 接入支持文档（11-05）、推广额度帮助页（11-23，每周 $500、总额最高 $3,000）、Susan Sly 四天实测对比（11-27）、TechRounder 安全分析（10-22，补收）、AI超元域中文实测复盘（10-29，补收）；入门帮助页与产品页无变化，发布说明 11 月仍无 Duet 条目；ssdnodes 的 1Password 说法已有 1Password 官方出处，核查结案）；2026-11-28（22:16 轮次：新收社区 4 篇——mikemurphy.ai 三端设置实测（11-25）、automateherlife 首日实测（按页面元数据记 11-11）、taylorarndt 盲人开发者拆解（11-13）、4spotconsulting 录屏实测（11-18，后半篇为自家推销）；官方无变化；ssdnodes 称 1Password 登录填充已可在 Duet 使用，未见官方出处，下轮核查官方帮助页）；2026-11-28（10:16 轮次：补收 2 篇——媒体 1 篇（The Verge 11-13 一周上手实测）、社区 1 篇（DEV 11-14 主动触发与控制权分析）；官方无新文）；2026-11-28（美东；增量：入门帮助页（11-26 修改）与产品页原文更新——开放地区扩大到印度、印度尼西亚、巴西、日本，入门页可由现有用户邀请、不再提 Team，按新版覆盖、旧译文移除待重译；新收官方 1 篇（托管浏览器如何标识自己的帮助页）、社区 2 篇（No Code MBA 上手、Natalie Walls 第一天）、行业综合 1 篇（AgentConnect 架构比较）；发布说明 11 月仍无 Duet 条目）；2026-11-10（增量：官方渠道无新稿，发布说明 11 月没有 Duet 条目；入门帮助页原文更新，按新版覆盖，旧译文移除待重译；媒体与社区未见新资料）；2026-11-06（第一轮 2026-11-05：官方 7 篇、社区 2 篇；2026-11-06 对照旧笔记补收官方 1 篇、社区 2 篇，行业综合 2 篇；媒体仍没有符合条件的） |
+| 最后收集日期 | 2026-12-01（22:16 轮次：无新资料；入门帮助页 dateModified 仍为 2026-11-26、原文逐行一致，推广额度页无实质变化（仅 Related Articles 区块），产品页无实质变化（开放地区仍为美国、印度、印度尼西亚、巴西、日本），发布说明 dateModified 变为 2026-12-01，12-01 新增条目为月度回顾耗时与 Claude for Apple Watch，与 Duet 无关；sitemap 仍只有发布文与安全隐私文两篇；帮助中心 `?q=duet` 未见新的 Duet 专门帮助页；Academy 只有已收教程及其语言版本；Susan Sly 实测 dateModified 仍为 2026-11-27；Medium 六任务对照仍取不到全文（Wayback 无快照、直接下载失败，属 industry 范围）；新见 Geeky Gadgets 评测、el-fondo、sintelligent、particle.news、smartscope.blog、thebigant 11-27 rollup 均不收，见本轮判断记录；thebigant 称 Team 管理员可开启 Duet 的说法无一手出处、与产品页 FAQ 冲突，列为下轮核查线索）；2026-12-01（10:16 轮次：无新资料；入门帮助页 dateModified 仍为 2026-11-26，推广额度页与产品页无实质变化；发布说明 11-30 新增条目为 Projects beta，与 Duet 无关；sitemap 无新文；Medium 六任务对照仍取不到全文（属 industry 范围）；Gadgets 360 12-01 称 Duet 已在印度进入研究预览，产品页已列印度为开放地区，不另收）；2026-11-30（22:16 轮次：新收官方 1 篇——Claude Academy 教程（页面无日期，按补收处理，date 取收集日期）；新发现官方渠道 Claude Academy（academy.claude.com），已补入官方渠道表；官方既有页面无实质变化（入门帮助页 dateModified 仍为 2026-11-26；发布说明 11-30 新增条目为 Projects beta，与 Duet 无关）；Medium 六任务对照全文仍取不到，继续遗留）；2026-11-30（10:16 轮次：无新资料；入门帮助页 dateModified 仍为 2026-11-26、推广额度页与产品页原文无实质变化、发布说明 11 月仍无 Duet 条目、sitemap 无新文；Medium 六任务对照仍取不到全文（已确认正确地址，属 industry 范围）；新见 ailimitwatch、ssdnodes 额度页、hey-julia.de 指南、automater.ai、aicodewith.ai 等均为二手整理或 X 帖转述，不收；官方 LinkedIn 月度回顾 Duet 一节只是发布复述）；2026-11-29（22:16 轮次：无新资料；入门帮助页 dateModified 仍为 2026-11-26、推广额度页与产品页原文无实质变化（差异为相关文章区块与抽取格式噪声）；发布说明 11 月新增条目（11-05／06／12／17／20／24）均无 Duet；digitalmatters 月度汇总未变，Claude Code 手机管控一点仍只有 Sutton 11-06 的 X 帖为源，不收；Medium 六任务对照实测全文取不到，暂不收；六产品两周实测一篇（Zoya Vasquez，11-13）属 industry 范围，已报父 agent）；2026-11-29（新收官方 2 篇、社区 3 篇：1Password 接入支持文档（11-05）、推广额度帮助页（11-23，每周 $500、总额最高 $3,000）、Susan Sly 四天实测对比（11-27）、TechRounder 安全分析（10-22，补收）、AI超元域中文实测复盘（10-29，补收）；入门帮助页与产品页无变化，发布说明 11 月仍无 Duet 条目；ssdnodes 的 1Password 说法已有 1Password 官方出处，核查结案）；2026-11-28（22:16 轮次：新收社区 4 篇——mikemurphy.ai 三端设置实测（11-25）、automateherlife 首日实测（按页面元数据记 11-11）、taylorarndt 盲人开发者拆解（11-13）、4spotconsulting 录屏实测（11-18，后半篇为自家推销）；官方无变化；ssdnodes 称 1Password 登录填充已可在 Duet 使用，未见官方出处，下轮核查官方帮助页）；2026-11-28（10:16 轮次：补收 2 篇——媒体 1 篇（The Verge 11-13 一周上手实测）、社区 1 篇（DEV 11-14 主动触发与控制权分析）；官方无新文）；2026-11-28（美东；增量：入门帮助页（11-26 修改）与产品页原文更新——开放地区扩大到印度、印度尼西亚、巴西、日本，入门页可由现有用户邀请、不再提 Team，按新版覆盖、旧译文移除待重译；新收官方 1 篇（托管浏览器如何标识自己的帮助页）、社区 2 篇（No Code MBA 上手、Natalie Walls 第一天）、行业综合 1 篇（AgentConnect 架构比较）；发布说明 11 月仍无 Duet 条目）；2026-11-10（增量：官方渠道无新稿，发布说明 11 月没有 Duet 条目；入门帮助页原文更新，按新版覆盖，旧译文移除待重译；媒体与社区未见新资料）；2026-11-06（第一轮 2026-11-05：官方 7 篇、社区 2 篇；2026-11-06 对照旧笔记补收官方 1 篇、社区 2 篇，行业综合 2 篇；媒体仍没有符合条件的） |
 | 实测材料 | 用户确认没有（2026-11-05） |
 
 从一开始就按新流程：原文存 `original.md`，资料页只写摘要与保留理由，不翻译。
@@ -184,6 +184,29 @@ anthropic.com 的 news 下没有 Claude Duet 页面（`/news/claude-duet` 返回
 | tbreak / Gadgets 360 / dotsbot.co 扩张报道 | 不收（维持判断）：四国扩张已被官方页覆盖 |
 | Instagram / Facebook 单条帖子与短视频（11-29／30） | 不收：单条社交媒体帖，内容为发布复述或印度上线消息，无一手实测 |
 | Hacker News 检索 | 本轮无新帖 |
+
+## 2026-12-01 增量收集
+
+| 资料 | 判断 |
+| --- | --- |
+| 入门帮助页 17631495 | 无变化：dateModified 仍为 2026-11-26，原文与 11-28 存档逐行一致 |
+| 推广额度帮助页 18518702 | 无实质变化：差异仅为文末「Related Articles」区块 |
+| 产品页 | 无实质变化：开放地区仍为美国、印度、印度尼西亚、巴西、日本；FAQ 仍写「Team and Enterprise plans are not included yet」；其余差异均为抽取格式噪声 |
+| 发布说明 12138966 | dateModified 变为 2026-12-01，12-01 新增两条（月度回顾耗时、Claude for Apple Watch）均与 Duet 无关；Duet 只出现在 10-21 研究预览条目 |
+| claude.com sitemap | 无新 Duet 文章：仍只有发布文与安全隐私文两篇 |
+| 帮助中心 `?q=duet` 搜索页 | 未见新的 Duet 专门帮助页：含 duet 的文章 ID 只有已收的入门页、Link、Shop Pay、发布说明与已判不收的 Personal Finance 页 |
+| Academy sitemap | 只有已收教程 `use-claude-duet` 及其语言版本，无新教程 |
+| Susan Sly 四天实测（11-27） | 无更新：dateModified 仍为 2026-11-27T21:58:49 |
+| Medium「I Tested Grok Bot and Claude Duet on 6 Real Work Tasks」（raghavendran_c，11-28） | 仍暂不收：Wayback 仍无快照、直接下载失败；属两产品对照、应归 industry，待 industry 侧处理 |
+| Geeky Gadgets「Claude Duet Review: Testing Anthropic's New Proactive AI」 | 不收：原站返回机器人验证页，Wayback 快照也是验证页，取不到可信全文；据检索摘要判断为通用说明文、无第一人称实测证据，且有事实错误（称有桌面应用，Duet 只有 iOS、Android 与网页版） |
+| el-fondo「Anthropic introduces Claude Duet AI work agent」（11-17） | 不收：自动化市场新闻（署名 El Fondo Newsdesk，Automated market news），唯一信源为 Ámbito 西语报道，纯复述发布内容且事实已过时（仍写仅限美国） |
+| sintelligent.org「Anthropic releases Claude Duet…」（11-15） | 不收：AI 准备的二手摘要（「Prepared by Sintelligent with the help of SI」），唯一信源为俄语站 involta.media，无一手材料 |
+| particle.news「Anthropic's Claude Duet Is a Proactive Work Agent…」（11-13） | 不收：AI 新闻聚合站的发布复述，无一手材料 |
+| smartscope.blog「Claude Duet: Background Tasks Use Limits, Resets Expire Dec 15」（12-01） | 不收：自述「基于官方帮助文档」，所引事实（额度共用、Pro 三次／Max 与 Ultra 一次重置、12-15 到期）均已由已收官方帮助页覆盖，无新一手材料 |
+| thebigant.com 11-27 日报 rollup | 不收：AI 生成的投资日报二手汇总；其中「Team 管理员可开启 Duet」一说无一手出处，且与产品页 FAQ（Team 尚未包含）冲突，列为下轮核查线索——推广额度页只写了「Team that turns on Claude Duet later」的资格语境，未证实 Team 接入已开放 |
+| Medium「The week in OpenAI and Anthropic news」（btibor91，Week 48） | 属 industry 范围，已报父 agent：周度双厂新闻汇总，Duet 只有一行（四国扩张，已由官方页覆盖） |
+| digitalmatters.me 月度汇总、ssdnodes、tbreak、dotsbot.co、NYU rits、coocolab | 不收（维持此前判断）：内容未变或为已覆盖事实的二次整理 |
+| Hacker News 检索 | 本轮无新帖；最新仍为 11-25 的 AgentConnect 一文（已收，industry） |
 
 ## 命名约定
 
