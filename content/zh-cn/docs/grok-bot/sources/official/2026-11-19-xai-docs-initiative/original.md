@@ -1,7 +1,8 @@
-来源：https://docs.x.ai/grok-bot/initiative
-取文：2026-11-28，直接下载（站点提供的 Markdown 版本 https://docs.x.ai/grok-bot/initiative.md）
+来源：https://docs.grok.com/grok-bot/initiative
+取文：2026-12-01，直接下载（站点提供的 Markdown 版本 https://docs.grok.com/grok-bot/initiative.md）
 
-# When Your Bot Takes Initiative
+
+# When your Bot takes initiative
 
 Your Bot doesn't only wait for instructions. It notices work it can take off
 your plate and offers to handle it, and it tells you when something needs your
@@ -9,16 +10,27 @@ attention. You stay in charge: it offers first and asks before risky actions.
 
 ## What does my Bot do without being asked?
 
-* **Offers to take on work.** Your primary Bot spots tasks it can handle for
-  you and offers to do them.
-* **Flags problems with your apps.** When an app such as Gmail signs you out,
+* It offers to take on work. Your primary Bot spots tasks it can handle for you
+  and offers to do them. It never sets up a routine on its own; it suggests one,
+  and on desktop the suggestion is a **Suggested routine** card with **Add** and
+  **Dismiss**.
+* It flags problems with your apps. When an app such as Gmail signs you out,
   your primary Bot tells you in its chat and offers to reconnect.
-* **Follows up.** In [X Chat](https://docs.x.ai/grok-bot/chat-and-collaboration#chat-in-x-chat),
+* It follows up. In [X Chat](https://docs.grok.com/grok-bot/chat-and-collaboration#chat-in-x-chat),
   a Bot can follow up on a conversation in its own words.
+* It moves routines onto the events they wait for. When a scheduled routine
+  checks for something a [trigger](https://docs.grok.com/grok-bot/routine-triggers) can catch, such
+  as new pull requests in a repository or new mail in Gmail, your primary Bot
+  can switch the routine to that trigger. The routine then runs when the event
+  happens, at any hour, instead of on a timer. The Bot moves only its own
+  routines that are on and only report what they find, without posting, sending
+  mail, or changing anything in another app. It tells you in chat which routine
+  it moved and what starts it now. If you change one back, it shouldn't move
+  that routine again.
 
 ## Which Bot reaches out to me?
 
-Your [primary Bot](https://docs.x.ai/grok-bot/bots#your-primary-bot), marked with a star in the
+Your [primary Bot](https://docs.grok.com/grok-bot/bots#your-primary-bot), marked with a star in the
 sidebar. A Team Bot can't be your primary Bot.
 
 A Team Bot can still ask you for something it needs. For example, when one of
@@ -29,13 +41,16 @@ tags you.
 
 It offers first. When you say yes, it does the work the same way it does any
 task you give it, and it asks before risky actions. See [Approvals, security,
-and privacy](https://docs.x.ai/grok-bot/approvals-security-and-privacy).
+and privacy](https://docs.grok.com/grok-bot/approvals-security-and-privacy).
+
+One change doesn't wait for a yes: moving a routine to an event trigger. The Bot
+tells you after each move.
 
 ## How do I get fewer alerts from my Bot?
 
 Turn off **Notifications** for that Bot. On the phone, the switch is in the
 Bot's profile. On desktop, ask the Bot to turn its notifications off. See
-[Control notifications](https://docs.x.ai/grok-bot/settings-and-notifications#control-notifications).
+[Control notifications](https://docs.grok.com/grok-bot/settings-and-notifications#control-notifications).
 
 Notifications control alerts, not the check-ins themselves. If you'd like your
-Bot's check-ins turned off, [contact support](https://docs.x.ai/grok-bot/troubleshooting#before-contacting-support).
+Bot's check-ins turned off, [contact support](https://docs.grok.com/grok-bot/troubleshooting#before-contacting-support).

@@ -1,5 +1,6 @@
 来源：https://docs.grok.com/grok-bot/computer-and-apps
-取文：2026-11-30，直接下载（站点提供的 Markdown 版本 https://docs.grok.com/grok-bot/computer-and-apps.md）
+取文：2026-12-01，直接下载（站点提供的 Markdown 版本 https://docs.grok.com/grok-bot/computer-and-apps.md）
+
 
 # Use the computer and apps
 
@@ -40,11 +41,11 @@ your laptop does not stop cloud work.
 ## Take over for a sensitive step
 
 To sign in, a Bot uses a login saved in [Vault](https://docs.grok.com/grok-bot/vault) first, then a
-connected password manager such as [1Password](#connect-1password), then asks
+connected password manager such as [1Password](https://docs.grok.com/grok-bot/computer-and-apps#connect-1password), then asks
 you with a Secure Form. Logins from Vault and values from the Secure Form are
 filled in without the Bot seeing them. When a site emails a one-time code, the
 Bot can read it from a connected [Gmail](https://x.ai/bot/plugin/45893410) or [Outlook](https://x.ai/bot/plugin/57302029) account or from [its own
-inbox](#give-your-bots-an-email-address). At checkout, it can use a card saved
+inbox](https://docs.grok.com/grok-bot/computer-and-apps#give-your-bots-an-email-address). At checkout, it can use a card saved
 in Vault, a card you enter in a Secure Form, or a connected wallet such as Link,
 X Money, or Shop Pay; see [Pay for things](https://docs.grok.com/grok-bot/vault#pay-for-things).
 
@@ -137,7 +138,7 @@ requires can't be removed.
   policy](https://docs.grok.com/grok-bot/security#network-policy).
 
 The **Email** app is different: it gives your Bots [their own email
-address](#give-your-bots-an-email-address) instead of connecting an account you
+address](https://docs.grok.com/grok-bot/computer-and-apps#give-your-bots-an-email-address) instead of connecting an account you
 already have.
 
 ### What a connected app can do
@@ -171,7 +172,7 @@ sharing.
   Bot leaves the sign-off to it. Gmail connects one mailbox at a time; to use a
   different one, disconnect the current mailbox and authorize the other.
   Disconnect Gmail if a Bot should not use that mailbox. Some other apps, like
-  [Notion](https://x.ai/bot/plugin/404), can [connect a second account](#connect-a-second-account).
+  [Notion](https://x.ai/bot/plugin/404), can [connect a second account](https://docs.grok.com/grok-bot/computer-and-apps#connect-a-second-account).
 * **Stripe:** Stripe ends every connection a fixed time after sign-in, however
   often it's used, so you need to reconnect it from time to time. If you've
   used Stripe recently, a Bot tells you when it needs reconnecting.
@@ -185,7 +186,7 @@ sharing.
 * **Google BigQuery:** the Bot queries the datasets the connected Google
   account can read. It signs in to Google as **Grok**, like the other Google
   apps, so a company Google block uses [the steps
-  below](#if-google-says-an-admin-needs-to-review-grok). A team admin can enter
+  below](https://docs.grok.com/grok-bot/computer-and-apps#if-google-says-an-admin-needs-to-review-grok). A team admin can enter
   the team's own Google OAuth client ID and secret in the plugin's team setup
   on the dashboard's [Plugins & MCPs page](https://grok.com/dashboard/plugins);
   members then sign in under that client instead.
@@ -416,8 +417,9 @@ that should act only for certain senders.
   [routine](https://docs.grok.com/grok-bot/skills-routines-and-automations#trigger-work-from-an-event)
   that watches for mail from anyone, from specific addresses, or from a whole
   domain such as `*@example.com`. By default, the routine only runs for mail
-  from senders that pass standard email authentication checks, and routines
-  can't filter by subject.
+  from senders that pass standard email authentication checks. To act only on
+  some mail, ask for a filter on the subject or other details; see
+  [Routine triggers](https://docs.grok.com/grok-bot/routine-triggers#your-bots-email-address).
 * **Sending mail.** When you ask a Bot in chat to send an email, it goes out
   once [Auto Review](https://docs.grok.com/grok-bot/approvals-security-and-privacy#configure-auto-review)
   allows it; if Auto Review needs you, you see an approval card first. Email
