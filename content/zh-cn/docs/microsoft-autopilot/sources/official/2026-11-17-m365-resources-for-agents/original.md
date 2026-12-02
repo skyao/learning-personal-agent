@@ -1,5 +1,5 @@
 来源：https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/microsoft-365-resources-for-agents
-取文：2026-11-28，直接下载（extract.py main，从「# 标题」起到「## Feedback」前止）
+取文：2026-12-01，直接下载（extract.py main，从「# 标题」起到「## Feedback」前止；原文 2026-12-01 更新，见 index.md 收录说明）
 
 Microsoft 365 Resources for Agents equips supported agents with their own identity (agent account), email address, and secured Microsoft 365 resources to work across supported Microsoft 365 experiences.
 
@@ -20,13 +20,13 @@ Microsoft 365 Resources for Agents is a resource enablement method for supported
 | OneDrive workspace for file storage | Yes | Yes | Yes |
 | Built-in protections for Microsoft 365 resources via Defender for Office 365 and Defender for Cloud Apps2 | Yes | Yes | Yes |
 | Work IQ access to supported Microsoft 365 experiences (for example, Word, Excel, PowerPoint, and Teams) | Yes | Yes | Yes |
-| Public Preview availability3 | November 24, 2026 | December 1, 2026 | December 1, 2026 |
+| Public Preview availability3 | November 30, 2026 | December 3, 2026 | December 3, 2026 |
 
 1 Microsoft 365 Resources for Agents is visible in PowerShell. Microsoft 365 Resources for Agents provisions resources to agents and enables consumption; this resource enablement method is not a manageable license.
 
 2 Protections apply to the agent's ongoing use of its Exchange and OneDrive workspaces.
 
-3 Availability is in Frontier Public. Consumption billing begins when each product becomes available.
+3 Availability is for Frontier customers only. Consumption billing begins when each product becomes available.
 
 ## Billing information
 
@@ -42,7 +42,7 @@ All charges are billed consumptively via Copilot Credits:
 
 **All licensing terms apply to Public Preview. Additional requirements and Security guidance may apply for Global Availability.**
 
-Public Preview requires enrollment in the Frontier program, which requires the tenant to have at least one Microsoft 365 Copilot or E7 license.
+Public Preview customers must be enrolled in the Frontier program, which requires the tenant has at least one Microsoft 365 Copilot or E7 license.
 
 ### Product-specific requirements for Public Preview
 
@@ -53,14 +53,14 @@ Public Preview requires enrollment in the Frontier program, which requires the t
 In addition, the following controls are **required for all products above**:
 
 - **Identity platform**: Microsoft Entra Agent ID (provisioned automatically).
-- **Isolated runtime environment**: Microsoft local containers (MXC).
+- **Isolated runtime environment**: Microsoft Execution Containers (MXC).
 - **Immutable audit logs and cost management**: Microsoft 365 audit logs and Agent 365 cost management.
 
 The following controls are **highly recommended**:
 
 - **Access and authorization governance**: Microsoft Entra ID Governance (least-privileged access), Microsoft Entra Global Secure Access (tool, MCP, and data inspection), and Microsoft Entra Conditional Access.
 - **Data security and insider risk**: Microsoft Purview Data Loss Prevention and Microsoft Purview Insider Risk Management.
-- **Threat protection**: Microsoft Defender XDR and Agent 365 Dynamic Agent Risk.
+- **Threat protection**: Microsoft Defender XDR and Dynamic Agent Risk.
 
 For the most secure configuration, the following controls **are also recommended**:
 
