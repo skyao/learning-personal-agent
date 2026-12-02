@@ -13,7 +13,7 @@ description: 收集 Instinct（Spear Street Technology，创始人 Noah Shinn）
 | --- | --- |
 | 产品目录 | `content/zh-cn/docs/instinct/` |
 | 时间线 | 2025 年创立；2026-02 起私人测试（邀请制，至 2026-11 仍未公开开放）；2026-08 下旬在湾区走红，08-27 前后 2.5 亿美元 B 轮（25 亿美元估值）；09-28 宣布 10 亿美元 C 轮（100 亿美元估值） |
-| 最后收集日期 | 2026-12-01（10:16 轮次：无新资料；官网 /blog 仍「No posts yet」；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry）；Verge、WIRED 12 月 sitemap 无新文；未见官方对 Refractal、Avanti 事件的回应；Olivia Moore 11-27 X 帖仍只有聚合报道，暂不收）；2026-11-30（22:16 轮次：窗口内无新收；补收漏网一手实测 3 篇——Gadgets Now 茂宜岛实测 9-27 ★（原站 Akamai 拒访，Wayback 快照转载全文）、britbrief 伦敦订位实测 11-17、AI by Aakash 一周实测 9-18；官方无更新（官网 /blog 仍为 No posts yet））；2026-11-30（10:16 轮次：新收 1 篇——Women + AI Club Kylee Hayden 30 天实测（11-05，社区）；官网首页与 11-05 收录版比对无变化，/blog 仍「No posts yet」；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry）；Verge、WIRED 11 月 sitemap 无新文；dev.to 隐性代价文页面元数据 11-30 有更新戳但 JSON-LD 修改日仍为 11-26，正文与 11-28 存档比对无实质变化；未见官方对 Refractal、Avanti 事件的回应；Olivia Moore 11-27 X 帖仍只有 i10x.ai 聚合报道，暂不收）；2026-11-29（22:16 轮次：无新资料；官网首页与 11-05 收录版比对无变化，/blog 仍「No posts yet」；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry）；Verge、WIRED 11 月 sitemap 无新文；未见官方对 Refractal、Avanti 事件的回应；getleadwave 公司档案、Instagram/YouTube 造势短视频均不收）；2026-11-29（10:16 轮次：新收 2 篇 ★ 2 篇——Greg Taieb 75 天长测（11-04，★）、CNN Resy 订餐封号报道（09-23，★，9 月漏网补收）；dev.to 隐性代价文 11-26 更新已在 11-28 轮收录，无需改动；官网首页与博客无变化；未见官方对 Refractal、Avanti 事件的回应）；2026-11-28（22:16 轮次：补收 5 篇 ★ 3 篇——Refractal 安全实测（11-10，★）、Gérouville-Farrell Avanti 密码重置事故（11-09，★）、dev.to 隐性代价条款对照（11-24，★）、BusinessNext 中文实测（10-02）、quidproquo 条款对照（11-20）；均为此前漏网；未见官方回应）；2026-11-28（10:16 轮次：无新资料；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry 更新），Verge 10/11 月 sitemap 无新文，官网博客仍无帖子）；2026-11-28（美东；增量：媒体 3 篇——TechCrunch 专属邮箱（09-09）、Instinct Selections 商品推荐（09-30）、The Verge Allison Johnson 上手实测（10-09），都是此前检索漏掉的；官网首页原文更新（入口改为「Text Instinct」）；补查 11 月：合作方公告 2 篇——Zocdoc 预约挂号合作新闻稿（10-29，Wayback 快照）、Plaid 金融账户连接博客（11-18））；2026-11-10（增量：补收媒体 1 篇——TechCrunch 群聊上线（10-05）；社区 1 篇——Z Finance 的 Noah Shinn 访谈中文整理（09-30），两篇都是第一轮检索漏掉的）；2026-11-05（美东；第一轮：官方 1 篇、媒体 5 篇） |
+| 最后收集日期 | 2026-12-01（22:16 轮次：无新资料；官网首页与 11-05 收录版比对无变化，/blog 仍「No posts yet」；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry）；Verge、WIRED 12 月 sitemap 无新文；dev.to 隐性代价文与 11-28 存档比对无实质变化；未见官方对 Refractal、Avanti 事件的回应；Olivia Moore 11-27 X 帖仍只有 i10x.ai 聚合报道，暂不收；Atlantic 假日购物稿、Quartz 假日购物稿与 PlaceBench 六智能体基准属多产品，留给 industry）；2026-12-01（10:16 轮次：无新资料；官网 /blog 仍「No posts yet」；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry）；Verge、WIRED 12 月 sitemap 无新文；未见官方对 Refractal、Avanti 事件的回应；Olivia Moore 11-27 X 帖仍只有聚合报道，暂不收）；2026-11-30（22:16 轮次：窗口内无新收；补收漏网一手实测 3 篇——Gadgets Now 茂宜岛实测 9-27 ★（原站 Akamai 拒访，Wayback 快照转载全文）、britbrief 伦敦订位实测 11-17、AI by Aakash 一周实测 9-18；官方无更新（官网 /blog 仍为 No posts yet））；2026-11-30（10:16 轮次：新收 1 篇——Women + AI Club Kylee Hayden 30 天实测（11-05，社区）；官网首页与 11-05 收录版比对无变化，/blog 仍「No posts yet」；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry）；Verge、WIRED 11 月 sitemap 无新文；dev.to 隐性代价文页面元数据 11-30 有更新戳但 JSON-LD 修改日仍为 11-26，正文与 11-28 存档比对无实质变化；未见官方对 Refractal、Avanti 事件的回应；Olivia Moore 11-27 X 帖仍只有 i10x.ai 聚合报道，暂不收）；2026-11-29（22:16 轮次：无新资料；官网首页与 11-05 收录版比对无变化，/blog 仍「No posts yet」；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry）；Verge、WIRED 11 月 sitemap 无新文；未见官方对 Refractal、Avanti 事件的回应；getleadwave 公司档案、Instagram/YouTube 造势短视频均不收）；2026-11-29（10:16 轮次：新收 2 篇 ★ 2 篇——Greg Taieb 75 天长测（11-04，★）、CNN Resy 订餐封号报道（09-23，★，9 月漏网补收）；dev.to 隐性代价文 11-26 更新已在 11-28 轮收录，无需改动；官网首页与博客无变化；未见官方对 Refractal、Avanti 事件的回应）；2026-11-28（22:16 轮次：补收 5 篇 ★ 3 篇——Refractal 安全实测（11-10，★）、Gérouville-Farrell Avanti 密码重置事故（11-09，★）、dev.to 隐性代价条款对照（11-24，★）、BusinessNext 中文实测（10-02）、quidproquo 条款对照（11-20）；均为此前漏网；未见官方回应）；2026-11-28（10:16 轮次：无新资料；TechCrunch 标签最新仍为 11-21 短信合集（已在 industry 更新），Verge 10/11 月 sitemap 无新文，官网博客仍无帖子）；2026-11-28（美东；增量：媒体 3 篇——TechCrunch 专属邮箱（09-09）、Instinct Selections 商品推荐（09-30）、The Verge Allison Johnson 上手实测（10-09），都是此前检索漏掉的；官网首页原文更新（入口改为「Text Instinct」）；补查 11 月：合作方公告 2 篇——Zocdoc 预约挂号合作新闻稿（10-29，Wayback 快照）、Plaid 金融账户连接博客（11-18））；2026-11-10（增量：补收媒体 1 篇——TechCrunch 群聊上线（10-05）；社区 1 篇——Z Finance 的 Noah Shinn 访谈中文整理（09-30），两篇都是第一轮检索漏掉的）；2026-11-05（美东；第一轮：官方 1 篇、媒体 5 篇） |
 | 实测材料 | 没有：旧笔记 learning-ai-agent 没有 Instinct 目录 |
 
 ## 背景
@@ -156,6 +156,32 @@ description: 收集 Instinct（Spear Street Technology，创始人 Noah Shinn）
 | 官网首页、/blog | 无变化（首页仍为「Text Instinct」入口，博客仍「No posts yet」） |
 | TechCrunch 标签最新 11-21 短信合集 | 已在 industry，不重复 |
 | The Verge、WIRED 11 月 sitemap | 无新文 |
+| 未见官方对 Refractal、Avanti 事件的回应 | 继续观察 |
+
+## 2026-12-01 增量收集（22:16 轮次）
+
+| 资料 | 判断 |
+| --- | --- |
+| 官网首页、/blog | 无变化（首页仍为「Text Instinct」入口，博客仍「No posts yet」） |
+| TechCrunch 标签最新 11-21 短信合集 | 已在 industry，不重复 |
+| The Verge、WIRED 12 月 sitemap | 无新文 |
+| dev.to 隐性代价文 | 与 11-28 存档全文比对：仅抽取残留差异（作者卡片、图片链接形式、评论区尾），正文无实质变化；页面 updated 戳仍为 11-30 15:23 UTC，JSON-LD 修改日仍为 11-26，无需改动 |
+| Olivia Moore 11-27 X 帖（家庭节日购物、Trusted Connections） | 仍暂不收：除 i10x.ai 外仍无可靠媒体报道（沿用 11-29 判断）；i10x.ai 11-28 更新版仍为 AI 生成聚合 |
+| The Atlantic「Here Comes Santa Claude」（11 月，假日购物） | 留给 industry：多产品稿（主写 Grok Bot「Mrs. Claus」、兼写 Muse 与 Instinct）；含 Instinct 一手引语——用户 Rohit Bakshi 购 Tin Can 经历、首席商务官 Ben Schwerin 邮件称整单礼物清单代购量上升 |
+| Quartz「Holiday shoppers let AI agents find gifts」（11-24，经 widthness 转载） | 留给 industry：多产品稿；含 Instinct 用户 Amando Komoda 的一次卡使用经历 |
+| PlaceBench 六智能体 150 题实测（voygr-tech，11 月，a8q9.cn 转载） | 留给 industry：多产品基准（Instinct 76 分）；方法与原始数据在 GitHub 公开 |
+| minds-at-work.com「Instinct AI Agent Review」（Dr. Sanju Abraham，11-13，系列第 8 篇） | 不收：案头综述，全文无一手实测痕迹（无「I tested」类表述），转述 The Verge、TechCrunch、Fortune 的已有结论 |
+| techbook-magazine「New AI Instinct Operates by Invitation or Waitlist」（11-24，德文杂志英文版） | 不收：案头介绍文，复述 8–9 月旧闻，无一手实测；个别说法与已知事实不符（如 WhatsApp 接入时间） |
+| explained-ai.com「What is Instinct AI and how does it work?」（标注 12-02 更新） | 不收：SEO 解说文；原站返回 403 取不到全文，且无实测痕迹 |
+| astanahub.com 俄文编译「23 岁 Noah Shinn 与 14 人获 100 亿美元估值」（12-02） | 不收：自动翻译的二手复述，复述 8–9 月融资旧闻，无新信息 |
+| airiskwire 事件索引 LR-2026-0813（WhatsApp 中断，11-27 发布） | 不收：AI 生成事件索引，注明「未经人工逐项核查」，依据 analyticsinsight 聚合报道；中断事件本身已判过不收 |
+| theindependentai.com「AI news, 4 November 2026」 | 不收：AI 生成新闻 digest，自承「未实测」，且披露使用竞争产品 Grok Bot |
+| wisevoter.com WhatsApp 中断短讯（11-02） | 不收：聚合站，复述 11-02 中断事件，无新信息 |
+| inforeader.com「Black Friday Is Becoming a Battle of the Bots」（11-25） | 不收：对 Atlantic 一文的抽取式摘要，二手汇总 |
+| Fambot「Fambot vs. Instinct: Which AI fits family life?」（landing.fambot.com） | 不收资料：竞品厂商自家比较页，营销性质，无一手实测；Fambot 本身为家庭场景 AI 助手，列入本轮报告候选产品，等 Sky 决定是否纳入跟踪 |
+| Medium「AI Shopping Agents on Black Friday」安全指南（11 月） | 不收（instinct 口径）：通用多产品安全指南，Instinct 非主角；是否收 industry 由 industry 轮判断 |
+| Zocdoc、Plaid 合作复述稿（medspark、ravenclip、digitalhealthnews、worldnl、onebn、windsordrake、agihunt、digestai） | 不收：复述 10-29 / 11-18 合作公告，无新信息（沿用 11-28 判断） |
+| getleadwave.io「Instinct in 2026」公司档案 | 不收：已判过（11-29）；AI 生成公司档案站 |
 | 未见官方对 Refractal、Avanti 事件的回应 | 继续观察 |
 
 ## 2026-11-29 增量收集（22:16 轮次）
