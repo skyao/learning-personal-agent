@@ -42,7 +42,7 @@ Learn more about [what to do before you assign tasks to Gemini](https://support.
 
 Control the Gemini app on Mac remotely
 
-You can ask the Gemini app to take action on your Mac from another device, like your phone. This lets you use Gemini without touching your Mac and fits seamlessly into your workflow
+You can ask the Gemini app to take action on your Mac from another device, like your phone. This lets you use Gemini without touching your Mac and fits seamlessly into your workflow. You can also ask Gemini to work with desktop apps on your Mac remotely, after you turn on permission for Gemini to work with the app.
 
 #### What you need
 
