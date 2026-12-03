@@ -1,5 +1,5 @@
 来源：https://support.google.com/gemini/answer/17094507?hl=en
-取文：2026-11-30，直接下载（浏览器标识）；新增「Memory in Gemini tasks」一节，其余与 2026-11-28 存档一致
+取文：2026-12-02，浏览器抓取全文；「What you need」可用地区条款更新，其余与 2026-11-30 存档一致
 
 You can now start tasks in the same place you start a chat. Assign Gemini tasks to automate complex workflows and manage schedules for ongoing tasks. Gemini can help handle tasks, using info from sources like Connected Apps, skills, chats, websites you’re signed into, Personal Intelligence, location, and more. Just tell Gemini your specific goals and when you want tasks completed.
 
@@ -21,8 +21,7 @@ To assign Gemini tasks, you must:
 
 **Important:** For now, tasks in Gemini are:
 
-- Available without a Google AI subscription in Australia, Canada, India, Japan, South Korea, and the US.
-- Available with a Google AI Pro or Ultra subscription everywhere else Gemini Apps are supported, except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom.
+- Available everywhere Gemini Apps are supported, except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom.
 - Only available in the Gemini mobile app, the Gemini app on Mac, and the Gemini web app at [gemini.google.com](https://gemini.google.com).
 
 ## Before you assign tasks to Gemini

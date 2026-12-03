@@ -1,5 +1,5 @@
 来源：https://gemini.google/overview/productivity/
-取文：2026-11-28，直接下载（浏览器标识）
+取文：2026-12-02，浏览器抓取全文；常见问题可用地区条款更新，其余与 2026-11-28 存档一致
 
 Meet **Tasks in Gemini.** Free of charge, full of help.
 
@@ -73,7 +73,7 @@ Tasks in Gemini are now accessible directly from the main Gemini chat. Simply fl
 
 Whether you are scheduling a daily morning briefing across your emails and calendar, creating an itinerary for an upcoming trip, or automating repetitive research, Tasks in Gemini handle the execution from start to finish and notify you the moment your results are ready.
 
-Tasks in Gemini are available free of charge for 18+ users in the United States, Canada, Australia, India, Japan, and Korea, and for Pro/Ultra users in select countries. Learn more about Tasks in Gemini’s availability [here](https://support.google.com/gemini/answer/17094507).
+Tasks in Gemini are available free of charge for users that are 18 and older in 190 countries and territories, excluding the European Economic Area, Switzerland, the United Kingdom, and Nigeria. Learn more about Tasks in Gemini’s availability [here](https://support.google.com/gemini/answer/17094507).
 
 ### What apps can Tasks in Gemini work with?
 
