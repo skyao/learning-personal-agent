@@ -1,5 +1,5 @@
 来源：https://www.toolcolumn.com/learn/ai-personal-agents-by-plan
-取文：2026-11-29，直接下载
+取文：2026-12-03，直接下载
 
 AI Personal Agents by Plan: Dots, Muse, Grok Bot, Duet and Cue
 
@@ -55,12 +55,12 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
 
 | Product | Free tier | Cheapest paid plan | Top plan | Last checked |
 | --- | --- | --- | --- | --- |
-| [ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots) | No free plan | From $100/mo[ChatGPT Pro plan access](https://www.toolcolumn.com/tools/chatgpt-dots) | — | Prices checked November 28, 2026 |
-| [Meta Muse](https://www.toolcolumn.com/tools/meta-muse) | FreeUsage limit that refreshes; Meta does not publish the amount. | $20/mo + usagePower500 million Muse tokens per week and 10 phone calls per day. | $100/mo + usageMaximum | Prices checked November 28, 2026 |
-| [Grok Bot](https://www.toolcolumn.com/tools/grok-bot) | No free plan | From $25/mo[The X Subscription Premium and up](https://www.toolcolumn.com/tools/grok-bot) | — | Prices checked November 28, 2026 |
-| [Claude Duet](https://www.toolcolumn.com/tools/claude-duet) | No free plan | From $17/mo[Claude Pro, Max or Ultra plan access](https://www.toolcolumn.com/tools/claude-duet) | — | Prices checked November 28, 2026 |
+| [ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots) | No free plan | From $100/mo[ChatGPT Pro plan access](https://www.toolcolumn.com/tools/chatgpt-dots) | — | Prices checked December 2, 2026 |
+| [Meta Muse](https://www.toolcolumn.com/tools/meta-muse) | FreeUsage limit that refreshes; Meta does not publish the amount. | $20/mo + usagePower500 million Muse tokens per week and 10 phone calls per day. | $100/mo + usageMaximum | Prices checked December 2, 2026 |
+| [Grok Bot](https://www.toolcolumn.com/tools/grok-bot) | No free plan | From $25/mo[The X Subscription Premium and up](https://www.toolcolumn.com/tools/grok-bot) | — | Prices checked December 2, 2026 |
+| [Claude Duet](https://www.toolcolumn.com/tools/claude-duet) | No free plan | From $17/mo[Claude Pro, Max or Ultra plan access](https://www.toolcolumn.com/tools/claude-duet) | — | Prices checked December 2, 2026 |
 | [Manus Cue](https://www.toolcolumn.com/tools/manus-cue) | Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus-cue) | [See pricing](https://www.toolcolumn.com/tools/manus-cue) | — | Last verified November 26, 2026 |
-| [Manus](https://www.toolcolumn.com/tools/manus) | Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $20/moPro[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $200/moMax | Prices checked November 28, 2026 |
+| [Manus](https://www.toolcolumn.com/tools/manus) | Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $20/moPro[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $200/moMax | Prices checked December 3, 2026 |
 
 - [ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots)
 
@@ -74,7 +74,7 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
   :   —
 
   Last checked
-  :   Prices checked November 28, 2026
+  :   Prices checked December 2, 2026
 - [Meta Muse](https://www.toolcolumn.com/tools/meta-muse)
 
   Free tier
@@ -87,7 +87,7 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
   :   $100/mo + usageMaximum
 
   Last checked
-  :   Prices checked November 28, 2026
+  :   Prices checked December 2, 2026
 - [Grok Bot](https://www.toolcolumn.com/tools/grok-bot)
 
   Free tier
@@ -100,7 +100,7 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
   :   —
 
   Last checked
-  :   Prices checked November 28, 2026
+  :   Prices checked December 2, 2026
 - [Claude Duet](https://www.toolcolumn.com/tools/claude-duet)
 
   Free tier
@@ -113,7 +113,7 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
   :   —
 
   Last checked
-  :   Prices checked November 28, 2026
+  :   Prices checked December 2, 2026
 - [Manus Cue](https://www.toolcolumn.com/tools/manus-cue)
 
   Free tier
@@ -139,7 +139,7 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
   :   $200/moMax
 
   Last checked
-  :   Prices checked November 28, 2026
+  :   Prices checked December 3, 2026
 
 Checked in the last 7 days
 
