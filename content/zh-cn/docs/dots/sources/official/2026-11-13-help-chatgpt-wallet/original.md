@@ -1,31 +1,32 @@
 来源：https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet
-取文：2026-12-01，直接下载
+取文：2026-12-02，直接下载
 
 ## Making purchases with ChatGPT Wallet
 
 Learn how to add a card to ChatGPT Wallet, review and approve purchases, manage saved cards, and get help.
 
-**ChatGPT Wallet is rolling out gradually.** Even if you’re an eligible Pro user in the United States, you might not have access yet. When Wallet is available on your account, you can ask your dot to help you add a card.
+
+Dots are rolling out gradually on ChatGPT Plus. If you’re an eligible ChatGPT Plus or Pro user in the United States and you have a dot, you can use Wallet. Ask your dot to help you add a card.
 
 ## Overview
 
-ChatGPT Wallet provides a secure way for your dot to pay on your behalf.   
+ChatGPT Wallet provides a secure way for your dot to pay on your behalf.  
   
-ChatGPT Wallet securely stores your card details and allows you to review and approve each transaction before it occurs. After you approve, a payment token—a substitute for your actual card details—with a card number, security code, and expiration date will be generated, allowing the payment to be charged to your card without sharing your actual card details with the business or agent.   
+ChatGPT Wallet securely stores your card details and allows you to review and approve each transaction before it occurs. After you approve, a payment token—a substitute for your actual card details—with a card number, security code, and expiration date will be generated, allowing the payment to be charged to your card without sharing your actual card details with the business or agent.  
   
 Using ChatGPT Wallet, you can ask your dot to “Help me find a new sweater” or “Book me a hotel for my trip to Chicago next weekend.” When it’s time to check out, your dot will prompt you to set up and use Wallet to do so.
 
 ### Availability
 
-ChatGPT Wallet is rolling out to eligible ChatGPT Pro users in the United States. It works in conversations with your dot. Set up a dot before using Wallet. Wallet isn’t available in Chat, Work, or standalone Codex threads. Approving a purchase requires biometric verification, such as Face ID or Touch ID, on a supported device.   
+ChatGPT Wallet is available to eligible ChatGPT Plus and Pro users in the United States who have a dot. To make a purchase with Wallet, open a conversation with your dot. Wallet isn’t available in Chat, Work, or standalone Codex threads. Approving a purchase requires biometric verification, such as Face ID or Touch ID, on a supported device.  
   
-Wallet is available for US Pro users with eligible US-issued American Express, Chase, Mastercard and Visa cards. You must be 18 or older, live in the United States, and have a US billing address for your card. To add an eligible Chase card, you must be the primary cardholder, not an authorized user.  
+You need an eligible US-issued American Express, Chase, Mastercard, or Visa card. You must be 18 or older, live in the United States, and have a US billing address for your card. To add an eligible Chase card, you must be the primary cardholder, not an authorized user.  
   
 Your bank may ask you to verify your card during setup.
 
 ### Before you begin
 
-Your use of ChatGPT Wallet for credit card transactions and purchases must follow OpenAI’s [Usage Policies](https://openai.com/policies/usage-policies/). Before adding a card, review the [ChatGPT Wallet terms](https://openai.com/policies/chatgpt-wallet-terms/) and [ChatGPT Wallet Privacy Notice](https://openai.com/policies/chatgpt-wallet-privacy-notice/).   
+Your use of ChatGPT Wallet for credit card transactions and purchases must follow OpenAI’s [Usage Policies](https://openai.com/policies/usage-policies/). Before adding a card, review the [ChatGPT Wallet terms](https://openai.com/policies/chatgpt-wallet-terms/) and [ChatGPT Wallet Privacy Notice](https://openai.com/policies/chatgpt-wallet-privacy-notice/).  
   
 Cards saved for purchases with ChatGPT Wallet are separate from your ChatGPT subscription payment method and your gift card or prepaid balance. For stored balance, see: [Using your ChatGPT balance](https://help.openai.com/articles/20001508).
 
@@ -74,7 +75,7 @@ Once you’ve chosen what to buy, ask your dot to complete the purchase. Follow 
 
 **Ready to check out** means your approval is complete. It does not confirm that the merchant has placed your order. If the result is unclear, check for a merchant confirmation before trying again.  
   
-Review each purchase request carefully, including the total and any recurring-payment terms. If you agree to a recurring or continuous payment plan, the merchant may store the payment credential and charge it again under the terms you agreed to. Contact the merchant to manage or cancel those charges.   
+Review each purchase request carefully, including the total and any recurring-payment terms. If you agree to a recurring or continuous payment plan, the merchant may store the payment credential and charge it again under the terms you agreed to. Contact the merchant to manage or cancel those charges.  
   
 After you approve, your dot uses a virtual card number linked to your selected card to complete checkout. The number entered at checkout may differ from the number on your physical card.  
   
@@ -110,18 +111,18 @@ Choose who to contact based on the issue:
 
 ### What to do about fraud
 
-Before approving, make sure you recognize the purchase and trust the seller. If you don’t, decline the request.   
+Before approving, make sure you recognize the purchase and trust the seller. If you don’t, decline the request.  
   
 For an unrecognized card charge, contact your card issuer promptly using its official app or the number on your card.
 
-- If you suspect someone has accessed your OpenAI account, secure the account and report unauthorized activity using [How can I report fraud or suspicious activity?](https://help.openai.com/articles/7242626).
+- If you suspect someone has accessed your OpenAI account, secure the account and report unauthorized activity using [How can I report fraud or suspicious activity?](https://help.openai.com/articles/7242626)
 - For a problem with an order you recognize, contact the merchant for returns, cancellations, or refunds; if you believe it was a scam, also tell your card issuer.
 
 Never share your full card number, security code, password, or bank verification codes in a support message.
 
 ### Contact OpenAI for help with Wallet
 
-For trouble adding or removing a card, opening a payment request, or completing the approval flow, [contact OpenAI Support](https://help.openai.com/articles/6614161).   
+For trouble adding or removing a card, opening a payment request, or completing the approval flow, [contact OpenAI Support](https://help.openai.com/articles/6614161).  
   
 Include the app or browser and version, when the problem happened and your time zone, the exact error, and the step that failed. For a checkout issue, include the merchant, amount, currency, and any order reference. Redact sensitive details from screenshots. Do not send full card numbers, security codes, passwords, or verification codes.
 
@@ -143,7 +144,7 @@ Virtual cards are not supported at launch. Add another supported US-issued credi
 
 ### What if my bank locks my card or account during verification?
 
-Stop the verification attempt and contact your bank through its official app or the number on your card. Explain that you were trying to add or verify a card in Wallet, and share the time and exact error. Your bank handles the card or account restriction. For help investigating a Wallet error, [contact OpenAI Support](https://help.openai.com/articles/6614161). Do not share passwords, full card numbers, or verification codes in chat or a support message.
+Stop the verification attempt and contact your bank through its official app or the number on your card. Explain that you were trying to add or verify a card in Wallet, and share the time and exact error. Your bank handles the card or account restriction.
 
 ### Can I use Wallet at every store?
 
@@ -159,7 +160,7 @@ A merchant may need your name, phone number, email, or billing or delivery addre
 
 ### Why am I seeing a different card number than what’s on my physical card entered into the form or on my receipt?
 
-Wallet generates a payment token—a substitute for your actual card details—for each use  
+Wallet generates a payment token—a substitute for your actual card details—for each use.  
   
 Checkout failed, but I see a pending charge. What should I do?  
   
