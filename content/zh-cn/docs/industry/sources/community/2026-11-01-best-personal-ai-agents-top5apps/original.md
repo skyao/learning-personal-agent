@@ -1,9 +1,9 @@
 来源：https://top5apps.ai/best-ai-apps/best-personal-ai-agents/
-取文：2026-11-07，直接下载后用 extract.py 抽取（main 容器）
+取文：2026-12-02，直接下载后用 extract.py 抽取（main 容器）
 
 The 5 Best Personal AI Agents in 2026
 
-Top5Apps editorial · Updated November 1, 2026 · [How we rank](https://top5apps.ai/how-we-rank/)
+Top5Apps editorial · Updated December 1, 2026 · [How we rank](https://top5apps.ai/how-we-rank/)
 
 A personal AI agent is the thing the chatbots were always promising: software you hand a goal — cancel these subscriptions, book the dentist, find a cheaper flight and hold it — that then goes and *does it*, across your email, calendar, browser, and wallet, while you do something else. In the space of six weeks it became a real product category: Grok Bot launched August 11, Instinct went public August 26, Meta shipped Muse September 8 calling it ['the world's first personal AI agent built for everyone'](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/), Google's Gemini Spark reached AI Pro subscribers worldwide, and Anthropic collapsed Cowork into Claude. 'Personal AI agent' is now the vendors' own term, and this is the first ranking built around it.
 
@@ -21,7 +21,7 @@ The short version: **Meta Muse** is the best personal agent most people can actu
 4. 4.[Gemini Spark](#gemini-spark)— Best for Google-first lives
 5. 5.[Claude](#claude)— Best on your computer, safest defaults
 
-## Personal AI Agents compared (November 2026)
+## Personal AI Agents compared (December 2026)
 
 Comparison of the best personal ai agents in 2026
 
@@ -30,7 +30,7 @@ Comparison of the best personal ai agents in 2026
 | 1 | [Meta Muse](https://top5apps.ai/best-ai-apps/best-personal-ai-agents/muse/) | Best overall (US) | Yes — free for most uses | Free | 4.6 |
 | 2 | [Instinct](https://top5apps.ai/best-ai-apps/best-personal-ai-agents/instinct/) | Most capable & proactive (invite-only) | Yes — free during the invite beta | Free | 4.5 |
 | 3 | [Grok Bot](https://top5apps.ai/best-ai-apps/best-personal-ai-agents/grok-bot/) | Best for recurring work handoffs | No — two-week referral trial of Premium, or a short usage-credit trial on legacy plans | $30/mo (Premium on The X Subscription) | 4.4 |
-| 4 | [Gemini Spark](https://top5apps.ai/best-ai-apps/best-personal-ai-agents/gemini-spark/) | Best for Google-first lives | No — AI Pro or Ultra (students: free year) | $19.99/mo (Google AI Pro) | 4.2 |
+| 4 | [Gemini Spark](https://top5apps.ai/best-ai-apps/best-personal-ai-agents/gemini-spark/) | Best for Google-first lives | Yes since Nov 17, 2026, in six countries (as Tasks in Gemini) | Free; $19.99/mo (Google AI Pro) for more | 4.2 |
 | 5 | [Claude](https://top5apps.ai/best-ai-apps/best-personal-ai-agents/claude/) | Best on your computer, safest defaults | Yes — agent features on paid plans | $20/mo (Claude Pro) | 4.1 |
 
 Our top pick
@@ -128,9 +128,9 @@ Your always-on agent inside Gmail, Chrome, and Photos — if you live in Google
 
 Editorial score
 
-Best for Google-first livesFree tier: No — AI Pro or Ultra (students: free year)Paid from $19.99/mo (Google AI Pro)
+Best for Google-first livesFree tier: Yes since Nov 17, 2026, in six countries (as Tasks in Gemini)Paid from Free; $19.99/mo (Google AI Pro) for more
 
-Google describes Spark as ['your 24/7 personal AI agent that helps you navigate your digital life, takes action on your behalf'](https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/) — and if your digital life is Google's, that's exactly what it is. It sits inside the Gemini app with native access to Gmail, Calendar, Drive, Docs, Sheets, Keep, Tasks, and Photos, runs up to 15 scheduled or event-triggered tasks ('when my flight is delayed…'), and since July can 'use your logged-in accounts and saved passwords to handle tedious web errands' in Chrome, handing sensitive steps like payments back to you. September added Photos: it curates, edits, builds albums, and asks before sharing them. The Verge's first hands-on reaction — 'Wow, that's actually nuts' — is the right one for what it can do inside the walls.
+**Update, November 18, 2026:** Google has renamed Spark to Tasks in Gemini and made it free in six countries, with phone calls and Google Pay checkout in the US. Our [Tasks explainer](https://top5apps.ai/news/what-is-tasks-in-gemini-google-free-agent-vs-muse-dots-grok-bots-claude-duet/) has the current details, and the rating below predates those changes. Google describes Spark as ['your 24/7 personal AI agent that helps you navigate your digital life, takes action on your behalf'](https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/) — and if your digital life is Google's, that's exactly what it is. It sits inside the Gemini app with native access to Gmail, Calendar, Drive, Docs, Sheets, Keep, Tasks, and Photos, runs up to 15 scheduled or event-triggered tasks ('when my flight is delayed…'), and since July can 'use your logged-in accounts and saved passwords to handle tedious web errands' in Chrome, handing sensitive steps like payments back to you. September added Photos: it curates, edits, builds albums, and asks before sharing them. The Verge's first hands-on reaction — 'Wow, that's actually nuts' — is the right one for what it can do inside the walls.
 
 Pros
 
@@ -179,7 +179,7 @@ Cons
 
 ## Also tested (and why they missed the cut)
 
-- OpenAI Dots (ChatGPT Pro)4.0 — Launched September 29 at DevDay and unranked until we've tested it: an always-on agent inside ChatGPT with its own cloud computer, powered by GPT-6 Astra. On paper it has the strictest design in the category — password changes and money transfers are always handed back to you, a separate system reviews actions before they run, and background work is read-only. But it's limited to Pro (from $100/month) and Business Premium, can only be set up on desktop, excludes Pro users in the EU and UK, can't place calls, and names no shopping or payment partners. It replaces ChatGPT Work in this slot; the score is provisional. [Full comparison](https://top5apps.ai/news/openai-dots-vs-muse-vs-instinct-vs-grok-bot/).
+- OpenAI Dots (ChatGPT Pro)4.0 — Launched September 29 at DevDay and unranked until we've tested it: an always-on agent inside ChatGPT with its own cloud computer, powered by GPT-6 Astra. On paper it has the strictest design in the category — password changes and money transfers are always handed back to you, a separate system reviews actions before they run, and background work is read-only. But it's limited to Pro (from $100/month) and Business Premium, can only be set up on desktop, excludes Pro users in the EU and UK, and can't place calls. Since November 13 it can pay: ChatGPT Wallet lets a dot check out with a one-purchase token from Visa, Mastercard or American Express after you approve with Face ID or a fingerprint, for US Pro subscribers with eligible credit cards ([how Wallet works](https://top5apps.ai/news/what-is-chatgpt-wallet-how-it-works-dots-checkout-who-can-use-it-who-pays-when-it-goes-wrong/)). It replaces ChatGPT Work in this slot; the score is provisional. [Full comparison](https://top5apps.ai/news/openai-dots-vs-muse-vs-instinct-vs-grok-bot/).
 - Perplexity Computer3.9 — A real multi-model agent (Feb 2026) with a Mac 'Personal Computer' app, 400+ connectors, and remote access from your phone — priced and positioned as pro tooling: Pro/Max plans, credit-metered runs, and reviewer complaints about runaway costs on failed tasks. Powerful digital worker; not a consumer life agent.
 - Amazon Alexa+3.7 — Free with Prime and agentic since February (Uber, Fresh, form-filling), but voice-first and Amazon-centric. The closest thing to a personal agent for people who never want to open an app — and the furthest from the connected-inbox model this ranking is about.
 - Microsoft Copilot Tasks3.6 — 'A to-do list that does itself' — its own computer and browser, scheduled runs — still in preview, with Microsoft's genuinely always-on agent (Scout) locked to enterprise M365. Watch-list material for Windows households.
@@ -230,6 +230,10 @@ Reading is generally safe; spending is where the risk lives. Bank connections vi
 Which personal AI agents are free?
 
 Muse is free for most use (100M tokens a week; Power is $20, Maximum $100). Instinct is free during its invite beta with no published pricing. Claude's agent features come with Pro at $20/month. Gemini Spark needs Google AI Pro ($19.99; free for a year for US students). Grok Bot has no free tier — it's bundled with paid SuperGrok and Cursor plans.
+
+Can ChatGPT buy things for me?
+
+Yes, with limits. Since November 13, 2026, ChatGPT Wallet lets a dot find a product, fill in a store's checkout and pay with a saved credit card, and you approve every purchase on a sheet with Face ID or a fingerprint. It is rolling out to US ChatGPT Pro subscribers aged 18 and over with eligible US-issued American Express, Chase, Mastercard or Visa credit cards; debit cards don't work. The store and the dot receive a substitute card number for that one purchase. OpenAI's terms make the store the seller and say OpenAI doesn't fund refunds or chargebacks, so returns go to the store and disputes go to your card issuer. Amazon blocks outside agents and some checkouts will fail. [Our ChatGPT Wallet explainer](https://top5apps.ai/news/what-is-chatgpt-wallet-how-it-works-dots-checkout-who-can-use-it-who-pays-when-it-goes-wrong/) covers the fine print and the rival products from Stripe, Meta and Walmart.
 
 Is ChatGPT agent mode gone — and what is Dots?
 
