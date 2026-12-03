@@ -1,5 +1,5 @@
 来源：https://support.google.com/gemini/answer/17094710?hl=en
-取文：2026-11-28，直接下载（浏览器标识）
+取文：2026-12-03，直接下载（浏览器标识）
 
 You can put your workflows on autopilot by adding schedules to your tasks. A schedule acts as the automated trigger for a task, telling Gemini exactly when to step in and execute your instructions. You can set these triggers based on time intervals, like every Monday morning, or based on certain conditions, like when an email arrives in your inbox.
 
@@ -17,8 +17,7 @@ To assign Gemini tasks, you must:
 
 **Important:** For now, tasks in Gemini are:
 
-- Available without a Google AI subscription in Australia, Canada, India, Japan, South Korea, and the US.
-- Available with a Google AI Pro or Ultra subscription everywhere else Gemini Apps are supported, except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom.
+- Available everywhere Gemini Apps are supported, except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom.
 - Only available in the Gemini mobile app, the Gemini app on Mac, and the Gemini web app at [gemini.google.com](https://gemini.google.com).
 
 ## Types of schedules
