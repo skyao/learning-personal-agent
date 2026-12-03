@@ -21,6 +21,7 @@ Before you begin, ensure you have:
 - A Microsoft 365 work or school account associated with your organization. Personal Microsoft accounts aren't supported.
 - Microsoft Copilot access - An active [Microsoft Copilot license](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-licensing) assigned to your account.
 - Frontier preview enrollment - Autopilot is available through the [Frontier program](https://adoption.microsoft.com/copilot/frontier-program/). Autopilot is off by default. Your organization's administrator licenses Autopilot, covers you with a spending policy for usage-based billing, and activates Autopilot for you.
+- OneDrive creation is required for the Autopilot agent identity.
 
 Confirm the additional eligibility and task-specific access in [Autopilot requirements](https://learn.microsoft.com/en-us/copilot/autopilot/requirements).
 
