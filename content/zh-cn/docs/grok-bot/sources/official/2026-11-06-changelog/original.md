@@ -1,11 +1,110 @@
-来源：https://x.ai/changelog/bot
-取文：2026-11-28，直接下载
+来源：https://grok.com/product/bot/changelog
+取文：2026-12-02，直接下载（官方 RSS 全文）
 
 Grok Bot Changelog
 
-Latest v1.3.0·Nov 24, 2026·[RSS](https://x.ai/changelog/bot/rss.xml)
+Latest v1.6.0·Dec 1, 2026·[RSS](https://grok.com/product/bot/changelog/rss.xml)
 
-[Download for macOS](https://api2.cursor.sh/updates/download/stable/darwin-arm64/grok-bot-bd824e1890d8b96f)
+December 1, 2026
+
+[v1.6.0](#v1.6.0)
+
+## Steadier routines and voice calls
+
+Also includes 1.5.0
+
+### New
+
+- When a routine's Gmail trigger can read no mail, the Bot asks you to connect Gmail, or moves the routine to a watch or a schedule that checks mail instead.
+
+### Improved
+
+- The Speed slider in Bot settings and during a call snaps to quarter steps from 0.5x to 2.0x, and an unselected voice card has a lighter outline.
+- On a call, a request to leave text, code or a draft in the chat is written into the chat and only confirmed aloud, and the Bot answers in the first person.
+- When the Bot saves a watch on a connected app or a page, it says what it watches and leaves out how often it checks.
+- Connecting Google Docs, Sheets or Slides also asks for the account's email, and leaving that product's own permission unticked is refused with a note to connect again.
+- A Secure Form's heading names what it holds, such as Payment card, instead of the seller.
+- A rain forecast keeps each day's rainfall on one line and charts the chance of rain by hour, and the spreadsheet viewer's sheet tabs sit flush inside the toolbar.
+- The account menu says Sign out, the About dialog shows Privacy Policy, Terms of Service and Grok Bot Terms with the rest of the dialog, and split buttons draw a lighter divider.
+- When Connect apps cannot load, the dialog keeps its title and offers Try again.
+
+### Fixed
+
+- After a voice call, the Bot can read what was said, including the middle of a long call, from the main chat.
+- A routine whose page stays blocked pauses with a notice, its other sources keep reporting changes, and a change that lands during a cooldown is reported once the cooldown ends.
+- A routine saved on a personal Bot checks its connected apps under the team it was saved in, and one whose setup is unfinished, or that reads nothing for a day, pauses and says so.
+- A routine on a personal Bot that is shared with a team turns off, and the Bot says so in the owner's own chat.
+- Asked to list its routines, the Bot lists them instead of answering from memory.
+- When a saved card was approved and the checkout total cannot be confirmed, the Bot says nothing was paid or placed and that you can tap Pay, and a report that mentions a wallet no longer adds finish-in-the-app lines to the purchase card.
+- Product search leaves out listings that link to no product page.
+- When moving a stay, the Bot keeps the reservation you already have until the replacement is confirmed at the total you approved.
+- With Route traffic through this computer on, an expired token is replaced and the computer's network comes back on its own, and when an admin has locked that setting the Bot says the admin controls it.
+- A Bot's computer keeps starting for an account that was just created.
+- After the link to a computer drops, a Bot that is idle on the server reads as idle in the chat and the sidebar instead of still working.
+- A link in the chat shows its page title in the right characters, even when the page declares an older character set.
+- A chat that holds one very long unbroken line opens without a pause, and the first code block keeps its width from the first frame.
+- The Bot finds short Chinese, Japanese and Korean words when it searches past chats, and a past card it reads keeps more of the option you picked.
+- Asking the Bot to turn drafts off points you at Disable drafts for Bot in the menu next to Send.
+- A Bot that another Bot creates shows in the sidebar right away.
+- A chat that grew too long for the Bot to continue stops at that point instead of running the whole turn again.
+
+November 30, 2026
+
+[v1.4.0](#v1.4.0)
+
+## Events, routines that buy, and broker opt-outs
+
+### New
+
+- Routines can start when an event comes in, like an email from a prospect, a Sentry alert in Slack, or a new pull request, so Bots respond when it happens, not on the next check.
+- Trigger instantly from Slack, GitHub, Origin, Microsoft Teams, Linear, Sentry, PagerDuty, Gmail, a Bot's own email inbox, and webhooks.
+- Filters let a routine start only when specific conditions are met, so Bots ignore the noise.
+- Routines with event-based triggers only run when their event happens, so they don't use credits on scheduled checks.
+- Routines can buy for you. A routine you allow can finish a checkout within the limit you set, or leave an order card for you to pay, and each routine row has a Let this routine buy button.
+- The Let this routine buy card shows which saved card the routine pays with and lets you switch, and a routine whose permission ended offers Renew purchase permission.
+- Shopping cards and product pages show deals Grok Bot found, with the earlier price struck through, and a flame pill in the price row opens the deal's terms.
+- You can pay with a card you haven't saved through an order card, a store page opened from a shopping card has Copy link, and products a helper finds can fill a shopping card.
+- Bots can post voice memos in Slack as audio files and check whether a teammate is active or away, and a Bot with its own Slack identity answers in the thread where it was mentioned.
+- Ask the Bot to opt you out of data broker sites: it confirms the sites, reports each one as Done, Waiting, or Blocked, and shows you the screen when a site blocks it.
+- The Bot can list all your routines, including ones on your other Bots, and managers can get, pause, or delete a member's personal routine from chat. After an inbox cleanup, the Bot offers to check again every month.
+- During a call, closing Quick Chat leaves a small pill with mute, hang up, and Expand chat. A verified caller number now expires after 30 days, and after a call from a temporary number the Bot offers once to set up your own.
+- With the share field empty, Share this Bot suggests groups, starting with the Bot's team and organization, then people, and a share that would cross an access restriction is refused with the reason.
+- When you connect Google Docs, Sheets, or Slides, the Bot offers Google Drive first, and the Bot can read public LinkedIn profiles and company pages without signing in.
+- Right-click the sidebar to Create section, and mark the open Bot unread or read from Search or with a keyboard shortcut.
+- If your agents are on another account of yours, a banner above the composer offers Merge accounts, and desktop onboarding asks work accounts what they will work on most.
+- Invite teammates opens a dialog in the desktop app that says why an account can't invite, and a member adding a plugin learns their admin can add it for the whole team.
+- On a trial, Trial usage shows beside the weekly limit, and you can keep sending while trial credits remain.
+- Task helpers can look up the weather on their own, and places, restaurants, flights, hotels, or rental cars when those lookups are on for the chat.
+- Bots can use a new Lemon color and a new voice, Claudia.
+- The Bot can make Pages in any chat that is allowed to save its work.
+- Approval cards that belong together show as one stack you can approve at once. (Requires Grok Bot 1.2.0 or later)
+
+### Improved
+
+- Product pages show a photo strip, a Sold by row, and sold-out options, Back always sits at the top left, and right after Buy now the chat asks whether Grok Bot should buy without asking next time.
+- Letting a routine buy is set up on a card in the chat with a max price, Allow, and Stop. The routine ships only to a saved Vault address and can buy the same product at another allowed store.
+- Opening a hotel or rental car loads its rates on the page without a chat message, and hotel prices lead with the stay total.
+- Before a call, the Bot gathers the details it needs, such as vouchers or credits, and on the call it passes on your answers in its own words. You can verify or remove a caller ID by answering a card.
+- A Slack draft card looks like the message it will send, clicking an X post card opens it on X, and two X drafts in one message sit side by side.
+- Quick Chat opens with the message field focused, the Bot's avatar sits over the composer while it works, and weather cards use new icons.
+- In Connect apps, plugins sit on their category's shelf and show their own logos, and the connect dialog lists each safeguard on its own line.
+- Library rows can be starred to keep them at the top, an email reply's In reply to line opens the thread in Gmail or Outlook, and a Gmail reply draft shows the mail it answers.
+- Saving a card to Vault needs its security code, Settings shows Vault items 100 at a time with Show more, and secure form cards show the site's logo.
+
+### Fixed
+
+- The Bot says an order or booking went through only after the store confirms it, a failed purchase says when the store doesn't take your card brand, and Pay stops early when your bank already refused the card's details.
+- A routine that buys on its own pays only when the checkout total is within your limit and no higher than the lowest price it found, and otherwise waits for your Pay tap.
+- Book on a hotel card starts on the hotel's own site, a hotel that can't load rates says so within 45 seconds, and an expired car rental opens fresh details instead of failing.
+- A blank chat repaints when the window comes back, Scroll to bottom reaches the end even while messages are still moving, and the app returns with its window after an update.
+- A live call switches to a newly plugged-in default microphone, dictation keeps your words when you open a file or switch chats, and on a call the Bot stays quiet until it has news.
+- Asking the Bot to remove apps works in more languages and phrasings, and a connect card appears only when an app says you are signed out.
+- When you edit a Slack message, the Bot works from the newest wording, it reads the full text of long X posts, and a video sent earlier in a texted group reaches the Bot later.
+
+### Removed
+
+- On a Mac, the built-in Obsidian connector is gone, and the Obsidian connector in the marketplace remains. Connecting QuickBooks no longer asks you to turn on Privacy Mode.
+- Outbound calls are no longer refused for a person or a number in Washington or Illinois.
 
 November 24, 2026
 
