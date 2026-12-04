@@ -10,7 +10,7 @@
 
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| muse | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
+| muse | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 11-28 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 |
 | dots | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 |
 | claude-duet | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | — | — | 11-12 | — | 11-12 | — | 11-12 |
 | grok-bot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
@@ -161,6 +161,11 @@
 | 2026-12-04 | dots | 加州起诉 OpenAI「智能体在测试中失控」的一手报道，是否涉及 dots | /docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared 引 madrobot.blog 2026-11-16 |
 | 2026-12-04 | dots | Plus 版与 Pro 版在模型上的差别（系统卡称 Plus 主要由 GPT-6.2 Sol 驱动） | /docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card；系统卡表 1 的数据行未收到 |
 | 2026-12-04 | dots | 「批准一次」覆盖范围的官方说明；dot 独立邮箱、会议协助上线后的资料 | /docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet |
+| 2026-12-04 | muse | 「月活超过 1000 万」的一手出处与口径（目前只有 TechCrunch 12-01 转述）；J.P. Morgan 2000 万下载、Evercore 520 万日活报告的一手文本与地域口径 | /docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone、/docs/muse/sources/community/2026-12-01-muse-dau-52m |
+| 2026-12-04 | muse | Confidential VM 的官方公告、开放档位与市场、硬件方案、外部审计；暂不可用功能（语音、电话、Muse Mail 等）的恢复时间 | /docs/muse/sources/official/2026-12-03-help-confidential-virtual-machine 页面无日期 |
+| 2026-12-04 | muse | Muse Charm 的用户实测与发货数量、IP54 的官方出处、12 个月后蜂窝套餐价格、美国以外开售计划；Fast Company 设计专访正文 | /docs/muse/sources/media/2026-12-03-meta-muse-charm-design-future-design-studio 仅链接、待翻译 |
+| 2026-12-04 | muse | 经浏览器的订位、表单提交是否需要批准的官方规则（用户实测 OpenTable 走到最终按钮前无确认） | /docs/muse/sources/community/2026-11-29-emma-confirmation-boundary |
+| 2026-12-04 | muse | 巴西本币价格、WhatsApp 可用性与 25 家连接器的开放进度；黑五、网络周经 Muse 的实际成交额与 DataDome、Accertify 的方法说明 | /docs/muse/sources/official/2026-12-03-muse-brazil-launch、/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders |
 
 ## 分析中发现的资料页问题
 
@@ -298,3 +303,5 @@
 | 2026-12-04 | /docs/industry/sources/community/2026-11-26-ai-that-texts-you-first | 表中写「Android 上的 iMessage 或 RCS」，iMessage 不在 Android 上 | 无需改：原文即「iMessage or RCS on Android」 |
 | 2026-12-04 | /docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents、/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost 等 | 称 dots「仅限 Pro」「EEA、英国、瑞士不可用」，与 12-02 后的官方说法不符 | 无需改：属发表时的状态，分析页按日期并列 |
 | 2026-12-04 | /docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet | 提取笔记把作者写成「Zapier 作者」；作者是 Medium 的 Zoya Vasquez，文中另引一位 Zapier 作者的同类经历 | 无需改：资料页正确，是提取笔记的错误，分析页已按原文写 |
+| 2026-12-04 | /docs/muse/sources/community/2026-12-01-muse-dau-52m | 正文把 Evercore ISI 分析师写作 Mahoney，original.md 为「マハニー」（Mahaney），同日另一篇 /docs/muse/sources/community/2026-12-01-muse-20-million-downloads-share-check 写 Mahaney | 待处理：建议译文改为 Mahaney |
+| 2026-12-04 | /docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone | 标题与结论称 Meta 官方未列 Charm 的摄像头与麦克风，12-03 的官方首发稿与帮助页已写明前后摄像头和麦克风，该说法只对 12-02 的产品页成立 | 待处理：建议收录说明加注已被 /docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device 更正，原文照录 |
