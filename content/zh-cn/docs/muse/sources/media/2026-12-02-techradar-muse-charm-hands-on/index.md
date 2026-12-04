@@ -16,7 +16,7 @@ products: [muse]
 
 {{< source-info >}}
 
-**收录说明**：直接下载 TechRadar 全文并以 #article-body 抽取。删去了分享按钮、通讯订阅、会员推广与“延伸阅读”区块；图集去重后保留 1200 像素版，10 张作者实拍图已本地化到 images/。作者本人没有自己的 Charm，是借朋友使用一天的设备上手；正文一处 “it's is” 为原文笔误，照录。原文全文存于本目录的 original.md，网站上不显示，已翻译。
+**收录说明**：直接下载 TechRadar 全文并以 #article-body 抽取。删去了分享按钮、通讯订阅、会员推广与“延伸阅读”区块；图集去重后保留 1200 像素版，10 张作者实拍图已本地化到 images/。作者本人没有自己的 Charm，是借朋友使用一天的设备上手；正文一处 “it's is” 为原文笔误，照录。正文称 Charm「all the processing is done locally」，与 Meta 官方「Charm 里是同一个 Muse」及文中所述照片、对话回到手机应用的描述不符，其他资料也没有本地处理的说法（见[Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}})），原文照录。原文全文存于本目录的 original.md，网站上不显示，已翻译。
 
 **内容摘要**：2026 年 12 月 2 日，TechRadar 编辑 Lance Ulanoff 上手了一台朋友使用仅一天的 Muse Charm，称其比他试过的任何 AI 硬件都更吸引人。设备为掌心大小的黑色鹅卵石造型，背面半透明可见内部组件，正面为方形亮色屏幕，配大号电源键与音量键，底部有挂绳孔与 USB-C 口，朋友称电源键中可能包含指纹识别；化身每天换装。现场环境嘈杂、几乎听不清语音，但用后置摄像头对准花朵提问后，Charm 准确识别了花种；作者又让它用前置摄像头拍照，全程对话与照片随后都出现在 iPhone 的 Muse 应用中。作者称 Charm 不需手机即可独立使用（美国版含一年免费 Verizon 5G）；他认为这是值得每天携带的口袋 AI 硬件首作。
 

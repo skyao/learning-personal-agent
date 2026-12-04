@@ -16,7 +16,7 @@ products: [muse]
 
 {{< source-info >}}
 
-**收录说明**：页面经直接下载全文取得；文末 "Last checked against the live product: December 1, 2026." 一行位于抽取容器之外，已按原文补入。页面无配图。作者安排了 2026 年 12 月 9 日的复查（Promise Ledger 三行：摄像头与麦克风规格、进店日期、首年免费期满后的月费），本文只记录 12 月 1 日的核查结果。
+**收录说明**：页面经直接下载全文取得；文末 "Last checked against the live product: December 1, 2026." 一行位于抽取容器之外，已按原文补入。页面无配图。作者安排了 2026 年 12 月 9 日的复查（Promise Ledger 三行：摄像头与麦克风规格、进店日期、首年免费期满后的月费），本文只记录 12 月 1 日的核查结果。标题与结论称 Meta 官方未列摄像头与麦克风，只对 12 月 1 日至 2 日的产品页成立；12 月 3 日的官方首发稿与帮助页已写明前后摄像头（500 万与 900 万像素）和麦克风（见[Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}})、[Charm 开箱与按键]({{< relref "/docs/muse/sources/official/2026-12-03-help-muse-charm-unboxing-controls-hardware" >}})），原文照录。
 
 **内容摘要**：Muse Charm 于 2026 年 12 月 1 日以 299 美元开售，须向 Muse 下单，12 月 3 日进 Meta 实体店，含 12 个月免费 Verizon 5G。CNBC、The Verge、MacRumors 与 Engadget 当日均报 299 美元，纠正了 11 月 19 日 300 美元的传闻价。摄像头与麦克风规格各家说法不一：CNBC 称前置 500 万、后置 900 万像素与一个麦克风，MacRumors 只称有两个摄像头，Engadget 未提及，而 Meta 官方产品页 meta.com/muse-charm 完全没有这两项规格。官方页还写明 24 小时续航、Wi-Fi 与蓝牙、指纹解锁，并称 Muse 可在用户复核批准后完成购买，但页面按钮仍为 "Notify me" 而非购买。作者另指出 TechCrunch 转引的 Meta 月活超 1000 万是月活口径，与 Evercore 笔记的 520 万日活等日活数字不可合并。
 

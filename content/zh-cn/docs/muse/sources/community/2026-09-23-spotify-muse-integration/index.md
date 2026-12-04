@@ -17,7 +17,7 @@ products: [muse]
 
 {{< source-info >}}
 
-**收录说明**：直接下载 Spotify 新闻中心全文。删去了头图与文末“Up Next”“Discover More”推荐区块；图片为品牌插画，未收。发表日在窗口外，属本轮检索新发现的回填。原文全文存于本目录的 original.md，网站上不显示，已翻译。
+**收录说明**：直接下载 Spotify 新闻中心全文。删去了头图与文末“Up Next”“Discover More”推荐区块；图片为品牌插画，未收。发表日在窗口外，属本轮检索新发现的回填。本篇是 Spotify 新闻中心的官方稿；发布方是合作方 Spotify 而不是 Meta，按来源类型的规则（official/ 只放 Muse 厂商一方的说法）归 community/。原文全文存于本目录的 original.md，网站上不显示，已翻译。
 
 **内容摘要**：2026 年 9 月 23 日，Spotify 宣布接入 Meta 的个人智能体 Muse，用户在 Muse 中连接 Spotify 账号后，可用对话播放音乐、播客与有声书，把歌曲存入资料库，创建并命名播放列表，以及找回此前收听的播客。Muse 还能按用户日程安排播放，例如每天早上 7 点播放运动歌单，或在专注工作时段播放专注歌单；通过 Spotify Connect 可在已连接的音箱等设备上播放。集成还包括 Personal Podcast 功能，Muse 可把每日简报、笔记与想法转成音频并存入用户的 Spotify 资料库。Spotify 称这是其在 2,000 多种设备之外的又一接入方式。
 
