@@ -3,9 +3,9 @@ title: "WorkBuddy：安全"
 linkTitle: "安全"
 weight: 80
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-04
 description: >
-  WorkBuddy 的安全设计是本机沙箱加分级审批：默认权限下删除、执行脚本、敏感路径写入、越界联网要确认，另有删除保护、自动备份、凭证检测。AI 审查与提示注入防护默认关闭；日志披露过沙箱逃逸、审批被绕过等修复。11 月公测的电脑操控与 10 月的远程控制插件把操作面扩大到整台电脑，官方对前者只建议敏感操作时「保持在场」。
+  WorkBuddy 的安全设计是本机沙箱加分级审批：默认权限下删除、执行脚本、敏感路径写入、越界联网要确认，另有删除保护、自动备份、凭证检测。AI 审查与提示注入防护默认关闭；日志披露过沙箱逃逸、审批被绕过等修复。11 月公测的电脑操控与 10 月的远程控制插件把操作面扩大到整台电脑，官方建议敏感操作时「保持在场」；社区实测显示它另有禁止操作的应用列表、内置的禁止与确认分级，并受命令白名单约束。
 ---
 
 ## 概要
@@ -15,7 +15,7 @@ description: >
 - 针对模型本身的防护（模型行为审查、工具内容注入防护、AI 智能审批）三个开关默认全部关闭，完全访问模式下也不启用。
 - 远程指令做多层来源校验，高风险操作在聊天中确认；邮件内容只作参考输入，不能覆盖安全规则。
 - 技能是主要风险点：官方明说非官方 Skill 可能有提示注入、越权、后门，安装前自动扫描。
-- 新的操作面：电脑操控（11-20 公测）直接操作任意软件界面，官方建议登录、授权、支付、提交、删除等操作时保持在场、实时监控；远程控制插件要求屏幕录制与辅助功能权限，手机可以操作整台电脑，被控端显示共享状态。
+- 新的操作面：电脑操控（11-20 公测）直接操作任意软件界面，官方建议登录、授权、支付、提交、删除等操作时保持在场、实时监控；用户可以列出禁止它操作的应用，据社区作者解读，技能内置支付转账、改密码、代发群聊与朋友圈等「绝对禁止」项；远程控制插件要求屏幕录制与辅助功能权限，手机可以操作整台电脑，被控端显示共享状态。
 - 企业侧靠隔离和授权：企业微信里聊天记录由独立 Agent 保护，发消息前须确认；有企业为 WorkBuddy 单独建数据环境、不开放核心数据库。
 - 更新日志记录了沙箱逃逸攻击链、通配符绕过规则、子 Agent 与 plan 模式绕过审批等修复；资料中没有外部披露的漏洞、安全事件或漏洞赏金。
 
@@ -30,7 +30,7 @@ description: >
 
 取消确认则跳过该步，5.4.4 起拒绝单步权限只跳过当前步骤（[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
 
-完全访问权限关闭上述确认，对当前客户端所有已有和新建任务生效；开启时弹窗列出放开的能力：文件操作、终端命令、访问互联网，文件可访问「计算机上任意位置」（[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})）。权限页写明它「并非更安全，只是把确认环节交给 AI 自动通过」，建议只在 Docker、虚拟机、临时目录等隔离环境中短时使用（[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})）。但定时任务页把「完全访问权限」标为推荐，理由是任务可以无人值守（[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})）。两页口径相反，矛盾见[持续执行]({{< relref "/docs/workbuddy/analysis/continuous-execution" >}})。5.9.1 起，视频生成等高积分工具在完全访问模式下也要先征得同意（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
+完全访问权限关闭上述确认，对当前客户端所有已有和新建任务生效；开启时弹窗列出放开的能力：文件操作、终端命令、访问互联网，文件可访问「计算机上任意位置」（[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})）。权限页写明它「并非更安全，只是把确认环节交给 AI 自动通过」，建议只在 Docker、虚拟机、临时目录等隔离环境中短时使用（[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})）。但定时任务页把「完全访问权限」标为推荐，理由是任务可以无人值守（[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})）。两页口径相反，矛盾见[持续执行]({{< relref "/docs/workbuddy/analysis/continuous-execution" >}})。5.12.1（11-27）起命令执行选「单次允许」后不再重复弹出相同确认，5.12.3（12-04）修复命令确认弹窗不显示将要执行的命令、确认后才出现在对话中（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。5.9.1 起，视频生成等高积分工具在完全访问模式下也要先征得同意（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
 
 该设置不跨设备生效，每台客户端独立管理（[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})）。
 
@@ -73,11 +73,15 @@ description: >
 
 ## 电脑操控、远程控制与云电脑
 
-- **电脑操控**：据 IT之家报道，11-20 公测的电脑操控能识别界面并点击、输入、滚动，不需要目标软件开放接口；须在客户端开启并完成授权。官方建议涉及登录、授权、支付、提交、删除等敏感操作时「保持在场，实时监控」（[IT之家：电脑操控公测]({{< relref "/docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta" >}})）。报道没有说明这些操作是否经过沙箱规则或审批。
+- **电脑操控**：据 IT之家报道，11-20 公测的电脑操控能识别界面并点击、输入、滚动，不需要目标软件开放接口；须在客户端开启并完成授权。官方建议涉及登录、授权、支付、提交、删除等敏感操作时「保持在场，实时监控」（[IT之家：电脑操控公测]({{< relref "/docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta" >}})）。报道没有说明这些操作是否经过沙箱规则或审批，社区实测补充了一部分：
+  - 页面提示可以随时停止，使用中可能截屏或读取窗口内容，权限可在系统设置中收回；设置中可以添加「禁止操作的应用」，作者把微信、密码管理、照片设为禁止；涉及积分消耗的操作会先征求同意（[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})）。
+  - 它受安全中心的命令白名单约束：小虎在 Windows 上首次使用时一执行就报「schtasks.exe 操作被拒绝」，卡了几天，删掉命令安全里的 schtasks.exe 条目并重启后才恢复（[掘金：电脑操控踩坑实测]({{< relref "/docs/workbuddy/sources/community/2026-11-22-workbuddy-computer-control" >}})）。
+  - cxuanAI 据本地技能文件转述了三档规则：支付转账与金融应用、改密码或换绑核心账号、游戏挂机、代替用户在群聊、朋友圈、公开频道发消息「绝对禁止」；发私信或邮件、删数据、改非核心设置、分享导出文件先确认；只读检查不需确认；另有系统内置的合规拒绝名单（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})）。
+  - 两篇实测对确认环节的描述不一致：三哥在未禁止微信时让它代发私聊消息，文中没有提到发送前的确认（[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})）；cxuanAI 称私聊发消息「正规流程下需要经过你的确认」（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})）。
 - **远程控制插件**：电脑端须授予屏幕录制与系统录音、辅助功能两项系统权限；控制期间电脑显示屏幕共享状态，可以随时关闭共享、暂停远程（[产品笔记：远程控制]({{< relref "/docs/workbuddy/sources/community/2026-10-27-chanpinbiji-remote-control" >}})）。手机控制的是整台电脑，资料没有说明连接如何认证、是否加密。
 - **云电脑**：把本地技能上传到云端前，提示用户确认不含敏感信息，检测到 Token、API Key 时要再确认风险（[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})）。
 
-推断：WorkBuddy 原有的防线（沙箱规则、逐项审批）建立在「模型调用工具」的路径上。电脑操控以模拟点击操作任意软件、远程控制把键鼠直接交给手机，两者都绕开了按路径、命令、域名设规则的做法；官方对电脑操控给出的是「人在场」的建议，而不是新的技术限制。
+推断：WorkBuddy 原有的防线（沙箱规则、逐项审批）建立在「模型调用工具」的路径上。电脑操控以模拟点击操作任意软件，按路径、命令、域名设的规则管不到它在界面上点了什么；从社区实测看，它的约束是另加的一层：应用黑名单、技能内置的禁止与确认分级，加上它启动辅助程序时仍要过命令白名单。这一层的规则目前只见于社区作者的解读，官方文档没有写。远程控制则把键鼠直接交给手机，没有类似的分级。
 
 ## 企业环境：独立 Agent 与数据隔离
 
@@ -104,11 +108,11 @@ description: >
 - 外部安全审计、渗透测试、漏洞赏金；5.1.0 沙箱逃逸问题的发现经过与影响。
 - 微信支付插件的支付确认与限额设计。
 - 云电脑的隔离方式。
-- 电脑操控是否经过沙箱规则与审批；远程控制插件的认证与加密方式。
+- 电脑操控安全规则的官方说明（禁止与确认分级目前只见于社区作者对本地文件的解读）；远程控制插件的认证与加密方式。
 - 三个 AI 安全防护开关实际使用的模型与误报率。
 
 ## 主要资料
 
 - 官方：[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})（权限模式、沙箱、备份、敏感保护、AI 安全防护）、[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})（技能上传的敏感信息提示）、[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})（定时任务对完全访问的推荐）、[帮助：助理]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant" >}})、[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})（远程校验与凭证保管）、[帮助：我的邮箱]({{< relref "/docs/workbuddy/sources/official/2026-07-27-help-mailbox" >}})（邮件防操控）、[帮助：技能]({{< relref "/docs/workbuddy/sources/official/2026-10-16-help-skills" >}})（技能风险）、[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（凭据存放）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（审计）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（安全修复）
 - 媒体：[IT之家：电脑操控公测]({{< relref "/docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta" >}})（电脑操控的官方建议）、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})（企业微信中的确认）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（独立 Agent、企业数据隔离）
-- 社区：[产品笔记：远程控制]({{< relref "/docs/workbuddy/sources/community/2026-10-27-chanpinbiji-remote-control" >}})（远程控制的系统权限）、[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})、[易论AI 对谈]({{< relref "/docs/industry/sources/community/2026-11-03-yilun-ai-personal-agent-overhyped" >}})（通用观点）
+- 社区：[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})、[掘金：电脑操控踩坑实测]({{< relref "/docs/workbuddy/sources/community/2026-11-22-workbuddy-computer-control" >}})、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})（电脑操控的禁止列表、命令白名单与分级规则）、[产品笔记：远程控制]({{< relref "/docs/workbuddy/sources/community/2026-10-27-chanpinbiji-remote-control" >}})（远程控制的系统权限）、[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})、[易论AI 对谈]({{< relref "/docs/industry/sources/community/2026-11-03-yilun-ai-personal-agent-overhyped" >}})（通用观点）

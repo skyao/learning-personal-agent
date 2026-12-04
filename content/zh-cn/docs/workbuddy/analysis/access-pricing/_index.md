@@ -3,9 +3,9 @@ title: "WorkBuddy：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-04
 description: >
-  WorkBuddy 2026-03-04 正式发布，不设邀请制；国内个人版按积分计费，7 月起分体验版（免费）、标准 99 元、高级 199 元、旗舰 999 元四档，积分与 CodeBuddy 共享。10 月底起积分升级为 Buddy One 积分，与腾讯文档、ima、网盘共享；Buddy One VIP 连续包月 700 元，企业旗舰版 198 元/人/月（均据全天候科技）。
+  WorkBuddy 2026-03-04 正式发布，不设邀请制；国内个人版按积分计费，7 月起分体验版（免费）、标准 99 元、高级 199 元、旗舰 999 元四档，积分与 WorkBuddy Code 共享。10 月底起积分升级为 Buddy One 积分，与腾讯文档、ima、网盘共享；Buddy One VIP 连续包月 700 元，企业旗舰版 198 元/人/月（均据全天候科技）。
 ---
 
 ## 概要
@@ -13,9 +13,10 @@ description: >
 - 开放：2026-03-04 正式版发布，macOS、Windows 双平台，资料中没有邀请制或等候名单；另有海外版（Gmail、Outlook 连接器，巴西葡萄牙语、印尼语界面）。
 - 计费单位是积分：内置模型按 Token 定价和任务复杂度扣积分；自定义模型的费用由用户付给第三方。
 - 国内个人版自 2026-07-01 起四档：体验版免费（每月 500 积分）、标准版 99 元/月、高级版 199 元/月、旗舰版 999 元/月；连续包月七折，连续包年 5.6 折。积分按月发放、不结转。
-- 与 CodeBuddy 同账号共享积分，二者统称 Buddy AI。10 月底推出的 Buddy One VIP 把 WorkBuddy 和腾讯文档、腾讯会议、ima、腾讯网盘捆在一个会员里，共享积分和 1TB 存储。
+- 与编程助手 WorkBuddy Code 同账号共享积分，二者统称 Buddy AI；12-01 版价格页把此前的 CodeBuddy 改称 WorkBuddy Code（资料页收录说明记载）。10 月底推出的 Buddy One VIP 把 WorkBuddy 和腾讯文档、腾讯会议、ima、腾讯网盘捆在一个会员里，共享积分和 1TB 存储。
 - 据全天候科技，Buddy One VIP 个人会员连续包月 700 元，与 WorkBuddy 旗舰版此前的连续包月价相同；企业旗舰版 198 元/人/月（含每人每月 2,000 积分），企业专享版 316 元/人/月。
 - 积分用完时 WorkBuddy 的 AI 能力暂停；DeepSeek-V4.1 Flash 的 5 折优惠 11-05 结束时未及时公告，腾讯致歉并返还 11-05 至 11-08 期间的一半消耗。
+- 自家 Hy4 flash 限免到 12 月 31 日，订阅用户每日免费额度更高；12-01 接入的 Step 5 倍率 0.33x。
 - 国际版的 Gemini 4 Carbon 只对 Pro 计划开放；国际版的价格表资料中仍没有。
 - 价格表中多项「限时」「限免」没有写截止日期。
 
@@ -27,7 +28,7 @@ description: >
 
 ## 国内个人版价格（2026-07-01 起）
 
-2026-07-01 起，Buddy AI（WorkBuddy、CodeBuddy 等系列产品统称）国内个人版从单一的专业版扩展为三档付费套餐（[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})）：
+2026-07-01 起，Buddy AI（WorkBuddy、WorkBuddy Code 等系列产品统称）国内个人版从单一的专业版扩展为三档付费套餐（[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})）：
 
 | 项目 | 体验版 | 标准版 | 高级版 | 旗舰版 |
 | --- | --- | --- | --- | --- |
@@ -52,6 +53,12 @@ description: >
 
 据 IT之家报道，DeepSeek-V4.1 Flash 于 9 月 10 日上线 WorkBuddy，同时开始两周 5 折积分体验，原定 9 月 24 日结束，后延长到 11 月 5 日；11 月 5 日 14:00 恢复原价时没有及时公告。腾讯为此致歉：11 月 5 日 14:00 至 11 月 8 日 23:59 使用该模型的账号按原价 5 折结算，差额（实际消耗的 50%）自动返还，无需申请，预计 7 个工作日内到账（[IT之家：致歉与返还]({{< relref "/docs/workbuddy/sources/media/2026-11-09-workbuddy-apology-discount-refund" >}})）。
 
+## 模型限免与倍率
+
+据 IT之家 11-30 转述官方公告，混元 Hy4 flash 的限免延期到 12 月 31 日：每日免费额度「合理分配」，订阅用户额度更高，用完后可以消耗积分继续，页面提示额度重置时间；生成图片、视频时切换到多模态模型，按正常规则扣积分（[IT之家：Hy4 flash 限免延期]({{< relref "/docs/workbuddy/sources/media/2026-11-30-ithome-hy4-flash-free-extension" >}})）。阶跃 Step 5 于 12-01 接入，倍率 0.33x；同一篇文章前说新模型「限免 2 周」、后说 Step 5「不限免」，作者实测做一个单文件网页消耗了 80 多积分（[产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}})）。
+
+推断：「倍率」说明积分按模型乘以系数计价，但各模型的基准倍率与 Token 换算资料仍没有公开。
+
 ## 国际版
 
 据 IT之家转述官方公告，国际版 11 月 15 日上线 Gemini 4 Carbon，仅对 Pro 计划用户开放，调用额度与限制未公布（[IT之家：国际版 Gemini 4 Carbon]({{< relref "/docs/workbuddy/sources/media/2026-11-16-workbuddy-international-gemini-4-carbon" >}})）。国际版有 Pro 计划这一档，但各档价格资料中没有。
@@ -71,6 +78,7 @@ description: >
 两篇实测给出了数据点，都是单次测试：
 
 - 掘金作者的视频工作流中，写 4 镜分镜脚本一步消耗 1.56 积分（[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})）。
+- 产品笔记用 Step 5 做 24 节气光影历单文件网页，20 多分钟、80 多积分（[产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}})）。电脑操控每步都要截图交给视觉模型，cxuanAI 称积分消耗「不算低」，没有给数字（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})）。
 - 沃垠AI 把 WorkBuddy 与字节的豆包工作放在一起横评，比较标准档：WorkBuddy 连续包月 70 元、4,000 积分，豆包工作 68 元、9,000 额度。逐项消耗（WorkBuddy 积分对豆包工作额度）：小说 4.75 对 2.27，海报 35.62 对 12.7，群聊信息图 8.49（含返工）对免费，票房调研报告 8.93 对免费，SVG 卡片 210 对 300.9，3D 场景 401 对 428（[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})）。两家的积分与额度单位不同，作者的比较是按各自套餐额度的比例看的。
 
 4,000 积分与帮助中心标准版的 2,000 基础加 2,000 加赠一致（[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})）。
@@ -106,5 +114,5 @@ description: >
 ## 主要资料
 
 - 官方：[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})（价目表、过渡规则）、[帮助：积分]({{< relref "/docs/workbuddy/sources/official/2026-10-09-help-credits" >}})（积分规则、企业版有效期）、[帮助：Buddy One 权益]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-benefits" >}})（Buddy One VIP）、[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})（共享积分规则、各档积分）、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（自定义模型费用）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（发布、海外版、计费功能）、[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})（渠道的账号要求）
-- 媒体：[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（VIP 与企业版价格）、[IT之家：致歉与返还]({{< relref "/docs/workbuddy/sources/media/2026-11-09-workbuddy-apology-discount-refund" >}})（致歉返还）、[IT之家：国际版 Gemini 4 Carbon]({{< relref "/docs/workbuddy/sources/media/2026-11-16-workbuddy-international-gemini-4-carbon" >}})（国际版 Pro 计划）、[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})（Buddy One 的另一种说法）
-- 社区：[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信试用）、[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})（与豆包工作的价格与消耗对比）、[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})（单步积分消耗）
+- 媒体：[IT之家：Hy4 flash 限免延期]({{< relref "/docs/workbuddy/sources/media/2026-11-30-ithome-hy4-flash-free-extension" >}})（Hy4 flash 限免延期）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（VIP 与企业版价格）、[IT之家：致歉与返还]({{< relref "/docs/workbuddy/sources/media/2026-11-09-workbuddy-apology-discount-refund" >}})（致歉返还）、[IT之家：国际版 Gemini 4 Carbon]({{< relref "/docs/workbuddy/sources/media/2026-11-16-workbuddy-international-gemini-4-carbon" >}})（国际版 Pro 计划）、[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})（Buddy One 的另一种说法）
+- 社区：[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信试用）、[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})（与豆包工作的价格与消耗对比）、[产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}})（Step 5 倍率与消耗）、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})（电脑操控的消耗）、[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})（单步积分消耗）

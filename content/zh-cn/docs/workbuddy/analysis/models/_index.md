@@ -3,9 +3,9 @@ title: "WorkBuddy：模型"
 linkTitle: "模型"
 weight: 70
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-04
 description: >
-  WorkBuddy 不绑定单一模型：内置混元、GLM、MiniMax、Kimi、DeepSeek 多家模型，按快速、均衡、极致三档供用户选择，也可以接自定义 API 或本地 Ollama。国际版 11 月加入 Gemini 4 Carbon（仅 Pro 计划）。资料中没有为智能体专门训练模型的说法。
+  WorkBuddy 不绑定单一模型：内置混元、GLM、MiniMax、Kimi、DeepSeek 多家模型，按快速、均衡、极致三档供用户选择，也可以接自定义 API 或本地 Ollama。国际版 11 月加入 Gemini 4 Carbon（仅 Pro 计划）；国内 11 月中旬接入混元 Hy4 flash 并限免到 12-31，12-01 接入阶跃 Step 5。资料中没有为智能体专门训练模型的说法。
 ---
 
 ## 概要
@@ -15,6 +15,7 @@ description: >
 - 可以接自定义模型：腾讯云 Token Plan、腾讯云/智谱/Kimi 的 Coding Plan、本地 Ollama、自定义 URL；配置和 API Key 只存在本地。
 - 算力紧张时有排队：选择器显示模型繁忙度（空闲到不可用四级），但不阻止选择；实测中标「空闲」的模型也排不上。
 - 模型下线时自动切换到同系列新模型，本地自定义模型不受影响。
+- 自家模型限免拉用量：据 IT之家转述官方公告，Hy4 flash 接入两周累计完成超 4.8 亿个用户任务，限免延长到 12 月 31 日。12-01 发布的阶跃 Step 5 当天接入，倍率 0.33x、上下文 1M。
 - 新模型上线常配积分折扣：DeepSeek-V4.1 Flash 9-10 上线时 5 折，11-05 结束时未及时公告，事后致歉返还。国际版 11-15 上线 Gemini 4 Carbon，仅对 Pro 计划开放。
 
 ## 内置模型与三档模式
@@ -40,6 +41,15 @@ description: >
 
 模型与产出质量的关系：光锥智能认为 WorkBuddy 的 PPT 不如 Trae Work、Kimi Work 好看，「也和选择的内置模型有关系」（[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})）；横评中 WorkBuddy 做海报没有调用图像模型，而是写网页再截图（[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})）。
 
+## 混元 Hy4 flash 与阶跃 Step 5
+
+- **Hy4 flash**：据 IT之家 11-30 转述官方公告，Hy4 flash 是具备视觉理解能力的大语言模型，接入 WorkBuddy 两周以来累计完成超 4.8 亿个用户任务，单日 Token 调用量较上线首日增长约 5 成，峰值每秒处理超 16 亿 Token；限免延期到 12 月 31 日，每日免费额度「合理分配」，订阅用户额度更高，超出后可用积分继续，资源繁忙时排队；生成图片、视频时切换到相应多模态模型，按正常规则扣积分（[IT之家：Hy4 flash 限免延期]({{< relref "/docs/workbuddy/sources/media/2026-11-30-ithome-hy4-flash-free-extension" >}})）。
+- **Step 5**：产品笔记称阶跃星辰 12 月 1 日发布 Step 5 当天，WorkBuddy 就已接入，页面写明 0.33 倍倍率、最大上下文 1M、思考强度 5 级；三轮实测中，24 节气光影历单文件网页用了 20 多分钟、80 多积分，8 页汇报 PPT 几分钟，作者建议复杂、设计、3D 任务选 Step 5，限免场景用 Hy4 flash（[产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}})）。同文开头说新模型「限免 2 周」，后文又说 Step 5「不限免」，前后矛盾。
+
+电脑操控与模型的关系：三哥认为电脑操控在 Hy4 发布后上线，是因为 Hy4 首次支持电脑操作（[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})）；cxuanAI 称电脑操控的每一步由内置视觉顾问看截图给出动作（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})）。两者都是作者的推断或解读，官方没有说明电脑操控用哪个模型。
+
+模型选择相关的修复：5.12.2（11-30）修复网络异常导致可选模型丢失，临时回退的模型不再覆盖用户原先选的模型（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
+
 ## 自定义模型与本地模型
 
 接入方式有三种（[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})）：提供商接入（腾讯云 Token Plan 的四类套餐，以及腾讯云、智谱、Kimi 的 Coding Plan）、本地 Ollama（默认端口 11434）、自定义 URL。Token Plan 是腾讯云「专为 AI 编程和 WorkBuddy 场景打造」的订阅（[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})）。
@@ -64,10 +74,11 @@ description: >
 - 混元 Hy3、Hy4 是否针对智能体任务做过专门训练（数智奔流转述财新称混元 Hy3 「重点强化 Agent 能力」，但没有说明与 WorkBuddy 的关系）。
 - 各模型的积分单价；国际版的模型列表与各计划的模型范围。
 - DeepSeek-V4.1 Flash 与模型页 Deepseek-V4-Flash 的关系。
+- Hy4 flash 的接入日期与每日免费额度；电脑操控所用的模型。
 - 排队的原因与各档套餐的排队优先级。
 
 ## 主要资料
 
 - 官方：[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（模型列表、三档、自定义与本地模型、繁忙度、下线切换）、[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})（套餐与模型调度）、[帮助：积分]({{< relref "/docs/workbuddy/sources/official/2026-10-09-help-credits" >}})（积分与模型单价的关系）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（模型相关的功能演变）
-- 媒体：[IT之家：致歉与返还]({{< relref "/docs/workbuddy/sources/media/2026-11-09-workbuddy-apology-discount-refund" >}})（DeepSeek-V4.1 Flash 折扣）、[IT之家：国际版 Gemini 4 Carbon]({{< relref "/docs/workbuddy/sources/media/2026-11-16-workbuddy-international-gemini-4-carbon" >}})（国际版 Gemini 4 Carbon）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（企业自选模型）、[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})（PPT 与模型）
-- 社区：[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})（横评所用模型）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（排队实测、企业控制台的模型配置）
+- 媒体：[IT之家：Hy4 flash 限免延期]({{< relref "/docs/workbuddy/sources/media/2026-11-30-ithome-hy4-flash-free-extension" >}})（Hy4 flash 限免延期与用量）、[IT之家：致歉与返还]({{< relref "/docs/workbuddy/sources/media/2026-11-09-workbuddy-apology-discount-refund" >}})（DeepSeek-V4.1 Flash 折扣）、[IT之家：国际版 Gemini 4 Carbon]({{< relref "/docs/workbuddy/sources/media/2026-11-16-workbuddy-international-gemini-4-carbon" >}})（国际版 Gemini 4 Carbon）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（企业自选模型）、[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})（PPT 与模型）
+- 社区：[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})（横评所用模型）、[产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}})（Step 5 实测）、[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})（电脑操控与模型）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（排队实测、企业控制台的模型配置）

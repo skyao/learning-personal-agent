@@ -19,7 +19,7 @@
 | today | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
 | gemini-spark | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 |
 | instinct | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | — | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 |
-| workbuddy | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | — | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 |
+| workbuddy | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | microsoft-autopilot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | — | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
 | poke | 11-09 | — | — | 11-09 | 11-09 | 11-09 | — | — | 11-09 | — | 11-09 | 11-09 | 11-09 |
 
@@ -115,10 +115,11 @@
 | 2026-11-13 | workbuddy | 云电脑、云助理、云端沙箱的规格与额度；定时任务频率、时长、并发上限的数值 | 更新日志只在修复项中提到云电脑、云助理。2026-12-04 增量：/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer 补上云电脑与本机的功能差别，规格、额度、计费、时长仍未写 |
 | 2026-11-13 | workbuddy | 隐私政策与服务协议原文：训练用途、保存期限、导出与注销、群聊中他人信息 | 帮助中心各页只有功能层面的收集项说明 |
 | 2026-11-13 | workbuddy | 外部安全审计、漏洞赏金；5.1.0 沙箱逃逸攻击链的发现经过与影响 | 更新日志 5.1.0、5.1.1 |
-| 2026-11-13 | workbuddy | 桌面客户端、微信助理、PPT/表格生成的独立实测；长期使用反馈；腾讯对排队与日期错误的回应 | 目前只有 /docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on。2026-12-04 增量：补上光锥（表格、PPT）、智东西与爱范儿（企业微信）、掘金（视频工作流）、沃垠AI 横评；仍缺微信助理、云电脑、电脑操控、远程控制的实测与长期反馈 |
+| 2026-11-13 | workbuddy | 桌面客户端、微信助理、PPT/表格生成的独立实测；长期使用反馈；腾讯对排队与日期错误的回应 | 目前只有 /docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on。2026-12-04 增量：补上光锥（表格、PPT）、智东西与爱范儿（企业微信）、掘金（视频工作流）、沃垠AI 横评；仍缺微信助理、云电脑、电脑操控、远程控制的实测与长期反馈；第二轮补上电脑操控 3 篇、迁移 4 篇实测，仍无成功率与计时 |
 | 2026-11-13 | workbuddy | 国际版连接器清单（Canva、GitHub、Morningstar、Notion）的出处；腾讯官网 WorkBuddy 系列后两篇 | /docs/workbuddy/sources/official/2026-10-12-tencent-six-apps。2026-12-04 增量：国际版只补上 Gemini 4 Carbon 与 Pro 计划（/docs/workbuddy/sources/media/2026-11-16-workbuddy-international-gemini-4-carbon），连接器清单与价格仍缺；全天候科技称已接 Slack、Telegram，无官方出处 |
 | 2026-11-13 | workbuddy | 腾讯 Handy Bot 与 WorkBuddy 的关系；移动端 App 的平台与上线时间 | 黑咖啡全景解读提到 Handy Bot 在微信内测试。2026-12-04 增量：远程控制插件只有社区演示 /docs/workbuddy/sources/community/2026-10-27-chanpinbiji-remote-control，无官方说明 |
-| 2026-12-04 | workbuddy | 电脑操控是否受沙箱规则与审批约束；远程控制插件的认证、加密与是否收费；云电脑数据的保存期限与存储地区 | /docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta 只有「保持在场」的建议 |
+| 2026-12-04 | workbuddy | 电脑操控是否受沙箱规则与审批约束；远程控制插件的认证、加密与是否收费；云电脑数据的保存期限与存储地区 | /docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta 只有「保持在场」的建议。2026-12-04 第二轮：/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat 据本地技能文件转述三档规则，/docs/workbuddy/sources/community/2026-11-22-workbuddy-computer-control 显示受命令白名单约束；均非官方文档 |
+| 2026-12-04 | workbuddy | 本地记忆在多台电脑间持续同步的官方方案；分组工作记忆与个人、项目、云端记忆的关系；国内版账号注销与数据导出 | 「全局记忆不迁」「云端记忆跟账号走」只见于社区迁移实测；/docs/workbuddy/sources/community/2026-11-28-qianzhanup-cross-device-memory-sync 是用户自建流程 |
 | 2026-11-28 | grok-bot | 厂商对 Profero 八个漏洞的回应与修复；Cursor 漏洞赏金平台上的处理记录 | /docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot 称 75 天无回复 |
 | 2026-11-28 | grok-bot | 主 Bot 后台检查的触发规则、是否计入用量；个人用户能否关闭；后台轮次的记录在哪里 | xAI 支持 11-05、11-12 两封答复与 11-19 initiative 文档说法不一，见 /docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests |
 | 2026-11-28 | grok-bot | 会议功能的开放档位（是否含 Super）；会议转录保存期限与参会者同意 | /docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0 与 /docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings 档位不一 |
@@ -267,6 +268,9 @@
 | 2026-11-13 | /docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents | 称 Buddy One 是 10 月底发布的「协同体系智能体」，帮助中心写的是跨腾讯办公产品的会员与积分体系 | 无需改：原文如此，开放与价格页并列两种说法 |
 | 2026-11-13 | /docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent | 称 WorkBuddy 这类桌面端 Agent「下次找它还得重新交代」，与官方记忆页不符；文中未实测 WorkBuddy | 无需改：作者观点，记忆页已注明以官方为准 |
 | 2026-12-04 | /docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration | 90 亿次任务请求、Token 增长 50 倍、500 强覆盖 50%、5 万伙伴、20 万 Skills 均未注明出处与截止日期 | 无需改：原文如此，商业与规模页注明为媒体转述的腾讯口径 |
+| 2026-12-04 | /docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on | 开头称新模型「限免 2 周」，后文称 Step 5「不限免」，前后矛盾 | 无需改：原文如此，模型页与价格页并列写出 |
+| 2026-12-04 | /docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration、/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration | 郭震把首页改版归在 5.11.3（更新日志记在 5.11.0）；迁移的版本要求 gdplay 写 5.9.3+、郭震与甲木写 5.11.3+ | 无需改：作者说法，分析页按更新日志写版本 |
+| 2026-12-04 | /docs/workbuddy/sources/community/2026-11-30-yujipeng-erp-cost-workflow | 「TVP • WorkBuddy 有方」专栏约稿，收录说明已注明；23 个工作日对比等数字无第三方核实 | 无需改：分析页注明约稿性质 |
 | 2026-11-14 | /docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text | 内容摘要称客户数「两个月内增长 10 倍」，正文是「过去几个月里增长了 10 倍」 | 2026-11-14 摘要改为「过去几个月」，与译文一致（原文 original.md 第 107 行为 past couple of months） |
 | 2026-11-14 | /docs/poke/sources/official/2026-07-23-docs-release-notes、/docs/poke/sources/official/2026-11-09-faq | 发布说明 2026-06-18 写网站地址 yourname.poke.com，FAQ 写 yourname.poke.site | 无需改：官方两处说法不一，分析中并列 |
 | 2026-11-14 | /docs/poke/sources/official/2026-11-09-faq、/docs/poke/sources/official/2026-11-09-docs-creating-recipes | FAQ 称「还没有推荐计划」，Creating Recipes 有 Payouts 与拉新收益，两处未交代关系 | 无需改：原文如此，连接器页注明 |

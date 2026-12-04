@@ -3,7 +3,7 @@ title: "WorkBuddy：持续执行"
 linkTitle: "持续执行"
 weight: 30
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-04
 description: >
   WorkBuddy 的后台工作以定时任务为主，另有邮件到达、项目 Webhook 和即时通讯消息三种触发。机制较完整，但无人值守与审批相冲突；企业微信实测遇到排队失败和日期错误，另有一篇 18 步视频工作流实测在约 14 分钟内跑通。
 ---
@@ -17,7 +17,8 @@ description: >
 - 数量限制按套餐：自动任务数体验版 3 个、标准 15 个、高级 30 个、旗舰 99 个（前三档限免期内均为 99 个）。
 - 数智奔流的实测中，定时任务首次运行因「当前模型队列已满」从 10:10 反复尝试到 10:47 全部失败；之后推送的内容日期错了一年。
 - 单次长任务方面，掘金作者的实测用 3 组提示词、18 步、约 14 分钟从分镜脚本做出 MP4，中间自己装依赖、逐帧质检并修正字幕缺字。
-- 5.11.3 起可以把定时任务连同任务、分组迁到同账号的另一台电脑；迁移后的定时任务默认关闭，以免两台电脑重复执行。
+- 5.11.3 起可以把定时任务连同任务、分组迁到同账号的另一台电脑；迁移后的定时任务默认暂停、推送关闭，以免两台电脑重复执行。
+- 电脑操控让定时或无人值守的任务也能操作没有接口的桌面软件，社区实测用它在后台只读巡检微信并生成待办。
 
 ## 定时任务：三种来源
 
@@ -35,14 +36,19 @@ description: >
 
 ## 迁移到另一台电脑
 
-据人人都是产品经理作者 AI异类弗兰克对 5.11.3 的实测，「设置 → 数据导入 → 导入其他电脑数据」可以把任务与产物、任务分组、定时任务（名称、内容、重复规则、有效期）一起迁到同账号的另一台电脑；两台电脑都要在线，旧电脑须开启「允许移动设备远程连接」。导入后的定时任务默认关闭，须手动启用，避免两台电脑同时执行、重复推送（[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})）。这与官方建议用一台专属常开主机跑长期任务（见[运行环境]({{< relref "/docs/workbuddy/analysis/runtime" >}})）相配合：任务可以整体搬到那台主机上。
+据人人都是产品经理作者 AI异类弗兰克对 5.11.3 的实测，「设置 → 数据导入 → 导入其他电脑数据」可以把任务与产物、任务分组、定时任务（名称、内容、重复规则、有效期）一起迁到同账号的另一台电脑；两台电脑都要在线，旧电脑须开启「允许移动设备远程连接」。导入后的定时任务默认关闭，须手动启用，避免两台电脑同时执行、重复推送（[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})）。郭震的实测中，迁来的定时任务全部暂停、推送关闭，推送目标也被清空，他认为这样避免了两台电脑周五各发一份周报（[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})）；甲木未来派、gdplay 也说要手动重新开启（[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})、[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})）。这与官方建议用一台专属常开主机跑长期任务（见[运行环境]({{< relref "/docs/workbuddy/analysis/runtime" >}})）相配合：任务可以整体搬到那台主机上。
 
 ## 定时任务的实际用法
 
 媒体与社区资料中的用法：
 
 - 品玩的作者让论文采集 Skill 每天上午十点搜索新论文、写入项目里的 CSV，HTML 看板随之更新，不必手动复制和重新发布（[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})）。
+- 钱栈up 用每天 21:00 的定时任务做两台电脑之间的记忆合并，称目前稳定运行（[钱栈up：双机记忆库对齐]({{< relref "/docs/workbuddy/sources/community/2026-11-28-qianzhanup-cross-device-memory-sync" >}})）。
 - 爱范儿与智东西的企业微信实测中，把选题标准整理成 Skill 后配合定时任务，定期生成早报发到企业微信群（[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})）。
+
+## 电脑操控：让无人值守任务碰到桌面软件
+
+电脑操控（11-20 公测，见[运行环境]({{< relref "/docs/workbuddy/analysis/runtime" >}})）给后台任务多了一种手段：三哥设想在人离开时让它查企业微信消息、回公众号评论、整理周报（[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})）；cxuanAI 写了只读巡检微信的提示词，把同事的聊天拆成独立窗口放在后台，由它读取并输出待办清单，作者称试过一次、整理出了待办（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})）。同一作者也说它一步一验、速度慢、积分消耗不低，建议能用 MCP 或 API 的就不用它（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})）。
 
 ## 其他触发方式
 
@@ -65,7 +71,7 @@ description: >
 - **循环检测**：检测到任务可能在循环时，在工具调用前暂停并弹出确认；继续照常计费，终止则已产生但未出最终回答的消耗进入退费评估（[帮助：积分]({{< relref "/docs/workbuddy/sources/official/2026-10-09-help-credits" >}})）。
 - **通知**：电脑端系统通知；WorkBuddy App 关联当前电脑时，完成、待确认、失败推送到手机，标题以「定时任务：」开头；也可推送到助理已绑定的企业微信机器人，仅支持 WebSocket 长连接，推送失败不影响任务本身（[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})）。
 
-日志中与调度相关的修复不少：5.5.2 修复长期显示运行中、正常执行被误判为补跑；5.6.0 修复任务卡死不触发、休眠期间调度不准；5.3.14 优化高峰期调度、减少集中触发（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
+日志中与调度相关的修复不少：5.12.0（11-23）优化定时任务的企业微信推送，开启后可推给指定处理人，连接企业微信后执行记录不再误报中断；5.12.1（11-27）修复定时任务提示重复堆叠、企业微信推送被自动开启；5.12.3（12-04）修复后台任务运行期间切换权限模式后下一轮任务无法继续（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。更早的，5.5.2 修复长期显示运行中、正常执行被误判为补跑；5.6.0 修复任务卡死不触发、休眠期间调度不准；5.3.14 优化高峰期调度、减少集中触发（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
 
 ## 数量限制
 
@@ -89,7 +95,11 @@ description: >
 - 合成后抽 3 帧逐帧质检，发现字幕换行处出现缺字方块（Windows 换行符被渲染所致），自动改脚本重新渲染。
 - 失败点：内置预览提示编码格式不支持在线预览，用本地播放器打开后解码卡顿，反复尝试也没能顺畅播放。
 
-这是一次有人在场的单次长任务，不是无人值守的定时执行。更多见[实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}})。
+这是一次有人在场的单次长任务，不是无人值守的定时执行。
+
+## 实测：ERP 成本方案（喻继鹏）
+
+喻继鹏的 TVP 专栏约稿中，WorkBuddy 调用他自建的本地知识库和技能，从 7:37 到 8:51 共 74 分钟写出四版 ERP 成本方案，合计 44188 字、65 张表；作者称这对应原本约 23 个工作日的工作，但 74 分钟不含前期建库和写技能的投入（[喻继鹏：ERP 成本还原实战]({{< relref "/docs/workbuddy/sources/community/2026-11-30-yujipeng-erp-cost-workflow" >}})）。作者否掉了第一版中三个「逻辑漂亮但落不了地」的设计，强调拍板和验收仍由人负责（[喻继鹏：ERP 成本还原实战]({{< relref "/docs/workbuddy/sources/community/2026-11-30-yujipeng-erp-cost-workflow" >}})）。文章属厂商运营专栏的约稿，数字没有第三方核实。更多见[实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}})。
 
 ## 资料缺口
 
@@ -102,4 +112,4 @@ description: >
 
 - 官方：[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})（定时任务全貌）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（演变与调度修复）、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（模型下线时的切换规则）、[帮助：积分]({{< relref "/docs/workbuddy/sources/official/2026-10-09-help-credits" >}})（循环检测）、[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})（完全访问的风险说明）、[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})（自动任务数）、[帮助：我的邮箱]({{< relref "/docs/workbuddy/sources/official/2026-07-27-help-mailbox" >}})（邮件触发）、[帮助：助理]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant" >}})（远程消息触发）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（项目定时任务）
 - 媒体：[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})、[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})（定时更新的资料库应用）、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})（企业微信早报）
-- 社区：[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})（定时任务迁移）、[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})（18 步视频工作流）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信定时任务实测）、[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})（灰度提醒）
+- 社区：[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})、[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})、[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})、[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})（定时任务迁移）、[钱栈up：双机记忆库对齐]({{< relref "/docs/workbuddy/sources/community/2026-11-28-qianzhanup-cross-device-memory-sync" >}})（定时记忆合并）、[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})（电脑操控的后台用法）、[喻继鹏：ERP 成本还原实战]({{< relref "/docs/workbuddy/sources/community/2026-11-30-yujipeng-erp-cost-workflow" >}})（74 分钟四版方案）、[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})（18 步视频工作流）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信定时任务实测）、[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})（灰度提醒）

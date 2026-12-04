@@ -3,7 +3,7 @@ title: "WorkBuddy：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-04
 description: >
   WorkBuddy 的上下文分两层：每晚从会话中提取的个人记忆，加上工作空间和项目里的记忆文件与资料库。用户能查看、编辑、清空、关闭记忆，但本地记忆与云端记忆的关系没有官方说明。11 月起任务可按分组关联多个本地文件夹，连同分组记忆迁到另一台电脑；Buddy One 让它能检索腾讯文档、会议、ima 中已授权的内容。
 ---
@@ -14,7 +14,8 @@ description: >
 - 用户可以在设置中查看、清空、一键关闭，也可以在对话里让它记住或忘记什么；还能从其他 AI 产品导入记忆。官方承认自动抽取的记忆「可能存在概括偏差或时效性问题」。
 - 工作层面的上下文来自工作空间的 `MEMORY.md`、项目级 `CODEBUDDY.md` 和项目资料库（每个项目默认 5 GB，以 RAG 方式注入）。
 - 本地长期记忆（07-21 起可展示编辑）与云端记忆（10-22 起「可记住项目相关内容」）并存，二者如何分工资料没有说明。
-- 5.11.3 的「分组」把任务按工作组织起来：一个分组最多关联 16 个本地文件夹，WorkBuddy 优先参考主要文件夹；分组内的记忆可以随跨设备迁移带到另一台电脑。
+- 5.11.3 的「分组」把任务按工作组织起来：一个分组最多关联 16 个本地文件夹，WorkBuddy 优先参考主要文件夹，同组任务共用主要文件夹里的工作记忆文件；分组内的记忆可以随跨设备迁移带到另一台电脑。
+- 四篇迁移实测一致：任务、对话、分组、定时任务能带走，迁移后对话可以接着做；MCP、日志、平台下发的技能、专家、全局记忆带不走，云端记忆跟账号走。迁移是一次性导入，不是实时同步。
 - Buddy One 打通后，对话中可以同时检索 WorkBuddy 资料库、腾讯文档、ima 中已授权的内容，结果标注来源；跨应用的「记忆共享」据全天候科技仍在推进。
 - 个人数据主要经本地文件和连接器接入，没有像平台型产品那样直接调用账号里的邮件、相册、购物记录。
 
@@ -44,7 +45,9 @@ description: >
 
 品玩的作者把资料库看作 WorkBuddy 的「底座」：Office、HTML、Markdown、CSV 放进同一个工作空间，个人资料库存模板和方法，团队资料库沉淀案例与背景，下一个项目可以把整个目录加载进对话；作者用团队资料库里往年活动的文档和设计思路生成新活动页，称复用效果「复刻得很到位」（[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})）。
 
-长对话的上下文靠压缩控制成本。「经济模式」在个人版默认开启，会在合适时机自动压缩上下文；关闭后保留完整上下文，但积分消耗明显增加（[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})）。日志中多个版本修复过压缩后消息错序、`/clear` 后压缩仍带旧内容等问题（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
+喻继鹏（中国电子下属信创 ERP 负责人，TVP 专栏约稿）把多年资料建成本地知识库交给 WorkBuddy 调用，理由是含客户真实数据不能外传、客户现场常没网；他把方法论写成技能文件、把术语和数值写死，以免口径漂移（[喻继鹏：ERP 成本还原实战]({{< relref "/docs/workbuddy/sources/community/2026-11-30-yujipeng-erp-cost-workflow" >}})）。这是作者自建的知识体系，不是 WorkBuddy 的内置能力。
+
+长对话的上下文靠压缩控制成本。5.12.2（11-30）修复助理「自动截断上下文时间」不生效：空闲超过设定时长后，在桌面端或企业微信发消息会重置上下文（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。「经济模式」在个人版默认开启，会在合适时机自动压缩上下文；关闭后保留完整上下文，但积分消耗明显增加（[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})）。日志中多个版本修复过压缩后消息错序、`/clear` 后压缩仍带旧内容等问题（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
 
 ## 分组与跨设备迁移
 
@@ -54,11 +57,27 @@ description: >
 - **迁移**：可以把任务与产物（含对话记录）、分组（含文件夹关系、分组内的记忆、任务的本地 Skill）、定时任务迁到同账号的另一台电脑；单个产物文件不超过 100 MB；作者验证导入后历史上下文可以接续。
 - 作者提醒，关联了文件不等于 AI 能准确理解全部资料，关键数据仍要核实。
 
-5.9.1（10-22）的日志已有「从其他电脑导入任务」（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})），5.11.3 把分组和分组记忆也纳入迁移。云电脑上的任务则在云端，跨设备共享，不需要迁移（[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})）。
+其他四篇迁移实测（[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})、[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})、[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})、[钱栈up：双机记忆库对齐]({{< relref "/docs/workbuddy/sources/community/2026-11-28-qianzhanup-cross-device-memory-sync" >}})）补充了范围和效果：
+
+| 方面 | 实测 |
+| --- | --- |
+| 带不走的 | MCP 配置、日志、平台全局下发的 Skill、专家、全局记忆（[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})、[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})）；gdplay 也称专家、技能、连接器不在导入范围，个性化里的规则要手动搬，专家可以让 WorkBuddy 打包后在新电脑重建（[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})） |
+| 跟账号走的 | 云端记忆不用导（[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})） |
+| 本地文件 | 任务引用的本地文件不会跟着走，gdplay 建议先按原路径拷到新电脑再导入，否则任务打得开、运行时找不到文件（[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})） |
+| 接续效果 | 甲木未来派把 MacBook Pro 上一百多条对话和工程文件迁到另一台电脑，之后在原任务里让它复述进度，之前定下的要求仍在上下文里（[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})）；郭震从 Windows 迁到 MacBook Air，83 项约 24 秒导完，在迁来的对话里不再提供材料就续写了摘要（[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})） |
+| 性质 | 一次性导入，与 8 月起的手机、电脑、小程序多端同步是两回事（[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})）；5.11.2（11-10）起桌面端与移动端的侧栏数据（置顶、最近、分组）实时同步（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})） |
+
+郭震还描述了分组的工作记忆：同一分组的任务共用主要文件夹里生成的工作记忆文件，核对结论记在里面，产物也优先存到主要文件夹（[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})）。他的测试中，指令里不写路径，WorkBuddy 从三个关联文件夹的 34 份周报里找出埋下的一处数据错误、列出纪要中 4 项未完成事项并注明出处（[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})）。
+
+两台电脑之间持续同步记忆，目前只有用户自建的做法：钱栈up 用每天 21:00 的定时任务把 Mac 与 Windows 上的 `.workbuddy/memory` 双向合并，按「推、拉、日志并集、需人工」四级处理并逐级核验（[钱栈up：双机记忆库对齐]({{< relref "/docs/workbuddy/sources/community/2026-11-28-qianzhanup-cross-device-memory-sync" >}})）。这说明内置功能没有覆盖本地记忆的持续同步。
+
+迁移和分组相关的修复：5.12.1（11-27）修复换机或数据迁移后本地分组丢失，5.12.0 修复侧边栏升级后本地任务分组消失（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
+
+5.9.1（10-22）的日志已有「从其他电脑导入任务」（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})），5.11.3 把分组和分组记忆也纳入迁移。甲木未来派还提到，本机若有 Claude Code、Cursor、ChatGPT 的记录，可以先用「导入其他应用数据」导进 WorkBuddy 再一起迁（[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})）。云电脑上的任务则在云端，跨设备共享，不需要迁移（[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})）。
 
 ## Buddy One：跨产品检索
 
-2026-11-11 的 Buddy One 功能页写明，开通后在对话中描述检索需求，AI 会同时检索 WorkBuddy 资料库、腾讯文档、ima 并汇总，每条结果标注来源、可以跳转；没有独立入口，也不同于只检索本地任务、空间、产物、资料库的 Ctrl+K 全局搜索；未授权或未同步的内容检索不到（[帮助：Buddy One 功能]({{< relref "/docs/workbuddy/sources/official/2026-11-11-help-buddy-one-features" >}})）。腾讯会议关联后，也可以在 WorkBuddy 中检索会议内容（[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})）。
+2026-11-11 的 Buddy One 功能页写明，开通后在对话中描述检索需求，AI 会同时检索 WorkBuddy 资料库、腾讯文档、ima 并汇总，每条结果标注来源、可以跳转；没有独立入口，也不同于只检索本地任务、分组、产物、资料库的 Ctrl+K 全局搜索（12-03 版把「空间」改为「分组」，与 5.11.3 的改名一致）；未授权或未同步的内容检索不到（[帮助：Buddy One 功能]({{< relref "/docs/workbuddy/sources/official/2026-11-11-help-buddy-one-features" >}})）。腾讯会议关联后，也可以在 WorkBuddy 中检索会议内容（[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})）。
 
 据全天候科技，目前的打通主要是账号互通、授权检索、积分共享和统一存储，更进一步的跨应用记忆共享「仍在推进中」（[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})）。
 
@@ -85,10 +104,11 @@ WorkBuddy 没有直接读取某个账号体系里全部个人数据的设计，�
 - 记忆数据的保存期限；关闭记忆后已提取的数据是否删除。
 - 7-08 之后记忆页是否更新（资料页只存档了这一版）。
 - 记忆实际效果的实测：提取是否准确，跨会话能否用上（目前只有迁移后上下文可接续这一条）。
-- 分组记忆与个人记忆、项目记忆文件的关系；云电脑任务能否用到本地记忆。
+- 分组工作记忆与个人记忆、项目记忆文件、云端记忆的关系（官方没有说明，「全局记忆不迁」「云端记忆跟账号走」都来自社区实测）；云电脑任务能否用到本地记忆。
+- 本地记忆在多台电脑之间持续同步的官方方案。
 
 ## 主要资料
 
 - 官方：[帮助：记忆]({{< relref "/docs/workbuddy/sources/official/2026-07-08-help-memory" >}})（个人记忆机制）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（项目上下文、资料库、转交）、[帮助：Buddy One 功能]({{< relref "/docs/workbuddy/sources/official/2026-11-11-help-buddy-one-features" >}})、[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})（Buddy One 跨产品检索）、[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})（云端任务跨设备）、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（经济模式与上下文压缩）、[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})（助理单一会话）、[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})（QQ 邮箱读取范围）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（记忆功能演变、聊天记录转发）
 - 媒体：[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})（资料库作为底座）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（跨应用记忆共享的进度）、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})（企业微信数据）
-- 社区：[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})（分组与跨设备迁移）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（跨渠道共享会话记忆的实测）、[程序员鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})（第三方对比）
+- 社区：[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})、[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})、[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})、[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})（分组与跨设备迁移）、[钱栈up：双机记忆库对齐]({{< relref "/docs/workbuddy/sources/community/2026-11-28-qianzhanup-cross-device-memory-sync" >}})（自建双机记忆同步）、[喻继鹏：ERP 成本还原实战]({{< relref "/docs/workbuddy/sources/community/2026-11-30-yujipeng-erp-cost-workflow" >}})（本地知识库）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（跨渠道共享会话记忆的实测）、[程序员鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})（第三方对比）

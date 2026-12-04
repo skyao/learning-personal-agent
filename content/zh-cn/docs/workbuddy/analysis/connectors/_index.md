@@ -3,9 +3,9 @@ title: "WorkBuddy：连接器"
 linkTitle: "连接器"
 weight: 40
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-04
 description: >
-  WorkBuddy 的连接器以腾讯自家办公服务为主，海外版另有 Gmail、Outlook；用户可以接自定义 MCP。外围是技能市场、插件市场和专家等扩展生态，并兼容 OpenClaw 生态的 Skill；据全天候科技，开放平台上架 Skills 超过 20 万个。
+  WorkBuddy 的连接器以腾讯自家办公服务为主，海外版另有 Gmail、Outlook；用户可以接自定义 MCP。外围是技能市场、插件市场和专家等扩展生态，并兼容 OpenClaw 生态的 Skill；据全天候科技，开放平台上架 Skills 超过 20 万个。5.12.0（11-23）起连接器、技能、专家统一称「插件」。
 ---
 
 ## 概要
@@ -16,7 +16,15 @@ description: >
 - 连接器之外是技能（Skill）市场、插件市场、专家和行业 Buddy 应用，兼容 Vercel、OpenClaw 生态的 Skill，企业可以自建市场。
 - 支付走微信支付内置插件，在对话里直接发起 AI 支付；7 月上线的 SkillPay 让开发者做按次收费的技能。
 - 企业微信接入分两路：聊天消息由企业微信助手「大圆」处理，文档、日程、会议、待办、邮件走 wecom-unified（CLI）；审批暂无技能。
+- 5.12.0 新增插件市场，把连接器、技能、专家统一为「插件」，在会话的「+」号里统一安装、开关、授权。
+- 没有接口的桌面软件可以改用电脑操控；社区作者建议能用 MCP 或 API 的仍优先用它们。跨设备迁移不带 MCP 配置，换电脑要重新配。
 - 云电脑下只能用支持云端的连接器。实测中企查查等外部数据源接得上，但 WorkBuddy 混入了错误的网络信息。
+
+## 插件：连接器、技能、专家合一
+
+5.12.0（2026-11-23）新增插件市场，「将连接器、技能、专家统一整合为『插件』概念」，在会话「+」号中统一管理安装、开关和授权；旧版本已连接的连接器升级后自动安装对应插件（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。5.12.1（11-27）在「发现」入口加了插件引导，并修复引用腾讯文档、资料库、ima 文档时列表为空，连接器名称含特殊字符或不同服务工具重名导致对话失败，以及命令执行时意外安装连接器或为未启用的连接器发起授权（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
+
+第三方以插件形态接入的例子：DPE 数字样机以「专家 + 技能 + 连接器」接入 WorkBuddy，掘金的实测者在 DPE 编辑器里复制外部 MCP 地址回 WorkBuddy 绑定，把权限设为完全访问、模型设为 DeepSeek，用一张高炉 CAD 图生成了可旋转、剖切、带动画的浏览器场景；作者称复杂曲面和精细机械还原会下降，「AI 出初稿，人做精修」，文中没有耗时与失败记录，「1000 多项能力」为官方口径、待核验（[掘金：DPE 数字样机实测]({{< relref "/docs/workbuddy/sources/community/2026-12-03-juejin-dpe-digital-twin" >}})）。
 
 ## 两种实现、以腾讯服务为主
 
@@ -73,6 +81,10 @@ description: >
 
 光锥智能称 WorkBuddy 的技能与 MCP 积累在同类产品中最全，另有「专家」层，围绕场景封装角色定义和行业背景（如小红书、公众号写作），作者称之为介于 Skill 与数字员工之间的「中间态」（[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})）。同文的企查查 MCP 对比中，Trae Work 准确取回了企查查的全部信息；WorkBuddy 的技能在企查查数据之外加了网络检索验证，结果更丰富，但混入了错误信息，答案需要人工鉴别（[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})）。
 
+电脑操控（11-20 公测）把没有接口的桌面软件也纳入可操作范围：三哥称它「不需要你建立任何MCP连接」就能跨应用操作（[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})）；cxuanAI 把它定位为对付没有 API、没有 MCP、没有网页版的闭源桌面软件（微信、企业微信、WPS、企业本地客户端）的办法，并建议「能用 MCP / API 解决的，绝对别用 Computer Use」，能用浏览器操控的也不要用桌面 GUI（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})）。
+
+跨设备迁移不带 MCP 配置，换电脑后连接器要重新配（[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})、[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})、[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})）。
+
 推断：WorkBuddy 的扩展面主要靠技能和 MCP，而不是官方逐个对接的连接器。官方连接器几乎都是腾讯自家服务，第三方服务要靠用户或开发者通过 MCP、Skill 接入。
 
 ## 支付与本地生活
@@ -105,11 +117,11 @@ description: >
 - 国际版的连接器清单（Canva、GitHub、Morningstar、Notion 的出处与上线时间）。
 - 微信支付插件的支付限额、确认流程；美团助手的形态。
 - 连接器的数量；技能数（目前只有全天候科技的「超过 20 万」）与第三方开发者上架的审核规则；SkillPay 的分成。
-- 支持云端使用的连接器清单。
+- 支持云端使用的连接器清单；插件市场的上架与审核规则。
 - 微信（非企业微信）本身能否作为数据源被读取。
 
 ## 主要资料
 
 - 官方：[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})（连接器机制、授权与失效）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（公共与个人授权）、[帮助：技能]({{< relref "/docs/workbuddy/sources/official/2026-10-16-help-skills" >}})（技能市场）、[腾讯官网文章]({{< relref "/docs/workbuddy/sources/official/2026-10-12-tencent-six-apps" >}})（国际版服务清单）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（连接器与生态的时间线）、[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})（云电脑下的连接器）
 - 媒体：[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})（企业微信接入实测）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（开放平台规模、SkillPay、腾讯地图、中顺洁柔）、[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})（金融信息源、专家、企查查对比）、[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})（HTML 与 CSV）
-- 社区：[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信深度融合）、[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})
+- 社区：[掘金：DPE 数字样机实测]({{< relref "/docs/workbuddy/sources/community/2026-12-03-juejin-dpe-digital-twin" >}})（第三方插件接入）、[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})（电脑操控与 MCP 的取舍）、[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})、[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})、[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})（迁移不带 MCP）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信深度融合）、[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})

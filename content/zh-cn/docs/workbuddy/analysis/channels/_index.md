@@ -3,7 +3,7 @@ title: "WorkBuddy：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-04
 description: >
   WorkBuddy 以桌面客户端为主入口，手机端有 App 和六种即时通讯「助理」作为遥控器；WorkBuddy 有自己的 agent.qq.com 邮箱，不借用用户邮箱代发。10 月起以机器人身份进入企业微信通讯录，另有可操控整台电脑的手机远程控制插件（Beta）。
 ---
@@ -16,6 +16,7 @@ description: >
 - WorkBuddy 有自己的邮箱身份（如 `xxx.agent@agent.qq.com`，由 Agent Mail 提供），回复、转发须用户确认。
 - 10 月 14 日起以企业微信机器人的形式进入企业微信通讯录，可以私聊或拉进群聊；聊天消息经企业微信助手「大圆」读取，发消息、建群前须用户确认对象和内容。据全天候科技，WorkBuddy 还已接入 Slack、Telegram 等海外协作工具。
 - 手机 App 之外，10 月下旬出现远程控制插件（WorkBuddy Remote，Beta）：手机实时查看并操控整台电脑，不限于 WorkBuddy 本身。
+- 电脑操控（11-20 公测）让 WorkBuddy 能直接操作微信桌面端：社区实测中它代发私聊、读取回复、总结朋友圈，不经微信助理（ClawBot）。
 
 ## 手机上的两条路：App 与助理
 
@@ -60,6 +61,12 @@ description: >
 
 推断：远程控制与助理是两条不同的路：助理只把文字指令交给 WorkBuddy，远程控制则把整台电脑的画面和键鼠交给手机。后者绕开了 WorkBuddy 的审批机制，安全上依赖系统权限和用户自己的操作。
 
+## 经电脑操控操作微信桌面端
+
+电脑操控给了另一种进入微信的方式：不是作为机器人接收消息，而是像用户一样操作微信桌面端。三哥的实测中，它在置顶对话里找到联系人代发了一条私聊（附「WorkBuddy 自动发送」），对方回复后又读屏取回回复，还刷新朋友圈总结了最近 3 条（[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})）。cxuanAI 让它在后台只读巡检两位同事的独立聊天窗口并整理出待办（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})）。据 cxuanAI 解读的技能规则，代替用户在群聊、朋友圈、公开频道发消息被列为禁止，私聊要先确认（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})），详见[安全]({{< relref "/docs/workbuddy/analysis/security" >}})。
+
+渠道相关的修复：5.12.1（11-27）修复微信机器人重启后首条消息发送失败、企业微信会话偶发卡住；5.12.2（11-30）修复重新打开企业微信合作机器人会话后看不到企业微信端新增的对话；助理的「自动截断上下文时间」在空闲超时后对桌面端和企业微信的新消息重置上下文（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
+
 ## 海外协作工具
 
 据全天候科技，腾讯集团高级执行副总裁汤道生在 10 月 29 日的腾讯全球数字生态大会上宣布 WorkBuddy 将全面开放产品架构，支持企业自研 Agent、第三方 Agent、第三方即时通讯接入，WorkBuddy 已接入 Slack、Telegram 等海外协作工具（[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})）。帮助中心的接入指南仍只列国内六种渠道（[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})）。
@@ -90,4 +97,4 @@ description: >
 
 - 官方：[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})（六种接入方式的步骤）、[帮助：助理]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant" >}})（助理定位）、[帮助：我的邮箱]({{< relref "/docs/workbuddy/sources/official/2026-07-27-help-mailbox" >}})（专属邮箱）、[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})（连接器以用户身份执行）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（渠道时间线与故障修复）
 - 媒体：[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})（企业微信接入细节）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（开放架构、Slack 与 Telegram）
-- 社区：[产品笔记：远程控制]({{< relref "/docs/workbuddy/sources/community/2026-10-27-chanpinbiji-remote-control" >}})（远程控制插件）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信机器人实测）
+- 社区：[产品笔记：远程控制]({{< relref "/docs/workbuddy/sources/community/2026-10-27-chanpinbiji-remote-control" >}})（远程控制插件）、[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})（经电脑操控操作微信）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信机器人实测）

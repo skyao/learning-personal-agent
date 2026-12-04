@@ -3,25 +3,25 @@ title: "WorkBuddy 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-04
 description: >
-  WorkBuddy 是腾讯 2026-03-04 正式发布的桌面 AI 工作台，在用户电脑上执行任务，可经微信、企业微信等即时通讯软件远程遥控；分析覆盖截至 2026-11-29 收集的 32 篇 WorkBuddy 资料和 6 篇涉及它的行业资料。
+  WorkBuddy 是腾讯 2026-03-04 正式发布的桌面 AI 工作台，在用户电脑上执行任务，可经微信、企业微信等即时通讯软件远程遥控；分析覆盖截至 2026-12-04 收集的 43 篇 WorkBuddy 资料和 6 篇涉及它的行业资料。
 ---
 
 ## 概要
 
-- WorkBuddy 是 macOS、Windows 桌面客户端，任务在用户自己的电脑上执行；手机 App 和六种即时通讯「助理」只负责下指令和审批，电脑离线远程即中断。11 月起有了可选的「云电脑」（BETA）运行位置，但专家团、套件技能、部分连接器用不了，规格未公开；同月电脑操控公测，另有手机远程操控整台电脑的插件（Beta）。（[运行环境]({{< relref "/docs/workbuddy/analysis/runtime" >}})、[交互渠道]({{< relref "/docs/workbuddy/analysis/channels" >}})）
+- WorkBuddy 是 macOS、Windows 桌面客户端，任务在用户自己的电脑上执行；手机 App 和六种即时通讯「助理」只负责下指令和审批，电脑离线远程即中断。11 月起有了可选的「云电脑」（BETA）运行位置，但专家团、套件技能、部分连接器用不了，规格未公开；同月电脑操控公测：社区实测中它在后台截图、逐步点击，能操作微信等没有接口的桌面软件，但慢；另有手机远程操控整台电脑的插件（Beta）。（[运行环境]({{< relref "/docs/workbuddy/analysis/runtime" >}})、[交互渠道]({{< relref "/docs/workbuddy/analysis/channels" >}})）
 - 第三方普遍据此把它归为「桌面端 Agent」或「Work Agent」，与有自己云端电脑的 Personal Agent 区分；《中国新闻周刊》则把它与 Muse、Dots、Claude Duet 并列为个人智能体。（[运行环境]({{< relref "/docs/workbuddy/analysis/runtime" >}})）
-- 后台工作以定时任务为主，另有邮件、项目 Webhook、即时通讯消息三种触发；生命周期和失败重试设计较完整，但无人值守与默认审批相冲突。（[持续执行]({{< relref "/docs/workbuddy/analysis/continuous-execution" >}})）
-- 安全靠本机沙箱、分级审批、删除保护与自动备份；针对模型的审查与提示注入防护默认关闭。日志披露过沙箱逃逸和审批绕过的修复，没有外部安全事件。（[安全]({{< relref "/docs/workbuddy/analysis/security" >}})）
-- 连接器以腾讯自家办公服务为主，外加自定义 MCP 和兼容 OpenClaw 生态的技能市场；10 月 14 日以机器人身份进入企业微信，聊天消息经企业微信助手「大圆」处理，发消息前须确认。（[连接器]({{< relref "/docs/workbuddy/analysis/connectors" >}})）
-- 多模型并列（混元、GLM、MiniMax、Kimi、DeepSeek），用户按三档自选；算力紧张时排队；国际版另有 Gemini 4 Carbon（仅 Pro 计划）。（[模型]({{< relref "/docs/workbuddy/analysis/models" >}})、[实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}})）
+- 后台工作以定时任务为主，另有邮件、项目 Webhook、即时通讯消息三种触发；生命周期和失败重试设计较完整，但无人值守与默认审批相冲突。任务、分组和定时任务可以整体迁到另一台电脑，迁来的定时任务默认暂停，四篇迁移实测都成功；本地记忆的持续同步没有内置方案。（[持续执行]({{< relref "/docs/workbuddy/analysis/continuous-execution" >}})）
+- 安全靠本机沙箱、分级审批、删除保护与自动备份；针对模型的审查与提示注入防护默认关闭。日志披露过沙箱逃逸和审批绕过的修复，没有外部安全事件。电脑操控另有禁止操作的应用列表，据社区解读还内置了禁止与确认分级，官方文档没有写。（[安全]({{< relref "/docs/workbuddy/analysis/security" >}})）
+- 连接器以腾讯自家办公服务为主，外加自定义 MCP 和兼容 OpenClaw 生态的技能市场，11-23 起连接器、技能、专家统一为「插件」；10 月 14 日以机器人身份进入企业微信，聊天消息经企业微信助手「大圆」处理，发消息前须确认。（[连接器]({{< relref "/docs/workbuddy/analysis/connectors" >}})）
+- 多模型并列（混元、GLM、MiniMax、Kimi、DeepSeek），用户按三档自选；算力紧张时排队；自家 Hy4 flash 限免到 12-31，官方称两周完成超 4.8 亿个任务；12-01 接入 Step 5；国际版另有 Gemini 4 Carbon（仅 Pro 计划）。（[模型]({{< relref "/docs/workbuddy/analysis/models" >}})、[实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}})）
 - 实测效果「及格」：汇总、整理、出图多能完成，数据遗漏、检索混入错误、PPT 与海报审美、定时任务排队是反复出现的问题；同模型横评中综合得分 142 比 170 落后于豆包工作。（[实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}})）
-- 国内个人版按积分计费，体验版免费、付费 99/199/999 元每月三档，积分与 CodeBuddy 共享；10 月 29 日发布的 Buddy One 让积分在腾讯文档、ima、网盘间共享，VIP 连续包月 700 元，企业旗舰版 198 元/人/月（后两者据全天候科技）。规模数据都是媒体转述的腾讯口径：累计 90 亿次任务请求、企业版覆盖 500 强的 50%，没有用户数与收入。（[开放与价格]({{< relref "/docs/workbuddy/analysis/access-pricing" >}})、[商业与规模]({{< relref "/docs/workbuddy/analysis/business" >}})）
+- 国内个人版按积分计费，体验版免费、付费 99/199/999 元每月三档，积分与 WorkBuddy Code 共享；10 月 29 日发布的 Buddy One 让积分在腾讯文档、ima、网盘间共享，VIP 连续包月 700 元，企业旗舰版 198 元/人/月（后两者据全天候科技）。规模数据都是媒体转述的腾讯口径：累计 90 亿次任务请求、企业版覆盖 500 强的 50%，没有用户数与收入。（[开放与价格]({{< relref "/docs/workbuddy/analysis/access-pricing" >}})、[商业与规模]({{< relref "/docs/workbuddy/analysis/business" >}})）
 
 ## 定位
 
-官方称 WorkBuddy 是「腾讯出品的全场景 AI 工作台」，口号是「你的办公好搭子」，与传统 AI 对话的区别在于能实际执行任务、自动操作本地文件、处理多步骤任务、交付可验收的成果（[帮助：简介]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-overview" >}})）。它与腾讯的编程助手 CodeBuddy 同属 Buddy AI 系列，共用账号积分（[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})），项目配置也与 CodeBuddy Code 一致（[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})）。更新日志中的「Claw」术语、兼容 OpenClaw 生态的 Skill、QQ 机器人入口路径中的 `openclaw` 字样，显示它与 OpenClaw 路线的关联（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})、[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})）。
+官方称 WorkBuddy 是「腾讯出品的全场景 AI 工作台」，口号是「你的办公好搭子」，与传统 AI 对话的区别在于能实际执行任务、自动操作本地文件、处理多步骤任务、交付可验收的成果（[帮助：简介]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-overview" >}})）。它与腾讯的编程助手 WorkBuddy Code 同属 Buddy AI 系列（12 月前的帮助页写作 CodeBuddy，见价格页的收录说明），共用账号积分（[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})），项目配置也与 WorkBuddy Code CLI 一致（[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})）。更新日志中的「Claw」术语、兼容 OpenClaw 生态的 Skill、QQ 机器人入口路径中的 `openclaw` 字样，显示它与 OpenClaw 路线的关联（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})、[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})）。
 
 产品重心在 2026 年内从个人桌面助手向团队协作扩展：6 月加入 Teams 与项目，7 月加入企业智能体，10 月接入企业微信，11 月的 5.11.0 下线办公、开发、设计三个入口、统一首页（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。10 月 29 日腾讯发布 Buddy One，腾讯文档、网盘、ima 将调用 WorkBuddy 的 Agent 底座，汤道生称尚未给 WorkBuddy 团队定收入目标（[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})）。WorkBuddy 因此不只是一个独立产品，也是腾讯办公产品共用的执行层。
 
@@ -66,10 +66,16 @@ description: >
 | 2026-11-03 | 5.11.0（灰度中）：首页改版、下线办公/开发/设计入口、定时任务全面升级 | [更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}}) |
 | 2026-11-09、11-10 | 帮助页更新：HTTP 类 MCP 受域名规则管控；模型下线后自动切换 | [帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}}) |
 | 2026-11-05 至 11-08 | DeepSeek-V4.1 Flash 恢复原价未及时公告，事后致歉并返还一半消耗 | [IT之家：致歉与返还]({{< relref "/docs/workbuddy/sources/media/2026-11-09-workbuddy-apology-discount-refund" >}}) |
+| 2026-11-10 | 5.11.2：侧栏「置顶、最近、分组」分区，桌面端与移动端侧栏实时同步 | [更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}}) |
+| 2026-11 中旬 | 混元 Hy4 flash 接入并限免（11-30 称已两周） | [IT之家：Hy4 flash 限免延期]({{< relref "/docs/workbuddy/sources/media/2026-11-30-ithome-hy4-flash-free-extension" >}}) |
+| 2026-11-15 | 5.11.3；社区实测称自此版起可按分组关联最多 16 个文件夹、跨设备迁移含分组与定时任务 | [更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})、[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}}) |
 | 2026-11-15 | 国际版上线 Gemini 4 Carbon，仅 Pro 计划 | [IT之家：国际版 Gemini 4 Carbon]({{< relref "/docs/workbuddy/sources/media/2026-11-16-workbuddy-international-gemini-4-carbon" >}}) |
 | 2026-11-20 | 电脑操控公测，macOS 与 Windows，需 5.11.0 及以上 | [IT之家：电脑操控公测]({{< relref "/docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta" >}}) |
-| 2026-11 中下旬 | 5.11.3：任务分组（每组最多 16 个文件夹）、跨设备迁移含分组与定时任务 | [分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}}) |
+| 2026-11-23 | 5.12.0：插件市场，连接器、技能、专家统一为「插件」 | [更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}}) |
 | 2026-11-23 | 云电脑（BETA）帮助页：任务可选在云端运行 | [帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}}) |
+| 2026-11-30 | Hy4 flash 限免延期到 12-31；5.12.2（15 项修复） | [IT之家：Hy4 flash 限免延期]({{< relref "/docs/workbuddy/sources/media/2026-11-30-ithome-hy4-flash-free-extension" >}})、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}}) |
+| 2026-12-01 | 阶跃 Step 5 发布当天接入，倍率 0.33x | [产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}}) |
+| 2026-12-04 | 5.12.3（13 项修复） | [更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}}) |
 
 ## 整体架构
 
@@ -77,31 +83,31 @@ description: >
 
 上下文来自每晚整理的个人记忆、工作空间与项目的记忆文件和资料库，以及连接器接入的腾讯文档、QQ 邮箱等服务（[记忆与上下文]({{< relref "/docs/workbuddy/analysis/memory" >}})、[连接器]({{< relref "/docs/workbuddy/analysis/connectors" >}})）。定时任务按时间自动发起，本地任务需要电脑在线，云端任务在云端沙箱运行但碰不到本机文件（[持续执行]({{< relref "/docs/workbuddy/analysis/continuous-execution" >}})）。
 
-高风险操作在默认权限下逐项确认，可以在聊天中回复批准；完全访问权限一键放开全部确认（[安全]({{< relref "/docs/workbuddy/analysis/security" >}})）。模型按快速、均衡、极致三档选择，按积分计费，积分与 CodeBuddy、Buddy One 下的腾讯办公产品共享（[模型]({{< relref "/docs/workbuddy/analysis/models" >}})、[开放与价格]({{< relref "/docs/workbuddy/analysis/access-pricing" >}})）。
+高风险操作在默认权限下逐项确认，可以在聊天中回复批准；完全访问权限一键放开全部确认（[安全]({{< relref "/docs/workbuddy/analysis/security" >}})）。模型按快速、均衡、极致三档选择，按积分计费，积分与 WorkBuddy Code、Buddy One 下的腾讯办公产品共享（[模型]({{< relref "/docs/workbuddy/analysis/models" >}})、[开放与价格]({{< relref "/docs/workbuddy/analysis/access-pricing" >}})）。
 
 ## 主题分析
 
 | 主题 | 要点 |
 | --- | --- |
-| [运行环境]({{< relref "/docs/workbuddy/analysis/runtime" >}}) | 本机执行为主，手机和即时通讯只遥控；电脑离线即中断；云电脑（BETA）可选但能力少于本机、规格未公开；电脑操控 11-20 公测 |
-| [记忆与上下文]({{< relref "/docs/workbuddy/analysis/memory" >}}) | 每晚从会话提取个人记忆，可查看、编辑、关闭、导入；加上工作空间与项目的记忆文件和资料库；本地与云端记忆的关系不明；5.11.3 分组关联多个文件夹并可随迁移带走；Buddy One 跨产品检索已授权内容 |
-| [持续执行]({{< relref "/docs/workbuddy/analysis/continuous-execution" >}}) | 定时任务分本地、项目、云端三种，另有邮件、Webhook、即时通讯触发；失败重试与模型切换设计细致；无人值守与审批冲突；定时任务可迁到另一台电脑（默认关闭）；一次 18 步视频工作流实测约 14 分钟跑通 |
-| [连接器]({{< relref "/docs/workbuddy/analysis/connectors" >}}) | 腾讯办公服务为主，海外版加 Gmail、Outlook；自定义 MCP；技能、插件、专家市场兼容 OpenClaw 生态；企业微信分「大圆」与 wecom-unified 两路接入；开放平台称 Skills 超 20 万、SkillPay 按次收费 |
-| [交互渠道]({{< relref "/docs/workbuddy/analysis/channels" >}}) | 桌面客户端为主入口；移动 App 与六种即时通讯助理；企业微信机器人进通讯录；有自己的 agent.qq.com 邮箱；据媒体已接 Slack、Telegram |
+| [运行环境]({{< relref "/docs/workbuddy/analysis/runtime" >}}) | 本机执行为主，手机和即时通讯只遥控；电脑离线即中断；云电脑（BETA）可选但能力少于本机、规格未公开；电脑操控 11-20 公测，社区实测显示它以技能形式逐步截图操作，可在后台运行 |
+| [记忆与上下文]({{< relref "/docs/workbuddy/analysis/memory" >}}) | 每晚从会话提取个人记忆，可查看、编辑、关闭、导入；加上工作空间与项目的记忆文件和资料库；本地与云端记忆的关系不明；5.11.3 分组关联多个文件夹并共用工作记忆；迁移带得走任务与分组记忆，带不走 MCP、专家、全局记忆；Buddy One 跨产品检索已授权内容 |
+| [持续执行]({{< relref "/docs/workbuddy/analysis/continuous-execution" >}}) | 定时任务分本地、项目、云端三种，另有邮件、Webhook、即时通讯触发；失败重试与模型切换设计细致；无人值守与审批冲突；定时任务可迁到另一台电脑（默认关闭）；电脑操控可在后台巡检桌面软件；视频工作流、ERP 方案等长任务实测跑通 |
+| [连接器]({{< relref "/docs/workbuddy/analysis/connectors" >}}) | 腾讯办公服务为主，海外版加 Gmail、Outlook；自定义 MCP；技能、插件、专家市场兼容 OpenClaw 生态；企业微信分「大圆」与 wecom-unified 两路接入；开放平台称 Skills 超 20 万、SkillPay 按次收费；11-23 起统一为插件；无接口的软件可用电脑操控 |
+| [交互渠道]({{< relref "/docs/workbuddy/analysis/channels" >}}) | 桌面客户端为主入口；移动 App 与六种即时通讯助理；企业微信机器人进通讯录；有自己的 agent.qq.com 邮箱；据媒体已接 Slack、Telegram；电脑操控可直接操作微信桌面端 |
 | 设备 | 资料不足，未单独成页。执行端是 macOS 与 Windows（含 Windows ARM）桌面，电脑操控 11-20 起两个平台都可公测（[IT之家：电脑操控公测]({{< relref "/docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta" >}})）；手机端 App 与即时通讯负责遥控和接收通知，远程控制插件（Beta）可以从手机操作整台电脑（[产品笔记：远程控制]({{< relref "/docs/workbuddy/sources/community/2026-10-27-chanpinbiji-remote-control" >}})）；同账号电脑之间可以迁移任务（[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})）；没有专用硬件（[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})） |
-| [模型]({{< relref "/docs/workbuddy/analysis/models" >}}) | 混元、GLM、MiniMax、Kimi、DeepSeek 多模型并列，三档自选；可接自定义 API 与本地 Ollama；繁忙时排队；新模型上线常配积分折扣；国际版有 Gemini 4 Carbon |
-| [安全]({{< relref "/docs/workbuddy/analysis/security" >}}) | 本机沙箱、分级审批、删除保护、自动备份、凭证检测；AI 审查与注入防护默认关闭；日志披露沙箱逃逸等修复；电脑操控与远程控制扩大操作面，官方只建议敏感操作时人在场 |
-| [隐私]({{< relref "/docs/workbuddy/analysis/privacy" >}}) | 记忆仅本人可见、不共享；自定义与本地模型可绕开 WorkBuddy；Buddy One 检索与云电脑扩大数据范围；训练用途、保存期限、导出均无说明 |
-| [开放与价格]({{< relref "/docs/workbuddy/analysis/access-pricing" >}}) | 3 月正式发布，无邀请制；积分订阅 0/99/199/999 元四档，与 CodeBuddy 共享；Buddy One 积分跨产品共享，VIP 连续包月 700 元；企业旗舰版 198 元/人/月；优惠调整致歉返还 |
+| [模型]({{< relref "/docs/workbuddy/analysis/models" >}}) | 混元、GLM、MiniMax、Kimi、DeepSeek 多模型并列，三档自选；可接自定义 API 与本地 Ollama；繁忙时排队；自家 Hy4 flash 限免、Step 5 当天接入；新模型上线常配积分折扣；国际版有 Gemini 4 Carbon |
+| [安全]({{< relref "/docs/workbuddy/analysis/security" >}}) | 本机沙箱、分级审批、删除保护、自动备份、凭证检测；AI 审查与注入防护默认关闭；日志披露沙箱逃逸等修复；电脑操控与远程控制扩大操作面；电脑操控有应用禁止名单与（据社区解读的）内置分级，官方未写 |
+| [隐私]({{< relref "/docs/workbuddy/analysis/privacy" >}}) | 记忆仅本人可见、不共享；自定义与本地模型可绕开 WorkBuddy；Buddy One 检索、云电脑、电脑操控截屏扩大数据范围；只有海外版可注销；训练用途、保存期限、导出均无说明 |
+| [开放与价格]({{< relref "/docs/workbuddy/analysis/access-pricing" >}}) | 3 月正式发布，无邀请制；积分订阅 0/99/199/999 元四档，与 WorkBuddy Code 共享；Buddy One 积分跨产品共享，VIP 连续包月 700 元；企业旗舰版 198 元/人/月；优惠调整致歉返还 |
 | [商业与规模]({{< relref "/docs/workbuddy/analysis/business" >}}) | 规模数字均为媒体转述的腾讯口径（90 亿次请求、500 强覆盖 50%）；尚无收入目标；Buddy One 让它成为腾讯办公的 Agent 底座；对手是豆包工作与千问办公 |
-| [实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}}) | 五篇实测加一篇横评：汇总类任务多能完成，数据遗漏、检索出错、审美、排队反复出现；横评 142 比 170 落后于豆包工作 |
+| [实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}}) | 十余篇实测加一篇横评：汇总类任务多能完成，迁移四篇都成功，电脑操控能做简单跨应用操作但慢；数据遗漏、检索出错、审美、排队反复出现；横评 142 比 170 落后于豆包工作 |
 
 ## 资料缺口
 
 - **规模与商业**：用户数、付费数、收入；「90 亿次任务请求」「500 强覆盖 50%」的一手出处与口径；Buddy One VIP 与企业版价格的官方出处（目前只有全天候科技）。
-- **运行环境**：云电脑的规格、额度、计费与时长限制；本地任务的并发与时长上限；电脑操控是否受沙箱与审批约束。
+- **运行环境**：云电脑的规格、额度、计费与时长限制；本地任务的并发与时长上限；电脑操控的官方技术与安全说明（目前只有社区作者对本地文件的解读）。
 - **隐私**：隐私政策原文；是否用于训练；保存期限、导出、注销；群聊等场景中他人信息的处理。
 - **安全**：外部审计、漏洞赏金；5.1.0 沙箱逃逸问题的发现经过。
-- **实测**：云电脑、电脑操控、远程控制、微信助理的实测；长期使用反馈；腾讯对实测问题的回应。
+- **实测**：云电脑、远程控制、微信助理的实测；电脑操控的成功率与耗时；长期使用反馈；腾讯对实测问题的回应。
 - **海外版**：开放地区、各计划价格（已知有 Pro 计划）、模型与连接器清单（腾讯官网文章提到的 Canva、GitHub、Morningstar、Notion）、Slack 与 Telegram 接入的官方说明。
 - **相关产品**：腾讯 Handy Bot 与 WorkBuddy 的关系；移动端 App 的平台与上线时间；远程控制插件的官方说明。
