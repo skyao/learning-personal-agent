@@ -4,7 +4,7 @@ linkTitle: "Task 产品页（11 月版）"
 date: 2026-11-28
 originalTitle: "Do More with Gemini: Your AI Productivity Assistant"
 sourceUrl: "https://gemini.google/overview/productivity/"
-altUrls: ["https://gemini.google/overview/agent/"]
+altUrls: ["https://gemini.google/overview/agent/", "https://gemini.google/tw/overview/productivity/?hl=zh-TW"]
 author: "未署名"
 publisher: "Google（Gemini）"
 language: en
