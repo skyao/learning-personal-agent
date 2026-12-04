@@ -3,7 +3,7 @@ title: "Meta Muse：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+sourcesUntil: 2026-12-04
 description: >
   Muse 只要一个 Meta 账户、年满 18 岁即可免费使用，付费档只按每周令牌额度区分；截至 2026-12-03 已开放 8 个市场，新功能则多按「美国付费用户先行」逐步放开。12 月起另有一次性购买的硬件 Muse Charm（299 美元，仅美国）。
 ---
@@ -108,6 +108,7 @@ description: >
   - 英国：Meta 文章标 11-23，卫报、POLITICO、BBC 报 11-24（[Muse 英国上线核查]({{< relref "/docs/muse/sources/community/2026-11-25-muse-live-uk" >}})）。
 - **开放范围的说法过时。** 这些资料写于其他市场上线之后，仍称 Muse「仅限美国」或「仅美加」：[巨头押注个人智能体]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})（11-08）、[涂鸦新闻稿]({{< relref "/docs/muse/sources/community/2026-11-12-tuya-cloud-devices-skill" >}})（11-12）、[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})、[六款智能体对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})。马恩岛信息专员 11-27 的博客只列了美国、加拿大、新加坡、澳大利亚（[信息专员谈代理式 AI]({{< relref "/docs/muse/sources/community/2026-11-27-isle-of-man-commissioner-agentic-ai" >}})）。
 - **其他尚无定论的冲突：** 能否加购令牌（[Muse 评测核对]({{< relref "/docs/muse/sources/community/2026-11-02-muse-review-personalagentbench" >}}) 与 [token 计价不透明]({{< relref "/docs/muse/sources/community/2026-10-27-muse-token-price" >}})；Toolcolumn 依官方来源整理称可以加购，且买的令牌不过期，[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）；免费档是否必须绑卡（[Dots 与 Muse 横评]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}}) 与 [池中悟：国内注册实测]({{< relref "/docs/muse/sources/community/2026-10-04-chizhongwu-china-registration" >}})；12-02 的 MadRobot 对照称注册时仍须添加支付卡，[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）；Muse Code 的价格档位（[token 计价不透明]({{< relref "/docs/muse/sources/community/2026-10-27-muse-token-price" >}}) 与 [Muse 将一直无广告]({{< relref "/docs/muse/sources/media/2026-10-24-meta-muse-japan-no-ads-nikkei" >}})）。
+- **英国英镑价。** 社区作者截至 12-03 核查 Meta 英国发布帖和 The Independent 的报道，都没有英镑价格；流传的「Power Maximum 每月 59.99 英镑」在其所称的出处里找不到，「Power Maximum」也不是已知的档位名，作者列为未证实，计划 12-09 复查（[英国定价查无英镑价]({{< relref "/docs/muse/sources/community/2026-12-04-muse-uk-pricing-no-pound-figure" >}})）。
 - **市场数口径不一。** 11-25 的 AI Engineer Insights 称只找到 6 个国家的公告，漏了墨西哥（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）；12-02 的 MadRobot 列 7 国，含墨西哥（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）；12 月初的几篇对照仍漏列日本或澳英（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})）。墨西哥以西语版官方发布稿的更新为准（[推出 Muse]({{< relref "/docs/muse/sources/official/2026-09-08-introducing-muse" >}})）。
 
 ## 资料缺口
@@ -154,3 +155,5 @@ description: >
 - [20 美元四智能体对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})、[12 款个人智能体用户排名]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})：价位对照、用户评价统计。
 - [七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[九款智能体比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})：12 月初的价位与开放范围对照。
 - [巴西上线解读]({{< relref "/docs/muse/sources/community/2026-12-04-muse-brazil-launch" >}})：巴西上线与 8 个市场的日期汇总。
+- [英国定价查无英镑价]({{< relref "/docs/muse/sources/community/2026-12-04-muse-uk-pricing-no-pound-figure" >}})：英国英镑价的核查。
+- [13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})：13 款助手的价格与地区对照（Muse 部分核对于 11-21，未含英国、巴西）。

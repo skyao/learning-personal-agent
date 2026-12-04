@@ -3,9 +3,9 @@ title: "Meta Muse 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+sourcesUntil: 2026-12-04
 description: >
-  Meta Muse 是独立 App 形态、免费起步、每个用户一台云端虚拟机的消费级个人智能体，主攻生活杂事和购物；本页依据截至 2026-11-28 收集的资料于 2026-11-28 全面重写，2026-12-04 按截至 12-03 收集的资料（共 316 篇 Muse 资料、97 篇涉及 Muse 的行业资料）增量更新。
+  Meta Muse 是独立 App 形态、免费起步、每个用户一台云端虚拟机的消费级个人智能体，主攻生活杂事和购物；本页依据截至 2026-11-28 收集的资料于 2026-11-28 全面重写，2026-12-04 按截至 12-04 收集的资料（共 322 篇 Muse 资料、98 篇涉及 Muse 的行业资料）增量更新。
 ---
 
 ## 概要
@@ -80,6 +80,7 @@ WIRED 的六款同场评测把 Muse 评为「最易上手」（[WIRED：六个�
 | 2026-11-27 至 11-30 | 黑五、网络周：多家监测商称 Muse 是智能体订单与请求的最大来源 | [黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})、[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})、[黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}}) |
 | 2026-11-30 | J.P. Morgan 称下载破 2000 万（经 Stocktwits）；路透社发布节日购物实测 | [下载破 2000 万]({{< relref "/docs/muse/sources/media/2026-11-30-muse-downloads-20-million-jpmorgan" >}})、[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}}) |
 | 2026-12-01 | Muse Charm 在美国开售，299 美元，经 Muse 下单；Close 官方连接器上线；AWS 称 Muse 用数千万个 Graviton 核心 | [Muse Charm 开售]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-officially-on-sale" >}})、[Muse Charm 299 美元]({{< relref "/docs/muse/sources/media/2026-12-01-meta-launches-299-muse-charm" >}})、[Close 接入 Muse]({{< relref "/docs/muse/sources/community/2026-12-01-close-for-muse" >}})、[Muse 用 Graviton]({{< relref "/docs/muse/sources/media/2026-12-01-muse-aws-graviton-cores" >}}) |
+| 2026-12-03 | Zocdoc 宣布经 MCP 接入 Muse，称 10 月初以来 Muse 带来的预订多于其他智能体 | [Zocdoc 医疗预约接入]({{< relref "/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking" >}}) |
 | 2026-12-03 | Charm 进 Meta Lab 门店；巴西上线（第八个市场）；Confidential VM 帮助页公布切换办法；Bosworth 称硬件以 Muse 为中心 | [Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}})、[Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})、[Confidential VM 说明]({{< relref "/docs/muse/sources/official/2026-12-03-help-confidential-virtual-machine" >}})、[Muse 复活搁置硬件]({{< relref "/docs/muse/sources/media/2026-12-03-muse-reviving-shelved-hardware-bosworth" >}}) |
 
 ## 整体架构

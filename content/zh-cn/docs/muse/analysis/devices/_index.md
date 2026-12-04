@@ -3,7 +3,7 @@ title: "Meta Muse：设备"
 linkTitle: "设备"
 weight: 60
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+sourcesUntil: 2026-12-04
 description: >
   Muse 的智能体始终在云端虚拟机里运行，终端只是入口和本地数据的来源。截至 2026-12-03，手机、网页、Mac、iPad、手表和眼镜 Beta 已经可用；专用硬件 Muse Charm 于 12-01 在美国开售，售价 299 美元，只能向 Muse 下单或去 Meta 门店购买。
 ---
@@ -121,7 +121,9 @@ Connect 上，Meta 发布了 Muse Charm：一个口袋大小、专门用来和 M
 - Gurman 认为它的功能 Muse 手机应用和 Apple Watch 大多已经能做，是未来 AI 硬件的早期一步；与 Humane、Rabbit 不同之处在于背后有能在后台自主执行任务的智能体。
 - Charm 和 Muse 都还没有在德国和欧盟提供，Meta 释放的信号是明年在部分国家推出。
 
-MacRumors 称，Charm 设置时要用装有 Muse 应用的设备，之后不再需要手机（[Muse Charm 299 美元]({{< relref "/docs/muse/sources/media/2026-12-01-meta-launches-299-muse-charm" >}})）。TechCrunch 称 Charm 对 Meta 是一次「实验性的支线任务」（[Muse Charm 开售]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-officially-on-sale" >}})）。资料里还没有用户自己的实测，也没有具名买家收货的记录（[Charm 进店首日核查]({{< relref "/docs/muse/sources/community/2026-12-03-muse-charm-store-day-buy-with-muse" >}})）。
+MacRumors 称，Charm 设置时要用装有 Muse 应用的设备，之后不再需要手机（[Muse Charm 299 美元]({{< relref "/docs/muse/sources/media/2026-12-01-meta-launches-299-muse-charm" >}})）。TechCrunch 称 Charm 对 Meta 是一次「实验性的支线任务」（[Muse Charm 开售]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-officially-on-sale" >}})）。**第一份媒体上手。** TechRadar 作者 12-02 在朋友那台 Charm 上体验了约一天（[上手 Muse Charm]({{< relref "/docs/muse/sources/media/2026-12-02-techradar-muse-charm-hands-on" >}})）：嘈杂环境里设备几乎听不清，也放不出声，但可以在屏幕上显示文字；用后置摄像头对着花，Muse 认对了；问它有没有前置摄像头，它先答「没有」，随后在对话里自己更正；只有在与头像通话时请求才会拍照，拍摄前没有倒计时；Charm 上拍的照片和对话之后都能在 iPhone 的 Muse 应用里看到。作者称 Charm 是他试过「最有吸引力的 AI 硬件」，也承认它解决不了人们对 AI 和 Meta 的矛盾心态。文中一句「所有处理都在本地完成」与官方「Charm 里是同一个 Muse」、照片和对话回到手机应用的描述都对不上，资料中没有任何其他来源支持本地处理，这里不采信。
+
+**首日销量。** 据社区转述 The Verge、TNW、Engadget 对彭博播客的报道，Bosworth 称 Charm 首日销量超出他的预期，没有给数字；Meta 在探索后续机型，可能 2027 年重新设计，但尚未批准（[英国定价查无英镑价]({{< relref "/docs/muse/sources/community/2026-12-04-muse-uk-pricing-no-pound-figure" >}})）。资料里还没有用户自己买到 Charm 后的实测（[Charm 进店首日核查]({{< relref "/docs/muse/sources/community/2026-12-03-muse-charm-store-day-buy-with-muse" >}})）。
 
 The Verge 记者用 50 美元的 Waveshare ESP32-S3 开发板，按官方 Gadgets 方案自制了一个「Charm」（[50 美元自制 Muse Charm]({{< relref "/docs/muse/sources/media/2026-10-31-verge-diy-muse-charm" >}})）：
 - 刚装好时基本不能用：Muse 把语音当成要转录的音频，回复慢、不出声；
@@ -200,6 +202,7 @@ NDTV 转述 The Information 的报道（[NDTV：Max 人形机器人]({{< relref 
 - [Charm 定价 300 美元]({{< relref "/docs/muse/sources/media/2026-11-19-pymnts-muse-charm-price-300" >}})：Charm 的定价报道，Meta 自家手表推迟。
 - [Muse Charm 开售]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-officially-on-sale" >}})、[Muse Charm 299 美元]({{< relref "/docs/muse/sources/media/2026-12-01-meta-launches-299-muse-charm" >}})、[请 Muse 代买 Charm]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-order-via-agent" >}})：Charm 开售，向 Muse 下单。
 - [Charm 彭博实测]({{< relref "/docs/muse/sources/media/2026-12-02-decoder-muse-charm-bloomberg-review" >}})：彭博上手。
+- [上手 Muse Charm]({{< relref "/docs/muse/sources/media/2026-12-02-techradar-muse-charm-hands-on" >}})：TechRadar 上手一天。
 - [Muse 硬件布局]({{< relref "/docs/muse/sources/media/2026-12-03-meta-phone-like-device-muse-hardware" >}})、[Muse 复活搁置硬件]({{< relref "/docs/muse/sources/media/2026-12-03-muse-reviving-shelved-hardware-bosworth" >}})：Bosworth 谈围绕 Muse 的硬件布局。
 - [50 美元自制 Muse Charm]({{< relref "/docs/muse/sources/media/2026-10-31-verge-diy-muse-charm" >}})：自制 Charm 的一手实测。
 - [TechCrunch：Connect 上的 Muse]({{< relref "/docs/muse/sources/media/2026-09-23-techcrunch-everything-new-muse" >}})：Connect 上的 Mac 计算机操作。

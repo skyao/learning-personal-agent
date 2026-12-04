@@ -3,7 +3,7 @@ title: "Meta Muse：连接器"
 linkTitle: "连接器"
 weight: 40
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+sourcesUntil: 2026-12-04
 description: >
   Muse 用 Meta 审核的目录连接器、用户自建的自定义连接器、云端浏览器和用户自己的 Chrome 四条路径接入外部服务；目录在两个多月里从几十家扩到一百多项，但「宣布」「上架」「可用」「有成交」之间差距明显。浏览器路线遭亚马逊、银行、eBay、美联航等封堵，Meta 的应对是 Poppy 协议与沃尔玛 Agent Gateway 这类商家自建通道，截至 2026-11-28 两者都刚起步。
 ---
@@ -80,6 +80,8 @@ description: >
 | Loblaw | 11-18 宣布为首个加拿大零售伙伴，称在 Muse 内结账 | [Loblaw 接入 Muse]({{< relref "/docs/muse/sources/official/2026-11-18-loblaw-first-canadian-retail-partner" >}}) |
 | Uber Courier | 聊天中安排配送，用户批准后交给 Uber | [Uber Courier 接入]({{< relref "/docs/muse/sources/media/2026-11-10-uber-courier-deliveries" >}}) |
 | Close（CRM） | 12-01 在更新日志宣布官方连接器上线，在「设置 > 连接器」搜索后连接 | [Close 接入 Muse]({{< relref "/docs/muse/sources/community/2026-12-01-close-for-muse" >}}) |
+| Spotify | 9-23 Spotify 新闻室宣布：在 muse.ai 关联后，Muse 可播放、存歌、建歌单、在 Spotify Connect 设备上播放，也能按日程自动开始播放，或把每日简报做成个人播客 | [Spotify 接入 Muse]({{< relref "/docs/muse/sources/community/2026-09-23-spotify-muse-integration" >}}) |
+| Zocdoc | 12-03 宣布：Muse 直连 Zocdoc 的 MCP 服务器，在 20 万多名已验证医生中比较空档并代订，预订在医生日历上确认；Muse 是 Zocdoc 第一个能查保险免赔额的智能体伙伴 | [Zocdoc 医疗预约接入]({{< relref "/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking" >}}) |
 | 巴西 25 家本地品牌 | 12-03 随巴西上线公布：Magalu、Shopee、VTEX、Carrefour、Rappi、Decolar、Localiza、RD Saúde、Wellhub、Cinépolis 等；体验分批开放，部分要在体验上线后才可用；旅行、租车可查询并预订，健康类可管理预约 | [Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})、[巴西上线解读]({{< relref "/docs/muse/sources/community/2026-12-04-muse-brazil-launch" >}}) |
 
 巴西稿里合作方的说法透露了商家的动机：Magalu CEO 称其 WhatsApp 助手 Lu 已完成超过 70 万次购物，接入 Muse 是为了不局限于单一渠道；VTEX 称 Muse 是给客户的新销售渠道（[Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})）。
@@ -153,6 +155,13 @@ Forbes 11-29 的总结是「零售商仍然决定这些智能体能否完成销�
 
 推断：从浏览器代操作转向商家自建通道，商家拿回了开放哪些操作、怎么定价、要不要做身份验证的控制权，Muse 能做的事也因此取决于每家商家的意愿。沃尔玛接入时把 Sparky 放进流程、Shopify 只开放结账，都说明商家开放的是对自己有利的那部分。
 
+## 医疗预约：经 MCP 的确定性接入
+
+Zocdoc 12-03 的新闻稿是资料中第一份医疗领域的接入一手说明（[Zocdoc 医疗预约接入]({{< relref "/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking" >}})）：Muse 直连 Zocdoc 的 MCP 服务器，用户描述需要什么就诊，Muse 比较已验证的医生和实时空档并代订；Zocdoc 直连医生的排班系统，每次预订都在医生日历上确认，已在 Zocdoc 上的医生自动开通，不需另做集成；对符合条件的保险公司，Zocdoc 还会核验保险、查剩余免赔额。Muse 由此加入 Zocdoc 的 Care Access Network，同一网络里还有 Gemini、Amazon Health AI、Instinct 等。
+
+Zocdoc CEO Oliver Kharraz 在 The Verge 的 Decoder 访谈里解释了这条路线：保险资格、自付额、医生是否有空这类信息，Zocdoc 有 20 年积累的「确定性层」，不让 AI 去猜；9 月起指标开始变化，公司为此把智能体当作「第三类受众」来建设（[Zocdoc 与没有网站的世界]({{< relref "/docs/muse/sources/media/2026-12-03-decoder-zocdoc-world-without-websites" >}})）。主持人称亚马逊在把所有智能体挡在外面，Kharraz 说那应由亚马逊自己表态（[Zocdoc 与没有网站的世界]({{< relref "/docs/muse/sources/media/2026-12-03-decoder-zocdoc-world-without-websites" >}})）。
+
+推断：Zocdoc 与 Duffel、沃尔玛 Agent Gateway 属同一类：由服务方提供结构化接口，并自己负责确认结果，而不是让智能体去操作网页。这与上文浏览器路线遭遇的封堵正好相反，适合预约、出票这类需要确定结果的事务。
 ## 资料缺口
 
 - 官方连接器总数和目录页；各国可用清单；「逐步推出」的本地连接器实际上线日期（日本 Mercari、Ticket Pia，英国各合作方）。
@@ -192,6 +201,8 @@ Forbes 11-29 的总结是「零售商仍然决定这些智能体能否完成销�
 - [机票与酒店两种通道]({{< relref "/docs/muse/sources/community/2026-11-30-muse-trip-two-pipes-flight-hotel" >}})：机票与酒店两条通道。
 - [Close 接入 Muse]({{< relref "/docs/muse/sources/community/2026-12-01-close-for-muse" >}})、[巴西上线解读]({{< relref "/docs/muse/sources/community/2026-12-04-muse-brazil-launch" >}})：Close 连接器；巴西本地连接器解读。
 - [B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：a16z 的智能体购物测试，Muse 的检索顺序。
+- [Zocdoc 医疗预约接入]({{< relref "/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking" >}})、[Zocdoc 与没有网站的世界]({{< relref "/docs/muse/sources/media/2026-12-03-decoder-zocdoc-world-without-websites" >}})：Zocdoc 经 MCP 接入，Zocdoc CEO 谈为智能体建设。
+- [Spotify 接入 Muse]({{< relref "/docs/muse/sources/community/2026-09-23-spotify-muse-integration" >}})：Spotify 接入。
 - [Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})：巴西上线稿与 25 家连接器。
 - [黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}})、[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})：Forbes 黑五零售商划线；路透社节日购物实测。
 - [沃尔玛连接器与 Sparky 分工]({{< relref "/docs/muse/sources/community/2026-11-22-walmart-connector-sparky-cart" >}})、[沃尔玛网关购物核查]({{< relref "/docs/muse/sources/community/2026-11-23-muse-walmart-agent-gateway" >}})、[沃尔玛连接器初体验]({{< relref "/docs/muse/sources/community/2026-11-24-retailgentic-muse-walmart-first-look" >}})：沃尔玛连接器的分工与首次实测。

@@ -3,7 +3,7 @@ title: "Meta Muse：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+sourcesUntil: 2026-12-04
 description: >
   Muse 在用户规模和智能体流量、订单份额上领先同类，但官方只公布过「超过 1000 万人设置」和 12 月初经 TechCrunch 转述的「月活超过 1000 万」；黑五、网络周多家监测商称 Muse 占智能体订单或请求的一半到七成，而智能体订单不足全部购买的 1%；收入押在向商家收取交易费上，费率与开始时间未公布，第三方估算的单用户成本高于订阅价，商家一侧的成交量仍小。
 ---
@@ -77,6 +77,8 @@ Evercore 同一份笔记还称：到第 8 周留存仍在下滑，而 ChatGPT �
 | 黑五智能体流量与结账请求份额（11-22 至 11-30） | 流量 52.9%（ChatGPT 19.4%、Claude 12.7%、Instinct 10.4%）；购物车与结账请求 48.7%，周末升至 58%；网络星期一流量 54%、结账请求 50% | DataDome 零售网络，统计请求而非订单，[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})、[DataDome 黑五 53%]({{< relref "/docs/muse/sources/media/2026-12-01-muse-53-percent-agent-traffic-datadome" >}}) |
 
 几组黑五数字的窗口和口径都不同：Forter 的 52% 与 53% 窗口相差一天，Accertify 的约七成是另一家的样本，DataDome 统计的是请求，访问结账页不等于购买（[DataDome 黑五 53%]({{< relref "/docs/muse/sources/media/2026-12-01-muse-53-percent-agent-traffic-datadome" >}})、[2000 万下载核查]({{< relref "/docs/muse/sources/community/2026-12-01-muse-20-million-downloads-share-check" >}})）。增长倍数也不一致：社区复盘写网购周智能体订单为去年同期的 116 倍（11-26 至 29），CoinDesk 转述 Forter 写 115 倍（感恩节至周日），Shopify 总裁称经智能体的销售额约为去年 3.3 倍，统计对象各不相同（[黑五智能体订单过半]({{< relref "/docs/muse/sources/community/2026-11-30-emma-muse-shopping-black-friday" >}})、[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})、[黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}})）。Forter 还称，智能体订单平均 221 美元，购物者直接购买为 98 美元；11-16 当周的智能体订单中，五分之四是在商店的常规网页上填表完成的（[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})）。
+
+购物之外，医疗预约给出了一个服务方自报的数字：Zocdoc 称 9 月初以来，来自 AI 智能体的预订平均约每 12 天翻一番，10 月初以来 Muse 带来的预订多于任何其他智能体，但没有给基数（[Zocdoc 医疗预约接入]({{< relref "/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking" >}})）。CEO Kharraz 在访谈里的口径更谨慎，只说各家「都在增长」；他称从各家智能体那里听说，医疗占消费者请求的 15% 到 30%，没有给出处（[Zocdoc 与没有网站的世界]({{< relref "/docs/muse/sources/media/2026-12-03-decoder-zocdoc-world-without-websites" >}})）。同一访谈中，主持人担心交易抽成会让智能体与用户利益错位，Kharraz 认为智能体必须对用户负受托责任，Zocdoc 仍由医生付费，「Muse 等还得自己找到可持续的商业模式」（[Zocdoc 与没有网站的世界]({{< relref "/docs/muse/sources/media/2026-12-03-decoder-zocdoc-world-without-websites" >}})）。
 
 需求一侧的调查给出了另一面：Salesforce 称美国只有 8% 的购物者让智能体下过单，73% 还不准备交出银行卡信息（[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})、[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})）。Accertify CEO 的概括是，采用在头几个月「覆盖极广但很浅」（[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})）。a16z 用 YipitData 的刷卡面板追踪智能体促成的购买，旅行是最大的支出类别，Expedia 和 Booking.com 支出最高，但面板不区分 Muse 与 Instinct，无法得出 Muse 单独的成交额（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
 
@@ -186,3 +188,4 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 - [2000 万下载核查]({{< relref "/docs/muse/sources/community/2026-12-01-muse-20-million-downloads-share-check" >}})、[日活 520 万人]({{< relref "/docs/muse/sources/community/2026-12-01-muse-dau-52m" >}})、[Charm 开售与规格核查]({{< relref "/docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone" >}})：下载、日活、月活三种口径的核查。
 - [黑五智能体订单过半]({{< relref "/docs/muse/sources/community/2026-11-30-emma-muse-shopping-black-friday" >}})：黑五 Forter 份额与零售商划线。
 - [B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：a16z 的智能体购物数据与方法限制。
+- [Zocdoc 医疗预约接入]({{< relref "/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking" >}})、[Zocdoc 与没有网站的世界]({{< relref "/docs/muse/sources/media/2026-12-03-decoder-zocdoc-world-without-websites" >}})：Zocdoc 的智能体预订增长与访谈。
