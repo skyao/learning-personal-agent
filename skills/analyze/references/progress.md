@@ -18,7 +18,7 @@
 | lingguang | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | — | — | — | 11-10 | — | — | 11-10 | 11-10 |
 | today | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
 | gemini-spark | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 |
-| instinct | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | — | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 |
+| instinct | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | workbuddy | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | microsoft-autopilot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | — | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
 | poke | 12-02 | — | — | 11-29 | 11-09 | 11-29 | — | — | 11-28 | — | 11-29 | 11-29 | 11-29 |
@@ -141,8 +141,8 @@
 | 2026-11-15 | instinct | 现行服务条款与隐私政策原文（训练默认设置、退出方式、删除流程、修订历史） | instinct.com 的 Terms / Privacy 页；/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared 引用过「修订后条款」 |
 | 2026-11-15 | instinct | Colossus 播客（Invest Like the Best 第 493 期）完整文字稿；「产生购买的用户月均消费超过 1300 美元」的一手出处 | /docs/instinct/sources/media/2026-09-28-colossus-invest-like-the-best 只有节选；Z Finance 整理稿查不到 1300 美元 |
 | 2026-11-15 | instinct | B 轮金额（2.5 亿还是 3.5 亿美元）与公司成立时间（去年、2026-02 还是 2026-04） | TechCrunch 2026-08-26 融资报道、Forbes、The Information |
-| 2026-11-15 | instinct | Selections（2026-09-29，潮涌AI 称第一次收入实验）是什么 | 只有 /docs/industry/sources/community/2026-10-19-chaoyong-top15 一句 |
-| 2026-11-15 | instinct | 2026-09-09 TechCrunch 邮箱与可信网络的原报道 | /docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls 和 2026-10-24 合集都只是回顾 |
+| 2026-11-15 | instinct | Selections（2026-09-29，潮涌AI 称第一次收入实验）是什么 | 只有 /docs/industry/sources/community/2026-10-19-chaoyong-top15 一句（2026-12-04 已补：/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections） |
+| 2026-11-15 | instinct | 2026-09-09 TechCrunch 邮箱与可信网络的原报道 | /docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls 和 2026-10-24 合集都只是回顾（2026-12-04 已补：/docs/instinct/sources/media/2026-09-09-techcrunch-email-address） |
 | 2026-11-15 | muse | Poppy 1.0 规范原文；用户在应用内看到什么、经 Poppy 完成交易的实测；Shopify 自己的公告 | personalagentprotocol.org；/docs/muse/sources/community/2026-11-14-poppy-first-sierra-ledger 核查截至 11-14 未见应用内证据 |
 | 2026-11-15 | muse | Chrome 扩展的官方公告与帮助页全文 | /docs/muse/sources/media/2026-11-13-muse-chrome-extension 转述 TestingCatalog 与商店页 |
 | 2026-11-15 | muse | 商家电话正式开放后的单价、上限、来电号码、AI 身份披露、商家退出、成功率 | /docs/muse/sources/community/2026-11-14-muse-phone-calls-paid-rollout 称作者 11-20 复查 |
@@ -179,6 +179,10 @@
 | 2026-12-04 | claude-duet | 推广额度的使用情况与 12-31 之后的安排；美国以外地区是否有对应补偿；限额重置加到四次的官方说明 | /docs/claude-duet/sources/official/2026-11-23-help-promotional-credit、/docs/claude-duet/sources/community/2026-12-02-jovin-duet-usage-resets |
 | 2026-11-30 | grok-bot | 夜间请求过期后如何告知用户（实测作者事后才发现任务未执行）；「下次始终允许」规则的管理位置 | /docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet |
 | 2026-11-30 | grok-bot | 核心团队访谈的录制日期；连接器数量（Offhand「约 400」是自家实测所见）与电话「仅限美国」的官方出处 | /docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers、/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side |
+| 2026-12-04 | instinct | 全面重写时的整体缺口：官方帮助文档、审批规则、安全架构与更新日志仍没有；8-26 版与 11-17 版条款、隐私政策原文 | instinct.com 的 Terms / Privacy；/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules、/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent 的转述 |
+| 2026-12-04 | instinct | 厂商对 Resy 封号、Avanti 密码重置、Refractal 测试、11-01 WhatsApp 中断的回应；有无漏洞赏金或第三方审计 | /docs/instinct/sources/community/2026-11-09-instinct-hacked-avanti-password-reset、/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal |
+| 2026-12-04 | instinct | 合作方接入的实际状态：Zocdoc 是否上线、Plaid 测试何时结束、Shop Pay 与 Poppy 协议用在哪些商家；Mac 组件、Telegram 渠道是否存在 | /docs/instinct/sources/community/2026-10-29-zocdoc-instinct-booking、/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial |
+| 2026-12-04 | instinct | 邀请制是否放宽（官网 11-28 换成「Text Instinct」）、每日使用额度的规则；10 月寻求 300 亿美元估值传闻的原始报道 | /docs/instinct/sources/official/2026-11-05-instinct-homepage、/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview |
 
 ## 分析中发现的资料页问题
 
@@ -333,3 +337,6 @@
 | 2026-11-30 | /docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers | 访谈称 Team Bots「大约两周前」推出，官方 Team Bots 公开 beta 是 2026-09-28，页面日期 11-14 可能是发表日而非录制日；dateNote 未说明录制时间 | 待收集一侧核对录制日期，补进 dateNote |
 | 2026-11-30 | /docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers | tags 只有「持续执行、运行环境」，正文大量涉及安全（身份与信任）、交互渠道（Slack、X 私信）、商业与规模（内部用例） | 待收集一侧补标签 |
 | 2026-11-30 | /docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers | 转录稿有多处疑误（Slack chart、shared launch bot 等），译注已逐处标出；同姓的 Lauren Tan（团队）与 Garry Tan（主持人）在摘要里都写作「Tan」 | 无需改：译注已标；分析中写全名区分 |
+| 2026-12-04 | /docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview | linkTitle 写「Noah Shinn 访谈全译」，收录说明却写「文中未说明是全译还是节译」，二者矛盾；建议 linkTitle 改为「访谈整理」之类 | |
+| 2026-12-04 | /docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked、/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026 | dateNote 开头称近 7 天为 11 月 26 日–12 月 2 日、90 天为 9 月 4 日–12 月 2 日，现存 original.md 已是 11 月 27 日–12 月 3 日、9 月 5 日–12 月 3 日（ranked 篇 dateNote 没有提这次滚动；bfcm 篇 dateNote 后文提了，但开头未改）；引用份额数字时无法确定对应哪个窗口，建议统一到存档版本 | |
+| 2026-12-04 | /docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent | 原文称可通过「WhatsApp、iMessage 或 Telegram」使用 Instinct，库中其他资料（官网、实测、Offhand 对照）都没有 Telegram；收录说明未注明此说法未见佐证 | |

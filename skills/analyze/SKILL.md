@@ -98,7 +98,8 @@ content/zh-cn/
 - `refs.tsv` 用脚本一次生成全部资料的键（按目录取前缀，如 `MO`、`MM`、`MC`、`IM`、`IC`，加序号；链接文字取 frontmatter 的 `linkTitle`），提取前就定好。
 - 笔记用 `python3 skills/analyze/scripts/merge_notes.py <临时目录> check` 核对覆盖，用 `merge` 按小节合并，合并时把路径改写成 `KEY=/docs/...`。
 - 主题 fork 可以浏览旧页，借鉴做法和已核对过的坑，但按新笔记重新组织；旧页的子页（如 `security/incidents.md`）若并入主页，展开草稿后要 `git rm`，并确认没有其他页面引用。
-- 用量：Muse 351 篇（正文约 4.3 MB）分 19 组 Sonnet 提取，再开 12 个主题 fork 和 1 个资料页问题 fork（Opus）。13 个 fork 同时运行时撞到 5 小时配额上限，全部中途停下；配额重置后用 SendMessage 让它们从中断处继续，已做的工作没有丢。下次可以分两批开 fork。
+- 用量：Muse 351 篇（正文约 4.3 MB）分 19 组 Sonnet 提取，再开 12 个主题 fork 和 1 个资料页问题 fork（Opus）。13 个 fork 同时运行时撞到 5 小时配额上限，全部中途停下；配额重置后用 SendMessage 让它们从中断处继续，已做的工作没有丢。下次可以分两批开 fork。笔记较少时把相关主题合给一个 fork（2026-12-04 Instinct 全面重写：67 篇约 1 MB 分 5 组 Sonnet 提取，合并笔记约 270 KB；6 个主题 fork 各写 1–3 页，如 runtime+models+devices、memory+privacy、business+access-pricing，另 1 个资料页问题 fork，同时运行没有撞配额，约 4 分钟全部完成）。
+- 资料页问题 fork 先完成时，把它发现的笔记口径问题（如笔记自己算出的合计分、活页数字的取文窗口）用 SendMessage 转告相关主题 fork（2026-12-04 Instinct：WIRED 横测原文没有合计分，笔记却写了「12/25」）。
 - 提取笔记里出现过成对的路径对调（同组相邻两篇资料的内容互换了路径），资料页问题 fork 先完成时，把这类错误转告还在写的主题 fork。
 
 `uncited/<product>.tsv` 只记「已读、有意不引用」的资料；以后页面改为引用其中某篇时，不必删记录。结论改变时，在页面相应位置写明变化与日期，不悄悄改写（产品形态整体改变、按上面的做法整页重写时除外）。产品页更新后，检查对应主题页是否需要跟着改。

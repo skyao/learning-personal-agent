@@ -1,2 +1,4 @@
 # 已读、有意不引用的资料（inventory.py --new 据此排除）。列：路径、记录日期、说明
 /docs/industry/sources/community/2026-11-04-tegongyuzhou-persom-context-performance	2026-11-15	2026-11-15 初次分析时已读，页面未引用：只在开头一句提到 Instinct，其余是 Persom 介绍
+/docs/industry/sources/community/2026-11-04-lingluo-personal-ai-center	2026-12-04	2026-12-04 全面重写时已读，页面未引用：只把 Instinct 与 Muse、Cue、Dots 列为同类，没有 Instinct 的具体信息
+/docs/industry/sources/community/2026-11-10-a16z-welcome-to-b2a-economy	2026-12-04	2026-12-04 全面重写时已读，页面未引用：只把 Instinct 举作「独立框架」消费者智能体的例子，同主题的实测数据已引用 B2A 经济：智能体购物
