@@ -15,7 +15,7 @@
 | claude-duet | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | — | 12-03 | — | 12-03 | — | 12-03 |
 | grok-bot | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-28 | 11-29 | 11-29 | 11-28 | 11-29 | 11-29 | 11-29 |
 | manus-cue | 11-10 | 11-10 | — | 11-10 | 11-10 | 11-10 | — | — | 11-10 | — | 11-10 | 11-10 | 11-10 |
-| lingguang | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | — | — | — | 11-10 | — | — | 11-10 | 11-10 |
+| lingguang | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 | 12-03 | — | 12-03 | 12-03 | 12-03 |
 | today | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
 | gemini-spark | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 |
 | instinct | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
@@ -89,13 +89,13 @@
 | 2026-11-13 | manus-cue | 云电脑规格、持久化与回收、出口 IP 分配规则；免费附带的电脑与 39 美元 Cloud Computer 的区别；使用的模型 | 环境数据只有 xiangxiang103 自报；IP 反馈出自 Datawhale、鸿煊转述 |
 | 2026-11-13 | manus-cue | 隐私政策、数据用途与保存期限、通话对象信息处理；官方安全说明；针对 Cue 的漏洞报道 | App Store 的 App Privacy 栏收集时未收；帮助中心账号删除、数据保留中的 Cue 小节判为不收 |
 | 2026-11-13 | manus-cue | Cue 的用户数、邀请发放进度、收入；Manus ARR、估值、融资的一手出处 | 目前只有潮涌、AIX财经、硅星人转述 |
-| 2026-11-13 | lingguang | 官方一手资料：帮助文档、隐私政策、《灵光用户服务协议》原文（2026-05-29 版）、APASS 技术说明 | 目前官方只有 Business Wire 发布稿和 App Store 页；协议条款转引自极客公园 |
-| 2026-11-13 | lingguang | 「用户超 2000 万」的口径（是否含 1.0）；2.0 活跃、留存；「事务」「任务」定义；IT之家 11-08 报道原文 | /docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks、潜在工作室引 IT之家 |
-| 2026-11-13 | lingguang | 底层模型 | 资料均未提及；AI故事计划只提蚂蚁有百灵 |
-| 2026-11-13 | lingguang | 收费计划、App 内购买内容；是否引入交易佣金 | 「对 C 端免费」只出自白鲸技术栈，无官方出处 |
-| 2026-11-13 | lingguang | 40 项连接器清单与读写范围；11-04 新增哈啰打车、麦当劳等的实测；支付宝 AI付 向灵光开放的计划 | /docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks |
+| 2026-11-13 | lingguang | 官方一手资料：帮助文档、隐私政策、《灵光用户服务协议》原文（2026-05-29 版）、APASS 技术说明 | 目前官方只有 Business Wire 发布稿和 App Store 页；协议条款转引自极客公园。2026-12-04 增量：仍缺；11 月连接器与运营数据都是官方消息经雷峰网、新浪新闻刊发，官方原文不在库中 |
+| 2026-11-13 | lingguang | 「用户超 2000 万」的口径（是否含 1.0）；2.0 活跃、留存；「事务」「任务」定义；IT之家 11-08 报道原文 | /docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks、潜在工作室引 IT之家。2026-12-04 增量：中国テック番犬称是「灵光系列累计用户」（/docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention），官方口径仍缺；托管用户七日留存只有定性描述（/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric） |
+| 2026-11-13 | lingguang | 底层模型 | 资料均未提及；AI故事计划只提蚂蚁有百灵。2026-12-04 增量：晚点聊节目附录称百灵是灵光的模型底座（/docs/lingguang/sources/media/2026-11-23-latetalk-190-caiwei）；具体型号、路由仍缺 |
+| 2026-11-13 | lingguang | 收费计划、App 内购买内容；是否引入交易佣金 | 「对 C 端免费」只出自白鲸技术栈，无官方出处。2026-12-04 增量：OFweek 称「零积分、零会员」，林怿称倾向会员费加抽佣但不一定现在做；官方收费计划仍缺 |
+| 2026-11-13 | lingguang | 40 项连接器清单与读写范围；11-04 新增哈啰打车、麦当劳等的实测；支付宝 AI付 向灵光开放的计划 | /docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks。2026-12-04 增量：已增至 63 项（11-20、12-03 两批各有未点名的服务）；新增连接器（含微信 ClawBot、QQ 机器人）仍无实测 |
 | 2026-11-13 | lingguang | 云端实例规格、可见性与接管、并发与额度；记忆的查看、编辑、删除；断开授权后的数据处理；训练用途与保存期限 | 内测期 Linux 云电脑说法只出自特工宇宙 |
-| 2026-11-13 | lingguang | 发布一个月以上的长期使用记录（双十一盯价、养车周报的结果）；用户自己的实测（exploration/ 为空） | /docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app 称几周后再验证 |
+| 2026-11-13 | lingguang | 发布一个月以上的长期使用记录（双十一盯价、养车周报的结果）；用户自己的实测（exploration/ 为空） | /docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app 称几周后再验证。2026-12-04 增量：最长实测为 OFweek 一周（/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on）；仍缺 |
 | 2026-11-13 | today | 用户数、日活、留存、付费人数、收入；融资轮次与估值（「首轮超 2 亿美元」与晚点「数轮数亿美元」口径不同） | 团队只称留存「最好」，无数字 |
 | 2026-11-13 | today | 国际版与中国区隐私政策原文、数据保存期限、对话是否用于训练；官方价格页与 Pro、Ultra 各档额度 | 集成页只称连接数据不用于训练；价格只见品玩所见订阅页与晚点转述 |
 | 2026-11-13 | today | 云端执行环境的形态与规格；云端与本机的任务分工；模型路由与自研模型进展 | 「云电脑只是沙箱」「扫描本地磁盘」只见 Datawhale、鸿煊两篇，无出处 |
@@ -183,6 +183,9 @@
 | 2026-12-04 | instinct | 厂商对 Resy 封号、Avanti 密码重置、Refractal 测试、11-01 WhatsApp 中断的回应；有无漏洞赏金或第三方审计 | /docs/instinct/sources/community/2026-11-09-instinct-hacked-avanti-password-reset、/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal |
 | 2026-12-04 | instinct | 合作方接入的实际状态：Zocdoc 是否上线、Plaid 测试何时结束、Shop Pay 与 Poppy 协议用在哪些商家；Mac 组件、Telegram 渠道是否存在 | /docs/instinct/sources/community/2026-10-29-zocdoc-instinct-booking、/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial |
 | 2026-12-04 | instinct | 邀请制是否放宽（官网 11-28 换成「Text Instinct」）、每日使用额度的规则；10 月寻求 300 亿美元估值传闻的原始报道 | /docs/instinct/sources/official/2026-11-05-instinct-homepage、/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview |
+| 2026-12-04 | lingguang | 晚点聊 190 期蔡伟访谈正文（「框架的弯路」「云主机方案的实际成本」「商业模式的中美差异」等节） | /docs/lingguang/sources/media/2026-11-23-latetalk-190-caiwei 只收了节目页时间轴与附录；小宇宙文字稿需登录 |
+| 2026-12-04 | lingguang | 微信 ClawBot、QQ 机器人渠道的实测：绑定方式、身份、能否进群 | /docs/lingguang/sources/media/2026-11-12-leiphone-six-connectors 只有官方能力描述 |
+| 2026-12-04 | lingguang | 1.0 三日留存 21.2% 的原始出处（量子位智库还是天眼查） | /docs/lingguang/sources/media/2026-11-04-shuzhibenliu-lingguang-pa-push 与 /docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse 说法不一 |
 
 ## 分析中发现的资料页问题
 
@@ -340,3 +343,9 @@
 | 2026-12-04 | /docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview | linkTitle 写「Noah Shinn 访谈全译」，收录说明却写「文中未说明是全译还是节译」，二者矛盾；建议 linkTitle 改为「访谈整理」之类 | |
 | 2026-12-04 | /docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked、/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026 | dateNote 开头称近 7 天为 11 月 26 日–12 月 2 日、90 天为 9 月 4 日–12 月 2 日，现存 original.md 已是 11 月 27 日–12 月 3 日、9 月 5 日–12 月 3 日（ranked 篇 dateNote 没有提这次滚动；bfcm 篇 dateNote 后文提了，但开头未改）；引用份额数字时无法确定对应哪个窗口，建议统一到存档版本 | |
 | 2026-12-04 | /docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent | 原文称可通过「WhatsApp、iMessage 或 Telegram」使用 Instinct，库中其他资料（官网、实测、Offhand 对照）都没有 Telegram；收录说明未注明此说法未见佐证 | |
+| 2026-12-04 | /docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent | 与 /docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app 为同一作者（Yoky）同一篇文章，正文相似度约 0.97，品玩原发、白鲸技术栈转载；两页收录说明都没有注明对方 | |
+| 2026-12-04 | /docs/industry/sources/media/2026-11-01-china-muse-how-far-163 | products 列入 lingguang，但全文 0 次提到「灵光」，只在豆包拒绝名单中提到支付宝；分析只引用了其中 Muse 价格、千问 Go 开放与 WishSeen 成本等行业背景 | |
+| 2026-12-04 | /docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina | 正文与摘要把灵光负责人写作「蔡伟护」，其他资料（晚点聊、21世纪经济报道、数智奔流）均为「蔡伟」；300 万、1100 万数据未注出处 | |
+| 2026-12-04 | /docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice | 称「阿里」将灵光升级至 2.0，其他资料均为蚂蚁集团；称灵光「完全依赖用户发起指令」，与其他实测中的主动推送不符（作者观点，分析中并列） | |
+| 2026-12-04 | /docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention | 称 116 万到 300 万「6 天增长约 3 倍」，按原数字约 2.6 倍；核心事实转述自晚点 11-13 稿 | |
+| 2026-12-04 | /docs/lingguang/sources/media/2026-12-03-sina-lingguang-63-connectors | 标题「63项连接能力」易读成新增 63 项，正文是新增 9 项、总数 63；9 项只点名 7 个 | |
