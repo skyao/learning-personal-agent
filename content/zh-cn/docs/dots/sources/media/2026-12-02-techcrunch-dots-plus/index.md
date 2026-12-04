@@ -16,7 +16,7 @@ products: [dots]
 
 {{< source-info >}}
 
-**收录说明**：文末 Topics、推广信息、作者简介与「Most Popular」栏目未收入；Activity 视图配图已下载到 images/，图注为 OpenAI。原文存于本目录的 original.md，网站上不显示，待翻译。
+**收录说明**：文末 Topics、推广信息、作者简介与「Most Popular」栏目未收入；Activity 视图配图已下载到 images/，图注为 OpenAI。存档原文首段列举其他 AI 助手的一句不完整（「such as Instinct, Meta’s Muse, and Fo.」），照取文时原样保留，未补全。原文存于本目录的 original.md，网站上不显示，待翻译。
 
 **内容摘要**：OpenAI 宣布 ChatGPT Plus 订阅用户可使用 dots 智能体，欧洲经济区、英国与瑞士的用户也可使用。文章介绍 dots 通过自己的虚拟电脑取数与执行任务，可用 1 万多个插件，并新增 Activity 视图查看进行中的任务、经 1Password 代填登录，美国 Plus 用户还可用 ChatGPT Wallet 让 dots 代为购物；dot 专属邮箱即将推出，可管理日程、阅读转发的邮件、加入会议。文章还写道 ChatGPT 现有 12 亿周活跃用户与超 1 亿付费用户，短信功能仍只面向美国、加拿大、墨西哥的部分 Pro 用户。
 
