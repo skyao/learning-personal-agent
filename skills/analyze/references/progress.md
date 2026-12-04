@@ -291,9 +291,9 @@
 | 2026-11-28 | /docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026 | dateNote 称数字为 2026-11-26 取文时的快照，同一句又写「网络周截至 11 月 27 日为去年 105 倍」，取文日期早于数据截止日 | 待收集一侧核对取文日期或时区 |
 | 2026-11-28 | /docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota | 标题写减少 50%，正文 568→274 为 52%，图注剩余 42%、用量 58% | 无需改：收录说明已注明标题与正文的差异；分析采用正文数字 |
 | 2026-11-28 | /docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests、/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing | 两篇作者都是同类产品厂商（MCP 网关、常驻智能体平台），结论带产品立场 | 无需改：NewCore 收录说明已注明；分析中写明作者立场 |
-| 2026-12-04 | /docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report | 摘要和收录说明称「10 月 13 日更新把订票速度权重调为旅行分 40%、综合分重算」，original.md 中没有任何更新说明（只有「订票速度占 40%」） | 待收集侧核对：出处若在原页其他位置，在收录说明中注明；否则删去 |
-| 2026-12-04 | /docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day | 摘要写「11 月 2 日起连续九个工作日」，正文图表写「2026 年 11 月 4 日起的 9 个工作日」 | 待收集侧核对原文后统一 |
-| 2026-12-04 | /docs/dots/sources/media/2026-12-02-techcrunch-dots-plus | 原文首段「such as Instinct, Meta’s Muse, and Fo.」被截断，收录说明未注明 | 待收集侧在收录说明中注明原文截断 |
+| 2026-12-04 | /docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report | 摘要和收录说明称「10 月 13 日更新把订票速度权重调为旅行分 40%、综合分重算」，original.md 中没有任何更新说明（只有「订票速度占 40%」） | 2026-12-04 删去：original.md 与原网页（2026-12-03 版）都只有「40% booking speed」标签，没有更新说明；摘要改为「综合分中订票速度占 40%」，dateNote 删去该句 |
+| 2026-12-04 | /docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day | 摘要写「11 月 2 日起连续九个工作日」，正文图表写「2026 年 11 月 4 日起的 9 个工作日」 | 2026-12-04 摘要改为 11 月 4 日：原文为「9 weekdays from November 4, 2026」，至 11-16 正好 9 个工作日 |
+| 2026-12-04 | /docs/dots/sources/media/2026-12-02-techcrunch-dots-plus | 原文首段「such as Instinct, Meta’s Muse, and Fo.」被截断，收录说明未注明 | 2026-12-04 收录说明注明存档原文该句不完整、照原样保留 |
 | 2026-12-04 | /docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars | 标题「降低每月 80 美元」，正文没有 dots 降价的表述，80 美元是 Plus 与 Pro 起价之差 | 无需改：原标题即「dropped the cost of Dots by $80 a month」，分析页已说明含义 |
 | 2026-12-04 | /docs/industry/sources/community/2026-11-26-ai-that-texts-you-first | 表中写「Android 上的 iMessage 或 RCS」，iMessage 不在 Android 上 | 无需改：原文即「iMessage or RCS on Android」 |
 | 2026-12-04 | /docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents、/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost 等 | 称 dots「仅限 Pro」「EEA、英国、瑞士不可用」，与 12-02 后的官方说法不符 | 无需改：属发表时的状态，分析页按日期并列 |
