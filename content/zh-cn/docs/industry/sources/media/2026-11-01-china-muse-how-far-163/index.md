@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 不需要
 collectedAt: 2026-11-28
 tags: [商业与规模, 实测评测]
-products: [today, lingguang, manus-cue]
+products: [today, manus-cue]
 ---
 
 {{< source-info >}}
