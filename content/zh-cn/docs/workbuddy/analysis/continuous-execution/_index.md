@@ -2,10 +2,10 @@
 title: "WorkBuddy：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-11-29
 description: >
-  WorkBuddy 的后台工作以定时任务为主，另有邮件到达、项目 Webhook 和即时通讯消息三种触发。机制较完整，但无人值守与审批相冲突，唯一的独立实测遇到排队失败和日期错误。
+  WorkBuddy 的后台工作以定时任务为主，另有邮件到达、项目 Webhook 和即时通讯消息三种触发。机制较完整，但无人值守与审批相冲突；企业微信实测遇到排队失败和日期错误，另有一篇 18 步视频工作流实测在约 14 分钟内跑通。
 ---
 
 ## 概要
@@ -16,6 +16,8 @@ description: >
 - 失败处理有专门设计：模型排队满时自动重新排队；模型下线时运行前切换模型，但提示词已发出后失败就不再换模型重跑，以免重复产生副作用；检测到循环时暂停并请用户确认。
 - 数量限制按套餐：自动任务数体验版 3 个、标准 15 个、高级 30 个、旗舰 99 个（前三档限免期内均为 99 个）。
 - 数智奔流的实测中，定时任务首次运行因「当前模型队列已满」从 10:10 反复尝试到 10:47 全部失败；之后推送的内容日期错了一年。
+- 单次长任务方面，掘金作者的实测用 3 组提示词、18 步、约 14 分钟从分镜脚本做出 MP4，中间自己装依赖、逐帧质检并修正字幕缺字。
+- 5.11.3 起可以把定时任务连同任务、分组迁到同账号的另一台电脑；迁移后的定时任务默认关闭，以免两台电脑重复执行。
 
 ## 定时任务：三种来源
 
@@ -30,6 +32,17 @@ description: >
 重复规则有间隔、单次、每天、每周、每双周、每月、每年；创建方式有手动新建、从对话新建（普通对话里描述周期性需求也会自动创建）、从模板新建（如每日 AI 新闻推送、每周工作周报、会议前准备）（[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})）。
 
 演变（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）：4.6.0（03-19）支持自动化定时任务；4.7.0 支持单次执行；4.7.2 支持临时工作空间；5.4.0（08-20）支持每月多个日期；5.5.4（09-08）统一改名「定时任务」；5.5.6（09-10）失败后可在当前会话继续重试；5.7.5（10-03）新增汇总页，同一任务的历次运行按时间线展示；5.8.0（10-09）新增任务失败分层提醒；5.11.0（11-03，灰度中）支持立即运行、编辑、重命名、删除与启动/暂停。阿言er 提醒，5.11.0 仍标「灰度中」，最新界面不能默认覆盖全部账号（[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。
+
+## 迁移到另一台电脑
+
+据人人都是产品经理作者 AI异类弗兰克对 5.11.3 的实测，「设置 → 数据导入 → 导入其他电脑数据」可以把任务与产物、任务分组、定时任务（名称、内容、重复规则、有效期）一起迁到同账号的另一台电脑；两台电脑都要在线，旧电脑须开启「允许移动设备远程连接」。导入后的定时任务默认关闭，须手动启用，避免两台电脑同时执行、重复推送（[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})）。这与官方建议用一台专属常开主机跑长期任务（见[运行环境]({{< relref "/docs/workbuddy/analysis/runtime" >}})）相配合：任务可以整体搬到那台主机上。
+
+## 定时任务的实际用法
+
+媒体与社区资料中的用法：
+
+- 品玩的作者让论文采集 Skill 每天上午十点搜索新论文、写入项目里的 CSV，HTML 看板随之更新，不必手动复制和重新发布（[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})）。
+- 爱范儿与智东西的企业微信实测中，把选题标准整理成 Skill 后配合定时任务，定期生成早报发到企业微信群（[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})）。
 
 ## 其他触发方式
 
@@ -58,7 +71,7 @@ description: >
 
 自动任务数按套餐：体验版 3 个、标准版 15 个、高级版 30 个（三档限免期内均为 99 个），旗舰版 99 个（[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})）。定时任务页称执行还受「任务频率、最大执行时长与系统并发控制」限制，未给数值（[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})）。
 
-## 实测：排队、日期错误与推送状态
+## 实测：排队、日期错误与推送状态（数智奔流）
 
 数智奔流在企业微信中设了每天 10:10 搜集 AI 动态并推送的定时任务（[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})）：
 
@@ -66,17 +79,27 @@ description: >
 - 推送内容的日期写成 2025 年 10 月，执行记录显示搜索关键词一开始就是「2025年10月」；次日复制同样的提示词仍然出错，把具体日期写进提示词后才恢复。
 - 任务执行与消息推送是两个状态：出现过文件已生成但企业微信没收到、任务失败却没有及时清晰反馈的情况。
 
-作者的结论是「算力是第一道瓶颈，可靠性才是最后一道门槛」（[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})）。更多见[实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}})。
+作者的结论是「算力是第一道瓶颈，可靠性才是最后一道门槛」（[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})）。
+
+## 实测：18 步视频工作流（掘金）
+
+掘金作者小虎（自述做 AI 培训）在 Windows 上用 3 组提示词让 WorkBuddy 从分镜脚本做到竖屏 MP4，全程 18 步、约 14 分钟（[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})）：
+
+- 自行检索免费工具，发现缺少 edge-tts 后自己安装，配音 4 句共 15.8 秒；写分镜脚本一步消耗 1.56 积分。
+- 合成后抽 3 帧逐帧质检，发现字幕换行处出现缺字方块（Windows 换行符被渲染所致），自动改脚本重新渲染。
+- 失败点：内置预览提示编码格式不支持在线预览，用本地播放器打开后解码卡顿，反复尝试也没能顺畅播放。
+
+这是一次有人在场的单次长任务，不是无人值守的定时执行。更多见[实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}})。
 
 ## 资料缺口
 
 - 定时任务的频率下限、最大执行时长、并发上限的具体数值。
 - 「限免」的截止日期，以及之后各档的实际任务数。
 - 云端定时任务能用哪些工具和连接器。
-- 长期（数周以上）运行的稳定性实测。
+- 长期（数周以上）运行的稳定性实测；云电脑上任务能否在后台持续运行、有无时长限制（帮助页未写）。
 
 ## 主要资料
 
 - 官方：[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})（定时任务全貌）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（演变与调度修复）、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（模型下线时的切换规则）、[帮助：积分]({{< relref "/docs/workbuddy/sources/official/2026-10-09-help-credits" >}})（循环检测）、[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})（完全访问的风险说明）、[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})（自动任务数）、[帮助：我的邮箱]({{< relref "/docs/workbuddy/sources/official/2026-07-27-help-mailbox" >}})（邮件触发）、[帮助：助理]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant" >}})（远程消息触发）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（项目定时任务）
-- 媒体：[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})
-- 社区：[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信定时任务实测）、[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})（灰度提醒）
+- 媒体：[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})、[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})（定时更新的资料库应用）、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})（企业微信早报）
+- 社区：[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})（定时任务迁移）、[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})（18 步视频工作流）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信定时任务实测）、[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})（灰度提醒）

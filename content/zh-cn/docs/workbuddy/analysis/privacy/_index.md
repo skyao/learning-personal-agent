@@ -2,10 +2,10 @@
 title: "WorkBuddy：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-11-29
 description: >
-  WorkBuddy 的隐私说明散在各功能页：记忆仅本人可见、不与第三方共享；自定义模型与本地模型可让数据不经 WorkBuddy 或不出本机。是否用于训练、保存多久、能否导出，资料都没有回答。
+  WorkBuddy 的隐私说明散在各功能页：记忆仅本人可见、不与第三方共享；自定义模型与本地模型可让数据不经 WorkBuddy 或不出本机。是否用于训练、保存多久、能否导出，资料都没有回答。Buddy One 让 WorkBuddy 检索腾讯文档、会议、ima 中已授权的内容，云电脑的任务与产物存在云端。
 ---
 
 ## 概要
@@ -14,6 +14,7 @@ description: >
 - 数据流向因功能而异：内置模型经 WorkBuddy；自定义模型的内容直达第三方，WorkBuddy 称除必要情形外不读取、不存储；本地 Ollama 模型则不出本机。
 - 每个功能页都列了收集项（邮箱、定时任务、连接器），并写明调用外部模型、MCP、连接器、通知通道时「发生数据共享」。
 - 涉及他人信息时，官方把责任交给用户：提交前须确认已获授权。
+- 数据范围在扩大：Buddy One 跨产品检索只覆盖已授权、已同步的内容；云电脑任务的产物存在云端，可以生成公开链接；企业微信中的聊天记录由独立 Agent 保护，WorkBuddy 不能直接读其他员工的聊天。
 - 资料中没有训练用途、保存期限、导出与账号删除的说明；数据管理页只有分享链接和归档任务的管理。
 
 ## 记忆数据
@@ -38,9 +39,14 @@ description: >
 
 邮箱数据绑定账号实例，个人版与企业版相互隔离（[帮助：我的邮箱]({{< relref "/docs/workbuddy/sources/official/2026-07-27-help-mailbox" >}})）。项目中转交任务时，原任务的完整对话、调用记录和中间产物会复制给接收方（[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})）。
 
+## Buddy One 与云电脑：数据存放范围扩大
+
+- **跨产品检索**：Buddy One 打通后，WorkBuddy 可以检索腾讯文档、ima 和关联的腾讯会议中的内容；检索范围以各产品实际可访问的内容为准，未授权或未同步的内容检索不到；积分使用资格按产品分别判断，须关联对应账号（[帮助：Buddy One 功能]({{< relref "/docs/workbuddy/sources/official/2026-11-11-help-buddy-one-features" >}})、[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})）。
+- **云电脑**：任务和产物存在云端，任务可以生成公开链接分享；本地技能上传前有敏感信息提示（[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})）。页面没有写云端数据的保存期限。
+
 ## 他人的信息
 
-记忆页要求，会话中涉及他人个人信息时，用户「请在提交前确认已获得相关授权」（[帮助：记忆]({{< relref "/docs/workbuddy/sources/official/2026-07-08-help-memory" >}})）。资料没有说明 WorkBuddy 在企业微信群、转发的聊天记录中如何处理群成员和联系人的信息。阿言er 的通用建议是，接入飞书或微信前，先要解释谁能看到资料（[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。
+记忆页要求，会话中涉及他人个人信息时，用户「请在提交前确认已获得相关授权」（[帮助：记忆]({{< relref "/docs/workbuddy/sources/official/2026-07-08-help-memory" >}})）。企业微信中，据全天候科技，聊天记录由独立的聊天记录 Agent 保护，「避免WorkBuddy直接访问其他员工的聊天内容」（[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})）；聊天消息的读取、检索由企业微信助手「大圆」按授权范围承接（[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})）。资料仍没有说明群成员的信息被 WorkBuddy 读取后如何保存。阿言er 的通用建议是，接入飞书或微信前，先要解释谁能看到资料（[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。
 
 ## 删除与管理
 
@@ -51,10 +57,12 @@ description: >
 - WorkBuddy 隐私政策与服务协议原文。
 - 对话、文件、记忆是否用于模型训练，默认设置与退出方式。
 - 各类数据的保存期限；导出与注销账号。
-- 企业微信、群聊场景中第三方成员信息的处理；企业版的数据归属。
+- 企业微信群聊中第三方成员信息被读取后的保存；企业版的数据归属。
+- 云电脑数据的保存期限与存储地区。
 - 海外版的数据存储地区与适用法规。
 
 ## 主要资料
 
-- 官方：[帮助：记忆]({{< relref "/docs/workbuddy/sources/official/2026-07-08-help-memory" >}})（记忆数据）、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（自定义与本地模型的数据流向）、[帮助：我的邮箱]({{< relref "/docs/workbuddy/sources/official/2026-07-27-help-mailbox" >}})、[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})、[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})（收集项）、[帮助：数据管理]({{< relref "/docs/workbuddy/sources/official/2026-07-08-help-data" >}})（数据管理）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（转交）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（产物回传开关）
+- 官方：[帮助：记忆]({{< relref "/docs/workbuddy/sources/official/2026-07-08-help-memory" >}})（记忆数据）、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（自定义与本地模型的数据流向）、[帮助：我的邮箱]({{< relref "/docs/workbuddy/sources/official/2026-07-27-help-mailbox" >}})、[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})、[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})（收集项）、[帮助：数据管理]({{< relref "/docs/workbuddy/sources/official/2026-07-08-help-data" >}})（数据管理）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（转交）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（产物回传开关）、[帮助：Buddy One 功能]({{< relref "/docs/workbuddy/sources/official/2026-11-11-help-buddy-one-features" >}})、[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})（跨产品检索的授权范围）、[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})（云端产物）
+- 媒体：[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（企业微信聊天记录的保护）、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})（「大圆」承接聊天消息）
 - 社区：[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})

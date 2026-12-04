@@ -2,10 +2,10 @@
 title: "WorkBuddy：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-11-29
 description: >
-  WorkBuddy 的安全设计是本机沙箱加分级审批：默认权限下删除、执行脚本、敏感路径写入、越界联网要确认，另有删除保护、自动备份、凭证检测。AI 审查与提示注入防护默认关闭；日志披露过沙箱逃逸、审批被绕过等修复。
+  WorkBuddy 的安全设计是本机沙箱加分级审批：默认权限下删除、执行脚本、敏感路径写入、越界联网要确认，另有删除保护、自动备份、凭证检测。AI 审查与提示注入防护默认关闭；日志披露过沙箱逃逸、审批被绕过等修复。11 月公测的电脑操控与 10 月的远程控制插件把操作面扩大到整台电脑，官方对前者只建议敏感操作时「保持在场」。
 ---
 
 ## 概要
@@ -15,6 +15,8 @@ description: >
 - 针对模型本身的防护（模型行为审查、工具内容注入防护、AI 智能审批）三个开关默认全部关闭，完全访问模式下也不启用。
 - 远程指令做多层来源校验，高风险操作在聊天中确认；邮件内容只作参考输入，不能覆盖安全规则。
 - 技能是主要风险点：官方明说非官方 Skill 可能有提示注入、越权、后门，安装前自动扫描。
+- 新的操作面：电脑操控（11-20 公测）直接操作任意软件界面，官方建议登录、授权、支付、提交、删除等操作时保持在场、实时监控；远程控制插件要求屏幕录制与辅助功能权限，手机可以操作整台电脑，被控端显示共享状态。
+- 企业侧靠隔离和授权：企业微信里聊天记录由独立 Agent 保护，发消息前须确认；有企业为 WorkBuddy 单独建数据环境、不开放核心数据库。
 - 更新日志记录了沙箱逃逸攻击链、通配符绕过规则、子 Agent 与 plan 模式绕过审批等修复；资料中没有外部披露的漏洞、安全事件或漏洞赏金。
 
 ## 默认权限与完全访问
@@ -69,6 +71,18 @@ description: >
 - **技能**：官方提示 Skill 可能把输入发往第三方，非官方 Skill「可能存在恶意提示词注入、越权访问、后门程序等隐患」，Skill 以用户本人身份执行，删除、批量写入、资金类操作建议先小范围验证（[帮助：技能]({{< relref "/docs/workbuddy/sources/official/2026-10-16-help-skills" >}})）。4.7.5（03-30）起安装 Skill 前自动扫描恶意脚本与风险行为（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
 - **项目**：公共授权连接器的调用日志只有管理员可见，用于审计；项目权限按角色管控（[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
 
+## 电脑操控、远程控制与云电脑
+
+- **电脑操控**：据 IT之家报道，11-20 公测的电脑操控能识别界面并点击、输入、滚动，不需要目标软件开放接口；须在客户端开启并完成授权。官方建议涉及登录、授权、支付、提交、删除等敏感操作时「保持在场，实时监控」（[IT之家：电脑操控公测]({{< relref "/docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta" >}})）。报道没有说明这些操作是否经过沙箱规则或审批。
+- **远程控制插件**：电脑端须授予屏幕录制与系统录音、辅助功能两项系统权限；控制期间电脑显示屏幕共享状态，可以随时关闭共享、暂停远程（[产品笔记：远程控制]({{< relref "/docs/workbuddy/sources/community/2026-10-27-chanpinbiji-remote-control" >}})）。手机控制的是整台电脑，资料没有说明连接如何认证、是否加密。
+- **云电脑**：把本地技能上传到云端前，提示用户确认不含敏感信息，检测到 Token、API Key 时要再确认风险（[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})）。
+
+推断：WorkBuddy 原有的防线（沙箱规则、逐项审批）建立在「模型调用工具」的路径上。电脑操控以模拟点击操作任意软件、远程控制把键鼠直接交给手机，两者都绕开了按路径、命令、域名设规则的做法；官方对电脑操控给出的是「人在场」的建议，而不是新的技术限制。
+
+## 企业环境：独立 Agent 与数据隔离
+
+企业微信接入中，发送文本、链接、文件前须手动确认接收对象和内容，建群时弹出确认框；调用受企业认证与授权范围限制（[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})）。据全天候科技，企业微信用独立的聊天记录 Agent 保护隐私，WorkBuddy 不能直接访问其他员工的聊天内容；中顺洁柔为 WorkBuddy 建了独立数据环境，只开放筛选后的数据、按员工身份设权限，仍未开放核心数据库；企业版的安全、可观测、管理能力是腾讯收费的依据，苏宁易购借可观测中心分析任务轨迹（[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})）。智东西认为，权限怎么划分、敏感操作谁来审批，决定了 AI 能接手多少工作（[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})）。
+
 ## 更新日志披露的安全修复
 
 日志中与安全直接相关的修复（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）：
@@ -89,10 +103,12 @@ description: >
 
 - 外部安全审计、渗透测试、漏洞赏金；5.1.0 沙箱逃逸问题的发现经过与影响。
 - 微信支付插件的支付确认与限额设计。
-- 云端沙箱的隔离方式。
+- 云电脑的隔离方式。
+- 电脑操控是否经过沙箱规则与审批；远程控制插件的认证与加密方式。
 - 三个 AI 安全防护开关实际使用的模型与误报率。
 
 ## 主要资料
 
-- 官方：[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})（权限模式、沙箱、备份、敏感保护、AI 安全防护）、[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})（定时任务对完全访问的推荐）、[帮助：助理]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant" >}})、[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})（远程校验与凭证保管）、[帮助：我的邮箱]({{< relref "/docs/workbuddy/sources/official/2026-07-27-help-mailbox" >}})（邮件防操控）、[帮助：技能]({{< relref "/docs/workbuddy/sources/official/2026-10-16-help-skills" >}})（技能风险）、[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（凭据存放）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（审计）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（安全修复）
-- 社区：[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})、[易论AI 对谈]({{< relref "/docs/industry/sources/community/2026-11-03-yilun-ai-personal-agent-overhyped" >}})（通用观点）
+- 官方：[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})（权限模式、沙箱、备份、敏感保护、AI 安全防护）、[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})（技能上传的敏感信息提示）、[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})（定时任务对完全访问的推荐）、[帮助：助理]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant" >}})、[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})（远程校验与凭证保管）、[帮助：我的邮箱]({{< relref "/docs/workbuddy/sources/official/2026-07-27-help-mailbox" >}})（邮件防操控）、[帮助：技能]({{< relref "/docs/workbuddy/sources/official/2026-10-16-help-skills" >}})（技能风险）、[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（凭据存放）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（审计）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（安全修复）
+- 媒体：[IT之家：电脑操控公测]({{< relref "/docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta" >}})（电脑操控的官方建议）、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})（企业微信中的确认）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（独立 Agent、企业数据隔离）
+- 社区：[产品笔记：远程控制]({{< relref "/docs/workbuddy/sources/community/2026-10-27-chanpinbiji-remote-control" >}})（远程控制的系统权限）、[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})、[易论AI 对谈]({{< relref "/docs/industry/sources/community/2026-11-03-yilun-ai-personal-agent-overhyped" >}})（通用观点）

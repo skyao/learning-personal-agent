@@ -2,10 +2,10 @@
 title: "WorkBuddy：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-11-29
 description: >
-  WorkBuddy 的连接器以腾讯自家办公服务为主，海外版另有 Gmail、Outlook；用户可以接自定义 MCP。外围是技能市场、插件市场和专家等扩展生态，并兼容 OpenClaw 生态的 Skill。
+  WorkBuddy 的连接器以腾讯自家办公服务为主，海外版另有 Gmail、Outlook；用户可以接自定义 MCP。外围是技能市场、插件市场和专家等扩展生态，并兼容 OpenClaw 生态的 Skill；据全天候科技，开放平台上架 Skills 超过 20 万个。
 ---
 
 ## 概要
@@ -14,7 +14,9 @@ description: >
 - 授权规则：每个连接器单独授权，不主动定时抓取，不超出用户已有权限；凭据由 WorkBuddy 保管以便代为调用。只有连接器明确返回授权失效时才提示重新连接，重连后同一步只自动重试一次。
 - 项目里分公共授权（管理员配一次、全员共用）和个人授权（票据只存在成员本地）；协作任务中只能用公共授权。
 - 连接器之外是技能（Skill）市场、插件市场、专家和行业 Buddy 应用，兼容 Vercel、OpenClaw 生态的 Skill，企业可以自建市场。
-- 支付走微信支付内置插件，在对话里直接发起 AI 支付。
+- 支付走微信支付内置插件，在对话里直接发起 AI 支付；7 月上线的 SkillPay 让开发者做按次收费的技能。
+- 企业微信接入分两路：聊天消息由企业微信助手「大圆」处理，文档、日程、会议、待办、邮件走 wecom-unified（CLI）；审批暂无技能。
+- 云电脑下只能用支持云端的连接器。实测中企查查等外部数据源接得上，但 WorkBuddy 混入了错误的网络信息。
 
 ## 两种实现、以腾讯服务为主
 
@@ -33,6 +35,8 @@ description: >
 | 5.5.0、5.5.5（09） | 微信聊天记录经系统分享发给 WorkBuddy；企业微信转发的聊天记录中的文档、日程、会议纪要可自动读取 |
 | 5.6.0（09-19） | 恢复直接编辑 `mcp.json`；「应用管理」可一键撤销第三方授权 |
 | 5.7.5、5.7.6（10-03、10-04） | Outlook、Gmail（海外版） |
+
+光锥智能 8 月的实测提到，WorkBuddy、Trae Work、Kimi Work 先后接入东方财富、Wind 等金融信息源（[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})）。云电脑（BETA）下，连接器市场只显示支持云端使用的连接器（[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})）。
 
 腾讯官网面向国际用户的文章则称，WorkBuddy 通过内置连接器或 MCP 访问共享盘、团队笔记和消息，支持的服务「包括 Canva、GitHub、Morningstar、Notion 等」（[腾讯官网文章]({{< relref "/docs/workbuddy/sources/official/2026-10-12-tencent-six-apps" >}})）。这份清单与国内帮助中心的清单没有重合。
 
@@ -65,6 +69,10 @@ description: >
 
 更新日志中的生态建设（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）：4.5.12、4.6.1 兼容 Vercel、OpenClaw 生态安装 Skill；4.6.2 接入 SkillHub 市场；4.7.5 安装前自动做安全扫描；5.0.0 支持企业自建 Skill 与插件市场；5.5.0 推出行业 Buddy 应用（专属首页、专家、技能、连接器）；5.7.0 开发者可分享已公开发布的专家、应用、技能；5.8.0 优化「千级技能管理」。
 
+据全天候科技，WorkBuddy 开放平台汇聚超过 5 万家伙伴及开发者，上架 Skills 超过 20 万个；SkillHub 负责上架分发，7 月上线的 SkillPay 把技能调用与支付打通，可以做按次收费的 Pay Skill（[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})）。腾讯地图的能力也以 MCP、Skill 的形式向其他 Agent 开放，腾讯智慧出行总裁钟翔平称除接口调用收费外，还可能有流量分佣、按效果付费，模式未定（[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})）。
+
+光锥智能称 WorkBuddy 的技能与 MCP 积累在同类产品中最全，另有「专家」层，围绕场景封装角色定义和行业背景（如小红书、公众号写作），作者称之为介于 Skill 与数字员工之间的「中间态」（[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})）。同文的企查查 MCP 对比中，Trae Work 准确取回了企查查的全部信息；WorkBuddy 的技能在企查查数据之外加了网络检索验证，结果更丰富，但混入了错误信息，答案需要人工鉴别（[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})）。
+
 推断：WorkBuddy 的扩展面主要靠技能和 MCP，而不是官方逐个对接的连接器。官方连接器几乎都是腾讯自家服务，第三方服务要靠用户或开发者通过 MCP、Skill 接入。
 
 ## 支付与本地生活
@@ -75,6 +83,19 @@ description: >
 
 10 月 14 日 WorkBuddy 宣布与企业微信深度融合。据数智奔流转述 10 月 15 日的官方直播：消息、文件、会议、邮件、日程、通讯录可以直接交给 AI 处理，其中消息能力「是新开放的」，与此前用连接器接入企业微信的方式不同；成员访问消息、邮件、文档的权限可以分级管控；企业控制台可以上传企业私有技能和 MCP 连接器，把内部系统接进来（[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})）。
 
+发布当天的媒体实测（[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})）：
+
+- **两条路径**：聊天消息的读取、检索、发送由企业微信助手「大圆」承接；文档、日程、会议、待办、邮件等业务数据经 wecom-unified（CLI）调用；可以引用微盘文件、读写在线文档、表格、PPT（[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})）。
+- **完成的任务**：总结群聊近 7 天的讨论、读取微盘里最新的周会纪要生成智能文档、把一周未读邮件分三类归纳（[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})）；把群聊中的选题标准沉淀成 Skill、汇总文档与群聊中的进度生成看板（[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})）。
+- **做不了的**：审批没有相关技能，无法处理；调用受企业认证、客户端版本、授权范围限制（[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})）。
+- **企业系统**：已有的 CRM、工单、库存系统可以通过接口、连接器、权限配置接入（[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})）。
+
+企业用户对开放数据仍然谨慎：据全天候科技，中顺洁柔为 WorkBuddy 建了独立的数据环境，只开放筛选后的数据，没有开放核心数据库（[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})）。
+
+## HTML 与 CSV 做成的轻应用
+
+品玩介绍了一种不靠连接器的做法：HTML 负责界面，CSV 代替数据库存数据，部署后同事和各自的 Agent 可以进同一个 HTML 批注修改（[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})）。
+
 ## 第三方的看法
 
 阿言er 把 WorkBuddy 和千问办公列为把文件、通信、工作流接进既有入口的办公向产品，并提醒「装了技能，也不等于扩大了权限」（[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。黑咖啡全景解读认为国内产品的关键问题是生态围墙，缺少真实连接器和操作权限就难把事情办完（[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})），该判断泛指国内产品，未特指 WorkBuddy。
@@ -83,10 +104,12 @@ description: >
 
 - 国际版的连接器清单（Canva、GitHub、Morningstar、Notion 的出处与上线时间）。
 - 微信支付插件的支付限额、确认流程；美团助手的形态。
-- 连接器和技能的数量；第三方开发者上架的审核规则。
+- 连接器的数量；技能数（目前只有全天候科技的「超过 20 万」）与第三方开发者上架的审核规则；SkillPay 的分成。
+- 支持云端使用的连接器清单。
 - 微信（非企业微信）本身能否作为数据源被读取。
 
 ## 主要资料
 
-- 官方：[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})（连接器机制、授权与失效）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（公共与个人授权）、[帮助：技能]({{< relref "/docs/workbuddy/sources/official/2026-10-16-help-skills" >}})（技能市场）、[腾讯官网文章]({{< relref "/docs/workbuddy/sources/official/2026-10-12-tencent-six-apps" >}})（国际版服务清单）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（连接器与生态的时间线）
+- 官方：[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})（连接器机制、授权与失效）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（公共与个人授权）、[帮助：技能]({{< relref "/docs/workbuddy/sources/official/2026-10-16-help-skills" >}})（技能市场）、[腾讯官网文章]({{< relref "/docs/workbuddy/sources/official/2026-10-12-tencent-six-apps" >}})（国际版服务清单）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（连接器与生态的时间线）、[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})（云电脑下的连接器）
+- 媒体：[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})（企业微信接入实测）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（开放平台规模、SkillPay、腾讯地图、中顺洁柔）、[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})（金融信息源、专家、企查查对比）、[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})（HTML 与 CSV）
 - 社区：[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信深度融合）、[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})

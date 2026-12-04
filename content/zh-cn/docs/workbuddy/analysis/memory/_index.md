@@ -2,10 +2,10 @@
 title: "WorkBuddy：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-11-29
 description: >
-  WorkBuddy 的上下文分两层：每晚从会话中提取的个人记忆，加上工作空间和项目里的记忆文件与资料库。用户能查看、编辑、清空、关闭记忆，但本地记忆与云端记忆的关系没有官方说明。
+  WorkBuddy 的上下文分两层：每晚从会话中提取的个人记忆，加上工作空间和项目里的记忆文件与资料库。用户能查看、编辑、清空、关闭记忆，但本地记忆与云端记忆的关系没有官方说明。11 月起任务可按分组关联多个本地文件夹，连同分组记忆迁到另一台电脑；Buddy One 让它能检索腾讯文档、会议、ima 中已授权的内容。
 ---
 
 ## 概要
@@ -14,6 +14,8 @@ description: >
 - 用户可以在设置中查看、清空、一键关闭，也可以在对话里让它记住或忘记什么；还能从其他 AI 产品导入记忆。官方承认自动抽取的记忆「可能存在概括偏差或时效性问题」。
 - 工作层面的上下文来自工作空间的 `MEMORY.md`、项目级 `CODEBUDDY.md` 和项目资料库（每个项目默认 5 GB，以 RAG 方式注入）。
 - 本地长期记忆（07-21 起可展示编辑）与云端记忆（10-22 起「可记住项目相关内容」）并存，二者如何分工资料没有说明。
+- 5.11.3 的「分组」把任务按工作组织起来：一个分组最多关联 16 个本地文件夹，WorkBuddy 优先参考主要文件夹；分组内的记忆可以随跨设备迁移带到另一台电脑。
+- Buddy One 打通后，对话中可以同时检索 WorkBuddy 资料库、腾讯文档、ima 中已授权的内容，结果标注来源；跨应用的「记忆共享」据全天候科技仍在推进。
 - 个人数据主要经本地文件和连接器接入，没有像平台型产品那样直接调用账号里的邮件、相册、购物记录。
 
 ## 个人记忆：每晚提取，注入提示词
@@ -40,7 +42,25 @@ description: >
 - **共享**：项目的指令、Skill、专家、连接器配置存在云端，成员共享。
 - **任务转交**：原任务的完整上下文（对话记录、调用记录、中间产物）复制到新会话，附自动生成的进度摘要。
 
+品玩的作者把资料库看作 WorkBuddy 的「底座」：Office、HTML、Markdown、CSV 放进同一个工作空间，个人资料库存模板和方法，团队资料库沉淀案例与背景，下一个项目可以把整个目录加载进对话；作者用团队资料库里往年活动的文档和设计思路生成新活动页，称复用效果「复刻得很到位」（[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})）。
+
 长对话的上下文靠压缩控制成本。「经济模式」在个人版默认开启，会在合适时机自动压缩上下文；关闭后保留完整上下文，但积分消耗明显增加（[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})）。日志中多个版本修复过压缩后消息错序、`/clear` 后压缩仍带旧内容等问题（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
+
+## 分组与跨设备迁移
+
+据 AI异类弗兰克对桌面端 5.11.3 的实测（[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})）：
+
+- **分组**：左栏「任务」改为「最近」，「空间」升级为「分组」；可以拖拽归类、排序、置顶。一个分组最多关联 16 个本地文件夹，第一个默认为主要文件夹，WorkBuddy 优先参考；移除关联不删除本地文件。
+- **迁移**：可以把任务与产物（含对话记录）、分组（含文件夹关系、分组内的记忆、任务的本地 Skill）、定时任务迁到同账号的另一台电脑；单个产物文件不超过 100 MB；作者验证导入后历史上下文可以接续。
+- 作者提醒，关联了文件不等于 AI 能准确理解全部资料，关键数据仍要核实。
+
+5.9.1（10-22）的日志已有「从其他电脑导入任务」（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})），5.11.3 把分组和分组记忆也纳入迁移。云电脑上的任务则在云端，跨设备共享，不需要迁移（[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})）。
+
+## Buddy One：跨产品检索
+
+2026-11-11 的 Buddy One 功能页写明，开通后在对话中描述检索需求，AI 会同时检索 WorkBuddy 资料库、腾讯文档、ima 并汇总，每条结果标注来源、可以跳转；没有独立入口，也不同于只检索本地任务、空间、产物、资料库的 Ctrl+K 全局搜索；未授权或未同步的内容检索不到（[帮助：Buddy One 功能]({{< relref "/docs/workbuddy/sources/official/2026-11-11-help-buddy-one-features" >}})）。腾讯会议关联后，也可以在 WorkBuddy 中检索会议内容（[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})）。
+
+据全天候科技，目前的打通主要是账号互通、授权检索、积分共享和统一存储，更进一步的跨应用记忆共享「仍在推进中」（[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})）。
 
 ## 个人数据怎么进来
 
@@ -48,6 +68,7 @@ WorkBuddy 没有直接读取某个账号体系里全部个人数据的设计，�
 
 - **本地文件**：授权后读写工作空间里的文件（[帮助：简介]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-overview" >}})）。
 - **连接器**：如 QQ 邮箱连接器可读取收件箱近一个月的邮件（[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})），详见[连接器]({{< relref "/docs/workbuddy/analysis/connectors" >}})。
+- **企业微信**：企业微信里的 WorkBuddy 可获得消息、文档、会议、网盘等能力权限，聊天消息经企业微信助手「大圆」检索；实测中它汇总群聊、文档、表格中的进度生成看板（[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})）。企业微信账号与原 WorkBuddy 账号的数据不互通（[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})），两边的记忆是否共通资料没有说明。
 - **转发**：5.5.0 起可通过系统分享入口把微信聊天记录发给 WorkBuddy；5.5.5 起从企业微信转发聊天记录后，自动读取其中的文档、微盘文件、日程、待办、会议和智能纪要（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。
 
 ## 跨渠道共用一个会话
@@ -63,9 +84,11 @@ WorkBuddy 没有直接读取某个账号体系里全部个人数据的设计，�
 - 本地长期记忆与云端记忆的关系、存放位置、同步方式。
 - 记忆数据的保存期限；关闭记忆后已提取的数据是否删除。
 - 7-08 之后记忆页是否更新（资料页只存档了这一版）。
-- 记忆实际效果的实测：提取是否准确，跨会话能否用上。
+- 记忆实际效果的实测：提取是否准确，跨会话能否用上（目前只有迁移后上下文可接续这一条）。
+- 分组记忆与个人记忆、项目记忆文件的关系；云电脑任务能否用到本地记忆。
 
 ## 主要资料
 
-- 官方：[帮助：记忆]({{< relref "/docs/workbuddy/sources/official/2026-07-08-help-memory" >}})（个人记忆机制）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（项目上下文、资料库、转交）、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（经济模式与上下文压缩）、[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})（助理单一会话）、[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})（QQ 邮箱读取范围）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（记忆功能演变、聊天记录转发）
-- 社区：[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（跨渠道共享会话记忆的实测）、[程序员鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})（第三方对比）
+- 官方：[帮助：记忆]({{< relref "/docs/workbuddy/sources/official/2026-07-08-help-memory" >}})（个人记忆机制）、[帮助：项目]({{< relref "/docs/workbuddy/sources/official/2026-10-13-help-project" >}})（项目上下文、资料库、转交）、[帮助：Buddy One 功能]({{< relref "/docs/workbuddy/sources/official/2026-11-11-help-buddy-one-features" >}})、[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})（Buddy One 跨产品检索）、[帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}})（云端任务跨设备）、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（经济模式与上下文压缩）、[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})（助理单一会话）、[帮助：连接器]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-connector" >}})（QQ 邮箱读取范围）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（记忆功能演变、聊天记录转发）
+- 媒体：[品玩]({{< relref "/docs/workbuddy/sources/media/2026-08-14-pingwest-beyond-office" >}})（资料库作为底座）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（跨应用记忆共享的进度）、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})（企业微信数据）
+- 社区：[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})（分组与跨设备迁移）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（跨渠道共享会话记忆的实测）、[程序员鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})（第三方对比）
