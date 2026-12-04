@@ -15,6 +15,7 @@ description: Personal Agent 学习笔记仓库的通用约定：git 提交与推
   2. 确认远端改动与本次改动的文件不重叠后，`git rebase @{u}` 再推送；不用 merge，不用 force；有重叠时停下来告诉用户；
   3. 分析阶段 rebase 之后，重新运行 `inventory.py product <product> --new`：远端新收的 industry 资料可能涉及正在分析的产品。
   4. 报告里告诉用户远端有并行提交。
+- **工作目录里有别的会话未提交的改动时，不 stash、不 rebase，改用临时 worktree。** 几个会话可能共用同一个仓库目录：`git rebase` 会因对方未提交的文件拒绝执行，stash 又会打断对方。做法：先 `git branch <暂存分支> HEAD` 保住自己的提交，再 `git reset --keep HEAD~N` 把 `main` 退回对方开工时的提交（`--keep` 只动自己的文件，碰到有本地改动的文件会中止），免得对方提交时把自己未 rebase 的提交一起推上去；然后 `git worktree add -b <分支> <临时目录>/wt origin/main`，在里面 cherry-pick、解决冲突、继续工作，最后 `git push origin HEAD:main`。worktree 里构建要补两个链接：`ln -s <仓库>/node_modules node_modules`，以及在 worktree 的上一级建 `docsy` 指向仓库旁边的 `../docsy`（`go.work` 用相对路径引用它，否则报 `cannot load module ../docsy`）（2026-12-04 Gemini Spark 分析时，另一个会话正在同一目录写 WorkBuddy 页面）。
 
   依据：2026-11-13 WorkBuddy 分析提交时推送被拒，原因是远端多了另一个会话的 Muse 收集提交；按上面的做法 rebase 后推送成功，`--new` 仍为 0 篇。
 
