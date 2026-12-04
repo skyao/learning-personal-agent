@@ -10,7 +10,7 @@
 
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| muse | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 11-28 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 |
+| muse | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 11-28 | 12-03 | 12-04 | 12-04 | 12-04 | 12-03 |
 | dots | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 |
 | claude-duet | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | — | — | 11-12 | — | 11-12 | — | 11-12 |
 | grok-bot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
@@ -305,3 +305,5 @@
 | 2026-12-04 | /docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet | 提取笔记把作者写成「Zapier 作者」；作者是 Medium 的 Zoya Vasquez，文中另引一位 Zapier 作者的同类经历 | 无需改：资料页正确，是提取笔记的错误，分析页已按原文写 |
 | 2026-12-04 | /docs/muse/sources/community/2026-12-01-muse-dau-52m | 正文把 Evercore ISI 分析师写作 Mahoney，original.md 为「マハニー」（Mahaney），同日另一篇 /docs/muse/sources/community/2026-12-01-muse-20-million-downloads-share-check 写 Mahaney | 待处理：建议译文改为 Mahaney |
 | 2026-12-04 | /docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone | 标题与结论称 Meta 官方未列 Charm 的摄像头与麦克风，12-03 的官方首发稿与帮助页已写明前后摄像头和麦克风，该说法只对 12-02 的产品页成立 | 待处理：建议收录说明加注已被 /docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device 更正，原文照录 |
+| 2026-12-04 | /docs/muse/sources/community/2026-09-23-spotify-muse-integration、/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking | 分别是 Spotify 新闻室和 Zocdoc 的官方新闻稿（服务方一手公告），却归在 community/ | 待处理：建议移到 official/，或在收录说明注明是合作方官方稿 |
+| 2026-12-04 | /docs/muse/sources/media/2026-12-02-techradar-muse-charm-hands-on | 原文称 Charm「all the processing is done locally」，与官方「Charm 里是同一个 Muse」及照片、对话回到手机应用的描述不符；资料页未加注 | 待处理：建议收录说明加注，原文照录；分析页未采信 |
