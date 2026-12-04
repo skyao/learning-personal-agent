@@ -2,8 +2,8 @@
 title: "Poke：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-11-14
-sourcesUntil: 2026-11-09
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-11-29
 description: >
   Poke 没有独立 App，只住在消息应用里：截至 2026-11 的官方文档列出 Apple Messages、Telegram、WhatsApp 和 RCS；2026-06-04 起成为 Apple Messages for Business 上首个获批的 AI 智能体，WhatsApp 则受 Meta 条款和监管限制时断时续。
 ---
@@ -53,6 +53,10 @@ TechCrunch 04-08 写道，Meta 2025 年秋禁止其他通用聊天机器人上 W
 
 TechCrunch 2026-10-24 的短信智能体合集列出 24 款经 iMessage、WhatsApp、Telegram、RCS 运行的产品，Poke 是其中之一，条目内容是对自家前两篇报道的概括（[TechCrunch 短信智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})）。潮涌AI称其筛选的 15 家创业公司中有七家住在短信、iMessage 或 WhatsApp 里，称之为「界面正在消失」（[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
 
+2026-11 的几篇对照把 Poke 当作短信类助手的参照物。Hallie 的两篇对照（Hallie 为自家产品）按厂商页面记录 Poke 的渠道为 Apple Messages、RCS、WhatsApp 或 Telegram，在设置中选择，并称在 8 款主动发消息的产品中，要在 WhatsApp 或 Telegram 里收消息，「Poke 是这份名单中经过核实的选项」（[主动发消息的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-that-texts-you-first" >}})、[能发短信的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-you-can-text-messages-land" >}})）。AgentMsgr（同样推销自家产品）列出的替代品里，Folk 在手感上最像 Poke：同样住在 Apple Messages、Telegram 或 WhatsApp 里、会先发消息（[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})）。Rework 把 Poke 与 Lindy 归为「文本优先助手」，称它是九款产品中「最简单的工具」（[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})）。
+
+渠道的实际限制在 Devin Bots 赠送活动中露出一处：dev.to 作者称活动「只支持 iMessage」，要求 iPhone 或 Mac 上的 iMessage 和非 +86 的手机号（[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})）。这是活动的条件，不代表 Poke 平时只支持 iMessage。
+
 推断：短信路线的门槛在渠道方，而不在技术。Poke 的两个关键节点（WhatsApp 受限、Apple 获批）都是平台方的决定，渠道的开放程度和收费直接决定了 Poke 能覆盖哪些地区的用户。
 
 ## 资料缺口
@@ -66,4 +70,5 @@ TechCrunch 2026-10-24 的短信智能体合集列出 24 款经 iMessage、WhatsA
 
 - 官方：[发布新闻稿]({{< relref "/docs/poke/sources/official/2025-09-08-introducing-poke-press-release" >}})（最初的渠道与产品主张）、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})（渠道变化时间线）、[文档：Welcome]({{< relref "/docs/poke/sources/official/2026-11-09-docs-welcome" >}})、[官网首页]({{< relref "/docs/poke/sources/official/2026-11-09-poke-homepage" >}})（当前渠道清单）、[FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})、[文档：Merging Accounts]({{< relref "/docs/poke/sources/official/2026-11-09-docs-merging-accounts" >}})（手机号与账户）、[文档：API]({{< relref "/docs/poke/sources/official/2026-11-09-docs-api" >}})（桌面入口）、[Cognition 公告]({{< relref "/docs/poke/sources/official/2026-07-23-cognition-welcoming-interaction" >}})
 - 媒体：[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})（Linq、WhatsApp 限制）、[TechCrunch：Apple Messages for Business]({{< relref "/docs/poke/sources/media/2026-06-04-techcrunch-apple-messages-for-business" >}})（Apple 审批条件与费用）、[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})（设置体验）、[TechCrunch 短信智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})（同类产品）
-- 社区：[General Catalyst]({{< relref "/docs/poke/sources/community/2025-09-08-general-catalyst-seeding-interaction" >}})（产品转向自述）、[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})
+- 社区：[General Catalyst]({{< relref "/docs/poke/sources/community/2025-09-08-general-catalyst-seeding-interaction" >}})（产品转向自述）、[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[主动发消息的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-that-texts-you-first" >}})、[能发短信的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-you-can-text-messages-land" >}})、[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})（2026-11 的同类对照）、[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})（Devin Bots 活动的渠道条件）
+- 媒体（行业）：[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})

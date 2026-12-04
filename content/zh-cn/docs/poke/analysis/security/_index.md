@@ -2,8 +2,8 @@
 title: "Poke：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-11-14
-sourcesUntil: 2026-11-09
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-11-28
 description: >
   Poke 的安全资料以厂商自述为主：SOC 2 Type II、CASA Tier 2 认证和定期渗透测试；真人操作员 Poke Human 只看任务所需细节；入站 API key 等同于能代用户发指令的凭证。哪些动作需要用户批准、如何防提示注入，资料没有说明。
 ---
@@ -47,6 +47,8 @@ FAQ 称 Poke Human 把需要真人的现实任务（餐厅预订、打电话、�
 
 Unite.AI 评测认为，把收件箱、日历和智能家居的访问权交给 AI 智能体需要一定程度的信任，有些人还没准备好（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）。创始人在 Apple 报道中称团队在意「拥有一个传递信任的品牌」（[TechCrunch：Apple Messages for Business]({{< relref "/docs/poke/sources/media/2026-06-04-techcrunch-apple-messages-for-business" >}})）。
 
+Rework 2026-11-03 的横评建议在连接敏感账户前先读 Poke 的隐私政策，理由是 Poke 并入 Cognition 后「要预期产品和政策会有变化」；该文对所有产品的通用建议是对发送、付款和删除要求审批（[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})）。Devin Bots 赠送活动中，Poke 在报价到 32 美元时要求提供仓库链接证明项目存在，dev.to 作者因仓库私有拒绝公开，并建议「绝不要为了证明而公开私有仓库」（[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})）。
+
 ## 资料缺口
 
 - 审批模型：哪些动作需批准、能否设置；Poke Human 代付是否逐笔确认。
@@ -57,4 +59,5 @@ Unite.AI 评测认为，把收件箱、日历和智能家居的访问权交给 A
 ## 主要资料
 
 - 官方：[发布新闻稿]({{< relref "/docs/poke/sources/official/2025-09-08-introducing-poke-press-release" >}})（认证与渗透测试）、[FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})（Poke Human 权限）、[文档：API]({{< relref "/docs/poke/sources/official/2026-11-09-docs-api" >}})、[文档：Creating Recipes]({{< relref "/docs/poke/sources/official/2026-11-09-docs-creating-recipes" >}})、[文档：MCP Servers]({{< relref "/docs/poke/sources/official/2026-11-09-docs-mcp-servers" >}})（凭证）、[文档：Merging Accounts]({{< relref "/docs/poke/sources/official/2026-11-09-docs-merging-accounts" >}})（手机号与账户）、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})（批准循环 bug、免责声明）
-- 媒体：[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})（创始人对安全模型的说法、未审计声明）、[TechCrunch：Apple Messages for Business]({{< relref "/docs/poke/sources/media/2026-06-04-techcrunch-apple-messages-for-business" >}})、[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})
+- 媒体：[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})（创始人对安全模型的说法、未审计声明）、[TechCrunch：Apple Messages for Business]({{< relref "/docs/poke/sources/media/2026-06-04-techcrunch-apple-messages-for-business" >}})、[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})、[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})（横评的建议）
+- 社区：[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})（活动中的验证要求）

@@ -2,8 +2,8 @@
 title: "Poke：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-11-14
-sourcesUntil: 2026-11-09
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-11-29
 description: >
   「先发消息、会跟进」是 Poke 的核心卖点：它留意已连接账户中的信号主动提醒，用户用纯文本建自动化，外部服务经 API 推事件触发；后台实时自动化和主动更新只在 Pro 及以上提供，频繁运行的自动化是用量的主要来源。
 ---
@@ -40,12 +40,12 @@ description: >
 
 ## 主动性的边界
 
-资料没有说明 Poke 如何控制主动发消息的频率，用户能否调低或关闭主动更新。Unite.AI 的实测结论是邮件分拣「还不够敏锐」，可能把紧急邮件埋没却转发琐碎内容（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）。潮涌AI把「主动化」列为其筛选的 15 家创业公司的共识，称 Poke「会主动发消息追问进度」（[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
+官方资料没有说明 Poke 如何控制主动发消息的频率，用户能否调低或关闭主动更新。Hallie 2026-11-26 按各厂商页面整理的对照称，Poke 只让用户选择渠道，「未公布频率设置或静默时段」，条款称频率「随你的账户活动和偏好而异」；8 款产品中只有 Kindroid、Nomi 同时公布了频率设置和静默时段（[主动发消息的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-that-texts-you-first" >}})，Hallie 为对照中的自家产品）。Unite.AI 的实测结论是邮件分拣「还不够敏锐」，可能把紧急邮件埋没却转发琐碎内容（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）。潮涌AI把「主动化」列为其筛选的 15 家创业公司的共识，称 Poke「会主动发消息追问进度」（[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
 
 ## 资料缺口
 
 - 自动化的数量上限、最短间隔、单次运行时长；Free、Pro 各自的额度数值。
-- 主动消息的频率控制与关闭方式；用户如何查看、暂停、删除已有自动化。
+- 主动消息的频率控制与关闭方式（第三方对照称未公布）；用户如何查看、暂停、删除已有自动化。
 - 自动化失败时的通知与重试机制。
 - 长期使用（数周以上）中自动化是否按时执行的独立记录。
 
@@ -53,4 +53,4 @@ description: >
 
 - 官方：[发布新闻稿]({{< relref "/docs/poke/sources/official/2025-09-08-introducing-poke-press-release" >}})、[官网首页]({{< relref "/docs/poke/sources/official/2026-11-09-poke-homepage" >}})（主动提醒的主张）、[价格页]({{< relref "/docs/poke/sources/official/2026-11-09-pricing" >}})、[文档：Usage & Resets]({{< relref "/docs/poke/sources/official/2026-11-09-docs-usage-and-resets" >}})（档位与用量）、[文档：API]({{< relref "/docs/poke/sources/official/2026-11-09-docs-api" >}})（事件触发）、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})（自动化相关更新）、[Cognition 公告]({{< relref "/docs/poke/sources/official/2026-07-23-cognition-welcoming-interaction" >}})
 - 媒体：[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})（纯文本自动化、成本来源）、[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})（实测）
-- 社区：[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})
+- 社区：[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[主动发消息的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-that-texts-you-first" >}})（主动消息控制方式的对照）

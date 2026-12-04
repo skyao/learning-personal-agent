@@ -21,7 +21,7 @@
 | instinct | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | — | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 |
 | workbuddy | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | microsoft-autopilot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | — | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
-| poke | 11-09 | — | — | 11-09 | 11-09 | 11-09 | — | — | 11-09 | — | 11-09 | 11-09 | 11-09 |
+| poke | 12-02 | — | — | 11-29 | 11-09 | 11-29 | — | — | 11-28 | — | 11-29 | 11-29 | 11-29 |
 
 ## 主题维度
 
@@ -131,6 +131,8 @@
 | 2026-11-14 | poke | 第二份独立实测、用户自己的实测（`exploration/` 为空）、长期使用记录；2026-03-19 之后的问题记录；Product Hunt 一周评测 | 目前只有 /docs/poke/sources/media/2026-09-09-unite-ai-poke-review；发布说明 03-19 起只记重大更新 |
 | 2026-11-14 | poke | Free、Pro 额度数值；各渠道的地区可用性（WhatsApp 在何处恢复、RCS 与 SMS 的关系）；Apple 迁移比例 | /docs/poke/sources/official/2026-11-09-docs-usage-and-resets、/docs/poke/sources/official/2026-07-23-docs-release-notes |
 | 2026-11-14 | poke | 加入 Cognition 后的变化（SWE-1.7、与 Devin 整合）；2026-08 以后的媒体报道 | /docs/poke/sources/media/2026-07-24-techcrunch-why-cognition-bought-poke |
+| 2026-12-04 | poke | Devin Bots 赠送活动的官方规则、发放名额与总额（现有说法都来自社区转述）；除推广外 Poke 与 Devin 有无产品整合 | /docs/poke/sources/community/2026-11-19-devin-bots-giveaway、/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool |
+| 2026-12-04 | poke | 交易后的留存与流失数据（只有 AgentMsgr 59 条 X 帖子的小样本）；隐私政策「最高隐私」选项与训练用途的一手原文；年付价格数字 | /docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text、/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents |
 | 2026-11-14 | microsoft-autopilot | 更名后 Autopilot 本身的文档：云端计算机规格与持久化、权限模型、隐私与数据驻留条款、默认模型；桌面应用是否保留 | Learn 文档截至 11-10 仍全部描述 Scout 桌面应用；只有 /docs/microsoft-autopilot/sources/official/2026-09-25-new-copilot-home-code-autopilot；Ignite 11-17 至 20。2026-11-28 增量：Ignite 后的 Autopilot Learn 文档已补上运行环境、权限、隐私、模型，桌面应用去留与云端规格仍缺 |
 | 2026-11-14 | microsoft-autopilot | 按用量计费（UBB）的单价；是否仍需 GitHub Copilot 席位与 Microsoft 365 Copilot 许可证 | 9 月博文的定价链接 aka.ms/Sept25/EvolvingModel 未收；各方列出的前提不一。2026-11-28 增量：前提已明确为 Microsoft 365 Copilot 许可证加支出策略，不再要 GitHub Copilot；单价仍缺 |
 | 2026-11-14 | microsoft-autopilot | 对外开放后的用户数、组织数；完成率等量化数据；9 月后的实测与长期使用报告 | 规模只有 GeekWire 05-01 的内部数字；实测只有 /docs/microsoft-autopilot/sources/community/2026-06-06-copilotatwork-scout-not-just-assistant |

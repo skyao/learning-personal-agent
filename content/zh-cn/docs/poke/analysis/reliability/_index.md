@@ -2,8 +2,8 @@
 title: "Poke：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-11-14
-sourcesUntil: 2026-11-09
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-11-29
 description: >
   资料库中只有 Unite.AI 一份独立评测：设置快、无需 App、能主动提醒，适合轻量任务；但邮件分拣不够敏锐，产品「仍偶尔不可靠」。官方发布说明记录了时区错误、收不到回复、集成断开等问题的修复，没有任何完成率数据。
 ---
@@ -15,6 +15,8 @@ description: >
 - 官方发布说明列出的已修复问题集中在日历时区、邮件（抄送丢失、搜索超时）、集成断开和回复送达。2026-03-19 起发布说明只记重大更新，之后的小修复不再可见。
 - 没有任务完成率、出错率或可用性数据；官方提供 status.poke.com 状态页，资料未收其内容。
 - 社区讨论体量小：Enterpret Feedback Bench 中 Poke 排第 11（得分 38.8，声量份额 0.2%）；官网首页的好评推文是官方精选，不作为独立证据。
+- AgentMsgr 统计的 59 条 X 帖子里，可靠性不是离开的主要理由：8 名离开者中 1 人因一次旅行计划不满意，留下者中 1 人称「尽管有错误仍然喜欢」。
+- 2026-11 的 Devin Bots 赠送活动中，有人谈成、有人反复被告知「后端拒绝」；这是活动发放的问题，不是 Poke 日常任务的表现。
 
 ## 唯一的独立评测
 
@@ -50,6 +52,12 @@ Enterpret 的 Feedback Bench 1.1 统计 2026-08-31 至 11-01 的用户发帖，P
 
 官网首页的社区推文称 Poke 是「终身订阅」「最好的一版 AI 助手」，有用户称「对 99% 的人来说 Poke 比 OpenClaw 更好」（[官网首页]({{< relref "/docs/poke/sources/official/2026-11-09-poke-homepage" >}})）。这些是官方挑选的宣传，不当作独立评价。
 
+## 2026-11 的社区记录
+
+AgentMsgr 的 X 帖子样本（2026-08-01 至 11-11，49 名发帖者）中，比较者里 12 人称另一个助手能做得更多，Instinct 被提到最多，理由是网页浏览更好、有自己的云电脑；一位开发者称「Instinct 比 Poke 更有用的最大原因是浏览器用得好」（[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})）。这是能力范围的比较，不是出错率。样本的局限见[商业与规模]({{< relref "/docs/poke/analysis/business" >}})。
+
+Devin Bots 赠送活动留下了三份对话记录。Sulat 作者和 dev.to 作者都谈成，报价梯度相同（[Sulat：谈判换额度]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-giveaway" >}})、[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})）；LINUX DO 楼主与多名回帖者称 Poke 答应额度后又称「提交后端被拒绝」，再降价，有人「聊半天都说后端审核卡住了」，同时官网仍显示剩余天数（[LINUX DO：砍价失败]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-negotiation-failed-linuxdo" >}})）。从这些记录看，Poke 对话层的承诺与后台发放没有对齐；记录都是个人报告，且只涉及这次活动。
+
 ## 资料缺口
 
 - 第二份独立实测；用户自己的实测（`exploration/` 为空）；数周以上的长期使用记录。
@@ -61,4 +69,4 @@ Enterpret 的 Feedback Bench 1.1 统计 2026-08-31 至 11-01 的用户发帖，P
 
 - 媒体：[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})（唯一的独立评测）
 - 官方：[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})（已修复问题、免责声明）、[Cognition 公告]({{< relref "/docs/poke/sources/official/2026-07-23-cognition-welcoming-interaction" >}})、[官网首页]({{< relref "/docs/poke/sources/official/2026-11-09-poke-homepage" >}})（精选推文）
-- 社区：[Enterpret Feedback Bench]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})（社区声量与好感）
+- 社区：[Enterpret Feedback Bench]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})（社区声量与好感）、[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})（X 帖子样本）、[Sulat：谈判换额度]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-giveaway" >}})、[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})、[LINUX DO：砍价失败]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-negotiation-failed-linuxdo" >}})（Devin Bots 谈判记录）
