@@ -3,18 +3,19 @@ title: "Gemini Spark：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-03
 description: >
-  2026-11-17 起 Task（原 Spark）在美国、加拿大、澳大利亚、印度、日本、韩国免费开放，运行在 Gemini 4 Hydrogen 上；付费档（Plus、Pro、Ultra）换来更强的模型、更多更精确的计划、Mac computer use 和更高用量。其他地区仍需 Pro 或 Ultra，欧洲经济区、英国、瑞士、尼日利亚付费也不可用。
+  Task（原 Spark）2026-11-17 起在美国、印度等六国免费，2026-12-02 起扩大到 190 个国家和地区免费，只有欧洲经济区、英国、瑞士、尼日利亚不可用；付费档（Plus、Pro、Ultra）换来更强的模型、更多更精确的计划、任务记忆、Mac computer use 和更高用量。
 ---
 
 ## 概要
 
-- 从付费 Beta 变成免费入门加订阅进阶：5 月只给美国 Ultra，7 月扩到 160 多个国家的 Pro，11-17 起六国无需订阅即可使用，官方称面向「数亿用户」，Techno360 称这不是限时促销。
-- 六国以外，支持 Gemini 的地区仍需 Pro 或 Ultra；欧洲经济区、尼日利亚、瑞士、英国付费也不可用。准入还要求 18 岁以上、个人账号（工作和学校账号不可用）、开启 History。
-- 档位差别：免费与 Plus 只有 Hydrogen，计划每天最多一次、最多 10 个；Pro 加 Neon，计划可精确定时、有 Gmail 与话题监控、最多 50 个；Ultra 再加 Carbon。用量按计算量计、随档位提高，额度不公开。
-- 短信、邮件、代打电话、Google Pay 付款、自定义 MCP 只在美国；Mac computer use 只给美国的 Plus 以上订阅者。Techno360 提醒印度用户得到的是「比美国轻一些的版本」。
-- 价格口径：Plus 每月 4.99 美元，Pro 19.99 美元，Ultra 99.99 美元起；Google 没有为 Task 单列价格。对照之下，Dots 要 ChatGPT Pro（每月 100 美元起），Muse 免费档含完整智能体功能。
+- 两步从付费 Beta 变成免费：5 月只给美国 Ultra，7 月扩到 160 多个国家的 Pro；2026-11-17 美国、印度、加拿大、澳大利亚、日本、韩国六国免费；2026-12-02 起 190 个国家和地区免费。欧洲经济区、英国、瑞士、尼日利亚始终不可用，付费也不行。
+- 准入只剩三条：18 岁以上、个人 Google 账号（工作和学校账号不可用）、开启 History。
+- 付费档换来的是模型、计划精度和若干功能：免费与 Plus 只有 Hydrogen，计划每天最多一次、最多 10 个；Pro 加 Neon，计划可精确定时、有 Gmail 与话题监控、最多 50 个；Ultra 再加 Carbon。任务记忆只给 Pro、Ultra；Mac computer use 给美国的 Plus 以上订阅者。
+- 用量按计算量计，Gemini 应用的额度每 5 小时刷新、另有每周上限，付费档是免费档的倍数（Plus 2 倍、Pro 4 倍），绝对额度不公开。ZDNET 称免费版单次最多 5 小时。
+- 短信、邮件、代打电话、Google Pay 付款、自定义 MCP 只在美国。
+- 价格口径：Plus 每月 4.99 美元，Pro 19.99 美元，Ultra 99.99 美元起。对照之下，Dots 11-18 时还要每月 100 美元的 ChatGPT Pro，Duet 付费计划 20 美元起；ZDNET 称 Task 与 Muse 是大厂个人智能体里最便宜的两个。
 
 ## 开放时间线
 
@@ -27,28 +28,34 @@ description: >
 | 2026-07-30 | 160 多个新增国家的 AI Pro | [Chrome 集成]({{< relref "/docs/gemini-spark/sources/official/2026-07-30-spark-chrome" >}}) |
 | 2026-10-11 | 产品页快照：面向部分国家 18 岁以上的 Pro 和 Ultra 订阅者「以及部分企业用户」，与帮助页「工作或学校账号不可用」不一致 | [10 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-10-11-spark-product-page" >}}) |
 | 2026-10 | 改名 Task，仍需 Pro 或 Ultra | [9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}}) |
-| 2026-11-17 | 美国、印度、加拿大、澳大利亚、日本、韩国免费开放，运行 Gemini 4 Hydrogen；短信、邮件、Google Pay、代打电话在美国推出 | [发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}}) |
+| 2026-11-17 | 美国、印度、加拿大、澳大利亚、日本、韩国免费，运行 Gemini 4 Hydrogen；其他地区仍需 Pro 或 Ultra；短信、邮件、Google Pay、代打电话在美国推出 | [发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}}) |
 | 2026-11-19 | Mac computer use 向美国 Plus、Pro、Ultra 推出 | [Mac computer use 博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-19-computer-use-mac" >}}) |
-| 截至 2026-11-28 | 帮助页：六国无需订阅；其他地区需 Pro 或 Ultra，欧洲经济区、尼日利亚、瑞士、英国除外 | [帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}}) |
+| 2026-12-02 | 免费扩大到 190 个国家和地区；帮助页不再分免费六国与订阅地区两层，改为 Gemini 应用支持的所有地区可用（欧洲经济区、尼日利亚、瑞士、英国除外） | [9to5Google：190 国免费]({{< relref "/docs/gemini-spark/sources/media/2026-12-02-9to5google-tasks-free-190-countries" >}})、[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}})、[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}}) |
 
-官方帮助页的更新晚于发布：UC Today 11-18 指出，同一帮助页仍把 AI Pro 或 Ultra 列为要求，与免费发布对不上（[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）；11-28 收集时帮助页已改（[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})）。11 月产品页只写「部分国家的 Pro/Ultra 用户也可使用」（[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}})）。
+官方各页的更新有先后：UC Today 11-18 指出帮助页仍把 AI Pro 或 Ultra 列为要求，与免费发布对不上（[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）；11-28 帮助页改为六国免费加订阅地区两层，12-02、12-03 任务页和计划页又改为所有支持地区（[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}}) 收录说明）。9to5Google 引 Josh Woodward 的说法是新增 184 个国家，资料页以官方的 190 为准（[9to5Google：190 国免费]({{< relref "/docs/gemini-spark/sources/media/2026-12-02-9to5google-tasks-free-190-countries" >}})）。
 
-第三方对英国的说法不一：TechRadar 称英国用户要等免费开放，或看付费订阅能否使用（[TechRadar 五项实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-20-gemini-tasks-free-five-jobs" >}})）；Techno360、heysidekick 依据帮助页称英国付费也不可用（[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})）。帮助页支持后者。Lifehacker 称 Task「全球可用」，随后又列出地区限制（[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})）。
+12-02 之前的第三方资料仍按六国口径写：数位时代称台湾尚未纳入免费范围（[数位时代实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-30-bnext-gemini-tasks-hands-on" >}})）；Secmunch 称六国之外通常需 Pro 或 Ultra（[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})）。Toolcolumn 12-03 更新的对照表仍写 Tasks 只在 AI Pro 与 Ultra 上、「免费应用或 AI Plus 上没有」，与官方不符（[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。英国的情况，TechRadar 称要等免费开放或看付费订阅能否使用（[TechRadar 五项实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-20-gemini-tasks-free-five-jobs" >}})），帮助页和 Techno360 都写英国付费也不可用（[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})）。
 
 ## 档位差别
 
-| | 免费（六国） | Plus | Pro | Ultra | 资料 |
+| | 免费 | Plus | Pro | Ultra | 资料 |
 | --- | --- | --- | --- | --- | --- |
-| 任务模式 | 六国可用 | 六国可用 | 支持地区均可 | 支持地区均可 | [帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}}) |
 | 任务模型 | Hydrogen | Hydrogen | Hydrogen、Neon | Hydrogen、Neon、Carbon | [帮助：Gemini 模型]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-gemini-models" >}}) |
 | 计划 | 每天最多一次、大致时段，10 个 | 同免费 | 精确定时、一天多次、Gmail 与话题监控，50 个 | 同 Pro | [帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}}) |
+| 任务记忆 | 无 | 无 | 有（加拿大、韩国、土耳其等地除外） | 有 | [帮助：任务中的记忆]({{< relref "/docs/gemini-spark/sources/official/2026-11-30-help-memory-in-tasks" >}}) |
 | 浏览方式选择、手动切模型 | 无 | 有 | 有 | 有 | [帮助：任务权限]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-task-permissions" >}})、[帮助：Gemini 模型]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-gemini-models" >}}) |
 | Mac computer use | 无 | 美国 | 美国 | 美国 | [Mac computer use 博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-19-computer-use-mac" >}}) |
-| 用量 | 按计算量，随档位提高，额度未公开；可购买 AI 积分 | | | | [帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[帮助：Gemini 模型]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-gemini-models" >}}) |
+| 用量倍数 | 基准 | 2 倍 | 4 倍 | Pro 的 5 倍起 | [用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})、[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}}) |
 
 同一时刻最多 15 个任务运行，帮助页没有按档位区分（[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})）。Lifehacker 称免费档「只能运行 10 个任务」、Pro 50 个（[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})），与官方的活跃计划上限一致，应是把计划数写成了任务数。
 
-Techno360 的实测账号是 AI Pro，作者提醒免费账号的速度和额度可能不同（[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})）；本库的 11 月实测都没有写明在免费档上测试。
+用量的具体情况：
+
+- 帮助页只说用量按计算量计、随档位提高、接近上限时提示（[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})）；Easy AI How-Tos 的免费账号实测中没有出现用量提示（[免费版 Tasks 实测（Easy AI How-Tos）]({{< relref "/docs/gemini-spark/sources/media/2026-11-28-how-to-use-gemini-tasks" >}})）。
+- Gemini 应用整体的额度每 5 小时刷新、直到每周上限，付费档按免费档的倍数计（[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})、[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})、[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）；这是 Gemini 应用整体的口径，不是 Task 专门的额度。
+- ZDNET 称免费版一次最多使用 5 小时，超出须付费，没有订阅时上下文窗口为 32k token；作者 10 月在 AI Pro 上用当时的 Spark 跑四项较重的测试，只用了 5 小时额度的 20%（[ZDNET 免费版限额]({{< relref "/docs/gemini-spark/sources/media/2026-11-18-zdnet-tasks-free-limits" >}})）。
+
+本库的 11 月实测中，明确用免费账号的有 Easy AI How-Tos 和 note 的日本实测，后者全程没有出现付费页面（[免费版 Tasks 实测（Easy AI How-Tos）]({{< relref "/docs/gemini-spark/sources/media/2026-11-28-how-to-use-gemini-tasks" >}})、[note 免费版实测]({{< relref "/docs/gemini-spark/sources/community/2026-11-29-note-tasks-free-hands-on" >}})）；Techno360、数位时代用的是 Pro（[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[数位时代实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-30-bnext-gemini-tasks-hands-on" >}})）。
 
 ## 美国专属功能
 
@@ -69,35 +76,37 @@ Google 没有为 Task 单列价格，付费档是 Google AI 订阅：
 
 | 档位 | 价格 | 资料 |
 | --- | --- | --- |
-| Google AI Plus | 每月 4.99 美元，用量为免费档的两倍 | [用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}}) |
-| Google AI Pro | 每月 19.99 美元（年付 199.99 美元），用量为免费档的四倍 | [Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})、[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}}) |
-| Google AI Ultra | 每月 99.99 美元起（[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}}) 写作 99.99 至 199.99 美元） | [Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})、[The Verge 上手]({{< relref "/docs/gemini-spark/sources/media/2026-06-01-verge-spark-hands-on" >}}) |
+| Google AI Plus | 每月 4.99 美元 | [用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})、[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}}) |
+| Google AI Pro | 每月 19.99 美元（年付 199.99 美元） | [Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})、[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}}) |
+| Google AI Ultra | 每月 99.99 美元起，另有 199.99 美元档 | [用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})、[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}}) |
 | 台湾 | Pro 每月新台币 650 元，Ultra 新台币 3,300 元 | [iThome 五款比较]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}}) |
 
-用量倍数出自用量对照一文，是 Gemini 应用整体的口径，不是 Task 专门的额度（[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})）。Muse 替代品对照一文称没能在 Google 页面上确认 Task 的美元价格（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。MarkTechPost 11-22 的横评仍称 Spark 包含在 20 美元的 AI Pro 中，称其为「最便宜的托管智能体」，没有提到免费开放（[MarkTechPost 横评]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})）。
+Toolcolumn 另载，符合条件的 18 岁以上美国大学生在 2026-12-31 前可兑换一年 Google AI Pro（[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。
 
 ## 与其他产品的价格对照
 
-| 产品 | 入门门槛 | 资料 |
+| 产品 | 入门门槛（资料时间） | 资料 |
 | --- | --- | --- |
-| Gemini Task | 六国免费；其他地区 Pro 每月 19.99 美元 | [帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}}) |
-| Dots | ChatGPT Pro（100、200、500 档）；印度约每月 ₹10,699 起 | [Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}}) |
+| Gemini Task | 190 个国家和地区免费（12-02 起） | [9to5Google：190 国免费]({{< relref "/docs/gemini-spark/sources/media/2026-12-02-9to5google-tasks-free-190-countries" >}}) |
+| Dots | 每月 100 美元的 ChatGPT Pro（11-18）；印度约每月 ₹10,699 起 | [ZDNET 免费版限额]({{< relref "/docs/gemini-spark/sources/media/2026-11-18-zdnet-tasks-free-limits" >}})、[Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}}) |
+| Claude Duet | 付费计划每月 20 美元起（11-18） | [ZDNET 免费版限额]({{< relref "/docs/gemini-spark/sources/media/2026-11-18-zdnet-tasks-free-limits" >}}) |
 | Muse | 免费档含完整智能体功能 | [用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}}) |
-| Claude | 定时任务仅限付费档 | [用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}}) |
+| Grok Bot | 每月 30 美元起（11-29） | [Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}}) |
 
-四款对比一文称，免费的 Gemini 把一份每日早报的价格降到「零美元」，是「市场上最便宜的定时任务」；Pro 的 20 美元买的是更多计划和更细的定时（[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})）。印度的早报对照中，作者认为 Task 能做 Dots 能做的很多事，而 Dots 在印度要 ₹10,699 一个月（[Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})）。
+Toolcolumn 12-03 的对照表中 Dots 已随 ChatGPT Plus、Pro、Business 提供（[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})），上表 11-18 的口径已过时。ZDNET 认为 Task 与 Muse 是大厂个人智能体中最便宜的两个，适合想试智能体、但不会整天交给它任务的谨慎用户（[ZDNET 免费版限额]({{< relref "/docs/gemini-spark/sources/media/2026-11-18-zdnet-tasks-free-limits" >}})）。Secmunch 把 Task 推荐给「预算最紧的用户」（[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})）；四款对比一文称免费的每日早报是「市场上最便宜的定时任务」（[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})）；Chase Keating 的评分卡中价格与准入一项给 A（[Chase Keating 分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。
 
-推断：11-17 之后，Task 的价格门槛从「约每月 20 美元」降到零，在已跟踪的产品中与 Muse 同属免费起步；Google 把模型、计划精度和美国专属功能留给付费档，作为升级理由。它的主要门槛转到地区（欧洲、英国排除）和账号类型（不支持 Workspace 工作账号）。
+推断：12-02 之后，Task 的价格门槛在几乎所有支持 Gemini 的地区都降到零，在已跟踪的产品中与 Muse 同属免费起步、覆盖面更广。Google 把模型、计划精度、任务记忆和美国专属功能留给付费档，作为升级理由。剩下的门槛是地区（欧洲、英国排除）和账号类型（不支持 Workspace 工作账号）。
 
 ## 资料缺口
 
-- 各档位的计算量额度；免费档用完后的行为。
+- 各档位在任务上的计算量额度；ZDNET「单次 5 小时」的官方出处。
 - Google AI 订阅的官方价格页（本库价格全部来自第三方）。
-- 六国以外免费开放、美国专属功能开放到其他地区的时间表；排除欧洲经济区、英国的原因。
+- 美国专属功能开放到其他地区的时间表；排除欧洲经济区、英国的原因。
 - 工作和学校账号的计划。
+- 12-02 扩大免费范围的官方公告原文（本库只有 9to5Google 报道和产品页、帮助页的改动）。
 
 ## 主要资料
 
-- 官方：[发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}})（免费开放）；[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})、[帮助：Gemini 模型]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-gemini-models" >}})（准入与档位）；[Mac computer use 博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-19-computer-use-mac" >}})、[帮助：任务权限]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-task-permissions" >}})、[帮助：短信任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-text-tasks" >}})、[帮助：邮件任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-email-tasks" >}})、[帮助：代打电话]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-phone-calls" >}})、[帮助：购买与付款]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-purchases-payments" >}})、[帮助：自定义应用]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-custom-apps" >}})；[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}})；[I/O 发布稿]({{< relref "/docs/gemini-spark/sources/official/2026-05-19-next-evolution-gemini-app" >}})、[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})、[Chrome 集成]({{< relref "/docs/gemini-spark/sources/official/2026-07-30-spark-chrome" >}})（早期开放）。
-- 媒体：[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[TechRadar 五项实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-20-gemini-tasks-free-five-jobs" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}})、[The Verge 上手]({{< relref "/docs/gemini-spark/sources/media/2026-06-01-verge-spark-hands-on" >}})；[Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})、[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})、[MarkTechPost 横评]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[iThome 五款比较]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}})。
-- 社区：[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})；[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})、[Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})。
+- 官方：[发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}})（六国免费）；[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}})、[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})（190 国、准入、计划分档）；[帮助：Gemini 模型]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-gemini-models" >}})、[帮助：任务中的记忆]({{< relref "/docs/gemini-spark/sources/official/2026-11-30-help-memory-in-tasks" >}})、[Mac computer use 博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-19-computer-use-mac" >}})、[帮助：任务权限]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-task-permissions" >}})；[帮助：短信任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-text-tasks" >}})、[帮助：邮件任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-email-tasks" >}})、[帮助：代打电话]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-phone-calls" >}})、[帮助：购买与付款]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-purchases-payments" >}})、[帮助：自定义应用]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-custom-apps" >}})；[I/O 发布稿]({{< relref "/docs/gemini-spark/sources/official/2026-05-19-next-evolution-gemini-app" >}})、[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})、[Chrome 集成]({{< relref "/docs/gemini-spark/sources/official/2026-07-30-spark-chrome" >}})、[10 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-10-11-spark-product-page" >}})（早期开放）。
+- 媒体：[9to5Google：190 国免费]({{< relref "/docs/gemini-spark/sources/media/2026-12-02-9to5google-tasks-free-190-countries" >}})、[ZDNET 免费版限额]({{< relref "/docs/gemini-spark/sources/media/2026-11-18-zdnet-tasks-free-limits" >}})、[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[TechRadar 五项实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-20-gemini-tasks-free-five-jobs" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[免费版 Tasks 实测（Easy AI How-Tos）]({{< relref "/docs/gemini-spark/sources/media/2026-11-28-how-to-use-gemini-tasks" >}})、[数位时代实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-30-bnext-gemini-tasks-hands-on" >}})、[9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}})；[Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})、[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})、[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})、[iThome 五款比较]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}})。
+- 社区：[note 免费版实测]({{< relref "/docs/gemini-spark/sources/community/2026-11-29-note-tasks-free-hands-on" >}})；[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})、[Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})、[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})、[Chase Keating 分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})。

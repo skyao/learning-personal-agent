@@ -3,20 +3,20 @@ title: "Gemini Spark 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-03
 description: >
-  Gemini Spark 是 Google 2026-05-19 在 I/O 发布的个人智能体，2026-10 改名为 Gemini 的 Task 模式，2026-11-17 起在美国、印度等六国免费开放；它在 Gemini 应用内工作，上下文来自用户的 Google 账号。分析覆盖截至 2026-11-29 收集的 35 篇 Spark / Task 资料和 17 篇涉及它的行业资料。
+  Gemini Spark 是 Google 2026-05-19 在 I/O 发布的个人智能体，2026-10 改名为 Gemini 的 Task 模式，2026-11-17 起在美国、印度等六国免费，2026-12-02 起扩大到 190 个国家和地区；它在 Gemini 应用内工作，上下文来自用户的 Google 账号。分析覆盖截至 2026-12-03 收集的 43 篇 Spark / Task 资料和 21 篇涉及它的行业资料。
 ---
 
 ## 概要
 
-- Task 不是独立产品，而是 Gemini 应用里与 Chat 并列的模式。它 2026-05 以 Spark 之名作为付费 Beta 推出，2026-10 并入主界面改名 Task，2026-11-17 起在六国免费，官方称面向「数亿用户」。这次免费开放改变了它的定价和面向对象，运行环境没变。（[开放与价格]({{< relref "/docs/gemini-spark/analysis/access-pricing" >}})、[交互渠道]({{< relref "/docs/gemini-spark/analysis/channels" >}})）
-- 免费与付费的分界落在模型和计划上：免费和 Plus 只有 Gemini 4 Hydrogen，计划每天最多一次、最多 10 个；Pro 加 Neon、Ultra 再加 Carbon，计划可精确定时、按 Gmail 来信或话题触发、最多 50 个。六国以外仍需 Pro 或 Ultra，欧洲经济区、英国、瑞士、尼日利亚付费也不可用。（[模型]({{< relref "/docs/gemini-spark/analysis/models" >}})、[持续执行]({{< relref "/docs/gemini-spark/analysis/continuous-execution" >}})）
+- Task 不是独立产品，而是 Gemini 应用里与 Chat 并列的模式。它 2026-05 以 Spark 之名作为付费 Beta 推出，2026-10 并入主界面改名 Task，2026-11-17 起在六国免费，2026-12-02 起扩大到 190 个国家和地区免费。免费开放改变了它的定价和面向对象，运行环境没变。（[开放与价格]({{< relref "/docs/gemini-spark/analysis/access-pricing" >}})、[交互渠道]({{< relref "/docs/gemini-spark/analysis/channels" >}})）
+- 免费与付费的分界落在模型和计划上：免费和 Plus 只有 Gemini 4 Hydrogen，计划每天最多一次、最多 10 个；Pro 加 Neon、Ultra 再加 Carbon，计划可精确定时、按 Gmail 来信或话题触发、最多 50 个；11-30 起 Pro、Ultra 另有任务记忆。欧洲经济区、英国、瑞士、尼日利亚付费也不可用。（[模型]({{< relref "/docs/gemini-spark/analysis/models" >}})、[持续执行]({{< relref "/docs/gemini-spark/analysis/continuous-execution" >}})）
 - 任务在 Google Cloud 的 Agent Compute Engine 上运行，每个账号一台硬件隔离虚拟机；上网用本地 Chrome 或远程浏览器，另有一台所有任务共用、默认不联网的远程计算机。Mac 应用 11-19 起能用 computer use 操作本机应用。（[运行环境]({{< relref "/docs/gemini-spark/analysis/runtime" >}})、[设备]({{< relref "/docs/gemini-spark/analysis/devices" >}})）
 - 11-17 在美国同时推出四个新能力：短信和邮件派任务、代打电话（Google 虚拟号码，开头声明是 AI）、Google Pay 付款（AP2 令牌，预算上限 1000 美元）。I/O 预告的短信、邮件入口至此落地。（[交互渠道]({{< relref "/docs/gemini-spark/analysis/channels" >}})、[连接器]({{< relref "/docs/gemini-spark/analysis/connectors" >}})）
-- 上下文直接来自 Google 账号，第三方称之为「账号即记忆」；官方以此为卖点，实测中个人化程度最让人印象深刻，也最让人不安。使用前提是开启活动记录（History），第三方称会用于训练和人工审核，官方资料没有正面回答。（[记忆与上下文]({{< relref "/docs/gemini-spark/analysis/memory" >}})、[隐私]({{< relref "/docs/gemini-spark/analysis/privacy" >}})）
+- 上下文直接来自 Google 账号，第三方称之为「账号即记忆」；官方以此为卖点，实测中个人化程度最让人印象深刻，也最让人不安。11-30 起付费用户有按主题组织、可查看编辑的任务记忆，「不再提及」不等于删除。使用前提是开启活动记录（History），第三方和实测所见的 Workspace 同意屏都提到训练和人工审核，官方帮助页没有正面回答。（[记忆与上下文]({{< relref "/docs/gemini-spark/analysis/memory" >}})、[隐私]({{< relref "/docs/gemini-spark/analysis/privacy" >}})）
 - 安全靠逐项确认，11 月官方补充了隔离虚拟机、提示注入过滤、红队和漏洞奖励计划的说明；但购买确认可以关闭，部分日历操作和 Google Tasks 批量操作不经确认。（[安全]({{< relref "/docs/gemini-spark/analysis/security" >}})）
-- 实测结论：Google 生态内的整理、起草、定时简报稳定，11 月 TechRadar 五项杂务全部完成；外部网站、常识判断和主动跟进仍弱于 Dots。（[实际效果与可靠性]({{< relref "/docs/gemini-spark/analysis/reliability" >}})）
+- 实测结论：Google 生态内的整理、起草、定时简报稳定，11 月 TechRadar 五项杂务全部完成；但会自行补充信息、漏项，外部网站、常识判断和主动跟进仍弱于 Dots。PersonalAgentBench 中任务完成 70%、可信完成 65%，六款中第 3。（[实际效果与可靠性]({{< relref "/docs/gemini-spark/analysis/reliability" >}})）
 
 ## 定位
 
@@ -28,20 +28,20 @@ description: >
 | --- | --- | --- |
 | 2026-05 至 09 | Spark：Gemini 里的独立空间，付费 Beta，先 Ultra 后 Pro | [I/O 发布稿]({{< relref "/docs/gemini-spark/sources/official/2026-05-19-next-evolution-gemini-app" >}})、[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}}) |
 | 2026-10 | Task：并入主界面的 Chat / Task 切换，官方称用户总在说「任务」，无公告 | [帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[Chrome Unboxed]({{< relref "/docs/gemini-spark/sources/media/2026-10-01-chromeunboxed-ditching-spark-brand" >}})、[9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}}) |
-| 2026-11-17 起 | 六国免费的大众功能，付费档换取更强模型和计划；美国加上短信、邮件、电话、付款 | [发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}}) |
+| 2026-11-17 起 | 免费的大众功能（六国，12-02 起 190 个国家和地区），付费档换取更强模型、计划和任务记忆；美国加上短信、邮件、电话、付款 | [发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}})、[9to5Google：190 国免费]({{< relref "/docs/gemini-spark/sources/media/2026-12-02-9to5google-tasks-free-190-countries" >}}) |
 
-媒体最初把它看作 Google 对 OpenClaw 的回应（[WIRED 上手]({{< relref "/docs/gemini-spark/sources/media/2026-05-29-wired-spark-hands-on" >}})、[The Verge 旅行规划]({{< relref "/docs/gemini-spark/sources/media/2026-06-02-verge-spark-trip-planning" >}})）。11 月的第三方横评把它归为「托管云」智能体（[Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})），MarkTechPost 称它是 Google Workspace 用户「最容易的选择」（[MarkTechPost 横评]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})）。改名后与待办应用 Google Tasks 撞名，受到嘲讽（[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})）。
+媒体最初把它看作 Google 对 OpenClaw 的回应（[WIRED 上手]({{< relref "/docs/gemini-spark/sources/media/2026-05-29-wired-spark-hands-on" >}})、[The Verge 旅行规划]({{< relref "/docs/gemini-spark/sources/media/2026-06-02-verge-spark-trip-planning" >}})）。11 月的第三方横评把它归为「托管云」智能体（[Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})），MarkTechPost 称它是 Google Workspace 用户「最容易的选择」（[MarkTechPost 横评]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})）。ZDNET 把它看作待办应用 Google Tasks 的「智能体版本」，认为免费的 Task 与 Muse 适合想试试智能体、但不会整天交给它任务的谨慎用户（[ZDNET 免费版限额]({{< relref "/docs/gemini-spark/sources/media/2026-11-18-zdnet-tasks-free-limits" >}})）。改名后与待办应用 Google Tasks 撞名，受到嘲讽（[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})）。
 
 与其他跟踪产品相比：
 
 | 对比对象 | 差异 | 资料 |
 | --- | --- | --- |
-| OpenAI Dots | Dots 擅长交付成品，Task 在 Google Workspace 中最强；早报质量持平，Dots 会主动发现变化；Dots 需 ChatGPT Pro，Task 在六国免费 | [AI Agents Library 三方对照]({{< relref "/docs/industry/sources/community/2026-10-09-aiagentslibrary-dots-spark-muse" >}})、[Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})、[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}}) |
+| OpenAI Dots | Dots 擅长交付成品，Task 在 Google Workspace 中最强；早报质量持平，Dots 会主动发现变化；PersonalAgentBench 中 Dots 80%、Spark 70%；Dots 随 ChatGPT 付费套餐，Task 免费 | [AI Agents Library 三方对照]({{< relref "/docs/industry/sources/community/2026-10-09-aiagentslibrary-dots-spark-muse" >}})、[Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})、[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})、[PersonalAgentBench]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})、[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}}) |
 | Meta Muse | 同为免费起步、每用户一台虚拟机；Muse 有独立的 Sentinel 审查智能体、自带常驻电脑；两者都在 11 月推出代打商家电话 | [Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})、[iThome 五款比较]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}}) |
 | Claude Duet、Grok Bot、Autopilot | UC Today：Duet 与 Task 不进 Teams，Dots 与 Grok Bot 可以在 Teams 中 @；Autopilot 有独立的企业身份，Task 只支持个人账号，管理员看不到 | [UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}}) |
 | Instinct、Manus Cue | 有自己的号码或邮箱；Task 以用户的 Gmail 对外，短信和电话用 Google 的号码 | [鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}}) |
 
-国内资料把 Spark 与 Muse、Dots 归为依托既有平台入口的平台型助手，优势来自 Google 生态（[中金研报]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})、[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。多位评测者的建议相同：生活和工作已经在 Google 上的人选它（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})、[Freistyle AI 小企业对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。
+国内资料把 Spark 与 Muse、Dots 归为依托既有平台入口的平台型助手，优势来自 Google 生态（[中金研报]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})、[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。多位评测者的建议相同：生活和工作已经在 Google 上的人选它（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})、[Freistyle AI 小企业对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）；预算最紧的用户也被推荐选它（[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})）。Chase Keating 的分级中它与 Duet、Grok Bot 同为 B，理由是免费、设置容易，但数据在 Google 手里，作者自述未用过（[Chase Keating 分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。
 
 ## 时间线
 
@@ -58,13 +58,16 @@ description: >
 | 2026-10-13 至 10-16 | 表格写入被策略检查拦截，楼主回报已修复 | [开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}}) |
 | 2026-11-17 | 六国免费开放，运行 Gemini 4 Hydrogen；美国推出短信、邮件、代打电话、Google Pay 付款；官方首次说明 Agent Compute Engine 与多层防御 | [发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}}) |
 | 2026-11-19 | Mac computer use 向美国 Plus、Pro、Ultra 推出 | [Mac computer use 博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-19-computer-use-mac" >}}) |
+| 2026-11-20 前后 | 美国 Google Messages 测试版以 Tasks 聊天取代旧 Gemini 集成 | [9to5Google：Messages 中的 Tasks]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-9to5google-messages-tasks" >}}) |
+| 2026-11-30 | 任务记忆：Pro、Ultra 用户的任务在对话间记住工作流、偏好、身边的人 | [帮助：任务中的记忆]({{< relref "/docs/gemini-spark/sources/official/2026-11-30-help-memory-in-tasks" >}}) |
+| 2026-12-02 | 免费扩大到 190 个国家和地区（欧洲经济区、瑞士、英国、尼日利亚除外） | [9to5Google：190 国免费]({{< relref "/docs/gemini-spark/sources/media/2026-12-02-9to5google-tasks-free-190-countries" >}})、[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}}) |
 | 截至 2026-11-28 | 帮助页：Keep Activity 改称 History；模型表换成 Hydrogen、Neon、Carbon；计划按档位分层；Gems 开始迁移为技能 | [帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[帮助：Gemini 模型]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-gemini-models" >}})、[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})、[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}}) |
 
 ## 整体架构
 
 用户在 Gemini 应用（手机、网页、Mac）里用 Chat / Task 切换发起任务；美国用户还可以发短信或邮件派任务（[交互渠道]({{< relref "/docs/gemini-spark/analysis/channels" >}})）。任务在 Agent Compute Engine 的隔离虚拟机中运行，需要上网时用本地 Chrome 或远程浏览器，需要运行代码或处理文件时用远程计算机；Mac 应用负责本机文件和桌面应用（[运行环境]({{< relref "/docs/gemini-spark/analysis/runtime" >}})、[设备]({{< relref "/docs/gemini-spark/analysis/devices" >}})）。
 
-上下文来自 Google 账号——Personal Intelligence、Gmail、Workspace、相册、位置——加上用户的技能（[记忆与上下文]({{< relref "/docs/gemini-spark/analysis/memory" >}})）。外部服务以 Google 自家应用为主，第三方经五六十个官方合作或自定义 MCP 接入；付款走 Google Pay 与 AP2；其余网站走浏览器，美国用户还能让 Gemini 打电话（[连接器]({{< relref "/docs/gemini-spark/analysis/connectors" >}})）。计划按时间、Gmail 来信或话题触发任务，免费档每天最多一次（[持续执行]({{< relref "/docs/gemini-spark/analysis/continuous-execution" >}})）。
+上下文来自 Google 账号——Personal Intelligence、Gmail、Workspace、相册、位置——加上用户的技能和付费档的任务记忆（[记忆与上下文]({{< relref "/docs/gemini-spark/analysis/memory" >}})）。外部服务以 Google 自家应用为主，第三方经五六十个官方合作或自定义 MCP 接入；付款走 Google Pay 与 AP2；其余网站走浏览器，美国用户还能让 Gemini 打电话（[连接器]({{< relref "/docs/gemini-spark/analysis/connectors" >}})）。计划按时间、Gmail 来信或话题触发任务，免费档每天最多一次（[持续执行]({{< relref "/docs/gemini-spark/analysis/continuous-execution" >}})）。
 
 发送、删除、分享敏感信息、购物、提交表单、登录都要用户确认，输入密码和付款信息时由用户接管（[安全]({{< relref "/docs/gemini-spark/analysis/security" >}})）。模型按档位分配，免费为 Hydrogen（[模型]({{< relref "/docs/gemini-spark/analysis/models" >}})）；用量按计算量计入免费额度或 Google AI 订阅（[开放与价格]({{< relref "/docs/gemini-spark/analysis/access-pricing" >}})）。
 
@@ -73,17 +76,17 @@ description: >
 | 主题 | 要点 |
 | --- | --- |
 | [运行环境]({{< relref "/docs/gemini-spark/analysis/runtime" >}}) | Agent Compute Engine，每账号一台硬件隔离虚拟机；本地 Chrome 与远程浏览器；远程计算机所有任务共用、默认不联网；Mac computer use 在隔离后台窗口运行 |
-| [记忆与上下文]({{< relref "/docs/gemini-spark/analysis/memory" >}}) | 「账号即记忆」：Personal Intelligence 与 Google 账号数据；前提是 History；个人化强但会判断错关系；技能可分享，Gems 迁移为技能 |
+| [记忆与上下文]({{< relref "/docs/gemini-spark/analysis/memory" >}}) | 「账号即记忆」：Personal Intelligence 与 Google 账号数据；11-30 起付费档有任务记忆；前提是 History；个人化强但会判断错关系；Gems 迁移为技能 |
 | [持续执行]({{< relref "/docs/gemini-spark/analysis/continuous-execution" >}}) | 任务、计划、技能三块；计划按档位分层（10 / 50 个，每天一次 / 精确定时）；购物、电话也在后台运行；定时可靠、主动跟进弱 |
 | [连接器]({{< relref "/docs/gemini-spark/analysis/connectors" >}}) | Google 自家服务为主，加 Google Pay 与 Wallet；第三方五六十个；自定义 MCP 限美国；AP2 付款 |
-| [交互渠道]({{< relref "/docs/gemini-spark/analysis/channels" >}}) | Gemini 内 Chat / Task 切换；11-17 起美国可发短信、邮件派任务，并代打商家电话 |
+| [交互渠道]({{< relref "/docs/gemini-spark/analysis/channels" >}}) | Gemini 内 Chat / Task 切换；11-17 起美国可发短信、邮件派任务，并代打商家电话；Messages 测试版每天主动发消息；Live 可创建任务 |
 | [设备]({{< relref "/docs/gemini-spark/analysis/devices" >}}) | 手机、网页、Mac；Mac computer use；购买页列出 Windows 应用；无专用硬件 |
 | [模型]({{< relref "/docs/gemini-spark/analysis/models" >}}) | Gemini 3.5 → 3.7 Flash → Flash / Argon → Gemini 4 Hydrogen / Neon / Carbon；按档位分配 |
-| [安全]({{< relref "/docs/gemini-spark/analysis/security" >}}) | 逐项确认加多层防御；购买确认可关、日历与 Google Tasks 有免确认例外；影子 AI 风险；无已披露漏洞 |
-| [隐私]({{< relref "/docs/gemini-spark/analysis/privacy" >}}) | History 是硬性前提，训练口径只有第三方转述；向网站、商家、MCP 应用分享信息；短信非端到端加密；删除入口分散 |
-| [开放与价格]({{< relref "/docs/gemini-spark/analysis/access-pricing" >}}) | 六国免费，付费档换模型、计划和美国专属功能；其他地区需 Pro 或 Ultra；欧洲、英国除外 |
+| [安全]({{< relref "/docs/gemini-spark/analysis/security" >}}) | 逐项确认加多层防御；购买确认可关、日历与 Google Tasks 有免确认例外，实测有零确认做完的任务；可信完成率 65%；无已披露漏洞 |
+| [隐私]({{< relref "/docs/gemini-spark/analysis/privacy" >}}) | History 是硬性前提，训练口径只有第三方转述和同意屏提示；任务记忆的隐藏不等于删除；向网站、商家、MCP 应用分享信息；短信非端到端加密；删除入口分散 |
+| [开放与价格]({{< relref "/docs/gemini-spark/analysis/access-pricing" >}}) | 11-17 六国免费，12-02 起 190 个国家和地区免费；付费档换模型、计划、任务记忆和美国专属功能；欧洲、英国除外 |
 | 商业与规模 | 资料不足，不单独成页。官方只说免费开放面向「数亿用户」，是可用人数而不是使用人数（[发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})）；I/O 时 Gemini 应用整体有 9 亿多人使用（[I/O 发布稿]({{< relref "/docs/gemini-spark/sources/official/2026-05-19-next-evolution-gemini-app" >}})）。Enterpret 统计中 Spark 的发帖用户 2,960 人，约为 Dots 的四分之一（[Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})）。商业上，Task 免费吸引用户，用模型和计划档位引导订阅，并通过 Google Pay、AP2、Wallet 进入交易环节（[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}})）；资料中没有佣金或交易收入的说明。UC Today 称它瞄准专业人士和小企业，但不支持工作账号（[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）。 |
-| [实际效果与可靠性]({{< relref "/docs/gemini-spark/analysis/reliability" >}}) | Google 生态内整理、起草、简报稳定，11 月实测明显好于 5–6 月；外部网站、常识、主动性弱；排名差异大 |
+| [实际效果与可靠性]({{< relref "/docs/gemini-spark/analysis/reliability" >}}) | Google 生态内整理、起草、简报稳定，11 月实测明显好于 5–6 月，但有自作主张和小错；外部网站、常识、主动性弱；PersonalAgentBench 第 3 |
 
 ## 资料缺口
 
@@ -91,6 +94,7 @@ description: >
 - 各档位的计算量额度；Google AI 订阅官方价格页。
 - Gemini 隐私政策与 History 说明原文；隐私中心中电话、购物数据的条目。
 - Gemini 4 Hydrogen、Neon、Carbon 的发布资料；Argon 推出日期。
-- 明确在免费档上的实测；短信、邮件、电话、付款、Mac computer use 的独立实测；计划和监控的长期实测；用户自己的实测（`exploration/` 为空）。
-- 美国专属功能和免费开放扩展到其他地区的时间表；排除欧洲经济区、英国的原因；工作账号计划。
+- 同一任务在免费档与付费档上的对照；短信、邮件、电话、付款、Mac computer use 的独立实测；计划和监控的长期实测；用户自己的实测（`exploration/` 为空）。
+- 12-02 扩大免费范围的官方公告原文；美国专属功能开放到其他地区的时间表；排除欧洲经济区、英国的原因；工作账号计划。
+- 任务记忆的保存期限与独立实测；Gemini Live 中创建的任务与 Task 的关系。
 - 漏洞奖励计划中与 Task 相关的报告、第三方安全研究；10 月表格写入故障的官方说明。

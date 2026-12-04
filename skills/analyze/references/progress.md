@@ -17,7 +17,7 @@
 | manus-cue | 11-10 | 11-10 | — | 11-10 | 11-10 | 11-10 | — | — | 11-10 | — | 11-10 | 11-10 | 11-10 |
 | lingguang | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | — | — | — | 11-10 | — | — | 11-10 | 11-10 |
 | today | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
-| gemini-spark | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | — | 11-29 |
+| gemini-spark | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 |
 | instinct | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | — | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 |
 | workbuddy | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | — | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
 | microsoft-autopilot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | — | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
@@ -109,6 +109,7 @@
 | 2026-11-13 | gemini-spark | 「部分企业用户」的含义与 Workspace 版计划；10 月表格写入故障的官方说明；漏洞赏金与第三方安全研究 | /docs/gemini-spark/sources/official/2026-10-11-spark-product-page、/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked。2026-12-04 增量：帮助页仍写工作和学校账号不可用；官方博客提到 AI 漏洞奖励计划，未见 Task 相关报告 |
 | 2026-12-04 | gemini-spark | 第三方应用的完整清单（官方博客「60 多个」与 11 月产品页「50 多个」不一致）；Connected Apps Platform 审核规则 | /docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free、/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page |
 | 2026-12-04 | gemini-spark | Windows 版 Gemini 应用的任务能力；代打电话的每日上限；免费档「一小时内执行」的官方口径；远程计算机网络访问的开放范围 | 购买帮助页列出 Windows 应用，任务总览页未列；四款对比一文的一小时窗口是二手引用 |
+| 2026-12-04 | gemini-spark | 12-02 扩大到 190 个国家和地区免费的官方公告原文；任务记忆的保存期限、与 Gemini「记忆摘要」的关系、为何不在加拿大和韩国提供；Gemini Live 中创建的任务与 Task 的关系；ZDNET「免费版单次 5 小时」的官方出处；同一任务在免费档与付费档上的对照实测 | /docs/gemini-spark/sources/media/2026-12-02-9to5google-tasks-free-190-countries 只有报道与 Woodward 帖文；/docs/gemini-spark/sources/official/2026-11-30-help-memory-in-tasks；/docs/gemini-spark/sources/media/2026-11-27-gemini-live-tasks-front-center 为未发布拆包 |
 | 2026-11-13 | workbuddy | 用户数、付费数、收入；「累计 90 亿次任务请求」的一手出处、截止日期与定义 | 目前只有《中国新闻周刊》转述「腾讯官方数据」 |
 | 2026-11-13 | workbuddy | Buddy One VIP 价格、企业版价格；价格页「限时」「限免」的截止日期；海外版价格与开放地区 | /docs/workbuddy/sources/official/2026-10-28-help-buddy-one-benefits |
 | 2026-11-13 | workbuddy | 云电脑、云助理、云端沙箱的规格与额度；定时任务频率、时长、并发上限的数值 | 更新日志只在修复项中提到云电脑、云助理 |
@@ -318,3 +319,4 @@
 | 2026-12-04 | /docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan | date 为 10-22，正文价格与开放地区按 12-02 核查（Duet 五国候补），引用时容易把 11 月下旬的扩展误读为 10-22 的状态；建议在 dateNote 写明内容时点 | |
 | 2026-12-04 | /docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared | products 含 gemini-spark，但原文「Spark」「Task」出现 0 次，只讲 Gemini 应用整体的订阅倍数与定时操作；写于 11-15，「定时操作属于付费档」在 11-17 后已过时 | 待收集一侧判断是否保留 gemini-spark；分析中作为 Gemini 整体口径引用并注明过时 |
 | 2026-12-04 | /docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks | tags 只有「安全」，正文还涉及记忆与上下文（Task 线程与 Google Tasks 清单之别）、连接器（Workspace 单一连接）、开放与价格（地区限制） | 待收集一侧补标签 |
+| 2026-12-04 | /docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan | 12-03 更新版仍写 Tasks in Gemini 只在 AI Pro 与 Ultra 上、「免费应用或 AI Plus 上没有」，与官方 11-17 六国免费、12-02 起 190 国免费不符；收录说明未提示 | 待收集一侧在收录说明注明该说法与官方不符；Gemini Spark 分析中注明 |

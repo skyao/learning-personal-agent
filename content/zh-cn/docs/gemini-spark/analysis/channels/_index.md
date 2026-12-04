@@ -3,7 +3,7 @@ title: "Gemini Spark：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-03
 description: >
   Task（原 Spark）的主入口是 Gemini 应用里的 Chat / Task 切换；2026-11-17 起在美国新增短信（RCS）、邮件（gemini@google.com）两个入口，并能用 Google 虚拟号码代用户给商家打电话。对外发信仍以用户自己的 Gmail 进行。
 ---
@@ -14,6 +14,7 @@ description: >
 - 2026-11-17 起，美国用户可以给 Gemini 发短信（Google Messages 或 iMessage 的 RCS）派任务，也可以把邮件发到 gemini@google.com。I/O 时预告的「给 Spark 发短信和电子邮件」至此落地。
 - 同日推出代打电话：Gemini 用 Google 虚拟号码打给经验证的美国商家，开头声明自己是 AI 助手；路易斯安那、印第安纳、明尼苏达、蒙大拿不能自动拨打。
 - 所有新入口都限美国、英语、个人账号；短信不是端到端加密。
+- Google Messages 测试版（美国）把 Gemini 换成了基于 RCS Business Messaging 的 Tasks 聊天，会每天早上主动发消息；Gemini Live 已能创建任务，拆包显示 Live 可能加入集中查看任务的入口（未发布）。
 - 对外沟通仍以用户的身份进行：起草和发送用户 Gmail 中的邮件，发前确认；Task 没有自己的邮箱或号码（短信与电话用 Google 的号码）。UC Today 指出它与 Claude Duet 一样不进 Teams。
 
 ## Gemini 应用内：Chat / Task 切换
@@ -27,6 +28,8 @@ description: >
 | 截至 2026-11-28 | 帮助页称 Spark 改名 Task，因为用户总在说要让 Gemini 完成「tasks」；已有任务和计划保留 | [帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}}) |
 
 两篇媒体对网页版改版时间的说法不一致，可能是灰度不同。11 月的官方博客和产品页称「Tasks in Gemini」，入口是把首页开关从 Chat 切到 Task（[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}})、[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}})）。Lifehacker 描述为 Spark「原来住在单独的标签页，现在整合进 Gemini 界面」（[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})）。
+
+note 的日本免费账号实测发现，Chat / Task 切换只在新建对话的首页出现，任务完成后的对话画面里找不到（[note 免费版实测]({{< relref "/docs/gemini-spark/sources/community/2026-11-29-note-tasks-free-hands-on" >}})）。12-02 免费范围扩大到 190 个国家和地区后，更多用户的提示框旁出现了 Chat 与 Task（[9to5Google：190 国免费]({{< relref "/docs/gemini-spark/sources/media/2026-12-02-9to5google-tasks-free-190-countries" >}})）。
 
 新名字与 Google 的待办应用 Google Tasks 撞名，被 John Gruber 等人嘲讽；heysidekick 称 Google 自己各页的名称也不统一（[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})）。
 
@@ -43,6 +46,11 @@ description: >
 官方博客的示例：作者早上用短信让 Gemini 往 Instacart 订单里加东西，路上补发一张空麦片盒的照片；把一批学校邮件转发给 gemini@google.com，一分钟内日期进了日历，Gemini 还发现篮球训练冲突，问作者要不要给另一位家长发短信换接送（[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}})）。
 
 I/O 发布稿曾预告用户将能「给 Spark 发短信和电子邮件」（[I/O 发布稿]({{< relref "/docs/gemini-spark/sources/official/2026-05-19-next-evolution-gemini-app" >}})），到 11-17 落地。新入口创建的任务以新任务线程出现在 Gemini 应用侧栏（[发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})）。删除短信或邮件不会删除 Gemini 中的记录，反之亦然；短信不是端到端加密，运营商可能访问内容（[帮助：短信任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-text-tasks" >}})、[帮助：邮件任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-email-tasks" >}})）。
+
+## Google Messages 与 Gemini Live
+
+- **Google Messages**：9to5Google 在美国的 Messages 测试版（20261120_01_RC00）中看到，Gemini 悬浮按钮引导到 gemini.google.com/channels，设置后进入一个基于 RCS Business Messaging 的新聊天，取代 2024 年起的旧 Gemini 直聊集成；需先在 Gemini 应用中开启任务。作者连续数日每天早上收到当天日程和值得留意的事，也能问天气、发图片和文件，觉得它「比 Gemini 应用更像一位助手」（[9to5Google：Messages 中的 Tasks]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-9to5google-messages-tasks" >}})）。
+- **Gemini Live**：已能在 Live 中创建单次或定时任务；Android Authority 在 Google app 17.78.14 中手动激活了未发布的界面，Live 顶部新增 Activity 入口集中查看 Tasks 和 Scheduled，输入方式也可能从中央按钮改为文本框，是否推出不确定（[Gemini Live 拆包]({{< relref "/docs/gemini-spark/sources/media/2026-11-27-gemini-live-tasks-front-center" >}})）。
 
 ## 代打电话（2026-11-17，美国）
 
@@ -69,12 +77,12 @@ UC Today 从企业角度指出，Claude Duet 和 Tasks in Gemini「完全跳过 
 
 ## 资料缺口
 
-- 短信、邮件、电话三个入口开放到美国以外的时间表。
+- 短信、邮件、电话三个入口开放到美国以外的时间表；Messages 中 Tasks 聊天的正式推出时间。
+- Gemini Live 中创建的任务与 Task 模式是否同一套机制；Live Activity 入口是否推出。
 - 短信、邮件派任务的独立实测；代打电话的成功率和商家反应。
-- 语音入口（Gemini Live）与任务的关系。
 
 ## 主要资料
 
 - 官方：[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})（入口与改名）；[发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}})（新渠道）；[帮助：短信任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-text-tasks" >}})、[帮助：邮件任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-email-tasks" >}})、[帮助：代打电话]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-phone-calls" >}})（短信、邮件、电话）；[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}})；[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})、[帮助：购买与付款]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-purchases-payments" >}})。
-- 媒体：[Chrome Unboxed]({{< relref "/docs/gemini-spark/sources/media/2026-10-01-chromeunboxed-ditching-spark-brand" >}})、[9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[TechRadar 五项实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-20-gemini-tasks-free-five-jobs" >}})、[WIRED 上手]({{< relref "/docs/gemini-spark/sources/media/2026-05-29-wired-spark-hands-on" >}})、[The Verge 旅行规划]({{< relref "/docs/gemini-spark/sources/media/2026-06-02-verge-spark-trip-planning" >}})；[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})。
-- 社区：[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})；[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})、[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})。
+- 媒体：[9to5Google：Messages 中的 Tasks]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-9to5google-messages-tasks" >}})、[Gemini Live 拆包]({{< relref "/docs/gemini-spark/sources/media/2026-11-27-gemini-live-tasks-front-center" >}})、[9to5Google：190 国免费]({{< relref "/docs/gemini-spark/sources/media/2026-12-02-9to5google-tasks-free-190-countries" >}})、[Chrome Unboxed]({{< relref "/docs/gemini-spark/sources/media/2026-10-01-chromeunboxed-ditching-spark-brand" >}})、[9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[TechRadar 五项实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-20-gemini-tasks-free-five-jobs" >}})、[WIRED 上手]({{< relref "/docs/gemini-spark/sources/media/2026-05-29-wired-spark-hands-on" >}})、[The Verge 旅行规划]({{< relref "/docs/gemini-spark/sources/media/2026-06-02-verge-spark-trip-planning" >}})；[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})。
+- 社区：[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})、[note 免费版实测]({{< relref "/docs/gemini-spark/sources/community/2026-11-29-note-tasks-free-hands-on" >}})；[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})、[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})。

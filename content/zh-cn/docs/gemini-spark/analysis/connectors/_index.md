@@ -3,7 +3,7 @@ title: "Gemini Spark：连接器"
 linkTitle: "连接器"
 weight: 40
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-03
 description: >
   Task（原 Spark）的连接以 Google 自家服务为主，11-17 起加入 Google Pay 与 Wallet；第三方应用官方称有 50 多个或 60 多个，另可自填 MCP 服务器（限美国）。没有连接器的网站靠浏览器，购物走 AP2 协议。10 月曾出现表格写入被策略检查拦截的故障。
 ---
@@ -30,7 +30,7 @@ Workspace 中能做的操作（[帮助：任务与工作流]({{< relref "/docs/g
 | 云端硬盘、文档、表格、幻灯片 | 搜索、读取、重命名、删除、编辑、读评论；编辑共享文件要用户先审阅修改 |
 | Keep、Google Tasks | 查找与创建；Google Tasks 私密任务的批量操作可以不经确认 |
 
-这些能力分批加入：6 月 29 日接入 Google Tasks、Keep 和读取文档评论，7 月 14 日扩充表格、幻灯片和共享文件的编辑（[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})）；8 月 13 日改用 Gemini 3.7 Flash 时官方称改进了对 Workspace 的工具使用（[3.7 Flash 发布]({{< relref "/docs/gemini-spark/sources/official/2026-08-13-gemini-3-7-flash-spark" >}})）；约 2026-09 起相册在任务中逐步可用（[帮助：相册工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-google-photos-workflows" >}})）。heysidekick 指出，Gemini 里的 Google Workspace 是一个连接，断开会同时切断 Gmail、日历、云端硬盘、Keep、Tasks（[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})）。
+这些能力分批加入：6 月 29 日接入 Google Tasks、Keep 和读取文档评论，7 月 14 日扩充表格、幻灯片和共享文件的编辑（[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})）；8 月 13 日改用 Gemini 3.7 Flash 时官方称改进了对 Workspace 的工具使用（[3.7 Flash 发布]({{< relref "/docs/gemini-spark/sources/official/2026-08-13-gemini-3-7-flash-spark" >}})）；约 2026-09 起相册在任务中逐步可用（[帮助：相册工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-google-photos-workflows" >}})）。heysidekick 指出，Gemini 里的 Google Workspace 是一个连接，断开会同时切断 Gmail、日历、云端硬盘、Keep、Tasks（[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})）；Easy AI How-Tos 的免费账号实测也只遇到一个同意屏，而不是每个应用一个，同意屏中提到人工审核和数据可能用于训练（[免费版 Tasks 实测（Easy AI How-Tos）]({{< relref "/docs/gemini-spark/sources/media/2026-11-28-how-to-use-gemini-tasks" >}})，详见[隐私]({{< relref "/docs/gemini-spark/analysis/privacy" >}})）。
 
 Lifehacker 认为 Gmail 集成「深入而稳定，光这一点就值了」，留在 Google 生态内最好（[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})）。
 
@@ -89,5 +89,5 @@ Muse 替代品对照一文称无法确认自定义 MCP 的现状（[Muse 替代�
 ## 主要资料
 
 - 官方：[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})（服务与操作清单）；[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}})、[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}})（第三方数量、AP2、UCP）；[帮助：自定义应用]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-custom-apps" >}})（自定义 MCP）；[帮助：任务权限]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-task-permissions" >}})；[帮助：购买与付款]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-purchases-payments" >}})、[发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})；[I/O 发布稿]({{< relref "/docs/gemini-spark/sources/official/2026-05-19-next-evolution-gemini-app" >}})、[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})、[3.7 Flash 发布]({{< relref "/docs/gemini-spark/sources/official/2026-08-13-gemini-3-7-flash-spark" >}})、[帮助：相册工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-google-photos-workflows" >}})。
-- 媒体：[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})；[iThome 五款比较]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}})、[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})。
+- 媒体：[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[免费版 Tasks 实测（Easy AI How-Tos）]({{< relref "/docs/gemini-spark/sources/media/2026-11-28-how-to-use-gemini-tasks" >}})；[iThome 五款比较]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}})、[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})。
 - 社区：[开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}})、[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})；[Freistyle AI 小企业对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})。

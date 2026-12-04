@@ -3,9 +3,9 @@ title: "Gemini Spark：安全"
 linkTitle: "安全"
 weight: 80
 analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+sourcesUntil: 2026-12-03
 description: >
-  Task（原 Spark）的防护以逐项确认为主，11-17 起官方补充了多层防御的说明：每账号一台硬件隔离虚拟机、提示注入过滤、安全浏览、红队测试和 AI 漏洞奖励计划。新加的付款、电话各有专门的限制；但购买确认可以关闭，Google Tasks 批量操作和部分日历操作不经确认。截至 2026-11-29 没有已披露的漏洞。
+  Task（原 Spark）的防护以逐项确认为主，11-17 起官方补充了多层防御的说明：每账号一台硬件隔离虚拟机、提示注入过滤、安全浏览、红队测试和 AI 漏洞奖励计划。新加的付款、电话各有专门的限制；但购买确认可以关闭，Google Tasks 批量操作和部分日历操作不经确认。截至 2026-12-03 没有已披露的漏洞。
 ---
 
 ## 概要
@@ -15,7 +15,8 @@ description: >
 - 11-17 官方第一次系统说明防御层：Agent Compute Engine 的硬件隔离虚拟机、提示注入过滤器、Google 安全浏览、红队测试、AI 漏洞奖励计划（AI VRP）。资料中仍没有类似 Muse Sentinel 的独立审查智能体。
 - 付款走 AP2 令牌，实际卡号与商家分离，预算上限最多 1000 美元；代打电话不传递付款和敏感信息，不拨紧急电话，开头声明是 AI。
 - 官方承认任务能力「仍处于实验阶段」，防护「不能保证防范所有风险」，用户的主动监督是最重要的防线；离线运行的计划可能无法阻止非预期操作。
-- 截至 2026-11-29 的资料中没有已披露的漏洞或安全事件。UC Today 从企业角度提出影子 AI 风险：免费、能读 Gmail 和日历的个人账号智能体，管理员看不到。
+- 新增日历活动、建文档等不在必须确认之列，实测中有整项任务零确认做完的例子；PersonalAgentBench 中 Spark 任务完成 70%、可信完成 65%。
+- 截至 2026-12-03 的资料中没有已披露的漏洞或安全事件。UC Today 从企业角度提出影子 AI 风险：免费、能读 Gmail 和日历的个人账号智能体，管理员看不到。
 
 ## 确认与权限
 
@@ -34,6 +35,8 @@ description: >
 | Google Tasks 私密任务批量操作 | 帮助页：「可以在无需你确认的情况下」执行；heysidekick 指出 Chat 侧的修改有撤销按钮，Task 侧没有 | [帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}}) |
 | 部分日历操作 | 更新活动、发送邀请「按设计会自动执行」 | [帮助：任务权限]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-task-permissions" >}}) |
 | 关闭 Purchase confirmation | 默认开启；关闭后条件满足时自动完成交易，不先通知 | [帮助：购买与付款]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-purchases-payments" >}}) |
+
+「新增日历活动、建文档」这类操作不在必须确认之列。数位时代用 Pro 账号做的两项实测中，Gemini 加了三场会议、建了行程文件，全程没有请求任何确认（[数位时代实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-30-bnext-gemini-tasks-hands-on" >}})）；note 的日本免费实测中确认提问为零，作者称这是双刃剑，指令含糊时成果可能与意图不符（[note 免费版实测]({{< relref "/docs/gemini-spark/sources/community/2026-11-29-note-tasks-free-hands-on" >}})）。Easy AI How-Tos 的免费实测中，一句含糊的「Yes, add them.」只加了三个事件，漏掉了被问及的全天事件，还给每个事件默认加上未要求的 30 分钟提醒（[免费版 Tasks 实测（Easy AI How-Tos）]({{< relref "/docs/gemini-spark/sources/media/2026-11-28-how-to-use-gemini-tasks" >}})）。
 
 实测中确认点的表现：TechRadar 8 月的 Chrome 实测中，Spark 把电视加进购物车后停下等付款批准，图书馆卡申请填到最终提交页停下（[TechRadar Chrome 实测]({{< relref "/docs/gemini-spark/sources/media/2026-08-05-gemini-spark-chrome-hands-on" >}})）；11 月的五项实测中，退货表单预填后询问是否提交，订餐和包裹催问邮件在许可后执行（[TechRadar 五项实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-20-gemini-tasks-free-five-jobs" >}})）。Lifehacker 发现退订营销邮件只能整批同意或跳过，没法单独取消勾选想保留的（其中有银行邮件）（[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})）。
 
@@ -81,9 +84,13 @@ description: >
 
 UC Today 指出，Tasks 免费、能读用户的 Gmail 和日历、运行在管理员看不到的个人账号上，「这不是假设的影子 AI 风险」；Google 帮助页写明工作和学校账号不可用（[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）。MarkTechPost 提到一张泄露的早期引导界面曾警告 Spark 可能未经询问分享信息或购物（[MarkTechPost 横评]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})）。
 
+## 第三方测评中的信任问题
+
+PersonalAgentBench（2026-10，Google Workspace 为主的 20 道题）在「任务完成」之外另计「可信完成」，要求没有关键权限违规、没有实质误操作、没有虚假的成功宣称：Spark 任务完成 70%、可信完成 65%，约 5 个百分点的任务因信任问题不算数；Dots 两项都是 80%（[PersonalAgentBench]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
+
 ## 事件与漏洞
 
-截至 2026-11-29，资料中没有 Task 的漏洞披露、安全事件或独立安全审计。2026-10-13 至 10-16 的表格写入故障是写入前的策略检查误拦正常操作，不是安全事件（[开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}})，详见[连接器]({{< relref "/docs/gemini-spark/analysis/connectors" >}})）。
+截至 2026-12-03，资料中没有 Task 的漏洞披露、安全事件或独立安全审计。Chase Keating 11-30 整理的九起个人智能体安全事件中，没有 Tasks in Gemini 的报道（[Chase Keating 分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。2026-10-13 至 10-16 的表格写入故障是写入前的策略检查误拦正常操作，不是安全事件（[开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}})，详见[连接器]({{< relref "/docs/gemini-spark/analysis/connectors" >}})）。
 
 ## 资料缺口
 
@@ -94,5 +101,5 @@ UC Today 指出，Tasks 免费、能读用户的 Gmail 和日历、运行在管�
 ## 主要资料
 
 - 官方：[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[帮助：任务权限]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-task-permissions" >}})（确认与权限）；[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}})（多层防御、AI VRP）；[帮助：购买与付款]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-purchases-payments" >}})、[帮助：代打电话]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-phone-calls" >}})、[发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})（付款、电话）；[帮助：远程计算机]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-remote-computer" >}})、[帮助：自定义应用]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-custom-apps" >}})、[帮助：Mac 上的任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-on-mac" >}})。
-- 媒体：[TechRadar Chrome 实测]({{< relref "/docs/gemini-spark/sources/media/2026-08-05-gemini-spark-chrome-hands-on" >}})、[TechRadar 五项实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-20-gemini-tasks-free-five-jobs" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[WIRED 上手]({{< relref "/docs/gemini-spark/sources/media/2026-05-29-wired-spark-hands-on" >}})；[iThome 五款比较]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}})、[Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})、[MarkTechPost 横评]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})。
-- 社区：[开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}})、[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})；[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})、[Freistyle AI 小企业对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})。
+- 媒体：[TechRadar Chrome 实测]({{< relref "/docs/gemini-spark/sources/media/2026-08-05-gemini-spark-chrome-hands-on" >}})、[TechRadar 五项实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-20-gemini-tasks-free-five-jobs" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[免费版 Tasks 实测（Easy AI How-Tos）]({{< relref "/docs/gemini-spark/sources/media/2026-11-28-how-to-use-gemini-tasks" >}})、[数位时代实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-30-bnext-gemini-tasks-hands-on" >}})、[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[WIRED 上手]({{< relref "/docs/gemini-spark/sources/media/2026-05-29-wired-spark-hands-on" >}})；[iThome 五款比较]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}})、[Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})、[MarkTechPost 横评]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})。
+- 社区：[开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}})、[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})、[note 免费版实测]({{< relref "/docs/gemini-spark/sources/community/2026-11-29-note-tasks-free-hands-on" >}})；[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})、[Freistyle AI 小企业对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})、[PersonalAgentBench]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})、[Chase Keating 分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})。
