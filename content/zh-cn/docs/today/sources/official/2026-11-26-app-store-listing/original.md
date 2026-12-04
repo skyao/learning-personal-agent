@@ -1,5 +1,5 @@
 来源：https://apps.apple.com/us/app/today-personal-ai-assistant/id6760608312
-取文：2026-11-28，直接下载（美国区）；应用介绍取自 iTunes 查询接口的 description，Information 栏、In-App Purchases 与版本记录取自页面内嵌数据
+取文：2026-11-28，直接下载（美国区）；应用介绍取自 iTunes 查询接口的 description，Information 栏、In-App Purchases 与版本记录取自页面内嵌数据；2026-12-04 更新 1.29.0 条目与应用大小（iTunes 查询接口）
 
 Today is an AI personal assistant that understands your context, remembers what matters, and proactively helps move your day forward.
 
@@ -33,7 +33,7 @@ Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/st
 ## Information
 
 - **Seller**: Today AI PTE. LTD.
-- **Size**: 109.1 MB
+- **Size**: 117.5 MB
 - **Category**: Utilities
 - **Compatibility**: Requires iOS 15.0 or later.
 - **Location**: This app may use your location even when it isn’t open, which can decrease device battery life.
@@ -49,6 +49,13 @@ Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/st
 - Today Pro+ Monthly: $60.00
 
 ## Version History
+
+### 1.29.0（2026-12-03 UTC）
+
+Added "Ask Today" to the iOS Share Sheet to send content directly to Today.
+Multiple photos in chat now appear as a swipeable stack with a thumbnail viewer.
+Faster hold-to-speak voice input and live status updates while Today responds.
+Improved dark mode, accessibility, and overall performance and stability.
 
 ### 1.28.0（2026-11-26 UTC）
 
