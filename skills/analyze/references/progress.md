@@ -95,7 +95,7 @@
 | 2026-11-13 | lingguang | 收费计划、App 内购买内容；是否引入交易佣金 | 「对 C 端免费」只出自白鲸技术栈，无官方出处。2026-12-04 增量：OFweek 称「零积分、零会员」，林怿称倾向会员费加抽佣但不一定现在做；官方收费计划仍缺 |
 | 2026-11-13 | lingguang | 40 项连接器清单与读写范围；11-04 新增哈啰打车、麦当劳等的实测；支付宝 AI付 向灵光开放的计划 | /docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks。2026-12-04 增量：已增至 63 项（11-20、12-03 两批各有未点名的服务）；新增连接器（含微信 ClawBot、QQ 机器人）仍无实测 |
 | 2026-11-13 | lingguang | 云端实例规格、可见性与接管、并发与额度；记忆的查看、编辑、删除；断开授权后的数据处理；训练用途与保存期限 | 内测期 Linux 云电脑说法只出自特工宇宙 |
-| 2026-11-13 | lingguang | 发布一个月以上的长期使用记录（双十一盯价、养车周报的结果）；用户自己的实测（exploration/ 为空） | /docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app 称几周后再验证。2026-12-04 增量：最长实测为 OFweek 一周（/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on）；仍缺 |
+| 2026-11-13 | lingguang | 发布一个月以上的长期使用记录（双十一盯价、养车周报的结果）；用户自己的实测（exploration/ 为空） | /docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent 称几周后再验证（原记为白鲸技术栈转载页，12-04 已以品玩原文替换）。2026-12-04 增量：最长实测为 OFweek 一周（/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on）；仍缺 |
 | 2026-11-13 | today | 用户数、日活、留存、付费人数、收入；融资轮次与估值（「首轮超 2 亿美元」与晚点「数轮数亿美元」口径不同） | 团队只称留存「最好」，无数字 |
 | 2026-11-13 | today | 国际版与中国区隐私政策原文、数据保存期限、对话是否用于训练；官方价格页与 Pro、Ultra 各档额度 | 集成页只称连接数据不用于训练；价格只见品玩所见订阅页与晚点转述 |
 | 2026-11-13 | today | 云端执行环境的形态与规格；云端与本机的任务分工；模型路由与自研模型进展 | 「云电脑只是沙箱」「扫描本地磁盘」只见 Datawhale、鸿煊两篇，无出处 |
@@ -343,9 +343,9 @@
 | 2026-12-04 | /docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview | linkTitle 写「Noah Shinn 访谈全译」，收录说明却写「文中未说明是全译还是节译」，二者矛盾；建议 linkTitle 改为「访谈整理」之类 || 2026-12-04 linkTitle 改为「Z Finance：Noah Shinn 访谈整理」，instinct 分析页链接文字同步 |
 | 2026-12-04 | /docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked、/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026 | dateNote 开头称近 7 天为 11 月 26 日–12 月 2 日、90 天为 9 月 4 日–12 月 2 日，现存 original.md 已是 11 月 27 日–12 月 3 日、9 月 5 日–12 月 3 日（ranked 篇 dateNote 没有提这次滚动；bfcm 篇 dateNote 后文提了，但开头未改）；引用份额数字时无法确定对应哪个窗口，建议统一到存档版本 || 2026-12-04 两篇 dateNote 开头改为 12-04 取文、近 7 天 11-27 至 12-03、90 天 9-05 至 12-03，并注明此前变化见各条更新记录；页面标注的更新日期按 updatedAt 改为 12-03、12-04 |
 | 2026-12-04 | /docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent | 原文称可通过「WhatsApp、iMessage 或 Telegram」使用 Instinct，库中其他资料（官网、实测、Offhand 对照）都没有 Telegram；收录说明未注明此说法未见佐证 || 2026-12-04 收录说明注明 Telegram 说法库中未见佐证，原文照录 |
-| 2026-12-04 | /docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent | 与 /docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app 为同一作者（Yoky）同一篇文章，正文相似度约 0.97，品玩原发、白鲸技术栈转载；两页收录说明都没有注明对方 | |
-| 2026-12-04 | /docs/industry/sources/media/2026-11-01-china-muse-how-far-163 | products 列入 lingguang，但全文 0 次提到「灵光」，只在豆包拒绝名单中提到支付宝；分析只引用了其中 Muse 价格、千问 Go 开放与 WishSeen 成本等行业背景 | |
-| 2026-12-04 | /docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina | 正文与摘要把灵光负责人写作「蔡伟护」，其他资料（晚点聊、21世纪经济报道、数智奔流）均为「蔡伟」；300 万、1100 万数据未注出处 | |
-| 2026-12-04 | /docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice | 称「阿里」将灵光升级至 2.0，其他资料均为蚂蚁集团；称灵光「完全依赖用户发起指令」，与其他实测中的主动推送不符（作者观点，分析中并列） | |
-| 2026-12-04 | /docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention | 称 116 万到 300 万「6 天增长约 3 倍」，按原数字约 2.6 倍；核心事实转述自晚点 11-13 稿 | |
-| 2026-12-04 | /docs/lingguang/sources/media/2026-12-03-sina-lingguang-63-connectors | 标题「63项连接能力」易读成新增 63 项，正文是新增 9 项、总数 63；9 项只点名 7 个 | |
+| 2026-12-04 | /docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent | 与 /docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app 为同一作者（Yoky）同一篇文章，正文相似度约 0.97，品玩原发、白鲸技术栈转载；两页收录说明都没有注明对方 || 2026-12-04 按去重规则保留品玩原文，白鲸转载页删去、地址并入 altUrls，收录说明写明；分析页引用改指品玩 |
+| 2026-12-04 | /docs/industry/sources/media/2026-11-01-china-muse-how-far-163 | products 列入 lingguang，但全文 0 次提到「灵光」，只在豆包拒绝名单中提到支付宝；分析只引用了其中 Muse 价格、千问 Go 开放与 WishSeen 成本等行业背景 || 2026-12-04 products 去掉 lingguang；灵光分析页作为行业背景的引用保留 |
+| 2026-12-04 | /docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina | 正文与摘要把灵光负责人写作「蔡伟护」，其他资料（晚点聊、21世纪经济报道、数智奔流）均为「蔡伟」；300 万、1100 万数据未注出处 || 2026-12-04 摘要与保留理由改为「蔡伟」并注明正文写作「蔡伟护」，收录说明加注；正文按原文保留 |
+| 2026-12-04 | /docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice | 称「阿里」将灵光升级至 2.0，其他资料均为蚂蚁集团；称灵光「完全依赖用户发起指令」，与其他实测中的主动推送不符（作者观点，分析中并列） || 2026-12-04 收录说明加注「阿里」与「完全依赖用户发起指令」两处；正文按原文保留 |
+| 2026-12-04 | /docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention | 称 116 万到 300 万「6 天增长约 3 倍」，按原数字约 2.6 倍；核心事实转述自晚点 11-13 稿 || 2026-12-04 收录说明加注原文「約3倍」按数字约 2.6 倍；不填 basedOn（独立分析，只是多处引用晚点） |
+| 2026-12-04 | /docs/lingguang/sources/media/2026-12-03-sina-lingguang-63-connectors | 标题「63项连接能力」易读成新增 63 项，正文是新增 9 项、总数 63；9 项只点名 7 个 || 2026-12-04 收录说明加注「63项」为总数、新增 9 项点名 7 个；标题为原文标题不改 |
