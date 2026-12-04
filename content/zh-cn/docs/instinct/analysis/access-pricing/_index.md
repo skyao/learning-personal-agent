@@ -2,65 +2,118 @@
 title: "Instinct：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-11-15
-sourcesUntil: 2026-11-13
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-04
 description: >
-  截至 2026-11 的资料，Instinct 仍是邀请制，对用户免费，没有公布定价。每个用户 5 个邀请名额，邀请码在 eBay 上被炒到 200 到 300 美元。创始人称邀请制不是饥饿营销，而是防止算力被击穿；他也称本可以收每月 100 美元，但选择不收订阅费。
+  截至 2026-12 的资料，Instinct 仍是邀请制、对用户免费、没有公布定价，条款保留以后收费的权利；邀请名额从每人 5 个改为 10 个，可用地区没有公开清单，实际已有印度、台湾、埃及等地用户。
 ---
 
 ## 概要
 
-- 开放范围：2026-02 推出非公开测试（据 The Information），2026-08 媒体报道时仍是非公开测试；之后一直是邀请制、早期访问。Top5Apps 称限美国、18 岁以上。
-- 邀请机制：每个用户 5 个名额，最初只给创始人身边约 200 位亲友。邀请码在 eBay 上被炒卖，价格有 200 美元和 300 美元两种说法。
-- 价格：对用户免费，未公布定价。创始人称本可以收每月 100 美元会员费，选择不收；潮涌AI 称目标是「终身免费」。
-- 不开放注册的原因：创始人称是算力，邀请制下算力成本每周翻倍；Top5Apps 实测时它已满负荷、被限流。
-- 新功能分批开放：Concierge、群聊都是先给早期用户，「很快」全量；用户可以让自己的 Instinct 把自己加入试用名单。
+- **一直是邀请制。** 2026-02 起非公开测试，8 月走红后仍需邀请或候补名单批准；截至 12-02 的创始人访谈，主持人称它是同类主要产品中唯一还在邀请制的。官网 11-28 起把「Invite a friend」入口换成单一的「Text Instinct」，邀请制是否放宽资料没有说明。
+- **邀请名额从 5 个改为 10 个。** 创始人 9 月称每人 5 个；12 月称改成了 10 个「终身邀请」，理由是用户对 5 个名额过于保护。邀请码曾在 eBay 上被炒卖，价格有 200 美元和 300 美元两种说法。
+- **免费，没有公布价格，条款保留收费权。** 创始人称本可以每月收 100 美元会员费，但不做订阅；被问是否一直免费时只说「对仅限邀请的用户免费」「尽量保持可负担」。有用户在新账号上看到一个每天午夜重置的使用额度。
+- **不开放注册的理由是算力。** 创始人称邀请制下算力成本每周翻倍、只能提前采购；开放的条件是增长放缓、大量人要求访问，或邀请用户与非邀请用户的参与度没有差别。
+- **地区没有公开清单。** Top5Apps 称「美国运营、18 岁以上、按容量限流」；实测与报道显示印度、台湾、伦敦、埃及都有人在用。Plaid 金融连接只面向美国用户。
 
-## 邀请制与 5 个名额
+## 从非公开测试到邀请制
 
-据 WIRED 转述 The Information，Instinct 2026-02 推出非公开测试版（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）；TechCrunch 2026-08-24 报道时仍处于非公开测试阶段（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）。Top5Apps 记作 8 月 26 日「公开」（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），但这里的「公开」与之后的邀请制并不矛盾，指的应是公司亮相，资料没有解释。此后各资料一致称其为邀请制或早期访问（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})、[TechCrunch：短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})、[特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。Top5Apps 称它在美国运营、限 18 岁以上、已满负荷并限流（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。
+据 WIRED 转述 The Information，公司 2026 年 2 月推出非公开测试版（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）；社区作者的时间线同样写 2 月以邀请制内测发布（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。2026-08 TechCrunch 报道时公司还处于隐身模式（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）。The Verge 称它 8 月以「仅限邀请、不做营销、网站几乎空白」的方式发布，获得资格需要现有用户邀请或候补名单批准，记者只等了几个小时（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）。
 
-创始人称每个用户只有 5 个邀请名额，最初只把产品给了身边最亲密的 200 位亲友，第一天他们只推荐了 5 个人，基数突破数千人后口碑进入非线性增长（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。邀请码被炒卖：创始人和甲子光年都说 eBay 上一个邀请码被炒到 300 美元（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）；潮涌AI 称一个邀请链接卖到 200 美元，Cybernews 9 月 30 日核实了两个在售链接（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
+此后各家资料的说法一致是邀请制：BI 10-22 的三款对比称 Instinct「目前仅限邀请」（[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})），TechCrunch 短信智能体合集 11 月版称它「仍处于私测阶段」（[短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})），Top5Apps 12 月评测写「邀请 / 候补名单、美国运营、18 岁以上、按容量限流」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），Timeline 称截至 2026-11 是邀请制 beta（[搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})）。12-02 的访谈里，主持人称它是这一类主要个人助理中唯一仍然邀请制的，创始人称 90% 以上的用户经邀请加入，多数来自家人和亲密朋友（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
-## 邀请制的原因：算力
+官网首页 11-28 起页面底部的「Try Instinct / Log in / Invite a friend」三个入口换成一个「Text Instinct」，仍指向登录页（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。资料没有说明这是否意味着开放注册。
 
-创始人称邀请制「从来都不是为了搞噱头式的饥饿营销」，而是因为用户如果暴涨 10 倍，算力会被击穿（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。据甲子光年转述他的播客发言，现有邀请制下算力成本每周翻倍，算力交付有滞后，只能提前采购，这是一直不开放注册的核心原因（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。算力约束见 [运行环境]({{< relref "/docs/instinct/analysis/runtime" >}})。
+## 邀请名额：从 5 个到 10 个
 
-## 免费，未公布定价
+创始人 9 月在 Colossus 播客上说，最初只把产品给了身边约 200 位亲友，严格邀请制下每个用户 5 个名额（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12 月他称现在每人有 10 个「终身邀请」：起初是 5 个，后来发现用户对邀请「过于保护」，圈子太小，于是改为 10 个，并承认这个数字「有一点随意」（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。社区作者引阿拉伯语媒体 Elwatan 11-22 的报道称每位新用户可获 10 个名额，自己的新账号也是如此（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-各资料对价格的说法一致是「目前不收费」，但表述不同：
+邀请码的炒卖：创始人自述有用户在 eBay 上把邀请码卖到 300 美元（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})，[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}}) 同引）；潮涌AI 称 Cybernews 9-30 核实到两个在售链接，其中一个 200 美元（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；甲子光年也写 300 美元（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。
 
-| 说法 | 资料 |
-| --- | --- |
-| 免费，但需要用户邀请码 | [WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})（2026-10-27） |
-| 邀请 beta 期间免费，未公布定价 | [5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
-| 尚未向用户收费 | [AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}}) |
-| 暂不计划向用户收费 | [InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}}) |
-| 目前免费使用 | [甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}}) |
-| 使用零成本 | [飞雪谈AI：对比分析与趋势]({{< relref "/docs/industry/sources/community/2026-10-16-feixue-personal-agent-comparison" >}}) |
-| 无公开价格 | [六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}}) |
+创始人对邀请制的解释是「高意图」：经熟人邀请进来的用户入门意图更强，邀请人会像「白手套」一样带教，形成选择偏差，带来病毒式增长（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
-创始人称他们原本可以向每个用户每月收 100 美元会员费，迅速实现账面盈利，但选择绕过订阅制（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。潮涌AI 转述的说法是，他明说每月 100 美元订阅费是「局部最优解」，目标是终身免费（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
+## 不开放注册的理由：算力
 
-WIRED 2026-10-27 横评中的价格对照：Instinct 免费（需邀请码）、Muse 免费、Dots 每月 100 美元、Gemini Spark 每月 20 美元、Grok Bot 每月 30 美元、Claude Duet 每月 20 美元（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。
+创始人 9 月称严格邀请制「从来都不是为了搞噱头式的饥饿营销」，而是防止用户暴涨后算力被击穿；算力需求每周翻倍，交付周期又长，只能提前采购（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。甲子光年据同一播客写「在现有邀请制下算力成本每周翻倍」（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。社区作者转述创始人称，争取算力占去他约 40% 的时间（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-免费之外的收入实验：潮涌AI 称 2026-09-29 的 Selections 是 Instinct 第一次收入实验（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），资料库中没有其他资料描述 Selections 是什么。
+12 月创始人给出开放的三个条件：增长放缓、大量人发邮件要求访问，或邀请用户与非邀请用户的参与度没有差别（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
-推断：免费且没有付费档依赖两点：融资（见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）和创始人所说的推理降本（见 [模型]({{< relref "/docs/instinct/analysis/models" >}})）。免费与邀请制是一体的：不收费意味着成本只能靠控制用户数来控制。
+限流的实际表现：Top5Apps 记录满负荷时「响应可能变慢」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；社区作者的新账号里，智能体自述有一个按当地午夜重置的每日使用额度（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。额度大小资料没有写。
 
-## 新功能的分批开放
+## 免费，没有公布定价
 
-Concierge 2026-09-16 先向部分用户开放早期体验，计划逐步全量（[TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})）。群聊 2026-10-05 先向早期访问用户开放，「很快」扩展到所有用户；想获得新功能，可以直接请自己的 Instinct 把自己加入试用名单（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。
+各家资料对价格的描述一致：对用户免费、未公布定价（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})、[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})、[Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。Timeline 的说法更具体：没有月订阅费，用户只为记在已绑定卡上的购买付钱，在托管型方案的价格对照里记为「Instinct beta（0 美元）」（[搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})）。Brit Brief 称「这款工具免费，下载快捷」（[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})）。BI 10-22 的对比则把 Muse 称为三款中「唯一免费的」，理由是 Instinct 仅限邀请、Dot 只对每月 100 美元的套餐开放（[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})）：「免费」在不同资料里有时指价格，有时指能否随便用上。
 
-Top5Apps 在 2026-11-01 的榜单里提示，Instinct「携定价公开开放」时会重新排名（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），这是预期，不是已发生的事。
+关于以后收不收费：
+
+- 创始人 9 月称本可以向每个用户每月收 100 美元会员费并很快盈利，但不走订阅这种「局部最优」（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；潮涌AI 转述目标是「终身免费」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；數位時代称他说目标是让所有人终身免费，「但還不願做出承諾」，记者追问收费没有得到答案（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。
+- The Verge 问是否会一直免费，Shinn 回答「Instinct 对仅限邀请的用户免费。我们的意图是尽量保持可负担。」（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）
+- 12 月创始人称不想在能交付长期平台之前走任何侵蚀信任的「单向门」，所以融了较多资金，让体验人人负担得起（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
+- 条款层面：社区作者称条款写明今后可能收费并提前通知（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})），另一位作者称条款「保留随时收费的权利」（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）；Gadgets Now 称条款规定任何付费套餐按加州法律以美元计费（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。
+- 甲子光年称 2026-04 底百人种子用户共创期，团队测试过「每月 20 美元订阅费 + 佣金提成」的收费方式（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。
+
+收入方式的设想见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})。
+
+免费对责任条款的影响：社区作者指出条款把公司责任上限设为 100 美元或过去六个月所付费用中的较高者，服务免费时实际就是 100 美元；争议走旧金山个人仲裁并附集体诉讼弃权，注册后 30 天内可书面退出；欧盟和英国消费者不受上限和仲裁约束（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+
+## 地区：没有公开清单
+
+官方没有公布可用国家名单（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})、[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})），Offhand 的对照表写「未说明」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。Top5Apps 的说法是「美国运营、18 岁以上」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），但资料中美国以外的使用者不少：
+
+| 地区 | 情况 | 资料 |
+| --- | --- | --- |
+| 印度德里 | 记者经 WhatsApp、iMessage 可用；无印度价格 | [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}}) |
+| 台湾 | 记者 10-01 用邀请码注册即可使用，未提地区限制 | [數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}}) |
+| 英国伦敦 | 记者用它在诺丁山订位 | [britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}}) |
+| 埃及 | 11-22 有阿拉伯语媒体报道，产品可用阿拉伯语交流 | [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) |
+| 澳大利亚、法国、沙特阿拉伯、巴西 | 创始人称这些地区的用户基数近乎每天翻倍 | [播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}}) |
+
+社区作者称条款按地区分版本，新加坡有监管提示、印度有附录，埃及用户拿到默认版本（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})），详见 [隐私]({{< relref "/docs/instinct/analysis/privacy" >}})。
+
+部分能力限美国：Plaid 称「美国消费者」可以把金融数据连接到 Instinct（[Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})）。
+
+## 新功能先给部分用户
+
+- 群聊：TechCrunch 10-05 报道群聊先向早期访问用户开放，用户可以请自己的 Instinct 把自己加入试用名单（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）；官方 10-27 宣布 iMessage 群聊向全部用户开放，群里没用过 Instinct 的朋友也能使用（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。
+- Concierge：TechCrunch 9-17 称先向部分用户开放（[Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})）。
 
 ## 资料缺口
 
-- 公开开放的时间和定价方案，Selections 是什么。
-- 等候名单的规模和审批方式，邀请名额是否调整过。
-- 美国以外地区的计划。
+- 官方的定价与开放政策：没有帮助中心或定价页，条款原文不在资料库中，「可能收费并提前通知」「保留随时收费」只有社区转述。
+- 每日使用额度的大小、超额后的处理。
+- 可用国家与年龄限制的官方说明；美国以外的用户能用哪些连接器（Plaid、Shopify 之外）。
+- 官网 11-28 去掉「Invite a friend」后，是否已不需要邀请即可注册。
+- 用户总数：创始人只给增长率，潮涌AI 引用的「邀请制用户超 10 万」没有一手出处（见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）。
 
 ## 主要资料
 
-- 媒体：[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})，测试阶段；[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})，算力成本与邀请码价格；[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})，价格对照；[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})、[TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})，功能分批开放；[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})、[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})，未收费；[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})、[TechCrunch：短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})，邀请制。
-- 社区：[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})，创始人谈邀请名额、100 美元会员费与算力；[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})，eBay 价格、终身免费与 Selections；[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})，地区、年龄与限流；[飞雪谈AI：对比分析与趋势]({{< relref "/docs/industry/sources/community/2026-10-16-feixue-personal-agent-comparison" >}})、[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})、[特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})，价格描述。
+**官方**
+
+- [官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})：首页入口 11-28 由三个改为「Text Instinct」。
+- [群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})：群聊向全部 iMessage 用户开放。
+
+**媒体**
+
+- [播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})：12 月创始人访谈，10 个终身邀请、邀请制的理由与开放条件、免费。
+- [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})：候补名单、Shinn 对免费的回答。
+- [數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})：台湾实测、终身免费但不承诺、eBay 炒卖。
+- [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})：印度实测、无定价、条款按美元计费。
+- [WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})：转述 The Information，2 月非公开测试。
+- [TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})：8 月隐身模式。
+- [britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})：伦敦实测。
+- [TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})、[Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})：群聊、Concierge 先给早期用户。
+- [BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})：BI 称 Instinct 仅限邀请。
+- [短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})：TechCrunch 称仍处于私测阶段。
+- [甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})：算力成本每周翻倍、4 月测试过订阅加佣金。
+- [WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})：WIRED 横测，免费但需要邀请。
+
+**社区**
+
+- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：Colossus 访谈全译，5 个名额、200 位亲友、不收 100 美元月费的理由。
+- [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：10 个名额、每日额度、责任上限与仲裁、地区条款。
+- [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})：条款中的收费保留。
+- [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})：Plaid 连接限美国消费者。
+- [5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})：Top5Apps，邀请制、美国运营、18 岁以上、限流。
+- [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})：潮涌AI，终身免费、200 美元邀请码。
+- [搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})：Timeline，无月费、只为购买付钱。
+- [Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})：价格与地区的对照或转述。

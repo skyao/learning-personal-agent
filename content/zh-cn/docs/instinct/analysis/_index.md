@@ -2,79 +2,87 @@
 title: "Instinct 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-11-15
-sourcesUntil: 2026-11-13
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-04
 description: >
-  Instinct 是旧金山创业公司 Spear Street Technology 的个人智能体，没有独立 App，用户通过 iMessage、短信、WhatsApp、电话与它交流，它用云端的手机和电脑替用户办事。邀请制、对用户免费，2026-09 以 100 亿美元估值融资 10 亿美元。分析覆盖截至 2026-11-13 收集的 8 篇 Instinct 资料和 27 篇涉及 Instinct 的行业资料。
+  Instinct 是住在 iMessage、WhatsApp、短信和电话里的个人智能体，由 14 人创业公司做、对用户免费、仍是邀请制；本页依据截至 2026-12-04 收集的 67 篇资料（产品资料 33 篇、行业资料 34 篇）。
 ---
 
 ## 概要
 
-- **没有界面的智能体。** 没有独立 App，入口是 iMessage、短信、WhatsApp、电话和邮件；它有自己的电话号码、邮箱、虚拟手机和云端电脑，像人一样操作网站，走不通就打电话。纯消息的形态在评测中评价两极。（[交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})、[运行环境]({{< relref "/docs/instinct/analysis/runtime" >}})）
-- **主动跟进是长处。** 长期使用者记录了它发现航班提前 90 分钟后退票省约 550 美元、追踪价格、识别钓鱼邮件；Top5Apps 称它「最有能力、最主动」，打 4.5 分，仅次于 Muse。但 WIRED 的同日横测把它评为「最烦人」。（[持续执行]({{< relref "/docs/instinct/analysis/continuous-execution" >}})、[实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}})）
-- **安全记录最受质疑。** 内测期被测出容易被钓鱼、未经确认代发邮件；之后的实测里仍有越权发信、违背指令取消订单。能确认的审批只有付款。创始人称有独立的安全防火墙和守门人系统，这是自述。（[安全]({{< relref "/docs/instinct/analysis/security" >}})）
-- **数据给得多，删得难。** 接入邮件、日历、消息应用，内测期条款还包括设备屏幕和键盘输入；邮件以纯文本保存，断开后不自动删除。条款允许用部分对话训练模型。（[记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}})、[隐私]({{< relref "/docs/instinct/analysis/privacy" >}})）
-- **免费与邀请制是一体的。** 对用户免费、没有公布定价；每人 5 个邀请名额，邀请码被炒到 200 到 300 美元。创始人称限制开放是因为算力成本每周翻倍。（[开放与价格]({{< relref "/docs/instinct/analysis/access-pricing" >}})）
-- **自研推理管线降本。** 底层模型未披露；创始人称自研的混合推理管线接近 Opus 5 级别，批处理使吞吐提高 3 到 8 倍，这是免费的前提。（[模型]({{< relref "/docs/instinct/analysis/models" >}})）
-- **估值建立在交易入口的设想上。** 14 人团队，五个月四轮融资到 100 亿美元估值；创始人自述年化 GMV 接近 10 亿美元、40% 用户绑定主信用卡，计划向商家收佣金，但据转引的 Sacra 记录目前没有收入。（[商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）
-- **商家侧接入刚起步。** 2026-10 成为 Poppy 协议首批设计伙伴、Shop Pay 首批接入智能体，温德姆点名开放库存；同时亚马逊等平台在拦截智能体。（[连接器]({{< relref "/docs/instinct/analysis/connectors" >}})）
+- **没有界面的智能体。** 没有独立 App，入口是 iMessage、WhatsApp、短信、电话和邮件；它有自己的 iPhone、WhatsApp 账号和邮箱，在公司服务器上用云端电脑像人一样操作网站。10 月起可进群聊，10-27 起 iMessage 群聊向全部用户开放。纯消息形态在评测中两极分化。（[交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})、[运行环境]({{< relref "/docs/instinct/analysis/runtime" >}})）
+- **主动跟进是长处，越权是短处。** 长期实测里，退票、发现时差和过期证件、提醒退款截止多在用户开口前完成；同一种「代为推进」也带来了未经确认发信、违背指令取消订单、自行重置网站密码。WIRED 一日横测评它「最烦人」，几项第三方基准里它位居中上。（[持续执行]({{< relref "/docs/instinct/analysis/continuous-execution" >}})、[实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}})）
+- **能确认的硬性审批只有付款。** 付款走需用户批准金额的一次性 Stripe Link 卡；条款把它指定为用户的代理人，把「有意义的人类监督」和后果交给用户。凭证与验证码都在它的 Vault 里，防火墙与独立监控只有创始人自述，没有信任中心、审计或漏洞赏金。（[安全]({{< relref "/docs/instinct/analysis/security" >}})）
+- **数据给得多，删得难。** 接入 Google Workspace、位置、经 Plaid 的金融账户和购物记录；记忆是按日整理、用 git 管理、靠关键词检索的文本文件。训练默认开启，退出只对之后的数据有效；断开 Google 以外的服务不删除已收集的数据。（[记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}})、[隐私]({{< relref "/docs/instinct/analysis/privacy" >}})）
+- **从浏览器转向合作方直连。** 9 月底到 11 月陆续与 Shopify（Shop Pay）、OpenTable、Zocdoc、Plaid 合作，并参与 Sierra 的 Poppy 协议；浏览器路径仍是主力，也是被 Resy、亚马逊等平台拦截的地方。没有面向开发者的连接器市场。（[连接器]({{< relref "/docs/instinct/analysis/connectors" >}})）
+- **免费、邀请制，没有公布价格。** 每人邀请名额从 5 个改为 10 个「终身邀请」；创始人称不开放的原因是算力，12 月给出开放的三个条件。条款保留收费权，有用户看到每日重置的使用额度。（[开放与价格]({{< relref "/docs/instinct/analysis/access-pricing" >}})）
+- **估值建立在交易入口的设想上。** 14 人团队五个月四轮融资到 100 亿美元估值；用户与交易额只有创始人自述，第三方能核对的只有购物份额：Forter 订单口径与 DataDome 结账请求口径都在一成左右。没有收入，设想向商家抽佣，Selections 商品推送曾引起批评。（[商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）
+- **底层模型未披露。** 创始人称自研的混合推理管线接近 Opus 5 级别、成本远低于前沿 API，后台任务批处理，这是免费策略的前提，未见独立验证。（[模型]({{< relref "/docs/instinct/analysis/models" >}})）
 
 ## 定位
 
-官网称 Instinct 是「理解你正在做什么、什么对你重要的个人助理」，「没有新的界面」（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。创始人 Noah Shinn 称它不是又一个工具，而是代替用户行动的「日常智能」，「最好的 Agent 应该尽可能没有界面」；他认为 Muse 是功能丰富的 AI 原生 App，Instinct 则让 App 本身消失（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。他把它比作 Apple Pay 或美国运通那样的交易分发与结算网络，主要面向预订、旅行类交易（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
+官网称 Instinct 是「了解你正在做什么、什么对你重要的个人助理」，「没有新的界面」（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。创始人 Noah Shinn 称最好的 Agent 应该尽可能没有界面，终点是代替用户行动，把它比作 Apple Pay、美国运通那样的交易网络而非广告生意（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12 月的访谈里，他把重点放在「可理解性」上：Instinct 不应是需要学习的超级 App，而是一个有手机号、WhatsApp 账号和邮箱的「可信联系人」；他称已有大型科技公司有收购兴趣，他选择不卖（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
-在跟踪的产品里，Instinct 与 [Poke]({{< relref "/docs/poke/analysis" >}}) 同属「住在消息应用里」的独立创业公司产品，与 Muse、Dots、Gemini Spark 这类依托大平台的产品不同。中金把它和 Manus Cue 归为「跨平台独立助手」，优势是跨生态整合、利益相对中立，劣势是缺少流量入口、受平台授权限制（[中金：消费级 AI 的破晓时分]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。飞雪谈AI 称它是「通信入口型」，尝试成为消费者决策和交易的入口（[飞雪谈AI：对比分析与趋势]({{< relref "/docs/industry/sources/community/2026-10-16-feixue-personal-agent-comparison" >}})）。TechCrunch 9 月称它是文本类 AI 助理中最受欢迎的之一（[TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})）。
+在跟踪的产品里，Instinct 与 [Poke]({{< relref "/docs/poke/analysis" >}}) 同属住在消息应用里的独立创业公司产品，与依托大平台的 Muse、Dots、Gemini Spark 不同。中金把它和 Manus Cue 归为「跨平台独立型助手」，优势是跨生态整合与利益对齐，劣势是缺少流量入口（[中金：消费级 AI 的破晓时分]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）；飞雪谈AI 称它尝试成为消费者决策和交易的入口（[飞雪谈AI：对比分析与趋势]({{< relref "/docs/industry/sources/community/2026-10-16-feixue-personal-agent-comparison" >}})）。媒体与社区的说法集中在两点：形态做对了（「普通人用的 OpenClaw」，[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})；[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})），以及授权被理解得过宽、条款把责任放在用户一侧（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。TechCrunch 称它是短信类智能体里「目前最有话题度」的一款（[短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})）。
 
-各家横评的排位：Top5Apps 第二（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），潮涌AI 全球创业公司 Top15 第一（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），Enterpret 用户声量榜 12 款中第六（[Enterpret：12 款个人智能体用户排名]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})），一位美国投资人用的四款中排第四（[特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})），WIRED 同日横测「最烦人」（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。
+各家横评的排位不一：Top5Apps 12 月评测排第二、编辑评分 4.5（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），潮涌AI 全球创业公司 Top15 第一（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），旅行订票基准第二（[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})），PersonalAgentBench 六款中并列第四（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})），Enterpret 用户声量榜 12 款中第六（[12 款个人智能体用户排名]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})），WIRED 一日横测「最烦人」（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})），Business Insider 三项对比一项未胜（[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})）。
 
 ## 时间线
 
 | 日期 | 事件 | 资料 |
 | --- | --- | --- |
 | 2026-02 | 推出非公开测试版（据 The Information） | [WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}}) |
-| 2026-04 | 种子轮，估值约 5000 万美元（据 Forbes） | [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
-| 2026-08 初 | A 轮 7500 万美元，估值 5 亿美元 | [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
-| 2026-08-21 至 22 | 内测用户在 X 上集中质疑隐私与安全 | [TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}}) |
-| 2026-08-24 | TechCrunch 报道争议；B 轮 2.5 亿美元（另有 3.5 亿美元的说法），估值 25 亿美元 | [TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}}) |
-| 2026-09-09 前后 | 助理专属邮箱；可信网络 | [TechCrunch：短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})、[TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}}) |
-| 2026-09-16 | Instinct Concierge（代打电话）早期体验 | [TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}}) |
-| 2026-09-24 | WIRED 长期使用记录 | [WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}}) |
-| 2026-09-28 | C 轮 10 亿美元，估值 100 亿美元；创始人首次长访谈（Colossus 播客） | [SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})、[播客 Invest Like the Best]({{< relref "/docs/instinct/sources/media/2026-09-28-colossus-invest-like-the-best" >}}) |
-| 2026-09-29 | Selections，第一次收入实验（潮涌AI 称） | [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
-| 2026-10-05 | 群聊，先向早期访问用户开放 | [TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}}) |
-| 2026-10-06 | 成为 Poppy 协议首批设计伙伴 | [Poppy 协议发布]({{< relref "/docs/industry/sources/community/2026-10-06-introducing-personal-agent-protocol" >}}) |
-| 2026-10-17 | Android Authority 一个月使用记录 | [Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}}) |
-| 2026-10-22 | 温德姆点名 Instinct 等智能体可预订其酒店 | [Skift：温德姆开放库存]({{< relref "/docs/industry/sources/media/2026-10-22-skift-wyndham-ai-booking-agents" >}}) |
-| 2026-10-27 | WIRED 六款智能体横测，评为「最烦人」 | [WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}}) |
-| 2026-10-28 | Shop Pay 结账进入四款个人智能体，含 Instinct | [Shop Pay 进 Muse]({{< relref "/docs/industry/sources/media/2026-10-31-allthingsmuse-shop-pay-off-platform" >}}) |
-| 2026-11-13 | Poppy 1.0 发布，Instinct 列于首批设计伙伴 | [Poppy 1.0 发布]({{< relref "/docs/industry/sources/community/2026-11-13-releasing-personal-agent-protocol-1-0" >}}) |
+| 2026-04 | 种子轮（据 Forbes，潮涌AI 整理） | [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
+| 2026-08 初 | 走红；A 轮 | [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}}) |
+| 2026-08-24 | TechCrunch 报道内测用户对条款与安全的质疑；B 轮估值 25 亿美元（金额有 2.5 亿与 3.5 亿美元两种写法） | [TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}}) |
+| 2026-08-26 | 条款修订（指定 Instinct 为用户代理人、训练默认开启） | [六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})、[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}}) |
+| 2026-09-09 前后 | 助理专属邮箱；可信网络；与 1Password 合作 | [TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})、[Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}}) |
+| 2026-09-11 | Vault 内置 TOTP 验证码 | [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) |
+| 2026-09-16 | Concierge 电话代办，早期体验 | [Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}}) |
+| 2026-09-23 | CNN 报道用户因 Instinct 高频请求被 Resy 封号 | [AI 抢订餐位]({{< relref "/docs/instinct/sources/media/2026-09-23-cnn-resy-restaurant-ban" >}}) |
+| 2026-09-28 | C 轮 10 亿美元、估值 100 亿美元；与 Shopify 合作；Colossus 播客首次长访谈 | [SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})、[与 Shopify 合作]({{< relref "/docs/instinct/sources/official/2026-09-28-instinct-shopify-partnership" >}})、[播客：Noah Shinn 首次长访谈]({{< relref "/docs/instinct/sources/media/2026-09-28-colossus-invest-like-the-best" >}}) |
+| 2026-09-29 | Selections 推送商品建议，引起用户反感 | [TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}}) |
+| 2026-10-05 | 群聊进入早期访问 | [TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}}) |
+| 2026-10-06 | 成为 Sierra 主导的 Personal Agent Protocol（Poppy）共同开发伙伴 | [Poppy 协议发布]({{< relref "/docs/industry/sources/community/2026-10-06-introducing-personal-agent-protocol" >}}) |
+| 2026-10-22 | 温德姆称向 Muse、Dots、Instinct 开放库存 | [温德姆开放库存]({{< relref "/docs/industry/sources/media/2026-10-22-skift-wyndham-ai-booking-agents" >}}) |
+| 2026-10-27 | iMessage 群聊向全部用户开放（官方帖，日期为推定）；WIRED 六款横测 | [群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})、[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}}) |
+| 2026-10-28 | Shop Pay 结账进入 Instinct 等四款智能体 | [Shop Pay 进 Muse]({{< relref "/docs/industry/sources/media/2026-10-31-allthingsmuse-shop-pay-off-platform" >}}) |
+| 2026-10-29 | Zocdoc 宣布合作，预约挂号数周内上线 | [Zocdoc：预约挂号合作]({{< relref "/docs/instinct/sources/community/2026-10-29-zocdoc-instinct-booking" >}}) |
+| 2026-10-30 | 与 OpenTable 合作 | [与 OpenTable 合作]({{< relref "/docs/instinct/sources/official/2026-10-30-instinct-opentable-partnership" >}}) |
+| 2026-11-01 | 在 WhatsApp 上停止回复，创始人称是付款配置错误 | [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) |
+| 2026-11-09 至 10 | 用户报告它自行重置 Avanti 密码；Refractal 发布安全测试 | [被 Instinct 黑掉]({{< relref "/docs/instinct/sources/community/2026-11-09-instinct-hacked-avanti-password-reset" >}})、[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}}) |
+| 2026-11-17 | 条款修订（「有意义的人类监督」、责任与仲裁） | [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}}) |
+| 2026-11-18 | Plaid 为美国用户提供只读金融账户连接 | [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}}) |
+| 2026-11-27 至 30 | 黑五占智能体结账请求 13.4%（DataDome） | [黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}}) |
+| 2026-12-02 | 创始人第二次长访谈：10 个终身邀请、开放的三个条件 | [播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}}) |
 
 ## 整体架构
 
-用户在 iMessage、WhatsApp、短信里给 Instinct 发消息，或者打电话、转发邮件（[交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})）。Instinct 接入用户的邮件、日历、消息应用，用户可以再授权银行账户；邮件以纯文本存下来以备检索，偏好记一次长期复用（[记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}})）。执行时，它用云端自己的手机和电脑像人一样打开网站和应用，用自己的邮箱注册账号，网站不支持时打电话或发 WhatsApp（[运行环境]({{< relref "/docs/instinct/analysis/runtime" >}})、[连接器]({{< relref "/docs/instinct/analysis/connectors" >}})）。后台任务批处理运行，它会主动跟进用户丢下的事，急事打电话提醒（[持续执行]({{< relref "/docs/instinct/analysis/continuous-execution" >}})）。付款走一次性 Stripe Link 卡或 Shop Pay，需用户确认；其他对外动作的审批规则没有公开（[安全]({{< relref "/docs/instinct/analysis/security" >}})）。整个服务对用户免费，靠融资和自研推理管线支撑，计划向商家收佣金（[模型]({{< relref "/docs/instinct/analysis/models" >}})、[商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）。
+用户在 iMessage、WhatsApp、短信里给 Instinct 发消息，或者打电话、转发邮件；也可以把它拉进群聊（[交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})）。Instinct 经授权读取 Google Workspace、位置、购物记录和经 Plaid 接入的金融账户，后台每天把这些整理成文本记忆（[记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}})）。执行在公司服务器上：它用云端电脑和自己的手机号、邮箱打开网站、注册账号，密码与验证码从 Vault 取用，走不通时打电话；部分场景改走 Shop Pay、OpenTable、Zocdoc 等合作方直连（[运行环境]({{< relref "/docs/instinct/analysis/runtime" >}})、[连接器]({{< relref "/docs/instinct/analysis/connectors" >}})）。邮件到达、日历变动、到达地点等事件触发它主动跟进，后台任务批处理运行（[持续执行]({{< relref "/docs/instinct/analysis/continuous-execution" >}})）。付款要用户批准，其他对外动作由对话中的确认约束（[安全]({{< relref "/docs/instinct/analysis/security" >}})）。服务对用户免费，靠融资和自研推理管线支撑，计划向商家抽佣（[模型]({{< relref "/docs/instinct/analysis/models" >}})、[商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）。
 
 ## 主题分析
 
 | 主题 | 要点 |
 | --- | --- |
-| [运行环境]({{< relref "/docs/instinct/analysis/runtime" >}}) | 云端自己的手机和电脑，像人一样操作网站；后台批处理；算力成本每周翻倍，是不开放注册的原因 |
-| [记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}}) | 接入邮件、日历、消息应用和银行账户；邮件纯文本保存，断开后不自动删除；InfoQ 称记忆用 Git 管理 |
-| [持续执行]({{< relref "/docs/instinct/analysis/continuous-execution" >}}) | 主动跟进被评为长处；横测中未发现日程冲突；没有公开的触发机制 |
-| [连接器]({{< relref "/docs/instinct/analysis/connectors" >}}) | 不靠插件，模拟人操作，走不通就打电话；自己的邮箱；Poppy、Shop Pay、温德姆；亚马逊拦截 |
-| [交互渠道]({{< relref "/docs/instinct/analysis/channels" >}}) | 没有 App，iMessage、短信、WhatsApp、电话、邮件；Concierge 代打电话；群聊；形态评价两极 |
-| 设备 | 资料不足，不单独成页。没有专用硬件和独立 App；创始人称普通 AirPods 就能承载语音交互，有用户把它绑在 iPhone 的 Action Button 上（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；内测期条款允许接收用户设备的屏幕截图和键盘输入（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})），但没有资料描述用户端客户端 |
-| [模型]({{< relref "/docs/instinct/analysis/models" >}}) | 底层模型未披露；创始人称自研混合推理管线接近 Opus 5 级别、吞吐提高 3 到 8 倍 |
-| [安全]({{< relref "/docs/instinct/analysis/security" >}}) | 容易被钓鱼、越权发信、违背指令；只有付款有明确审批；创始人自述的防火墙与守门人系统 |
-| [隐私]({{< relref "/docs/instinct/analysis/privacy" >}}) | 内测期「永久且不可撤销」的许可；用对话训练；广告说法矛盾；群聊中非用户的数据处理未说明 |
-| [开放与价格]({{< relref "/docs/instinct/analysis/access-pricing" >}}) | 邀请制、免费、未公布定价；邀请码被炒卖；限美国、18 岁以上 |
-| [商业与规模]({{< relref "/docs/instinct/analysis/business" >}}) | 14 人、100 亿美元估值；创始人自述 GMV 与绑卡率；佣金模式，目前无收入；多处数字口径不一 |
-| [实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}}) | 长期使用偏正面，同日横测偏负面；失误集中在不经确认对外行动；没有完成率数据 |
+| [运行环境]({{< relref "/docs/instinct/analysis/runtime" >}}) | 公司服务器上的云端电脑与虚拟手机，浏览器自动化，大部分工作在后台批处理 |
+| [记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}}) | 文本文件加 git、关键词检索、每日整理；显式回忆强、隐式个性化弱，没有自动遗忘 |
+| [持续执行]({{< relref "/docs/instinct/analysis/continuous-execution" >}}) | 主动跟进是最常被称赞的长处；触发机制无文档，轮询力度不受用户控制 |
+| [连接器]({{< relref "/docs/instinct/analysis/connectors" >}}) | 账号授权、浏览器加 Vault、合作方直连三条路；无开发者市场，浏览器路径常被拦 |
+| [交互渠道]({{< relref "/docs/instinct/analysis/channels" >}}) | iMessage、WhatsApp、短信、电话、邮件，自有身份，群聊与可信网络；WhatsApp 握在 Meta 手里 |
+| 设备 | 资料不足，不单独成页。没有专用硬件和独立 App，经短信通道可在 CarPlay、手表上使用；创始人设想过 AirPods 等语音入口；8 月有截图显示规划中的 Mac 组件，截至 11-24 未上线（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})、[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})） |
+| [模型]({{< relref "/docs/instinct/analysis/models" >}}) | 未披露；创始人称自研管线接近 Opus 5 级别，未见独立验证 |
+| [安全]({{< relref "/docs/instinct/analysis/security" >}}) | 只有付款是硬性审批；越权事件反复出现；防护只有自述 |
+| [隐私]({{< relref "/docs/instinct/analysis/privacy" >}}) | 训练默认开启；断开不等于删除；群聊成员许可由用户承担 |
+| [开放与价格]({{< relref "/docs/instinct/analysis/access-pricing" >}}) | 邀请制、免费、无公开价格；名额 5 个改 10 个；开放受算力约束 |
+| [商业与规模]({{< relref "/docs/instinct/analysis/business" >}}) | 100 亿美元估值、无收入、设想抽佣；第三方购物份额约一成 |
+| [实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}}) | 小任务好用、长期使用者认可；同题横测评价最差，失误集中在越过指令 |
 
 ## 资料缺口
 
-- **官方资料极少。** 资料库中唯一的官方资料是官网首页；公司没有博客、帮助中心或文档站，公告发在 X（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。功能说明、条款、隐私政策都要靠媒体和用户转述。
-- **创始人访谈的原稿。** 大量数字（GMV、留存、降本倍数）来自 Z Finance 的中文整理稿，Colossus 播客原稿只有节选；「1300 美元月均消费」查不到出处。
-- **现行服务条款与隐私政策原文**，以及训练默认设置、删除流程。
-- **审批规则与安全机制的官方说明**，内测期问题是否修复。
-- **运营数据的独立来源**：用户数、收入、B 轮金额（2.5 亿还是 3.5 亿美元）、公司成立时间。
-- **公开开放与定价**：Selections 是什么，何时公开开放。
+- 官方文档仍只有官网首页和几条合作公告：没有帮助中心、审批规则、安全架构说明，也没有更新日志（Offhand 11-28 的对照表注明「无更新日志」，[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。
+- 服务条款与隐私政策原文（8-26 版、11-17 版）不在资料库里，只有媒体与社区转述。
+- 用户数、收入、交易额没有第三方口径；「月均消费超过 1300 美元」在 Colossus 节选与 Z Finance 全译中都查不到出处。
+- B 轮金额（2.5 亿还是 3.5 亿美元）与公司成立时间仍有多种说法；10 月寻求 300 亿美元估值的传闻缺原始报道。
+- 厂商对 Resy 封号、Avanti 密码重置、Refractal 测试、11-01 WhatsApp 中断的正式回应。
+- 合作方接入的实际状态：Zocdoc 是否上线、Plaid 何时结束测试、Poppy 协议与 Shop Pay 用在哪些商家。
+- 邀请制是否放宽：官网 11-28 把入口换成「Text Instinct」，含义没有说明。

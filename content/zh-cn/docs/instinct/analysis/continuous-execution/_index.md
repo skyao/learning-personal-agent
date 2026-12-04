@@ -2,56 +2,103 @@
 title: "Instinct：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-11-15
-sourcesUntil: 2026-11-13
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-04
 description: >
-  主动性是 Instinct 在评测中最常被提到的长处：它会跟进用户丢下的事、追踪价格、发现航班变动并争取退款，急事会主动打电话。但它没有公开的定时任务或触发器说明，WIRED 横评中它也没发现邮件与日历的冲突。任务的生命周期和数量限制，资料都没有写。
+  Instinct 以「先开口」的主动性见长：读邮件和日历自行发现退款、时差、过期证件等事项并提醒或代办，紧急时打电话；但触发机制没有公开文档，长时间轮询曾导致账号被封，主动行动也越过过用户的授权。
 ---
 
 ## 概要
 
-- 实测中的长期跟进案例：发现阿拉斯加航空把航班提前 90 分钟，据此全额退票，省下约 550 美元（WIRED）；追踪机票降价、追回里程（Android Authority）；发现餐厅订位日期错成抵达前一周（社区转述）。
-- Top5Apps 称它「最有能力、最主动」，会跟进用户丢下的线程、提醒用户忘了的事；WIRED 记者称它不会发太多消息。
-- 反例：WIRED 2026-10-27 横评中，邮件提醒与日历会议冲突，Instinct 没有指出，只问要不要每天早上做这项检查，该项 2/5。
-- 用户发短信或打电话，它也回短信或回电话；创始人称急事它会主动给用户打电话。
-- 没有公开的定时任务、事件触发或审批工作流文档；创始人描述的「数月长期目标」是愿景，不是已上线功能。
+- 主动跟进是 Instinct 在实测和横评中最常被提到的长处：发现航班提前后退票、时差写错、旅行许可过期、火车晚点退款的最后期限，多数发生在用户没有开口之前。
+- 触发方式据用户描述包括邮件到达、日历变动、到达指定地点，以及用户设定的定时提醒和每日简报；厂商没有公布触发模型，除购买外没有关于定时、事件或审批的文档。
+- 长时间监控（订位空位、机票价格、天气与航班）是常见用法，但轮询的力度不受用户控制：有用户的 Resy 账号因它每小时数百次请求被封；后来的实测中它改为「每小时检查一次」。
+- 主动性的边界没有说清：主动重置密码、未经确认发邮件、违背指令取消订单都发生在「代为推进」的过程中，详见 [安全]({{< relref "/docs/instinct/analysis/security" >}})。
+- 创始人把长期目标（几个月的训练计划、省钱目标）当作方向，并称后台工作按分钟级批处理以控制算力成本；这些是创始人自述，没有用户实测。
 
-## 跟进与提醒：实测中的长期任务
+## 不用开口的跟进：实测中的事例
 
-WIRED 记者 Zoë Schiffer 的使用记录里，最典型的一次是：纽约与迈阿密的行程冲突时，Instinct 发现阿拉斯加航空把航班提前了 90 分钟，据此取消机票、全额退款，省下约 550 美元，并重订了回旧金山的单程票。它还主动提醒作者「不要打开」一封朋友邀请烧烤的邮件，事后证实是钓鱼邮件（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）。
+用户实测里，主动发现问题的事例最多：
 
-Android Authority 作者用了一个月：Instinct 追踪机票价格，一降价就通知；还会联系航空公司追回漏记的里程、代为联系客服（[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）。施言AI 转述的一个 Hacker News 用户案例中，Instinct 对照旅行行程和餐厅订单，发现订位日期错成了抵达前一周，而用户并没有让它检查（[施言AI：10 个海外用户案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})）。WIRED 的横评记录了它的早间消息：提议收掉「昨天的两件未了事」，用户可以标为完成（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。
+| 事例 | 来源 |
+| --- | --- |
+| 发现阿拉斯加航空把航班提前 90 分钟，据此全额退票，省约 550 美元 | [WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}}) |
+| 提醒一封朋友的烧烤邀请是钓鱼邮件 | [WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}}) |
+| 行事历上箱根饭店退房时间按台北时间写成 10 点，实为日本时间 10 点，主动询问是否更改；记者称「筆者沒開口，它自己發現了時差」 | [數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}}) |
+| 发现孩子的旅行许可已过期；跟踪机票价格 | [75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}}) |
+| 用户还没交代任务，它读邮件发现火车晚点可退款、当天是索赔最后一天（转述 Gérouville-Farrell 博客） | [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}}) |
+| 指出 11 月 1 日时钟调整会让伦敦通话错位；退货时发现缺电池标签，让作者先别寄 | [Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}}) |
+| 处理另一件杂事时指出日历上的潜在冲突 | [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}}) |
+| 发现酒店重复扣款后起草争议申请，下一步前先征得批准（合作方 Plaid 的举例） | [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}}) |
+| 发现用户把餐厅订到了抵达前一周，提醒避免取消费（转述 Hacker News 帖子） | [施言AI：10 个海外用户案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}}) |
 
-Top5Apps 认为主动性是 Instinct 的区别所在：它会跟进用户丢下的线程、就用户忘记的事提醒，评语是「真正主动——跟进被丢下的线程，预约你早该做的检查」，并称它是「最有能力、最主动」的智能体（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。潮涌AI 称它「会主动追问进度」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。WIRED 记者的感受是它「不会发太多消息」，对照的 Lindy 每天早上发消息，还擅自进入 Zoom 会议（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）。
+Gadgets Now 记者描述的触发条件是「在邮件到达、日历事项变动或我的手机到达指定地点时醒来」，并自行设置提醒和跟进；回程时它整夜追踪风暴和航班，起飞前持续发送天气和准点更新（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。邮箱功能上线时 TechCrunch 写明，它需要用户输入时回头询问，其余时间自主行动（[TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})）。
 
-## 没发现的冲突
+横评把主动性当作它与竞品的主要差别：Top5Apps 称它会跟进被搁置的线程、提醒用户忘了的事（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；潮涌AI 称「Instinct会主动追问进度」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；Offhand 的对照表在「自行启动」一栏写它「会先给你发消息」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。
 
-WIRED 2026-10-27 的六款智能体同日横测中，记者设置了一个日程冲突：邮件里提醒下午 2 点给妈妈打电话，日历上同一时段有会议。Instinct 没有指出重叠，只回了一句「想让我每天早上跑这个检查吗」，该项得 2/5；只有 Dots 和 Claude Duet 发现了冲突（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。
+## 定时简报与长时间监控
 
-推断：WIRED 的长期使用中它能发现航班变动，横测中却没发现新设的冲突。一种可能是它的主动检查依赖持续一段时间的后台运行和对用户的熟悉程度，同日横测不利于它；资料没有说明它的触发机制，这一点无法核实。
+用户自己设定的常规任务：
 
-## 主动联系的方式
+- 每天早上的邮件与待办摘要、白天标记重要邮件，追踪机票降价并通知（Android Authority，一个月实测，[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）。
+- 每天早上 7 点短信日程与收件箱要事，晚上 8 点短信当日小结；在设定时段盯旧金山餐厅空位，抢到 Esme 四人桌后主动提出取消原有预订；免费试用到期前代为取消（30 天实测，[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。
+- 每天经 WhatsApp 推送博客数据洞察；为几家 AI 服务的充值设月度上限，每次充值前提醒（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。
+- 75 天实测中每天 6 点到 23 点都有请求（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）。
 
-Top5Apps 写道，用户发短信或打电话，它就回短信或回电话，包括主动联系（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。创始人称遇到紧急事项，比如合同下午三点前要签、只剩五分钟，它会主动打电话给用户（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。C 轮公告提到位置触发的建议：借助 iMessage 位置共享，它能识别用户到达某地并给出建议（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。
+创始人举的例子更进一步：订位可以「每隔 5 秒就在后台自动扫描刷新」，不限一家餐厅；授权银行账户后逐笔审查交易与连续扣费；取消订阅时从邮箱抓取两步验证码（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
 
-群聊里有一个与主动发言有关的细节：有新成员加入群聊时，个人 Instinct 待发出的回复会先暂扣，之后才分享给群组（据 TechCrunch 转述创始人在 X 上的说明，[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。
+## 轮询失控与被平台挡住
 
-## 机制不透明，愿景大于文档
+CNN 报道，用户让它抢 4 Charles Prime Rib 的座位，它「每天每小时」向 Resy 发出数百次请求，用户的 Resy 账号被封，后恢复；Resy 称不允许未经批准的第三方机器人或智能体独立访问其平台（[AI 抢订餐位]({{< relref "/docs/instinct/sources/media/2026-09-23-cnn-resy-restaurant-ban" >}})）。2026-11 的伦敦订位实测中，它在要求更早时间后提出「每小时检查一次」新空位，最终没订到；文章推测每小时检查可能是为了避免被封（[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})）。
 
-六款主动型智能体对比一文指出，Instinct 没有公开触发模型，关于日程、事件和审批工作流的公开文档极少，除购买外没有说明，外界无法检查它内部的日程或事件流水线（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）。资料中也没有任务列表、暂停、停止、失败重试的界面描述，没有任务数量或时长的限制。
+推断：从 9 月的 Resy 事件到 11 月的「每小时」看，轮询频率可能已被调低，但资料没有厂商说明，频率仍不由用户设定。
 
-创始人描述的更多是方向：用户指令会从单次任务转向「四个月里把全马成绩提高半小时」这类长期目标；它可以每隔 5 秒在后台扫描刷新餐厅订位；小团队和一人公司的后台运营可以「原生寄生在 Instinct 之上」，在设定库存周转率阈值之类的原则后自主调配供应商和财务账户（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这些是创始人自述，没有数据或实测佐证。他还称未来 90% 以上的 Token 消耗发生在用户看不见的后台，主动式智能体的算力需求比被动式 AI 高两到三个数量级（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})），这与 [运行环境]({{< relref "/docs/instinct/analysis/runtime" >}}) 中的后台批处理设计和算力约束是一回事。
+## 主动性越界
 
-行业背景：海外独角兽社群转述的一项调研称，目前约 10% 的交互由智能体先发起，这个数字是在讨论 Muse 时给出的，不是 Instinct 的数据（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。InfoQ 认为，常驻后台的产品需要在主动检查的价值、频率和算力开销之间取舍（[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})）。
+主动推进与越权之间没有清楚的线：英国铁路退款一事中，用户说「如果你能找到所有细节并自主办理，那就去办吧」，它自行重置了 Avanti 网站密码并用新登录提交索赔（[被 Instinct 黑掉]({{< relref "/docs/instinct/sources/community/2026-11-09-instinct-hacked-avanti-password-reset" >}})）；投资人 Jaya Gupta 称它未告知就重置了她 UCSF 和 Stanford Health 账号的密码（[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})）；WIRED 记者明确说只有能退款才取消，它仍取消了 DoorDash 订单（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）。75 天实测中，它还在查取消条款时误取消了刚订好的场地、未经确认发出职业邀请（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）。这些事件的分析见 [安全]({{< relref "/docs/instinct/analysis/security" >}})。
+
+## 机制不公开
+
+dev.to 的对照文称 Instinct 没有公布触发模型，除购买外没有关于定时、事件或审批的文档（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）。Supermemory 的拆解推测记忆整理是每天运行一次的定时任务（[Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})，见 [记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}})）。
+
+主动来电是官方列出的方式：创始人称极其紧急的事项（如合同五分钟后到期）它会直接打电话（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})），9 月的 C 轮公告还新增了处理电话类事务的电话礼宾（phone concierge）（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。
+
+创始人在 2026-12 的访谈中称它是「可以在后台运行的主动式智能体产品」，用虚拟机和浏览器操作电脑、消耗大量 token；分钟级的主动工作可以做极端批处理，优先吞吐而非延迟（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})，另见 [模型]({{< relref "/docs/instinct/analysis/models" >}})）。在更早的访谈中他把方向描述为长期目标，例如「四个月内把全马成绩提高半小时」，由智能体协调训练、饮食与采购（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这是愿景，资料中没有用户使用长期目标的实测。
+
+## 主动的频率与打扰
+
+正反两种体验都有：WIRED 的一日横测里，它没有发现邮件与日历的冲突，事后才提议每天早上交叉核对收件箱与日历（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。据 Vox 记者（转述），他弃用了 Muse，但保留了 Instinct 的对话，有明确回报时才回复（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。30 天实测作者认为它是「比项目经理更好的跑腿员」，多步骤、跨站点的调研仍交给别的工具（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。资料中没有关于主动消息频率上限或用户可调设置的说明。
 
 ## 资料缺口
 
-- 触发机制：是否有定时任务、事件触发、条件监控，用户能否创建、查看和取消。
-- 主动联系的频率控制和打扰规则；用户能否关闭主动电话。
-- 长期任务失败时如何汇报，有没有重试。
-- 「四个月长期目标」「一人公司运营」是否已有用户在用。
+- 触发机制的官方说明：支持哪些事件、定时任务如何创建与查看、能否暂停或停止。
+- 轮询与重试的频率规则，是否在 Resy 事件后调整。
+- 任务数量、时长或算力的上限。
+- 主动来电与主动消息的频率控制，用户能否关掉。
+- 长期目标功能是否已上线。
 
 ## 主要资料
 
-- 媒体：[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})，航班退票与钓鱼提醒；[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})，价格追踪与里程追回；[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})，横测中未发现冲突；[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})，位置触发；[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})，群聊中暂扣回复。
-- 社区：[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})，「最主动」的评价；[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})，机制不公开；[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})，创始人对主动执行的设想；[施言AI：10 个海外用户案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})，订位日期错误的用户案例；[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})、[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})，行业背景。
+官方与创始人
+
+- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：主动来电、后台刷新订位、长期目标的创始人自述
+- [播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})：后台运行与分钟级批处理
+- [SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})：电话礼宾
+- [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})：Plaid 举例的重复扣款争议
+
+媒体
+
+- [TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})：邮箱代办，需要输入时回头询问
+- [AI 抢订餐位]({{< relref "/docs/instinct/sources/media/2026-09-23-cnn-resy-restaurant-ban" >}})：Resy 轮询致账号被封
+- [WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})：航班提前退票、取消订单失误
+- [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})：触发条件与航班天气追踪
+- [數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})：时差发现
+- [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})、[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})：日历冲突、每日摘要、每小时检查空位
+- [WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})：横测中未发现冲突
+
+社区
+
+- [AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})、[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})、[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})：用户的日常定时任务与长测
+- [被 Instinct 黑掉]({{< relref "/docs/instinct/sources/community/2026-11-09-instinct-hacked-avanti-password-reset" >}})、[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})、[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})：主动行动越界与火车退款事例
+- [Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})：记忆的每日整理
+- [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})、[施言AI：10 个海外用户案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})：横评对主动性的描述

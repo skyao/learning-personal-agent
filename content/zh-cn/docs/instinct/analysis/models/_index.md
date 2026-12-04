@@ -2,54 +2,65 @@
 title: "Instinct：模型"
 linkTitle: "模型"
 weight: 70
-analyzedAt: 2026-11-15
-sourcesUntil: 2026-11-13
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-04
 description: >
-  Instinct 没有披露底层用哪些模型。创始人称自研了「混合推理与分发管线」，效果接近 Opus 5 级别，后台任务批处理使吞吐提高 3 到 8 倍，蒸馏与剪枝再省 30% 到 50%，并称这是坚持免费的前提。这些都是创始人自述，没有评测数据。
+  截至 2026-12-04，Instinct 没有披露底层模型；创始人称自研的混合推理与分发管线以远低于前沿模型 API 的成本接近 Opus 5 级别，这是免费策略的前提，未见独立验证。
 ---
 
 ## 概要
 
-- 底层模型没有披露。SiliconANGLE 只推断它基于计算机使用（computer use）范式。
-- 创始人称自研「混合推理与分发管线」，综合效能「极其逼近 Opus 5 级别」，成本远低于直接调用前沿模型 API。
-- 降本的两个手段：后台任务批处理和自研调度，单点吞吐提高 3 到 8 倍；针对专有场景的蒸馏与剪枝，再省 30% 到 50%。
-- 创始人把这套管线当作免费模式的前提：全部依赖前沿模型的同步调用，成本不可承受。
-- 以上数字都出自创始人的访谈和播客，资料库中没有第三方评测。
+- 底层模型未披露：媒体实测、条款解读和第三方对照表都写「未说明」，隐私政策只提「第三方 AI 模型提供商」，智能体本身也拒绝回答。
+- 创始人称核心壁垒是一套「综合效能极其逼近 Opus 5 级别」的混合推理与分发管线，成本远低于直接调用前沿模型 API。这是创始人自述，资料中没有独立评测。
+- 降本靠调度而非单一模型：后台任务批处理、自研推理架构调度、端到端蒸馏与剪枝。创始人把这套做法与免费模式直接挂钩。
+- 社区拆解推测回答模型「很可能是开源权重模型」，未证实。
 
-## 没有披露的底层模型
+## 底层模型没有披露
 
-资料库中没有任何一篇写明 Instinct 用的是哪家、哪个模型。SiliconANGLE 根据公司「像人类一样使用设备」的说法，推断其核心基于计算机使用范式，这是报道方的推断（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。潮涌AI 提到创始人 Noah Shinn 与姚顺雨合著过 Reflexion 论文，这是智能体领域较早的论文之一（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），但这说明的是创始人背景，不是产品用了什么模型。
+數位時代实测时写明官方「並未透露」所用模型，背后的技术细节不透明（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。11-24 的条款解读文章称：隐私政策写明信息会与「第三方 AI 模型提供商」共享，但没有点名；作者用新账号直接问智能体，它回答不能披露内部模型、基础设施和硬件的身份（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。Offhand 的五款对照表在 Instinct 的模型一栏写「未说明」，而 Muse、Dots、Duet 都列出了模型名（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。
 
-用户能否选择模型、是否按任务切换模型，资料都没有说明。
+Supermemory 拆解记忆系统时推测，Instinct 的回答模型「很可能是开源权重模型」，负责画像生成和后台整理的模型未知（[Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})）。这是社区推断。
 
-## 自研推理管线：创始人的说法
+创始人 Noah Shinn 是 Reflexion 论文第一作者（NeurIPS 2023 收录），數位時代和潮涌AI 都提到这一背景（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})、[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；资料没有把它与产品当前用的模型联系起来。
 
-创始人在 Z Finance 整理的访谈中称，Instinct 自研了一套「综合效能极其逼近 Opus 5 级别顶尖模型的混合推理与分发管线」，成本远低于直接调用前沿模型 API；如果全部依赖前沿模型 API，单次同步调用的成本不可承受，所以自研管线是个人智能体能免费普及的前提（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
+## 创始人所说的混合推理管线
 
-他给出的降本方式有两层（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）：
+据 Z Finance 整理的 Colossus 访谈，创始人称「最核心的技术壁垒之一」是一套成本极低、「综合效能极其逼近 Opus 5 级别顶尖模型」的混合推理与分发管线，内部对抗评测和真实留存指标上都能以远低于直接调用前沿模型 API 的成本跑出接近顶级的表现（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。11-24 的文章转述同一说法时指出，他「没有说明那是什么」（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-| 手段 | 创始人称的效果 |
+他给出的降本做法有三层（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）：
+
+| 做法 | 创始人所说的效果 |
 | --- | --- |
-| 后台任务批处理，加自研推理调度 | 单点吞吐提升 3 到 8 倍 |
-| 针对专有场景的端到端蒸馏与剪枝 | 再省下 30% 到 50% 冗余 |
+| 不需 200 毫秒内返回的后台任务，用空闲集群批处理异步运行 | — |
+| 批处理与自研推理架构的调度优化 | 单点吞吐提升 3 到 8 倍 |
+| 针对专有场景的端到端蒸馏与剪枝 | 各环节省出 30% 到 50% 的冗余 |
 
-Z Finance 另一篇写 Today AI 的文章转述了同一套说法：Instinct 自建「异构的混合推理与任务调度管线」，不全量依赖上游商业大模型的实时接口，后台任务推迟到低谷时段，用低价的点存算力异步批处理，同一份算力的吞吐提高 3 到 8 倍；文章称 Instinct 是在推理调度层寻找算力套利，对照的是 Meta 在预训练阶段给 Muse 埋入代理能力（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。该文称 Instinct 是这批产品里「最早在工程上尝试破局」的（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。
+Z Finance 的另一篇文章转述同一播客，补充后台任务被推迟到低谷时段、用价格极低的点存算力批处理，并认为若全量依赖上游商业大模型的实时接口，免费模式「几个月内就会被算力账单击穿」（资料作者观点，[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。创始人在访谈中给出的理由是：主动式智能体 90% 以上的 Token 消耗在后台，算力需求比被动式 AI 高两到三个数量级（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12-02 的播客中他称服务成本「每三个月 10 倍」地下降，手段之一是对几分钟内完成即可的主动式工作做极端的批处理（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。运行环境一侧的成本与限制见 [运行环境]({{< relref "/docs/instinct/analysis/runtime" >}})。
 
-推断：「接近 Opus 5 级别」很可能指的是多个模型组合后的任务表现，而非单个自研模型的能力，因为访谈说的是「混合推理与分发管线」。资料没有说明对比用的任务和指标，这句话不能当作能力评测结论。
+推断：从「蒸馏与剪枝」「针对专有场景」的说法和社区的开源权重推测看，Instinct 可能是在开源或第三方模型上做了任务专用的蒸馏，再按任务紧急程度分流到不同的推理路径；「接近 Opus 5」的口径、测试集和对照条件都没有公开，不能当作模型能力的证据。
 
-## 成本的外部估算
+## 第三方比较
 
-行业资料里与 Instinct 有关的成本数字只有一条：海外独角兽社群讨论转述从业者的估计，Muse 和 Instinct 每名用户每天约需 1 到 5 美元，未给出处（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。同一讨论认为，掌握自有模型和算力的厂商可以通过蒸馏小模型进一步控制成本（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。甲子光年转述 a16z 的估算，充分使用的个人智能体每用户每天成本可能高达 20 美元（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。
-
-算力采购和开放节奏见 [运行环境]({{< relref "/docs/instinct/analysis/runtime" >}})，免费模式与商业化见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})。
+明义价值观称 Dots 依托 GPT-6 Astra，任务成功率与稳定性比 Muse、Instinct「更胜一筹」，未给出实测数据（社区观点，[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})）。资料中没有把 Instinct 的模型与其他产品放在同一评测下比较的内容；实测表现见 [实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}})。
 
 ## 资料缺口
 
-- 底层用了哪些模型，是否有自训或微调的模型。
-- 「接近 Opus 5 级别」的对比任务、指标和测试方。
-- 实际的单用户推理成本，以及批处理对响应速度的影响（Top5Apps 只提到满负荷时回复变慢）。
+- 底层模型的名称、来源（自研、开源权重、第三方 API）与按任务切换的方式。
+- 「接近 Opus 5 级别」的评测口径与结果。
+- 隐私政策所说「第三方 AI 模型提供商」是哪些公司，数据如何共享。
 
 ## 主要资料
 
-- 媒体：[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})，转述播客中的推理调度与点存算力；[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})，计算机使用范式的推断；[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})，a16z 成本估算。
-- 社区：[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})，创始人对推理管线和降本数字的自述；[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})，每用户每天 1 到 5 美元的估计；[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})，创始人背景。
+媒体
+
+- [數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})：官方未透露模型、创始人学术背景。
+- [播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})：12-02 创始人谈降本速度与批处理。
+- [Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})：点存算力批处理与「算力账单击穿」观点。
+
+社区
+
+- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：混合推理管线、降本三层做法、后台 Token 占比。
+- [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：隐私政策的第三方模型提供商、智能体拒答模型。
+- [Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})：开源权重模型的推测。
+- [五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：对照表模型栏「未说明」。
+- [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})：创始人背景、第三方比较观点。

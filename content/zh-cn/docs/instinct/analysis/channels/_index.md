@@ -2,69 +2,122 @@
 title: "Instinct：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-11-15
-sourcesUntil: 2026-11-13
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-04
 description: >
-  Instinct 没有独立 App，官网口号是「没有新的界面」：用户通过 iMessage、短信、WhatsApp、电话和邮件与它交流。2026-09 先后加入专属邮箱、可信网络和代打电话（Concierge），2026-10-05 加入群聊。纯消息的形态有人称「做对了」，也有人称「无法接受」。
+  Instinct 不做独立 App，入口是 iMessage、WhatsApp、短信、电话和邮件，另有网页工作区；它有自己的 iPhone、WhatsApp 账号和邮箱，以自己的身份对外联系；10 月起可进群聊、与他人的 Instinct 协作。纯消息形态在评测中两极分化，WhatsApp 渠道还握在竞争对手 Meta 手里。
 ---
 
 ## 概要
 
-- 入口是现有的通信渠道：iMessage、短信、WhatsApp、电话、转发邮件；另有网页工作区 app.instinct.com。创始人称超过 50% 的核心流量不在 iMessage 上。
-- 对外以自己的身份行动：有专属电话号码和邮箱（2026-09），2026-09-16 推出代打电话的 Concierge，可以给餐厅、牙医、有线电视公司打电话。
-- 2026-10-05 推出群聊：可以把 Instinct 拉进朋友群，没注册的人也能用；群组 Instinct 与个人账户隔离。群聊上它早于 Muse。
-- 「没有界面」的评价两极：WIRED 的 Zoë Schiffer 称它「把形态做对了」，同刊 Reece Rogers 称「仅靠短信」是无法接受的缺陷；还有人指出不容易看到它在做什么。
-- 创始人称渠道只是「水管」，不担心被 WhatsApp 或 iMessage 封锁；资料中没有渠道方限制它的报道。
+- **消息应用就是界面。** 官网称「没有新的界面」，用户通过 iMessage、WhatsApp、短信、电话和邮件联系它；另有网页工作区（app.instinct.com）管理连接与设置。各资料对渠道的列法不一，有的提到 Mac 应用或「自己的应用」，有的称「完全没有应用」。
+- **智能体有自己的身份。** 创始人称 Instinct 背后是一台 iPhone，它有 WhatsApp 账号和邮箱地址；2026-09 起发放专属邮箱，用于注册账号、联系商家；Concierge 电话代办 09-16 起分批开放。
+- **从一对一走向多人。** 「可信网络」让用户的 Instinct 与家人、同事的 Instinct 协作；群聊 10-05 进入早期访问，据官方帖 10-27 起 iMessage 群聊向全部用户开放，群组有自己的 Instinct，不接触成员的个人数据。
+- **对话即审批。** 没有弹窗式的审批界面，用户在消息里回复什么，它就据此行动；这让界面极简，也让用户看不清它在做什么。
+- **评价两极，渠道受制于人。** The Verge、Android Authority 称赞它像真人一样回消息；WIRED 称纯短信是「无法接受的缺陷」，Business Insider 嫌订一份沙拉要 9 条短信。WhatsApp 属于 Meta，11-01 它曾在 WhatsApp 上停止回复，创始人称是付款配置错误。
 
-## 没有 App：消息、电话和邮件
+## 没有独立 App：用户从哪里找到它
 
-官网写着「没有新的界面。你可以给它发短信或打电话」，入口按钮指向网页工作区 app.instinct.com；公司没有博客、帮助中心或文档站，公告主要发在 X（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。创始人在访谈中称，用户通过短信、电话、转发邮件与它交互，超过 50% 的核心流量不在 iMessage 上（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Android Authority 写的是可通过 WhatsApp、iMessage 以及自己的应用使用（[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})），这里的「自己的应用」与官网的网页工作区是否是同一个东西，资料没有说清。
+官网的说法是「没有新的界面。你可以给它发短信或打电话」；2026-11-28 首页底部的三个入口换成一个「Text Instinct」，指向网页工作区的登录页（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。创始人在 12-02 的访谈中描述得更具体：它有一部手机，因为是 iPhone，所以能用 iMessage 给用户发短信；它有一个 WhatsApp 账号；想发邮件也可以，因为它有邮箱地址；「它不是一个超级 App」（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
-创始人对不做 App 的解释是：用户不应为了用 AI 去学一个新软件（据明义价值观转述，[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})）。他还称一些极客用户只用全局语音与它交互，他自己把它绑在 iPhone 的 Action Button 上，AirPods 也能承载近场语音交互（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
+各资料列出的渠道：
 
-创始人称排版上「极度克制」：前 30% 的篇幅交代关键决策点，细节折叠，把可理解性放在能力之前（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Android Authority 作者注意到它用表情符号回复、会对消息做出反应，写法像人（[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）。创始人否认要做《Her》式的拟人关系，产品名也有意不用人名（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；海外独角兽社群的讨论把它作为「基于 iMessage、没有明确角色形象」的例子，与 Muse 对照（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。
-
-## 以自己的身份对外：邮箱、电话、可信网络
-
-2026-09 的几项更新让 Instinct 有了独立的对外身份：
-
-| 日期 | 功能 | 资料 |
+| 资料 | 日期 | 列出的渠道 |
 | --- | --- | --- |
-| 2026-09-09 前后 | 助理专属邮箱，用于注册和管理账号、联系商家 | [TechCrunch：短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})、[TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}}) |
-| 2026-09-09 前后 | 可信网络：用户的 Instinct 可以联系他人的 Instinct 协调日程 | [TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})、[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
-| 2026-09-16 | Instinct Concierge：代打电话，早期体验 | [TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}}) |
+| [TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}}) | 2026-08-24 | 短信；通过短信、WhatsApp 呼叫 |
+| [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}}) | 2026-09-27 | WhatsApp、iMessage、电话；另有 Mac 应用 |
+| [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}}) | 2026-10-09 | iMessage、WhatsApp、邮件；凡能收发短信处（CarPlay、手表）都可用 |
+| [Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}}) | 2026-10-17 | WhatsApp、iMessage 以及「自己的应用」 |
+| [Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}}) | 2026-11-25 | 短信和电话 |
+| [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) | 2026-11-24 | WhatsApp、iMessage 或 Telegram |
+| [5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) | 2026-12-04 更新 | 「完全没有应用」，通过 iMessage、WhatsApp 与电话工作 |
 
-TechCrunch 引用创始人的 X 帖，Concierge 是「white glove」服务，能打电话、订不接受在线预订的餐厅、排牙医的取消名单、处理有线电视账单问题，先向部分用户开放，之后逐步全量（[TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})）。C 轮公告把它描述为处理需要打电话的高端预订、医生预约、取消服务和账单的电话礼宾（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。同一天 Muse 扩大了外呼测试，TechCrunch 称两家在这一点上「已经持平」（[TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})）。
+iMessage、WhatsApp、电话三项是各资料的共同部分，邮件与网页工作区有官方或实测出处（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})、[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})、[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。Mac 应用、「自己的应用」、Telegram 各只有一篇资料提到，其中 Telegram 仅 [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 一文这样写，库中其他资料都没有这一说法；这些说法与官网「没有新的界面」的表述如何对应，资料无法判断。所谓「自己的应用」可能指网页工作区，这是推断。
 
-各资料的日期不完全一致：Top5Apps 记可信网络为 9 月 9 日、Concierge 为 9 月 16 日（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），TechCrunch 的邮箱报道也在 9 月 9 日前后，SiliconANGLE 则把这些功能放在 9 月 28 日的公告中（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。推断：9 月 28 日是融资公告对已有功能的汇总，不是上线日期。
+创始人称超过 50% 的核心流量不在 iMessage 上，渠道「只是水管」，护城河是端到端执行能力与用户信任；他还说相当比例的极客用户纯用语音交互，他自己把 Instinct 绑在 iPhone 的 Action Button 上，并设想用 AirPods 做常开的近场音频（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这些是创始人自述。數位時代在台湾的实测记录了语音转文字的错误，「10月」被听成「4月」，「箱根」被听成「申根」，它在日期处会先停下确认（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。
 
-## 群聊
+## 智能体自己的邮箱、号码与电话
 
-TechCrunch 2026-10-05 报道，早期访问用户可以把 Instinct 加入朋友群聊，用于规划旅行、抢活动门票、组织拼车、安排感恩节谁带什么；群里没注册 Instinct 的朋友也能使用，「新加入的 Instinct 会为整个群组工作」。功能先向早期访问用户开放，「很快」扩展到所有用户；想试用可以直接请自己的 Instinct 把自己加入名单（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。
+**专属邮箱。** TechCrunch 2026-09-09 报道，Instinct 向所有人发放专属邮箱，智能体可以创建并运营自己的账号、联系商家、注册服务，不占用用户的收件箱；最早的用户保留了部分地址，其他人到 mail.instinct.com 领取（[TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})）。TechCrunch 同时指出，这会让商家更难判断「究竟在和谁打交道」（[TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})）。AI by Aakash 的实测中，它用自有邮箱处理播客预约的往来，只在需要时提醒作者（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。Datawhale 的综述把 Instinct 与 Cue 等并列为「用独立邮箱、电话或支付工具区分行动身份」的一类（[Datawhale：Personal Agent 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。
 
-报道转述创始人在 X 上的说明：个人 Instinct 连接群组的 Instinct 前会先征求许可，用户可以选择信任哪些群组并随时撤销；群组 Instinct 与个人账户隔离，无法访问个人账户（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。报道称群聊上 Instinct 领先于 Muse，后者当时还没有群聊功能（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。
+一位 30 天用户记录，它代发的邮件末尾带落款「与我的 Instinct 合作起草」，类似「由我的 iPhone 发送」（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。资料没有说明这一落款是默认设置还是可关闭。
 
-## 纯消息形态的两种评价
+**电话。** 2026-09-16 Shinn 在 X 上宣布 Instinct Concierge，定位为处理「高接触」案例的白手套服务：给不接受在线预订的餐厅订位、排牙医的取消名单、处理有线电视账单，先以早期体验开放给部分用户（[Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})）。數位時代的记者到 10-02 仍未获得这项功能，助理表示无法拨出，也没有可拨入的号码（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。AI by Aakash 的实测里，它在 iMessage 里接下请求、打电话，再回到同一聊天确认（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。2026-12 的一篇八款对照把它的工作侧重写为「电话沟通与生活服务协调」（[8 款私人助理差异]({{< relref "/docs/industry/sources/community/2026-12-01-personal-agent-eight-assistants" >}})）。
 
-WIRED 的 Zoë Schiffer 认为 Instinct「把形态做对了」：没有开放的输入框，只有 iMessage、WhatsApp 和几个提示（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）。同刊 Reece Rogers 在 2026-10-27 的横评中却把它评为「最烦人」，理由是「仅靠短信这一点对我来说像是一个无法接受的缺陷」，还对它用表情（如苦脸）回应感到恼火（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。明义价值观转述这篇横评时指出，极简交互对一部分人有吸引力，但不容易观察智能体在做什么（[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})）。
+## 群聊与 Instinct 之间的协作
 
-一位美国投资人认为消息入口限制了他的使用，但在只允许发消息的航班上，WhatsApp 入口反而派上了用场（[特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。
+| 日期 | 事件 | 资料 |
+| --- | --- | --- |
+| 2026-09-09 | 可信联系人（Trusted Person）网络：Instinct 可与家人的 Instinct 协调 | [5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
+| 2026-09 | 用户可把他人加入可信网络，让自己的 Instinct 联系对方的 Instinct 处理某些任务 | [Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}}) |
+| 2026-09-28 | C 轮公告提到「信任网络」：与可信朋友、同事的 Instinct 协调计划，直接交换 PDF、图片和表格 | [SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}}) |
+| 2026-10-05 | 群聊进入早期访问：可把 Instinct 加进朋友群聊，群里的朋友不必是 Instinct 用户 | [TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}}) |
+| 2026-10-27 | 官方帖：iMessage 群聊向全部用户开放 | [群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}}) |
 
-推断：评价的分歧主要来自用户想不想看过程。只想交代结果的人觉得消息足够；需要核对它做了什么的人，会碰到没有界面、无法观察的问题，这与 [安全]({{< relref "/docs/instinct/analysis/security" >}}) 中的越权发送问题相关。
+官方帖写明，群组有自己的 Instinct，「只知道群聊里的内容，不知道任何人的账户或数据」；需要某位成员的个人事项时，经由该成员的个人 Instinct，并先向其确认（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。这篇帖子来自 LinkedIn，只显示相对时间，资料页按此前记录的全量开放时间与二手转述把日期填为 10-27（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。TechCrunch 列举的用途有旅行规划、抢票、拼车、感恩节分工，并指出 Meta 的 Muse 当时还没有群聊功能（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。
 
-## 渠道风险
+实际使用中，一位用户让自己的 Instinct 与丈夫的 Instinct 直接对话协调日程，省掉了一场 14 条消息的群聊（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。创始人在访谈中设想朋友之间的 Instinct 按细粒度权限联动，比如结合 Spotify 收听偏好选演出（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
 
-被问到如果被 WhatsApp 或 iMessage 封锁怎么办时，创始人回答渠道只是「水管」，护城河是端到端执行和用户信任（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。资料库中没有渠道方限制 Instinct 的报道，也没有它接入各渠道的方式（如 iMessage 用的是什么号码体系）的说明。中金认为，独立助手缺少有足够流量的获客入口，需要靠明确的成果建立首次信任（[中金：消费级 AI 的破晓时分]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。
+群聊里的第三方数据由条款处理：一篇解读条款的社区文章称，把 Instinct 加进群聊即授权它处理群成员写下的内容，取得许可的责任在用户，Instinct「可能」告知成员它是 AI 助手（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})，见[隐私]({{< relref "/docs/instinct/analysis/privacy" >}})）。
+
+## 对话即审批与消息风格
+
+一篇对照文章概括：Muse 等有应用的产品会弹出审批界面，而对 Instinct 来说，「对话本身就是审批」（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。數位時代的实测中，三笔日元付款每一笔都需要记者明确回复确认（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）；Gadgets Now 记者记录它在分享号码、发消息前都等确认（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。审批的规则与例外见[安全]({{< relref "/docs/instinct/analysis/security" >}})。
+
+消息风格是产品设计的一部分。创始人称排版按用户的阅读习惯组织，重要信息放在句子前半部分，邮箱、链接、编号这类需要复制的内容单独发一条（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。它会用表情符号、对用户的消息点回应、发语音消息（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）；创始人称人格定位是「极高情商」的执行官，不做拟人化的亲密关系（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。钱包通行证无法经 WhatsApp 发送时，它改用 PDF 发登机牌（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。
+
+## 纯消息形态的评价
+
+| 资料 | 评价 |
+| --- | --- |
+| [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}}) | 「始终只隔一条短信」；要么理想、要么瘆人，「两者都有一点」 |
+| [Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}}) | 回复用表情、会点回应，几次几乎忘了在和 AI 说话 |
+| [WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}}) | 纯短信是「无法接受的缺陷」，离它代办的事太远；被指出漏掉日程冲突时它回了个苦脸表情，记者感到恼火 |
+| [BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}}) | 邮件与短信混在一起；在笔记本上发短信有时显示失败；订一份沙拉用了 9 条短信 |
+| [特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}}) | 投资人 Puranik 称只有消息入口限制了自己的使用，四款里用得最少；但在只能发消息的航班上 WhatsApp 派上了用场 |
+| [明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}}) | 不做 App 说得通，也可能是资源有限的取舍；Muse 常用的富媒体卡片它做不了 |
+
+国内的综述多把这一形态当作 Instinct 的核心差异：潮涌AI 称「没有 App，短信、iMessage、WhatsApp、电话就是全部界面」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），飞雪谈AI 称它不需要下载 App、像联系真人一样沟通（[飞雪谈AI：对比分析与趋势]({{< relref "/docs/industry/sources/community/2026-10-16-feixue-personal-agent-comparison" >}})），生活有变量称它试图在用户决定打开哪个服务之前「先接到那一句要求」（[生活有变量：大厂的防守战]({{< relref "/docs/industry/sources/community/2026-10-30-shenghuoyoubianliang-big-tech-defense" >}})）。
+
+## WhatsApp 渠道的依赖
+
+WhatsApp 属于 Meta，而 Meta 的 Muse 是 Instinct 的直接竞争者。一篇社区文章整理了相关背景：Meta 禁止通用聊天机器人使用 WhatsApp Business API 的规定于 2026-01-15 生效，3 月在意大利、巴西等地的监管压力下改为按消息收费，2026-06-09 欧盟委员会以临时措施要求 Meta 在欧洲经济区为竞争对手的 AI 助手恢复免费接入，Meta 已上诉（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+
+同文记录：2026-11-01 Instinct 在 WhatsApp 上停止回复，智能体告诉用户是 WhatsApp Business 账号的账单问题，创始人称是一处配置错误中断了向一家服务提供商的付款；同期有用户报告注册 Instinct 后 WhatsApp 账号被封，两件事的关联未确认，Meta 未置评（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+
+推断：iMessage 一侧依赖的是一台 iPhone 账号（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})），WhatsApp 一侧依赖 Business 账号与 Meta 的政策，两条主渠道都不在 Instinct 自己手里。创始人「渠道只是水管」的说法（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）可以理解为对这一风险的回应，但资料里没有 Instinct 关于渠道备份或迁移的具体说明。
 
 ## 资料缺口
 
-- 网页工作区 app.instinct.com 和「自己的应用」能做什么，与消息渠道如何分工。
-- 接入 iMessage、WhatsApp 的技术方式，以及渠道方的态度。
-- Concierge 和群聊是否已全量开放。
-- 电话通话中 Instinct 如何自我介绍，是否告知对方是 AI。
+- 官方的渠道清单：Mac 应用、Telegram、网页工作区各自的功能与开放状态。
+- 智能体电话号码的形态（专属号码、能否接听来电），Concierge 是否已向全部用户开放。
+- 各渠道的地区限制与费用，WhatsApp 与 iMessage 用户的比例。
+- 11-01 WhatsApp 中断的官方说明，以及注册后 WhatsApp 账号被封的报告是否属实。
+- 群聊在 WhatsApp 上是否可用（官方帖只写 iMessage 群聊）。
+- 代发邮件落款是否可关闭。
 
 ## 主要资料
 
-- 官方：[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})，「没有新的界面」与网页工作区。
-- 媒体：[TechCrunch：Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})，Concierge 与邮箱；[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})，群聊；[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})，C 轮公告中的电话礼宾与可信网络；[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})、[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})，两种评价；[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})，入口与回复风格；[TechCrunch：短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})，专属邮箱。
-- 社区：[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})，创始人对无界面的解释；[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})，功能日期；[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})、[特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})、[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})、[中金：消费级 AI 的破晓时分]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})，第三方评价。
+**官方**
+
+- [官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})：「没有新的界面」与网页工作区入口。
+- [群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})：iMessage 群聊全面开放与群组 Instinct 的数据边界。
+
+**媒体**
+
+- [播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})：创始人描述 iPhone、WhatsApp 账号与邮箱，消息排版原则。
+- [TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})：专属邮箱。
+- [Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})：Concierge 电话代办与可信网络。
+- [TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})：群聊早期访问。
+- [數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})：中文语音与电话功能的实测。
+- [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})、[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})、[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})：纯消息形态的不同评价。
+- [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})：渠道列法（含 Mac 应用）与确认习惯。
+
+**社区**
+
+- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈渠道、语音与人格定位。
+- [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：WhatsApp 依赖、11-01 中断、群聊条款，及 Telegram 的说法。
+- [Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})：Instinct 之间协调日程、代发邮件落款。
+- [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})：对话即审批。
+- [AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})：自有邮箱与电话的实测。
+- [特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})：投资人使用体验。

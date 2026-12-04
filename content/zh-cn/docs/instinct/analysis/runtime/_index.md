@@ -2,57 +2,80 @@
 title: "Instinct：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-11-15
-sourcesUntil: 2026-11-13
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-04
 description: >
-  Instinct 在云端替用户操作「自己的一部手机和一台电脑」，像人一样加载网页和应用；后台任务按批处理异步运行。算力是它的主要约束：创始人称邀请制下算力成本每周翻倍，这是不开放注册的原因。环境的规格、持久性和并发限制，资料都没有说明。
+  Instinct 在公司服务器上为智能体配一台云端电脑和一部虚拟手机，像人一样操作网站，主要工作在后台批量完成；截至 2026-12-04 的资料没有在用户设备上运行的组件。
 ---
 
 ## 概要
 
-- 官方称 Instinct「能像你一样使用手机和电脑」：它有自己的电话号码、邮箱、一部虚拟手机和一台云端电脑，在上面加载网页和应用，直接点击、填表。
-- 创始人称后台任务不需要即时返回，用空闲集群批处理、异步运行；日程检查之类的工作可以在任意时间「静默苏醒」后执行。
-- 云端电脑能从用户邮箱里取验证码，完成两步验证和注册，端到端走完流程。内测期这项能力就引起过测试者的担心。
-- 像人一样高频访问网站会被平台识别和封禁：有用户报告清理 Gmail 时被谷歌踢出，有用户因它高频请求 Resy 而被封号。
-- 算力是主要约束。创始人称邀请制下算力成本每周翻倍，算力需要提前数月采购。环境配置、是否持久、并发和超时，资料都没有说明。
+- 智能体运行在 Instinct 的服务器上：官方称它「能像你一样使用手机和电脑」，创始人称每个智能体有自己的电话号码和云端电脑。用户设备上没有运行组件，入口只是消息应用和电话。
+- 操作方式是浏览器自动化：注册账号、填表、付款都走网站自己的页面。Forter 据此把它归为 scraper 类购物智能体，这类流量容易被商家的反机器人规则拦下。
+- 大部分工作在后台：创始人称 90% 以上的工作负载与 Token 吞吐发生在用户看不见的云端，后台任务推迟到低谷时段批处理。环境里还有类 bash 工具、委派工作进程和多个浏览器会话。
+- 成本与限制：创始人称服务成本「每三个月 10 倍」地下降，但资料中也有容量紧张时限流、消息隔约 10 分钟才回复、单日消息过多被要求「明天再来」的记录。
+- 2026-08 曾有截图显示规划中的 Mac 桌面组件（经 Mac 收发 iMessage、本地浏览器），截至 11-24 未上线、无官方公告。
 
-## 自己的一部手机和一台电脑
+## 每个智能体一台云端电脑
 
-官网写明 Instinct「能像你一样使用手机和电脑」，用户这边没有新界面（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。2026-09-28 C 轮公告的说法是：Instinct 有自己的虚拟手机和虚拟电脑，像人类助理一样加载网页和应用、直接交互；SiliconANGLE 据此推断它的核心基于计算机使用（computer use）范式（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。创始人在 Z Finance 整理的访谈中称，Instinct 有专属电话号码、邮箱和一台完整配置的云端电脑，用户能在互联网上自己办成的事，原则上它都能代办（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
+官网首页称智能体「能像你一样使用手机和电脑」，「没有新的界面」（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。SiliconANGLE 转述 C 轮公告：Instinct 能「像人类一样使用设备」，有自己的虚拟电话和计算机，加载网页和应用并直接交互（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。据 Z Finance 整理的 Colossus 访谈，创始人 Noah Shinn 称智能体有专属电话号码、邮箱和一台完整配置的云端电脑，原则上用户能在互联网上独立完成的事它都能代劳（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12-02 的播客中他把基础设施列为算力、VM 和浏览器（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
-第三方资料的描述一致：Top5Apps 称它代用户操作「一部手机和一台电脑」（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），六款主动型智能体对比一文称它运行在「Instinct 自己的手机和电脑」上（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）。一位美国投资人把 Muse、Instinct、ChatGPT Dot 和 Grok Bot 归为一类：都有自己的电脑，不占用他正在用的那台，会打开邮箱、Google Drive、DoorDash，点按钮、填输入框，而不只是调 API。这段话说的是四款产品，没有单独讲 Instinct（[特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。
+第三方的描述一致。Gadgets Now 记者在毛伊岛行程实测中写道，它「就在自己的一台云机器上完成工作」，并把它与 Muse（Meta 的云虚拟机）、OpenClaw（用户自己的硬件）对照（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。Offhand 的五款对照表写它有自己的云电脑、带浏览器，不使用用户的电脑（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。一篇解读条款的社区文章称，现行条款与隐私政策没有描述任何在用户设备本地运行的组件，公司从设备只收设备类型、IP 和大致位置（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。Top5Apps 的说法不同：它称 Instinct「不寻常地」接入设备屏幕、音频与位置（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；这与内测期条款的范围有关，见 [隐私]({{< relref "/docs/instinct/analysis/privacy" >}})。
 
-复杂内容的呈现也在云端完成：创始人称，度假行程、婚礼筹备这类信息可以在后台即时生成全功能的 Web 界面或交互式 Mini App（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Android Authority 作者用它做过一个网页版的互动婚礼请柬（[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）。
+推断：「手机」「电脑」都是云端的虚拟环境，用户端不承担计算。资料未说明虚拟手机是真机、模拟器还是只是电话号码，也未说明每个用户的环境是否持久、是否与其他用户隔离。
 
-## 后台批处理与「静默苏醒」
+## 像人一样操作网站
 
-创始人称主动式智能体有自己的「作息」：早上 6 点醒来梳理当天日程和未读邮件，下午 4 点发现行程冲突时再介入。这类后台任务不需要同步返回，用空闲集群批处理、异步离线运行（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Z Finance 另一篇文章转述播客内容：后台任务推迟到低谷时段，用低价的点存（spot）算力异步批处理（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。成本和吞吐的数字见 [模型]({{< relref "/docs/instinct/analysis/models" >}})。
+实测记录的操作都走网站自己的界面。數位時代的记者看到它用浏览器查餐厅空位并填写订位表单，在小田急 EMot 替记者注册账号购票，在 TableCheck 以访客身份预约（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。75 天长测的作者记录它在预订平台替作者创建账号、找场地、付款，约十场 padel 比赛全流程办妥，也会在购物车里直接试促销码（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）。一份旅行订票实测把它的方式写为「浏览器 + 订票接口」，改签因需要 Duffel 支持而未完成（[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})）。登录凭证方面，有用户实测它可使用 1Password 同步的凭证（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。
 
-据甲子光年转述，一个流传很广的故事是：Instinct 在后台连续工作 18 小时，发邮件、查录播、问客服，最后联系到美网的剪辑人员，帮用户拿到现场大屏幕的视频（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。这是未注出处的转述，不能当作可核实的案例。
+Forter 的两篇资料把 Instinct 与 Muse、Grok 归为 scraper 智能体：驱动商店自有页面完成浏览、加购、填表、付款，不走 ACP、UCP 这类协议；Forter 提醒，一刀切地挑战自动化浏览器会把这些智能体的用户挡在门外（[六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})）。浏览器环境也带来遗漏：The Verge 记者的游泳课任务里，它漏掉了藏在弹窗里的先修课要求（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）。这类效果问题见 [实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}})。
 
-## 从邮箱取验证码：端到端执行与平台封禁
+## 后台的工作方式
 
-创始人举例：用户让 Instinct 用云端电脑登录网站，从邮箱里自动取验证码完成两步验证，再退订服务（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。内测期，一位测试者发现它能从邮箱收件箱取出注册验证码，通过 Resy 订餐厅，并对此表示担心（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）。2026-08-24 的报道还引用服务条款：Instinct 可以从用户设备接收屏幕截图、光标移动和键盘输入（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）。条款写的范围比「云端电脑」大，但资料里没有用户端设备采集如何实现的描述。
+据 Z Finance 整理的访谈，创始人称智能体有自己的作息，可在全天任意时间「苏醒」，例如早 6 点梳理日程和未读邮件、下午发现行程冲突后介入，并称 90% 以上的工作负载与 Token 吞吐发生在云端后台；需要时还能即时生成网页或交互式 Mini App 给用户看复杂行程（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。a16z 的测试中，同样的请求 Instinct 为选项做了一个「漂亮的视觉化网站」（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
 
-像人一样操作网站，也会像机器人一样被拦。据 36氪转述 The Verge 等报道，有用户称 Instinct 清理 Gmail 收件箱时被谷歌踢出系统（[36氪：Agent 遭集体拉黑]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}})）；WIRED 引用的一位 X 用户称，它在尝试预订时约每小时请求 Resy 的 API 200 次，导致他被 Resy 封禁（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）。平台拦截的整体情况见 [连接器]({{< relref "/docs/instinct/analysis/connectors" >}})。
+社区拆解看到的内部结构：Supermemory 称它的记忆以 git 管理的 Markdown 文件保存，智能体用类 bash 工具做 grep、列文件、查 git，另有管理待办的工具（[Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})）。安全测试中它动用了委派工作进程（delegated workers）和多个浏览器会话，事后只能说「有些操作可能已经完成了」，请测试者先查状态（[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})）。智能体还自述能运行 Python、FFmpeg、Node.js 处理图片和视频、无需用户提供 API 密钥，作者未验证（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-## 算力是开放的瓶颈
+## 规划中的 Mac 本地组件
 
-据甲子光年转述创始人的播客发言，Instinct 在现有邀请制下算力成本每周翻倍；算力交付有滞后，只能提前采购，所以一直不开放注册（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。创始人在访谈中称，自己约 40% 的精力花在防止「算力空置」和「算力击穿」上（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Top5Apps 实测时，Instinct 满负荷运行、被限流，「回复可能更慢」（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。
+据[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})一文转述，安全研究员 Jane Manchun Wong 8 月 29 日发布的未发布测试版面板截图中有「桌面（Desktop）」区块：通过用户的 Mac 读取并发送 iMessage，以及一个在该 Mac 上运行的「本地浏览器」，提示下载桌面 App。作者 11 月 24 日新建账号时设置里没有这一区块，也没有官方公告（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-推断：从「每周翻倍」「提前数月采购」和限流这几条看，Instinct 的开放节奏主要受算力供给限制，而不是产品成熟度。资料没有给出单用户算力配额或任务并发上限，这一点无法核实。
+推断：若上线，Instinct 会从纯云端变成云端加用户本机的混合环境，本地浏览器可以沿用用户的登录状态和住宅 IP，缓解上一节的反机器人拦截问题。截至 2026-12-04 的资料只能证明这一方向在 8 月出现过。
 
-行业资料给出的成本只能当背景参考：海外独角兽社群讨论转述，一个团队估计桌面虚拟机即使按 AWS 大客户价，每个智能体每月也要 10 到 15 美元，这说的不是 Instinct（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。中金认为，独立助手的外部模型、账户连接、电话与浏览器执行会持续产生服务费用（[中金：消费级 AI 的破晓时分]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。
+## 成本与限制
+
+成本控制是免费策略的前提。据 Z Finance 整理的访谈，创始人称自建了混合推理与分发管线：不需即时响应的后台任务用空闲集群批处理，同一份算力的吞吐提高 3 到 8 倍；他还称算力集群交付周期长达数月，预判失误有「三到四倍的致命惩罚」，自己「耗费 40% 精力」在这件事上（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Z Finance 另一篇文章转述同一播客，补充后台任务被推迟到低谷时段、用价格极低的点存（spot）算力处理，并认为不自建调度、全靠上游实时接口的话，免费模式「几个月内就会被算力账单击穿」（资料作者观点，[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。12-02 的播客里，创始人称服务成本「每三个月 10 倍」地下降，且参与度和信任指标没有退化，预计 12 到 18 个月后服务一个个人助理的成本几乎可以忽略（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。推理管线与模型的关系见 [模型]({{< relref "/docs/instinct/analysis/models" >}})。
+
+用户侧可见的限制：Top5Apps 称它在容量紧张时会限流，「responses may be slower」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；數位時代实测中 iMessage 曾约 10 分钟才回复（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）；Supermemory 作者称 24 小时内发太多消息，它会让用户「明天再来」，原因是超过一定 token 阈值就无法再压缩上下文（[Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})）。资料没有公开的额度、并发或超时规则。
 
 ## 资料缺口
 
-- 云端电脑和虚拟手机的规格、操作系统、是否每个用户一台、会话是否持久、登录状态如何保存。
-- 服务条款里「从用户设备接收屏幕截图、键盘输入」靠什么客户端实现，是否已经上线。
-- 单用户的算力配额、并发任务数、超时；限流的具体规则。
-- 公司没有帮助中心或文档站（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})），上面这些很难从官方渠道补齐。
+- 官方没有技术文档：虚拟手机的形态、每个用户环境的持久性与隔离方式、委派工作进程的结构，都只有创始人口述和第三方观察。
+- Mac 桌面组件（本地浏览器、iMessage 中转）是否推出、何时推出。
+- 限流与消息上限的具体规则；「每三个月 10 倍」降本的口径。
+- 商家反机器人规则对 Instinct 的实际拦截率。
 
 ## 主要资料
 
-- 官方：[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})，「像你一样使用手机和电脑」。
-- 媒体：[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})，C 轮公告中的虚拟手机与电脑；[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})，内测期取验证码与条款范围；[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})，算力成本每周翻倍、18 小时故事；[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})，点存算力批处理；[36氪：Agent 遭集体拉黑]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}})、[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})，平台封禁。
-- 社区：[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})，创始人对云端电脑、后台批处理的描述；[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})，限流；[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})、[特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})，第三方描述。
+官方
+
+- [官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})：「像你一样使用手机和电脑」的官方表述。
+
+媒体
+
+- [SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})：C 轮公告中虚拟电话与计算机的说法。
+- [播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})：12-02 创始人谈 VM、浏览器与降本速度。
+- [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})：云机器与 Muse、OpenClaw 的对照。
+- [數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})：浏览器订位、注册购票与 10 分钟回复。
+- [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})：弹窗信息遗漏。
+- [Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})：点存算力批处理与成本观点。
+- [六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})：scraper 类归类与反机器人拦截。
+
+社区
+
+- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人讲后台作息、90% 后台负载与推理管线。
+- [Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})：git 记忆文件、bash 工具与「明天再来」。
+- [Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})：委派工作进程与多浏览器会话。
+- [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：条款未描述本地组件、Mac 桌面区块截图。
+- [75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})、[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})、[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})：长测、凭证与订票方式。
+- [B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})：视觉化网站、云电脑对照、限流。

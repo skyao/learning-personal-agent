@@ -2,66 +2,92 @@
 title: "Instinct：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-11-15
-sourcesUntil: 2026-11-13
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-04
 description: >
-  Instinct 内测期的服务条款授予它「永久且不可撤销」的宽泛许可，包括用用户材料训练模型；后来的资料仍称条款允许用部分对话训练，有一篇称默认开启、可退出。断开连接后数据不自动删除。创始人称不做广告、数据主权归用户，但有资料称它「未来考虑广告模式」，两种说法矛盾。
+  Instinct 默认用用户数据训练模型、退出只对之后有效，断开 Google 以外的服务不删除已收集的数据；内测期「永久且不可撤销」的许可和采集键盘输入的条款已改写，但群聊成员许可、地区差异仍把负担放在用户身上。
 ---
 
 ## 概要
 
-- 内测期条款（2026-08）：用户授予 Instinct「永久且不可撤销」、可再许可的全球许可，可访问、存储、复制、发布、修改用户材料，包括用于训练其 AI 模型。
-- 训练：WIRED 2026-09-24 称条款允许公司至少用部分对话训练模型；六款主动型智能体对比一文称训练默认开启、可以退出。现行条款的具体内容，资料库中没有原文。
-- 保存与删除：断开邮箱后已存储的数据不自动删除，要在仪表板手动申请（详见记忆页）。
-- 广告：创始人称不做广告和竞价推荐；InfoQ 和 Top5Apps 却称它考虑或提出过广告模式，资料之间矛盾。
-- 第三方数据：群聊中没注册的朋友也能使用 Instinct，群组 Instinct 与个人账户隔离；这些人的数据如何处理，资料没有说明。
+- **训练默认开启。** 自 2026-08-26 版条款起到 11-17 版，用户数据默认用于训练，可在设置中关闭，只对之后的数据有效；已训练的模型不变，被标记为「安全审查」的数据退出后仍可用于训练。保险库（Vault）内容与 Google Workspace 数据不用于训练。
+- **内测期条款引发争议后被改写。** TechCrunch 2026-08-24 报道条款授予「永久且不可撤销」的许可，并写明从设备接收屏幕截图、光标移动和键盘输入；据 11-20 的条款解读，11-17 版中这一措辞只适用于用户提交的反馈。
+- **断开与删除是两回事。** 现在断开 Google 会停止保留其数据；断开其他服务，已收集的内容仍保留，要另行请求删除。
+- **他人数据的许可由用户承担。** 官方称群聊 Instinct 不访问任何人的账户，但条款要求把它拉进群的用户自行取得群成员许可，Instinct 只是「可能」告知自己是 AI。
+- **免费的代价是数据与保管权。** 社区作者指出，邮箱钥匙、验证码和卡都存在 Instinct 的服务器上，「我们不出售你的个人信息」只出现在美国各州法律的章节；创始人则称佣金模式不需要出售数据。
 
-## 内测期的条款
+## 内测期条款：永久许可与设备输入
 
-TechCrunch 2026-08-24 引用服务条款截图：用户授予 Instinct 一项宽泛的「永久且不可撤销」的许可，可以「访问、使用、托管、缓存、存储、复制、传输、展示、发布、分发和修改」用户材料，包括用于训练其 AI 模型，许可可再许可、全球范围（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）。同一条款允许 Instinct 从用户设备接收屏幕截图、光标移动和键盘输入（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）。报道注明运营公司是在加州备案的 Spear Street Technology，当时产品仍是非公开测试（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）。
+TechCrunch 2026-08-24 的报道是 Instinct 隐私争议的起点（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）：
 
-这是内测期的条款。之后的资料提到条款有修订：六款主动型智能体对比一文引用「修订后的条款」，授权 Instinct「access, copy, collect, and index data from your Connected Services」，但没有注明修订时间（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）。
+- 服务条款授予 Instinct「永久且不可撤销」的许可，可访问、使用、存储、复制、修改用户提交的任何材料，包括用于训练其模型。
+- 条款写明 Instinct 会从用户设备接收屏幕截图、光标移动和键盘输入。
+- 测试者 Claire Vo 上午 11 点断开 Google，下午 2 点仍收到收件箱摘要，Instinct 称邮件以纯文本保存以备搜索；Peter Yang 要求删除 Gmail 记录被拒，团队之后在设置里增加了删除外部数据的工具。
 
-## 训练与数据用途
+WIRED 的长期试用文章也称条款宽泛，允许公司「至少使用你的部分对话」训练模型（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）。AgentMsgr 的对照表把 Instinct 的隐私描述为起步不顺、TechCrunch 报道后重写条款（[Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})）。
 
-WIRED 2026-09-24 称条款宽泛，允许公司至少使用用户的部分对话训练 AI 模型（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）。六款对比一文称数据训练默认开启，可以选择退出（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})），该文没有逐条注明出处。Top5Apps 对比了 Muse 和 Gemini Spark 的训练默认设置，没有写 Instinct（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。Instinct 没有回应 WIRED 的置评请求（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）。
+## 训练：默认开启，只能向后退出
 
-关于广告，资料之间有矛盾：
+三篇资料对现行条款的描述一致：
 
-| 说法 | 资料 |
+- Gadgets Now 读的是 8 月 26 日修订的条款：训练默认开启，退出只从退出时起生效，已训练的模型保留训练结果，被标记为需安全审查的数据仍可用于训练；保险库项目与 Google Workspace 数据不用于训练（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。
+- 11-20 的条款解读按 2026-11-17 版写：训练开关在 `app.instinct.com/settings`，只对今后有效，密码库内容不用于训练（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。
+- 11-24 的作者用埃及号码新注册账号，「这个开关从一开始就是打开的」（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。Offhand、dev.to 的对照表也写「需选择退出」或默认训练（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）。
+
+因此，从 2026-08 到 11 月下旬，「默认训练、可退出、只向后生效」没有变化。变化的是许可范围：据 [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})，11-17 版中「永久且不可撤销」只覆盖用户提交的反馈，而条款仍保留对已连接服务「访问、复制、收集和索引数据」的权利（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+
+## 数据范围、保留与删除
+
+Instinct 要的数据多：Android Authority 作者需交出 Gmail、日历、信用卡和生日，「对于一个重视隐私的人来说，这是件大事」（[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）；75 天长测的作者列出它掌握的邮件、日历、旅行、文档、职业关系，有时还有孩子的信息，并问谁能访问、保留多久、能否精确删除（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）。接入范围详见 [记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}})。
+
+保留规则据 11-17 版条款的两篇解读（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）：
+
+| 情形 | 处理 |
 | --- | --- |
-| 不做广告和竞价推荐，「绝不让 Instinct 以任何违背用户真实利益的方式」变现 | 创始人访谈，[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}}) |
-| 暂不向用户收费，「未来考虑广告模式」 | [InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})，未注出处 |
-| 未公布定价，「创始人提出过用广告而非订阅」 | [5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
+| 断开 Google Workspace | 停止保留或使用该账号数据（法律要求保留的除外） |
+| 断开其他服务 | 断开前收集的数据（含对话记录）保留 |
+| 停止使用 | 不自动删除，须明确请求删除账号或数据 |
 
-推断：创始人访谈中反对的是「竞价推荐」式的广告，即商家付费换排序；Top5Apps 所说的「用广告而非订阅」可能指同一次表态里的不同侧面，也可能是对交易佣金模式的误读。资料不足以判断，商业模式的讨论见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})。
+[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 把「断开 Google 即停止保留」看作相对 8 月的变化。创始人称「数据的主权永远属于用户自己」，权限可以一键收回（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；按上表，收回权限不等于删除已有数据。
 
-## 数据范围与保存
+## 第三方数据：群聊与可信网络
 
-Instinct 接入邮件、日历、消息应用，内测期条款还包括设备的音频、位置和屏幕（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）；Top5Apps 称这是同类产品中触达最深的（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。邮件以纯文本保存以备检索，断开连接后不自动删除，要在仪表板里手动申请删除（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）。这部分详见 [记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}})。
+- **群聊。** 官方称群聊里的 Instinct「只知道群聊里的内容，不知道任何人的账户或数据」，需要个人信息时经个人 Instinct 并先确认（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）；TechCrunch 也写明群组 Instinct 无法访问个人账户（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。但据 [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 对条款的解读，把 Instinct 拉进群就等于授权它处理群成员写的内容，「取得必要许可的负担放在你身上」，Instinct 只是「可能」通知群成员它是 AI。
+- **可信网络。** 创始人称他人可通过可信网络把日历、邮件片段开放给用户的 Instinct，权限按关系区分（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；资料没有说明对方如何同意。
+- **对外沟通中的身份。** TechCrunch 认为专属邮箱让用户不必把自己的邮箱、电话交给商家，但也模糊了商家「在和谁打交道」（[TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})）。
 
-专属邮箱的一个隐私效果是：Instinct 用自己的地址注册服务、联系商家，不必填满用户的个人收件箱（[TechCrunch：短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})）。
+## 保管权与商业利益
 
-创始人称数据主权属于用户，可以按自己的节奏开放权限并随时一键收回（[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Android Authority 作者认为，让它读邮件、了解收件箱并代为回复是「大事」，建议先从基本任务试起（[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）。
+11-24 的作者认为 Instinct 在自己服务器上保管用户的邮箱钥匙、验证码和卡，而自托管方案的保管权在用户，「保管权是一种设计选择，不是技术上的必然」；「我们不出售你的个人信息」只出现在涉及美国各州法律的章节（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。同文提到 9 月下旬的「精选（Selections）」功能依据邮件和行程推送未经请求的商品推荐，作者认为存在利益冲突，但承认没有证据显示推荐卖给出价最高的商家；创始人的说法是商家为交易付佣金，所以不需要出售个人数据（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。The Verge 也转述 TechCrunch 称 Instinct 已试过推送「推荐产品」（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）。商业模式见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})。
 
-## 第三方数据
+社区的态度分两派：一派看重便利，一派认为访问权限和数据留存「代价过高」（[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})）。WIRED 的横测记者提到有人称 Instinct 好到不在乎隐私，本人不接受（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。30 天实测的用户建议连接收件箱或存卡前先读条款，可用虚拟卡（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）；[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 的作者建议首次对话前关掉训练开关，不接银行、不放密码、不给验证码。
 
-Instinct 会接触到用户之外的人：群聊成员、可信网络里的朋友和同事、它打电话联系的商家。资料中有的是对群聊和可信网络的隔离设计：群组 Instinct 与个人账户隔离、无法访问个人账户（据 TechCrunch 转述创始人在 X 上的说明，[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）；可信网络中对方只能得到被授权的那部分信息（创始人称，[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
+## 地区与法律
 
-群里没有注册 Instinct 的朋友也能使用群组 Instinct（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})），这些人没有同意过 Instinct 的条款，他们的消息是否会被保存、是否用于训练，资料没有说明。Instinct 打电话时是否告知对方是 AI、通话是否录音，资料也没有说明。
-
-## 监管与地区
-
-Top5Apps 称 Instinct 在美国运营、限 18 岁以上（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。资料库中没有 Instinct 涉及监管调查或地区差异的资料。
+- 欧盟和英国消费者不受 100 美元责任上限和仲裁条款约束；埃及用户拿到默认版本，埃及 2020 年第 151 号个人数据保护法是否适用「仍然悬而未决」（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+- 争议走个人仲裁、放弃集体诉讼，注册后 30 天内可书面退出（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。条款还指定 Instinct 作为用户的代理人签署协议和购买，对用户的约束力「如同用户亲自签署一样」（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）；授权与责任见 [安全]({{< relref "/docs/instinct/analysis/security" >}})。
 
 ## 资料缺口
 
-- 现行服务条款和隐私政策原文，特别是训练默认设置和退出方式、修订历史。
-- 群聊中非用户成员的数据处理，通话对象是否被告知。
-- 数据保存期限、导出方式，断开连接后数据的删除范围。
-- 创始人对广告的完整表态（Colossus 播客原稿）。
+- 隐私政策与服务条款原文没有收进资料库，现有描述都来自转述（8-26 版经 Gadgets Now，11-17 版经两篇社区文章）。
+- 数据保存期限、删除请求的处理时间、删除是否覆盖 git 历史中的旧记忆。
+- 屏幕截图、键盘输入的采集条款在 11-17 版是否仍在。
+- 欧盟、英国以外地区（如印度、埃及）的监管反应；公司对 8 月 TechCrunch 报道的正式回应。
 
 ## 主要资料
 
-- 媒体：[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})，内测期条款；[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})，训练条款与未回应置评；[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})，删除需手动申请；[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})，「未来考虑广告」；[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})，群聊隔离；[TechCrunch：短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})，专属邮箱。
-- 社区：[Z Finance：Noah Shinn 访谈]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})，创始人称不做广告、数据主权归用户；[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})，修订后条款与训练默认开启；[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})，地区与年龄限制、广告说法。
+**官方**
+- [群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})：群聊 Instinct 的数据边界。
+
+**媒体**
+- [TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})：内测期条款、设备输入、删除争议。
+- [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})：8-26 版条款的训练、代理人、责任条款。
+- [WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})：试用者对条款与数据范围的看法。
+- [TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})、[TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})、[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})：群聊、邮箱身份、推荐产品。
+- [WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})：横测记者对隐私取舍的态度。
+
+**社区**
+- [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：11-17 版条款解读、新账号的默认设置、地区差异。
+- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈数据主权与可信网络。
+- [75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})、[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})、[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})：使用者的担忧与建议。
+- [六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})、[Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：对照表中的训练默认设置。
