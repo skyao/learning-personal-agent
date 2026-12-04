@@ -2,19 +2,20 @@
 title: "蚂蚁灵光：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  灵光 2.0 的安全设计以蚂蚁 APASS 为中心：授权密钥与智能体分离托管，授权按需弹出、可随时撤销。实测中高风险动作基本被挡在外面：转账无权限、付款只能跳转、发消息即使确认也被拦截。资料中没有提示注入防护、独立审查模型或安全事件的信息。
+  灵光 2.0 的安全设计以蚂蚁 APASS 为中心：授权密钥与智能体分离托管，授权按需弹出、可随时撤销。CTO 林怿称指令和动作分级、不同等级触发不同权限，支付现阶段都由用户确认；蔡伟称发布前做过红蓝攻防演练。实测中付款、转账、对外发送基本交回用户或被拦截。资料中仍没有提示注入防护的具体机制、独立审查模型或安全事件。
 ---
 
 ## 概要
 
-- 官方称灵光 2.0 接入蚂蚁的 APASS（智能体可信基础设施），把授权密钥与智能体分离并托管，智能体不直接接触凭据；用户可以随时查看、调整或撤销授权。
-- 权限按需申请、收得较紧：授权在用到时才弹出；百度网盘能检索全部文件，但操作只限于灵光自己的专属文件夹。
-- 高风险动作在实测中几乎都做不了：转账提示没有权限，付款只能跳转支付宝由用户完成，钉钉、飞书发消息即使用户点了确认也被灵光自身的安全策略拦截。这既是安全设计，也是能力限制。
+- 官方称灵光 2.0 接入蚂蚁的 APASS（智能体可信基础设施），把授权密钥与智能体分离并托管，智能体不直接接触凭据；用户可以随时查看、调整或撤销授权。林怿的说法是用户的账号、密码与 agent 隔离。
+- 权限按动作分级：林怿称对指令和执行动作分级，不同等级触发不同权限；支付现阶段都由用户确认，灵光目前偏信息查询，没有大规模执行支付等有风险的动作。
+- 高风险动作在实测中都交回用户：转账没有权限，付款只能跳转，钉钉、飞书发消息要确认或被拦截，发短信要多确认一轮，设闹钟前弹确认。这既是安全设计，也是能力限制。
+- 蔡伟称发布前专门拉安全部门做红蓝攻防演练，蚂蚁的可信计算和隐私计算都有专门团队。演练的范围和结论没有公开。
 - 《灵光用户服务协议》第 1.3 条规定，Agent 协助完成的操作视为用户本人的操作，后果和风险由用户承担。
-- 截至 2026-11-10 的资料，没有灵光的提示注入防护、独立审查模型、漏洞或安全事件的信息。
+- 截至 2026-12-03 的资料，没有提示注入防护的具体机制、独立审查模型、漏洞或安全事件的信息。
 
 ## APASS：凭证与智能体分离
 
@@ -25,6 +26,13 @@ description: >
 实测中能看到 APASS 的痕迹：智东西的截图注明连接钉钉「需要明确授权，通过 APASS 连接」（[智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})）；AI沃茨接入 Key 时，灵光回复「密钥已存进沙箱里单独保管」（[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})）。后者是灵光的自述。
 
 APASS 的具体机制（密钥存放位置、加密方式、云端浏览器登录状态如何处理）资料中没有说明。
+新一轮资料重复了这一描述：华尔街见闻、21世纪经济报道称 APASS 把身份认证、意图安全、隐私保护放进执行流程，身份认证确认授权来自本人，意图安全校验动作是否符合原意，涉及发消息、付款的最后一步交回用户确认（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})）。林怿在访谈中称灵光与蚂蚁内部的 APASS 平台合作，「用户的账号、密码会与 agent 隔离」（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）。这些仍是功能层面的描述，没有技术细节。
+
+## 指令和动作分级
+
+林怿在硅谷101 访谈中说，灵光对指令和执行动作分级，不同等级触发不同的权限；支付「现阶段最简单的方式是都由用户确认」。蚂蚁在做「AI付」，满足额度、场景条件时可以代付，但需要整个体系配合；灵光现在仍偏信息查询，没有大规模执行支付这类有风险的动作。他把安全称为「生死攸关的事情」：一旦出现大规模恶性事件，用户失去信任，整个趋势会倒退（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）。
+
+21世纪经济报道与华尔街见闻援引蔡伟：蚂蚁在金融监管下积累了安全能力，可信计算和隐私计算都有专门团队；发布前「专门拉着安全部门做红蓝攻防演练」，堵漏洞、补权限边界（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})）。21世纪经济报道称灵光「是业内少有把安全底线放在发布优先级最前面的产品」（[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})），这是作者的评价，没有对比数据。
 
 ## 权限按需、看得宽动得窄
 
@@ -39,7 +47,8 @@ Z Finance 实测发现授权按需弹出，不在首次使用时一次性索要�
 
 AI沃茨在提示语中自设规则「凡是会花钱的动作，先把费用和细节列给我，我说确认才执行」（[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})），这是用户的做法，不是产品默认。
 
-推断：与 Claude Duet、Muse 那种「可以做、但先审批」的设计不同，灵光目前对付款和对外发送基本是「不做」或「交给用户去做」。资料无法区分这是有意的安全策略，还是接口尚未开放的结果；极客公园的发消息案例表明至少有一部分是灵光自己的策略。
+推断：与 Claude Duet、Muse 那种「可以做、但先审批」的设计不同，灵光目前对付款和对外发送基本是「不做」或「交给用户去做」。林怿与蔡伟的说法（动作分级、支付都由用户确认、先读再盯后办）表明这主要是有意的策略；极客公园的发消息案例也说明至少有一部分拦截来自灵光自身。但付款无法在灵光内完成，同时也是因为 AI付 还没有向灵光开放。
+新一轮实测中的确认环节：光锥智能称灵光发短信「需要我多确认一轮」，Today AI 则填好收信人和内容、要用户手动点发送（[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）；霞光AI实验室称飞书回复「发送前仍需确认」，设闹钟前弹出确认提示（[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）；11-12 新增的 QQ 机器人，群内定时推送也写明「经确认」（[雷峰网：六项连接器]({{< relref "/docs/lingguang/sources/media/2026-11-12-leiphone-six-connectors" >}})）。
 
 ## 责任条款
 
@@ -50,16 +59,18 @@ AI沃茨在提示语中自设规则「凡是会花钱的动作，先把费用和
 ## 与海外产品的对照
 
 财经网对照了 Claude Duet（读取、起草与发送、付款、签署分开，后者执行前展示内容等批准，不直接看到账号密码和登录令牌）和 Muse（有与主智能体分离的 Sentinel 检查对外联网和服务调用）（[财经网]({{< relref "/docs/industry/sources/media/2026-11-06-caijingwang-transaction-management" >}})）。资料中灵光没有与 Sentinel 对应的独立审查层的说明。
+新浪财经转引的说法称 Muse 的支付走 Stripe Link 代理钱包、每笔交易生成一次性卡号（[新浪财经：中国时间]({{< relref "/docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina" >}})），该文未注出处。灵光的付款目前全部跳转给用户，资料中没有类似的代理支付机制。
 
 ## 资料缺口
 
 - APASS 的技术细节：密钥存放、加密、撤销后的生效时间；云端浏览器登录状态的处理。
+- 动作分级的具体等级与对应的确认方式；用户能否调整。
 - 提示注入、恶意网页的防护；是否有独立审查模型。
-- 发消息被拦截是否为默认策略、能否由用户开启。
-- 漏洞赏金、外部安全审计、已发生的安全事件。
+- 红蓝攻防演练的范围与结论；漏洞赏金、外部安全审计、已发生的安全事件。
 
 ## 主要资料
 
 - 官方：[官方发布]({{< relref "/docs/lingguang/sources/official/2026-10-27-ant-group-lingguang-2-0" >}})、[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})，APASS 的官方描述。
 - 媒体：[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，发消息被拦截、付款跳转与协议条款；[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})，转账无权限；[财经网]({{< relref "/docs/industry/sources/media/2026-11-06-caijingwang-transaction-management" >}})，APASS 与海外对照；[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})、[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})，用户确认。
 - 社区：[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})，权限粒度；[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})，密钥托管的自述。
+- 新增（2026-12-04）：[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})，林怿谈账号隔离、动作分级与支付确认；[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，APASS 的执行流程与红蓝攻防；[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，发短信、飞书回复、闹钟的确认；[雷峰网：六项连接器]({{< relref "/docs/lingguang/sources/media/2026-11-12-leiphone-six-connectors" >}})，QQ 机器人的确认推送；[新浪财经：中国时间]({{< relref "/docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina" >}})，Muse 代理支付的对照。

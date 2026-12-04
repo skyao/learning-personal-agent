@@ -2,19 +2,19 @@
 title: "蚂蚁灵光：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  实测评价比较一致：账单分析、盯价提醒、群消息汇总、内容生成做得好；付款、下单、对外发消息、淘宝和部分设备控制做不到。评测者认为灵光「有管事的意图，却还没有办事的工具」，瓶颈在平台权限而不在模型。所有实测都在发布后两周内，没有完成率、出错率或长期使用数据。
+  实测评价比较一致：账单分析、盯价、票务追踪、日程整理、群消息汇总做得好；付款、下单、对外发消息、淘宝和多数超级 App 做不到。新一轮实测记录了「时而惊艳、时而掉链子」的具体例子：自动续费一漏一误、出差被判为休闲、闹钟只设单次。灵光负责人承认长程任务不保证每次成功，并算过十步任务约 74% 的整体成功率。仍没有官方完成率和一个月以上的长期数据。
 ---
 
 ## 概要
 
-- 做得好的部分集中在「看」和「盯」：支付宝账单梳理与找自动续费、定时盯价并通知、钉钉群与邮件汇总、按日汇报开销；内容生成（闪应用、表格、PPT、网页）被 Z Finance 评为测试中表现最好的部分。
-- 做不到的集中在「办」：付款、转账、外卖网购、淘宝购物车、在钉钉飞书发消息、扫拖机器人控制等（详见[连接器]({{< relref "/docs/lingguang/analysis/connectors" >}})）。
-- 规划类任务需要用户多轮补充信息，灵光更像「一起把计划做细的协作者」。
-- 评测者的总体判断：方向对、底座刚搭好；瓶颈已经不是模型推理，而是跨平台权限、安全责任和商业利益。
-- 官方和第三方都没有发布任务完成率或出错率；所有实测都在 2026-10-13 到 11-04 之间，没有数周以上的长期记录。
+- 做得好的部分集中在「看」和「盯」：支付宝账单梳理、定时盯价、票务追踪（官宣后 29 分钟送达通知）、日程看板（主动发现规则冲突）、钉钉群与邮件汇总；内容生成被 Z Finance 评为表现最好的部分。
+- 做不到的集中在「办」：付款、转账、淘宝购物车、阿里邮箱、发消息（要确认或被拦截），微信、抖音、美团等未开放授权（详见[连接器]({{< relref "/docs/lingguang/analysis/connectors" >}})）。
+- 新一轮实测记录了具体的错误：自动续费核查一漏一误，年度出行总结把出差判为休闲，「明天 14:05」的闹钟只设了单次，比价抓到过时的帖子价格。光锥智能的评价是「时而惊艳、时而掉链子」。
+- 灵光负责人承认可靠性问题：林怿称长程复杂任务不保证每次成功，「可靠性是最底层的要求」；蔡伟算过，十步任务单步成功率 97% 时整体只有约 74%。
+- 官方和第三方都没有发布任务完成率或出错率；最长的实测是 OFweek 的一周，仍没有一个月以上的长期记录。
 
 ## 做得好的部分
 
@@ -23,10 +23,25 @@ description: >
 - 钉钉：连通之后可定时获取指定群的信息，查询文档、日程、审批和考勤（[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})）。
 - 内容生成：Z Finance 测了调研表格、PPT 和 HTML 展示页，称这是「整体表现最好的部分」（[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})）。
 - 比价的中立性：同一问题灵光比对京东和淘宝（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。
+- 信息监控：OFweek 一周实测中，演唱会票务 10:05 官宣，灵光 10:34 送达通知，信源覆盖官方票务与工作室渠道并多源交叉确认（[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})）。
+- 日程：三次对话零返工输出日程看板，并主动发现两条提醒规则的冲突、给出兼容方案（[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})）。
+- 场景实测：APPSO 把宠物保单、双十一算价、周末出游交给灵光，都顺利完成（[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})），文中没有失败案例，场景由作者自选。
 
 ## 做不到的部分
 
 AI故事计划列出：暂不支持阿里邮箱，不能从亲情号转账，不能查医保余额，淘宝没有直接接入，扫拖机器人不能下指令，并总结为「灵光已经有管事的意图，却还没有完全获得办事的工具」（[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})）。极客公园记录了钉钉飞书发消息失败、米家接口限流、淘宝购物车被风控拦截、付款只能跳转（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。白鲸技术栈记录了 ETC 和充电 App 不能拉订单，记账服务首次发布遇到后台问题，支出先存进项目档案、功能补齐后再迁入账本（[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})）。小朱想让灵光顺手领积分，结果「有点鸡肋」，作者归因于各平台的操作权限（[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})）。
+新一轮实测中的错误与半途而废：
+
+| 任务 | 问题 | 资料 |
+| --- | --- | --- |
+| 自动续费核查 | 报出两个，漏掉正在进行的 MiniMax Coding Plan，又把已取消的百度文库列为仍在订阅 | [银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}}) |
+| 年度出行总结 | 只查到最近一次外地消费，把出差误判为休闲出游 | [光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}}) |
+| 比价 | 只搜京东、天猫、拼多多网页，抓到的多是过时帖子 | [光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}}) |
+| 会议总结 | 抓到任务但漏掉一个，时间表偏局促 | [光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}}) |
+| 读短信 | 连续读取 3 次才找到运营商回复 | [光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}}) |
+| 「明天 14:05」抢票闹钟 | 只设单次闹钟，没意识到可能当天就响；质疑后给出 App 内提醒等替代方案 | [霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}}) |
+
+光锥智能的概括是「执行时而惊艳、时而掉链子」（[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）；霞光AI实验室称灵光「AI 听懂了『设定闹钟』，却没搞明白『明天抢票不能错过』」，执行不完整，需要用户收尾（[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。
 
 ## 规划要用户补信息
 
@@ -42,22 +57,33 @@ Z Finance 让灵光做慕田峪长城攻略，得到完整时间表并能一键�
 | 极客公园 | 真正的瓶颈「已经不再是模型的推理能力」，而是权限、责任与利益 | [极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}}) |
 | Z Finance | 交易能力停留在辅助决策与跳转引导 | [Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}}) |
 | 白鲸技术栈 | 要在几周、几个月后才能验证长期任务 | [白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}}) |
+新一轮评价：
+
+| 评测者 | 判断 | 资料 |
+| --- | --- | --- |
+| 光锥智能 | 「克制的管家」，任务完成不错但缺少连贯体验 | [光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}}) |
+| 霞光AI实验室 | 「工具型」个人 Agent，听得懂上下文、受阻时给替代方案，执行不完整 | [霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}}) |
+| OFweek | 一周实测总体正面，标题称灵光「靠『管事』打了一场口碑翻身仗」；短板是提醒默认在 App 内、高频应用缺席 | [OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}}) |
+| 银杏科技 | 长程任务步骤越多，断点与误差越容易被放大 | [银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}}) |
+
+厂商一侧的说法：林怿称长程复杂任务不保证每次成功，有时搜索失败或超时，「可靠性是最底层的要求」（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）；蔡伟算过一笔账，一个十步任务单步成功率 97% 时，整体成功率只有约 74%，用户的信任建立得慢、毁掉一次就够（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})）。
 
 ## 官方说法与实测的差距
 
 官方强调授权后主动发现需求、跨平台工作流和智能家居控制（[官方发布]({{< relref "/docs/lingguang/sources/official/2026-10-27-ant-group-lingguang-2-0" >}})）。实测中「发现」和「提醒」基本兑现，「跨平台执行」大多停在读取：对外发送、付款、跨阿里生态的操作都未完成。亿邦指出成功率、人工接管比例、留存「还有待给出可以被验证的答案」（[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})）。
 
-资料中的实测几乎都是单个评测者一次性的体验，测试时间多在内测期或发布后一周内，版本迭代很快（App Store 显示 11 月 2 日到 5 日连发三个版本，[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})），部分结论可能已经过时。资料库中没有用户自己的实测（`exploration/` 为空）。
+资料中的实测几乎都是单个评测者一次性的体验，测试时间多在内测期或发布后一两周内（最长是 OFweek 的一周实测，[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})），版本迭代很快（App Store 显示 11 月 2 日到 5 日连发三个版本，[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})），部分结论可能已经过时。资料库中没有用户自己的实测（`exploration/` 为空）。
 
 ## 资料缺口
 
 - 官方或第三方的任务完成率、出错率、人工接管比例。
 - 发布一个月以上的长期使用记录；双十一盯价、养车周报等长期任务的最终结果。
-- 11 月 4 日升级后新连接器的实测。
-- 用户自己的实测。
-- 应用商店评分与用户评论的整体倾向（App Store 页未收评分）。
+- 11 月以来新增连接器（微信 ClawBot、瑞幸、Notion 等）的实测。
+- 用户自己的实测（`exploration/` 仍为空）。
+- 应用商店评分与用户评论的整体倾向。
 
 ## 主要资料
 
 - 媒体：[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})、[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，能力清单与失败案例；[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})、[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})、[智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})，场景实测；[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})，可验证性的质疑。
 - 社区：[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})、[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})、[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})、[小象AI]({{< relref "/docs/lingguang/sources/community/2026-10-28-xiaoxiang-lingguang-2-hands-on" >}})，个人实测与评价。
+- 新增（2026-12-04）：[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，与 Today AI 对照的实测与错误；[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})，一周实测；[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})，场景实测；[银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}})，自动续费一漏一误；[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})、[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，厂商对可靠性的说法。
