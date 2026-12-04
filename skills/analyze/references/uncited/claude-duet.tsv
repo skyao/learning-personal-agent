@@ -1,3 +1,7 @@
 # 已读、有意不引用的资料（inventory.py --new 据此排除）。列：路径、记录日期、说明
 /docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain	2026-11-13	2026-11-13 初次分析时已读，页面未引用（追溯记录）
 /docs/industry/sources/community/2026-11-10-redaicao-personal-agent-explainer	2026-11-13	2026-11-13 初次分析时已读，页面未引用（追溯记录）
+/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared	2026-12-04	2026-12-04 增量更新时已读，原文 0 次提到 Duet，文中 Claude 指 Claude 产品整体；products 依据弱，已记入 progress.md
+/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars	2026-12-04	2026-12-04 增量更新时已读，原文 0 次提到 Duet，文中 Claude 指 Claude Pro 与 Cowork；products 依据弱，已记入 progress.md
+/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026	2026-12-04	2026-12-04 增量更新时已读，原文 0 次提到 Duet，流量按 Claude / Anthropic 统计、不能归到 Duet；products 依据弱，已记入 progress.md
+/docs/industry/sources/community/2026-12-01-personal-agent-eight-assistants	2026-12-04	2026-12-04 增量更新时已读，节选（约 70%），Duet 部分只有后台检查耗额度、断开不删记忆两点，已被官方资料与其他实测覆盖

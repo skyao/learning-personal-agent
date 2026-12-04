@@ -12,7 +12,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | muse | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 11-28 | 12-03 | 12-04 | 12-04 | 12-04 | 12-03 |
 | dots | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 |
-| claude-duet | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | — | — | 11-12 | — | 11-12 | — | 11-12 |
+| claude-duet | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | — | 12-03 | — | 12-03 | — | 12-03 |
 | grok-bot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
 | manus-cue | 11-10 | 11-10 | — | 11-10 | 11-10 | 11-10 | — | — | 11-10 | — | 11-10 | 11-10 | 11-10 |
 | lingguang | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | — | — | — | 11-10 | — | — | 11-10 | 11-10 |
@@ -65,12 +65,12 @@
 | 2026-11-13 | muse | Wardle OBTS 演讲（11-20）、Gmail 收件箱实测原文、Claire Vo 基准评分、Skift 对 Expedia 测试全文 | 前两篇仅链接，后两篇节选或截断 |
 | 2026-11-13 | muse | Personal Agent Protocol 规范与一手公告；Meta 对 Web Bot Auth 测试的确认 | /docs/muse/sources/media/2026-10-31-web-bot-auth-signed-requests；2026-11-15 已收 Sierra 与 Meta 的 Poppy 公告，仍缺规范原文与应用内实测 |
 | 2026-11-13 | muse | Marketplace 住址事件的 AP、Fortune、Business Insider 原文 | 各篇转述细节不一，目前以卫报为准 |
-| 2026-11-13 | claude-duet | 以 Duet 为主题的媒体报道（`media/` 为空）和用户自己的实测（`exploration/` 为空） | 目前只在 WIRED、AIX财经、中国新闻周刊等多产品文章中出现 |
+| 2026-11-13 | claude-duet | 以 Duet 为主题的媒体报道（`media/` 为空）和用户自己的实测（`exploration/` 为空） | 目前只在 WIRED、AIX财经、中国新闻周刊等多产品文章中出现。2026-12-04 增量：已有 The Verge 一周实测与 BusinessLine 印度报道两篇；`exploration/` 仍为空 |
 | 2026-11-13 | claude-duet | 用户数、邀请发放进度、留存；研究预览结束后的定价；每档套餐能跑多少简报和任务 | 官方未公布；Reddit 用户称用量「大得离谱」，见 /docs/claude-duet/sources/community/2026-10-29-chris-alarcon-first-day |
-| 2026-11-13 | claude-duet | 云端计算机与浏览器虚拟机的规格、持久化、回收、并发与超时；桌面应用是否正式提供 | fig.blue 提到桌面应用与本地主机访问，Claire Vo 的 TestFlight 版没有 |
+| 2026-11-13 | claude-duet | 云端计算机与浏览器虚拟机的规格、持久化、回收、并发与超时；桌面应用是否正式提供 | fig.blue 提到桌面应用与本地主机访问，Claire Vo 的 TestFlight 版没有。2026-12-04 增量：桌面入口说法仍不一（/docs/claude-duet/sources/community/2026-11-25-claude-duet-setup-guide 称有，/docs/claude-duet/sources/community/2026-12-02-jovin-duet-usage-resets 称无）；规格仍缺 |
 | 2026-11-13 | claude-duet | 是否用于训练、保存期限、他人信息处理的官方说明 | 安全文章不谈训练；第三方说法不一（LaoZhang、Freistyle AI） |
 | 2026-11-13 | claude-duet | 外部渗透测试结论、分类器误判率、上线前选择阻止 Duet 的网站名单 | /docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security |
-| 2026-11-13 | claude-duet | Slack 的具体限制、Microsoft 365 上线计划；1Password 登录、Team/Enterprise、美国以外的时间表 | 产品页列有 Microsoft/Office 365，帮助文档称尚不可用 |
+| 2026-11-13 | claude-duet | Slack 的具体限制、Microsoft 365 上线计划；1Password 登录、Team/Enterprise、美国以外的时间表 | 产品页列有 Microsoft/Office 365，帮助文档称尚不可用。2026-12-04 增量：1Password 登录已上线（/docs/claude-duet/sources/official/2026-11-05-help-1password-claude-duet）；开放扩到五国、Team 可开启，见 2026-12-04 新行 |
 | 2026-11-13 | claude-duet | Max、Ultra 限额倍数与 API 额度的官方出处 | 目前只有 Alarcon 2026-11-01 的核对 |
 | 2026-11-13 | claude-duet | 发布一个月以上的长期使用与复测；Claire Vo 四智能体节目的评分 | /docs/industry/sources/community/2026-10-28-claire-vo-four-agents 只有任务清单 |
 | 2026-11-13 | muse | 商家电话的官方说明：正式开放后是否仍有真人代打、如何披露 AI 身份、是否计入每周额度 | 11-12 只有 Wang 的 X 帖与 TechCrunch、Engadget、All Things Muse 报道 |
@@ -166,6 +166,10 @@
 | 2026-12-04 | muse | Muse Charm 的用户实测与发货数量、IP54 的官方出处、12 个月后蜂窝套餐价格、美国以外开售计划；Fast Company 设计专访正文 | /docs/muse/sources/media/2026-12-03-meta-muse-charm-design-future-design-studio 仅链接、待翻译 |
 | 2026-12-04 | muse | 经浏览器的订位、表单提交是否需要批准的官方规则（用户实测 OpenTable 走到最终按钮前无确认） | /docs/muse/sources/community/2026-11-29-emma-confirmation-boundary |
 | 2026-12-04 | muse | 巴西本币价格、WhatsApp 可用性与 25 家连接器的开放进度；黑五、网络周经 Muse 的实际成交额与 DataDome、Accertify 的方法说明 | /docs/muse/sources/official/2026-12-03-muse-brazil-launch、/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders |
+| 2026-12-04 | claude-duet | 帮助文档「开始使用」的当前版本：五国开放（美国、印度、印度尼西亚、巴西、日本）的原文与生效日期；印度 Team 公开测试、企业私有测试的官方说明；产品页 FAQ（Team 与 Enterprise 未包含）与推广额度条款（含 Team）的不一致 | 资料库中的帮助页快照早于扩展；五国只见 /docs/claude-duet/sources/community/2026-12-01-duet-voice-office-test-14-17 等转述；Team 见 /docs/claude-duet/sources/media/2026-11-25-businessline-duet-india-team-beta、/docs/claude-duet/sources/official/2026-11-23-help-promotional-credit |
+| 2026-12-04 | claude-duet | 与本机的连接：「Message to Claude」转交电脑上的 Claude 会话、引导中「连接你的计算机」、桌面应用入口的官方说明；产品负责人所说「全局编排器」的进展 | /docs/claude-duet/sources/community/2026-11-18-claude-duet-review-4spot、/docs/claude-duet/sources/community/2026-11-11-nocode-mba-duet-review；Karan Ahuja 的 X 帖经 /docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs 转述 |
+| 2026-12-04 | claude-duet | 定时任务与巡检的规则：无人回应多久暂停、如何恢复；定时任务能否用自定义连接器；排定任务中哪些步骤可不经确认执行；检查频率上限 | /docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day（产品简介「约一周」原文未收）、/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet、/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks |
+| 2026-12-04 | claude-duet | 推广额度的使用情况与 12-31 之后的安排；美国以外地区是否有对应补偿；限额重置加到四次的官方说明 | /docs/claude-duet/sources/official/2026-11-23-help-promotional-credit、/docs/claude-duet/sources/community/2026-12-02-jovin-duet-usage-resets |
 
 ## 分析中发现的资料页问题
 
@@ -307,3 +311,6 @@
 | 2026-12-04 | /docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone | 标题与结论称 Meta 官方未列 Charm 的摄像头与麦克风，12-03 的官方首发稿与帮助页已写明前后摄像头和麦克风，该说法只对 12-02 的产品页成立 | 待处理：建议收录说明加注已被 /docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device 更正，原文照录 |
 | 2026-12-04 | /docs/muse/sources/community/2026-09-23-spotify-muse-integration、/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking | 分别是 Spotify 新闻室和 Zocdoc 的官方新闻稿（服务方一手公告），却归在 community/ | 待处理：建议移到 official/，或在收录说明注明是合作方官方稿 |
 | 2026-12-04 | /docs/muse/sources/media/2026-12-02-techradar-muse-charm-hands-on | 原文称 Charm「all the processing is done locally」，与官方「Charm 里是同一个 Muse」及照片、对话回到手机应用的描述不符；资料页未加注 | 待处理：建议收录说明加注，原文照录；分析页未采信 |
+| 2026-12-04 | /docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared、/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars、/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026 | products 列入 claude-duet 依据弱：三篇 `original.md` 都 0 次提到 Duet，文中「Claude」指 Claude 产品整体（Pro、Cowork）或按 Claude / Anthropic 统计的流量。另，twenty-dollars 一文 Cowork 并入日期前后写法不一（9-16 与 11-12）。claude-duet 分析未引用，已记入 uncited | |
+| 2026-12-04 | /docs/claude-duet/sources/community/2026-11-18-claude-duet-review-4spot | 收录说明称「仅限美国」已过时、Duet 已扩展到印度、印度尼西亚、巴西、日本，但未给出处与日期；正文没有这一内容 | |
+| 2026-12-04 | /docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan | date 为 10-22，正文价格与开放地区按 12-02 核查（Duet 五国候补），引用时容易把 11 月下旬的扩展误读为 10-22 的状态；建议在 dateNote 写明内容时点 | |
