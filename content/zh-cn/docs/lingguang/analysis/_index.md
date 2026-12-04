@@ -38,7 +38,7 @@ description: >
 | 千问 Go（未跟踪） | 都想用自家服务承接个人事务；千问能进淘宝购物车、在 App 内点单，灵光不能；比价时千问只查淘宝，灵光比对京东和淘宝 | [极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})、[生活有变量]({{< relref "/docs/industry/sources/community/2026-10-30-shenghuoyoubianliang-big-tech-defense" >}}) |
 | 字节小豆、腾讯小元（未跟踪） | 11-24、11-27 才邀请制公测或内测；灵光是国内大厂中最早全量开放的 | [新浪财经：中国时间]({{< relref "/docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina" >}}) |
 
-白鲸技术栈认为灵光与 Muse 的差异「未必来自 Agent 框架，而来自它站在支付宝里」（[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})）。林怿认为国内是几个从支付到购物闭环的超级生态，agent 在生态内打通更容易，「也许有可能」比海外更早落地（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）。蔡伟则把 Personal Agent 视为服务业，认为短期看智能，中长期看供给和安全（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})）。
+品玩认为灵光与 Muse 的差异「未必来自 Agent 框架，而来自它站在支付宝里」（[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})）。林怿认为国内是几个从支付到购物闭环的超级生态，agent 在生态内打通更容易，「也许有可能」比海外更早落地（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）。蔡伟则把 Personal Agent 视为服务业，认为短期看智能，中长期看供给和安全（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})）。
 
 ## 时间线
 

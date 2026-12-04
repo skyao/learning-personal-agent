@@ -54,7 +54,7 @@ AI沃茨在提示语中自设规则「凡是会花钱的动作，先把费用和
 
 极客公园引用《灵光用户服务协议》（2026 年 5 月 29 日版本）第 1.3 条：Agent 协助完成的操作视为用户本人的操作，后果和风险由用户承担。作者称这是行业通行条款，建议像对待 L2 辅助驾驶那样使用（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。
 
-白鲸技术栈认为灵光仍要证明两件事：授权让普通用户看得懂、能随时撤回；页面变化、优惠失效、接口中断时能发现错误，并在付款、退订、发信前重新确认（[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})）。
+品玩认为灵光仍要证明两件事：授权让普通用户看得懂、能随时撤回；页面变化、优惠失效、接口中断时能发现错误，并在付款、退订、发信前重新确认（[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})）。
 
 ## 与海外产品的对照
 

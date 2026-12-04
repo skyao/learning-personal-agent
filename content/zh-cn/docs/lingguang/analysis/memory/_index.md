@@ -56,7 +56,7 @@ description: >
 
 - AI故事计划让灵光分析支付宝账单；告知打车是工作需要、改签不可避免后，灵光重新分析，结论是一个月大概能省 30 到 50 元。作者称「长对话的记忆力也没什么可挑剔」，但认为这类能力豆包、千问早已够用（[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})）。
 - 小朱设置每日预算提醒后，点外卖时灵光记得预算，建议「17元的最稳妥，28.8元的能吃得更饱」（[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})）。
-- 白鲸技术栈做双十一宠物囤货时，灵光先复盘历史消费记录，识别出常购品类、淘宝渠道与 88VIP 权益、多宠家庭；养车记账的范围、待办状态和数据缺口都写进项目，保留在「我的生活」中（[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})）。
+- 品玩做双十一宠物囤货时，灵光先复盘历史消费记录，识别出常购品类、淘宝渠道与 88VIP 权益、多宠家庭；养车记账的范围、待办状态和数据缺口都写进项目，保留在「我的生活」中（[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})）。
 - 光子星球用邮箱授权让灵光找回一封没有备份的邮件，灵光还主动总结了最近一周的邮件（[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})）。
 - APPSO 实测宠物医疗险：设好跟进提醒后再回来，灵光「完整保留了狗狗之前的病况、历史进展和我的偏好」；改行程时只更新变化的部分（[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})）。
 - 霞光AI实验室连续调整、删除、重设闹钟，灵光「能够记住每一步的操作过程」（[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。
@@ -66,7 +66,7 @@ description: >
 
 ## 账单不等于一个人
 
-极客公园实测中，灵光明确提示「账单只能看到扣款记录，看不到当前的签约状态」（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。AI故事计划指出，微信支付、银行卡等其他渠道的开支没有进入支付宝账单分析（[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})）。白鲸技术栈认为账单「替家人付款、报销和线下消费都可能造成误判」（[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})）。
+极客公园实测中，灵光明确提示「账单只能看到扣款记录，看不到当前的签约状态」（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。AI故事计划指出，微信支付、银行卡等其他渠道的开支没有进入支付宝账单分析（[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})）。品玩认为账单「替家人付款、报销和线下消费都可能造成误判」（[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})）。
 
 新一轮实测给出了具体的误判：
 
@@ -89,6 +89,6 @@ description: >
 ## 主要资料
 
 - 官方：[官方发布]({{< relref "/docs/lingguang/sources/official/2026-10-27-ant-group-lingguang-2-0" >}})，跨会话记忆与支付宝账单示例；[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})，「帮我管」的说明。
-- 媒体：[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})，事务上下文；[36氪]({{< relref "/docs/lingguang/sources/media/2026-10-27-36kr-lingguang-2-china-muse" >}})，偏好沿用的例子；[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})、[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})，账单分析实测与局限；[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，看不到签约状态；[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})，请求分类占比。
+- 媒体：[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})，事务上下文；[36氪]({{< relref "/docs/lingguang/sources/media/2026-10-27-36kr-lingguang-2-china-muse" >}})，偏好沿用的例子；[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})、[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})，账单分析实测与局限；[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，看不到签约状态；[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})，请求分类占比。
 - 社区：[三哥：1.0 与 2.0]({{< relref "/docs/lingguang/sources/community/2026-10-13-chanpinbiji-1-0-vs-2-0" >}})，事务卡片；[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})、[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})，连接入口与预算记忆实测。
 - 新增（2026-12-04）：[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})，林怿的三类记忆与总结过度；[晚点：托管量]({{< relref "/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric" >}})，新架构的记忆；[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，事务内延续的实测；[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})，授权克制、「不能记住你是谁」与出行误判；[银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}})，自动续费一漏一误；[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})，账单缺商品明细；[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})，生活侧上下文。

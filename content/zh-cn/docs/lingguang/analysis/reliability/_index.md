@@ -29,7 +29,7 @@ description: >
 
 ## 做不到的部分
 
-AI故事计划列出：暂不支持阿里邮箱，不能从亲情号转账，不能查医保余额，淘宝没有直接接入，扫拖机器人不能下指令，并总结为「灵光已经有管事的意图，却还没有完全获得办事的工具」（[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})）。极客公园记录了钉钉飞书发消息失败、米家接口限流、淘宝购物车被风控拦截、付款只能跳转（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。白鲸技术栈记录了 ETC 和充电 App 不能拉订单，记账服务首次发布遇到后台问题，支出先存进项目档案、功能补齐后再迁入账本（[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})）。小朱想让灵光顺手领积分，结果「有点鸡肋」，作者归因于各平台的操作权限（[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})）。
+AI故事计划列出：暂不支持阿里邮箱，不能从亲情号转账，不能查医保余额，淘宝没有直接接入，扫拖机器人不能下指令，并总结为「灵光已经有管事的意图，却还没有完全获得办事的工具」（[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})）。极客公园记录了钉钉飞书发消息失败、米家接口限流、淘宝购物车被风控拦截、付款只能跳转（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。品玩记录了 ETC 和充电 App 不能拉订单，记账服务首次发布遇到后台问题，支出先存进项目档案、功能补齐后再迁入账本（[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})）。小朱想让灵光顺手领积分，结果「有点鸡肋」，作者归因于各平台的操作权限（[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})）。
 新一轮实测中的错误与半途而废：
 
 | 任务 | 问题 | 资料 |
@@ -56,7 +56,7 @@ Z Finance 让灵光做慕田峪长城攻略，得到完整时间表并能一键�
 | AI故事计划 | 能把信息搬进同一对话框，还没把 App 变成工具 | [AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}}) |
 | 极客公园 | 真正的瓶颈「已经不再是模型的推理能力」，而是权限、责任与利益 | [极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}}) |
 | Z Finance | 交易能力停留在辅助决策与跳转引导 | [Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}}) |
-| 白鲸技术栈 | 要在几周、几个月后才能验证长期任务 | [白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}}) |
+| 品玩 | 要在几周、几个月后才能验证长期任务 | [品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}}) |
 新一轮评价：
 
 | 评测者 | 判断 | 资料 |
@@ -84,6 +84,6 @@ Z Finance 让灵光做慕田峪长城攻略，得到完整时间表并能一键�
 
 ## 主要资料
 
-- 媒体：[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})、[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，能力清单与失败案例；[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})、[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})、[智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})，场景实测；[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})，可验证性的质疑。
+- 媒体：[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})、[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，能力清单与失败案例；[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})、[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})、[智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})，场景实测；[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})，可验证性的质疑。
 - 社区：[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})、[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})、[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})、[小象AI]({{< relref "/docs/lingguang/sources/community/2026-10-28-xiaoxiang-lingguang-2-hands-on" >}})，个人实测与评价。
 - 新增（2026-12-04）：[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，与 Today AI 对照的实测与错误；[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})，一周实测；[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})，场景实测；[银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}})，自动续费一漏一误；[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})、[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，厂商对可靠性的说法。

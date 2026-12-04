@@ -69,7 +69,7 @@ AI故事计划把蚂蚁归为「缺少一个能被用户记住的 AI 入口」�
 
 ## 收费与商业模式
 
-极客公园称蚂蚁「还没有公开灵光 2.0 的商业模式」，并对照了 Muse 每月 20 美元和 100 美元两档订阅（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。白鲸技术栈称灵光 2.0 现阶段对个人用户免费，认为免费让用户先把长任务跑起来再判断是否付费（[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})），未给官方出处。App Store 页标注「免费（提供 App 内购买）」，内购项目页面没有列出（[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})）。
+极客公园称蚂蚁「还没有公开灵光 2.0 的商业模式」，并对照了 Muse 每月 20 美元和 100 美元两档订阅（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。品玩称灵光 2.0 现阶段对个人用户免费，认为免费让用户先把长任务跑起来再判断是否付费（[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})），未给官方出处。App Store 页标注「免费（提供 App 内购买）」，内购项目页面没有列出（[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})）。
 
 关于长期收入，资料中有两份转述的券商预测：
 
@@ -90,7 +90,7 @@ Z Finance 认为，由于最后一步仍要跳转回原本的 App 完成确认�
 
 ## 代表用户还是代表平台
 
-白鲸技术栈提出，如果将来靠佣金、分发或广告变现，智能体代表的是用户还是平台；个人智能体应在消费破坏预算时建议「别买」（[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})）。极客公园的比价实测中，千问只查淘宝，灵光比对京东和淘宝后建议在京东下单；作者提醒灵光现在站在用户一边，是因为它「尚未背上交易变现的指标」（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。
+品玩提出，如果将来靠佣金、分发或广告变现，智能体代表的是用户还是平台；个人智能体应在消费破坏预算时建议「别买」（[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})）。极客公园的比价实测中，千问只查淘宝，灵光比对京东和淘宝后建议在京东下单；作者提醒灵光现在站在用户一边，是因为它「尚未背上交易变现的指标」（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。
 
 ## 资料缺口
 
@@ -103,6 +103,6 @@ Z Finance 认为，由于最后一步仍要跳转回原本的 App 完成确认�
 ## 主要资料
 
 - 官方：[官方发布]({{< relref "/docs/lingguang/sources/official/2026-10-27-ant-group-lingguang-2-0" >}})，1.0 下载数据；[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})，版本历史与价格标注。
-- 媒体：[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})、[财经网]({{< relref "/docs/industry/sources/media/2026-11-06-caijingwang-transaction-management" >}})，一周数据；[36氪]({{< relref "/docs/lingguang/sources/media/2026-10-27-36kr-lingguang-2-china-muse" >}})、[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})，蚂蚁 AI 布局；[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，商业模式未公开与利益一致问题；[AI故事计划：二线厂]({{< relref "/docs/industry/sources/media/2026-11-05-aigushijihua-second-tier-personal-agent" >}})，1.0 月活轨迹；[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})，免费与代理立场。
+- 媒体：[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})、[财经网]({{< relref "/docs/industry/sources/media/2026-11-06-caijingwang-transaction-management" >}})，一周数据；[36氪]({{< relref "/docs/lingguang/sources/media/2026-10-27-36kr-lingguang-2-china-muse" >}})、[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})，蚂蚁 AI 布局；[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，商业模式未公开与利益一致问题；[AI故事计划：二线厂]({{< relref "/docs/industry/sources/media/2026-11-05-aigushijihua-second-tier-personal-agent" >}})，1.0 月活轨迹；[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})，免费与代理立场。
 - 社区：[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})，抽佣前景；[潜在工作室]({{< relref "/docs/industry/sources/community/2026-11-10-qianzai-answer-to-follow-up" >}})，数据为厂商自报的提示。
 - 新增（2026-12-04）：[雷峰网：300 万]({{< relref "/docs/lingguang/sources/media/2026-11-11-leiphone-3-million-tasks" >}})、[雷峰网：六项连接器]({{< relref "/docs/lingguang/sources/media/2026-11-12-leiphone-six-connectors" >}})，11-11 的托管数据；[晚点：托管量]({{< relref "/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric" >}})，托管量指标与七日留存；[中国テック番犬]({{< relref "/docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention" >}})，「灵光系列累计用户」口径与三重难题；[数智奔流]({{< relref "/docs/lingguang/sources/media/2026-11-04-shuzhibenliu-lingguang-pa-push" >}})，1.0 的组织、下载与留存；[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})，林怿谈 1.0 教训与收费倾向；[银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}})，内部定位与阿宝；[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，蔡伟的里程碑与市场判断、巴克莱成本估算；[晚点聊：蔡伟]({{< relref "/docs/lingguang/sources/media/2026-11-23-latetalk-190-caiwei" >}})，蔡伟访谈要点；[智能涌现]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})、[新浪财经：中国时间]({{< relref "/docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina" >}})，行业成本与数据转引。

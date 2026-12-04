@@ -30,8 +30,8 @@ description: >
 | 北京租房盯梢 | 先给方案，多轮对话敲定计划，之后按约定时间搜集并汇报 | [智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}}) |
 | 金价 | 每小时监控大盘并更新（图注） | [智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}}) |
 | 淘宝 iPhone 价格 | 灵光自定「整个双十一到 11 月 13 日，每 12 小时看一轮」 | [AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}}) |
-| 双十一宠物囤货 | 半个月、5000 元预算，拆为六个板块，从 10 月 28 日核对基线价到 11 月 13 日收官排出盯盘时间表 | [白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}}) |
-| 养车记账 | 每周日 20:00 出周报、每月最后一天 20:00 出月报，已排期 | [白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}}) |
+| 双十一宠物囤货 | 半个月、5000 元预算，拆为六个板块，从 10 月 28 日核对基线价到 11 月 13 日收官排出盯盘时间表 | [品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}}) |
+| 养车记账 | 每周日 20:00 出周报、每月最后一天 20:00 出月报，已排期 | [品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}}) |
 | 每日开销 | 每晚 9 点半汇报当天开销，累计超 50 元提醒，大额支出每月总结，到点确实提醒 | [小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}}) |
 | 钉钉群与邮件 | 每天总结群聊和邮件，发在对话里并推送通知；可定时获取指定群的信息 | [AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})、[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}}) |
 | 邮件分拣 | 新建一个「事件」持续分拣 GitHub 通知邮件 | [光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}}) |
@@ -75,7 +75,7 @@ description: >
 
 ## 还没被验证的长期交付
 
-白鲸技术栈写稿时养车周报尚未到第一个周日，作者说真正要验证的是「在几周甚至几个月后」能否按时主动交付（[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})）。截至 2026-12-03 的资料，最长的实测是 OFweek 的一周（[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})），仍没有一个月以上的记录。
+品玩写稿时养车周报尚未到第一个周日，作者说真正要验证的是「在几周甚至几个月后」能否按时主动交付（[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})）。截至 2026-12-03 的资料，最长的实测是 OFweek 的一周（[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})），仍没有一个月以上的记录。
 
 晚点称「目前的托管更多停留在盯着和提醒」，大范围执行须打破平台壁垒（[晚点：托管量]({{< relref "/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric" >}})）；中国テック番犬称 300 万件托管多停留在降价监控、通知确认等阶段（[中国テック番犬]({{< relref "/docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention" >}})）。蔡伟算过一笔账：十步的任务单步成功率 97% 时，整体成功率只有约 74%（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})），长程任务的可靠性见[实际效果与可靠性]({{< relref "/docs/lingguang/analysis/reliability" >}})。
 
@@ -91,6 +91,6 @@ description: >
 ## 主要资料
 
 - 官方：[官方发布]({{< relref "/docs/lingguang/sources/official/2026-10-27-ant-group-lingguang-2-0" >}})、[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})，主动跟进的官方描述与示例。
-- 媒体：[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})，事务生命周期与主动边界；[智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})、[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})、[白鲸技术栈]({{< relref "/docs/lingguang/sources/media/2026-10-30-baijing-lingguang-super-app" >}})，持续任务实测；[36氪]({{< relref "/docs/lingguang/sources/media/2026-10-27-36kr-lingguang-2-china-muse" >}})，用户确认的例子。
+- 媒体：[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})，事务生命周期与主动边界；[智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})、[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})、[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})，持续任务实测；[36氪]({{< relref "/docs/lingguang/sources/media/2026-10-27-36kr-lingguang-2-china-muse" >}})，用户确认的例子。
 - 社区：[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})、[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})，自定频率与每日汇报；[特工宇宙：内测]({{< relref "/docs/lingguang/sources/community/2026-10-13-tegongyuzhou-beta-hands-on" >}})，内测期的长期任务。
 - 新增（2026-12-04）：[雷峰网：300 万]({{< relref "/docs/lingguang/sources/media/2026-11-11-leiphone-3-million-tasks" >}})，官方对「帮我管」的描述；[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})，林怿的三层提醒；[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})、[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})，持续任务实测；[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，与 Today AI 的主动性对照；[晚点：托管量]({{< relref "/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric" >}})、[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，团队用例、「先读再盯后办」与推送调优；[中国テック番犬]({{< relref "/docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention" >}})，托管停留在提醒阶段的判断。
