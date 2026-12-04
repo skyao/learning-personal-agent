@@ -2,17 +2,17 @@
 title: "Meta Muse：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  Muse 在用户规模和智能体流量、订单份额上领先同类，但官方只公布过「超过 1000 万人设置」一组数字；收入押在向商家收取交易费上，费率与开始时间未公布，第三方估算的单用户成本高于订阅价，商家一侧的成交量仍小。
+  Muse 在用户规模和智能体流量、订单份额上领先同类，但官方只公布过「超过 1000 万人设置」和 12 月初经 TechCrunch 转述的「月活超过 1000 万」；黑五、网络周多家监测商称 Muse 占智能体订单或请求的一半到七成，而智能体订单不足全部购买的 1%；收入押在向商家收取交易费上，费率与开始时间未公布，第三方估算的单用户成本高于订阅价，商家一侧的成交量仍小。
 ---
 
 ## 概要
 
-- 官方规模数字只有一组：据 Meta 2026-10-21 Q3 财报电话会，上线约六周美加超过 1000 万人「设置」了 Muse，约 25% 在任意一天使用，超过四分之一的周活跃用户用它购物，平均每单超过 200 美元。媒体常写成「1000 万用户」「1000 万下载」，第三方的下载和日活估算相差很大。之后 Meta 没有更新数字，也没有公布付费人数和收入。
+- 官方规模数字只有一组：据 Meta 2026-10-21 Q3 财报电话会，上线约六周美加超过 1000 万人「设置」了 Muse，约 25% 在任意一天使用，超过四分之一的周活跃用户用它购物，平均每单超过 200 美元。媒体常写成「1000 万用户」「1000 万下载」，第三方的下载和日活估算相差很大。12-01 TechCrunch 转述 Meta，Muse 月活超过 1000 万；12-03 的 Charm 稿称「数百万人」在用。第三方数字在 11 月底集中出现：J.P. Morgan 称下载破 2000 万，Evercore ISI 称日活（地域与范围未注明）从 10 月初的 210 万增至 11 月下旬的 520 万，但第 8 周留存仍在下滑。Meta 仍没有公布付费人数和收入。
 - 增长很大程度来自 Meta 自己的分发：据 Sensor Tower，Meta 10 月把约 39% 的广告投放支出用于推广 Muse；Apptopia 称 95% 的 Muse 用户也是 Facebook 用户。多家机构观察到首日留存高、两周后低于 ChatGPT。
-- 在智能体一侧份额领先：HUMAN 称 10 月 Muse 占其观测智能体请求的 59%，Forter 称 11-19 至 11-25 Muse 占其网络智能体订单的 52%。但商家一侧绝对量仍小：Uber、DoorDash、eBay、希尔顿等称智能体订单「几百」「微不足道」。
+- 在智能体一侧份额领先，黑五再次印证：HUMAN 称 10 月 Muse 占其观测智能体请求的 59%；黑五前后 Forter 称 Muse 占其网络智能体订单的 52%–53%，Accertify 称约七成，DataDome 称占智能体流量 53%、结账请求 49%–58%。但商家一侧绝对量仍小：Accertify 称智能体订单不足全部购买的 1%，Uber、DoorDash、eBay、希尔顿等称智能体订单「几百」「微不足道」。
 - 收入路线是「大部分免费 + 订阅 + 向商家收交易费」，扎克伯格称交易费最终可能超过广告业务，但费率、由谁支付、何时开始都未公布；Shopify 称 Meta 直接结账目前「不涉及任何费用」。广告的说法不一：有转述称 Wang 说「没有广告计划」，CNBC 引匿名高管称最终会在 Muse 信息流投广告，11-24 Meta 已向广告主开放「看广告后由 Muse 跟进」的测试。
 - 单位经济未证实：第三方估算的单用户月成本从约 10 美元到上百美元不等，多数高于 20 美元的 Power 订阅价；卖方对 2030 年 Muse 收入的预测从 24 亿到 360 亿美元不等。Meta 的战略意图很明确：把 Muse 当作「个人超级智能」的第一步和新的收入线，用 Meta 的算力与商家生态补贴早期用量。
 
@@ -34,6 +34,16 @@ Meta 官方口径出自 2026-10-21 的 Q3 财报电话会。准备稿的说法�
 | 「日活只有五十万」 | 播客讨论者口述，[橘AI：深入讨论 Muse]({{< relref "/docs/muse/sources/community/2026-10-04-juai-muse-discussion" >}}) | 无出处 |
 | 美国份额约 0.8%，美国以外约 60 万日活 | Wells Fargo，经 Yahoo Finance 转载，[0.8% 份额核查]({{< relref "/docs/muse/sources/community/2026-11-17-muse-wells-fargo-share-figure-check" >}}) | 分母和方法未说明，核查者标为「据报道」 |
 | Chrome 扩展 20 万用户 | 商店页，经 [Chrome 扩展正式宣布]({{< relref "/docs/muse/sources/media/2026-11-20-muse-chrome-extension-official-announcement" >}}) | 只是扩展的安装数 |
+| 下载超过 1000 万 | 路透社 11-30 的节日购物实测，[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}}) | 写作时点的下载数 |
+| 下载破 2000 万；前 1000 万用近 40 天，后 1000 万约 28 天；11-22 单日 60 万次 | J.P. Morgan 与 Sensor Tower，经 Stocktwits、Wang 的 X 帖转述，[下载破 2000 万]({{< relref "/docs/muse/sources/media/2026-11-30-muse-downloads-20-million-jpmorgan" >}})、[2000 万下载核查]({{< relref "/docs/muse/sources/community/2026-12-01-muse-20-million-downloads-share-check" >}}) | 第三方下载估算；核查者 11-30 未找到一手报告 |
+| 日活 10 月初 210 万、11 月初 350 万、11 月下旬 520 万 | Evercore ISI 研报，经 Yahoo Finance，[日活 520 万人]({{< relref "/docs/muse/sources/community/2026-12-01-muse-dau-52m" >}})、[Muse 用 Graviton]({{< relref "/docs/muse/sources/media/2026-12-01-muse-aws-graviton-cores" >}}) | 分析师估算；地域、应用与网页范围未说明 |
+| 月活超过 1000 万 | Meta，经 TechCrunch 12-01，[Charm 开售与规格核查]({{< relref "/docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone" >}}) | 官方说法的转述，月活而非日活 |
+| 「数百万人」在用 | Charm 发布稿，[Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}}) | 官方，无具体数字 |
+| 周活跃用户中超过 25% 用它购物 | 扎克伯格，经路透社，[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}}) | 与 Q3 电话会口径相近 |
+
+Evercore 同一份笔记还称：到第 8 周留存仍在下滑，而 ChatGPT 大致稳定；两个月后仍回来的用户约十分之四；日下载回到约 60 万次，约为 10 月多数时间的两倍（[日活 520 万人]({{< relref "/docs/muse/sources/community/2026-12-01-muse-dau-52m" >}})）。社区核查提醒，Evercore 的 520 万日活与 Meta 的 1000 万月活、Q3 的「1000 万设置、约 25% 日常使用」是三种口径，不能互相换算（[日活 520 万人]({{< relref "/docs/muse/sources/community/2026-12-01-muse-dau-52m" >}})、[Charm 开售与规格核查]({{< relref "/docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone" >}})）。
+
+推断：从 10 月中的约 1000 万下载到 11 月底的约 2000 万下载，再到 520 万日活，各方数字都指向 11 月仍在增长，其中一部分与日本、新加坡、墨西哥、澳大利亚、英国相继上线和黑五有关；但没有一组数字来自 Meta 的完整披露，留存下滑也说明增长主要靠新增。
 
 明一的文章把「日活超 250 万、两周留存 23%」写成 Q3 电话会披露的数字（[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})），而 Z Finance 注明这组数字出自 Sensor Tower（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。这里以 Sensor Tower 为准。有作者用 25% 乘以 1000 万推算日活约 250 万，并注明这是自己的算术，不是 Meta 的数字（[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。
 
@@ -61,6 +71,14 @@ Meta 官方口径出自 2026-10-21 的 Q3 财报电话会。准备稿的说法�
 | 近 7 天智能体订单份额（11-19 至 11-25） | 52%（Grok 21%、ChatGPT 18%） | Forter 网络数据，[Muse 占智能体订单 52%]({{< relref "/docs/muse/sources/media/2026-11-21-forter-muse-shopping-numbers" >}})、[六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}}) |
 | 截至 11-22 一周的智能体订单份额 | 51%（Grok 24%、ChatGPT 22%） | Forter，经 CNBC，[Muse 助推 Instagram 广告]({{< relref "/docs/muse/sources/media/2026-11-24-cnbc-muse-instagram-ad-boost" >}}) |
 | 90 天订单与支出份额（08-28 至 11-25） | 订单 46%、支出 43%，平均订单 220 美元 | Forter，Muse 自 9-21 起才计入，[Muse 占智能体订单 52%]({{< relref "/docs/muse/sources/media/2026-11-21-forter-muse-shopping-numbers" >}}) |
+| 11-21 至 11-27 智能体订单份额 | 52% | Forter 商户网络，经 Forbes，[黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}}) |
+| 11-22 至 11-28 智能体订单份额 | 53%（Grok 19%、ChatGPT 18%），Muse 平均订单 229 美元 | Forter，经社区复盘，[黑五智能体订单过半]({{< relref "/docs/muse/sources/community/2026-11-30-emma-muse-shopping-black-friday" >}})；Stocktwits 写「上周 53%」，[下载破 2000 万]({{< relref "/docs/muse/sources/media/2026-11-30-muse-downloads-20-million-jpmorgan" >}}) |
+| 黑五智能体订单份额 | 约七成；智能体在样本中 55% 的零售商处下过单，但智能体订单不足全部购买的 1% | Accertify，经 CoinDesk，[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}}) |
+| 黑五智能体流量与结账请求份额（11-22 至 11-30） | 流量 52.9%（ChatGPT 19.4%、Claude 12.7%、Instinct 10.4%）；购物车与结账请求 48.7%，周末升至 58%；网络星期一流量 54%、结账请求 50% | DataDome 零售网络，统计请求而非订单，[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})、[DataDome 黑五 53%]({{< relref "/docs/muse/sources/media/2026-12-01-muse-53-percent-agent-traffic-datadome" >}}) |
+
+几组黑五数字的窗口和口径都不同：Forter 的 52% 与 53% 窗口相差一天，Accertify 的约七成是另一家的样本，DataDome 统计的是请求，访问结账页不等于购买（[DataDome 黑五 53%]({{< relref "/docs/muse/sources/media/2026-12-01-muse-53-percent-agent-traffic-datadome" >}})、[2000 万下载核查]({{< relref "/docs/muse/sources/community/2026-12-01-muse-20-million-downloads-share-check" >}})）。增长倍数也不一致：社区复盘写网购周智能体订单为去年同期的 116 倍（11-26 至 29），CoinDesk 转述 Forter 写 115 倍（感恩节至周日），Shopify 总裁称经智能体的销售额约为去年 3.3 倍，统计对象各不相同（[黑五智能体订单过半]({{< relref "/docs/muse/sources/community/2026-11-30-emma-muse-shopping-black-friday" >}})、[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})、[黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}})）。Forter 还称，智能体订单平均 221 美元，购物者直接购买为 98 美元；11-16 当周的智能体订单中，五分之四是在商店的常规网页上填表完成的（[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})）。
+
+需求一侧的调查给出了另一面：Salesforce 称美国只有 8% 的购物者让智能体下过单，73% 还不准备交出银行卡信息（[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})、[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})）。Accertify CEO 的概括是，采用在头几个月「覆盖极广但很浅」（[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})）。a16z 用 YipitData 的刷卡面板追踪智能体促成的购买，旅行是最大的支出类别，Expedia 和 Booking.com 支出最高，但面板不区分 Muse 与 Instinct，无法得出 Muse 单独的成交额（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
 
 Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结账，而 ChatGPT 和 Google 通过商业协议结账（[Muse 占智能体订单 52%]({{< relref "/docs/muse/sources/media/2026-11-21-forter-muse-shopping-numbers" >}})）。HUMAN 称 Muse「比任何其他智能体都更快到达结账环节」（[Muse 占 HUMAN 流量 40%]({{< relref "/docs/muse/sources/media/2026-11-05-muse-40-percent-agentic-traffic-human" >}})）；也有人提醒，大多数会话是浏览后就离开了（Cequence，经 [Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。
 
@@ -99,6 +117,8 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 | Evercore（Mahaney） | 每用户每年约 100 美元成本 | 经 [Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}}) |
 | 从业者估计 | 每用户每天约 1–5 美元 | 社群转述，[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}}) |
 
+12 月的新资料又添了两组数字：36 氪转述的摩根士丹利模型（9-30 测算）在基准情景下，单个活跃用户每月约消耗 1.08 亿令牌，对应约 37.12 美元的直接服务支出，其中 GPU 推理 24.30 美元、CPU 沙箱与存储 12.82 美元（[ICT 厂商先赚到钱]({{< relref "/docs/industry/sources/media/2026-10-23-ict-vendors-profit-agent-wave-36kr" >}})）；Telegraph 写 Muse 对 Meta 的运行成本约每用户每月 31 英镑，但没有给出处（[记者实测 24 小时后卸载]({{< relref "/docs/muse/sources/community/2026-11-30-telegraph-muse-berlin-24-hours" >}})）。AWS 称 Muse 用了数千万个 Graviton 核心（[Muse 用 Graviton]({{< relref "/docs/muse/sources/media/2026-12-01-muse-aws-graviton-cores" >}})），36 氪据 Bernstein 等称智能体负载把算力需求推向 CPU，最先确定赚到钱的是卖算力的厂商（[ICT 厂商先赚到钱]({{< relref "/docs/industry/sources/media/2026-10-23-ict-vendors-profit-agent-wave-36kr" >}})）。
+
 另有社群讨论指出，Meta 旗下应用 2026 年 Q2 的每用户平均收入（ARPP）为 16.86 美元，即使 Muse 做到这个水平，也可能覆盖不了成本（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。CFO 在 Q3 电话会上称，随用户增长总服务成本上升（[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。据社区作者转述电话会，扎克伯格把 Muse 尚未全球上线的原因归于算力成本高（[语音化身设计分析]({{< relref "/docs/muse/sources/community/2026-11-18-voice-avatar-design" >}})）。
 
 推断：各家估算的假设差异很大（用量、GPU 单价），但多数结论都是成本高于 20 美元的订阅价。所以订阅本身难以支撑免费档，Meta 押注的是交易费和广告协同。Sources 节目也称扎克伯格在「送出大量算力」赢得市场，初创公司没有现成业务来补贴这种用量（[Sources：Zuckerberg 谈 Muse]({{< relref "/docs/muse/sources/media/2026-09-08-sources-zuckerberg-on-muse" >}})）。
@@ -109,6 +129,8 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 - 德意志银行：2030 年 24 亿至 360 亿美元（经 [Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。
 - Evercore（Mahaney）：按每用户每年约 100 美元成本、Meta 每用户 380 美元收入算，用户每年要通过 Muse 消费约 1 万美元才划算；他还预计 Muse 可能 6–12 个月达到 1 亿用户（经 [Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。
 - 中金：预测 2030 年中国 Personal Agent 市场 5,142 亿元，其中交易抽佣占 76.2%（[中金：消费级 AI 的破晓时分]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。这是整个市场的测算，不是 Muse 的。
+
+- Evercore ISI（11 月底笔记）：2030 年 Muse 收入机会保守 450 亿美元、积极 2,130 亿美元；广告转化率最多可提升 30%，属分析师看法（经 Yahoo Finance，[日活 520 万人]({{< relref "/docs/muse/sources/community/2026-12-01-muse-dau-52m" >}})）。范围比此前各家预测都宽。
 
 这些预测都依赖尚未公布的费率和交易量。
 
@@ -122,11 +144,12 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 
 ## 资料缺口
 
-- Meta 10-21 之后的任何官方规模更新；付费订阅人数与订阅收入；澳大利亚、英国上线后的数据。
+- Meta 的正式规模披露：「月活超过 1000 万」的出处与口径（目前只有 TechCrunch 转述）；付费订阅人数与订阅收入；各市场的分布。
+- J.P. Morgan、Evercore ISI、Sensor Tower 报告的一手文本；Evercore 日活的地域与范围。
 - 交易费的费率、适用商家、由谁支付、开始时间；Muse 促成的成交额。
 - Muse 内是否投放广告的官方说法（Wang「无广告」说法的原文；11-24 广告主 beta 的范围）。
 - 亚马逊谈判的结果；Fortune 以外的独立来源。
-- Forter、HUMAN 的方法说明；网络周、黑五的最终数据。
+- Forter、HUMAN、DataDome、Accertify 的方法说明与样本规模；Muse 在黑五、网络周促成的实际成交额。
 - Q3 财报电话会的一手记录（目前只有 Motley Fool 记录稿和各家转述）。
 
 ## 主要资料
@@ -149,6 +172,9 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 - [Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})：Sensor Tower 下载、日活、投放份额；摩根士丹利成本估算。
 - [TechCrunch：Connect 上的 Muse]({{< relref "/docs/muse/sources/media/2026-09-23-techcrunch-everything-new-muse" >}})、[Sources：Zuckerberg 谈 Muse]({{< relref "/docs/muse/sources/media/2026-09-08-sources-zuckerberg-on-muse" >}})：扎克伯格谈交易费与算力补贴。
 - [上线手表双平台]({{< relref "/docs/muse/sources/media/2026-11-10-techcrunch-muse-apple-watch-wear-os" >}})、[连续 32 天榜首]({{< relref "/docs/muse/sources/media/2026-11-05-muse-32-days-top-app-store" >}})、[Muse 下载量超 ChatGPT]({{< relref "/docs/muse/sources/media/2026-11-04-muse-out-downloads-chatgpt" >}})：下载榜。
+- [下载破 2000 万]({{< relref "/docs/muse/sources/media/2026-11-30-muse-downloads-20-million-jpmorgan" >}})、[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})：2000 万下载；路透社节日购物实测中的规模表述。
+- [黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}})、[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})、[DataDome 黑五 53%]({{< relref "/docs/muse/sources/media/2026-12-01-muse-53-percent-agent-traffic-datadome" >}})、[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})：黑五、网络周的订单与请求份额。
+- [ICT 厂商先赚到钱]({{< relref "/docs/industry/sources/media/2026-10-23-ict-vendors-profit-agent-wave-36kr" >}})：摩根士丹利单用户成本、CPU 需求。
 
 **社区**
 
@@ -157,3 +183,6 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 - [0.8% 份额核查]({{< relref "/docs/muse/sources/community/2026-11-17-muse-wells-fargo-share-figure-check" >}})：Wells Fargo 0.8% 份额的核查。
 - [亚马逊 Muse 封锁谈判]({{< relref "/docs/muse/sources/community/2026-11-26-amazon-meta-muse-blockade-talks" >}})：亚马逊谈判报道的来源核查，Forter 份额的口径。
 - [海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})、[中金：消费级 AI 的破晓时分]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})：社群与中金的成本与单位经济讨论。
+- [2000 万下载核查]({{< relref "/docs/muse/sources/community/2026-12-01-muse-20-million-downloads-share-check" >}})、[日活 520 万人]({{< relref "/docs/muse/sources/community/2026-12-01-muse-dau-52m" >}})、[Charm 开售与规格核查]({{< relref "/docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone" >}})：下载、日活、月活三种口径的核查。
+- [黑五智能体订单过半]({{< relref "/docs/muse/sources/community/2026-11-30-emma-muse-shopping-black-friday" >}})：黑五 Forter 份额与零售商划线。
+- [B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：a16z 的智能体购物数据与方法限制。

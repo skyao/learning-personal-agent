@@ -2,8 +2,8 @@
 title: "Meta Muse：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
   所有入口都通向同一个「主对话」，用户和 Muse 说话的方式模仿给人发消息。入口从发布时的 App、网页、WhatsApp 三个，到 11 月底扩展到 Mac、Chrome 扩展、实时语音与化身、自有邮箱、商家电话和 Instagram 私信。Muse 对外沟通有两种身份：用自己的邮箱和电话时是智能体，代发短信、WhatsApp、Messenger 时是用户本人。后一种怎么向对方披露 AI 身份，是本主题最大的问题。
 ---
@@ -107,6 +107,13 @@ Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能�
 
 渠道主题关心的是用户从哪里和 Muse 说话。路透社的复现揭示了另一面：Muse 可以不经连接器，借操作系统权限读取别的通讯应用。在 Android 上它借推送通知权限，在 macOS 上借无障碍功能加截图读取 Signal 消息，在 iPhone 上被阻止（[Signal 消息与通知权限]({{< relref "/docs/muse/sources/community/2026-11-19-muse-signal-notification-permission" >}})）。Signal 11-20 默认开启截图限制，称这类集成对它是「生存威胁」（[Signal 限制截图防读取]({{< relref "/docs/muse/sources/media/2026-11-21-signal-screenshots-block-ai-agents" >}})）。详见 [隐私]({{< relref "/docs/muse/analysis/privacy" >}}) 和 [安全]({{< relref "/docs/muse/analysis/security" >}})。
 
+## 12 月的变化：Charm 成为入口，各市场的渠道仍不一致
+
+**Charm 是语音入口，也是第一个只能「向 Muse 下单」的商品。** Charm 12-01 开售时，官方产品页的按钮先是「通知我」，12-02 改为「用 Muse 购买」，网站本身不提供结账，FAQ 称购买在 Muse 应用内完成（[Charm 进店首日核查]({{< relref "/docs/muse/sources/community/2026-12-03-muse-charm-store-day-buy-with-muse" >}})）。Engadget 的作者问自己的 Muse，得到了价格、库存、配送和蜂窝服务的回答（[请 Muse 代买 Charm]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-order-via-agent" >}})）。Charm 本身以语音为主要输入，按侧边按钮唤起 Muse；据彭博上手，它不支持电话、视频通话和手机通知，给联系人发 WhatsApp 消息暂不可用（[Muse Charm 299 美元]({{< relref "/docs/muse/sources/media/2026-12-01-meta-launches-299-muse-charm" >}})、[Charm 彭博实测]({{< relref "/docs/muse/sources/media/2026-12-02-decoder-muse-charm-bloomberg-review" >}})）。设备一侧的细节见[设备]({{< relref "/docs/muse/analysis/devices" >}})。
+
+**各市场的渠道组合仍要逐国确认。** 巴西上线稿只写了 iOS、Android、muse.ai，AI 眼镜「即将」支持，没有提 WhatsApp（[Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})、[巴西上线解读]({{< relref "/docs/muse/sources/community/2026-12-04-muse-brazil-launch" >}})）。12 月初的第三方对照对 WhatsApp 的说法也不一：Toolcolumn 称只在美国和英国推出（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})），另一篇称仍在少数国家测试（[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})）。Confidential VM 的用户暂时用不了语音、电话和 Muse Mail（[Confidential VM 说明]({{< relref "/docs/muse/sources/official/2026-12-03-help-confidential-virtual-machine" >}})），渠道还因运行环境的选择而不同。
+
+**商家电话在英国引起餐厅的反弹。** 据社区转述卫报 11-28 的报道，英国一些餐厅老板与 AI 订位机器人较劲，有的改回电话订位；伦敦一位餐厅共同所有人接到自称「AI 订位流程」的逼真来电。卫报没有指认这通电话来自 Muse，Muse 只是英国上线的背景（[餐厅反弹 AI 订位来电]({{< relref "/docs/muse/sources/community/2026-11-29-uk-restaurants-ai-booking-bots" >}})）。同一作者读到 Meta 帮助中心的退出表单：商家可以按名称和号码拒绝 AI 来电，每次一个号码，但电话栏标注仅限美国；在线订位没有找到对等的退出途径（[餐厅反弹 AI 订位来电]({{< relref "/docs/muse/sources/community/2026-11-29-uk-restaurants-ai-booking-bots" >}})）。电话额度方面，第三方核对官方页称 Power 每天 10 次、Maximum 每天 20 次（[九款智能体比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})）。
 ## 资料缺口
 
 - 各市场的渠道对照没有官方出处：澳大利亚能不能用 WhatsApp，实时语音在美国以外何时推出，Instagram 私信何时扩展到英国和澳大利亚。
@@ -114,6 +121,7 @@ Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能�
 - 群聊、短信、WhatsApp 代发时，是否有默认的 AI 身份标注；「加一条说明」这项设置的默认值和实际效果。
 - Instagram 私信入口的官方公告原文，以及上线后的实测。
 - Chrome 扩展的官方帮助页；Threads 集成是否上线。
+- 巴西等新市场能否用 WhatsApp；英国商家退出 AI 来电的途径；Confidential VM 下语音、电话、邮件的恢复时间。
 
 ## 主要资料
 
@@ -145,3 +153,5 @@ Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能�
 - [语音化身设计分析]({{< relref "/docs/muse/sources/community/2026-11-18-voice-avatar-design" >}})、[打开 Muse 语音模式]({{< relref "/docs/muse/sources/community/2026-11-06-how-to-turn-on-muse-voice-mode" >}})：语音推送范围与延迟口径
 - [Instagram 私信 Muse]({{< relref "/docs/muse/sources/community/2026-11-25-emma-instagram-dm" >}})、[Muse 的名字与头像]({{< relref "/docs/muse/sources/community/2026-11-26-emma-muse-identity-name-avatar" >}})：日本用户视角的入口
 - [Signal 消息与通知权限]({{< relref "/docs/muse/sources/community/2026-11-19-muse-signal-notification-permission" >}})：经通知权限读取 Signal
+- [Charm 进店首日核查]({{< relref "/docs/muse/sources/community/2026-12-03-muse-charm-store-day-buy-with-muse" >}})、[请 Muse 代买 Charm]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-order-via-agent" >}})：Charm 只能向 Muse 下单
+- [餐厅反弹 AI 订位来电]({{< relref "/docs/muse/sources/community/2026-11-29-uk-restaurants-ai-booking-bots" >}})：英国餐厅对 AI 订位来电的反弹，商家退出表单

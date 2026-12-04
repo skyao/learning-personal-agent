@@ -2,8 +2,8 @@
 title: "Meta Muse：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
   Muse 在用户关闭应用后仍按计划、随事件在云端工作，用户侧有提醒、周期任务、位置提醒、目标、想法和 Spaces；调度器在虚拟机之外，写操作仍逐次等批准。定时类任务的实测较稳，主动消息的控制偏弱，11 月出现了未经请求的幻觉消息和自主代理过界的案例。
 ---
@@ -88,6 +88,12 @@ Spaces 的后台刷新频率、连接中断时如何处理，Meta 都没有说�
 
 用量方面，Muse 按每周令牌计量，没有公布定时任务数量上限；案头对照称免费档「包含；无已公布上限」，对照 ChatGPT 免费、Plus、Pro 活跃定时任务 3、5、15 个（[六款智能体用量对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})）。PC Watch 作者重度开发几天后周额度消耗约 43%（[Muse 当 Zaurus 开发者]({{< relref "/docs/muse/sources/media/2026-11-19-pc-watch-muse-zaurus-developer" >}})）。
 
+11 月底的新资料补了几个侧面：
+- **Spaces 看板能自己保持更新。** 一位小企业用户用一句话让 Muse 建了「未付发票看板」，连接应用后，看板在两周测试中一直自行更新；作者称这是「搭小型跟踪器最简单的免费方式」（[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。
+- **多步工作可以连续跑完。** 日本用户让 Muse 从 Gmail 检索、读 Drive 备忘、在 Docs 新建介绍文，约 6 分钟走通，只在发送和移动文件时停下请求确认；作者只做了一次（[Gmail 到 Docs 全程实测]({{< relref "/docs/muse/sources/community/2026-12-01-gmail-drive-docs-workflow" >}})）。
+- **离开期间做了什么，很难事后核查。** 社区作者指出，对重复出错的定时任务没有撤销，Meta 文档也没有说明怎样审计用户离开期间的动作（[撤销梯子]({{< relref "/docs/muse/sources/community/2026-11-28-muse-undo-button-what-you-cant-take-back" >}})）。另一篇推断，账户主人去世后，定时任务、提醒、监控会继续跑，需批准的动作会停住，被授予「始终允许」的动作则照常执行（[数字遗产：死后仍在工作]({{< relref "/docs/muse/sources/community/2026-11-28-muse-digital-estate-agent-keeps-working" >}})，没有真实案例）。
+- **主动巡检是成本旋钮。** 36 氪称常驻型智能体普遍每隔几个小时在后台唤醒，检查邮件、日历和业务系统；巡检越频繁越像管家，成本也越高（[ICT 厂商先赚到钱]({{< relref "/docs/industry/sources/media/2026-10-23-ict-vendors-profit-agent-wave-36kr" >}})）。
+
 ## 资料缺口
 
 - 事件触发的官方清单（除时间、位置外支持哪些事件，邮件到达是否是触发器）与轮询间隔。
@@ -95,6 +101,7 @@ Spaces 的后台刷新频率、连接中断时如何处理，Meta 都没有说�
 - 主动消息的频率控制、免打扰设置是否已上线；Meta 对 11-18 路透报道幻觉消息的官方回应与修复。
 - Spaces 的刷新频率与连接中断处理；任务到期、陈旧提示等生命周期设计。
 - 数周以上的长期目标跟进实测（Goals 计划的完成率）。
+- 用户离开期间的动作审计：活动日志是否实时、是否记录完整内容；出错的定时任务怎样停止和补救。
 
 ## 主要资料
 
@@ -123,6 +130,8 @@ Spaces 的后台刷新频率、连接中断时如何处理，Meta 都没有说�
 - [Web3 村长：7 天自动化实测]({{< relref "/docs/muse/sources/community/2026-10-03-cunzhang-seven-day-automation" >}})、[优哥跨境：五类任务实测]({{< relref "/docs/muse/sources/community/2026-10-09-ugoearn-five-task-types" >}})、[Peter Yang 十个工作流]({{< relref "/docs/muse/sources/community/2026-10-14-peter-yang-ten-workflows" >}})：定时任务与目标的实测。
 - [审批关卡地图]({{< relref "/docs/muse/sources/community/2026-11-03-muse-approval-gates" >}})、[僵尸定时任务]({{< relref "/docs/muse/sources/community/2026-10-26-muse-zombie-scheduled-tasks" >}})、[Spaces：从对话到居所]({{< relref "/docs/muse/sources/community/2026-11-14-spaces-describe-once-keep-it" >}})：审批排队、僵尸任务、Spaces 刷新的缺口。
 - [Tuya 智能家居 Skill]({{< relref "/docs/muse/sources/community/2026-11-12-tuya-cloud-devices-skill" >}})、[智能家居接入]({{< relref "/docs/muse/sources/community/2026-11-20-muse-smart-home-tuya-skill" >}})：智能家居事件触发的限制。
+- [同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})、[Gmail 到 Docs 全程实测]({{< relref "/docs/muse/sources/community/2026-12-01-gmail-drive-docs-workflow" >}})：Spaces 看板两周自行更新；多连接器工作连续跑完。
+- [撤销梯子]({{< relref "/docs/muse/sources/community/2026-11-28-muse-undo-button-what-you-cant-take-back" >}})、[数字遗产：死后仍在工作]({{< relref "/docs/muse/sources/community/2026-11-28-muse-digital-estate-agent-keeps-working" >}})：定时任务没有撤销；账户主人去世后的推断。
 
 实测
 

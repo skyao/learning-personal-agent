@@ -2,10 +2,10 @@
 title: "Meta Muse：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  每个用户一台云端 Linux 虚拟机，智能体跑在虚拟机内的容器里，凭证、审批、出站检查放在容器之外；计算按需拉起、空闲即回收，状态只靠一块 100 GB 加密卷延续。11 月起多了用户自己的 Chrome 和 Mac 两个本地执行面。
+  每个用户一台云端 Linux 虚拟机，智能体跑在虚拟机内的容器里，凭证、审批、出站检查放在容器之外；计算按需拉起、空闲即回收，状态只靠一块 100 GB 加密卷延续。11 月起多了用户自己的 Chrome 和 Mac 两个本地执行面；12 月起用户可以把整台虚拟机切到 Meta 也看不到内部的 Confidential VM。
 ---
 
 ## 概要
@@ -14,7 +14,8 @@ description: >
 - **「常驻」是产品体验，计算并不常驻。** 实测显示虚拟机空闲几分钟到几十分钟就被回收，再次使用时冷启动一台新机器，挂上原来的加密用户卷；两天内换了 9 台、宿主 CPU 在 AMD 与 Intel 之间切换。跨机器延续的只有约 100 GB 的用户卷，配置是 2 vCPU、约 8 GB 内存，空闲内存被气球驱动大量回收。
 - **环境对用户高度开放。** 用户可以看到命令、子智能体和浏览器，接管浏览器，安装软件，甚至打包导出整个根文件系统；Meta 称导出是「预期中的行为」。开放带来了可审计性，也让架构细节（以及攻击面）完全公开。
 - **网页操作分两条路。** 默认是云端的 Chromium（独立租用的浏览器虚拟机，或回退到本机容器），出口在云与 CDN 网段，常被网站识别和拦截；2026-11-13 上架、11-20 正式宣布的 Chrome 扩展让 Muse 在用户自己的浏览器标签组里操作。Mac 应用则在本机读取文件和 Messages，形成云端为主、本地补充的混合结构。
-- **隔离边界有两处公开的弱点。** 容器与虚拟机共享内核，第三方研究称内核逃逸后进程可经虚拟机自己的公网 IPv6 绕过 Sentinel；Meta 也写明当前设计不阻止 Meta 在运营必要时访问数据，承诺的 Confidential VM 截至 2026-11 仍未上线。
+- **隔离边界有两处公开的弱点。** 容器与虚拟机共享内核，第三方研究称内核逃逸后进程可经虚拟机自己的公网 IPv6 绕过 Sentinel；Meta 也写明默认的 Secure VM 不阻止 Meta 在运营必要时访问数据。12-03 前后，运行在专用硬件上的 Confidential VM 作为可选项上线，与 Secure VM 双向切换；代价是语音、电话、Muse Mail 等功能暂不可用。
+- **算力来自 AWS 和自家机房。** AWS CEO 在 re:Invent 上称 Muse 跑在数千万个 Graviton 核心上；早前的实测看到的宿主 CPU 是 AMD 和 Intel。
 
 ## 每个用户一台虚拟机，智能体在容器里
 
@@ -45,6 +46,8 @@ description: >
 
 Adwankar 记录的另一面是机器池化：虚拟机以「无身份」状态预先启动，用户登录时把用户卷嫁接上去；发布新版本时换一台新机器，中断约 40 秒（13 秒到容器、约 40 秒就绪），家目录文件完好，虚拟机不能原地重启（[Adwankar 拆解]({{< relref "/docs/muse/sources/community/2026-09-01-adwankar-whats-in-a-muse" >}})）。智能体安装的软件包记成清单，在新机器上重放，所以用户装的工具能跨替换保留。
 
+算力的来源，AWS CEO Matt Garman 在 re:Invent（2026-12-01 前后）称，Muse 背后的智能体工作流使用了数千万个 Graviton 核心，依据是 Meta 与 AWS 4 月的协议；他把智能体称为「新型超级用户」，理由是拆解请求、规划、运行代码、检查结果这些步骤都吃 CPU（据 All Things Muse 转述，[Muse 用 Graviton]({{< relref "/docs/muse/sources/media/2026-12-01-muse-aws-graviton-cores" >}})）。这与上面实测看到的 AMD、Intel 宿主并不矛盾：同一篇报道也提到 Meta 另有 AMD EPYC 为 Muse 的计算环境供电。哪部分负载跑在哪类机器上，资料没有说明。
+
 其他来源的规格说法不一：PC Watch 作者实测为「4 核 EPYC、内存只有 8GB」（[PC Watch]({{< relref "/docs/muse/sources/media/2026-11-19-pc-watch-muse-zaurus-developer" >}})）；ITmedia 称存储官方未公布，有人调查约 100 GB（[ITmedia]({{< relref "/docs/muse/sources/media/2026-11-22-itmedia-muse-explainer" >}})）；Arcjet 从网站一侧看到的 Muse 浏览器报告 6 个逻辑 CPU、约 16 GB（有时 8 GB）内存，作者提醒这些值不稳定（[Arcjet]({{< relref "/docs/muse/sources/community/2026-10-14-detect-muse-ai-agent" >}})）。浏览器可能运行在另一台虚拟机上，这些数字测的不一定是同一台机器。
 
 推断：官方和媒体讲的「7×24 小时在后台工作」，落到实现上是「状态常驻、计算按需」。后台任务由定时器唤醒新机器执行，用户感受不到回收；代价是冷启动延迟和对空闲判定的依赖。这也解释了第三方成本测算的分歧：Z Finance 转述的摩根士丹利模型按 2 vCPU、8GB 沙箱计价，并指出 24/7 常驻与「按需拉起 + 状态快照休眠」相差一个数量级（[Z Finance]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）；海外独角兽讨论转述的同一机构估算 CPU 沙箱每用户每月 5 至 8 美元（[海外独角兽讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。实测的回收行为更接近后一种模式。
@@ -66,6 +69,14 @@ Adwankar 记录的另一面是机器池化：虚拟机以「无身份」状态�
 
 **Chrome 扩展。** 2026-11-13 扩展被发现上架，11-20 Alexandr Wang 正式宣布，称已有 20 万人使用（[Wang 宣布扩展]({{< relref "/docs/muse/sources/media/2026-11-20-muse-chrome-extension-official-announcement" >}})、[扩展上架]({{< relref "/docs/muse/sources/media/2026-11-13-muse-chrome-extension" >}})）。Muse 在用户自己的 Chrome 侧边栏里工作，只能在专属标签组内操作，网站看到的是已登录的用户本人，所以不用重新登录，也不被当作智能体拦截；把标签拖出标签组即收回控制权（[两个浏览器]({{< relref "/docs/muse/sources/community/2026-11-25-muse-two-browsers" >}})，作者未安装实测）。
 
+**云端浏览器的两个出口环境。** 日本用户 2026-11-28 实测，云端浏览器有 Environment 1、Environment 2 两个环境，每项浏览器作业用其中一个（[云浏览器双出口]({{< relref "/docs/muse/sources/community/2026-11-28-emma-cloud-browser-env" >}})）：
+- Env 1 的出口是 Cloudflare（AS13335），Env 2 是 NTT DOCOMO BUSINESS（AS4713，主机名属家庭宽带线路）；作者据此判断前者是数据中心系、后者是家庭宽带系，内部怎样构成无法从外部确认；
+- 应用界面没有切换开关，但在对话里指定「这个站点用 Environment 2 打开」，Muse 会照办；切换时不继承已开的标签页、输入内容和登录状态，不同作业可以并行用两个环境；
+- 出口 IP 不固定，可能与其他用户共用，不适合加入白名单；作者没有找到官方的出口 IP 列表；
+- 作者的建议是按网站固定环境，银行、支付这类核心账户用本人设备的浏览器，因为来回切换会像异常登录。
+
+这是单个用户在日本的一次实测。它说明 Meta 在机房出口之外，已经用一个住宅类出口来缓解网站的拦截；Env 2 是否在所有市场都有，资料没有说明。
+
 推断：扩展把执行从 Meta 的云挪到用户的机器上，绕开了机房 IP 的封堵，也把「隔离的虚拟机」这一卖点在网页操作上部分让渡给了用户的浏览器环境。两条路线的分工（低信任任务用远程浏览器、已登录的常用账户用扩展）目前只是社区建议，缺少实测。
 
 ## 本地执行面：Mac 应用与小设备
@@ -76,7 +87,12 @@ Mac 应用在用户电脑上查找、整理文件，读取 iMessage、备忘录�
 
 官方的隔离主张有两层：别的用户的智能体碰不到你的虚拟机；容器里的智能体碰不到凭证和出站通道。第三方研究对后一层提出了具体的反例：容器与虚拟机共享内核，内核逃逸后直接运行在虚拟机里的进程不受 cgroup 出站挂钩约束，可经虚拟机自己的公网 IPv6 绕过 Sentinel（[NebuSec]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-inside-meta-muse" >}})）；CSA 据此建议把出口管控放在虚拟机或宿主层（[CSA]({{< relref "/docs/muse/sources/community/2026-11-21-csa-sentinel-bypass-lessons" >}})）。已公开的事件有：漏洞赏金发现可触及用户虚拟机的漏洞，Meta 评为 SEV-2；404 Media 报道上线前（2026-08-27 至 09-18）因 KVM 逃逸报告激增紧急修复（[Secure VM 攻击面]({{< relref "/docs/muse/sources/community/2026-11-05-muse-secure-vm-attack-surface" >}})、[404 Media]({{< relref "/docs/muse/sources/media/2026-10-05-404media-vm-escape-before-launch" >}})）。漏洞赏金把 Linux 内核公开漏洞披露后 30 天内的报告排除在外（[赏金规则]({{< relref "/docs/muse/sources/official/2026-11-04-bug-bounty-payout-guidelines" >}})）。
 
-对 Meta 自身，官方写明当前设计「并不阻止 Meta 在为支持、保护或运营该服务所必需时访问数据」，员工访问靠政策限制（[Secure VM 攻击面]({{< relref "/docs/muse/sources/community/2026-11-05-muse-secure-vm-attack-surface" >}})）。发布时预告的 Muse Confidential VM（用户持钥，Meta 也看不到）定在「今年晚些时候」（[安全架构文章]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-built-safety-into-muse" >}})）；10 月有人在网页设置里看到未完成的入口，截至 2026-11 的资料中仍未上线（[iFynx]({{< relref "/docs/muse/sources/community/2026-09-16-ifynx-muse-secure-vm" >}})）。这部分与[安全]({{< relref "/docs/muse/analysis/security" >}})、[隐私]({{< relref "/docs/muse/analysis/privacy" >}})交叉。
+对 Meta 自身，官方写明当前设计「并不阻止 Meta 在为支持、保护或运营该服务所必需时访问数据」，员工访问靠政策限制（[Secure VM 攻击面]({{< relref "/docs/muse/sources/community/2026-11-05-muse-secure-vm-attack-surface" >}})）。发布时预告的 Muse Confidential VM（用户持钥，Meta 也看不到）定在「今年晚些时候」（[安全架构文章]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-built-safety-into-muse" >}})）；10 月有人在网页设置里看到未完成的入口（[iFynx]({{< relref "/docs/muse/sources/community/2026-09-16-ifynx-muse-secure-vm" >}})）。12-03 的官方帮助页公布了切换办法（[Confidential VM 说明]({{< relref "/docs/muse/sources/official/2026-12-03-help-confidential-virtual-machine" >}})）：
+- Confidential VM 运行在专用硬件上，Meta 看不到对话、记忆、文件和代办操作；社区整理称这是可信执行环境（TEE）加用户持有的密钥（[Confidential VM 上线]({{< relref "/docs/muse/sources/community/2026-12-03-muse-confidential-vm" >}})）；
+- 它与 Secure VM 可以随时双向切换，切换时选择迁移数据或删除重来；迁移不带脚本和代码，部分连接器、设备要重连，最长约一小时；
+- 语音模式、图像与视频生成、电话、眼镜集成、共享空间、Muse Mail 暂不可用。
+
+推断：Confidential VM 改变的是谁能看到虚拟机内部，不是执行模型：仍是每用户一台云端虚拟机，计算按需、状态在用户卷。被排除的功能多要与外部实时交换数据（语音、电话、邮件），说明这些链路目前要经过 Meta 能看到明文的服务。上文 NebuSec 指出的共享内核、IPv6 出站问题，在 Confidential VM 中是否仍存在，资料没有涉及。Meta 仍能看到的元数据范围见[隐私]({{< relref "/docs/muse/analysis/privacy" >}})，与[安全]({{< relref "/docs/muse/analysis/security" >}})也有交叉。
 
 ## 与其他跟踪产品的差别
 
@@ -94,7 +110,8 @@ Mac 应用在用户电脑上查找、整理文件，读取 iMessage、备忘录�
 
 - 官方规格与运营参数：CPU、内存、存储配额，空闲回收阈值，冷启动延迟，并发子智能体上限，长任务超时。目前全部来自拆解和用户实测，且观测时间集中在 2026-09 至 10 月。
 - 浏览器虚拟机池的规模、租用失败时的行为、出口 IP 分配；Chrome 扩展的权限模型与实测（目前只有商店页和帮助中心的转述）。
-- Muse Confidential VM 的上线时间与设计；虚拟机隔离的独立审计；Meta 对 NebuSec 内核逃逸与 IPv6 出站研究的回应。
+- Confidential VM 的硬件方案、开放档位与市场、暂不可用功能的恢复时间；虚拟机隔离的独立审计；Meta 对 NebuSec 内核逃逸与 IPv6 出站研究的回应。
+- 云端浏览器两个出口环境的官方说明，各市场是否都有住宅类出口；Graviton 与 EPYC 之间的负载分工。
 - 长期使用中的环境稳定性：用户卷损坏、软件包重放失败、版本滚动时任务中断的记录。
 
 ## 主要资料
@@ -104,12 +121,14 @@ Mac 应用在用户电脑上查找、整理文件，读取 iMessage、备忘录�
 - [发布稿]({{< relref "/docs/muse/sources/official/2026-09-08-introducing-muse" >}})、[设计文章]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-designed-muse" >}})：Secure VM 的定位与「自己的计算机」。
 - [帮助：浏览网页]({{< relref "/docs/muse/sources/official/2026-09-08-help-browse-web" >}})、[帮助：Mac]({{< relref "/docs/muse/sources/official/2026-10-08-help-mac" >}})、[帮助：指导与批准]({{< relref "/docs/muse/sources/official/2026-09-08-help-guidance-and-approval" >}})：浏览器接管、Mac 权限、重置。
 - [英国上线]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})、[赏金规则]({{< relref "/docs/muse/sources/official/2026-11-04-bug-bounty-payout-guidelines" >}})：最新的官方表述与隔离边界的赏金范围。
+- [Confidential VM 说明]({{< relref "/docs/muse/sources/official/2026-12-03-help-confidential-virtual-machine" >}})：Confidential VM 的切换规则与限制。
 
 媒体：
 - [The Verge]({{< relref "/docs/muse/sources/media/2026-09-24-verge-muse-filesystem-download" >}})：根文件系统导出与 Meta 的回应。
 - [DataDome]({{< relref "/docs/muse/sources/media/2026-10-15-datadome-muse-29-million-requests" >}})：浏览器流量来源构成。
 - [PC Watch]({{< relref "/docs/muse/sources/media/2026-11-19-pc-watch-muse-zaurus-developer" >}})：规格观察与经 SSH 外连家用设备的开发实测。
 - [Wang 宣布扩展]({{< relref "/docs/muse/sources/media/2026-11-20-muse-chrome-extension-official-announcement" >}})、[雷峰网]({{< relref "/docs/muse/sources/media/2026-10-23-leiphone-muse-openclaw-lineage" >}})：Chrome 扩展；与 OpenClaw 的结构对照。
+- [Muse 用 Graviton]({{< relref "/docs/muse/sources/media/2026-12-01-muse-aws-graviton-cores" >}})：AWS 称 Muse 用数千万个 Graviton 核心。
 
 社区：
 - [Adwankar 拆解]({{< relref "/docs/muse/sources/community/2026-09-01-adwankar-whats-in-a-muse" >}})：Cloud Hypervisor、四块盘、池化与滚动更新、浏览器租用。
@@ -117,6 +136,8 @@ Mac 应用在用户电脑上查找、整理文件，读取 iMessage、备忘录�
 - [Peter James 导出]({{< relref "/docs/muse/sources/community/2026-09-22-peter-james-muse-filesystem-export" >}})、[Future Society 自查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})、[PersonalAgentBench 拆解]({{< relref "/docs/muse/sources/community/2026-11-11-muse-teardown-personalagentbench" >}})：导出内容、权限边界、请求组装。
 - [两个浏览器]({{< relref "/docs/muse/sources/community/2026-11-25-muse-two-browsers" >}})：云端浏览器与 Chrome 扩展对照。
 - [Secure VM 攻击面]({{< relref "/docs/muse/sources/community/2026-11-05-muse-secure-vm-attack-surface" >}})：已公开的隔离失效记录与 Meta 自身的访问。
+- [云浏览器双出口]({{< relref "/docs/muse/sources/community/2026-11-28-emma-cloud-browser-env" >}})：云端浏览器两个出口环境的实测。
+- [Confidential VM 上线]({{< relref "/docs/muse/sources/community/2026-12-03-muse-confidential-vm" >}})：Confidential VM 上线整理。
 
 实测：
 - [Muse VM 调研]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}})：用户 2026-10 上旬的实测，规格、持久卷、9 次替换、回收与拉起规律。

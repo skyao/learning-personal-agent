@@ -2,22 +2,22 @@
 title: "Meta Muse 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  Meta Muse 是独立 App 形态、免费起步、每个用户一台云端虚拟机的消费级个人智能体，主攻生活杂事和购物；本页依据截至 2026-11-28 收集的 276 篇 Muse 资料和 78 篇涉及 Muse 的行业资料，于 2026-11-28 全面重写。
+  Meta Muse 是独立 App 形态、免费起步、每个用户一台云端虚拟机的消费级个人智能体，主攻生活杂事和购物；本页依据截至 2026-11-28 收集的资料于 2026-11-28 全面重写，2026-12-04 按截至 12-03 收集的资料（共 316 篇 Muse 资料、97 篇涉及 Muse 的行业资料）增量更新。
 ---
 
 ## 概要
 
-- **一人一台云端虚拟机，「常驻」的是状态而不是计算。** 智能体框架跑在虚拟机内的容器里，凭证、审批、出站检查 Sentinel 放在容器外；实测中虚拟机空闲几分钟到半小时即被回收，只有一块约 100 GB 的加密用户卷延续。11 月起多了 Chrome 扩展和 Mac 应用两个本地执行面。环境对用户高度开放，可审计，也让攻击面完全公开。（[运行环境]({{< relref "/docs/muse/analysis/runtime" >}})）
+- **一人一台云端虚拟机，「常驻」的是状态而不是计算。** 智能体框架跑在虚拟机内的容器里，凭证、审批、出站检查 Sentinel 放在容器外；实测中虚拟机空闲几分钟到半小时即被回收，只有一块约 100 GB 的加密用户卷延续。11 月起多了 Chrome 扩展和 Mac 应用两个本地执行面；12-03 前后，用户可以把整台虚拟机切到 Meta 也看不到内部的 Confidential VM，代价是语音、电话、Muse Mail 等暂不可用。环境对用户高度开放，可审计，也让攻击面完全公开。（[运行环境]({{< relref "/docs/muse/analysis/runtime" >}})、[隐私]({{< relref "/docs/muse/analysis/privacy" >}})）
 - **记忆是可读可改的文件，接入的个人数据在跟踪产品中最宽。** 记忆由每小时、每晚的后台任务形成，Meta 自家社交数据自动接入；为联系人（包括非用户）维护的人物页是最大争议。遗忘官方自称「尽力而为」，记忆没有关闭开关。（[记忆与上下文]({{< relref "/docs/muse/analysis/memory" >}})、[隐私]({{< relref "/docs/muse/analysis/privacy" >}})）
-- **「主动」止于发现、准备、提醒。** 定时与监控任务实测最稳，调度器在虚拟机之外；购买、发送等写操作不能预先或批量批准。主动消息缺少免打扰之类的硬控制，11 月出现未经请求的幻觉消息和自主代理越界的案例。（[持续执行]({{< relref "/docs/muse/analysis/continuous-execution" >}})）
-- **接入路径多，「宣布」「可用」「有成交」之间差距大。** 目录连接器、自定义连接器、云端浏览器、用户自己的 Chrome 四条路径并存；浏览器路线遭亚马逊、银行、eBay、美联航等封堵。Meta 的应对是 Poppy 协议（11-13 发布 1.0）与沃尔玛 Agent Gateway 这类商家自建通道，截至 11-28 都刚起步；黑五前后的成交只有零星的用户自述，有成有败，商家对智能体的规则也各不相同。（[连接器]({{< relref "/docs/muse/analysis/connectors" >}})）
-- **入口快速扩张，代发消息时身份就是用户本人。** 从 App、网页、WhatsApp 扩展到 Mac、Chrome、实时语音与化身、Muse Mail、美国付费用户的商家电话和 Instagram 私信；手表和眼镜 Beta 已上线，专用硬件 Muse Charm 仍未发货。代发短信、WhatsApp 时对方无从分辨是 AI，电话的披露规则也未公布。（[交互渠道]({{< relref "/docs/muse/analysis/channels" >}})、[设备]({{< relref "/docs/muse/analysis/devices" >}})）
+- **「主动」止于发现、准备、提醒。** 定时与监控任务实测最稳，调度器在虚拟机之外；经连接器的购买、发送等写操作不能预先或批量批准，但用户实测显示，经浏览器的订位一路走到最终按钮前都没有确认（[安全]({{< relref "/docs/muse/analysis/security" >}})）。主动消息缺少免打扰之类的硬控制，11 月出现未经请求的幻觉消息和自主代理越界的案例。（[持续执行]({{< relref "/docs/muse/analysis/continuous-execution" >}})）
+- **接入路径多，「宣布」「可用」「有成交」之间差距大。** 目录连接器、自定义连接器、云端浏览器、用户自己的 Chrome 四条路径并存；浏览器路线遭亚马逊、银行、eBay、美联航等封堵。Meta 的应对是 Poppy 协议（11-13 发布 1.0）与沃尔玛 Agent Gateway 这类商家自建通道，以及每个新市场打包上线的本地大品牌连接器（巴西 25 家）。路透社 11 月的节日购物实测在结账时 11 次走进死胡同，零售商对智能体的规则仍各不相同。（[连接器]({{< relref "/docs/muse/analysis/connectors" >}})）
+- **入口快速扩张，代发消息时身份就是用户本人。** 从 App、网页、WhatsApp 扩展到 Mac、Chrome、实时语音与化身、Muse Mail、美国付费用户的商家电话和 Instagram 私信；手表和眼镜 Beta 已上线；专用硬件 Muse Charm 12-01 在美国开售，299 美元，只能向 Muse 下单或去 Meta 门店买，彭博上手认为它能做的事手机应用大多已能做。Bosworth 称 Meta 的硬件今后以 Muse 为中心。代发短信、WhatsApp 时对方无从分辨是 AI，电话的披露规则也未公布。（[交互渠道]({{< relref "/docs/muse/analysis/channels" >}})、[设备]({{< relref "/docs/muse/analysis/devices" >}})）
 - **只用 Meta 自研模型，用户不能选。** 发布时是 Muse Spark，10 月推出 Muse Wonder，11 月起推送「用 Wonder 训练的特化模型」；付费档是否直接由 Wonder 运行说法不一。官方评测几乎全是自测，独立基准 ShellBench 中 Wonder Full 位于中游。（[模型]({{< relref "/docs/muse/analysis/models" >}})）
-- **门槛最低，开放最快。** 一个 Meta 账户、年满 18 岁即可免费使用，付费档 Power 每月 20 美元、Maximum 每月 100 美元，只按每周令牌额度区分。截至 2026-11-28 已开放美国、加拿大、日本、新加坡、墨西哥、澳大利亚、英国 7 个市场，新功能多按「美国付费用户先行」分批放开。（[开放与价格]({{< relref "/docs/muse/analysis/access-pricing" >}})）
-- **规模与份额领先，单位经济与成交未证实。** 官方只公布过一组数字：据 Meta 2026-10-21 Q3 财报电话会，美加超过 1000 万人设置了 Muse；Forter 称 11-19 至 11-25 Muse 占其网络智能体订单的 52%。收入押在向商家收交易费上，费率与开始时间未公布，第三方估算的单用户成本多高于订阅价。（[商业与规模]({{< relref "/docs/muse/analysis/business" >}})）
+- **门槛最低，开放最快。** 一个 Meta 账户、年满 18 岁即可免费使用，付费档 Power 每月 20 美元、Maximum 每月 100 美元，只按每周令牌额度区分。截至 2026-12-03 已开放美国、加拿大、日本、新加坡、墨西哥、澳大利亚、英国、巴西 8 个市场，欧盟仍没有时间表；新功能多按「美国付费用户先行」分批放开。（[开放与价格]({{< relref "/docs/muse/analysis/access-pricing" >}})）
+- **规模与份额领先，单位经济与成交未证实。** 官方数字只有两条：据 Meta 2026-10-21 Q3 财报电话会，美加超过 1000 万人设置了 Muse；12-01 TechCrunch 转述 Meta，月活超过 1000 万。第三方称下载破 2000 万、11 月下旬日活 520 万，但留存仍在下滑。黑五前后 Forter、Accertify、DataDome 都称 Muse 占智能体订单或请求的一半到七成，而智能体订单不足全部购买的 1%。收入押在向商家收交易费上，费率与开始时间未公布，第三方估算的单用户成本多高于订阅价。（[商业与规模]({{< relref "/docs/muse/analysis/business" >}})）
 - **安全架构公开得最系统，但问题也最多。** 上线不到三个月资料记录了 11 起漏洞与事件，第三方研究演示了经 Sentinel「读取」通道静默外传数据的攻击链；没有独立审计。11 月起监管介入：蒙大拿州牵头多州调查，英国 CMA、ICO 在上线前介入，FCA 称 Meta 拒绝联合测试。实测中日常杂事表现好，跨来源核对、网站拦截、「说做了没做」是反复出现的问题；Meta 不公布完成率，也没有状态页。（[安全]({{< relref "/docs/muse/analysis/security" >}})、[隐私]({{< relref "/docs/muse/analysis/privacy" >}})、[实际效果与可靠性]({{< relref "/docs/muse/analysis/reliability" >}})）
 
 ## 定位
@@ -39,6 +39,8 @@ Muse 与 Meta 既有业务深度绑定：自动连接 Facebook、Instagram、Thr
 | Today、灵光 | 国内媒体称 Today 为「中国版 Muse」，灵光 2.0 被定位为对标 Muse | [AI新榜：普通人需要吗]({{< relref "/docs/industry/sources/media/2026-10-12-aixinbang-do-people-need" >}})、[AI故事计划：二线厂更着急]({{< relref "/docs/industry/sources/media/2026-11-05-aigushijihua-second-tier-personal-agent" >}}) |
 
 WIRED 的六款同场评测把 Muse 评为「最易上手」（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）；Forter 按真实订单统计，Muse 是智能体购物份额最大的一家（[六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})）。国内资料的常见判断是：Muse 的价值在入口而非基准分数，美国服务分散、人力成本高，这类产品是刚需；在超级 App 集中的中国存在感低（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。
+
+12 月初的资料显示了两个变化，但都没有改变产品形态（运行环境、定价结构、面向成年个人用户三方面不变）。一是硬件：Bosworth 称 Meta 的硬件「中心是 Muse」，用户以方便的方式与 Muse 互动，内部备忘录题为「2027：一切都关于 Muse」；Charm 是第一件落地的产品（[Muse 复活搁置硬件]({{< relref "/docs/muse/sources/media/2026-12-03-muse-reviving-shelved-hardware-bosworth" >}})、[Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}})）。二是外部的定位更清楚：多篇对照文把 Muse 定为「日常差事」的个人智能体，dots 偏长期项目，Duet 偏小企业，Grok Bot 偏团队（[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）；推荐它的理由多是免费、上手快，而不是表现最好（[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})、[最佳个人智能体对照]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})）。
 
 ## 时间线
 
@@ -75,6 +77,10 @@ WIRED 的六款同场评测把 Muse 评为「最易上手」（[WIRED：六个�
 | 2026-11-24 | 英国上线（第七个市场）；Instagram 私信接入；CMA 声明 | [Muse 登陆英国]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})、[英国第七个市场]({{< relref "/docs/muse/sources/media/2026-11-24-muse-launches-uk" >}})、[Muse 进 Instagram 私信]({{< relref "/docs/muse/sources/media/2026-11-24-techcrunch-muse-instagram-dms" >}})、[CMA 英国上线声明]({{< relref "/docs/muse/sources/media/2026-11-24-cma-statement-uk-launch-muse" >}}) |
 | 2026-11-25 | 报道称亚马逊与 Meta 谈判解除封锁 | [亚马逊或解除 Muse 封锁]({{< relref "/docs/muse/sources/media/2026-11-25-techcrunch-amazon-muse-blockade-talks" >}}) |
 | 2026-11-26 | WIRED 报道 Meta 拒绝 FCA 联合测试 | [Meta 拒绝 FCA 联合测试]({{< relref "/docs/muse/sources/media/2026-11-26-wired-meta-refused-fca-muse-test" >}}) |
+| 2026-11-27 至 11-30 | 黑五、网络周：多家监测商称 Muse 是智能体订单与请求的最大来源 | [黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})、[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})、[黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}}) |
+| 2026-11-30 | J.P. Morgan 称下载破 2000 万（经 Stocktwits）；路透社发布节日购物实测 | [下载破 2000 万]({{< relref "/docs/muse/sources/media/2026-11-30-muse-downloads-20-million-jpmorgan" >}})、[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}}) |
+| 2026-12-01 | Muse Charm 在美国开售，299 美元，经 Muse 下单；Close 官方连接器上线；AWS 称 Muse 用数千万个 Graviton 核心 | [Muse Charm 开售]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-officially-on-sale" >}})、[Muse Charm 299 美元]({{< relref "/docs/muse/sources/media/2026-12-01-meta-launches-299-muse-charm" >}})、[Close 接入 Muse]({{< relref "/docs/muse/sources/community/2026-12-01-close-for-muse" >}})、[Muse 用 Graviton]({{< relref "/docs/muse/sources/media/2026-12-01-muse-aws-graviton-cores" >}}) |
+| 2026-12-03 | Charm 进 Meta Lab 门店；巴西上线（第八个市场）；Confidential VM 帮助页公布切换办法；Bosworth 称硬件以 Muse 为中心 | [Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}})、[Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})、[Confidential VM 说明]({{< relref "/docs/muse/sources/official/2026-12-03-help-confidential-virtual-machine" >}})、[Muse 复活搁置硬件]({{< relref "/docs/muse/sources/media/2026-12-03-muse-reviving-shelved-hardware-bosworth" >}}) |
 
 ## 整体架构
 
@@ -84,28 +90,29 @@ Muse 的执行全部在云端：每个用户一台 Linux 虚拟机，智能体�
 
 | 主题 | 要点 |
 | --- | --- |
-| [运行环境]({{< relref "/docs/muse/analysis/runtime" >}}) | 每用户一台云端虚拟机，实测 2 vCPU、约 8 GB、空闲即回收；Chrome 扩展与 Mac 构成本地补充；共享内核与 Meta 可访问数据是两处公开弱点 |
+| [运行环境]({{< relref "/docs/muse/analysis/runtime" >}}) | 每用户一台云端虚拟机，实测 2 vCPU、约 8 GB、空闲即回收；Chrome 扩展与 Mac 构成本地补充；12 月起可选 Confidential VM；共享内核是公开的弱点 |
 | [记忆与上下文]({{< relref "/docs/muse/analysis/memory" >}}) | Markdown 文件为源头、后台任务维护；接入数据最宽；遗忘「尽力而为」，11 月出现篡改与疑似串号问题 |
 | [持续执行]({{< relref "/docs/muse/analysis/continuous-execution" >}}) | 提醒、周期任务、目标、Spaces 可在用户离开后运行；写操作逐次审批；主动消息缺硬控制 |
 | [连接器]({{< relref "/docs/muse/analysis/connectors" >}}) | 四条接入路径，目录扩到一百多项；平台封堵是最大变量；Poppy 与沃尔玛网关刚起步 |
 | [交互渠道]({{< relref "/docs/muse/analysis/channels" >}}) | 一个主对话、八类入口；Muse Mail 与电话是智能体自己的身份，代发消息时是用户本人；AI 身份披露不透明 |
-| [设备]({{< relref "/docs/muse/analysis/devices" >}}) | 终端只是入口与本地数据来源；Mac、Android 权限最宽、事故最多；Charm 未发货 |
+| [设备]({{< relref "/docs/muse/analysis/devices" >}}) | 终端只是入口与本地数据来源；Mac、Android 权限最宽、事故最多；Charm 12-01 开售，299 美元，仍是连回云端的入口 |
 | [模型]({{< relref "/docs/muse/analysis/models" >}}) | 只用 Meta 自研模型，Spark、Wonder、特化模型三代；用户不能选；官方评测多为自测 |
 | [安全]({{< relref "/docs/muse/analysis/security" >}}) | 安全边界放在模型之外，公开最系统；11 起漏洞与事件，读取通道可外传；无独立审计 |
-| [隐私]({{< relref "/docs/muse/analysis/privacy" >}}) | 训练默认开启、不进广告系统但影响广告；Confidential VM 未上线；他人信息争议引来美英监管 |
-| [开放与价格]({{< relref "/docs/muse/analysis/access-pricing" >}}) | Meta 账户即可免费用，20、100 美元两档付费；7 个市场；功能按美国付费用户先行 |
-| [商业与规模]({{< relref "/docs/muse/analysis/business" >}}) | 官方只有「1000 万人设置」一组数字；智能体流量与订单份额领先；交易费未落地，单位经济未证实 |
-| [实际效果与可靠性]({{< relref "/docs/muse/analysis/reliability" >}}) | 横向实测多排前两名，强在生活杂事；四类反复出现的失败；无官方完成率与状态页 |
+| [隐私]({{< relref "/docs/muse/analysis/privacy" >}}) | 训练默认开启、不进广告系统但影响广告；Confidential VM 12 月上线但为可选项、要放弃部分功能；他人信息争议引来美英监管 |
+| [开放与价格]({{< relref "/docs/muse/analysis/access-pricing" >}}) | Meta 账户即可免费用，20、100 美元两档付费；8 个市场；功能按美国付费用户先行 |
+| [商业与规模]({{< relref "/docs/muse/analysis/business" >}}) | 官方只有「1000 万人设置」和转述的「月活超过 1000 万」；黑五智能体订单份额领先，但智能体订单不足总购买 1%；交易费未落地，单位经济未证实 |
+| [实际效果与可靠性]({{< relref "/docs/muse/analysis/reliability" >}}) | 日常类横向实测多排前两名，结构化基准排中游或末位；四类反复出现的失败；无官方完成率与状态页 |
 
 ## 资料缺口
 
 各主题页列有细项，整体上最缺的是：
 
-- Meta 的一手运营数据：Q3 电话会一手记录，10-21 之后的用户数、付费人数、订阅收入，交易费的费率、范围与开始时间。
-- 隐私政策原文与各地区版本、各类数据保存期限；「不用私人消息训练」的适用范围；Confidential VM 的上线时间。
+- Meta 的一手运营数据：Q3 电话会一手记录，「月活超过 1000 万」的出处与口径，付费人数、订阅收入，交易费的费率、范围与开始时间。
+- 隐私政策原文与各地区版本、各类数据保存期限；「不用私人消息训练」的适用范围；Confidential VM 的开放档位、市场与外部审计。
 - 独立安全审计；Meta 对 NebuSec 攻击链、路透社 11-18 报道、蒙大拿调查的回应；美英服务条款的原文对照，零售商对错单的责任规则。
 - 官方完成率、可用性或状态页；一个月以上的长期使用记录；黑五、网络周的成交统计。
 - 商家电话的单价、上限、AI 身份披露规则与成功率；代发消息是否标明 AI。
 - 免费档官方额度、加购令牌价格、各市场本币价；各市场渠道与连接器的官方对照。
-- Muse Charm 的规格、价格与发货；眼镜 Beta 的开放范围。
+- Muse Charm 的用户实测与发货数量、12 个月后的蜂窝套餐价格；眼镜 Beta 的开放范围。
+- 浏览器路径上订位、表单提交的审批规则；黑五经 Muse 的实际成交额。
 - Poppy 在 Muse 应用内的实际行为；亚马逊谈判结果的第二来源。
