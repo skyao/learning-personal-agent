@@ -45,7 +45,7 @@ Gadgets Now 记者描述的触发条件是「在邮件到达、日历事项变�
 - 每天经 WhatsApp 推送博客数据洞察；为几家 AI 服务的充值设月度上限，每次充值前提醒（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。
 - 75 天实测中每天 6 点到 23 点都有请求（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）。
 
-创始人举的例子更进一步：订位可以「每隔 5 秒就在后台自动扫描刷新」，不限一家餐厅；授权银行账户后逐笔审查交易与连续扣费；取消订阅时从邮箱抓取两步验证码（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
+创始人举的例子更进一步：订位可以「每隔 5 秒就在后台自动扫描刷新」，不限一家餐厅；授权银行账户后逐笔审查交易与连续扣费；取消订阅时从邮箱抓取两步验证码（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
 
 ## 轮询失控与被平台挡住
 
@@ -61,9 +61,9 @@ CNN 报道，用户让它抢 4 Charles Prime Rib 的座位，它「每天每小�
 
 dev.to 的对照文称 Instinct 没有公布触发模型，除购买外没有关于定时、事件或审批的文档（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）。Supermemory 的拆解推测记忆整理是每天运行一次的定时任务（[Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})，见 [记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}})）。
 
-主动来电是官方列出的方式：创始人称极其紧急的事项（如合同五分钟后到期）它会直接打电话（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})），9 月的 C 轮公告还新增了处理电话类事务的电话礼宾（phone concierge）（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。
+主动来电是官方列出的方式：创始人称极其紧急的事项（如合同五分钟后到期）它会直接打电话（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})），9 月的 C 轮公告还新增了处理电话类事务的电话礼宾（phone concierge）（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。
 
-创始人在 2026-12 的访谈中称它是「可以在后台运行的主动式智能体产品」，用虚拟机和浏览器操作电脑、消耗大量 token；分钟级的主动工作可以做极端批处理，优先吞吐而非延迟（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})，另见 [模型]({{< relref "/docs/instinct/analysis/models" >}})）。在更早的访谈中他把方向描述为长期目标，例如「四个月内把全马成绩提高半小时」，由智能体协调训练、饮食与采购（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这是愿景，资料中没有用户使用长期目标的实测。
+创始人在 2026-12 的访谈中称它是「可以在后台运行的主动式智能体产品」，用虚拟机和浏览器操作电脑、消耗大量 token；分钟级的主动工作可以做极端批处理，优先吞吐而非延迟（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})，另见 [模型]({{< relref "/docs/instinct/analysis/models" >}})）。在更早的访谈中他把方向描述为长期目标，例如「四个月内把全马成绩提高半小时」，由智能体协调训练、饮食与采购（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这是愿景，资料中没有用户使用长期目标的实测。
 
 ## 主动的频率与打扰
 
@@ -81,7 +81,7 @@ dev.to 的对照文称 Instinct 没有公布触发模型，除购买外没有关
 
 官方与创始人
 
-- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：主动来电、后台刷新订位、长期目标的创始人自述
+- [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：主动来电、后台刷新订位、长期目标的创始人自述
 - [播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})：后台运行与分钟级批处理
 - [SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})：电话礼宾
 - [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})：Plaid 举例的重复扣款争议

@@ -41,7 +41,7 @@ description: >
 
 两篇资料与此相印。数位時代转述 Shah 的推论：把对用户的了解「存成一份份文字笔记，靠关键字搜寻找出来」（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。InfoQ 访谈中，阿里千问的蒋冠军称 Instinct 的记忆「统一通过后台批处理写入，采用 Git 管理，支持 Diff 和回滚」，检索以关键词和别名为主（[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})）；这是行业人士的描述，未说明出处。
 
-创始人的说法更偏效果：用户「只要你告诉过它一次」偏好，它就会一直复用，并据整体品味推理其他偏好，他称之为数据飞轮（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；他还称主动预测能力来自对用户生活多个领域的访问（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
+创始人的说法更偏效果：用户「只要你告诉过它一次」偏好，它就会一直复用，并据整体品味推理其他偏好，他称之为数据飞轮（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；他还称主动预测能力来自对用户生活多个领域的访问（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
 推断：每日批处理意味着当天说过的偏好在次日整理前只存在于对话上下文和压缩回顾中，拆解中「画像滞后了 2 天」的观察也说明画像更新不实时。依据是 [Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}}) 的时间测量，样本只有作者一个账号。
 
@@ -72,7 +72,7 @@ description: >
 ## 跨渠道与跨用户的上下文
 
 - **跨渠道。** 数位時代实测，iMessage 与 WhatsApp「两边共用同一份记忆」（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）；作者按「四项测试」判断，一切都在同一个连续对话串里（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。
-- **跨用户。** 创始人称可信网络（Trusted Person）让他人把日历、邮件片段按关系开放给用户的 Instinct，带「信任权重与细粒度访问边界」（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；30 天实测的用户称她的 Instinct 能与丈夫的 Instinct 协调（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。
+- **跨用户。** 创始人称可信网络（Trusted Person）让他人把日历、邮件片段按关系开放给用户的 Instinct，带「信任权重与细粒度访问边界」（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；30 天实测的用户称她的 Instinct 能与丈夫的 Instinct 协调（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。
 - **群聊。** 官方称群聊里的 Instinct「只知道群聊里的内容」，不知道任何人的账户，需要个人信息时经个人 Instinct 并先确认（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。详见 [交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})。
 
 ## 资料缺口
@@ -99,7 +99,7 @@ description: >
 
 **社区**
 - [Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})：记忆结构、检索、整理频率与遗忘的黑盒拆解。
-- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈偏好复用与可信网络。
+- [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈偏好复用与可信网络。
 - [AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})、[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})、[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})：长短期使用者的记忆体验。
 - [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})、[搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})：条款中的数据保留与删除。
 - [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})：Plaid 金融数据接入。

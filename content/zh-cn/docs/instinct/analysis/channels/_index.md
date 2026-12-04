@@ -34,7 +34,7 @@ description: >
 
 iMessage、WhatsApp、电话三项是各资料的共同部分，邮件与网页工作区有官方或实测出处（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})、[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})、[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。Mac 应用、「自己的应用」、Telegram 各只有一篇资料提到，其中 Telegram 仅 [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 一文这样写，库中其他资料都没有这一说法；这些说法与官网「没有新的界面」的表述如何对应，资料无法判断。所谓「自己的应用」可能指网页工作区，这是推断。
 
-创始人称超过 50% 的核心流量不在 iMessage 上，渠道「只是水管」，护城河是端到端执行能力与用户信任；他还说相当比例的极客用户纯用语音交互，他自己把 Instinct 绑在 iPhone 的 Action Button 上，并设想用 AirPods 做常开的近场音频（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这些是创始人自述。數位時代在台湾的实测记录了语音转文字的错误，「10月」被听成「4月」，「箱根」被听成「申根」，它在日期处会先停下确认（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。
+创始人称超过 50% 的核心流量不在 iMessage 上，渠道「只是水管」，护城河是端到端执行能力与用户信任；他还说相当比例的极客用户纯用语音交互，他自己把 Instinct 绑在 iPhone 的 Action Button 上，并设想用 AirPods 做常开的近场音频（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这些是创始人自述。數位時代在台湾的实测记录了语音转文字的错误，「10月」被听成「4月」，「箱根」被听成「申根」，它在日期处会先停下确认（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。
 
 ## 智能体自己的邮箱、号码与电话
 
@@ -56,7 +56,7 @@ iMessage、WhatsApp、电话三项是各资料的共同部分，邮件与网页�
 
 官方帖写明，群组有自己的 Instinct，「只知道群聊里的内容，不知道任何人的账户或数据」；需要某位成员的个人事项时，经由该成员的个人 Instinct，并先向其确认（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。这篇帖子来自 LinkedIn，只显示相对时间，资料页按此前记录的全量开放时间与二手转述把日期填为 10-27（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。TechCrunch 列举的用途有旅行规划、抢票、拼车、感恩节分工，并指出 Meta 的 Muse 当时还没有群聊功能（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。
 
-实际使用中，一位用户让自己的 Instinct 与丈夫的 Instinct 直接对话协调日程，省掉了一场 14 条消息的群聊（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。创始人在访谈中设想朋友之间的 Instinct 按细粒度权限联动，比如结合 Spotify 收听偏好选演出（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
+实际使用中，一位用户让自己的 Instinct 与丈夫的 Instinct 直接对话协调日程，省掉了一场 14 条消息的群聊（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。创始人在访谈中设想朋友之间的 Instinct 按细粒度权限联动，比如结合 Spotify 收听偏好选演出（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
 
 群聊里的第三方数据由条款处理：一篇解读条款的社区文章称，把 Instinct 加进群聊即授权它处理群成员写下的内容，取得许可的责任在用户，Instinct「可能」告知成员它是 AI 助手（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})，见[隐私]({{< relref "/docs/instinct/analysis/privacy" >}})）。
 
@@ -64,7 +64,7 @@ iMessage、WhatsApp、电话三项是各资料的共同部分，邮件与网页�
 
 一篇对照文章概括：Muse 等有应用的产品会弹出审批界面，而对 Instinct 来说，「对话本身就是审批」（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。數位時代的实测中，三笔日元付款每一笔都需要记者明确回复确认（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）；Gadgets Now 记者记录它在分享号码、发消息前都等确认（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。审批的规则与例外见[安全]({{< relref "/docs/instinct/analysis/security" >}})。
 
-消息风格是产品设计的一部分。创始人称排版按用户的阅读习惯组织，重要信息放在句子前半部分，邮箱、链接、编号这类需要复制的内容单独发一条（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。它会用表情符号、对用户的消息点回应、发语音消息（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）；创始人称人格定位是「极高情商」的执行官，不做拟人化的亲密关系（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。钱包通行证无法经 WhatsApp 发送时，它改用 PDF 发登机牌（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。
+消息风格是产品设计的一部分。创始人称排版按用户的阅读习惯组织，重要信息放在句子前半部分，邮箱、链接、编号这类需要复制的内容单独发一条（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。它会用表情符号、对用户的消息点回应、发语音消息（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）；创始人称人格定位是「极高情商」的执行官，不做拟人化的亲密关系（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。钱包通行证无法经 WhatsApp 发送时，它改用 PDF 发登机牌（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。
 
 ## 纯消息形态的评价
 
@@ -85,7 +85,7 @@ WhatsApp 属于 Meta，而 Meta 的 Muse 是 Instinct 的直接竞争者。一�
 
 同文记录：2026-11-01 Instinct 在 WhatsApp 上停止回复，智能体告诉用户是 WhatsApp Business 账号的账单问题，创始人称是一处配置错误中断了向一家服务提供商的付款；同期有用户报告注册 Instinct 后 WhatsApp 账号被封，两件事的关联未确认，Meta 未置评（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-推断：iMessage 一侧依赖的是一台 iPhone 账号（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})），WhatsApp 一侧依赖 Business 账号与 Meta 的政策，两条主渠道都不在 Instinct 自己手里。创始人「渠道只是水管」的说法（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）可以理解为对这一风险的回应，但资料里没有 Instinct 关于渠道备份或迁移的具体说明。
+推断：iMessage 一侧依赖的是一台 iPhone 账号（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})），WhatsApp 一侧依赖 Business 账号与 Meta 的政策，两条主渠道都不在 Instinct 自己手里。创始人「渠道只是水管」的说法（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）可以理解为对这一风险的回应，但资料里没有 Instinct 关于渠道备份或迁移的具体说明。
 
 ## 资料缺口
 
@@ -115,7 +115,7 @@ WhatsApp 属于 Meta，而 Meta 的 Muse 是 Instinct 的直接竞争者。一�
 
 **社区**
 
-- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈渠道、语音与人格定位。
+- [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈渠道、语音与人格定位。
 - [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：WhatsApp 依赖、11-01 中断、群聊条款，及 Telegram 的说法。
 - [Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})：Instinct 之间协调日程、代发邮件落款。
 - [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})：对话即审批。

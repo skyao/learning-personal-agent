@@ -48,12 +48,12 @@ Instinct 要的数据多：Android Authority 作者需交出 Gmail、日历、�
 | 断开其他服务 | 断开前收集的数据（含对话记录）保留 |
 | 停止使用 | 不自动删除，须明确请求删除账号或数据 |
 
-[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 把「断开 Google 即停止保留」看作相对 8 月的变化。创始人称「数据的主权永远属于用户自己」，权限可以一键收回（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；按上表，收回权限不等于删除已有数据。
+[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 把「断开 Google 即停止保留」看作相对 8 月的变化。创始人称「数据的主权永远属于用户自己」，权限可以一键收回（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；按上表，收回权限不等于删除已有数据。
 
 ## 第三方数据：群聊与可信网络
 
 - **群聊。** 官方称群聊里的 Instinct「只知道群聊里的内容，不知道任何人的账户或数据」，需要个人信息时经个人 Instinct 并先确认（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）；TechCrunch 也写明群组 Instinct 无法访问个人账户（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。但据 [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 对条款的解读，把 Instinct 拉进群就等于授权它处理群成员写的内容，「取得必要许可的负担放在你身上」，Instinct 只是「可能」通知群成员它是 AI。
-- **可信网络。** 创始人称他人可通过可信网络把日历、邮件片段开放给用户的 Instinct，权限按关系区分（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；资料没有说明对方如何同意。
+- **可信网络。** 创始人称他人可通过可信网络把日历、邮件片段开放给用户的 Instinct，权限按关系区分（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；资料没有说明对方如何同意。
 - **对外沟通中的身份。** TechCrunch 认为专属邮箱让用户不必把自己的邮箱、电话交给商家，但也模糊了商家「在和谁打交道」（[TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})）。
 
 ## 保管权与商业利益
@@ -88,6 +88,6 @@ Instinct 要的数据多：Android Authority 作者需交出 Gmail、日历、�
 
 **社区**
 - [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：11-17 版条款解读、新账号的默认设置、地区差异。
-- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈数据主权与可信网络。
+- [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈数据主权与可信网络。
 - [75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})、[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})、[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})：使用者的担忧与建议。
 - [六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})、[Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：对照表中的训练默认设置。

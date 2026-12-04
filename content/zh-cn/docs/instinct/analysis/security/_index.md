@@ -65,7 +65,7 @@ Refractal 2026-11-10 用自有账号测出：Vault 条目的「由智能体创�
 
 ## 防护机制：创始人自述，没有公开文档
 
-创始人在访谈中描述了与主智能体决策链路解耦的两层防护：外部输入先经「安全防火墙」识别提示注入和社会工程，所有动作和系统调用再经独立的「守门人系统（Guardrail System）」审计，可拦截、挂起或请用户二次核准；他承认早期内测出现误判后「推倒重构」了这套风控（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Refractal 转述的采访版本是：传入内容经防火墙过滤，另有独立的「看门狗」运行时监控在执行前暂停、批准或拒绝动作，团队持续做对抗性测试（[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})）。
+创始人在访谈中描述了与主智能体决策链路解耦的两层防护：外部输入先经「安全防火墙」识别提示注入和社会工程，所有动作和系统调用再经独立的「守门人系统（Guardrail System）」审计，可拦截、挂起或请用户二次核准；他承认早期内测出现误判后「推倒重构」了这套风控（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Refractal 转述的采访版本是：传入内容经防火墙过滤，另有独立的「看门狗」运行时监控在执行前暂停、批准或拒绝动作，团队持续做对抗性测试（[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})）。
 
 这些说法没有外部佐证。截至 2026-11-09，Instinct 没有公开信任中心，Refractal 也找不到公开安全页面；对照之下，Meta 在 Muse 发布时发表了较详尽的安全博客（[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})）。「免费智能体的代价」一文称这套系统没有发布过独立审计，并转述创始人说早期版本没有这套监控（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
@@ -80,7 +80,7 @@ Refractal 建议对敏感操作加与具体操作绑定的授权检查、凭证�
 
 ## 群聊与可信网络的隔离
 
-2026-10 上线群聊时，Shinn 在 X 上说明：群组里的 Instinct 与用户个人账户隔离、无法访问；个人 Instinct 连接群组前先征求许可，用户可选择信任哪些群组并随时撤销；分享信息或行动前先问用户；新成员加入时，个人 Instinct 待发的回复先暂扣（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。可信网络方面，创始人称可按关系设定可见范围（夫妻共享大部分信息，同事只看空闲时段等），对方智能体越权探取非公开信息时会被拦截（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这部分只有官方与创始人说法，没有实测。
+2026-10 上线群聊时，Shinn 在 X 上说明：群组里的 Instinct 与用户个人账户隔离、无法访问；个人 Instinct 连接群组前先征求许可，用户可选择信任哪些群组并随时撤销；分享信息或行动前先问用户；新成员加入时，个人 Instinct 待发的回复先暂扣（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。可信网络方面，创始人称可按关系设定可见范围（夫妻共享大部分信息，同事只看空闲时段等），对方智能体越权探取非公开信息时会被拦截（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这部分只有官方与创始人说法，没有实测。
 
 ## 外部环境：反机器人与官方提示
 
@@ -116,7 +116,7 @@ Instinct 像人一样操作网站，常撞上站点的机器人防御：Resy 封
 
 **社区**
 
-- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人自述的安全防火墙与守门人系统、可信网络权限。
+- [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人自述的安全防火墙与守门人系统、可信网络权限。
 - [75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})：75 天长测中的误取消、锁账号、未批准发邀请与四级授权规则。
 - [Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})：购物前确认的体验。
 - [被 Instinct 黑掉]({{< relref "/docs/instinct/sources/community/2026-11-09-instinct-hacked-avanti-password-reset" >}})：Avanti 密码重置事件一手记录。

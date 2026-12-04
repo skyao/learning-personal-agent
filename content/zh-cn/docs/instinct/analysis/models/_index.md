@@ -25,9 +25,9 @@ Supermemory 拆解记忆系统时推测，Instinct 的回答模型「很可能�
 
 ## 创始人所说的混合推理管线
 
-据 Z Finance 整理的 Colossus 访谈，创始人称「最核心的技术壁垒之一」是一套成本极低、「综合效能极其逼近 Opus 5 级别顶尖模型」的混合推理与分发管线，内部对抗评测和真实留存指标上都能以远低于直接调用前沿模型 API 的成本跑出接近顶级的表现（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。11-24 的文章转述同一说法时指出，他「没有说明那是什么」（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+据 Z Finance 整理的 Colossus 访谈，创始人称「最核心的技术壁垒之一」是一套成本极低、「综合效能极其逼近 Opus 5 级别顶尖模型」的混合推理与分发管线，内部对抗评测和真实留存指标上都能以远低于直接调用前沿模型 API 的成本跑出接近顶级的表现（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。11-24 的文章转述同一说法时指出，他「没有说明那是什么」（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-他给出的降本做法有三层（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）：
+他给出的降本做法有三层（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）：
 
 | 做法 | 创始人所说的效果 |
 | --- | --- |
@@ -35,7 +35,7 @@ Supermemory 拆解记忆系统时推测，Instinct 的回答模型「很可能�
 | 批处理与自研推理架构的调度优化 | 单点吞吐提升 3 到 8 倍 |
 | 针对专有场景的端到端蒸馏与剪枝 | 各环节省出 30% 到 50% 的冗余 |
 
-Z Finance 的另一篇文章转述同一播客，补充后台任务被推迟到低谷时段、用价格极低的点存算力批处理，并认为若全量依赖上游商业大模型的实时接口，免费模式「几个月内就会被算力账单击穿」（资料作者观点，[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。创始人在访谈中给出的理由是：主动式智能体 90% 以上的 Token 消耗在后台，算力需求比被动式 AI 高两到三个数量级（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12-02 的播客中他称服务成本「每三个月 10 倍」地下降，手段之一是对几分钟内完成即可的主动式工作做极端的批处理（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。运行环境一侧的成本与限制见 [运行环境]({{< relref "/docs/instinct/analysis/runtime" >}})。
+Z Finance 的另一篇文章转述同一播客，补充后台任务被推迟到低谷时段、用价格极低的点存算力批处理，并认为若全量依赖上游商业大模型的实时接口，免费模式「几个月内就会被算力账单击穿」（资料作者观点，[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。创始人在访谈中给出的理由是：主动式智能体 90% 以上的 Token 消耗在后台，算力需求比被动式 AI 高两到三个数量级（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12-02 的播客中他称服务成本「每三个月 10 倍」地下降，手段之一是对几分钟内完成即可的主动式工作做极端的批处理（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。运行环境一侧的成本与限制见 [运行环境]({{< relref "/docs/instinct/analysis/runtime" >}})。
 
 推断：从「蒸馏与剪枝」「针对专有场景」的说法和社区的开源权重推测看，Instinct 可能是在开源或第三方模型上做了任务专用的蒸馏，再按任务紧急程度分流到不同的推理路径；「接近 Opus 5」的口径、测试集和对照条件都没有公开，不能当作模型能力的证据。
 
@@ -59,7 +59,7 @@ Z Finance 的另一篇文章转述同一播客，补充后台任务被推迟到�
 
 社区
 
-- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：混合推理管线、降本三层做法、后台 Token 占比。
+- [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：混合推理管线、降本三层做法、后台 Token 占比。
 - [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：隐私政策的第三方模型提供商、智能体拒答模型。
 - [Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})：开源权重模型的推测。
 - [五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：对照表模型栏「未说明」。

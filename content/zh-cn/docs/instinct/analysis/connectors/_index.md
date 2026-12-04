@@ -47,7 +47,7 @@ Shopify 合作的日期来自 Instinct 官方 LinkedIn 帖，帖子只显示相�
 
 商家一侧也有主动开放的例子：温德姆 CEO 在 2026-10 的三季度财报会上点名 Muse、Dots、Instinct 等可代旅客预订温德姆酒店，温德姆通过中央预订系统直接向这些智能体提供房态和价格（[温德姆开放库存]({{< relref "/docs/industry/sources/media/2026-10-22-skift-wyndham-ai-booking-agents" >}})）。一份旅行订票实测把 Instinct 与 Muse 归入走「订票接口（Booking APIs）」的一类（[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})）。
 
-创始人 Noah Shinn 在访谈中说，他主动拜访垂直平台的高管，用 Instinct 用户与其生态交互的数据谈合作，建议传统企业先在一小部分用户里灰度开放 API；他预告会有让 Instinct 与餐厅系统双向沟通的「重量级合作」，例如告知餐厅这是配偶的生日以争取座位（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这是创始人自述；10-30 的 OpenTable 合作公告只写了找位、预订和改期（[与 OpenTable 合作]({{< relref "/docs/instinct/sources/official/2026-10-30-instinct-opentable-partnership" >}})）。
+创始人 Noah Shinn 在访谈中说，他主动拜访垂直平台的高管，用 Instinct 用户与其生态交互的数据谈合作，建议传统企业先在一小部分用户里灰度开放 API；他预告会有让 Instinct 与餐厅系统双向沟通的「重量级合作」，例如告知餐厅这是配偶的生日以争取座位（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这是创始人自述；10-30 的 OpenTable 合作公告只写了找位、预订和改期（[与 OpenTable 合作]({{< relref "/docs/instinct/sources/official/2026-10-30-instinct-opentable-partnership" >}})）。
 
 ## 浏览器路径上的拦截与失败
 
@@ -104,7 +104,7 @@ a16z 的测试还给出两个数字：Instinct 提出连接外部应用的运行
 - [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：11 月设置页的连接选项、WHOOP 测试连接。
 - [75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})：75 天实测中的平台拦截。
 - [Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})：凭证保管库的填写机制。
-- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈平台合作。
+- [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈平台合作。
 - [Poppy 协议发布]({{< relref "/docs/industry/sources/community/2026-10-06-introducing-personal-agent-protocol" >}})：Poppy 协议与 Instinct 的伙伴身份。
 - [B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：a16z 的购物测试数字。
 - [五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：连接数量对照。

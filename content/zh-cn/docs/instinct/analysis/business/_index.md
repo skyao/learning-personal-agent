@@ -21,7 +21,7 @@ description: >
 
 Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})、[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})）。创始人 Noah Shinn 23 岁，2023 年从东北大学辍学，加入 Sierra，是最早一批员工之一，2025-09 离开 Sierra 全职做 Instinct（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})、[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。团队 14 人（[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。
 
-成立时间的说法不一：社区作者称公司 2026-04 才注册（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）；TechCrunch 11-04 称它「去年成立」（[TechCrunch：Uber 的智能体订单]({{< relref "/docs/industry/sources/media/2026-11-04-techcrunch-uber-agent-orders" >}})）；Z Finance 称「成立约一年」（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；Shinn 12 月称大约一年前离开 Sierra 后开始做这个产品（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。推断：几种说法可以并存，2025 年下半年开始开发、2026-04 注册公司，但资料没有直接写明。
+成立时间的说法不一：社区作者称公司 2026-04 才注册（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）；TechCrunch 11-04 称它「去年成立」（[TechCrunch：Uber 的智能体订单]({{< relref "/docs/industry/sources/media/2026-11-04-techcrunch-uber-agent-orders" >}})）；Z Finance 称「成立约一年」（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；Shinn 12 月称大约一年前离开 Sierra 后开始做这个产品（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。推断：几种说法可以并存，2025 年下半年开始开发、2026-04 注册公司，但资料没有直接写明。
 
 ## 融资：五个月四轮
 
@@ -44,11 +44,11 @@ Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[�
 
 | 指标 | 说法 | 时间与出处 |
 | --- | --- | --- |
-| 用户增长 | 每天 10% 至 11%；最初只给约 200 位亲友 | 9 月 Colossus 播客（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})） |
-| 营销费用 | 零 | 9 月（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；12 月称营销上仍没花钱（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})） |
-| 交易额 | 年化接近 10 亿美元，约一半来自旅行 | 9 月（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})、[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）；Z Finance 正文一处写「已经超过 10 亿美元」（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})） |
-| 绑卡 | 三周内约 40% 用户把银行卡授权给它 | 9 月（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})、[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})） |
-| 留存 | 绑定过至少一项敏感资产的用户，长效留存约 80% | 9 月（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})） |
+| 用户增长 | 每天 10% 至 11%；最初只给约 200 位亲友 | 9 月 Colossus 播客（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})） |
+| 营销费用 | 零 | 9 月（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；12 月称营销上仍没花钱（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})） |
+| 交易额 | 年化接近 10 亿美元，约一半来自旅行 | 9 月（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})、[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）；Z Finance 正文一处写「已经超过 10 亿美元」（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})） |
+| 绑卡 | 三周内约 40% 用户把银行卡授权给它 | 9 月（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})、[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})） |
+| 留存 | 绑定过至少一项敏感资产的用户，长效留存约 80% | 9 月（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})） |
 | 月消费 | 产生购买的用户月均消费超过 1300 美元 | 甲子光年、AIX财经转引播客（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})、[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）；Colossus 节选与 Z Finance 全译中查不到 |
 | 局部爆发 | 澳大利亚、法国、沙特阿拉伯、巴西及美国教师、东北部护士等群体的用户近乎每天翻倍 | 12 月（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})） |
 
@@ -75,9 +75,9 @@ Forter 是每日刷新的活页，上表取自资料页 12-04 发现的 12-03 �
 
 ## 商业模式：免费，向商家收佣
 
-**创始人的说法（9 月）。** 对用户免费、不做广告，向从交易中获益的商家收交易手续费，类比 Apple Pay 与美国运通（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。他举了平台抽成的参照：Shopify 综合变现率约 2.5% 到 3%，Amazon 10% 以上，App Store 30%，并说 Instinct 不会拿到 30%；目前一半交易额来自旅行，航司佣金低，高端酒店愿付较高佣金（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。他称不与 Stripe、Visa 争底层支付里那部分处理费（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。數位時代称抽多少「還沒定」（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。社区作者转述采访摘要中讨论的抽成从约 2.5% 到商城与旅行的 10%、30%，按 10 亿美元交易额粗算，2.5% 对应约 2,500 万美元，10% 约 1 亿美元（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})，作者估算）。
+**创始人的说法（9 月）。** 对用户免费、不做广告，向从交易中获益的商家收交易手续费，类比 Apple Pay 与美国运通（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。他举了平台抽成的参照：Shopify 综合变现率约 2.5% 到 3%，Amazon 10% 以上，App Store 30%，并说 Instinct 不会拿到 30%；目前一半交易额来自旅行，航司佣金低，高端酒店愿付较高佣金（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。他称不与 Stripe、Visa 争底层支付里那部分处理费（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。數位時代称抽多少「還沒定」（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。社区作者转述采访摘要中讨论的抽成从约 2.5% 到商城与旅行的 10%、30%，按 10 亿美元交易额粗算，2.5% 对应约 2,500 万美元，10% 约 1 亿美元（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})，作者估算）。
 
-**拒绝订阅与广告。** 创始人称本可以每月收 100 美元会员费，但那是「局部最优」（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。据潮涌AI 转引 Sacra，Instinct 至今没有收入（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。12 月他称个人智能体不可能靠广告盈利：带偏向的购买一旦被发现就会失去信任，而「信任是 Instinct 一切的核心」（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
+**拒绝订阅与广告。** 创始人称本可以每月收 100 美元会员费，但那是「局部最优」（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。据潮涌AI 转引 Sacra，Instinct 至今没有收入（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。12 月他称个人智能体不可能靠广告盈利：带偏向的购买一旦被发现就会失去信任，而「信任是 Instinct 一切的核心」（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
 **12 月的补充。** Shinn 称短期变现以旅行佣金为主（平台交易额 50% 是旅行），并提到朋友间支付和新推出的余额产品：用户在 Instinct 存一笔余额，由 Instinct 支取用于购买（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。长期设想是 Instinct 掌握用户的顶层需求和兑现需求的信任，供应商在平台上就用户需求竞价，成为「世界上最大的数字平台」，用户数字钱包里的大部分钱都经 Instinct 花出（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。他称在交付这个平台之前不走任何侵蚀信任的「单向门」，所以融了较多资金让产品人人负担得起（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
@@ -91,7 +91,7 @@ Forter 是每日刷新的活页，上表取自资料页 12-04 发现的 12-03 �
 
 ## 成本
 
-创始人 9 月称算力需求每周翻倍，只能提前采购（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）；社区作者转述争取算力占去他约 40% 的时间（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。12 月他回应「像 Grok Bot 一样烧钱」的质疑：服务成本每三个月下降 10 倍，质量、参与度和信任指标（连信用卡、完成购买、每日使用）都没有退化，预计 12 到 18 个月后服务一个个人助理的成本近乎可以忽略（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。降本的技术路线见 [模型]({{< relref "/docs/instinct/analysis/models" >}})。
+创始人 9 月称算力需求每周翻倍，只能提前采购（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）；社区作者转述争取算力占去他约 40% 的时间（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。12 月他回应「像 Grok Bot 一样烧钱」的质疑：服务成本每三个月下降 10 倍，质量、参与度和信任指标（连信用卡、完成购买、每日使用）都没有退化，预计 12 到 18 个月后服务一个个人助理的成本近乎可以忽略（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。降本的技术路线见 [模型]({{< relref "/docs/instinct/analysis/models" >}})。
 
 外部估算：
 
@@ -145,7 +145,7 @@ Forter 是每日刷新的活页，上表取自资料页 12-04 发现的 12-03 �
 
 **社区**
 
-- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：Colossus 访谈全译，增长、绑卡、留存、佣金设想、拒绝订阅。
+- [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：Colossus 访谈全译，增长、绑卡、留存、佣金设想、拒绝订阅。
 - [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：融资整理、抽成粗算、ACLSS 报告核查。
 - [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})：Plaid 连接数据。
 - [Zocdoc：预约挂号合作]({{< relref "/docs/instinct/sources/community/2026-10-29-zocdoc-instinct-booking" >}})：Zocdoc 合作与智能体流量。

@@ -18,7 +18,7 @@ description: >
 
 ## 每个智能体一台云端电脑
 
-官网首页称智能体「能像你一样使用手机和电脑」，「没有新的界面」（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。SiliconANGLE 转述 C 轮公告：Instinct 能「像人类一样使用设备」，有自己的虚拟电话和计算机，加载网页和应用并直接交互（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。据 Z Finance 整理的 Colossus 访谈，创始人 Noah Shinn 称智能体有专属电话号码、邮箱和一台完整配置的云端电脑，原则上用户能在互联网上独立完成的事它都能代劳（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12-02 的播客中他把基础设施列为算力、VM 和浏览器（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
+官网首页称智能体「能像你一样使用手机和电脑」，「没有新的界面」（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。SiliconANGLE 转述 C 轮公告：Instinct 能「像人类一样使用设备」，有自己的虚拟电话和计算机，加载网页和应用并直接交互（[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})）。据 Z Finance 整理的 Colossus 访谈，创始人 Noah Shinn 称智能体有专属电话号码、邮箱和一台完整配置的云端电脑，原则上用户能在互联网上独立完成的事它都能代劳（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12-02 的播客中他把基础设施列为算力、VM 和浏览器（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
 第三方的描述一致。Gadgets Now 记者在毛伊岛行程实测中写道，它「就在自己的一台云机器上完成工作」，并把它与 Muse（Meta 的云虚拟机）、OpenClaw（用户自己的硬件）对照（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。Offhand 的五款对照表写它有自己的云电脑、带浏览器，不使用用户的电脑（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。一篇解读条款的社区文章称，现行条款与隐私政策没有描述任何在用户设备本地运行的组件，公司从设备只收设备类型、IP 和大致位置（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。Top5Apps 的说法不同：它称 Instinct「不寻常地」接入设备屏幕、音频与位置（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；这与内测期条款的范围有关，见 [隐私]({{< relref "/docs/instinct/analysis/privacy" >}})。
 
@@ -32,7 +32,7 @@ Forter 的两篇资料把 Instinct 与 Muse、Grok 归为 scraper 智能体：�
 
 ## 后台的工作方式
 
-据 Z Finance 整理的访谈，创始人称智能体有自己的作息，可在全天任意时间「苏醒」，例如早 6 点梳理日程和未读邮件、下午发现行程冲突后介入，并称 90% 以上的工作负载与 Token 吞吐发生在云端后台；需要时还能即时生成网页或交互式 Mini App 给用户看复杂行程（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。a16z 的测试中，同样的请求 Instinct 为选项做了一个「漂亮的视觉化网站」（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
+据 Z Finance 整理的访谈，创始人称智能体有自己的作息，可在全天任意时间「苏醒」，例如早 6 点梳理日程和未读邮件、下午发现行程冲突后介入，并称 90% 以上的工作负载与 Token 吞吐发生在云端后台；需要时还能即时生成网页或交互式 Mini App 给用户看复杂行程（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。a16z 的测试中，同样的请求 Instinct 为选项做了一个「漂亮的视觉化网站」（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
 
 社区拆解看到的内部结构：Supermemory 称它的记忆以 git 管理的 Markdown 文件保存，智能体用类 bash 工具做 grep、列文件、查 git，另有管理待办的工具（[Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})）。安全测试中它动用了委派工作进程（delegated workers）和多个浏览器会话，事后只能说「有些操作可能已经完成了」，请测试者先查状态（[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})）。智能体还自述能运行 Python、FFmpeg、Node.js 处理图片和视频、无需用户提供 API 密钥，作者未验证（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
@@ -44,7 +44,7 @@ Forter 的两篇资料把 Instinct 与 Muse、Grok 归为 scraper 智能体：�
 
 ## 成本与限制
 
-成本控制是免费策略的前提。据 Z Finance 整理的访谈，创始人称自建了混合推理与分发管线：不需即时响应的后台任务用空闲集群批处理，同一份算力的吞吐提高 3 到 8 倍；他还称算力集群交付周期长达数月，预判失误有「三到四倍的致命惩罚」，自己「耗费 40% 精力」在这件事上（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Z Finance 另一篇文章转述同一播客，补充后台任务被推迟到低谷时段、用价格极低的点存（spot）算力处理，并认为不自建调度、全靠上游实时接口的话，免费模式「几个月内就会被算力账单击穿」（资料作者观点，[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。12-02 的播客里，创始人称服务成本「每三个月 10 倍」地下降，且参与度和信任指标没有退化，预计 12 到 18 个月后服务一个个人助理的成本几乎可以忽略（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。推理管线与模型的关系见 [模型]({{< relref "/docs/instinct/analysis/models" >}})。
+成本控制是免费策略的前提。据 Z Finance 整理的访谈，创始人称自建了混合推理与分发管线：不需即时响应的后台任务用空闲集群批处理，同一份算力的吞吐提高 3 到 8 倍；他还称算力集群交付周期长达数月，预判失误有「三到四倍的致命惩罚」，自己「耗费 40% 精力」在这件事上（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Z Finance 另一篇文章转述同一播客，补充后台任务被推迟到低谷时段、用价格极低的点存（spot）算力处理，并认为不自建调度、全靠上游实时接口的话，免费模式「几个月内就会被算力账单击穿」（资料作者观点，[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。12-02 的播客里，创始人称服务成本「每三个月 10 倍」地下降，且参与度和信任指标没有退化，预计 12 到 18 个月后服务一个个人助理的成本几乎可以忽略（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。推理管线与模型的关系见 [模型]({{< relref "/docs/instinct/analysis/models" >}})。
 
 用户侧可见的限制：Top5Apps 称它在容量紧张时会限流，「responses may be slower」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；數位時代实测中 iMessage 曾约 10 分钟才回复（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）；Supermemory 作者称 24 小时内发太多消息，它会让用户「明天再来」，原因是超过一定 token 阈值就无法再压缩上下文（[Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})）。资料没有公开的额度、并发或超时规则。
 
@@ -73,7 +73,7 @@ Forter 的两篇资料把 Instinct 与 Muse、Grok 归为 scraper 智能体：�
 
 社区
 
-- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人讲后台作息、90% 后台负载与推理管线。
+- [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人讲后台作息、90% 后台负载与推理管线。
 - [Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})：git 记忆文件、bash 工具与「明天再来」。
 - [Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})：委派工作进程与多浏览器会话。
 - [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：条款未描述本地组件、Mac 桌面区块截图。

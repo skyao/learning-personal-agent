@@ -26,15 +26,15 @@ description: >
 
 ## 邀请名额：从 5 个到 10 个
 
-创始人 9 月在 Colossus 播客上说，最初只把产品给了身边约 200 位亲友，严格邀请制下每个用户 5 个名额（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12 月他称现在每人有 10 个「终身邀请」：起初是 5 个，后来发现用户对邀请「过于保护」，圈子太小，于是改为 10 个，并承认这个数字「有一点随意」（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。社区作者引阿拉伯语媒体 Elwatan 11-22 的报道称每位新用户可获 10 个名额，自己的新账号也是如此（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+创始人 9 月在 Colossus 播客上说，最初只把产品给了身边约 200 位亲友，严格邀请制下每个用户 5 个名额（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12 月他称现在每人有 10 个「终身邀请」：起初是 5 个，后来发现用户对邀请「过于保护」，圈子太小，于是改为 10 个，并承认这个数字「有一点随意」（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。社区作者引阿拉伯语媒体 Elwatan 11-22 的报道称每位新用户可获 10 个名额，自己的新账号也是如此（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-邀请码的炒卖：创始人自述有用户在 eBay 上把邀请码卖到 300 美元（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})，[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}}) 同引）；潮涌AI 称 Cybernews 9-30 核实到两个在售链接，其中一个 200 美元（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；甲子光年也写 300 美元（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。
+邀请码的炒卖：创始人自述有用户在 eBay 上把邀请码卖到 300 美元（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})，[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}}) 同引）；潮涌AI 称 Cybernews 9-30 核实到两个在售链接，其中一个 200 美元（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；甲子光年也写 300 美元（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。
 
 创始人对邀请制的解释是「高意图」：经熟人邀请进来的用户入门意图更强，邀请人会像「白手套」一样带教，形成选择偏差，带来病毒式增长（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
 ## 不开放注册的理由：算力
 
-创始人 9 月称严格邀请制「从来都不是为了搞噱头式的饥饿营销」，而是防止用户暴涨后算力被击穿；算力需求每周翻倍，交付周期又长，只能提前采购（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。甲子光年据同一播客写「在现有邀请制下算力成本每周翻倍」（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。社区作者转述创始人称，争取算力占去他约 40% 的时间（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+创始人 9 月称严格邀请制「从来都不是为了搞噱头式的饥饿营销」，而是防止用户暴涨后算力被击穿；算力需求每周翻倍，交付周期又长，只能提前采购（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。甲子光年据同一播客写「在现有邀请制下算力成本每周翻倍」（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。社区作者转述创始人称，争取算力占去他约 40% 的时间（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
 12 月创始人给出开放的三个条件：增长放缓、大量人发邮件要求访问，或邀请用户与非邀请用户的参与度没有差别（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
@@ -46,7 +46,7 @@ description: >
 
 关于以后收不收费：
 
-- 创始人 9 月称本可以向每个用户每月收 100 美元会员费并很快盈利，但不走订阅这种「局部最优」（[Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；潮涌AI 转述目标是「终身免费」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；數位時代称他说目标是让所有人终身免费，「但還不願做出承諾」，记者追问收费没有得到答案（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。
+- 创始人 9 月称本可以向每个用户每月收 100 美元会员费并很快盈利，但不走订阅这种「局部最优」（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；潮涌AI 转述目标是「终身免费」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；數位時代称他说目标是让所有人终身免费，「但還不願做出承諾」，记者追问收费没有得到答案（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。
 - The Verge 问是否会一直免费，Shinn 回答「Instinct 对仅限邀请的用户免费。我们的意图是尽量保持可负担。」（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）
 - 12 月创始人称不想在能交付长期平台之前走任何侵蚀信任的「单向门」，所以融了较多资金，让体验人人负担得起（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 - 条款层面：社区作者称条款写明今后可能收费并提前通知（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})），另一位作者称条款「保留随时收费的权利」（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）；Gadgets Now 称条款规定任何付费套餐按加州法律以美元计费（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。
@@ -109,7 +109,7 @@ description: >
 
 **社区**
 
-- [Z Finance：Noah Shinn 访谈全译]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：Colossus 访谈全译，5 个名额、200 位亲友、不收 100 美元月费的理由。
+- [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：Colossus 访谈全译，5 个名额、200 位亲友、不收 100 美元月费的理由。
 - [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：10 个名额、每日额度、责任上限与仲裁、地区条款。
 - [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})：条款中的收费保留。
 - [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})：Plaid 连接限美国消费者。
