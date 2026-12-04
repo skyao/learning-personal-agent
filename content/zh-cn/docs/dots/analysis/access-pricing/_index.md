@@ -2,79 +2,101 @@
 title: "OpenAI Dots：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-11-12
-sourcesUntil: 2026-11-11
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  dots 只向每月 100 美元起的 Pro 和 Business Premium 开放，没有免费层，EEA、英国、瑞士的个人用户不可用；首月用量豁免期满后，个人套餐的用量条款截至 2026-11-11 仍未公布，企业版 11-18 起计费。
+  2026-12-02 起 dots 含在 20 美元的 ChatGPT Plus 中并向全球推出，EEA、英国、瑞士同时开放；此前只有 100 美元起的 Pro 和 Business Premium 可用。Free、Go 仍不可用，用量为「临时提高」的额度，固定额度截至 2026-12-03 仍未公布；Enterprise 预览免费至 2027-01-13，次日起计费。
 ---
 
 ## 概要
 
-- 第一个 dot 含在 Pro（100、200、500 美元三档）或 Business Premium 中，不额外收费；Free、Go、Plus 不可用。在跟踪的产品中，dots 的入门价格最高。
-- 个人 Pro 需 18 岁以上，不覆盖 EEA、英国、瑞士；Business Premium 在受支持的 ChatGPT 地区可用；Enterprise、Edu、Healthcare 2026-11-04 起可开启测试版，11-18 起计费。
-- 用量：与 dot 的对话不计入 ChatGPT 限额，dot 委派给 Work 和 Codex 的任务照常计入；发布后第一个月用量豁免或延长。截至 2026-11-11 的资料，首月期满后的条款仍未公布。
-- 官方没有说明 Pro 三档在 dots 上的差别；有用户报告低档被分配到较弱的模型，没有官方回应。
-- OpenAI 方面多次表示会走向大众市场：Altman 称会有面向数十亿人的产品，Embiricos 称 dots「最终会免费」，但都没有时间表。
+- 门槛在两个多月里降了一档：发布时（2026-09-29）只有 Pro（100、200、500 美元）和 Business Premium；11-19 开始向少量 Plus 用户测试，并向 Business Standard 推出；12-02 官方宣布 Plus 全球可用，Free、Go 仍不可用。
+- 地区限制同日解除：EEA、英国、瑞士的 Plus、Pro、Business 用户可以使用（18 岁以上）。官方博客写「全球」，发布说明对 Plus 写「在受支持的地区」，口径略有差别。
+- 用量：dots 含在套餐内，「暂时延长」的用量，没有公布每档的固定额度；与 dot 对话不计入 ChatGPT 限额，委派给 Work 和 Codex 的任务照常计入。首月豁免期满后的条款一直没有单独公布，Pro 三档在 dots 上的差别也没有说明。
+- 企业计费日期改过两次：11-04 的更新称 11-18 起计费，之后的管理员指南改为 11-18 起默认开启、预览期免费，12-02 定为 2027-01-14 起计费。单价只有一篇媒体资料给出（每个 dot 每月 50、200 或 500 美元），官方资料中没有。
+- 部分功能的范围仍比 dots 本身窄：短信只对部分 Pro 用户（美国、加拿大、墨西哥）开放，ChatGPT Wallet 只在美国。免费用户没有时间表。
+- 与同类产品相比，dots 从「入门价格最高」变成与 Claude Duet、Gemini Spark 同在 20 美元一档；Muse 仍是唯一有永久免费档的大厂产品。
 
-## 谁能用
+## 谁能用：从 Pro 到 Plus
 
-| 套餐或用户 | 开放情况 | 资料 |
+| 日期 | 开放范围 | 资料 |
 | --- | --- | --- |
-| Pro（100、200、500 美元） | 18 岁以上，EEA、英国、瑞士以外的符合条件市场 | [文档：认识 dots]({{< relref "/docs/dots/sources/official/2026-11-05-docs-meet-dots" >}}) |
-| Business Premium | 在受支持的 ChatGPT 地区，须满足工作区资格要求 | [帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}}) |
-| Enterprise、Edu、Healthcare | 测试版，默认关闭，由管理员开启；2026-11-04 起符合条件的工作区可开启 | [11 月 2–6 日更新]({{< relref "/docs/dots/sources/official/2026-11-04-docs-whats-new-november-2-6" >}}) |
-| Free、Go、Plus | 不可用 | [入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}}) |
-| 18 岁以下 | 不可用 | [隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}}) |
+| 2026-09-29 | Pro（18 岁以上，EEA、英国、瑞士除外）、Business Premium；Enterprise、Edu、Healthcare 测试版默认关闭；Free、Go、Plus 不可用 | [推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})、[文档：认识 dots]({{< relref "/docs/dots/sources/official/2026-11-05-docs-meet-dots" >}})、[入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}}) |
+| 2026-10-28 | 据媒体资料，欧盟的 Business 与 Enterprise 套餐获得 dots | [Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}}) |
+| 2026-11-04 | 符合条件的 Enterprise、Edu、Healthcare 工作区可开启 | [11 月 2–6 日更新]({{< relref "/docs/dots/sources/official/2026-11-04-docs-whats-new-november-2-6" >}}) |
+| 2026-11-18 | 上述工作区默认开启，管理员可选择退出 | [管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}})、[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}}) |
+| 2026-11-19 | 开始向少量 Plus 用户测试，向全部 Business Standard 用户推出（据 9to5Mac 转述 OpenAI 的 Thibault Sottiaux） | [dots 向 Plus 用户测试]({{< relref "/docs/dots/sources/media/2026-11-19-openai-dots-plus-testing-business-access" >}}) |
+| 2026-12-02 | Plus 全球推出；Plus、Pro、Business Standard、Business Premium 在全球可用，扩展到 EEA、英国、瑞士；Enterprise 默认开启 | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})、[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}}) |
 
-官方说 dots 在逐步推出，「即使你的套餐符合条件，你也可能不会立即看到 dots」，没有邀请码或等候名单的说法。第三方按官方规则推算，英国、EEA、瑞士的用户只能通过 Business Premium 使用（[入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})），这是推算，不是官方清单。
+12-02 的官方博客写「把 dots 带到全球的 ChatGPT Plus」（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）；同日发布说明写 Plus 面向「受支持地区」的 18 岁以上用户，Pro 用户「现在也可以」在 EEA、英国、瑞士使用（[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})）。推出是逐步的，有社区作者称客服无法提前开通（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。据一份第三方套餐对照，Business 和 Enterprise 不向阿联酋居民开放（有阿联酋数据或推理驻留要求的工作区除外）（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。
 
-部分功能的范围更窄：短信是美国 Pro 用户的测试版，名额有限；Enterprise 发布时不支持 iMessage、RCS、WhatsApp；企业的本地计算机访问默认关闭（见[交互渠道]({{< relref "/docs/dots/analysis/channels" >}})、[设备]({{< relref "/docs/dots/analysis/devices" >}})）。
+11 月下旬发表的几篇横评仍写「dots 只在 Pro」「EEA、英国、瑞士不可用」（[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[最佳个人智能体对照]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[九款智能体比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})），这是 12-02 之前的状态。MarkTechPost 还转述 BGR 称 dots 需要 Pro 200 或 Business Premium，不含 100 美元的 Pro（[最佳个人智能体对照]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})），与官方和其他媒体的口径不符。
+
+部分功能的范围比 dots 窄：
+
+| 功能 | 范围（截至 2026-12-02） | 资料 |
+| --- | --- | --- |
+| 短信（iMessage、RCS） | 部分 Pro 用户；TechCrunch 写美国、加拿大、墨西哥 | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})、[TC：Dots 登陆 Plus]({{< relref "/docs/dots/sources/media/2026-12-02-techcrunch-dots-plus" >}}) |
+| ChatGPT Wallet | 11-13 起美国 Pro；12-02 起美国 Plus 和 Pro；需美国发行的卡和美国账单地址 | [推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}}) |
+| 移动端新体验（dot 独立标签页） | 11-19 首批 Pro 和少量 Plus，不含 EEA、英国、瑞士、韩国；12-02 推给全部 Plus、Pro、Business | [发布说明：移动端新体验]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-new-mobile-experience" >}})、[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}}) |
+| 免费用户 | 没有时间表（The Verge 引 OpenAI 员工） | [dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}}) |
 
 ## 价格与用量
 
 | 项目 | 内容 | 资料 |
 | --- | --- | --- |
-| Pro | 100、200、500 美元/月三档，仅按月计费；第一个 dot 不额外收费 | [推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})、[入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}}) |
-| Business Premium | 每用户每月 125 美元（按月）；Engadget 另写按年计费为每用户每月 100 美元 | [Tom's Guide]({{< relref "/docs/industry/sources/media/2026-09-30-tomsguide-muse-vs-dots" >}})、[Engadget]({{< relref "/docs/industry/sources/media/2026-10-11-engadget-dot-vs-muse" >}}) |
-| 对话 | 不计入 ChatGPT 使用限额 | [推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}}) |
-| 委派的 Work、Codex 任务 | 照常计入这些产品的限额 | 同上 |
-| 首月 | 发布说明称用量不计入套餐额度一个月，期满后公布各套餐条款；发布稿称第一个月有延长的限额 | [发布说明：认识你的 dot]({{< relref "/docs/dots/sources/official/2026-09-29-relnotes-meet-your-dot" >}}) |
-| Enterprise | 2026-11-18 起计费；管理员暂停 dot 或撤销成员权限时停止计费；单价资料中没有 | [管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}}) |
+| 套餐价格 | Plus 20 美元/月；Pro 100、200、500 美元/月；Business Standard 每席每月 25 美元（按年 20 美元）；Business Premium 每席每月 125 美元（按年 100 美元） | [dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}})、[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}}) |
+| dots 本身 | 含在 Plus、Pro、Business 中，第一个 dot 不额外收费，「暂时延长」的用量 | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}}) |
+| 对话 | 不计入 ChatGPT 使用限额 | [推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}}) |
+| 委派的 Work、Codex 任务 | 照常计入这些产品的额度，按原费率计费 | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}}) |
+| Enterprise | 预览免费至 2027-01-13，2027-01-14 起计费；管理员暂停 dot 或撤销成员权限时停止计费 | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})、[管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}}) |
+| Enterprise 单价 | 每个 dot 每月 50、200 或 500 美元（一篇媒体资料，官方资料中没有）；管理员指南称可按工作类型付固定费用或按用量付费 | [Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}}) |
 | 将来 | 可添加更多 dots，并提高速度或每月工作总量；没有价格 | [推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}}) |
 
-首月的两种说法（「不计入额度」与「延长限额」）同日发布，口径不同。第三方推算首月约在 10 月 29 日结束，截至 2026-11-02 OpenAI 没有公布替代条款（[入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})）；2026-11-04 的更新只公布了企业版的计费日期。Datawhale 综述称「目前 Pro 用户不限量」（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})），没有给出出处。
+The Verge 的标题称 dots「便宜了 80 美元」，指的是从 Pro 起价 100 美元降到 Plus 的 20 美元，正文没有 dots 单独收费或降价的说法（[dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}})）。
 
-Pro 三档在 dots 上有何差别，官方资料没有说明。有博主称 200 和 500 美元档「只增加用量」（[Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})）；有用户报告 100 美元档的 dot 被分配到 GPT-6.1 Sol Low（[论坛帖]({{< relref "/docs/dots/sources/community/2026-10-16-rabbitdaisuke-dots-model-ab-test" >}})）；另一篇二手整理称一位用户说 10 月底后 100 和 200 美元档只能用次一档模型，500 美元档保留 Astra（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。这些都是单个用户的说法，见[模型]({{< relref "/docs/dots/analysis/models" >}})。
+用量口径一直没有落定。发布时有两种说法：发布说明称第一个月用量不计入套餐额度，发布稿称第一个月有延长的限额（[发布说明：认识你的 dot]({{< relref "/docs/dots/sources/official/2026-09-29-relnotes-meet-your-dot" >}})）。第三方推算首月约在 10 月 29 日结束，此后 OpenAI 没有公布各套餐的固定额度（[入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})）。12-02 的说法仍是「暂时延长的用量」；有社区作者引 OpenAI 称每日上限是「临时提高」的，以后可能下调（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。11-19 时 9to5Mac 就指出 Plus 和 Business Standard 的额度是否与高档位相同「尚不清楚」（[dots 向 Plus 用户测试]({{< relref "/docs/dots/sources/media/2026-11-19-openai-dots-plus-testing-business-access" >}})）。七款产品的套餐对照显示，没有一款按套餐公布固定的智能体任务数（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。
 
-## 高端起步，承诺大众化
+Pro 三档在 dots 上有何差别，官方资料没有说明。有博主称 200 和 500 美元档「只增加用量」（[Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})）；有用户报告 100 美元档的 dot 被分配到 GPT-6.1 Sol Low（[论坛帖]({{< relref "/docs/dots/sources/community/2026-10-16-rabbitdaisuke-dots-model-ab-test" >}})）；另一篇二手整理称一位用户说 10 月底后 100 和 200 美元档只能用次一档模型（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。这些都是单个用户的说法。Plus 版的主力模型见[模型]({{< relref "/docs/dots/analysis/models" >}})。
 
-发布当天 Altman 说：「我们一开始做的是一款高端产品。它要消耗大量算力」，并称应预期会有面向数十亿人的大众市场产品（[Wired：个人智能体之战]({{< relref "/docs/industry/sources/media/2026-09-30-wired-battle-personal-agent" >}})）。据《纽约时报》专栏，OpenAI 的 Alexander Embiricos 称 dots 最初是为更难的任务设计的，公司预计在付费用户测试之后，dots「最终会免费」（[NYT 五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}})）。Wired 的横评虽然把 Dots 评为最佳，仍建议大多数人等 OpenAI 推出免费版或每月 20 美元的套餐再试（[Wired 全面实测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。
+## 企业计费日期的变化
 
-与同类产品比较（截至 2026-11-02 前后，各资料口径）：
+| 资料日期 | 说法 | 资料 |
+| --- | --- | --- |
+| 2026-11-04 | 符合条件的 Enterprise、Edu、Healthcare 工作区可以开启 dots，计费从 11 月 18 日开始 | [11 月 2–6 日更新]({{< relref "/docs/dots/sources/official/2026-11-04-docs-whats-new-november-2-6" >}}) |
+| 2026-11-05 收集的管理员指南 | 11-18 起成员默认可用；预览期免费，委派给 Work 或 Codex 的任务按标准费率另计 | [管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}}) |
+| 2026-12-02 | Enterprise 默认开启，给团队评估和规划的时间，2027-01-14 起计费 | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}}) |
 
-| 产品 | 最低门槛 |
-| --- | --- |
-| Muse | 免费（美、加、日、新）；付费档 20、100 美元/月 |
-| Claude Duet | 含在 20 美元 Claude Pro 中，美国候补名单 |
-| Gemini Spark | 含在 Google AI Pro（19.99 美元/月）中 |
-| Grok Bot | 新客户 30 美元/月起 |
-| Dots | 100 美元/月（Pro 100） |
+有第三方对照写「2027-01-13 前免费」（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})），与官方 12-02 的说法一致。11-18 起计费的说法没有执行，原因资料中没有说明。
 
-来源：[入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})、[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})。
+## 从高端起步到 20 美元一档
 
-价格敏感度方面，甲子光年转引 Menlo Ventures 7 月的调查：用过 AI 的美国人里，每月付费超过 100 美元的只占 14%（[甲子光年]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。
+发布当天 Altman 说：「我们一开始做的是一款高端产品。它要消耗大量算力」，并称应预期会有面向数十亿人的大众市场产品（[Wired：个人智能体之战]({{< relref "/docs/industry/sources/media/2026-09-30-wired-battle-personal-agent" >}})）。据《纽约时报》专栏，OpenAI 的 Alexander Embiricos 称 dots「最终会免费」（[NYT 五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}})）。Wired 的横评把 Dots 评为最佳，同时建议大多数人等 OpenAI 推出免费版或每月 20 美元的套餐再试（[Wired 全面实测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。12-02 的开放实现了后一种情形；免费仍没有时间表（[dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}})）。
 
-推断：100 美元起的门槛把 dots 限定在 ChatGPT 的高付费用户和企业里。这与 OpenAI 自述的算力约束相符，也解释了为什么它优先做 Slack、Teams 和企业管控；在大众市场上，Muse、Gemini Spark、Claude Duet 的门槛都低得多。
+与同类产品比较（截至 2026-12 初，各资料口径）：
+
+| 产品 | 最低门槛 | 资料 |
+| --- | --- | --- |
+| Muse | 免费档；付费档 20、100 美元/月 | [七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}}) |
+| Claude Duet | 含在 20 美元 Claude Pro 中（按年 17 美元），需候补 | [七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}}) |
+| Gemini Spark / Tasks | 含在 Google AI Pro（19.99 美元/月）中；据一篇实测，Tasks 11 月起在六国免费 | [七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})、[Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}}) |
+| Grok Bot | 30 美元/月起（按年 25 美元） | [七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}}) |
+| Dots | 20 美元/月（Plus），2026-12-02 前为 100 美元/月（Pro） | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})、[dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}}) |
+
+社区对照文章因此改了推荐：已付 ChatGPT Plus 或 Pro 的用户「先试 dots，不额外花钱」；欧盟用户的四款大厂产品中只有 dots 官方可用（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。Toolcolumn 把 Dots 与 Duet 放在一起比较：两者现在都含在 20 美元的入门付费档里，Dots 全球无需候补，Duet 在多个国家需候补（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。此前的横评普遍把 dots 当作「进入这个品类最贵的方式」，只推荐给已经在付 Pro 的人（[最佳个人智能体对照]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})、[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})）。一篇印度实测指出，dots 在印度要 10,699 卢比起的 Pro，而 Gemini Tasks 免费且效果相当（[Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})），该文写于 Plus 开放之前。
+
+推断：发布时 100 美元起的门槛与 OpenAI 自述的算力约束相符；两个月后降到 Plus，同时把 Enterprise 计费推迟到 2027 年，说明 OpenAI 在用量没有定价的情况下优先扩大用户面。用量写成「暂时延长」、每日上限写成「临时提高」，意味着 Plus 用户实际能用多少仍可能收紧，这一点要看后续公布的额度。
 
 ## 资料缺口
 
-- 首月期满后各套餐的用量额度、超额计费方式。
-- Pro 100、200、500 在 dots 上的具体差别。
-- Enterprise 按 dot 计费的单价；更多 dots 和扩容的价格。
-- Plus、Free 何时开放；EEA、英国、瑞士的 Pro 何时开放；「符合条件市场」的官方国家清单。
+- Plus、Pro、Business 各档在 dots 上的固定额度，「暂时延长」何时结束、之后如何计费。
+- Plus 版与 Pro 版在模型、速度、功能上的差别（系统卡只说 Plus 主要由 GPT-6.2 Sol 驱动）。
+- Enterprise 单价的官方说明（目前只有一篇媒体资料）；11-18 计费推迟的原因。
+- Free、Go 何时开放；「受支持地区」的官方国家清单。
+- 更多 dots 和扩容的价格。
 
 ## 主要资料
 
-- 官方：[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})（套餐与用量规则）；[发布说明：认识你的 dot]({{< relref "/docs/dots/sources/official/2026-09-29-relnotes-meet-your-dot" >}})（地区与首月豁免）；[文档：认识 dots]({{< relref "/docs/dots/sources/official/2026-11-05-docs-meet-dots" >}})（Pro 三档）；[11 月 2–6 日更新]({{< relref "/docs/dots/sources/official/2026-11-04-docs-whats-new-november-2-6" >}})（企业开放与计费）。
-- 媒体：[Wired：个人智能体之战]({{< relref "/docs/industry/sources/media/2026-09-30-wired-battle-personal-agent" >}})（Altman 谈高端定位）；[NYT 五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}})（「最终会免费」）；[Tom's Guide]({{< relref "/docs/industry/sources/media/2026-09-30-tomsguide-muse-vs-dots" >}})（价格对比）。
-- 社区：[入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})（各产品门槛、首月期满）。
+- 官方：[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})（Plus 与欧洲开放、用量、Enterprise 计费）；[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})（地区口径）；[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})（发布时的套餐与用量规则）；[11 月 2–6 日更新]({{< relref "/docs/dots/sources/official/2026-11-04-docs-whats-new-november-2-6" >}})、[管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}})（企业开放与计费的早期说法）。
+- 媒体：[dots 向 Plus 用户测试]({{< relref "/docs/dots/sources/media/2026-11-19-openai-dots-plus-testing-business-access" >}})（Plus 测试）；[dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}})（价格差与免费时间表）；[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})（Enterprise 单价）；[Wired：个人智能体之战]({{< relref "/docs/industry/sources/media/2026-09-30-wired-battle-personal-agent" >}})、[NYT 五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}})（高端定位与「最终会免费」）。
+- 社区：[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})（七款套餐对照）；[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})（Plus 开放后的推荐）；[入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})（首月期满）。

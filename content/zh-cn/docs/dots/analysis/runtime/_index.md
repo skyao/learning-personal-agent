@@ -2,20 +2,21 @@
 title: "OpenAI Dots：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-11-12
-sourcesUntil: 2026-11-11
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  每个 dot 有一台 OpenAI 托管的持久云端计算机（Linux + Chrome），可选连接用户的一台电脑，并能把任务委派给 Codex 和 ChatGPT Work；规格、并发和超时官方均未公开。
+  每个 dot 有一台 OpenAI 托管的持久云端计算机（Linux + Chrome），可选连接用户的一台电脑，并能把任务委派给 Codex 和 ChatGPT Work；2026-12-02 开放给 Plus 后形态未变，规格、并发和超时官方仍未公开。
 ---
 
 ## 概要
 
-- 每个 dot「住在云端」，有自己的计算机和浏览器，建立在与 ChatGPT Work 相同的云端计算机基础设施上；用户设备关机时工作可以继续。
+- 每个 dot「住在云端」，有自己的计算机和浏览器，建立在与 ChatGPT Work 相同的云端计算机基础设施上；用户设备关机时工作可以继续。2026-12-02 的 Plus 系统卡沿用同一描述：每个 dot 有自己的云端计算机和浏览器，在 dots 运行框架（harness）中运行，常把工作委派给子智能体。
 - 执行路径有三条：dot 自己的云端计算机、可选连接的一台用户电脑、委派给 Work 和 Codex 的任务；另有不占用计算机、只读的后台研究智能体。社区实测确认这些路径可以并行。
 - 云端计算机是持久的：会话之间保留快照，文件和浏览器登录状态可以保留；删除或重置 dot 会删除这台计算机。
 - 独立安全研究者 Cyera 的检查显示，环境是 Debian 13 桌面，容器位于 Kata 虚拟机边界内并叠加 bubblewrap 沙箱，出站流量经代理；这些细节没有官方确认。
 - 云端环境无法满足需要 Docker、VPN、公司设备或内部服务器的任务，官方和实测都建议这类任务改用已连接的电脑。
-- 官方没有公开计算机规格、并发上限和单任务时长；首月之后的用量条款截至 2026-11-11 的资料仍未公布。
+- 12 月的新变化在可见性和覆盖面上：用户可以在对话里实时跟看 dot 操作网站；OpenAI 称在与网站方合作，让没有插件的网站也能被云端计算机使用。
+- 官方没有公开计算机规格、并发上限和单任务时长；用量是「暂时延长」的额度，截至 2026-12-03 各套餐的固定额度仍未公布。
 
 ## 每个 dot 一台持久的云端计算机
 
@@ -67,15 +68,29 @@ Cyera 对环境的检查（2026-10-14）给出了官方没有的细节：Debian 
 - 「大语言模型」公众号称 Dots「不走虚拟机路线」（[大语言模型：讲透 Muse、Dots]({{< relref "/docs/industry/sources/community/2026-10-27-dayuyanmoxing-muse-dots-explained" >}})），与官方「拥有自己的计算机和浏览器」不符，应是作者误读。
 - 关闭本地访问后，Work 会立即中断正在运行的轮次；官方特意提醒 dots 已授权的本地任务可能仍在完成，不要假定两者行为相同。
 
+## Plus 版沿用同一套环境
+
+12-02 开放给 Plus 时，系统卡称 dots「建立在现有模型和智能体能力之上」，每个 dot 有自己的云端计算机和浏览器，能使用已连接的工具、处理循环任务，并常把工作委派给子智能体（[Plus 系统卡]({{< relref "/docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card" >}})）。资料中没有 Plus 与 Pro 在计算机规格上的差别说明。
+
+隐私中心重申了边界：dot 在云端计算机上运行，除非用户主动连接，否则不能访问个人电脑；连接后，只要电脑在线且 ChatGPT 桌面应用开着，就可在许可下使用用户的文件、工具和浏览器，访问屏幕、摄像头、麦克风还要在设备设置里另行授权；后台研究时 dot 不能发邮件、改动应用、控制电脑或浏览器（[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})）。同日的发布说明称，dot 在云端计算机上使用网站时用户可以在对话里跟看，OpenAI 还在与更多网站提供方合作，让没有插件的网站也能被使用（[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})、[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。
+
+11 月的第三方对照基本照引官方：每个 dot 一台云端计算机和浏览器，本地访问默认关闭，用户可以打开它的计算机并「接管」（[最佳个人智能体对照]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。Rework 把 dots 与 Gemini Spark 一起归为「托管云」模式：笔记本合上也能工作，由厂商负责补丁（[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})）。AIMultiple 的实测对照指出，Grok Bot 的多个 Bot 共享一台电脑和全部登录信息，而每个 dot 有自己的 Linux 电脑和 Chrome（[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})）。
+
+实测中的摩擦仍在浏览器登录：Business Insider 记者让 Dot 订沙拉外卖时，Dot 为她创建了一个用于输入验证码的浏览器，这个浏览器一度不让她输入，验证码短信发了三次才成功（[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})）。客户故事中也有反向的例子：Holiday Extras 的员工让 dot 在自己的笔记本电脑上用 After Effects 和 Rive 做 3D 角色动画，自估原本要几天的工作约十分钟完成（[Holiday Extras 客户故事]({{< relref "/docs/dots/sources/official/2026-11-16-holiday-extras-dots" >}})，客户自述）。
+
+每个账户的 dot 数量仍是一个：社区资料称 Pro、Business、Enterprise 每人一个 dot，印度用户的实测也写「每个符合条件的账号可以设置一个」（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})）；Offhand 的对照引 dot 页面「以后会有更多 dot」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。
+
 ## 资料缺口
 
-- 云端计算机的规格（CPU、内存、磁盘）、单任务最长时间、并发上限、休眠与唤醒机制。
+- 云端计算机的规格（CPU、内存、磁盘）、单任务最长时间、并发上限、休眠与唤醒机制；Plus 与 Pro 是否有差别。
 - Kata 虚拟机、bubblewrap 等隔离细节的官方确认。
 - 多个 dot 并存时环境如何共享或隔离（目前每个账户只有一个主 dot）。
 - 桌面应用是否支持 Linux（Reddit 用户连接的是 Linux 电脑，官方未说明）。
+- 与网站方合作让无插件网站可用的具体名单和机制。
 
 ## 主要资料
 
 - 官方：[文档：连接计算机和应用]({{< relref "/docs/dots/sources/official/2026-11-05-docs-computers-and-apps" >}})（云端计算机与本地连接）；[文档：Work Cloud 与本地计算机访问]({{< relref "/docs/dots/sources/official/2026-11-05-docs-cloud-local-access" >}})（混合执行、企业限制）；[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})（基础设施、快照、删除）；[安全博客]({{< relref "/docs/dots/sources/official/2026-09-29-how-we-build-safety-into-dots" >}})（沙箱与隔离）。
 - 媒体：[NYT 五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}})（浏览器故障）；[甲子光年]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})（运行成本估算）。
 - 社区：[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})（环境与隔离的技术细节）；[Reddit：拿棍子戳 Dots]({{< relref "/docs/dots/sources/community/2026-10-01-reddit-poking-dots-with-sticks" >}})（执行路径与并行）；[Slide Factory 第一天]({{< relref "/docs/dots/sources/community/2026-10-03-slidefactory-dots-first-day" >}})（云端环境的限制）。
+- 2026-12 补充：[Plus 系统卡]({{< relref "/docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card" >}})（Plus 版运行框架）；[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})（本地访问边界）；[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（与 Grok Bot 的环境对照）；[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})（浏览器登录的摩擦）。

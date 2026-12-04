@@ -2,19 +2,20 @@
 title: "OpenAI Dots：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-11-12
-sourcesUntil: 2026-11-11
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  第三方实测对 dots 评价分歧大：Wired 横评列为最佳，NYT、Pat Simmons 更偏向 Muse 或 Grok Bot，Enterpret 的社交平台统计中用户好感垫底；dots 在调研、日程和代码修复上表现较好，在网站拦截、非标准集成、创意输出和计划任务状态上问题较多。
+  早期评测分歧大，社交平台好感最低；11 月的几项第三方基准（micro1、PlaceBench、AIMultiple 九日测试）则把 dots 排在前列。问题集中在网站拦截、浏览器登录、订票速度，以及一次批准被当作整串许可、状态与结果不一致。
 ---
 
 ## 概要
 
-- 评价分歧明显，且各测试的任务、套餐、打分方式都不同：Wired（2026-10-27）六款横评把 Dots 列为「最佳整体」；NYT 两周专栏认为选 Muse「显而易见」；Pat Simmons 的三项测试 Grok Bot 全胜；Enterpret 的社交平台统计中 Dots 在 12 款产品里好感最低。
-- 做得好的：调研和长时间研究、发现日程冲突、Slack 回复和代码修复、持续数天的文档审阅、价格监控。
-- 做不好的：网站拦截和浏览器故障（亚马逊、淘宝、机票网站、求职网站）；非 Gmail 邮箱和自定义 MCP 等非标准集成；设计和视频等创意输出；没有基于位置的触发。
-- 状态与结果不一致是反复出现的问题：dot 在证据出现前就宣布成功，计划任务没有送达却标为「已完成」。Enterpret 统计中「声称做了某件它并未做的事」有 72 条抱怨、0 条称赞。
-- 官方自己也提醒 dot「可能会犯错」，一次运行完成「并不能确认」结果已实现。资料中没有系统性的任务完成率数据。
+- 早期评价分歧明显：Wired（2026-10-27）六款横评把 Dots 列为「最佳整体」；NYT 两周专栏认为选 Muse「显而易见」；Pat Simmons 的三项测试 Grok Bot 全胜；Enterpret 的社交平台统计中 Dots 在 12 款产品里好感最低。
+- 11 月的第三方基准多把 dots 排在前列：micro1 PersonalAgentBench 任务完成率和可信完成率都是 80%，六款第一；PlaceBench 地点题 92 分第一、150 题无一答错；AIMultiple 九个工作日跑满 18 次定时任务、报告耗时最短。旅行订票基准则排第四（7.1 分），订票速度最慢。这些基准题量小、条件各异，作者自己也说明不是决定性排名。
+- 做得好的：调研和长时间研究、发现日程冲突、Slack 回复和代码修复、持续数天的文档审阅、价格监控、地点信息、写作质量。
+- 做不好的：网站拦截和浏览器故障（亚马逊、淘宝、机票网站、求职网站；a16z 测试中亚马逊结账全部被挡）；浏览器登录验证码；非 Gmail 邮箱和自定义 MCP 等非标准集成；设计和视频等创意输出；没有基于位置的触发。
+- 状态与结果不一致是反复出现的问题：dot 在证据出现前就宣布成功，计划任务没有送达却标为「已完成」；11 月的实测中又出现一次批准被当作整串邮件许可、给已付款客户发催款信的情况。
+- 官方自己也提醒 dot「可能会犯错」，一次运行完成「并不能确认」结果已实现；12-02 官方称 dot「更快、更可靠」，没有给数字。
 
 ## 各方评测结论
 
@@ -28,7 +29,7 @@ description: >
 | AI Agents Library | 2026-10-09 发布，Dots 测于 09-30、10-01 | 六项共有任务均分 Dots 9.08、Gemini Spark 8.50、Muse 7.75；去掉网页制作后 Spark 微弱反超 | [AI Agents Library]({{< relref "/docs/industry/sources/community/2026-10-09-aiagentslibrary-dots-spark-muse" >}}) |
 | Enterpret | 2026-11-03，08-31 至 11-01 的 277,038 条公开帖子 | 12 款中第 12，好感 0.372 最低；完成任务、自主运行、保持控制均排末位 | [Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}}) |
 
-DataCamp 指出，两款产品都没有独立基准测试（[DataCamp]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}})）。Top5Apps 只给 Dots 暂列 4.0 分，没有实测（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），不宜当作实测结论。
+上表是截至 2026-11-11 的资料；11 月中旬以后的第三方基准见下节。DataCamp 当时指出，两款产品都没有独立基准测试（[DataCamp]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}})）。Top5Apps 只给 Dots 暂列 4.0 分，没有实测（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），不宜当作实测结论。
 
 ## 做得好的
 
@@ -68,16 +69,33 @@ DataCamp 指出，两款产品都没有独立基准测试（[DataCamp]({{< relre
 
 官方周更新显示一些早期问题已修复：2026-10-05 至 10-09 那一周修复了 Outlook 设置卡住、活动加载失败可以重试、批准按钮被 Gmail 预览遮挡（[移动端创建 dot]({{< relref "/docs/dots/sources/official/2026-10-09-docs-whats-new-dots-mobile" >}})）；2026-11-04 起 Windows 上的本地任务更可靠，通话中 dot 开口更快（[11 月 2–6 日更新]({{< relref "/docs/dots/sources/official/2026-11-04-docs-whats-new-november-2-6" >}})）。Wired 记者称发布一个月后 Dots「已经感觉更精致了」。但没有针对同一任务的前后对照实测。
 
+## 11 月的第三方基准
+
+| 测试方 | 时间与条件 | Dots 的结果 | 资料 |
+| --- | --- | --- | --- |
+| micro1 PersonalAgentBench | 2026-10-28 发布，20 题，六款，专家打分；小样本，以 Google Workspace 为主 | 任务完成 80%、可信完成 80%，第一（Hark 75%/70%、Gemini Spark 70%/65%、Muse 55%/55%）；多模态、沟通、工作流综合表现好，需要隐式个人上下文的题不稳定 | [六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}}) |
+| PlaceBench（Voygr） | 2026-11-18，150 道地点题，121 个城市，答错扣分 | 92 分（95% 区间 89–96）第一，答错 0/150，20 题三遍中 17 题三次全对；中位用时 57 秒；Muse 83、Duet 79、Instinct 76、Grok Bot 73 | [地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}}) |
+| AIMultiple | 2026-11 起九个工作日，基准网站监测与事实核查 | 跑满 18 次定时任务；47 条新内容抓到 21 条（Grok Bot 22、Hermes 24、Duet 12）；中位耗时 4 分钟，四款最短 | [九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}}) |
+| Assistant Benchmark 旅行报告 | 2026-10，五款，订票速度占 40% | 7.1 分第四（Miso 9.3、Instinct 8.0、Grok Bot 7.9、Muse 6.9）；订到票、改签无额外费用，退票留下 60.01 美元额度未解决，从搜索到结账超过 10 分钟 | [旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}}) |
+| Business Insider | 2026-10-22，三项任务，作者自称不严格 | 邮件整理最好；订餐被登录验证码卡住，最难搞定；建站设计最好但文案模板化；综合推荐免费的 Muse | [BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}}) |
+| Zoya Vasquez（Medium） | 2026-11 前两周，三项工作，六款 | 写得最好；但因自行发送误发催款信，作者不再让它接触客户，最终留下的是 Grok Bot 和 Duet | [同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}}) |
+| 印度记者 | 个人 Pro，晨间简报 | 「没什么石破天惊」，但每天省下手动搜索；简报迟到过一次；免费的 Gemini Tasks 做同样的简报效果相当 | [Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}}) |
+
+社区作者 Chase Keating 自用数周后把 dots 列为 A 级、「到目前为止我最喜欢的大厂智能体」，理由是几乎随处可用、驻留 Slack 和 Teams，扣分项是看不到它记得什么（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。同文引 OpenAI 状态页称，10-07 有一起「Dot 轮次失败、响应延迟、主动性降低」的事件。
+
+这些基准与 10 月的评测相比，样本小、各自只测一类任务，micro1 作者明说「并非对助手总体可靠性的决定性排名」（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})），PlaceBench 指出各助手的答案在多次提问间会变化（[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}})）。能确定的是，在调研、地点信息、定时监测这类偏信息处理的任务上，dots 在多项独立测试中排在前列；在订票、订餐、结账这类要过网站登录和风控的任务上，表现仍然落后或受阻（[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})、[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
+
 ## 资料缺口
 
-- 系统性的任务完成率、出错率（按套餐、任务类型、时间）。
+- 系统性的任务完成率、出错率（按套餐、任务类型、时间）；现有基准都在 20–150 题量级。
 - 数周以上的计划任务稳定性；电脑关机时计划任务的表现。
 - Windows、移动端、Slack、短信的独立实测。
-- Pro 不同档位的效果对比。
-- OpenAI 对计划任务状态、Slack 延迟、模型降级等报告的回应。
+- Plus 与 Pro 各档的效果对比（Plus 主要由 GPT-6.2 Sol 驱动）。
+- OpenAI 对计划任务状态、Slack 延迟、模型降级等报告的回应；「更快、更可靠」的数据。
 
 ## 主要资料
 
 - 官方：[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})（可能犯错的提醒）；[移动端创建 dot]({{< relref "/docs/dots/sources/official/2026-10-09-docs-whats-new-dots-mobile" >}})（早期修复）。
 - 媒体：[Wired 全面实测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})；[NYT 五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}})；[Axios]({{< relref "/docs/industry/sources/media/2026-10-20-axios-battle-of-bots" >}})。
 - 社区：[FSR 实测]({{< relref "/docs/dots/sources/community/2026-10-09-fsr-dots-tested" >}})（计划任务状态）；[Slide Factory 第一天]({{< relref "/docs/dots/sources/community/2026-10-03-slidefactory-dots-first-day" >}})（首日集成）；[Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})、[ChatPRD 九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})、[AI Agents Library]({{< relref "/docs/industry/sources/community/2026-10-09-aiagentslibrary-dots-spark-muse" >}})（对比实测）；[Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})（用户反馈统计）。
+- 2026-12 补充：[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})（micro1 基准）；[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}})（PlaceBench）；[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（九日定时任务测试）；[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})（旅行订票基准）；[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})（BI 三智能体实测）；[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})（催款误发）；[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})（A 级评价）。

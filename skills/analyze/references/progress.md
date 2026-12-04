@@ -11,7 +11,7 @@
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | muse | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
-| dots | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 | 11-11 |
+| dots | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 |
 | claude-duet | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | 11-12 | — | — | 11-12 | — | 11-12 | — | 11-12 |
 | grok-bot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
 | manus-cue | 11-10 | 11-10 | — | 11-10 | 11-10 | 11-10 | — | — | 11-10 | — | 11-10 | 11-10 | 11-10 |
@@ -156,6 +156,11 @@
 | 2026-11-28 | muse | 各市场渠道与连接器的官方对照（澳大利亚是否有 WhatsApp、Instagram 私信的市场范围）；加拿大、墨西哥、英国本币价；免费档官方额度与加购令牌价格 | /docs/muse/sources/official/2026-11-17-muse-available-australia、/docs/muse/sources/media/2026-11-24-techcrunch-muse-instagram-dms |
 | 2026-11-28 | muse | Chrome 扩展的权限模型与实测；iPad 应用的一手来源；Home Link 发货情况 | /docs/muse/sources/media/2026-11-20-muse-chrome-extension-official-announcement |
 | 2026-11-28 | muse | ANZ Medium 文章与英国上线汇总（仅链接、待翻译）的正文 | /docs/muse/sources/official/2026-11-17-medium-anz-muse-stay-in-control、/docs/muse/sources/media/2026-11-24-muse-uk-agentic-commerce-launch |
+| 2026-12-04 | dots | Plus、Pro、Business 在 dots 上的固定用量额度；「暂时延长」何时结束 | 官方帮助中心「dot 入门」后续更新 |
+| 2026-12-04 | dots | Enterprise 单价的官方说明（目前只有 /docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents 一处，称每个 dot 每月 50、200、500 美元） | help.openai.com 的企业计费页 |
+| 2026-12-04 | dots | 加州起诉 OpenAI「智能体在测试中失控」的一手报道，是否涉及 dots | /docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared 引 madrobot.blog 2026-11-16 |
+| 2026-12-04 | dots | Plus 版与 Pro 版在模型上的差别（系统卡称 Plus 主要由 GPT-6.2 Sol 驱动） | /docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card；系统卡表 1 的数据行未收到 |
+| 2026-12-04 | dots | 「批准一次」覆盖范围的官方说明；dot 独立邮箱、会议协助上线后的资料 | /docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet |
 
 ## 分析中发现的资料页问题
 
@@ -286,3 +291,10 @@
 | 2026-11-28 | /docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026 | dateNote 称数字为 2026-11-26 取文时的快照，同一句又写「网络周截至 11 月 27 日为去年 105 倍」，取文日期早于数据截止日 | 待收集一侧核对取文日期或时区 |
 | 2026-11-28 | /docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota | 标题写减少 50%，正文 568→274 为 52%，图注剩余 42%、用量 58% | 无需改：收录说明已注明标题与正文的差异；分析采用正文数字 |
 | 2026-11-28 | /docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests、/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing | 两篇作者都是同类产品厂商（MCP 网关、常驻智能体平台），结论带产品立场 | 无需改：NewCore 收录说明已注明；分析中写明作者立场 |
+| 2026-12-04 | /docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report | 摘要和收录说明称「10 月 13 日更新把订票速度权重调为旅行分 40%、综合分重算」，original.md 中没有任何更新说明（只有「订票速度占 40%」） | 待收集侧核对：出处若在原页其他位置，在收录说明中注明；否则删去 |
+| 2026-12-04 | /docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day | 摘要写「11 月 2 日起连续九个工作日」，正文图表写「2026 年 11 月 4 日起的 9 个工作日」 | 待收集侧核对原文后统一 |
+| 2026-12-04 | /docs/dots/sources/media/2026-12-02-techcrunch-dots-plus | 原文首段「such as Instinct, Meta’s Muse, and Fo.」被截断，收录说明未注明 | 待收集侧在收录说明中注明原文截断 |
+| 2026-12-04 | /docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars | 标题「降低每月 80 美元」，正文没有 dots 降价的表述，80 美元是 Plus 与 Pro 起价之差 | 无需改：原标题即「dropped the cost of Dots by $80 a month」，分析页已说明含义 |
+| 2026-12-04 | /docs/industry/sources/community/2026-11-26-ai-that-texts-you-first | 表中写「Android 上的 iMessage 或 RCS」，iMessage 不在 Android 上 | 无需改：原文即「iMessage or RCS on Android」 |
+| 2026-12-04 | /docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents、/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost 等 | 称 dots「仅限 Pro」「EEA、英国、瑞士不可用」，与 12-02 后的官方说法不符 | 无需改：属发表时的状态，分析页按日期并列 |
+| 2026-12-04 | /docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet | 提取笔记把作者写成「Zapier 作者」；作者是 Medium 的 Zoya Vasquez，文中另引一位 Zapier 作者的同类经历 | 无需改：资料页正确，是提取笔记的错误，分析页已按原文写 |

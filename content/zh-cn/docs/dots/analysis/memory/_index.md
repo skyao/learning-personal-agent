@@ -2,19 +2,20 @@
 title: "OpenAI Dots：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-11-12
-sourcesUntil: 2026-11-11
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  dot 的上下文来自当前任务、ChatGPT 记忆和它自己维护的笔记；它会主动从已连接应用形成记忆，但用户无法逐条查看或删除，断开应用也不清除，只能重置整个 dot。
+  dot 的上下文分为当前任务、ChatGPT 记忆和 dot 自己的笔记三层，会主动从已连接应用形成记忆；11 月起可设自定义指令，可用 Health、Finances 插件的信息；用户仍不能逐条查看或删除 dot 的记忆，第三方横评普遍把这一点列为短板。
 ---
 
 ## 概要
 
 - 官方把 dot 的上下文分为三层：当前对话或任务、相关的 ChatGPT 记忆、dot 自己保存的笔记。笔记独立于 ChatGPT 记忆，「不是你所说的一切的完整记录」。
-- 个人数据主要通过插件接入（邮件、日历、文件、Slack 等），插件权限与 ChatGPT、Work、Codex 共享。dot 默认会在后台查看已连接的信息并形成记忆，即使用户没有提问。
-- 用户目前不能查看、编辑或删除单条 dot 记忆；断开插件只停止新的访问，不删除已获得的信息；唯一的清除办法是删除或重置 dot。
+- 个人数据主要通过插件接入（邮件、日历、文件、Slack 等），插件权限与 ChatGPT、Work、Codex 共享。dot 默认会在后台查看已连接的信息并形成记忆，即使用户没有提问。12-02 官方举例时又加入了 Health、Finances 等 ChatGPT 插件的信息。
+- 2026-11-09 那周起可以给 dot 设自定义指令，在对话中更新或在「自定义 → 行为」里编辑。这是用户能直接编辑的唯一一层。
+- 用户目前不能查看、编辑或删除单条 dot 记忆；断开插件只停止新的访问，不删除已获得的信息；唯一的清除办法是删除或重置 dot。关闭 ChatGPT 记忆只停止新记忆在两者间共享，dot 仍会使用已知信息。11 月的第三方横评普遍把这一点列为 dots 相对 Muse、Claude Duet 的短板。
 - 同一个 dot 跨设备、跨渠道共享记忆，但各渠道的可见对话分开；把私人信息带到团队频道需要所有者许可。委派出去的任务只拿到 dot 给它的上下文。
-- 依托 ChatGPT 是 dots 的记忆优势：实测用户提到 dot 会翻出 ChatGPT 历史里的待办；但国内用户的上下文主要在微信，dots 接不到。
+- 依托 ChatGPT 是 dots 的记忆优势：实测用户提到 dot 会翻出 ChatGPT 历史里的待办，记者实测中 dot 自己从旧邮件里发现会计没有确认报税；但国内用户的上下文主要在微信，dots 接不到。
 
 ## 三层上下文：任务、ChatGPT 记忆、dot 的笔记
 
@@ -58,15 +59,40 @@ description: >
 
 实测反馈不一。Reddit 用户在持续多天的文档审阅中发现「Dot 一直记得自己做到了哪里」，中途插问后能回到原任务（[Reddit：拿棍子戳 Dots]({{< relref "/docs/dots/sources/community/2026-10-01-reddit-poking-dots-with-sticks" >}})）；另有用户（经公众号文章转述 Reddit 帖子）称 10 月 19 日那个周末连续任务没接上，要重新唤起 dot 并解释前情（[十个海外案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})）。国内用户指出 dot 只有一个持续对话、没有分栏，长上下文没有任务分区，不利于管理大项目（[靖轩：深度体验 11 天]({{< relref "/docs/industry/sources/community/2026-10-10-jingxuan-dots-11-days" >}})）。三条都是单个用户的报告。
 
+## 自定义指令与更多插件数据
+
+2026-11-09 那周的更新允许为 dot 设置自定义指令：可以让 dot 在对话中更新，也可以在「自定义 → 行为」中编辑（[What's new：自定义指令]({{< relref "/docs/dots/sources/official/2026-11-09-docs-whats-new-custom-instructions" >}})）。社区横评提到，用户可以在自定义指令里规定 dot 何时可以独自行动、何时要先确认（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。
+
+12-02 的官方稿列出的个人数据来源是 Google、Microsoft 或 iCloud 的邮件与日历、Google Drive，以及用户通过 Health、Finances 等 ChatGPT 插件分享的信息，举例是日程变化时建议跑步时间、标出悄悄涨价的订阅（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。Health 在 11-19 扩展到 dots，dot 可以据此在会议冲突时调整锻炼时间，或按已连接的医疗记录提醒预防性护理（[发布说明：Health]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-health-android-desktop-dots-sites" >}})）。TechCrunch 写 dot 能用与 ChatGPT 和 Codex 之前对话的上下文记住偏好（[TC：Dots 登陆 Plus]({{< relref "/docs/dots/sources/media/2026-12-02-techcrunch-dots-plus" >}})）。
+
+隐私中心的说法：dot 从对话和 ChatGPT 已知的信息中学习偏好，例如饮食限制；用户可以问它记得什么、告诉它变化、或让它不要使用某些信息；记忆保留到用户删除 dot 为止；关闭 ChatGPT 记忆会停止新记忆在 ChatGPT 与 dot 之间共享，但 dot 仍可使用已知信息，并从与它的对话中学习（[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})）。
+
+实测中的记忆表现：Business Insider 记者让三款智能体整理邮件，Dot 自己注意到上月与报税会计的往来（已申请延期、10 月到期），发现会计从未确认已报税，记者称这是「需要很多上下文」的有用之事（[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})）。一位印度记者称 dot 跟进了她约三个月前写过的公司的条款更新，而她从未把作者页指给它（[Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})）。
+
+## 第三方对照：记忆看不见是 dots 的短板
+
+11 月的横评几乎都把记忆的可见性单列一项，dots 在这一项上排在后面：
+
+| 资料 | 对 dots 的描述 | 对照 |
+| --- | --- | --- |
+| [最佳个人智能体对照]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}}) | 厂商笔记加账号上下文，可以要求忘记，但无法直接打开存储 | Hermes、OpenClaw 是用户自有的文件 |
+| [九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}}) | 记忆存在 OpenAI 一侧，清除记忆意味着删除这个 dot | Hermes、OpenClaw、Muse 是可编辑的文本文件；Duet 可在设置中查看修改；Grok Bot 没有记忆界面 |
+| [同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}}) | 无法逐条查看或修正，唯一彻底重置的办法是删除 dot | Locul 的记忆是可编辑的笔记 |
+| [八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}}) | 引 OpenAI 帮助页：目前无法查看、删除或直接修改单个 dot 记忆；作者称「你看不到它记得什么」 | Muse「大厂中最好的记忆控制」 |
+
+micro1 的基准观察到的问题不限于 dots：撤回偏好不等于删除记忆，重置后早期上下文有时重新出现；dots 在需要隐式个人上下文来选择的题目上表现不稳定（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
+
 ## 资料缺口
 
 - 笔记的存放位置、容量、保留期限，以及如何整合、压缩和遗忘。
-- 是否会提供查看和编辑单条记忆的功能。
+- 是否会提供查看和编辑单条记忆的功能（截至 2026-12-03 仍没有）。
 - dot 笔记与 ChatGPT 记忆双向同步的具体规则。
 - 删除 dot 后笔记多久真正清除。
 - 将来有多个 dot 时记忆如何共享。
+- Health、Finances 等敏感插件的数据如何进入 dot 的笔记，是否另有保留规则。
 
 ## 主要资料
 
 - 官方：[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})（三层上下文、跨渠道规则）；[隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}})（与 ChatGPT 记忆的关系、不能逐条删除）；[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})（主动形成记忆、重置）；[安全博客]({{< relref "/docs/dots/sources/official/2026-09-29-how-we-build-safety-into-dots" >}})（主动研究笔记、断开后的残留）。
 - 社区：[靖轩：深度体验 11 天]({{< relref "/docs/industry/sources/community/2026-10-10-jingxuan-dots-11-days" >}})（读取 ChatGPT 历史、国内上下文）；[Reddit：拿棍子戳 Dots]({{< relref "/docs/dots/sources/community/2026-10-01-reddit-poking-dots-with-sticks" >}})（长任务记忆）；[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})（只能重置清除）。
+- 2026-12 补充：[What's new：自定义指令]({{< relref "/docs/dots/sources/official/2026-11-09-docs-whats-new-custom-instructions" >}})（自定义指令）；[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})（隐私中心对记忆的说明）；[发布说明：Health]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-health-android-desktop-dots-sites" >}})（Health 进入 dots）；[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（记忆可见性对照）。

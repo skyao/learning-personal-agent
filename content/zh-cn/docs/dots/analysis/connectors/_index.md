@@ -2,19 +2,20 @@
 title: "OpenAI Dots：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-11-12
-sourcesUntil: 2026-11-11
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  dots 复用 ChatGPT 的插件生态（官方称 4,000 多个应用），另有云端浏览器和本地电脑两条操作路径；授权分插件、应用权限和源服务三层，断开连接后 dot 已获得的信息仍保留。
+  dots 复用 ChatGPT 插件生态（12-02 官方称插件目录 10,000 多个），另有云端浏览器和本地电脑两条路径；12 月加入 1Password 登录、ChatGPT Wallet 付款和 Salesforce 的 MCP 插件。常见 SaaS 顺利，平台拦截仍在：a16z 测试中 dots 在亚马逊的结账尝试全部被挡。
 ---
 
 ## 概要
 
-- 连接应用的主要机制是 ChatGPT 的插件生态，官方称可连接 4,000 多个应用；插件权限在 dots、ChatGPT、ChatGPT Work、Codex 之间共享。
-- 插件之外，dot 还可以用云端浏览器登录网站操作，或通过已连接的电脑使用本地文件、应用和浏览器。浏览器路径会绕过插件的只读限制，官方提醒两边的账户权限都要检查。
-- 实测中常见 SaaS（Gmail、Slack、日历、Figma 等）基本可用；非 Gmail 邮箱和自定义 MCP 摩擦较大，本地 MCP 进程无法在云端运行。
-- 平台拦截已经出现：据 36 氪转述 The Verge，Dots 也无法访问亚马逊；国内电商中淘宝被云端浏览器访问限制拦住。
-- 资料中没有 dots 专属的第三方开发者接入方式或应用商店规则。
+- 连接应用的主要机制是 ChatGPT 的插件生态：发布时官方称可连接 4,000 多个应用，12-02 官方稿写插件目录有 10,000 多个插件。插件权限在 dots、ChatGPT、ChatGPT Work、Codex 之间共享。
+- 插件之外，dot 还可以用云端浏览器登录网站操作，或通过已连接的电脑使用本地文件、应用和浏览器。浏览器路径会绕过插件的只读限制，官方提醒两边的账户权限都要检查。OpenAI 称在与网站方合作扩大无插件网站的覆盖。
+- 12 月新增三类接入：经用户批准用 1Password 或 ChatGPT 密码管理器登录网站（密码不显示给模型）；ChatGPT Wallet 代付（美国）；Salesforce 通过新的 MCP 服务器提供增强版插件，在 dots 内原生可用。
+- 实测中常见 SaaS（Gmail、Slack、日历、Figma、Drive 等）基本可用，设置比自托管产品简单；非 Gmail 邮箱和自定义 MCP 摩擦较大，本地 MCP 进程无法在云端运行。
+- 平台拦截仍在：a16z 的测试中 Muse、Instinct、Dots 在亚马逊的每一次结账尝试都被挡住；国内电商中淘宝被云端浏览器访问限制拦住。
+- 资料中没有 dots 专属的第三方开发者接入方式；商家侧有 Wallet 的 Commerce Partner Playbook。
 
 ## 插件、浏览器、本地电脑三条路径
 
@@ -60,12 +61,33 @@ Slide Factory 的第一天实测（2026-10-03）最详细（[Slide Factory 第�
 
 连接过期时，dot 会请用户重新连接。断开插件只停止新的信息共享，dot 已了解的信息保留在它的上下文中，只有删除或重置 dot 才能清除（[安全博客]({{< relref "/docs/dots/sources/official/2026-09-29-how-we-build-safety-into-dots" >}})）。Slack 的情况更复杂：关闭 dot 的 Slack 身份不会移除它通过所有者 Slack 插件获得的访问，离职交接时两处都要检查。Cyera 据此建议把 dot 当作「特权内部身份」管理：少连应用、用完撤销、限定频道范围、给仓库设分支保护（[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})）。
 
+## 12 月的新接入：密码管理器、Wallet、Salesforce
+
+登录：12-02 起，经用户批准，dot 可以填入个人 1Password 保险库或 ChatGPT 密码管理器里保存的登录信息；发布说明还提到 iOS、Android 的本机密码管理器。1Password 中的密码不向模型显示，可以在登录时或「设置 > Passwords」连接个人账号，随时断开；同一能力也向 ChatGPT Work 开放（[发布说明：1Password 登录]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-1password-dots" >}})）。
+
+付款：ChatGPT Wallet 11-13 推出，首批只在 dots 中使用。商家侧的 Commerce Partner Playbook 列出的接入方式有认领商家资料并上传商品数据源、配置 CDN 和防火墙识别 Web Bot Auth 签名请求、与 Forter、Riskified、Stripe 等风控和支付方合作、构建插件或添加 WebMCP 工具；官方同时写明「浏览器访问不需要插件或商品数据源」（[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})）。帮助页提醒 Wallet 可能无法在每家商店完成结账，有些网站不支持智能体发起的购买（[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})）。安全设计见[安全]({{< relref "/docs/dots/analysis/security" >}})。
+
+企业应用：Salesforce 与 OpenAI 的「ChatGPTforce」合作中，增强版 Salesforce in ChatGPT 插件通过 Salesforce 新的 MCP 服务器连接，含销售、营销、收入运营技能；Tableau 插件、MuleSoft MCP Bridge 同时可用，插件「在 dots 内原生可用」（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})）。同日的发布说明称更新 Sales Cloud、Marketing Cloud、Revenue Cloud 记录的工作流为测试版，管理员控制哪些工具可以改记录，Salesforce 仍执行所连账号的权限、校验规则和审批（[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})）。
+
+官方举例的消费类合作应用有 OpenTable、Instacart、DoorDash、Walmart、Best Buy、Shop，工作类有 Figma、HubSpot、Atlassian、SharePoint、Google Drive（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。
+
+## 第三方观察：设置简单，但很少主动接应用
+
+AIMultiple 的对照测试中，dots 只要点几下，直接用 ChatGPT 自带的 Gmail 与 Drive 连接，不需要 Google Cloud 项目；Hermes 要自建 Google Cloud 登录应用和密钥文件（[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})）。Offhand 的对照称 dot 支持 ChatGPT 插件和 MCP 服务器，连接数量未公布（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）；另一份对照写「未记录 dot 专属 API」（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。在 Slack 中 dot 只回应所有者，他人的私信或 @ 不会触发工作，也没有共享的多用户 dot（[AgentConnect：路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})）。
+
+a16z 与 The Prompting Company 的购物测试（10-22 至 11-08，11,307 次完成的运行）观察到（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）：
+
+- Dots 主动提出连接应用的比例低于 1%（Grok Bot 5%），智能体主要靠自己的商品目录和浏览器。
+- Dots 与 Muse 用自研搜索，Grok Bot、Instinct 用 Exa；Dots 在 11.4% 的运行中引用专业产品评测，其他智能体都不超过 3.7%。
+- 在亚马逊，Muse、Instinct、Dots 的每一次结账尝试都被挡住，Grok Bot 每次能走到购物车。
+- 让 Dots 选图像生成工具时，它查到 Midjourney 的准则几乎禁止自动化，转而选择有 API 和官方 MCP 的 Ideogram。作者以此说明「对智能体友好」的接口会影响选择。
+
 ## 资料缺口
 
-- 4,000 多个应用的清单，以及哪些支持写入操作。
+- 插件目录的清单（4,000 多个应用与 10,000 多个插件的口径差别），以及哪些支持写入操作。
 - 第三方开发者为 dots 发布插件的方式、审核与分成规则。
-- 自定义 MCP 的官方接入说明（目前只有 Slide Factory 一例实测）。
-- OpenAI 对亚马逊等平台拦截的回应或合作进展。
+- 自定义 MCP 的官方接入说明（目前只有 Slide Factory 一例实测和 Offhand 的一句话）。
+- OpenAI 对亚马逊等平台拦截的回应；与网站方合作覆盖无插件网站的名单。
 - 连接器令牌的有效期、「连接过期」的触发条件，授权粒度是否细到文件夹或频道。
 
 ## 主要资料
@@ -73,3 +95,4 @@ Slide Factory 的第一天实测（2026-10-03）最详细（[Slide Factory 第�
 - 官方：[文档：连接计算机和应用]({{< relref "/docs/dots/sources/official/2026-11-05-docs-computers-and-apps" >}})（三条路径）；[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})（浏览器与插件权限）；[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})（三层授权）；[安全博客]({{< relref "/docs/dots/sources/official/2026-09-29-how-we-build-safety-into-dots" >}})（断开后的残留）。
 - 媒体：[36 氪]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}})（亚马逊拦截）。
 - 社区：[Slide Factory 第一天]({{< relref "/docs/dots/sources/community/2026-10-03-slidefactory-dots-first-day" >}})（接入实测）；[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})（工具清单与授权风险）；[靖轩：深度体验 11 天]({{< relref "/docs/industry/sources/community/2026-10-10-jingxuan-dots-11-days" >}})（国内平台）；[Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})（本地 Chrome 访问亚马逊）。
+- 2026-12 补充：[发布说明：1Password 登录]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-1password-dots" >}})（1Password 登录）；[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（Wallet 与商家接入）；[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})、[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})（Salesforce）；[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})（a16z 购物测试）；[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（设置对照）。

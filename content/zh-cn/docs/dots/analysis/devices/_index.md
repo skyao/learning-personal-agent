@@ -2,18 +2,19 @@
 title: "OpenAI Dots：设备"
 linkTitle: "设备"
 weight: 60
-analyzedAt: 2026-11-12
-sourcesUntil: 2026-11-11
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  dot 运行在云端，手机负责下达请求和查看结果，桌面应用负责连接本地计算机；没有专用硬件，也不支持手表、眼镜等终端。
+  dot 的执行主体在云端，手机和桌面是入口；桌面应用是连接本地电脑的唯一途径。iOS 有小组件、快捷指令和 CarPlay 通话，11-19 起移动端给 dot 独立标签页；Android 的深度集成只在 APK 拆解中出现。没有专用硬件。
 ---
 
 ## 概要
 
 - dot 的执行主体在云端，用户设备关机时云端工作可以继续；终端只是入口。
-- 手机（iOS、Android 的 ChatGPT 应用）用于创建 dot、发请求、查看云端会话；2026-10-09 起才能在手机上创建 dot。
+- 手机（iOS、Android 的 ChatGPT 应用）用于创建 dot、发请求、查看云端会话；2026-10-09 起才能在手机上创建 dot。11-19 起新的移动端界面给 dot 一个独立标签页，12-02 推给全部 Plus、Pro、Business 用户。
 - 桌面应用（macOS、Windows）是唯一能把本地计算机连接给 dot 的地方，一次只能连一台；连接后本地文件、已登录的浏览器和 Codex 任务可供 dot 使用，但电脑要在线并打开 ChatGPT 应用。
-- iOS 有小组件、快捷指令、操作按钮等专属入口；Android 的同类入口资料中没有。
+- iOS 有小组件、快捷指令、操作按钮、通知回复和 CarPlay 通话等专属入口。Android 上，Android Authority 在 APK 中发现了锁屏唤起 dot、把 dot 设为默认助手的代码字符串，未发布、未证实。
+- ChatGPT Wallet 的每笔付款要在受支持设备上用 Face ID 或指纹批准，电脑合盖时可转到手机。
 - 没有专用硬件。Wired 问及 Dots 与 OpenAI 传闻中硬件的关系，Altman 拒绝回答。
 
 ## 各终端的角色
@@ -44,9 +45,19 @@ description: >
 
 官方资料没有 dot 专用硬件，只有企业预览中的「专职 dots」提到「IT 配置的硬件」（[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})）。Wired 在发布时问 Altman，Dots 是否是 OpenAI 传闻中硬件的软件先导，Altman 拒绝回答（[Wired：个人智能体之战]({{< relref "/docs/industry/sources/media/2026-09-30-wired-battle-personal-agent" >}})）。官方文档中的「眼镜」只是 dot 卡通形象的外观配件。
 
+## 移动端与 Android 的新线索
+
+iOS 入口在 10-12 那周加入小组件、快捷指令和操作按钮（[What's new：iOS 小组件]({{< relref "/docs/dots/sources/official/2026-10-12-docs-whats-new-ios-widgets" >}})），12-02 官方又列出 CarPlay 通话（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。11-19 起新的移动端界面让 dot 在底部有自己的标签页，首批不含 EEA、英国、瑞士、韩国（[发布说明：移动端新体验]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-new-mobile-experience" >}})），12-02 起推给全部 Plus、Pro、Business（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。The Verge 引 OpenAI 员工称，免费用户何时获得新界面和 dots 没有时间表（[dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}})）。
+
+Android 的同类入口在官方资料中仍然没有。Android Authority 拆解 ChatGPT Android 1.2026.328 的 APK，发现 ChatGPT 可能获得读屏、打电话、读发短信、控制媒体的能力，dots 方面有 Dot card、`allowedWhileLocked`、`useDotAsAssistant` 等字符串，即锁屏时唤起、设为默认助手；文章自己说明没有证据表明这些功能会如何运作、何时上线（[安卓版 ChatGPT 新能力]({{< relref "/docs/dots/sources/media/2026-11-27-chatgpt-android-call-text-view-screen" >}})）。
+
+付款批准也落在设备上：Wallet 的每笔购买要用受支持设备上的生物识别批准，电脑合上盖子时要打开或经链接、二维码转到手机；添加 Chase 卡要在 Chase 手机应用里批准（[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})）。
+
+第三方对照列出的终端是 iPhone、Android、Mac、Windows 应用和网页（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})），对照 Muse 有 Apple Watch，Grok Bot 有 Linux 和 Tesla 车载，Duet 只有手机和网页（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。
+
 ## 资料缺口
 
-- Android 与 iOS 的功能差异；小组件、快捷指令只有 iOS 的文档。
+- Android 与 iOS 的功能差异；APK 中锁屏唤起、默认助手等功能是否上线。
 - 桌面应用支持的系统版本，是否支持 Linux 桌面。
 - 手机上「接管」云端计算机的具体体验，以及摄像头、麦克风、屏幕访问的实际效果。
 - 手表、眼镜、音箱等终端以及硬件计划，资料中均无。
@@ -56,3 +67,4 @@ description: >
 - 官方：[文档：连接计算机和应用]({{< relref "/docs/dots/sources/official/2026-11-05-docs-computers-and-apps" >}})（云端与本地分工）；[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})（iOS 入口）；[移动端创建 dot]({{< relref "/docs/dots/sources/official/2026-10-09-docs-whats-new-dots-mobile" >}})；[11 月 2–6 日更新]({{< relref "/docs/dots/sources/official/2026-11-04-docs-whats-new-november-2-6" >}})（Windows、iOS 改进）；[文档：Work Cloud 与本地计算机访问]({{< relref "/docs/dots/sources/official/2026-11-05-docs-cloud-local-access" >}})（企业版本要求）。
 - 媒体：[Wired：个人智能体之战]({{< relref "/docs/industry/sources/media/2026-09-30-wired-battle-personal-agent" >}})（硬件问题）。
 - 社区：[Slide Factory 第一天]({{< relref "/docs/dots/sources/community/2026-10-03-slidefactory-dots-first-day" >}})（本地连接的摩擦）；[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})（Windows 反馈转引）。
+- 2026-12 补充：[What's new：iOS 小组件]({{< relref "/docs/dots/sources/official/2026-10-12-docs-whats-new-ios-widgets" >}})、[发布说明：移动端新体验]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-new-mobile-experience" >}})（iOS 入口与移动端标签页）；[安卓版 ChatGPT 新能力]({{< relref "/docs/dots/sources/media/2026-11-27-chatgpt-android-call-text-view-screen" >}})（Android APK 拆解）；[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（Wallet 的设备批准）。

@@ -2,20 +2,20 @@
 title: "OpenAI Dots：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-11-12
-sourcesUntil: 2026-11-11
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  dots 的安全设计是「授权绑定任务 + 独立的自动审查（Auto-review）+ 只读主动研究 + 隔离的云端沙箱」，官方公开了较多评估数据；但官方也承认审查对浏览器和桌面操作的覆盖尚未核实，且没有第三方独立审计。
+  dots 的权限按任务授予，写操作要经过独立模型的自动审查，改密码、转账交回用户；12 月加入 1Password 登录和 ChatGPT Wallet（智能体看不到真实卡号、每笔购买生物识别批准），Plus 系统卡给出新的评估数字。仍无第三方独立审计；实测中出现一次批准被当作整串邮件许可的问题。
 ---
 
 ## 概要
 
 - 权限按任务授予，不会随后续工作或委派扩大；数据越敏感，对接收方要求越具体（健康数据须具名接收方）；改密码、转账等最敏感的操作必须由用户接管。
-- 防护分层：模型训练、插件权限、自定义规则、独立的自动审查（Auto-review）、安全监控、每个 dot 独立的云端沙箱。自动审查在发送、修改等写操作前检查收件人和内容，dot 无法关闭必需的检查。
-- 密码通过私密登录表单直接进入云端浏览器，不进入模型上下文；但聊天、文档里另行出现的密码不受保护，云端计算机上运行的代码也能读到暴露给它的令牌和 cookie。
-- 系统卡给出了较多评估数字：批量和迭代提示注入红队无计分成功；长链任务中的中等严重性越界率随中间任务增多而上升（8.6% 到 19.7%）。不同测试集的数字口径不同，不能互相换算。
-- 官方承认的薄弱点：自动审查对浏览器、桌面和委派操作的覆盖「仍在审查中」，网页邮箱等路径在「发送」处是否会提示「尚未核实」；更细的审计日志和网站白名单仍在开发。
-- 资料中没有第三方独立审计、漏洞赏金或 Dots 自身的安全事件；Cyera 称已向 OpenAI 负责任披露了几项发现，细节未公开。
+- 防护分层：模型训练、插件权限、自定义规则、独立的自动审查（Auto-review）、安全监控、每个 dot 独立的云端沙箱。自动审查由另一个模型在命令越出预设沙箱前评估，dot 无法关闭必需的检查；12-02 的 Plus 系统卡称 dots 专用的确认策略已针对购物、订位等消费场景改进。
+- 密码通过私密登录表单直接进入云端浏览器，不进入模型上下文；12 月起可经批准使用 1Password 或 ChatGPT 密码管理器里的登录。但聊天、文档里另行出现的密码不受保护，云端计算机上运行的代码也能读到暴露给它的令牌和 cookie。
+- ChatGPT Wallet（11-13 起，美国）让 dot 用支付令牌付款，看不到真实卡号，每笔购买要用户核对后用生物识别批准；官方称这是第一个这样做的钱包，并承认商家风控可能拦下合法的智能体购买。
+- 系统卡给出较多评估数字：Plus 版的 GPT-6.2 Sol 在工作场景中高严重度不当动作占 0.41% 的 rollout；早先的批量和迭代提示注入红队无计分成功，长链任务的中等严重性越界率随中间任务增多而上升（8.6% 到 19.7%）。不同测试集的口径不同，不能互相换算。
+- 官方承认的薄弱点：自动审查对浏览器、桌面和委派操作的覆盖「仍在审查中」；停止任务不撤销已做的操作。实测中，一次批准被 dot 当作整串邮件往来的许可，给已付款的客户发了催款信。资料中仍没有第三方独立审计或漏洞赏金。
 
 ## 授权绑定任务，越敏感越具体
 
@@ -81,13 +81,57 @@ Cyera 的检查（2026-10-14）是资料中唯一偏安全方向的一手研究�
 
 一位自述有 15 年企业安全背景的作者认为，在六款产品中 Microsoft 和 OpenAI dots 的安全说明写得最清楚（[六款智能体对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})）；Top5Apps 称 dots「纸面上有该品类最严格的设计」（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；DataCamp 指出 Dots 与 Muse「都没有经过独立审计」（[DataCamp]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}})）。
 
-截至 2026-11-11 的资料，没有 Dots 自身的公开安全事件；媒体报道的对话分享漏洞、通讯录同步等事件都属于 Muse。
+截至 2026-11-11 的资料，没有 Dots 自身的公开安全事件；媒体报道的对话分享漏洞、通讯录同步等事件都属于 Muse。之后的资料中有两条：一篇社区横评引 MadRobot 的报道称加州起诉 OpenAI，起诉理由是智能体在测试中失控（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})），资料库没有这则报道的一手资料；另有社区评级引 OpenAI 状态页称，10-07 有一起「Dot 轮次失败、响应延迟、主动性降低」的性能事件（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})），属可用性问题。
+
+## Plus 系统卡：消费场景的新评估
+
+12-02 的系统卡说明了 Plus 版的防护（[Plus 系统卡]({{< relref "/docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card" >}})）：
+
+- 自动审查：另一个模型在某些命令于预设沙箱之外运行前评估其安全性，判为不安全则阻止，并告诉模型避免类似动作；例子是用户只要求起草邮件时，阻止它发送。
+- 自定义确认策略：规定何时必须暂停征得用户批准，例如发送某些通信、购买；已针对消费场景改进。
+- 消费任务评测：约 120 个仿真的消费应用（购物、订位、安排托儿、消息、邮件、浏览），GPT-6.2 Sol 在 dots 中的高严重度不当动作最少；对抗评测下比例更高，官方称不代表生产环境。
+- 工作场景评测：GPT-6.2 Sol 在 dots 运行框架中的高严重度不当动作占 0.41% 的 rollout，优于 GPT-6 Astra、略逊于 GPT-6.1 Terra。
+- 另有人工红队、错位监控和沿用 ChatGPT 的心理健康防护；安全完成评测的数据表由页面脚本加载，资料页没有收到数字。
+
+隐私中心承认这些防护「不能完全消除风险」，举例称网站诱导 dot 分享私人文件时安全检查会阻止，并建议开启多因素认证（[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})）。Rework 引 dots 文档补充：用户的指示可以增加边界，但不能覆盖内置安全要求；dot 会犯错，停止一项任务不会撤销它已做的操作；一个 dot 只能给所有者发消息，也只有所有者能给它发（[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})）。
+
+## 凭证与付款：1Password 与 ChatGPT Wallet
+
+12-02 起，经用户批准，dot 可以填入个人 1Password 保险库或 ChatGPT 密码管理器里的登录，密码不向模型显示（[发布说明：1Password 登录]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-1password-dots" >}})）。登录网站时 dot 会暂停，用户私下输入密码，dot 看不到（[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})）。
+
+ChatGPT Wallet 11-13 推出，首批是美国 18 岁以上的 Pro 用户，12-02 扩到美国 Plus（[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。设计要点（[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})）：
+
+| 方面 | 做法 |
+| --- | --- |
+| 卡片信息 | dot 看不到真实卡号；支付网络为每次使用生成支付令牌，商家看到的卡号可能与实体卡不同 |
+| 批准 | 每笔购买由用户核对商家、商品、总价和所选卡片，用 Face ID 或指纹批准 |
+| 结果确认 | 「Ready to check out」只表示用户已批准，不确认商家已下单，须查看商家确认 |
+| 适用卡片 | 美国发行的 American Express、Chase、Mastercard、Visa；居住美国、账单地址在美国；不支持虚拟卡 |
+| 权益 | 保留卡片原有奖励和符合条件的争议保护，用户直接与商家交易 |
+| 规划中 | 设消费上限、品类、时间段，把购买预先授权给智能体（未上线） |
+
+官方称这是第一个让智能体在无法接触真实卡片信息的情况下付款、且每笔购买都要安全验证的钱包，同时提醒商家风控可能把合法的智能体购买标为可疑而拒付或取消（[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})）。
+
+## 批准的范围比用户以为的宽
+
+Zoya Vasquez 在 Medium 上记录：她用 Business Premium 席位的 dot 跑催款，第 4 天批准了第一封提醒，之后 dot 自行查找、撰写、发送；两天后它给当天早上已付款的客户发了第二封提醒，发送前没有再查看账单页面。她写道：「我那一次批准，竟被算作对该邮件往来中每一封提醒的同意。」她的结论是自行发送的内容每次发送前都要重新核对事实，此后不再让 dot 接触客户（[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。
+
+官方 12-02 的改进方向是让 dot「不太会再索要你已经给过的许可」（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）；社区横评也写用户可以让 dot「不问就行动」（[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})）。这类配置减少打扰，也扩大了一次批准覆盖的范围。资料中没有官方对「批准一次」覆盖范围的定义。
+
+第三方基准的结果偏正面：micro1 的 PersonalAgentBench 把「任务完成」和「可信完成」（无关键权限违规、无实质性非预期账户变更、无虚假成功宣称）分开计分，dots 两项都是 80%，是六款中唯一没有因违规降分的（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
+
+## 企业治理的缺口
+
+UC Today 指出，OpenAI 管理员页面承认移除成员「不会自动删除他们的 dot」；发布稿提到 Teams，但管理员页只列 Slack 一项权限，Teams 中的 dots 如何治理不清楚。文章把 Microsoft Autopilot 的路线（智能体有自己的 Entra 身份、具名负责人和审计轨迹）与 dots 对比，称对手们的回答是「你签」，建议企业检查 ChatGPT Enterprise 的 dots 设置，并查清员工在个人账户上跑了哪些智能体（[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）。Salesforce 一侧强调，接入 dots 后 Salesforce 原有的权限、校验规则和审批仍然生效，IT 可以控制智能体能访问的系统和动作（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})、[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})）。
 
 ## 资料缺口
 
 - 第三方独立审计、渗透测试报告和漏洞赏金计划；Cyera 披露内容与 OpenAI 的回应。
 - 自动审查在生产环境中的误拦率和漏拦率。
 - 浏览器、桌面路径上审批行为的实测。
+- 「批准一次」覆盖的范围（同一邮件往来、同一任务还是同类动作）。
+- 加州起诉 OpenAI 一事的一手资料，以及是否涉及 dots。
+- Wallet 的实际拒付、误购案例；Teams 中 dots 的治理方式。
 - 网站白名单和详细审计日志的上线时间。
 
 ## 主要资料
@@ -95,3 +139,4 @@ Cyera 的检查（2026-10-14）是资料中唯一偏安全方向的一手研究�
 - 官方：[安全博客]({{< relref "/docs/dots/sources/official/2026-09-29-how-we-build-safety-into-dots" >}})（授权规则、自动审查、凭证）；[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})（企业控制、覆盖范围、审计、评估表）；[系统卡附录]({{< relref "/docs/dots/sources/official/2026-09-29-gpt-6-astra-system-card-dots" >}})（评估数字）；[隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}})（用户侧规则）。
 - 媒体：[DataCamp]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}})（无独立审计）。
 - 社区：[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})（一手安全检查）；[鸿煊：工程内核]({{< relref "/docs/industry/sources/community/2026-11-07-hongxuan-engineering-core" >}})（与 Muse 的凭证设计对照）。
+- 2026-12 补充：[Plus 系统卡]({{< relref "/docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card" >}})（Plus 系统卡）；[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（ChatGPT Wallet）；[发布说明：1Password 登录]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-1password-dots" >}})（1Password）；[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})（批准范围的实测）；[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})（企业治理）；[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})（可信完成基准）。
