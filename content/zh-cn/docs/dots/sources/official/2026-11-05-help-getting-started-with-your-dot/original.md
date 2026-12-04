@@ -1,9 +1,9 @@
 来源：https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
-取文：2026-12-02，直接下载
+取文：2026-12-03，直接下载
 
 Learn how to set up your dot in ChatGPT, connect apps, and manage tasks and controls.
 
-Updated: 41 minutes ago
+Updated: 5 hours ago
 
 *Dots are available on ChatGPT Business Standard and Premium seats in supported ChatGPT regions, subject to workspace eligibility requirements.*
 
@@ -33,9 +33,7 @@ For use in a regulated or Healthcare workspace, review [HIPAA eligible products 
 
 ### Why can’t I find my dot on ChatGPT Plus?
 
-Make sure you’re signed in to your Plus account and using your personal workspace. Open [chatgpt.com/dots](https://chatgpt.com/dots) in a desktop browser.  
-  
-If your dot disappeared, you see an error, or you think you should have access, [contact Support](https://help.openai.com/articles/6614161). Tell us what you see on the web and in the app, including any error message.
+Make sure you’re signed in to your Plus account and using your personal workspace. Open [chatgpt.com/dots](https://chatgpt.com/dots) in a desktop browser.
 
 ### What happens to my dot if I switch from Pro to Plus?
 
@@ -282,7 +280,7 @@ Open the affected task and respond to any pending decision, approval, sign-in, o
   
 For recurring work, open **Scheduled** and check the saved instructions and timing. Review the result even when a run is marked completed.  
   
-Give corrections directly in the affected task, including the result you need and relevant files or links. Each task has its own conversation and doesn’t automatically receive every conversation you’ve had with your dot. To report a bug, share product feedback, or request a feature, ask your dot in its main conversation. Your dot may also suggest submitting feedback.
+Give corrections directly in the affected task, including the result you need and relevant files or links. Each task has its own conversation and doesn’t automatically receive every conversation you’ve had with your dot.
 
 ### I can’t find my dot
 
