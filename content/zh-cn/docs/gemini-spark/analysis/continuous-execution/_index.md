@@ -2,78 +2,80 @@
 title: "Gemini Spark：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-11-29
 description: >
-  Spark 用「任务、计划、技能」三块拼出后台工作：计划可按时间、Gmail 来信或话题事件触发，上限为 50 个活跃计划、15 个并发任务；实测中它交卷快、跟进弱，很少主动发现问题。
+  Task（原 Spark）用「任务、计划、技能」拼出后台工作。11-17 免费开放后计划按档位分层：免费和 Plus 每天最多一次、只能选大致时段、最多 10 个；Pro 和 Ultra 可精确定时、按 Gmail 来信或话题触发、最多 50 个。购物、电话、短信也能在后台运行。实测中定时简报可靠，主动跟进弱于 Dots。
 ---
 
 ## 概要
 
-- 官方把持续执行拆成三块：任务是「做什么」，计划是「何时做」，技能是「如何做」。三者在 5 月 19 日首发时就已具备。
-- 计划有三种触发方式：按时间（一次到每年）、Gmail 监控（来信符合筛选条件）、话题监控（新闻、财经、体育、本地活动等出现特定事件，6 月起）。官方提醒运行时间只是大致的，不适合追踪变化很快的数据。
-- 数量上限是 50 个活跃计划、15 个并发任务；达到计算用量或并发上限时计划不运行。关闭任务模式或降级订阅，计划暂停而不删除。
-- 10 月改版后，计划集中在「Scheduled」页面，按进行中、已暂停、已完成、建议整理。
-- 实测中 Spark 的「后台」能力不突出：WIRED 要它研究 30 分钟，它几分钟就交卷；日程冲突没指出来；Enterpret 的用户讨论统计里，「完成任务」一项排 12 款中第 10。每日晨报（Daily Brief）在官方资料里是另一个智能体，不属于 Spark。
+- 官方把持续执行拆成三块：任务是「做什么」，计划是「何时做」，技能是「如何做」。同一时刻最多 15 个任务运行。
+- 计划按档位分层（截至 2026-11-28 的帮助页）：Pro、Ultra 有三种触发（按时间、Gmail 来信、话题事件），可在具体时间一天多次运行，最多 50 个活跃计划；免费和 Plus 每天最多运行一次，只能选夜间、白天或晚上这样的大致时段，最多 10 个。
+- 11-17 新增的几类动作也是后台运行的：购物任务可以监控补货和降价，在预算内下单，期限最长 14 天；代打电话可以排到以后某个时间，商家没接会再试一次；短信渠道里 Gemini 会按时发进度消息。
+- 官方明说计划不精确：运行时间是大致的，高流量时延迟，监控不适合变化很快的数据。
+- 实测：免费档每日简报被认为「效果很好」，有人称早上 7 点的简报可能 8 点才到；与 Dots 对照，早报质量持平、Task 从未漏发，但 Dots 会主动发现作者没要求的变化。Lifehacker 的结论是 Task「不是主动型智能体，也不打算成为」。
 
-## 任务、计划、技能三块
+## 任务、计划、技能
 
-帮助页称三者可以看作「做什么、何时做和如何做」；任务里的计划与 Gemini 普通聊天中的「已计划操作」不是一回事（[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})）。I/O 发布稿给的例子是设置重复任务或触发器，比如每月解析信用卡账单、标记新增或隐藏的订阅，或教它一个技能每天汇总孩子学校的截止日期（[I/O 发布稿]({{< relref "/docs/gemini-spark/sources/official/2026-05-19-next-evolution-gemini-app" >}})）。产品页的例子更偏工作：每周一上午 9:00 扫描收件箱出简报和优先待办，并在日历上排深度工作时段；收到询问摄影服务的邮件时，提取客户姓名、日期记入「Client Tracker」表并建 Drive 文件夹（[产品页]({{< relref "/docs/gemini-spark/sources/official/2026-10-11-spark-product-page" >}})）。
+帮助页把三者看作「做什么、何时做、如何做」（[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})）。计划是任务的自动触发器，可以在对话中创建，也可以在「Scheduled」页面创建；分活跃、已暂停、已完成三种状态，已完成的只能删除；可以「Run now」测试；删除任务线程会删除其中全部计划（[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})）。Scheduled 页面在 2026-10 改版时出现（[Chrome Unboxed]({{< relref "/docs/gemini-spark/sources/media/2026-10-01-chromeunboxed-ditching-spark-brand" >}})、[9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}})）。
 
-## 三种触发方式
+官方示例：每周一上午 9:00 扫描过去一周邮件，给出按优先级排序的待办并在日历上排深度工作时段；每周一汇总新奥尔良的室内设计实习岗位（[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}})）。Google 给的事件触发例子是「航班延误时提议新行程」（[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})）。
 
-| 类型 | 触发条件 | 创建方式 | 资料 |
+## 按档位分层的计划
+
+截至 2026-11-28 的帮助页（[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})）：
+
+| | Google AI Pro、Ultra | 无订阅、Google AI Plus |
+| --- | --- | --- |
+| 触发方式 | 按时间（一次、每小时、每天、每周、每月、每年）、Gmail 监控、话题监控（新闻、财经、体育、本地活动） | 按时间 |
+| 运行时间 | 可以指定具体时间，一天多次 | 每天最多一次，只能选夜间、白天或晚上 |
+| 活跃计划上限 | 50 | 10 |
+
+11-17 之前任务只对 Pro、Ultra 开放，上表左栏即原来的全部能力；免费开放的同时，官方为免费和 Plus 用户新加了右栏的限制。第三方的描述与此一致：四款对比一文称免费档最多 10 个有效定时任务，在设定时间一小时内执行，Pro 增加每小时定时和 Gmail、新闻触发（[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})）；Lifehacker 称免费档每天只能运行一次、不能指定精确时间（[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})）。
+
+所有档位共同的规则（[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})、[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})）：
+
+- **不运行的原因**：达到计算用量上限、已有 15 个任务在运行、运行时间本身是大致的、高流量延迟；任务模式关闭或设备关机期间计划不运行。
+- **不适合的场景**：监控「仍不适合追踪变化很快的数据」，也不适合门票一开售就通知这类时间要求极高的任务。
+- **时区**：按时间的计划锁定在创建地的时区，旅行时仍按原时区运行。
+- **离线风险**：计划在用户离线时运行，用户「可能无法阻止 Gemini 完成意外的操作」。
+
+## 11-17 新增的后台动作
+
+| 动作 | 后台行为 | 限制 | 资料 |
 | --- | --- | --- | --- |
-| 基于时间 | 一次、每小时、每天、每周、每月、每年 | 可手动创建，也可对话创建 | [帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}}) |
-| Gmail 监控 | 收到符合筛选条件的邮件 | 在任务线程或 Live 对话中创建 | [帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}}) |
-| 话题监控 | 新闻、财经、体育、本地活动等出现特定事件 | 同上 | [帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})、[6 月更新]({{< relref "/docs/gemini-spark/sources/official/2026-06-30-spark-updates-june" >}}) |
+| 购物 | 监控补货和降价，条件满足时在预算内下单；默认先通知用户确认 | 预算最多 1000 美元，期限在 14 天内，到期未完成则取消；修改须先取消再新建 | [发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[帮助：购买与付款]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-purchases-payments" >}}) |
+| 代打电话 | 可以排到以后某天某时，同时打给多家；商家没接可再试一次；结束后发通知 | 每天的通话数有上限（未给数字） | [发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[帮助：代打电话]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-phone-calls" >}}) |
+| 短信 | 任务进行中用户回短信即可改方向，Gemini 按时发进度消息 | 仅美国 | [发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}}) |
+| 邮件 | 只能创建任务；再发邮件询问进展会新建任务，不续接旧任务 | 仅美国 | [帮助：邮件任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-email-tasks" >}}) |
 
-话题监控 6 月 30 日上线，官方举的例子是球赛一结束就推送集锦、股价到达阈值时生成财务报告，关注范围除邮件外包括博客、新闻、社交媒体、金融、购物、天气、体育（[6 月更新]({{< relref "/docs/gemini-spark/sources/official/2026-06-30-spark-updates-june" >}})、[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})）。
+进行中的购买任务同时显示在 Scheduled 页面和 Google Wallet 网站（[帮助：购买与付款]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-purchases-payments" >}})）。
 
-官方同时写明了它不适合做的事：监控「仍不适合追踪变化很快的数据」，也不适合时间要求极高的任务，例如门票一开售就通知；计划的运行时间是大致的，高流量期可能延迟（[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})）。
+## 实测：定时可靠，主动跟进弱
 
-## 生命周期与上限
+| 实测 | 结果 | 资料 |
+| --- | --- | --- |
+| Techno360，2026-11，AI Pro 账号 | 一句话建好每天 8 点的新闻简报，30 秒内完成，确认约 IST 8:00 运行 | [Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}}) |
+| Lifehacker，2026-11 | 每日早间简报（邮件、日程、待办）「效果很好」，提醒了截稿、待审投稿、信用卡账单和假日；每日价格监控中 Amazon 被拦截，Croma 用近一分钟判断价格未到目标 | [Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}}) |
+| 早报对照 Dots，2026-11 | 同一份早报质量与广度持平，Task 从未漏发；Dots 有一次 7 点的早报 10 点才到，但会自发发现作者三个月前文章的条款更新、评测商品的价格变化 | [Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}}) |
+| WIRED 六款同测，2026-10 | 要求研究 30 分钟，Spark 几分钟交卷；日程冲突没指出，得 1/5 | [WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}}) |
+| The Verge，2026-06 | 多步骤任务约 4 分钟完成，作者一直盯着，质疑「每一步都要你微观管理」的价值 | [The Verge 上手]({{< relref "/docs/gemini-spark/sources/media/2026-06-01-verge-spark-hands-on" >}}) |
 
-截至 2026-11-10 的帮助页（[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})、[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})、[帮助：查找与管理任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-find-and-manage-tasks" >}})）：
+四款对比一文称，免费档一份每日早报「花费零美元」，是「市场上最便宜的定时任务」；作者引用的实测称早上 7 点的简报可能 8 点才到（[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})）。用量对照一文写于 11-15，称 Gemini 的定时操作属于付费档，11-17 后已过时（[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})）。
 
-- **状态**：计划分活跃、已暂停、已完成；任务分就绪、需要关注、进行中。已完成的计划只能删除，不能编辑或恢复。
-- **上限**：活跃计划最多 50 个，达到上限要先暂停或删除一个；同时运行的任务最多 15 个。帮助页正文写的是「任务当前可拥有的活跃计划数量上限为 50」，资料页摘要写作「活跃计划最多 50 个」，是每个任务 50 个还是总共 50 个，原文措辞不够明确。
-- **不运行的原因**：达到计算用量上限、已有 15 个并发任务、运行时间本身有差异、高流量延迟。
-- **时区**：时间计划锁定在创建时所在地点的时区，旅行时仍按原时区运行，搬家后要让 Gemini 修改。
-- **停止与接管**：用户可随时停止或接管任务；用户拒绝某项操作时，Gemini 停下且「不会尝试其他方式来完成它」。
-- **关停**：关闭任务模式后所有计划自动暂停；取消或降级订阅后，进行中的任务会做完，计划暂停但不删除；删除任务线程会删除其中所有计划。
+Lifehacker 的判断是：Task「不是主动型智能体，也不打算成为」，仍需检查成果、批准重要步骤（[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})）。
 
-第三方转述的数字与官方一致：Datawhale 综述与鸿煊称「最多 50 个活动计划，同时运行任务上限 15」，Freistyle AI 称「一次运行最多 15 项任务」（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})、[Freistyle AI 小企业对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})）。
-
-## 界面：从独立空间到「Scheduled」页面
-
-10 月以前 Spark 是 Gemini 里的独立空间。2026-10-01 前后，Chrome Unboxed 在网页版看到侧栏新增「Scheduled」区域，集中放定时和重复任务，可检查、暂停、调整（[Chrome Unboxed]({{< relref "/docs/gemini-spark/sources/media/2026-10-01-chromeunboxed-ditching-spark-brand" >}})）。9to5Google 2026-10-12 报道 Android 版改版后的「Scheduled」页面，按进行中（Active）、已暂停（Paused）、已完成（Completed）、建议（Suggested）整理任务与计划（[9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}})）。
-
-一名开发者论坛用户反映，并入聊天后侧栏里普通聊天和 Spark 任务混在一起，没有文件夹或标签区分（[开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}})）。这是单个用户的看法。
-
-## 主动联系用户
-
-- 7 月 13 日起，需要用户输入时的通知更详细；用户正在网页版看这个任务线程时，不再往手机推送通知（[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})）。
-- 6 月预告「即将」支持从手机给 Mac 上的 Spark 派多步骤任务，如找到销售报告、取出营收数字再发邮件（[6 月更新]({{< relref "/docs/gemini-spark/sources/official/2026-06-30-spark-updates-june" >}})）；7 月 14 日远程控制 Mac 上线（[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})）。
-- I/O 发布稿把每日简报（Daily Brief）列为与 Spark 并列的「一个新的智能体」（[I/O 发布稿]({{< relref "/docs/gemini-spark/sources/official/2026-05-19-next-evolution-gemini-app" >}})）。Top5Apps 把「主动的 Daily Brief」算作 Spark 的功能（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），与官方说法不符。
-
-## 实测：交卷快，跟进弱
-
-- The Verge（2026-06-01）：一个多步骤任务约 4 分钟完成，但作者发现自己一直盯着它或看手机通知，质疑「每一步都要你微观管理」的价值（[The Verge 上手]({{< relref "/docs/gemini-spark/sources/media/2026-06-01-verge-spark-hands-on" >}})）。
-- WIRED 六款同测（2026-10-27）：要求花 30 分钟做深度研究，只有 Muse 和 Dots 在大部分时间里持续研究，其他几款（包括 Spark）瞬间或几分钟后给出结果；日程冲突测试中 Spark 没有指出下午 2 点会议与「给妈妈打电话」提醒的重叠，得 1/5，同项只有 Dots 得 5/5（[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。
-- Enterpret 统计 2026-08-31 至 11-01 的用户讨论：「完成任务」一项 Spark 排 12 款中第 10，这一项占 Spark 用户讨论的三分之一以上（[Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})）。
-
-推断：官方的计划机制（三种触发、50 个计划、话题监控）设计得比较完整，但实测资料几乎都在测单次任务，没有一篇长期跑计划或监控的测试；「后台工作」的实际效果目前缺少证据。
+推断：计划机制在付费档设计得比较完整，免费档的「每天一次、大致时段」更像定时简报而不是监控。现有实测几乎都是定时简报和单次任务，没有 Gmail 监控、话题监控或购物监控的长期实测；与 Dots 的对照显示，Task 按时执行可靠，但不会在没被要求的地方主动跟进。
 
 ## 资料缺口
 
-- 长期运行计划和话题监控的实测（数周以上），包括延迟、漏报和误报。
-- Spark 是否会在没有计划的情况下主动联系用户；通知的频率控制。
-- 50 个活跃计划的口径（每个任务还是总数）。
-- 从手机给 Mac 派任务的实测。
+- Gmail 监控、话题监控、购物降价监控的长期实测（延迟、漏报、误报）。
+- 免费档「一小时内执行」的官方口径；代打电话的每日上限。
+- 计划在用户离线时遇到需要确认的步骤，会等多久、如何通知。
 
 ## 主要资料
 
-- 官方：[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})（触发、上限、生命周期）；[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})；[帮助：查找与管理任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-find-and-manage-tasks" >}})；[I/O 发布稿]({{< relref "/docs/gemini-spark/sources/official/2026-05-19-next-evolution-gemini-app" >}})、[6 月更新]({{< relref "/docs/gemini-spark/sources/official/2026-06-30-spark-updates-june" >}})、[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})、[产品页]({{< relref "/docs/gemini-spark/sources/official/2026-10-11-spark-product-page" >}})（示例与上线时间）。
-- 媒体：[Chrome Unboxed]({{< relref "/docs/gemini-spark/sources/media/2026-10-01-chromeunboxed-ditching-spark-brand" >}})、[9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}})（Scheduled 页面）；[The Verge 上手]({{< relref "/docs/gemini-spark/sources/media/2026-06-01-verge-spark-hands-on" >}})；[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})。
-- 社区：[Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})；[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})（Daily Brief 的错误归属）；[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})、[Freistyle AI 小企业对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})（数字转述）；[开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}})。
+- 官方：[帮助：计划]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-schedules" >}})（分档计划）；[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})；[11 月产品页]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page" >}})（示例）；[发布说明 11-17]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-release-notes-tasks" >}})、[帮助：购买与付款]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-purchases-payments" >}})、[帮助：代打电话]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-phone-calls" >}})、[帮助：邮件任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-email-tasks" >}})（新增动作）。
+- 媒体：[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[The Verge 上手]({{< relref "/docs/gemini-spark/sources/media/2026-06-01-verge-spark-hands-on" >}})、[Chrome Unboxed]({{< relref "/docs/gemini-spark/sources/media/2026-10-01-chromeunboxed-ditching-spark-brand" >}})、[9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}})；[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})、[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})。
+- 社区：[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})、[Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})。

@@ -17,7 +17,7 @@
 | manus-cue | 11-10 | 11-10 | — | 11-10 | 11-10 | 11-10 | — | — | 11-10 | — | 11-10 | 11-10 | 11-10 |
 | lingguang | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | — | — | — | 11-10 | — | — | 11-10 | 11-10 |
 | today | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
-| gemini-spark | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | — | 11-10 |
+| gemini-spark | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | — | 11-29 |
 | instinct | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | — | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 | 11-13 |
 | workbuddy | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | — | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
 | microsoft-autopilot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | — | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
@@ -101,12 +101,14 @@
 | 2026-11-13 | today | 云端执行环境的形态与规格；云端与本机的任务分工；模型路由与自研模型进展 | 「云电脑只是沙箱」「扫描本地磁盘」只见 Datawhale、鸿煊两篇，无出处 |
 | 2026-11-13 | today | 国际版的英文媒体与用户实测（目前 22 篇全部为中文）；一个月以上的长期使用；任何口径的完成率 | 评测框架 v0.1 发布时未打分 |
 | 2026-11-13 | today | 国际版与国内版的平台、连接器、上线时间对照；微信绑定的实现与限制 | 官方 08-03 称已上线，晚点称全球版 09-08 上线；国际站把飞书、钉钉标 Soon，国内版已接入 |
-| 2026-11-13 | gemini-spark | 任何规模数据：用户数、使用量、付费转化；Google 财报是否提及 Spark / Task | 本库只有 Enterpret 的发帖用户数（2,960）和 Gemini 整体「9 亿多」月用户 |
-| 2026-11-13 | gemini-spark | 云端环境规格与隔离方式；各档位计算量额度 | 「Google Cloud 专用虚拟机」「每任务临时 VM」只出自 Datawhale、iThome，未注出处 |
-| 2026-11-13 | gemini-spark | Gemini 隐私政策与 Keep Activity 说明原文：任务数据是否训练、人工审核、保存期限；排除 EEA、英国、瑞士、尼日利亚的原因 | 目前只有 Freistyle AI 引帮助页、The Verge 转述 |
-| 2026-11-13 | gemini-spark | 改名 Task 的官方说明与日期；I/O 预告的短信与邮件入口、自定义子智能体是否落地；Argon 推出日期 | 帮助页只写「2026-10」；Chrome Unboxed、9to5Google 为界面观察 |
-| 2026-11-13 | gemini-spark | 8 月以后（3.7 Flash、Argon、Chrome 自动浏览）的独立实测；计划与话题监控的长期实测；用户自己的实测（`exploration/` 为空） | 深度实测集中在 5–8 月 |
-| 2026-11-13 | gemini-spark | 「部分企业用户」的含义与 Workspace 版计划；10 月表格写入故障的官方说明；漏洞赏金与第三方安全研究 | /docs/gemini-spark/sources/official/2026-10-11-spark-product-page、/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked |
+| 2026-11-13 | gemini-spark | 任何规模数据：用户数、使用量、付费转化；Google 财报是否提及 Spark / Task | 本库只有 Enterpret 的发帖用户数（2,960）和 Gemini 整体「9 亿多」月用户。2026-12-04 增量：官方只说免费开放面向「数亿用户」（可用人数），仍无使用数据 |
+| 2026-11-13 | gemini-spark | 云端环境规格与隔离方式；各档位计算量额度 | 「Google Cloud 专用虚拟机」「每任务临时 VM」只出自 Datawhale、iThome，未注出处。2026-12-04 增量：/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free 给出 Agent Compute Engine、每账号一台硬件隔离虚拟机；规格、各档额度仍缺 |
+| 2026-11-13 | gemini-spark | Gemini 隐私政策与 Keep Activity 说明原文：任务数据是否训练、人工审核、保存期限；排除 EEA、英国、瑞士、尼日利亚的原因 | 目前只有 Freistyle AI 引帮助页、The Verge 转述。2026-12-04 增量：Keep Activity 改称 History，官方新资料仍不谈训练；电话、购物帮助页链接的隐私中心条目（agentic_calling 等）未收 |
+| 2026-11-13 | gemini-spark | 改名 Task 的官方说明与日期；I/O 预告的短信与邮件入口、自定义子智能体是否落地；Argon 推出日期 | 帮助页只写「2026-10」；Chrome Unboxed、9to5Google 为界面观察。2026-12-04 增量：短信、邮件入口 11-17 在美国落地；Argon 推出日期仍缺，Gemini 4 Hydrogen / Neon / Carbon 也无发布资料 |
+| 2026-11-13 | gemini-spark | 8 月以后（3.7 Flash、Argon、Chrome 自动浏览）的独立实测；计划与话题监控的长期实测；用户自己的实测（`exploration/` 为空） | 深度实测集中在 5–8 月。2026-12-04 增量：已收 TechRadar、Techno360、Lifehacker 11 月实测，但都未写明在免费档上测试（Techno360 为 Pro）；短信、邮件、电话、付款、Mac computer use 无独立实测；YouTube Upaya Academy 五任务实测无文字稿未收 |
+| 2026-11-13 | gemini-spark | 「部分企业用户」的含义与 Workspace 版计划；10 月表格写入故障的官方说明；漏洞赏金与第三方安全研究 | /docs/gemini-spark/sources/official/2026-10-11-spark-product-page、/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked。2026-12-04 增量：帮助页仍写工作和学校账号不可用；官方博客提到 AI 漏洞奖励计划，未见 Task 相关报告 |
+| 2026-12-04 | gemini-spark | 第三方应用的完整清单（官方博客「60 多个」与 11 月产品页「50 多个」不一致）；Connected Apps Platform 审核规则 | /docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free、/docs/gemini-spark/sources/official/2026-11-28-tasks-product-page |
+| 2026-12-04 | gemini-spark | Windows 版 Gemini 应用的任务能力；代打电话的每日上限；免费档「一小时内执行」的官方口径；远程计算机网络访问的开放范围 | 购买帮助页列出 Windows 应用，任务总览页未列；四款对比一文的一小时窗口是二手引用 |
 | 2026-11-13 | workbuddy | 用户数、付费数、收入；「累计 90 亿次任务请求」的一手出处、截止日期与定义 | 目前只有《中国新闻周刊》转述「腾讯官方数据」 |
 | 2026-11-13 | workbuddy | Buddy One VIP 价格、企业版价格；价格页「限时」「限免」的截止日期；海外版价格与开放地区 | /docs/workbuddy/sources/official/2026-10-28-help-buddy-one-benefits |
 | 2026-11-13 | workbuddy | 云电脑、云助理、云端沙箱的规格与额度；定时任务频率、时长、并发上限的数值 | 更新日志只在修复项中提到云电脑、云助理 |
@@ -314,3 +316,5 @@
 | 2026-12-04 | /docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared、/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars、/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026 | products 列入 claude-duet 依据弱：三篇 `original.md` 都 0 次提到 Duet，文中「Claude」指 Claude 产品整体（Pro、Cowork）或按 Claude / Anthropic 统计的流量。另，twenty-dollars 一文 Cowork 并入日期前后写法不一（9-16 与 11-12）。claude-duet 分析未引用，已记入 uncited | 2026-12-04 三篇 products 都去掉 claude-duet，收录说明写明理由（用户决定） |
 | 2026-12-04 | /docs/claude-duet/sources/community/2026-11-18-claude-duet-review-4spot | 收录说明称「仅限美国」已过时、Duet 已扩展到印度、印度尼西亚、巴西、日本，但未给出处与日期；正文没有这一内容 | |
 | 2026-12-04 | /docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan | date 为 10-22，正文价格与开放地区按 12-02 核查（Duet 五国候补），引用时容易把 11 月下旬的扩展误读为 10-22 的状态；建议在 dateNote 写明内容时点 | |
+| 2026-12-04 | /docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared | products 含 gemini-spark，但原文「Spark」「Task」出现 0 次，只讲 Gemini 应用整体的订阅倍数与定时操作；写于 11-15，「定时操作属于付费档」在 11-17 后已过时 | 待收集一侧判断是否保留 gemini-spark；分析中作为 Gemini 整体口径引用并注明过时 |
+| 2026-12-04 | /docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks | tags 只有「安全」，正文还涉及记忆与上下文（Task 线程与 Google Tasks 清单之别）、连接器（Workspace 单一连接）、开放与价格（地区限制） | 待收集一侧补标签 |
