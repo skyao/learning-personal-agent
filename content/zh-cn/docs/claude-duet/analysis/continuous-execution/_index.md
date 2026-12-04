@@ -2,62 +2,98 @@
 title: "Claude Duet：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-12
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  Claude Duet 的「主动」由每天的晨报和每隔几小时一次的账号巡检构成，用户等待批准期间它先做完其余部分；官方把主动联系当作与 Claude 的核心区别，但多名评测者认为它的跟进偏安静，大部分事情仍需提示。
+  Claude Duet 的「主动」由每天的晨报、每天数次的巡检（Check-in）和用户用自然语言排定的定时任务构成，按计划运行而不由事件触发；用户等待批准期间它先做完其余部分。11 月的实测显示它善于发现问题、能稳妥地等用户回来，但不是实时告警，无人回应时会自行暂停，执行已排定的任务时也不一定先问。
 ---
 
 ## 概要
 
-- 官方把主动性当作 Duet 与 Claude 的核心区别：「Claude 等你打开对话，Claude Duet 会来找你。」形式是每天早上一份简报，之后保持安静，只在需要时发消息。
-- 巡检按固定间隔进行，官方称每隔几小时一次，理由是不停检查会更快耗尽套餐限额；紧急事项可能在两次检查之间到达。频率和关注点可由用户指定，官方称仍在测试何时发消息的判断。
-- 任务在「任务（Tasks）」标签页里跟踪，只有用户能把任务标记为完成；用户暂时无法批准时，Duet 先完成其余部分，之后回来请求批准。用户不在时运行的例程享有同样的审批防护。
-- 实测评价分化：WIRED 测试中 Duet 和 Dots 是仅有的两个主动发现日程冲突的智能体；但 Claire Vo、Aakash、Alarcon 都认为它跟进不足，交出去的任务没有再被提起，大部分功能要靠提示。
-- 资料没有给出任务数量、时长等上限，也没有长期（数周以上）运行的记录。
+- 官方把主动性当作 Duet 与 Claude 的核心区别：「Claude 等你打开对话，Claude Duet 会来找你。」形式是每天早上一份晨报，白天每隔几小时检查已连接的应用，只在需要时发消息；理由是不停检查会更快耗尽套餐限额。
+- 用户在预览账号里看到的默认配置是两项周期任务：每天五次的 Check-in 和每天一次的 Morning brief，都能手动运行、暂停、查看运行历史。用户还可以用自然语言排定时任务（「每周五下午做这件事」），Duet 会自己创建，并在「定时」标签页里列出。
+- 一切都按计划运行，不由事件触发：新邮件、新工单要等下一次检查。多名用户因此提醒不要把它当实时告警。官方承认紧急事项可能在两次检查之间到达。
+- 用户暂时无法批准时，Duet 先做完其余部分，之后再回来请求批准，不丢工作。这是同题实测中它胜过 Grok Bot 的一点（后者的提问 30 分钟后过期，任务悄悄不执行）。但有一次九日测试中，六天无人回复后 Duet 自行暂停了签到，第七天两项任务都没有运行。
+- 审批的边界在 11 月有了新口径：官方教程写明，Duet 在重要动作前一般会确认，「但它不一定会先问，例如执行你已排定的任务时」；有实测者让它设置一项定时检查，它没有请示就直接创建了真实的定时任务。
+- 实测评价：发现问题、找出遗漏、首日接管工作做得好；推进到完成仍弱，例外是以可运行的检查（测试、总数、文件存在）收尾的工作。有作者观察到，用 Duet 超过一周的人最后交给它的工作都比一开始少。
 
-## 晨报与每隔几小时的巡检
+## 晨报、巡检与定时任务
 
-发布稿称 Duet 每天早上根据已连接应用中最重要的事项发一份简报，白天持续留意，只在需要时发消息；它每隔几小时检查一次已连接账号，「因为不停检查会更快耗尽你套餐的限额」；用户也可以告诉它想了解什么、多久一次（[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})）。帮助文档的写法是「按固定间隔检查你的账号，因此紧急事项可能在两次检查之间到达」，并把起草回复、发送工作更新、跟进沉寂的线程列为它一天中的工作（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})）。产品页用「Claude 等你打开对话，Claude Duet 会来找你」概括与 Claude 的区别（[产品页]({{< relref "/docs/claude-duet/sources/official/2026-11-05-product-page" >}})）。
+发布稿称 Duet 每天早上根据已连接应用中最重要的事项发一份简报，白天持续留意，只在需要时发消息；它每隔几小时检查一次已连接账号，「因为不停检查会更快耗尽你套餐的限额」；用户也可以告诉它想了解什么、多久一次（[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})）。11 月底的学院教程重复了这些说法，并建议把「整项职责」而不是单个任务交给它，例如「别让任何人等我回复超过两天」「确保我从不毫无准备地走进会议」，也可以用自然语言排定时（「每周五下午做这件事」）（[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})）。
 
-官方承认判断仍在调整：Duet 可能误读一段对话或误判什么才算紧急，何时发消息的判断会根据测试者反馈调整（[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})）。
+用户看到的实际配置：
 
-后台检查计入用量：晨报、例行检查都按与聊天相同的费率消耗五小时和每周限额（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})，详见[开放与价格]({{< relref "/docs/claude-duet/analysis/access-pricing" >}})）。生活有变量的评论指出，用户看到的一条提醒前面可能已经发生了许多次检查，越主动的助理越要决定什么值得查、多久查一次（[生活有变量]({{< relref "/docs/industry/sources/community/2026-10-30-shenghuoyoubianliang-big-tech-defense" >}})）。
+| 资料 | 观察 |
+| --- | --- |
+| [AgentConnect：路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})（预览账号，未做统计） | Everything 下的 Scheduled 标签页默认两项周期任务：每天五次的 Check-in、每天一次的 Morning brief，支持手动运行、暂停、运行历史；Check-in 提示更新、跟进沉寂事项，发布带 Start 按钮的建议 |
+| [Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}}) | 晨报每天 8:15（静默时段结束后），每天另有三次检查；连接 Atlassian 后晨报附 Jira 工单更新 |
+| [Mike Murphy：设置指南]({{< relref "/docs/claude-duet/sources/community/2026-11-25-claude-duet-setup-guide" >}}) | 「Show Tasks」分今天、全部、定时三栏；在频道里描述任务和时间即可建定时任务，可用语音改时间，Duet 会提醒时区差（美东 6 点是作者所在中部时区 5 点） |
+| [AI超元域：实测复盘]({{< relref "/docs/claude-duet/sources/community/2026-10-29-claude-duet-workflow-review" >}}) | 建频道时设定频率，任务界面有立即运行、暂停、修改、重命名、执行历史；只验证了一次即时运行，未验证多日准点 |
+| [Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}}) | 晨报出现在聊天与晨报页面，另有每晚重建的晚间汇总页和日间 check-in |
 
-官方给出的例子都来自试用者：小企业主 Jess 的晨报中，Duet 未被要求就指出她日历上的一场房产展示排错了日期（[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})）。产品页上「每天早上 5:30 刷新」的 Marlo Pulse 页面和晨报画面是模拟示例，不是实测（[产品页]({{< relref "/docs/claude-duet/sources/official/2026-11-05-product-page" >}})）。
+推断：「每隔几小时」在默认配置里大约是每天五到六次（Check-in 加晨报），检查次数和关注范围都可以由用户收窄或改写。资料没有说明用户把频率调高时的上限，只有一位用户自报「每五分钟查一次邮件，一夜用掉 Max 周限额 40%」（[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})，转述他人），说明频率主要受用量约束。
 
-## 任务的生命周期与审批
+任务的生命周期：任务标签页显示进行中的工作，突出需要输入的任务；Duet 判断任务结束时可以自行关闭，关太早可以重新打开（[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})）。用户看到的状态有 Ready for review、Needs input、Resolved，主对话只在任务完成或需要决定时发言，只有用户能把任务标为 Resolved（[AgentConnect：路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})）。较大的成果（研究简报、财务模型、幻灯片、仪表盘）出现在 Make 标签页（[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})）。
 
-帮助文档和安全文章描述的任务流程：
+并行：多名用户观察到多个任务同时在后台运行，新任务不打断旧任务（[AI超元域：实测复盘]({{< relref "/docs/claude-duet/sources/community/2026-10-29-claude-duet-workflow-review" >}})、[Susan Sly：三款对比]({{< relref "/docs/claude-duet/sources/community/2026-11-27-claude-duet-review-muse-grok" >}})）。AI超元域提醒这只是一次观察，不能外推到无限并行（[AI超元域：实测复盘]({{< relref "/docs/claude-duet/sources/community/2026-10-29-claude-duet-workflow-review" >}})）。
 
-- 任务（Tasks）标签页显示进行中的工作，突出需要用户输入的任务；每个任务有自己的页面，用户可以在进行中引导它（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})、[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})）。
-- Duet 可以提示某个任务已完成，但只有用户能把任务标记为完成（同上）。
-- 用户暂时无法批准时，Duet 完成任务的其余部分，之后回来请求批准（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})）。
-- 用户不在时运行的例程（routines）享有同样的审批防护；付款或转账、删除订单、创建账号等步骤不受「别再问我」规则覆盖，无论批准过多少次（[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})，详见[安全]({{< relref "/docs/claude-duet/analysis/security" >}})）。
+## 按计划运行，不是实时告警
 
-Aakash 把这一套描述为「每日心跳」：每天早上的简报列出各频道待办、夜间做了什么和今天可能想做什么，并附按钮选项，任务卡带检查清单（[Aakash 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-31-aakash-claude-duet-review" >}})）。
+官方教程写明，Duet 按固定间隔检查账号，紧急事项可能在两次检查之间到达（[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})）。用户的说法一致：
+
+- Zoya Vasquez 两周实测称 Duet「对任何事情都不会实时作出反应」，10:05 到的工单要等下一次检查；Grok Bot 与 Dots 可以由事件触发（[Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。
+- 找找AI 的结论是，Duet 的「自主」更像「周期性扫描 + 草稿生成」，不是实时告警工具（[找找AI：一周邮箱]({{< relref "/docs/claude-duet/sources/community/2026-11-20-zhaozhaoai-duet-email-week" >}})）。
+- Kushal Banda 建议，不能错过的截止日期另设日历提醒，因为检查「按计划运行，而不是在邮件到达时运行」（[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})）。
+- DEV Community 的作者称「主动」不等于「实时」，不要把它当任何时间敏感事项的告警系统（[DEV：先开口的控制权]({{< relref "/docs/claude-duet/sources/community/2026-11-14-devto-claude-duet-control" >}})）。
+
+Zoya Vasquez 还发现，Duet 的定时任务不能使用与其他应用的自定义连接，所以它做不了她的催款工作（[Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）；TechRounder 认为这一说法缺一手来源，视为未证实（[TechRounder：信息防火墙]({{< relref "/docs/claude-duet/sources/community/2026-10-22-claude-duet-information-firewall" >}})）。
+
+## 等用户回来，也会自行暂停
+
+用户暂时无法批准时，Duet 完成其余部分，之后回来请求批准（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})、[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})）。Zoya Vasquez 的同题实测中，这是 Duet 被留下的主要原因：Grok Bot 的提问请求 30 分钟后过期、任务悄悄不执行，Duet「会等着我而不丢掉工作」（[Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。
+
+另一面是无人回应时的暂停。AIMultiple 九个工作日的测试（11-04 起）中，Duet 每天早上给账号所有者发建议消息，六天无人回复后表示将暂停签到，11-11 两项任务都没有运行；作者指出产品简介里写的是约一周没有用户消息后暂停日程（[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})）。
+
+推断：暂停机制对个人用户合理（没人看的晨报只会消耗额度），但对把 Duet 当作无人值守监控的用法是一个隐含限制：定时任务的持续运行取决于用户是否在回应。
+
+另有一种安静的失败：AgentConnect 转述一位评测者的话，Duet 在任务摆着没动时保持安静，他「干脆忘了还有未完成的工作」（[AgentConnect：路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})）。这与 Claire Vo 早期的球票任务一致：交出去的任务没有再被提起（[Claire Vo 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-26-chatprd-claire-vo-duet-review" >}})）。
+
+## 执行已排定的任务时不一定先问
+
+官方教程写明：Duet 被设计成在重要动作（如发邮件、购物）前确认，「但它不一定会先问，例如执行你已排定的任务时」；用户可以在连接器设置里关掉某个连接器的工具（[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})）。安全文章则称，用户不在时运行的例程享有同样的审批防护，付款或转账、删除订单、创建账号等步骤不受「别再问我」规则覆盖（[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})）。两者合起来看：排定的任务可以不经逐项确认地执行一般步骤，高风险步骤仍要再问。
+
+实测中的例子：六任务实测的第六轮，作者说「每个工作日东京时间 9 点只在紧急时通知」，Duet 按「设置」二字直接创建了真实的定时任务，没有请作者确认；任务面板显示「紧急 Japan AI 邮件检查」，每天早上检查一次，不是随收随查。由于 Duet 看不到作者的工作邮箱，这项任务的沉默可能被误读为「没有紧急邮件」。作者把这一点记为 Duet「控制较弱」（[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})）。
+
+DEV Community 的作者把这种变化概括为：主动式智能体把同意从「逐项批准每个请求」变成「授予常驻权限加审批」（[DEV：先开口的控制权]({{< relref "/docs/claude-duet/sources/community/2026-11-14-devto-claude-duet-control" >}})）。安全上的讨论见[安全]({{< relref "/docs/claude-duet/analysis/security" >}})。
 
 ## 实测：发现问题较好，推进和跟进较弱
 
 | 资料 | 观察 |
 | --- | --- |
-| [WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})（媒体一手，发布约一天后） | 日程冲突：在冲突发生前几小时指出，但没找到替代方案，4/5；只有 Dots 和 Duet 主动发现了冲突。半夜的开放式检查 2/5，回应是重提午餐订单和工作项目 |
-| [Claire Vo 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-26-chatprd-claire-vo-duet-review" >}})（TestFlight 早期版本） | 把买勇士队球票交给 Duet 后没有再被提醒，最终没有买成；「Duet 跟踪了任务，但没有把我带回来解决它」 |
-| [Aakash 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-31-aakash-claude-duet-review" >}}) | 认为 Instinct 更主动；评测 Duet 时「它的大部分功能都需要提示」 |
-| [Alarcon：第一天]({{< relref "/docs/claude-duet/sources/community/2026-10-29-chris-alarcon-first-day" >}}) | 让 Duet 主动挑任务，它选中保险比价跟进，但因没有待办事项只做了总结、没有推进；转述 Reddit 用户称「自动化工作流的实际自主性非常少」、每项任务都要新建导致任务膨胀 |
-| [施言：十个海外案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})（转述 Reddit） | 用户让 Duet 每天早上 6 点按简历搜索岗位，推荐中有三个岗位不存在；投递时卡在 Cloudflare 验证码 |
+| [WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})（发布约一天后） | 日程冲突 4/5，只有 Dots 和 Duet 主动发现；半夜的开放式检查 2/5 |
+| [Zapier 上手实测]({{< relref "/docs/claude-duet/sources/community/2026-11-04-zapier-what-is-claude-duet" >}}) | 连接 Gmail、日历、Drive 后没有下任何指令，次日早晨 Duet 已汇总 Google 安全提醒邮件；Tasks 标签起初为空，当天上午已有两个它主动找到的任务在运行 |
+| [The Verge 一周实测]({{< relref "/docs/claude-duet/sources/media/2026-11-13-theverge-claude-duet-hands-on" >}})（一周） | 发现休假前剩余工作日不够完成大稿，主动提方案、更新编辑的每周笔记并起草 Slack 消息；也有过度积极：9 点前就催改稿，没读出那不是硬截止，也没注意到编辑那边才早上 7 点 |
+| [Mike Murphy：设置指南]({{< relref "/docs/claude-duet/sources/community/2026-11-25-claude-duet-setup-guide" >}}) | 设置次日主动发现通讯第 86 期原定感恩节次日发布还没动笔，询问是否起草 |
+| [九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（九个工作日） | 定时监测六个基准网站：Duet 抓到 12 条新内容，抓取率 0.26，四款最低；耗时中位数监测 11 分钟、事实核查 13 分钟；Dots 与 Grok Bot 跑完全部 18 次，Duet 漏掉一些 |
+| [找找AI：一周邮箱]({{< relref "/docs/claude-duet/sources/community/2026-11-20-zhaozhaoai-duet-email-week" >}})（约 72 小时） | 每天早上 8 点查 Gmail、起草放进 Tasks：三次提醒中 1 次真的有用，1 次需重写，1 次把信用卡可疑交易通知误判为需回复 |
+| [六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})（周六一次） | 无人提示时 8:47 主动推送「我可以帮忙的任务」清单；作者未给主动行为打分 |
+| [Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}}) | 「非常善于发现问题，不擅长把事情做完」，例外是以它能运行的检查收尾的工作；转述多名用户的失败：一人 6 天 10 项工作只成了一件求职申请，另一人十项任务「没能从头做到尾，但提醒真的很擅长」 |
+| [Claire Vo 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-26-chatprd-claire-vo-duet-review" >}})、[Aakash 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-31-aakash-claude-duet-review" >}})、[Alarcon：第一天]({{< relref "/docs/claude-duet/sources/community/2026-10-29-chris-alarcon-first-day" >}})（10 月底） | 交出去的任务没有再被提起；大部分功能要靠提示；保险跟进只做了总结 |
 
-推断：Duet 的主动性目前主要体现在「发现」：晨报和巡检把需要关注的事带到用户面前。对已交出的任务，它缺少按状态主动回来找用户的机制。Claire Vo 希望的是「工作已就绪、权限受阻、需要决定」这类具体的打断，这是她的建议，不是 Duet 已有的能力（[Claire Vo 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-26-chatprd-claire-vo-duet-review" >}})）。巡检频率受套餐用量约束，也限制了它能有多及时。
+Kushal Banda 据此给出的用法是：只交两类工作，一类是纯观察（许诺、回复、冲突、过期工单），一类是能用机器检查收尾的（测试、总数、文件存在），其余当草稿助手；他还称，读过的每个用 Duet 超过一周的人，最后交给它的工作都比一开始少，常见习惯是频道保持少量、检查少而窄（如每天两次、三个收件箱）（[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})，转述他人）。
+
+推断：11 月的资料修正了早期「主动性主要体现在发现」的判断的一半。对已交出的工作，Duet 有「等用户回来再请求批准」的机制，不像早期评测说的那样完全没有下文；但它不会按状态主动追问搁置的任务，且一切受制于检查频率和用量。主动性强的场景是读和发现，弱的场景是网站上的多步操作和需要持续推进的事务。
 
 ## 资料缺口
 
-- 例程（routines）、定时任务的创建方式、数量与时长上限，失败重试的规则。
-- 除定时巡检外是否有事件触发（如新邮件到达即处理）。
-- 巡检的具体间隔，用户能否调整、调整后如何计费。
-- 数周以上的长期使用记录。
+- 定时任务数量、频率、时长的上限；检查频率调高后的计费与限制。
+- 暂停机制的官方规则（多久无回应暂停、如何恢复）；产品简介原文不在资料库中。
+- 定时任务能否使用自定义连接器的官方说明。
+- 排定任务中哪些步骤可以不经确认执行，「不一定会先问」的边界。
+- 数周以上的长期运行记录（note.com 作者计划把每日早晨巡查交给 Duet 一周，尚无结果）。
 
 ## 主要资料
 
-- 官方：[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})（晨报、巡检间隔、判断仍在调整）、[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})（固定间隔、任务标签页、等待批准）、[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})（例程的审批防护）、[产品页]({{< relref "/docs/claude-duet/sources/official/2026-11-05-product-page" >}})（与 Claude 的区别，模拟示例）
-- 媒体：[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})（日程冲突与开放式检查）
-- 社区：[Claire Vo 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-26-chatprd-claire-vo-duet-review" >}})、[Aakash 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-31-aakash-claude-duet-review" >}})、[Alarcon：第一天]({{< relref "/docs/claude-duet/sources/community/2026-10-29-chris-alarcon-first-day" >}})（跟进与主动性）、[生活有变量]({{< relref "/docs/industry/sources/community/2026-10-30-shenghuoyoubianliang-big-tech-defense" >}})（巡检成本）、[施言：十个海外案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})（岗位搜索案例，二手）
+- 官方：[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})（晨报、巡检、定时任务、排定任务不一定先问）、[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})（巡检间隔与用量）、[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})（等待批准）、[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})（例程的审批防护）
+- 媒体：[The Verge 一周实测]({{< relref "/docs/claude-duet/sources/media/2026-11-13-theverge-claude-duet-hands-on" >}})（一周实测）、[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})
+- 社区：[AgentConnect：路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})（Scheduled 默认配置）、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（九日定时任务实测、自行暂停）、[Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})（不实时、等用户回来）、[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})（未经确认创建定时任务）、[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})（发现与完成、用户习惯）、[找找AI：一周邮箱]({{< relref "/docs/claude-duet/sources/community/2026-11-20-zhaozhaoai-duet-email-week" >}})（一周邮箱）、[Mike Murphy：设置指南]({{< relref "/docs/claude-duet/sources/community/2026-11-25-claude-duet-setup-guide" >}})、[AI超元域：实测复盘]({{< relref "/docs/claude-duet/sources/community/2026-10-29-claude-duet-workflow-review" >}})、[Zapier 上手实测]({{< relref "/docs/claude-duet/sources/community/2026-11-04-zapier-what-is-claude-duet" >}})、[Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}})、[DEV：先开口的控制权]({{< relref "/docs/claude-duet/sources/community/2026-11-14-devto-claude-duet-control" >}})、[Claire Vo 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-26-chatprd-claire-vo-duet-review" >}})、[Aakash 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-31-aakash-claude-duet-review" >}})、[Alarcon：第一天]({{< relref "/docs/claude-duet/sources/community/2026-10-29-chris-alarcon-first-day" >}})

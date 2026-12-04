@@ -2,19 +2,19 @@
 title: "Claude Duet：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-12
+analyzedAt: 2026-12-04
+sourcesUntil: 2026-12-03
 description: >
-  Claude Duet 沿用 Claude 的连接器与插件生态（官方称 6,000 多个），付款则通过只在 Duet 中提供的 Link 与 Shop Pay 两个钱包；评测者认为它在 Claude 连接器之内好用，出了这个范围基本做不了事。
+  Claude Duet 没有自己的连接器体系，直接沿用用户在 Claude 中的连接器和插件（官方称 6,000 多个），在一处连接即处处连接；没有连接器的网站用云端浏览器，11 月起可经 1Password 登录；付款只走 Duet 内置的 Link 与 Shop Pay。实测中连接器之内好用，之外常停住，单账号、仅 Google 日历等缺口决定了许多任务的成败。
 ---
 
 ## 概要
 
-- Duet 没有自己的连接器体系，直接使用用户在 Claude 中已连接的连接器和插件；官方称可用 Claude Marketplace 中「6,000 多个连接器和插件」。在一处断开，两处都断开。
-- 没有连接器的网站，Duet 用云端自己的浏览器操作；登录 1Password 中保存的账号、Shopify 更丰富的可视化编辑器，截至 2026-11-12 的资料仍是「即将推出」。
-- 付款是 Duet 独有的部分：Stripe 的 Link 与 Shopify 的 Shop Pay 两个钱包只在 Duet 中提供，不在连接器目录里，每笔购买用一次性卡。Shopify 10 月 28 日把 Shop Pay 结账开放给智能体，Duet 是首批四个之一。
-- 官方资料之间有不一致：产品页的连接器列表有 Microsoft/Office 365，帮助文档写明 Microsoft 365 尚不可用，Slack 在 Duet 中也有使用限制。
-- 评测者的共同判断：在 Gmail、日历、Slack、CRM、GitHub 等 Claude 连接器之内，Duet 拉数据快、读和起草好；在这之外（打电话、LinkedIn、被封锁的购物网站），它基本停住。
+- Duet 没有自己的连接器体系，直接使用用户在 Claude 中已连接的连接器和插件；官方称可用 Claude Marketplace 中「6,000 多个连接器和插件」。在 Duet 里连接一个，就等于在 Claude 的所有地方连接；也可以添加自定义连接器。引导设置首推 Gmail、Slack、日历、Google Drive 四个。
+- 没有连接器的网站，Duet 用云端自己的浏览器操作。1Password 登录已在 11 月上线：1Password for Agents 替 Duet 填写并提交登录信息，密码不交给智能体，每次请求要在 1Password 批准，批准有效 30 天；只支持个人和家庭账户的 Login 项，不支持通行密钥、共享保险库和团队账户。
+- 付款仍是 Duet 独有的部分：Stripe 的 Link 与 Shopify 的 Shop Pay 两个钱包只在 Duet 中提供，不在连接器目录里，每笔购买用一次性卡。
+- 实测碰到的缺口：原生 Gmail 连接器只能接一个账号；日历只支持 Google，Exchange 连不上；Proton Mail 没有连接器；Microsoft 365 仍不可用；账号级的连接无法限定到一个邮箱。有用户称定时任务不能用自定义连接器，未经证实。用户的绕法是经 Zapier MCP 接入更多应用。
+- 评测者的共同判断不变：在 Gmail、日历、Slack、GitHub 等连接器之内，Duet 读和起草好；在这之外（网站登录、上传、验证码、结账），它基本停住。六任务实测中 Duet 以 16 比 25 输给 Grok Bot，作者称主要是一个「连接器分数」。
 
 ## 沿用 Claude 的连接器与插件
 
@@ -38,6 +38,20 @@ aiagentslibrary 和 Alarcon 都注意到了这一点（[aiagentslibrary：Duet �
 对没有连接器的网站，Duet 用云端自己的浏览器（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})）。登录时密码在应用内的表单中输入，不进入聊天，也不被模型看到（[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})，详见[安全]({{< relref "/docs/claude-duet/analysis/security" >}})）。发布稿称「即将推出」两项：经用户许可，用 1Password 中保存的登录信息登录网站；Shopify 更丰富的可视化编辑器（[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})）。
 
 官方称上线前联系了几家大型网站，给它们阻止 Duet 访问的选择，「其中一些选择了这样做」；浏览器请求带独特的 User-Agent，所用公共 IP 地址也公开（[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})）。资料没有说明是哪些网站。ChatPRD 的买鞋任务中，Duet「反复遇到被封锁的购物网站」（[ChatPRD：九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})）。
+
+## 1Password 登录（2026-11 上线）
+
+发布稿列为「即将推出」的 1Password 登录，在 1Password 11 月初的帮助文档中已经可用（[1Password 接入]({{< relref "/docs/claude-duet/sources/official/2026-11-05-help-1password-claude-duet" >}})，合作方文档，页面无发布日期）：
+
+- 方式：1Password for Agents 在 Duet 需要登录时填写登录信息，「这样你就不必把密码交给智能体」。在 Duet 设置 > 连接（移动端）或 > 凭据（网页端）点连接，再到 1Password.com 授权。
+- 批准：每次请求时 1Password 显示批准提示，写明请求来自 Duet 和推荐的登录项；批准后由 1Password 填写并提交，批准有效 30 天，过期要重新请求。在 1Password 集成页的「自动填充 AI」中断开，会移除已批准的请求。
+- 范围：只填 Personal 或 Private 保险库中 Login 项的用户名、密码、一次性密码；通行密钥、依赖第三方登录提供商的项目、其他项目类型与共享保险库暂不支持。
+- 条件：1Password.com 的个人或家庭账户（不支持团队、商业账户和 1Password.ca、.eu 账户）；Claude Pro、Max 或 Ultra 且有 Duet 权限；Duet iOS 1.261107.0、Android 1.261103.17 以上，或网页版 claude.ai/duet。
+- 限制：网站可能仍要求多重验证，有些网站会阻止自动化访问；登录后保持多久由网站决定。
+
+No Code MBA 11-11 在引导的连接器列表中看到了 1Password 选项（[No Code MBA：初次设置]({{< relref "/docs/claude-duet/sources/community/2026-11-11-nocode-mba-duet-review" >}})）。DEV Community 11-14 的文章仍写「计划支持」，已落后于 1Password 的文档（[DEV：先开口的控制权]({{< relref "/docs/claude-duet/sources/community/2026-11-14-devto-claude-duet-control" >}})）。
+
+网站一侧也有了控制手段：帮助中心 11-04 公布了托管浏览器的 `Claude-Agent` 标记和 IP 列表，网站可以据此允许或拒绝 Duet 代用户访问（[帮助：托管浏览器标识]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-hosted-browser-identification" >}})，详见[运行环境]({{< relref "/docs/claude-duet/analysis/runtime" >}})）。
 
 ## 付款：只在 Duet 中提供的 Link 与 Shop Pay
 
@@ -66,16 +80,36 @@ Shop Pay 一侧，据 All Things Muse 转述 The Defiant，Shopify 在 10 月 28
 
 AIX财经的解释是，模型公司从工作场景切入，因为工作软件大多开放接口，生活中订餐、出行、购物的入口和支付握在平台手里（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})，资料作者观点）。
 
+## 实测中碰到的连接器缺口
+
+11 月的实测里，连接器决定了许多任务的成败：
+
+| 缺口 | 资料 |
+| --- | --- |
+| 原生 Gmail 连接器只能看到一个账号，作者用 Zapier 绕开 | [Zapier 上手实测]({{< relref "/docs/claude-duet/sources/community/2026-11-04-zapier-what-is-claude-duet" >}}) |
+| 只支持 Google Calendar，每个连接器一个账号 | [Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}}) |
+| iPhone 上的 Exchange 日历连不上，晨报显示「Calendar not connected」；Proton Mail 没有连接器，转发到 Cloudflare Email Worker 的替代办法只能看副本、不能回复 | [Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}}) |
+| 使用整个 Claude 账号的应用连接，除自己的邮箱外还能访问账号所有者的邮件与 Drive，找不到限定到一个邮箱的设置 | [九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}}) |
+| 定时任务不能使用与其他应用的自定义连接，作者因此不能让它催款（TechRounder 认为缺一手来源，视为未证实） | [Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})、[TechRounder：信息防火墙]({{< relref "/docs/claude-duet/sources/community/2026-10-22-claude-duet-information-firewall" >}}) |
+| 有些连接器在 Duet 里受限或尚不可用（官方教程） | [学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}}) |
+
+六任务实测中，作者只给 Duet 接了 Slack 和个人 Gmail，没接工作邮箱和日历，会议准备、日程两轮完全失败；Duet 请作者连接 Google 账号并显示连接按钮，没有编造。作者的结论是「25 比 16 主要是一个连接器分数」（[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})）。
+
+用户的补法：Zapier 的作者指出 Zapier MCP 会随 Claude 账号带进 Duet，可连 10,000 多个应用，OAuth 下 Duet 看不到密码和令牌，Duet 还能为重复工作搭建 Zap（[Zapier 上手实测]({{< relref "/docs/claude-duet/sources/community/2026-11-04-zapier-what-is-claude-duet" >}})，厂商推广自家产品）。TechRounder 建议按风险由低到高连接：先日历和 Drive，再 Gmail，最后 Slack，Stripe 只用于读取发票，第一周不接健康与财务信息（[TechRounder：信息防火墙]({{< relref "/docs/claude-duet/sources/community/2026-10-22-claude-duet-information-firewall" >}})）。
+
+推断：Duet 能做什么，主要由用户在 Claude 里接了什么决定，而不是由智能体本身决定。这一点在 11 月的同题测试中表现得比 10 月更直接：分数差距大半来自接线差别（见[实际效果与可靠性]({{< relref "/docs/claude-duet/analysis/reliability" >}})）。
+
 ## 资料缺口
 
-- Slack 在 Duet 中的具体限制；Microsoft 365 的上线计划，产品页与帮助文档的不一致何时、如何消除。
-- 上线前选择阻止 Duet 的网站名单。
-- 1Password 登录、Shopify 可视化编辑器的上线时间。
-- 第三方开发者为 Duet 专门开发连接器或插件的途径（资料只说沿用 Claude Marketplace）。
+- Slack 在 Duet 中的具体限制；Microsoft 365 的上线计划。
+- 多账号（多个 Gmail）与非 Google 日历的支持计划。
+- 定时任务能否使用自定义连接器的官方说明。
+- 选择阻止 Duet 的网站名单。
+- 1Password 首发日期、团队账户支持计划；Shopify 可视化编辑器的上线时间。
 - 连接器授权失效时的处理。
 
 ## 主要资料
 
-- 官方：[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})（6,000 多个、示例、即将推出）、[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})（连接器清单、Microsoft 365 与 Slack 限制）、[产品页]({{< relref "/docs/claude-duet/sources/official/2026-11-05-product-page" >}})（连接器列表）、[帮助：Link]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-link-by-stripe-with-claude-duet" >}})、[帮助：Shop Pay]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-shop-pay-with-claude-duet" >}})（钱包位置与范围）、[Stripe 新闻稿]({{< relref "/docs/claude-duet/sources/official/2026-10-21-stripe-link-and-stripe-mcp" >}})（Link 与 Stripe MCP）、[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})（网站可选择阻止）
+- 官方：[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})（6,000 多个、示例、即将推出）、[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})（连接器清单、Microsoft 365 与 Slack 限制）、[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})（部分连接器受限）、[1Password 接入]({{< relref "/docs/claude-duet/sources/official/2026-11-05-help-1password-claude-duet" >}})（1Password 登录）、[帮助：托管浏览器标识]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-hosted-browser-identification" >}})（网站识别与拒绝）、[产品页]({{< relref "/docs/claude-duet/sources/official/2026-11-05-product-page" >}})（连接器列表）、[帮助：Link]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-link-by-stripe-with-claude-duet" >}})、[帮助：Shop Pay]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-shop-pay-with-claude-duet" >}})（钱包位置与范围）、[Stripe 新闻稿]({{< relref "/docs/claude-duet/sources/official/2026-10-21-stripe-link-and-stripe-mcp" >}})（Link 与 Stripe MCP）、[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})（网站可选择阻止）
 - 媒体：[All Things Muse：Shop Pay]({{< relref "/docs/industry/sources/media/2026-10-31-allthingsmuse-shop-pay-off-platform" >}})（首批智能体，转述 The Defiant）、[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})（连接器数量对比、工作场景）
-- 社区：[Aakash 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-31-aakash-claude-duet-review" >}})、[Claire Vo 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-26-chatprd-claire-vo-duet-review" >}})、[ChatPRD：九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})、[fig.blue]({{< relref "/docs/claude-duet/sources/community/2026-10-29-figblue-duet-is-the-future" >}})、[aiagentslibrary：Duet 与 Muse]({{< relref "/docs/industry/sources/community/2026-10-22-aiagentslibrary-duet-vs-muse" >}})、[Alarcon：第一天]({{< relref "/docs/claude-duet/sources/community/2026-10-29-chris-alarcon-first-day" >}})、[LaoZhang：入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})
+- 社区：[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})（连接器分数）、[Zapier 上手实测]({{< relref "/docs/claude-duet/sources/community/2026-11-04-zapier-what-is-claude-duet" >}})（单账号、Zapier MCP）、[Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}})（Exchange、Proton）、[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})、[TechRounder：信息防火墙]({{< relref "/docs/claude-duet/sources/community/2026-10-22-claude-duet-information-firewall" >}})（连接顺序）、[No Code MBA：初次设置]({{< relref "/docs/claude-duet/sources/community/2026-11-11-nocode-mba-duet-review" >}})、[DEV：先开口的控制权]({{< relref "/docs/claude-duet/sources/community/2026-11-14-devto-claude-duet-control" >}})、[Aakash 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-31-aakash-claude-duet-review" >}})、[Claire Vo 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-26-chatprd-claire-vo-duet-review" >}})、[ChatPRD：九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})、[fig.blue]({{< relref "/docs/claude-duet/sources/community/2026-10-29-figblue-duet-is-the-future" >}})、[aiagentslibrary：Duet 与 Muse]({{< relref "/docs/industry/sources/community/2026-10-22-aiagentslibrary-duet-vs-muse" >}})、[Alarcon：第一天]({{< relref "/docs/claude-duet/sources/community/2026-10-29-chris-alarcon-first-day" >}})、[LaoZhang：入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})
