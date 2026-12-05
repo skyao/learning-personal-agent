@@ -2,8 +2,8 @@
 title: "Today AI：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   Today 的安全设计以「对外动作一律先确认」为核心：发送、改日历、付款等由用户最终确认，Shell 脚本每次运行需批准，Chrome 插件可指定做到哪一步。资料中没有提示注入防护、独立审查模型、凭证存放方式或安全事件的信息。
 ---
@@ -14,7 +14,8 @@ description: >
 - 设备端权限逐项授予、可撤销：Computer Control 在用户批准动作时才点击输入，Shell 脚本每次运行都需批准。
 - Chrome 插件可指定任务做到哪一步为止（如先不提交）；插件保存连接浏览器所需的登录和连接信息；断开不会自动删除已发送的数据。
 - 能力页承认外部操作「不一定都能撤销」，任务状态区分草稿、待确认、已完成。
-- 截至 2026-11-10 的资料，没有 Today 的提示注入防护、独立审查模型、凭证管理、漏洞或安全事件的信息。
+- 11 月的实测再次看到确认关卡：光锥智能记录发短信时 Today 填好内容，须用户手动点发送；K姐研究社记录退订邮件须再次授权才执行。
+- 截至 2026-12-04 的资料，没有 Today 的提示注入防护、独立审查模型、凭证管理、漏洞或安全事件的信息。
 
 ## 对外动作先确认
 
@@ -23,6 +24,8 @@ description: >
 能力页的说法：外部操作和敏感变更可能需要确认，也不一定都能撤销；任务状态区分草稿、待确认、已完成；不同连接器、地区和账户的确认方式可能不同（[能力页]({{< relref "/docs/today/sources/official/2026-11-05-capabilities" >}})）。
 
 品玩实测与官方描述一致：Today 起草邀约邮件，作者回复「确认」后邮件才发出（[品玩]({{< relref "/docs/today/sources/media/2026-09-09-pingwest-today-demo" >}})）。
+
+11 月的实测：光锥智能记录 Today 收到发短信的请求后直接填好收信人和内容，但「必须要用户手动点发送」（[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）；K姐研究社记录筛出订阅邮件后，退订促销邮件要在作者再次授权后才执行（[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})）。App Store 介绍称用户决定连接什么、Today 可以访问什么，可随时在 iOS 设置里管理权限（[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})）。
 
 ## 设备与浏览器的权限
 
@@ -38,6 +41,8 @@ description: >
 
 官方评测框架设有权限与隐私（授权粒度、撤回是否干净）、透明度（事后能否追溯是哪条记忆、规则、权限产生了某封邮件）等维度，用「一位拿了钥匙的住家客人」作比喻（[官方评测框架]({{< relref "/docs/today/sources/official/2026-09-20-today-assistant-benchmark" >}})）。框架发布时未打分。
 
+光锥智能的对照中，灵光搬出蚂蚁集团的 APASS 安全连接，把信息安全放在明面上（[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）；资料中没有 Today 对应的安全机制说明。
+
 ## 资料缺口
 
 - 提示注入、恶意网页的防护；是否有独立审查模型。
@@ -48,4 +53,6 @@ description: >
 ## 主要资料
 
 - 官方：[What is Today]({{< relref "/docs/today/sources/official/2026-08-03-what-is-today" >}})、[官方定义文]({{< relref "/docs/today/sources/official/2026-08-04-what-is-ai-personal-agent" >}})（确认原则）；[能力页]({{< relref "/docs/today/sources/official/2026-11-05-capabilities" >}})（不可撤销、任务状态）；[集成页]({{< relref "/docs/today/sources/official/2026-11-05-integrations" >}})（设备权限）；[Chrome 插件（中国版）]({{< relref "/docs/today/sources/official/2026-10-15-chrome-extension-china" >}})；[官方评测框架]({{< relref "/docs/today/sources/official/2026-09-20-today-assistant-benchmark" >}})。
-- 媒体：[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})；[品玩]({{< relref "/docs/today/sources/media/2026-09-09-pingwest-today-demo" >}})（确认后发送）；[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})（执行误判）。
+- 官方（12 月）：[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（权限管理）。
+- 媒体：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})（短信须手动发送、与灵光对照）；[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})；[品玩]({{< relref "/docs/today/sources/media/2026-09-09-pingwest-today-demo" >}})（确认后发送）；[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})（执行误判）。
+- 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（退订需再次授权）。

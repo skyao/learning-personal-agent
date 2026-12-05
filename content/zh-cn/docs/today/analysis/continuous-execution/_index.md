@@ -2,8 +2,8 @@
 title: "Today AI：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   主动性是 Today 最被强调、也最被实测认可的能力：官方把主动开口限定在早晚两份简报，另有单次与周期任务；实测中提前提醒考试报名、模型发布、展会等案例较多。团队自评主动性「只有二三十分」，也有作者嫌它主动得「烦」。
 ---
@@ -14,7 +14,8 @@ description: >
 - 团队按用户是否回复、是否阅读主动消息调整推送频次，两种正向信号都没有就判断为骚扰并降频。
 - 支持单次与周期任务，符合条件的任务在云端继续，完成后返回结果、需要输入时再找用户。长期目标（学语言、健身）是团队重点描述的场景。
 - 实测中主动提醒的成功案例较多：考试报名、新模型发布、Suno 下载政策变化、周末活动、行业大会。品玩作者也称主动程度有时让人「烦」。
-- 晚点访谈中团队称主动化是个人 AI 助理最重要的价值来源，并自评当前主动性「只有二三十分」。
+- 晚点访谈中团队称主动化是个人 AI 助理最重要的价值来源，并自评当前主动性「只有二三十分」；产品经理 Suki 称团队是「做主动性策略比较激进的团队之一」。
+- 11 月的同题实测中，主动推送和每日查优惠有效，但「每天早上检查邮箱」这类口头的定时要求只执行了一次，要用户提醒才设成定时任务（光锥智能）。
 
 ## 早晚两份简报
 
@@ -47,18 +48,33 @@ Today Recording 的会前提醒也属主动行为：连上日历后在锁屏以 
 
 品玩作者区分了「定时任务式主动」和「基于记忆判断状态变化再行动」，认为 Today 的案例属于后者（[品玩]({{< relref "/docs/today/sources/media/2026-09-09-pingwest-today-demo" >}})）。
 
+### 11 月的同题实测
+
+光锥智能与灵光同题测试（[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）：
+
+- 让 Today「每天早上检查邮箱和消息」，它只执行了一次，第二天没有继续，用户提醒后才设成定时任务；灵光直接整理成定时任务。
+- 话费场景中 Today 设定每天查询优惠活动，找到 App 首页没有的「秋日活动」，作者领到 8.6 折充话费券。
+- 主动推送：认为作者追剧就推荐新剧，知道作者在 AI 行业就告知 Anthropic 新模型曝光、推荐北京线下 AI 论坛。
+
+霞光AI实验室记录任务模块提供今日邮件速览、今日会议准备、订阅扣费检查、每周健康训练等定时任务模板；每天早晚主动发问候和简报，作者认为多少像早安晚安打卡（[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。K姐研究社记录长假后第一天的晨间简报挑了两条与作者创作方向相关的动态，订阅续费邮件同步成待办，可选「现在处理」或「明早再提醒」（[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})）。11 月改版的首页定时任务示例为邮件分拣每 2 小时、工作日 9:00 整理资料、每周二周四 20:30 练西班牙语（[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})）。
+
 ## 团队的自我评估
 
 晚点访谈中受访者称主动化是个人 AI 助理最重要的特质和价值来源，个性化、模型、Infra 降本都是为它铺路；自评「今天的主动性仍只有二三十分」，如果还得主要靠用户自己学怎么用，普及会很慢（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。
+
+主动与商业利益的冲突：Today 研发负责人高策称，交易分成「一定会让产品设计更倾向于提高成交率」，进而影响用户体验（[智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})）。
 
 ## 资料缺口
 
 - 任务数量、周期任务频率、单任务时长的上限；失败重试与通知机制。
 - 主动消息降频的具体阈值，用户能否手动调节主动程度（除简报时间外）。
 - 长期目标（数周以上）跟进效果的实测。
+- 口头的周期要求何时会被识别成定时任务；识别失败是否已改进。
 
 ## 主要资料
 
 - 官方：[What is Today]({{< relref "/docs/today/sources/official/2026-08-03-what-is-today" >}})、[Meet Today]({{< relref "/docs/today/sources/official/2026-08-03-meet-today" >}})、[官方定义文]({{< relref "/docs/today/sources/official/2026-08-04-what-is-ai-personal-agent" >}})（简报设计与克制原则）；[能力页]({{< relref "/docs/today/sources/official/2026-11-05-capabilities" >}})（任务机制）；[Today Recording]({{< relref "/docs/today/sources/official/2026-09-18-introducing-today-recording" >}})；[官方评测框架]({{< relref "/docs/today/sources/official/2026-09-20-today-assistant-benchmark" >}})。
 - 媒体：[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})（频率控制、长期目标）；[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})（自评）；[品玩]({{< relref "/docs/today/sources/media/2026-09-09-pingwest-today-demo" >}})、[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})、[二阶变量]({{< relref "/docs/today/sources/media/2026-11-06-erjiebianliang-today-hands-on" >}})、[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})（实测）。
-- 社区：[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})。
+- 媒体（11 月）：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})（定时识别、主动推送）；[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（任务模板）；[智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})（Suki）。
+- 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（定时任务示例）；[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})。
+- 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（晨间简报）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})。

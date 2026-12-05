@@ -2,8 +2,8 @@
 title: "Today AI：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   Today 国际站列出 55 项云集成，以办公协作、开发与健康设备为主；国内版接入飞书、钉钉、企业微信、腾讯文档和邮箱。它不碰外卖、打车、订票、购物等交易，淘宝、天猫明确不支持。团队称会一家家谈合作，并开放第三方提交集成。
 ---
@@ -14,13 +14,14 @@ description: >
 - 国内版接入的是办公类入口：邮箱（含 163、QQ）、飞书、钉钉、企业微信、腾讯文档、腾讯会议、滴答清单、微信读书。国际站把飞书、钉钉、腾讯文档仍标为 Soon，两个版本的清单不同。
 - 交易类服务基本空白：多篇资料称 Today 现阶段不碰外卖、打车、订票、购物；实测中它明确不支持淘宝、天猫；有用户称挂号、缴费、订酒店、买机票「一个都进不去」。
 - 微信不是能完整接入的数据源，但可以绑定微信作为对话入口（见[交互渠道]({{< relref "/docs/today/analysis/channels" >}})）。团队认为用户想代劳的多是非熟人网络的事，缺微信数据影响有限。
+- 国内版的微信连接只是消息收发入口，不能读聊天记录、朋友圈、公众号、通讯录和文件（霞光AI实验室）。光锥智能称设置里能深度绑定的本土国民级应用都很少，灵光「只比 Today AI，多一个支付宝」；两者都无法调用淘宝、京东、拼多多查实时到手价。
 - 生态策略是开放与谈判并行：集成页开放「List Your Integration」提交；被问到亚马逊封禁 Muse，团队称会「一家家去谈合作」。
 
 ## 国际站：55 项云集成
 
 集成页把云集成与设备能力分开列出。云集成包括 Gmail、Google Calendar/Drive/Contacts、Microsoft 365、Slack、Discord、Notion、X、LinkedIn、Todoist、Asana、Linear、Zoom、GitHub、Figma、HubSpot、YNAB、QuickBooks，以及 WHOOP、Oura、Garmin、Fitbit 等健康设备。标为 Soon 的有 Feishu、Lark、DingTalk、WhatsApp、Reddit、Instagram、Jira、Tencent Docs、Salesforce、Stripe、Strava 等；官方称这些「已经建好但尚未对所有账户开放」，有的在测试，有的在等合作方审核（[集成页]({{< relref "/docs/today/sources/official/2026-11-05-integrations" >}})）。
 
-官方博客称健康集成遵循 Apple HealthKit 和 Android Health Connect 的权限，并称「社区 Skills」可让智能体装一次即继承一套工作流（[官方：What is Today]({{< relref "/docs/today/sources/official/2026-08-03-what-is-today" >}})）。资料中没有 Skills 的具体清单或使用实测。
+11 月改版的首页把连接器写作「不断壮大」（国内版「丰富」）的生态，没有列清单；另列「社区技能」，示例为 Deep Research、HRV 分析、会议纪要（[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})）。官方博客称健康集成遵循 Apple HealthKit 和 Android Health Connect 的权限，并称「社区 Skills」可让智能体装一次即继承一套工作流（[官方：What is Today]({{< relref "/docs/today/sources/official/2026-08-03-what-is-today" >}})）。资料中没有 Skills 的具体清单或使用实测。
 
 ## 国内版：办公入口为主
 
@@ -38,6 +39,13 @@ Founder Park 称国内版已接入邮箱（含 163、QQ 邮箱）、飞书、钉
 
 极客公园、黑咖啡、鸿煊等文章都认为，国内生活服务集中在微信、淘宝、美团、支付宝等超级 App 里，接口要一家家打通（[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})、[黑咖啡]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。
 
+11 月的同题实测（[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）：
+
+- 光锥智能让 Today 和灵光比价，两者都只能搜网页；Today 搜索范围更广（还含苏宁易购、唯品会、索尼官方商城），但抓到的多是帖子里的过时价格。作者认为差距「不在底层的基座模型聪明程度」，而在谁能合法地多推开几扇门；豆包手机的拒绝名单列了 155 款 App，同样的墙挡在 Today 和灵光面前。
+- 霞光AI实验室称 Today 的应用连接按安卓、iOS、Mac、Windows、Linux 分类，Zoom 等海外应用也能接，比灵光丰富；但「应用连接越多，不代表用户真正用得越多」。
+
+Today 产品经理 Suki 称微信不能垄断一个人工作和生活的全部信息，Today 不少用户已授权飞书、健康、日历等数据（[智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})）。K姐研究社演示用 Gmail 筛出最近 30 天的订阅、续费、试用到期邮件，按紧迫度排序同步为待办；退订促销邮件要再次授权才执行（[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})）。
+
 ## 授权与开放策略
 
 集成页称权限按来源授予，可以只连日历、之后再加邮件；断开某来源即移除访问权限；任何会改变事物的操作都先等用户确认；第三方可通过「List Your Integration」提交集成，会被审核用户价值、权限和数据安全（[集成页]({{< relref "/docs/today/sources/official/2026-11-05-integrations" >}})）。官方定义文建议权限分阶段给（[官方定义文]({{< relref "/docs/today/sources/official/2026-08-04-what-is-ai-personal-agent" >}})）。
@@ -47,7 +55,7 @@ Founder Park 称国内版已接入邮箱（含 163、QQ 邮箱）、飞书、钉
 ## 资料缺口
 
 - 国内版完整的连接器清单与读写范围；国际站与国内版的差异对照。
-- 社区 Skills 的数量、来源与审核。
+- 社区 Skills 的数量、来源与审核（11 月首页只给了三个示例）。
 - 连接器失效（授权过期、接口变化）的处理方式。
 - 与腾讯、蚂蚁等投资方是否有生态合作。
 
@@ -55,4 +63,6 @@ Founder Park 称国内版已接入邮箱（含 163、QQ 邮箱）、飞书、钉
 
 - 官方：[集成页]({{< relref "/docs/today/sources/official/2026-11-05-integrations" >}})（云集成清单、授权与开放）；[What is Today]({{< relref "/docs/today/sources/official/2026-08-03-what-is-today" >}})、[官方定义文]({{< relref "/docs/today/sources/official/2026-08-04-what-is-ai-personal-agent" >}})。
 - 媒体：[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})、[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})、[二阶变量]({{< relref "/docs/today/sources/media/2026-11-06-erjiebianliang-today-hands-on" >}})（国内版清单、交易空白）；[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})（谈合作）；[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})（用户反馈）；[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})。
-- 社区：[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})；[黑咖啡]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})（国内生态围墙）。
+- 媒体（11 月）：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})（比价、本土应用绑定）；[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（微信只做入口、连接分类）；[智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})（Suki）。
+- 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（社区技能）。
+- 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（Gmail 筛查）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})；[黑咖啡]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})（国内生态围墙）。

@@ -2,15 +2,15 @@
 title: "Today AI：模型"
 linkTitle: "模型"
 weight: 70
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   官方只说底层是「前沿模型」并有模型编排，没有点名；极客公园在实测截图中看到 Today 调用 Claude Opus 5 处理编程任务。团队认为前沿模型的「说人话」能力在变差，从第一天起计划自己做「交互模型」，截至 2026-10-16 已有早期实验版本。
 ---
 
 ## 概要
 
-- 官方称 Today 用「前沿模型」并有模型编排，未公开具体模型；内部评估覆盖规划、记忆检索和连接器成功率。
+- 官方称 Today 用「前沿模型」并有模型编排，未公开具体模型；内部评估覆盖规划、记忆检索和连接器成功率。11 月改版的首页称模型层「把前沿智能与每项任务最合适的模型匹配」，标签为 Harness Layer、Frontier Interaction Model、Today Bench。
 - 极客公园实测中，Today 处理游戏 mod 汉化时自行编写 Prompt，调用 Claude Opus 5 执行（据页面截图）。这是资料中唯一的具体模型信息。
 - 团队称单一长对话要求低延迟，因此「用尽可能小的模型」，并提高上下文信息密度。
 - 晚点访谈中团队称从第一天起计划自己做模型，已提前开始训练，有早期实验版本；理由是内部个人助理评测集上部分新模型分数越来越低：coding 变强，「说人话」变差。
@@ -23,6 +23,8 @@ description: >
 极客公园作者把游戏 mod 压缩包发给 Today，它自行拆包读文档，「调用了 Claude Opus 5 开始汉化」，侧边栏可见代码重构过程（[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})）。从描述看，主对话的模型与执行编程任务的模型可能不同，但资料不足以确认路由规则。
 
 团队自述为降低延迟、提高 Context 密度，「用尽可能小的模型」（[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})）。
+
+11 月改版的国际版首页把「前沿模型」列为六项能力之一，称这是持续优化的模型层，把前沿智能与每项任务最合适的模型匹配，配三个标签：Harness Layer、Frontier Interaction Model、Today Bench（国内版写作 Harness 层、前沿交互模型）（[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})）。首页仍没有给出具体模型名。「Frontier Interaction Model」与团队所说的自研交互模型、「Today Bench」与助理评测框架的关系，首页没有说明。
 
 ## 自研「交互模型」
 
@@ -45,10 +47,11 @@ Today Recording 公布了一项转写评测：用公开基准中 5.5 小时的�
 - 主对话、后台任务、转写各用什么模型；模型路由规则。
 - 自研模型的规模、训练方式与上线计划。
 - 内部个人助理评测集的内容与结果。
-- 评测框架 v0.1 之后是否公布过分数。
+- 评测框架 v0.1 之后是否公布过分数；首页所说「Today Bench」的内容。
 
 ## 主要资料
 
 - 官方：[What is Today]({{< relref "/docs/today/sources/official/2026-08-03-what-is-today" >}})、[Meet Today]({{< relref "/docs/today/sources/official/2026-08-03-meet-today" >}})（前沿模型与编排）；[官方评测框架]({{< relref "/docs/today/sources/official/2026-09-20-today-assistant-benchmark" >}})；[Today Recording]({{< relref "/docs/today/sources/official/2026-09-18-introducing-today-recording" >}})（转写评测）。
 - 媒体：[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})（自研模型）；[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})（交互模型、小模型）；[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})（调用 Claude Opus 5）。
+- 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（模型层标签）。
 - 社区：[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})。

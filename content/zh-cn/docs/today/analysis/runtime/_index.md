@@ -2,8 +2,8 @@
 title: "Today AI：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   Today 是「云端执行 + 用户设备网关」的混合结构：官方称有始终在线的云计算机承担后台任务，同时通过桌面客户端和 Chrome 插件直接操作用户本机与已登录的浏览器。云端环境的形态、规格与持久化官方没有公开，第三方「只是沙箱」的说法没有出处。
 ---
@@ -14,7 +14,7 @@ description: >
 - 与多数海外同类不同，Today 把用户自己的设备当作执行环境的一部分：macOS 客户端可读屏幕、操作没有 API 的应用、跑 Shell 脚本；Chrome 插件可在用户已登录的网站里点击、填表。
 - 团队自述「技术原理上是 OS Agent」，设备网关从一开始按可扩展到更多设备设计；放弃纯 IM 形态的原因之一是没有客户端拿不到设备权限。
 - 任务以「单一主对话 + 后台独立任务」运行：实测中多个任务并排显示「运行中」，对话不被阻塞；团队认为 Agent Team 在日常琐事上耗 token、增时延，不采用。
-- 云端环境的规格、是否每用户一台、持久化与休眠策略，截至 2026-11-10 的资料均无官方说明。
+- 云端环境的规格、是否每用户一台、持久化与休眠策略，截至 2026-12-04 的资料均无官方说明；11 月改版的首页只写「常驻的云端电脑」（国内版「可靠的云端电脑」），可打开浏览器、处理文件、运行代码。
 
 ## 云端执行：官方只说「始终在线的云计算机」
 
@@ -36,11 +36,17 @@ description: >
 
 推断：Today 的运行环境更接近「云端调度 + 本机代理」，与 Muse、dots 那种每用户一台云端虚拟机、主要在云端浏览器里操作的路线不同。好处是能直接使用用户已有的登录状态和本地文件；代价是部分任务要求用户设备在线。这一判断依据的是集成页与插件说明，官方没有正面描述两者的分工。
 
+## 手机端受系统接口限制
+
+11 月的两篇媒体同题实测都在手机上进行。光锥智能记录 Today 读取短信箱和相册定位做年度出行总结，但短信默认只保留 90 天，12306 官方接口接不进；发短信时 Today 填好收信人和内容，须用户手动点发送（[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）。霞光AI实验室让 Today 设一个 24 小时后的闹钟，Today 发现手机闹钟不能选日期，改建日历提醒并开启日历闹钟通知；之后关闭、调整提醒没能用自然语言完成，Today 解释设备开放的闹钟接口「只支持新建闹钟、查询下一个闹钟和新建倒计时」（[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。本机执行的范围取决于操作系统开放的接口，这一点与 macOS 客户端的深度权限形成对照。
+
 ## 单一对话，后台并行任务
 
 Founder Park 实测国内版：同时交代归拢 163/QQ 邮箱未读邮件、写稿件提纲、整理飞书待办、生成图文简报，Today 拆成 4 个独立任务，并排显示「运行中」，对话不被卡住，可点开看每个任务的执行说明（[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})）。晚点访谈称 Today 上线了 multi-task 系统，会主动识别复杂任务移到独立任务，结果同步回主对话（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。极客公园实测中，一个足球陪练方案被升级成后台任务，花了近一小时（[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})）。
 
 团队自述称，同一任务用 Agent Team 跑的 token 消耗明显高于单 session，日常琐事上效率不一定更好还增加时延，只在代码审核这类需要互相 review 的专业场景有价值（[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})）。
+
+K姐研究社 09-30 的上手文记录，把「分析红果短剧流量逻辑」交给 Today 后，任务挂在后台静默运行，期间可做别的事；之后装一个 Skill，几分钟内把报告做成可下载的 PPT（[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})）。该文标题带「限时领 1 亿 token + Pro 权益」，有推广性质。App Store 介绍称较长的任务可以在后台继续，定时任务在需要时运行（[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})）。
 
 ## 成本
 
@@ -58,5 +64,6 @@ Today 自身的成本数据资料中没有。Z Finance 引摩根士丹利对 Mus
 ## 主要资料
 
 - 官方：[What is Today]({{< relref "/docs/today/sources/official/2026-08-03-what-is-today" >}})、[Meet Today]({{< relref "/docs/today/sources/official/2026-08-03-meet-today" >}})（云计算机、任务跨天存活）；[能力页]({{< relref "/docs/today/sources/official/2026-11-05-capabilities" >}})（设备在线要求）；[集成页]({{< relref "/docs/today/sources/official/2026-11-05-integrations" >}})（设备权限清单）；[Chrome 插件（中国版）]({{< relref "/docs/today/sources/official/2026-10-15-chrome-extension-china" >}})（浏览器操作）。
-- 媒体：[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})（OS Agent、设备网关、Agent Team 取舍）；[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})（multi-task）；[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})、[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})（后台任务实测）；[Z Finance]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})（行业成本测算）。
-- 社区：[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})（插件实测）；[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})（「只是沙箱」，无出处）。
+- 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（「常驻的云端电脑」）；[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（后台任务）。
+- 媒体：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（手机端实测）；[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})（OS Agent、设备网关、Agent Team 取舍）；[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})（multi-task）；[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})、[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})（后台任务实测）；[Z Finance]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})（行业成本测算）。
+- 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（后台任务）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})（插件实测）；[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})（「只是沙箱」，无出处）。
