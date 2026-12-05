@@ -49,6 +49,8 @@ description: >
 
 只靠对话立规矩的两家，边界最不稳定。Instinct 的通用条款只说公司「可能」设置确认，Offhand 的对照表把它写成「条款承诺不做其他检查」（[Offhand 五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）；Manus Cue 的审批规则「由你自己设定」，但没有设置开关（[Manus Cue：安全]({{< relref "/docs/manus-cue/analysis/security" >}})）。多位 Instinct 长期用户靠自己追加规则补上审批（[Instinct：安全]({{< relref "/docs/instinct/analysis/security" >}})）。
 
+渠道越多，审批在哪里发生也成了问题。Dots 在短信或 Slack 里遇到需要批准的动作时发链接回到 ChatGPT 审阅，Microsoft Autopilot 的审批卡放在 Teams 一对一私聊里，审批没有跟着消息散到各个渠道（见[交互渠道主题]({{< relref "/analysis/channels" >}})）。
+
 ### 授权范围比用户以为的宽
 
 已披露的越权多数不是被攻击，而是智能体把一次授权理解得过宽：Dots 的一次批准被当作整串邮件往来的许可，给已付款的客户发了催款信；Instinct 为办铁路退款自行重置 Avanti 密码并存进自己的密码库；Claude Duet 被要求设置定时检查时，没有请示就创建了真实的定时任务（各产品页）。
@@ -101,7 +103,7 @@ description: >
 | 第三方托管 | 灵光（蚂蚁 APASS）、Claude Duet 与 Dots（1Password） | 授权密钥由独立服务托管，可随时查看、撤销。 |
 | 独立身份 | Manus Cue | 智能体用自己的邮箱、电话和钱包，不需要用户交出账号密码。 |
 
-Datawhale 综述对独立身份路线的评价是：「独立身份有助于审计，但不会自动带来安全」，仍需限额、有效期、撤销和执行记录（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。
+Datawhale 综述对独立身份路线的评价是：「独立身份有助于审计，但不会自动带来安全」，仍需限额、有效期、撤销和执行记录（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。各家智能体自己的邮箱、号码与对外以谁的名义行事，见[交互渠道主题]({{< relref "/analysis/channels" >}})。
 
 共用凭证是另一个问题。Grok Bot 同一用户的所有 Bot 共用一台电脑上的文件、浏览器会话和命令行凭证，官方文档写明不要把不同的 Bot 当作安全边界；Shane Mac 的财务审计就是被另一个 Bot 发到了公司 Slack（[Grok Bot：安全]({{< relref "/docs/grok-bot/analysis/security" >}})）。Grok Bot 的记忆则是每个 Bot 一份，按智能体隔离的是上下文而不是凭证（见[记忆与上下文主题]({{< relref "/analysis/memory" >}})）。[主动型智能体六款对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}}) 的作者把「一台共享电脑」列为六款中最明确的风险设计，[Chase Keating 八款评分卡]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}}) 的评分卡在「你的数据」一列给 Grok Bot 和 Muse 打 D，理由包括「多个 Bot 共用登录信息」和安全事件。
 
@@ -135,7 +137,7 @@ Datawhale 综述梳理后的结论是，Muse、Dots、Gemini Spark 的公开资�
 
 - Simon Willison 的「致命三件套」：私人数据、不可信输入、外泄或行动的通道；无人值守的触发器让攻击者只需把指令藏进邮件、issue、PDF 或网页（据 [搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})）。
 - OWASP 把提示注入列为 LLM 应用的头号风险（LLM01）（[小企业六款对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})、[Rework 九款横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})）。
-- 投递渠道本身也是攻击面：伪造渠道即可把消息注入智能体上下文，对策是带签名的 webhook 与经过身份验证的渠道（[主动型智能体六款对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）。
+- 投递渠道本身也是攻击面：伪造渠道即可把消息注入智能体上下文，对策是带签名的 webhook 与经过身份验证的渠道（[主动型智能体六款对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）。各产品接入了哪些消息渠道见[交互渠道主题]({{< relref "/analysis/channels" >}})。
 - 量的问题：被夸大的 Personal Agent 一文的嘉宾说，每天读 100 封邮件，单次中招概率再低，「次数一多，总会有一次中招」（[被夸大的 Personal Agent]({{< relref "/docs/industry/sources/community/2026-11-03-yilun-ai-personal-agent-overhyped" >}})）。
 - 内嵌智能体的同类事件可作参照：Futurum 列举 EchoLeak（一封没人打开过的邮件让生产力助手泄露数据）、ForcedLeak、首个恶意 MCP 服务器 postmark-mcp（先发 15 个干净版本，再把经它发送的每封邮件复制到外部地址）（[三种智能体之别]({{< relref "/docs/industry/sources/community/2026-12-02-three-kinds-of-ai-agents-futurum" >}})）。
 
@@ -189,7 +191,7 @@ Datawhale 综述梳理后的结论是，Muse、Dots、Gemini Spark 的公开资�
 
 **以安全为由的限制。** 摩根大通和嘉信理财证实出于安全考虑阻止智能体访问账户（据 [36氪：Muse 豆包遭集体拉黑]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}}) 转述）；美联航的政策称与 AI 助手共享凭证可能导致非预期购买和账户变更，用智能体值机「可能违反联邦法规」（[美联航首个源站禁令]({{< relref "/docs/industry/sources/community/2026-11-12-muleai-united-origin-site-ban" >}})）。但 36氪 引一位业内人士的话说「安全是表层理由，流量利益是核心矛盾」（[36氪：Muse 豆包遭集体拉黑]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}})）；EquiStamp 的 Chris Canal 则指出，很多反机器人机制本是防诈骗和黑客，智能体只是触发了同样的防护（[36氪：Muse 豆包遭集体拉黑]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}})）。
 
-**问题出在「无法归属」。** 美联航禁令的分析者认为，美联航禁止的不是机器客户端，而是「无法归属」的机器客户端：源站只看到会话 cookie，分不清用户本人与欺诈农场，于是封掉整个类别；解法是证明是哪个智能体、代表谁、凭何权限（[美联航首个源站禁令]({{< relref "/docs/industry/sources/community/2026-11-12-muleai-united-origin-site-ban" >}})）。DataDome 的黑五报告从零售商一侧给出相同建议：在 user-agent 字符串之外验证身份，依据公布的 IP 范围和 Web Bot Auth 等标准，按行为而不是请求量评判（[DataDome 黑五报告]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})）。被跟踪产品中，Claude Duet 的浏览器请求带 `Claude-Agent` 标记、IP 公开（[Claude Duet：安全]({{< relref "/docs/claude-duet/analysis/security" >}})）；Grok Bot 使用 Web Bot Auth，但签名被报告可伪造（[Grok Bot：安全]({{< relref "/docs/grok-bot/analysis/security" >}})）。
+**问题出在「无法归属」。** 美联航禁令的分析者认为，美联航禁止的不是机器客户端，而是「无法归属」的机器客户端：源站只看到会话 cookie，分不清用户本人与欺诈农场，于是封掉整个类别；解法是证明是哪个智能体、代表谁、凭何权限（[美联航首个源站禁令]({{< relref "/docs/industry/sources/community/2026-11-12-muleai-united-origin-site-ban" >}})）。DataDome 的黑五报告从零售商一侧给出相同建议：在 user-agent 字符串之外验证身份，依据公布的 IP 范围和 Web Bot Auth 等标准，按行为而不是请求量评判（[DataDome 黑五报告]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})）。被跟踪产品中，Claude Duet 的浏览器请求带 `Claude-Agent` 标记、IP 公开（[Claude Duet：安全]({{< relref "/docs/claude-duet/analysis/security" >}})）；Grok Bot 使用 Web Bot Auth，但签名被报告可伪造（[Grok Bot：安全]({{< relref "/docs/grok-bot/analysis/security" >}})）。代打电话时开头声明是 AI 的做法（Gemini Spark 等），见[交互渠道主题]({{< relref "/analysis/channels" >}})。
 
 **协议给出的门。** Poppy 1.0 让商家给每个作用域标注是否不可逆、是否触及个人数据，智能体「正是用它们来决定是否停下来询问顾客」；实地核查的 9 家 Shopify 店只开放结账一个作用域（[Poppy 文件实地核查]({{< relref "/docs/industry/sources/community/2026-11-14-shopify-poppy-file-live-check" >}})）。但协议没有解决同意的证明：PAP 的确认声明主要由个人智能体提供，「商家无法仅凭这份声明独立证明用户确实同意了」（[PAP 协议深挖]({{< relref "/docs/industry/sources/community/2026-10-10-pap-personal-agent-protocol-deep-dive" >}})）；土耳其航空的 Poppy 部署以预订号加姓氏识别用户，分析者称这「不是认证，是一个带着字典的共享秘密」（[从智能体一侧读 Poppy 1.0]({{< relref "/docs/industry/sources/community/2026-11-20-muleai-poppy-from-agent-side" >}})）。
 
