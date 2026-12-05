@@ -81,6 +81,11 @@ content/zh-cn/
 3. 用 `inventory.py tag <主要标签>` 列出资料，从中挑 industry 资料交给子 agent 提取要点，方法同产品维度第 3 步（任务说明中的小节只保留该主题）。产品页之间说法不一致或需要核对细节时，回到原始资料核对。
 4. 按模板写 `analysis/<slug>/_index.md`。
 5. 校验、更新进度、提交（`analysis: 主题 运行环境`）、推送、报告，同产品维度。
+6. 做法记录（2026-12-05 第一个主题 continuous-execution）：
+   - 产品页先用临时脚本「折叠」再读：删掉「主要资料」一节，relref 链接只留链接文字（如 `〔文字〕`），12 页约 233 KB 缩到约 150 KB，主对话一次读完。
+   - industry 资料按大小均分成 3 组（各约 210 KB、10 篇），交给 3 个 Sonnet 子 agent。任务说明改成主题版：按 `products`（每条以 `[产品slug]` 开头）、`comparisons`、`frameworks`、`others`（未跟踪产品）、`source-issues` 分节。主对话只读后四节（约 80 KB）；`products` 一节与产品页大多重复，需要时再 grep。
+   - 草稿写短宏：资料 `[[键]]`，产品主题页 `[[p:slug]]`，产品的其他主题页 `[[ps:slug/topic|文字]]`。用一个临时脚本展开（`expand_drafts.py` 只认产品维度）。还没写的主题页不能 relref，否则构建报 `REF_NOT_FOUND`，改链到相关产品的同主题页。
+   - 写完在 `analysis/_index.md` 的主题索引表里加一行。
 
 ## 增量更新
 

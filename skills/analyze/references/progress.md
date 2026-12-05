@@ -33,7 +33,7 @@
 | --- | --- | --- | --- | --- |
 | runtime | | | | |
 | memory | | | | |
-| continuous-execution | | | | |
+| continuous-execution | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页与 30 篇带「持续执行」标签的 industry 资料（3 个 Sonnet 子 agent 提取）；Anthropic「Building always-on agents」已用上 |
 | connectors | | | | |
 | channels | | | | |
 | devices | | | | |
@@ -223,6 +223,9 @@
 | 2026-12-05 | muse | 「明年成本效率提升 10 倍以上」与每日电话数（Power 10 / Maximum 20）的一手出处；Similarweb 日活峰值 1024 万的报告；「AI产品榜·应用榜」83.10% 的出处与指标；Visa Agentic Commerce Benchmark 原文；「50% 站内广告位」「22 天 500 万下载」的原始报道 | /docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown、/docs/industry/sources/community/2026-12-04-personal-agent-business-depth、/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao、/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026 |
 | 2026-12-05 | today | 天使轮金额与时间、阶跃星辰是否在投资方中、2 亿美元是首轮还是累计；下架后各平台各地区能否安装；推送能否关闭；国内版 36 项连接器清单与可用性 | /docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte、/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao、/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown |
 | 2026-12-05 | lingguang | 「安全凭证储存」要填的是什么密钥、与 APASS 的关系，瑞幸连接器能否下单；鲸选AI 实测的日期与灵光版本，高德走哪种连接方式 | /docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao |
+| 2026-12-05 | 主题 continuous-execution | 多产品同条件的定时任务长期对照（一个月以上）、各家定时任务成功率 | 目前最长为 AIMultiple 九个工作日（/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day）与 Vasquez 两周 |
+| 2026-12-05 | 主题 continuous-execution | 平台自发后台检查（Dots 主动研究、Grok Bot 主 Bot 检查、Muse 系统作业）的频率与是否计入额度；一个典型定时任务每天的实际用量 | 各产品页资料缺口均列有此项 |
+| 2026-12-05 | 主题 continuous-execution | 主动消息频率上限与免打扰设置的官方说明（多数产品未公布）；「一次批准」作用范围的官方定义 | /docs/industry/sources/community/2026-11-26-ai-that-texts-you-first 只覆盖 Dots、Poke |
 
 ## 分析中发现的资料页问题
 
