@@ -34,7 +34,7 @@
 | runtime | 完成 | 2026-12-05 | 全部 12 个（Poke 无资料） | 读 11 个产品运行环境页（折叠后约 148 KB，主对话只读概要、小节标题与需要的小节）与 26 篇带「运行环境」标签的 industry 资料（3 个 Sonnet 子 agent 提取，合并后非 products 小节约 41 KB）；Anthropic「Building always-on agents」用于「状态常驻、计算按需」与凭据代理两节 |
 | memory | | | | |
 | continuous-execution | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页与 30 篇带「持续执行」标签的 industry 资料（3 个 Sonnet 子 agent 提取）；Anthropic「Building always-on agents」已用上 |
-| connectors | | | | |
+| connectors | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页（折叠后约 160 KB）与 36 篇 industry 资料（29 篇带「连接器」标签，另 7 篇按 MCP、连接器等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，43 条成立 5 条 |
 | channels | | | | |
 | devices | | | | |
 | models | | | | |
@@ -230,6 +230,10 @@
 | 2026-12-05 | 主题 runtime | 灵光、Today 是否每用户一台环境、持久化与休眠策略；Today「云电脑实为沙箱」的出处 | 目前只见于 Datawhale 综述与鸿煊「到底新在哪」，均无出处 |
 | 2026-12-05 | 主题 runtime | 不以 Muse 为样本的环境成本数据；中金研报完整测算 | /docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook 只有摘要 |
 | 2026-12-05 | 主题 runtime | 网站方对 Claude-Agent 标记、Web Bot Auth 等智能体身份声明的接受情况 | — |
+| 2026-12-05 | 主题 connectors | 各家连接器的完整清单与读写范围（只有 Today 国际站集成页逐项写明）；授权失效处理（只有 WorkBuddy、Grok Bot 有官方说明） | 各产品页资料缺口 |
+| 2026-12-05 | 主题 connectors | Poppy 在任何跟踪产品中的应用内实测；Shopify 开放订单类作用域的时间；OpenAI、Google、Anthropic 对 Poppy 的态度 | /docs/industry/sources/community/2026-11-14-shopify-poppy-file-live-check |
+| 2026-12-05 | 主题 connectors | 智能体实际调用连接器与走浏览器的比例（只有 a16z 购物测试）；第三方开发者平台的审核通过率与分成实际数字 | /docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy |
+| 2026-12-05 | 主题 connectors | 42 号文落地后对 WorkBuddy 电脑操控、灵光、Today 的影响；微信、淘宝向独立智能体开放的计划 | /docs/industry/sources/community/2026-12-04-personal-agent-business-depth |
 
 ## 分析中发现的资料页问题
 
@@ -414,3 +418,6 @@
 | 2026-12-05 | /docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent | 正文另评价了 Duet、dot、Grok Bot（「已弃用」「备用」），products 未列；三者都只一句个人评价 | 无需改：一句带过，不列合理 |
 | 2026-12-05 | /docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown | 多处「据报道」未点名媒体（Grok Bot 价格档与越权事件、Autopilot 扣 Credits、Today 推送与连接器）；所述 Today 约采访、飞书 10 天两个案例即品玩与极客公园已收实测；Cue「iOS 还在等审核」已过时 | 待收集一侧判断是否在收录说明中注明 |
 | 2026-12-05 | /docs/industry/sources/media/2026-11-11-yingke-agent-computer-hardware、/docs/industry/sources/community/2026-11-11-archieli-grok-bot-work-mode | date 为 2026-11-11，collectedAt 为 2026-11-10，早于发布日期；Archieli 的 dateNote 写发布时间为北京时间 11-11 07:00，可能是 collectedAt 按 UTC 记日期所致 | 待收集一侧核对 collectedAt 的时区口径 |
+| 2026-12-05 | /docs/industry/sources/community/2026-11-05-ayingai-lobehub-super-agent | 标签含「连接器」不准：全文主体是任务替代 Session、验收清单、Worker 汇报，连接相关只有一句「接入 Claude Code、Codex 等 Agent 统一管理」，飞书 @ 助理属交互渠道（主题 connectors 中发现） | 待收集一侧：建议去掉「连接器」 |
+| 2026-12-05 | /docs/industry/sources/media/2026-10-26-tencent-tech-can-it-work | 标签漏「连接器」：「API 困境」、MCP 与 A2A 分工、供给端 Agent 化约占全文三分之一，摘要第一句就是 API 困境（主题 connectors 中发现） | 待收集一侧：建议补「连接器」 |
+| 2026-12-05 | /docs/industry/sources/community/2026-10-06-introducing-personal-agent-protocol、/docs/industry/sources/community/2026-11-13-releasing-personal-agent-protocol-1-0、/docs/industry/sources/community/2026-11-13-hertz-decagon-gateway-muse | 三篇都是厂商官方博客（Sierra 两篇、Decagon 一篇），按 source-types「类型由谁发布决定」应归 official/，现放在 community/；Hertz 一篇保留理由写「Hertz 成为首批试点企业」，原文为「one of the first enterprises」，漏「之一」（摘要无误） | 待收集一侧：移目录会改 relref，需同时改引用页；优先级低，沿用 community 时在收录说明注明「厂商自述」 |

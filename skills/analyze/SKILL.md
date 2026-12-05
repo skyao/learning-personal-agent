@@ -87,6 +87,10 @@ content/zh-cn/
    - 草稿写短宏：资料 `[[键]]`，产品主题页 `[[p:slug]]`，产品的其他主题页 `[[ps:slug/topic|文字]]`。用一个临时脚本展开（`expand_drafts.py` 只认产品维度）。还没写的主题页不能 relref，否则构建报 `REF_NOT_FOUND`，改链到相关产品的同主题页。
    - 写完在 `analysis/_index.md` 的主题索引表里加一行。
    - 第二个主题 runtime（2026-12-05）：11 个产品页折叠后约 148 KB，主对话先用脚本只打印各页的 description、「概要」和小节标题（约 25 KB），起草时再按需打印个别小节，没有整页读完，够用。industry 资料 26 篇按大小均分 3 组；主对话只读合并后的 `comparisons`、`frameworks`、`others`、`source-issues`（约 41 KB），`products` 只 grep 成本、规格等关键词。子 agent 标出的资料页问题要回资料页核对：「奈势AI 的淘宝案例出自千问Go 而非灵光」核对后只是案例归属，灵光在正文出现 6 次，products 无误；灵光产品页的淘宝一事另有极客公园出处。引语写进页面前用 `/usr/bin/grep -F` 回资料页逐条核对，繁体原文（iThome）照原文写。
+7. 做法记录（2026-12-05 第三个主题 connectors）：
+   - 除主要标签外，按关键词补查没打标签的 industry 资料：对不在标签清单里的资料数关键词（连接器主题用「连接器|MCP|插件|Connector|API」），命中 12 次以上的 7 篇单独成一组，任务说明注明「只提取与本主题有关的内容」。这组里有多产品对照表（Offhand、Muse 替代品对照），对横比表格用处很大。
+   - 主对话读 `comparisons`、`frameworks` 两节（约 87 KB，用 `allow_large` 分两次读完），`others` 截断每行到 260 字符扫读；`source-issues` 不读，交给 1 个 Sonnet 子 agent 按「不做的事」的规则逐条回资料页核对，只回成立的条目（43 条成立 5 条，主对话直接抄进 `progress.md`）。
+   - 草稿短宏另加 `[[a:slug|文字]]` 链接已完成的主题页；四组提取、一个核对子 agent、主对话写页，合计约 40 分钟。
 
 ## 增量更新
 
