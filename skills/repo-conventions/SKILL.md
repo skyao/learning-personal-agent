@@ -13,7 +13,8 @@ description: Personal Agent 学习笔记仓库的通用约定：git 提交与推
 - `git pull --ff-only` 失败时不要硬拉，先停下来看原因：
   - 本地有未推送的提交（`git log --oneline @{u}..HEAD` 不为空），说明本地与远端分叉了。用 `git log --oneline HEAD..@{u}` 看远端多了什么，告诉用户，不替别的会话 rebase、merge 或推送它们的提交。
   - 工作目录里有别的会话未提交的改动时，不 stash，改用下面「提交与推送」里的临时 worktree 做法，从 `origin/main` 开工。
-- 依据：2026-12-05 grok-bot 增量时，本地 `main` 比远端落后，`--new` 列出 17 篇，实际上另一个会话当天 01:49 已经推送了这 23 篇的增量（`1ec342f`）。整轮提取、改页都白做了，最后丢弃。本地 `main` 上还有别的会话未推送的 today、autopilot 增量，远端对这两个产品也已各有一轮（用户 2026-12-05 要求加这一条）。
+- 同步之后看远端最近有没有同一产品（或主题）的提交：`git log --oneline -20 | grep <product>`，以及 `progress.md` 里该产品的日期。同一天可能有几个会话做同一个产品的增量；已经有人做了或正在做，就停下告诉用户。
+- 依据：2026-12-05 grok-bot 增量时，本地 `main` 比远端落后，`--new` 列出 17 篇，实际上另一个会话当天 01:49 已经推送了这 23 篇的增量（`1ec342f`）。整轮提取、改页都白做了，最后丢弃。同日 Autopilot、today 也都被重复做了一遍（用户 2026-12-05 要求加这一条）。
 
 ## 提交与推送
 
@@ -29,7 +30,6 @@ description: Personal Agent 学习笔记仓库的通用约定：git 提交与推
   依据：2026-11-13 WorkBuddy 分析提交时推送被拒，原因是远端多了另一个会话的 Muse 收集提交；按上面的做法 rebase 后推送成功，`--new` 仍为 0 篇。
 
 - **丢弃自己的提交时用 `git reset --keep`，不用 `--hard`；重置前先看 `git status --short` 和 `git log --oneline @{u}..HEAD`。** 共用目录里，fetch 之后到重置之前，别的会话可能已经在 `main` 上提交、在工作目录里改了文件；`--hard` 会把这些一起冲掉，未暂存的改动无法从 git 找回。只有确认 `@{u}..HEAD` 全是自己的提交、`status` 里没有别人的文件时才重置（2026-12-05 Autopilot 增量与远端重复，用户决定丢弃本地版本；`reset --hard` 冲掉了另一会话刚提交的 2 个 today 提交（已从 reflog 救回到 `rescue/` 分支）和未提交的 grok-bot 分析页改动）。
-- **开工前先 fetch，看远端是不是已有同一产品的提交。** 同一天可能有几个会话做同一个产品的增量更新；开工前 `git fetch` 后 `git log --oneline HEAD..@{u} | grep <product>`，有就停下告诉用户（同日 Autopilot、today、grok-bot 都被重复做了一遍）。
 
 ## 路径
 
