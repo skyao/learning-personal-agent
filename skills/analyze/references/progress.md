@@ -38,7 +38,7 @@
 | channels | | | | |
 | devices | | | | |
 | models | | | | |
-| security | | | | |
+| security | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品安全页（只读 description、概要与小节标题，约 30 KB）与 54 篇 industry 资料（45 篇带「安全」标签，另 9 篇按提示注入、凭证、审批等关键词补查；5 个 Sonnet 子 agent 提取，合并后非 products 小节约 78 KB）；资料页问题另由 1 个 Sonnet 子 agent 核对，64 条成立 4 条 |
 | privacy | | | | |
 | access-pricing | | | | |
 | business | | | | |
@@ -237,6 +237,10 @@
 | 2026-12-05 | 主题 memory | 各家记忆保存期限、备份保留时间；「遗忘」、重置、断开连接器后数据是否真正清除的第三方验证 | Muse 记忆删除审计一文称还没有人测过 |
 | 2026-12-05 | 主题 memory | 跨产品同题的记忆测评（准确率、错误记忆比例）；MemoryBench 等厂商自报指标的复测 | MiuLifeBench 只测国内生活场景、只有 Lite 版结果 |
 | 2026-12-05 | 主题 memory | 各家记忆导出格式、能否导入竞品；Claude Duet 记忆写入与存放的官方说明；灵光、Manus Cue、Poke 记忆的查看与删除 | — |
+| 2026-12-05 | 主题 security | 审查模型的误判率：Muse Sentinel、Dots Auto-review、Grok Bot Auto Review、Autopilot CrossCheck、Duet 分类器均无误报与漏判数字（只有 Anthropic 对同类 auto mode 分类器的数字） | 各产品安全页 |
+| 2026-12-05 | 主题 security | 厂商对已披露漏洞的回应：Grok Bot 的 Profero 漏洞链与 Web Bot Auth 伪造、Instinct 的 Vault 标记伪造；12 个产品都没有第三方独立安全审计 | /docs/grok-bot/analysis/security、/docs/instinct/analysis/security |
+| 2026-12-05 | 主题 security | 付款出错后的实际赔付：经 Stripe Link、ChatGPT Wallet、AP2 申诉或退款的案例；国内产品（灵光、Today、WorkBuddy）提示注入防护的具体机制 | /docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps |
+| 2026-12-05 | 主题 security | 新加坡网络安全局 2026-11-06 关于个人智能体的警告原文（目前只见于一篇无出处的社区文章） | /docs/industry/sources/community/2026-11-10-redaicao-personal-agent-explainer |
 
 ## 分析中发现的资料页问题
 
@@ -425,3 +429,7 @@
 | 2026-12-05 | /docs/industry/sources/media/2026-10-26-tencent-tech-can-it-work | 标签漏「连接器」：「API 困境」、MCP 与 A2A 分工、供给端 Agent 化约占全文三分之一，摘要第一句就是 API 困境（主题 connectors 中发现） | 待收集一侧：建议补「连接器」 |
 | 2026-12-05 | /docs/industry/sources/community/2026-10-06-introducing-personal-agent-protocol、/docs/industry/sources/community/2026-11-13-releasing-personal-agent-protocol-1-0、/docs/industry/sources/community/2026-11-13-hertz-decagon-gateway-muse | 三篇都是厂商官方博客（Sierra 两篇、Decagon 一篇），按 source-types「类型由谁发布决定」应归 official/，现放在 community/；Hertz 一篇保留理由写「Hertz 成为首批试点企业」，原文为「one of the first enterprises」，漏「之一」（摘要无误） | 待收集一侧：移目录会改 relref，需同时改引用页；优先级低，沿用 community 时在收录说明注明「厂商自述」 |
 | 2026-12-05 | /docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent | 正文称 Grok Bot 1.0「于 11 月 2 日发布」，原文即如此（November 2），官方发布为 11-11（/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents 等同写 11 月 11 日） | 建议在收录说明注明原文日期有误；正文照原文不改 |
+| 2026-12-05 | /docs/industry/sources/community/2026-11-24-openclaw-shellbench | products 列 muse 依据弱：原文是 OpenClaw Foundation 对 12 个模型、5 个框架的基准，Muse 只以 Muse Wonder Full / 1.0 两个模型名出现（原文 3 次），测的是模型而非 Muse 产品（主题 security 分析中发现） | |
+| 2026-12-05 | /docs/industry/sources/media/2026-11-06-caijingwang-transaction-management | 摘要称「比较了灵光、Claude Duet 的行动前审批与 Muse 的 Sentinel」，正文灵光一节只写 APASS 的密钥隔离与授权撤销，行动前审批只有 Duet 与 Muse（主题 security 分析中发现） | |
+| 2026-12-05 | /docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison | 摘要写 Muse「超过 1,000 万次安装」，正文与日文原文（セットアップ）均为「设置」（Fortune 称美国与加拿大超 1,000 万人设置个人智能体），安装与设置不是一回事（主题 security 分析中发现） | |
+| 2026-12-05 | /docs/industry/sources/media/2026-10-21-36kr-agents-blocked | 标签漏「连接器」：全文讲平台对智能体的门禁与封堵（Muse 被亚马逊拒、豆包手机被 155 款 App 拒操作）及 Meta 绕道沃尔玛、阿里自家院内「定向打通」的折中路线，正是开放接入问题，现只有「安全」「商业与规模」（主题 security 分析中发现） | 待收集一侧：建议补「连接器」 |
