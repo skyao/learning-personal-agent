@@ -20,3 +20,4 @@ description: >
 | [记忆与上下文]({{< relref "/analysis/memory" >}}) | 上下文大多来自所属平台的账号；记忆形态从可读可改的文件到看不见的厂商笔记都有；断开、关闭、「不再提及」普遍不等于删除；Dots 仍不能查看单条记忆，Grok Bot 只能在聊天中管理 |
 | [持续执行]({{< relref "/analysis/continuous-execution" >}}) | 12 个产品都能按时间表在后台工作，分歧在事件触发、平台自发检查和无人在场时的批准；频率的实际上限是用量，主动消息缺少硬性控制 |
 | [连接器]({{< relref "/analysis/connectors" >}}) | 连接器多继承宿主生态（ChatGPT、Claude、Cursor、Microsoft 365、Google），授权按读写划线、停在账号级，浏览器会绕过连接器的限制；能办成多少事取决于服务方开不开门，商家通道与 Poppy 协议刚起步 |
+| [安全]({{< relref "/analysis/security" >}}) | 付款与对外发送是共同的硬关卡，其余动作的审批正从用户逐项确认转向模型之外的审查模型；凭证不进模型、付款改用一次性卡与钱包令牌；提示注入无人宣称解决，事件集中在 Muse、Grok Bot、Instinct，责任由条款留给用户 |
