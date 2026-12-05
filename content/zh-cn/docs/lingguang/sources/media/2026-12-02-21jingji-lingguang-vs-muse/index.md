@@ -3,6 +3,7 @@ title: "接管生活的蚂蚁灵光，离Muse还有多远"
 linkTitle: "灵光离 Muse 还有多远"
 date: 2026-12-02
 sourceUrl: "https://www.21jingji.com/article/20261202/herald/865f2dc9ffdd3c967f587d436545de46.html"
+altUrls: ["https://asiaict.com/cloud/23108.html"]
 author: "本原财经"
 publisher: "21世纪经济报道"
 language: zh
