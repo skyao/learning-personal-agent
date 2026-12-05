@@ -14,7 +14,7 @@
 | dots | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 |
 | claude-duet | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | — | 12-03 | — | 12-03 | — | 12-03 |
 | grok-bot | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-28 | 11-29 | 11-29 | 11-28 | 11-29 | 11-29 | 11-29 |
-| manus-cue | 11-10 | 11-10 | — | 11-10 | 11-10 | 11-10 | — | — | 11-10 | — | 11-10 | 11-10 | 11-10 |
+| manus-cue | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | lingguang | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 | 12-03 | — | 12-03 | 12-03 | 12-03 |
 | today | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
 | gemini-spark | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 |
@@ -83,12 +83,12 @@
 | 2026-11-13 | grok-bot | 存卡付款是否逐笔批准 | Vault 文档与帮助文档称无此设置，更新日志 v0.75.8、v0.78.1 称每笔购买需批准 |
 | 2026-11-13 | grok-bot | 电话功能官方说明、Microsoft Teams 渠道帮助文档、Tesla 车载集成形态 | 更新日志 11-06 有通话卡片；特工宇宙 11-10 称不能打电话。2026-11-28 增量：Teams 文档已补（/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams），电话与 Tesla 仍缺 |
 | 2026-11-13 | grok-bot | 用户自己的实测（`exploration/` 为空）、数周以上长期使用记录；电商上架、6 Bot 团队两篇 Reddit 原帖 | 目前只有施言转述 |
-| 2026-11-13 | manus-cue | 发布一个月以上的实测与复测；用户自己的实测（`exploration/` 为空）；电话代接、扫码点单、付款、iMessage 等四个消息平台的实测 | 目前只有 2026-09-29 的 xiangxiang103 与硅星人两份 |
-| 2026-11-13 | manus-cue | cue.im 官网首页与常见问题（六十多个示例任务、审批设置说明） | 单页应用，文字在 `/assets/home-*.js` 包里，需浏览器取文；目前只能经 xiangxiang103 转述 |
-| 2026-11-13 | manus-cue | 官方定价页；Plus、Pro、Max 档位的额度与计费周期；电话号码 0.99 与 9.99 美元的变化说明 | App Store 内购列表是唯一官方标价，不写周期 |
-| 2026-11-13 | manus-cue | 云电脑规格、持久化与回收、出口 IP 分配规则；免费附带的电脑与 39 美元 Cloud Computer 的区别；使用的模型 | 环境数据只有 xiangxiang103 自报；IP 反馈出自 Datawhale、鸿煊转述 |
-| 2026-11-13 | manus-cue | 隐私政策、数据用途与保存期限、通话对象信息处理；官方安全说明；针对 Cue 的漏洞报道 | App Store 的 App Privacy 栏收集时未收；帮助中心账号删除、数据保留中的 Cue 小节判为不收 |
-| 2026-11-13 | manus-cue | Cue 的用户数、邀请发放进度、收入；Manus ARR、估值、融资的一手出处 | 目前只有潮涌、AIX财经、硅星人转述 |
+| 2026-11-13 | manus-cue | 发布一个月以上的实测与复测；用户自己的实测（`exploration/` 为空）；电话代接、扫码点单、付款、iMessage 等四个消息平台的实测 | 目前只有 2026-09-29 的 xiangxiang103 与硅星人两份。2026-12-05 增量：已有奇点研究社一周实测（国内账号，电话、钱包未走通）与 innovaTopia 11-27 日本实测；同一测试者的复测、美国本地的电话代接与扫码点单实测仍缺 |
+| 2026-11-13 | manus-cue | cue.im 官网首页与常见问题（六十多个示例任务、审批设置说明） | 单页应用，文字在 `/assets/home-*.js` 包里，需浏览器取文；目前只能经 xiangxiang103 转述。2026-12-05 增量：Rank Agents、Cue 与 Muse 对照转述了官网常见问题（Apple Messages、WhatsApp 入口，审批边界由用户设定），原文仍未收 |
+| 2026-11-13 | manus-cue | 官方定价页；Plus、Pro、Max 档位的额度与计费周期；电话号码 0.99 与 9.99 美元的变化说明 | App Store 内购列表是唯一官方标价，不写周期。2026-12-05 增量：0.99 美元已由小墨同学证实为早先价格；App Store 内购 11-27、12-03 两次变动（Max 不再列出，Cloud Computer 增 65 美元），Max 是否下架、Cloud Computer 两项区别、各档额度仍缺 |
+| 2026-11-13 | manus-cue | 云电脑规格、持久化与回收、出口 IP 分配规则；免费附带的电脑与 39 美元 Cloud Computer 的区别；使用的模型 | 环境数据只有 xiangxiang103 自报；IP 反馈出自 Datawhale、鸿煊转述。2026-12-05 增量：念洲第二份环境报告（4 物理 CPU、16G、40G）并称各智能体「电脑确实共用一台」，与官方说法不一；Rank Agents 转述沙箱保留 7/21 天；模型仍未公开 |
+| 2026-11-13 | manus-cue | 隐私政策、数据用途与保存期限、通话对象信息处理；官方安全说明；针对 Cue 的漏洞报道 | App Store 的 App Privacy 栏收集时未收；帮助中心账号删除、数据保留中的 Cue 小节判为不收。2026-12-05 增量：Rank Agents 转述 Manus 2026-09-28 版隐私政策与条款，已单独写隐私页；条款原文、通话对象知情与同意、个人账号训练退出仍缺；Salt Labs 10-01 披露 Manus 平台提示注入漏洞（已修复），报告原文未收 |
+| 2026-11-13 | manus-cue | Cue 的用户数、邀请发放进度、收入；Manus ARR、估值、融资的一手出处 | 目前只有潮涌、AIX财经、硅星人转述。2026-12-05 增量：只有商店侧指标（Google Play 下载 11-20 超 5 万、11-27 超 10 万；App Store 4.8）；Manus 恢复独立日期有 8-11、8 月底、9-01 三种说法 |
 | 2026-11-13 | lingguang | 官方一手资料：帮助文档、隐私政策、《灵光用户服务协议》原文（2026-05-29 版）、APASS 技术说明 | 目前官方只有 Business Wire 发布稿和 App Store 页；协议条款转引自极客公园。2026-12-04 增量：仍缺；11 月连接器与运营数据都是官方消息经雷峰网、新浪新闻刊发，官方原文不在库中 |
 | 2026-11-13 | lingguang | 「用户超 2000 万」的口径（是否含 1.0）；2.0 活跃、留存；「事务」「任务」定义；IT之家 11-08 报道原文 | /docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks、潜在工作室引 IT之家。2026-12-04 增量：中国テック番犬称是「灵光系列累计用户」（/docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention），官方口径仍缺；托管用户七日留存只有定性描述（/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric） |
 | 2026-11-13 | lingguang | 底层模型 | 资料均未提及；AI故事计划只提蚂蚁有百灵。2026-12-04 增量：晚点聊节目附录称百灵是灵光的模型底座（/docs/lingguang/sources/media/2026-11-23-latetalk-190-caiwei）；具体型号、路由仍缺 |
@@ -186,6 +186,9 @@
 | 2026-12-04 | lingguang | 晚点聊 190 期蔡伟访谈正文（「框架的弯路」「云主机方案的实际成本」「商业模式的中美差异」等节） | /docs/lingguang/sources/media/2026-11-23-latetalk-190-caiwei 只收了节目页时间轴与附录；小宇宙文字稿需登录 |
 | 2026-12-04 | lingguang | 微信 ClawBot、QQ 机器人渠道的实测：绑定方式、身份、能否进群 | /docs/lingguang/sources/media/2026-11-12-leiphone-six-connectors 只有官方能力描述 |
 | 2026-12-04 | lingguang | 1.0 三日留存 21.2% 的原始出处（量子位智库还是天眼查） | /docs/lingguang/sources/media/2026-11-04-shuzhibenliu-lingguang-pa-push 与 /docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse 说法不一 |
+| 2026-12-05 | manus-cue | Windows 版「本地电脑」功能的官方说明与实测：能否在用户电脑上执行任务 | 只有 /docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on 一张截图；/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review 称本地执行未验证 |
+| 2026-12-05 | manus-cue | Explore 的覆盖地区与推荐依据；日本版「探索日本」是否同一功能 | /docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch 只有一条帖子，演示视频未转录 |
+| 2026-12-05 | manus-cue | 自动化的事件触发是否已上线（官方称有，Mac 1.0.1 实测只有时间触发）；陌生人来信是否触发任务 | /docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial |
 
 ## 分析中发现的资料页问题
 
@@ -349,3 +352,6 @@
 | 2026-12-04 | /docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice | 称「阿里」将灵光升级至 2.0，其他资料均为蚂蚁集团；称灵光「完全依赖用户发起指令」，与其他实测中的主动推送不符（作者观点，分析中并列） || 2026-12-04 收录说明加注「阿里」与「完全依赖用户发起指令」两处；正文按原文保留 |
 | 2026-12-04 | /docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention | 称 116 万到 300 万「6 天增长约 3 倍」，按原数字约 2.6 倍；核心事实转述自晚点 11-13 稿 || 2026-12-04 收录说明加注原文「約3倍」按数字约 2.6 倍；不填 basedOn（独立分析，只是多处引用晚点） |
 | 2026-12-04 | /docs/lingguang/sources/media/2026-12-03-sina-lingguang-63-connectors | 标题「63项连接能力」易读成新增 63 项，正文是新增 9 项、总数 63；9 项只点名 7 个 || 2026-12-04 收录说明加注「63项」为总数、新增 9 项点名 7 个；标题为原文标题不改 |
+| 2026-12-05 | /docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool | products 含 manus-cue，原文 0 次提到 Cue，Manus 一节讲的是 Manus 本体（分析时只借用其 Manus 隐私政策条款） | |
+| 2026-12-05 | /docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared | products 含 manus-cue，原文 0 次提到 Cue，Manus 一行是 Manus 本体的积分 | |
+| 2026-12-05 | /docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced | products 含 manus-cue，原文 0 次提到 Cue，Manus 一栏是 Manus 本体（收录说明已写明按口径列入） | |
