@@ -16,6 +16,7 @@ description: Personal Agent 学习笔记仓库的通用约定：git 提交与推
   3. 分析阶段 rebase 之后，重新运行 `inventory.py product <product> --new`：远端新收的 industry 资料可能涉及正在分析的产品。
   4. 报告里告诉用户远端有并行提交。
 - **工作目录里有别的会话未提交的改动时，不 stash、不 rebase，改用临时 worktree。** 几个会话可能共用同一个仓库目录：`git rebase` 会因对方未提交的文件拒绝执行，stash 又会打断对方。做法：先 `git branch <暂存分支> HEAD` 保住自己的提交，再 `git reset --keep HEAD~N` 把 `main` 退回对方开工时的提交（`--keep` 只动自己的文件，碰到有本地改动的文件会中止），免得对方提交时把自己未 rebase 的提交一起推上去；然后 `git worktree add -b <分支> <临时目录>/wt origin/main`，在里面 cherry-pick、解决冲突、继续工作，最后 `git push origin HEAD:main`。worktree 里构建要补两个链接：`ln -s <仓库>/node_modules node_modules`，以及在 worktree 的上一级建 `docsy` 指向仓库旁边的 `../docsy`（`go.work` 用相对路径引用它，否则报 `cannot load module ../docsy`）（2026-12-04 Gemini Spark 分析时，另一个会话正在同一目录写 WorkBuddy 页面）。
+- **共用工作目录时只提交自己的路径，等对方推送别用提交哈希判断。** `git add` 写具体路径，不用 `git add -A`、`git commit -a`，否则会把对方未提交的页面一起提交。等对方推送完再开工时，后台等待的条件写成「工作区干净、`git rev-list --count origin/main..HEAD` 为 0、远端有某条提交信息」，不要写「某个哈希已进入 origin/main」：对方推送前会 rebase，本地未推送的提交哈希随之改变，按哈希等永远等不到（2026-12-04 Grok Bot 分析中遇到）。
 
   依据：2026-11-13 WorkBuddy 分析提交时推送被拒，原因是远端多了另一个会话的 Muse 收集提交；按上面的做法 rebase 后推送成功，`--new` 仍为 0 篇。
 

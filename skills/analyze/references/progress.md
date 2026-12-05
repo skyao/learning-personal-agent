@@ -13,7 +13,7 @@
 | muse | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 11-28 | 12-03 | 12-04 | 12-04 | 12-04 | 12-03 |
 | dots | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 |
 | claude-duet | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | — | 12-03 | — | 12-03 | — | 12-03 |
-| grok-bot | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-29 | 11-28 | 11-29 | 11-29 | 11-28 | 11-29 | 11-29 | 11-29 |
+| grok-bot | 12-04 | 12-04 | 12-03 | 12-03 | 12-04 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | manus-cue | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | lingguang | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 | 12-03 | — | 12-03 | 12-03 | 12-03 |
 | today | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 | 11-10 |
@@ -189,6 +189,11 @@
 | 2026-12-05 | manus-cue | Windows 版「本地电脑」功能的官方说明与实测：能否在用户电脑上执行任务 | 只有 /docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on 一张截图；/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review 称本地执行未验证 |
 | 2026-12-05 | manus-cue | Explore 的覆盖地区与推荐依据；日本版「探索日本」是否同一功能 | /docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch 只有一条帖子，演示视频未转录 |
 | 2026-12-05 | manus-cue | 自动化的事件触发是否已上线（官方称有，Mac 1.0.1 实测只有时间触发）；陌生人来信是否触发任务 | /docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial |
+| 2026-12-05 | grok-bot | 11-30 以后新功能（事件触发、例程购物、语音与电话、MCP、小企业连接器、连接 Tailscale）的开放档位与地区；用量倍数两种口径（x.ai/bot 3.5x/12x 与价格页 4/15/50x Plus）的官方说明 | /docs/grok-bot/sources/official/2026-11-06-changelog、/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool |
+| 2026-12-05 | grok-bot | 电话的费用与是否计入用量、通话录音与文字稿保存期限、被叫方删除途径、用户拨入方式；CarPlay 与 Tesla 集成形态 | /docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice；官方电话说明此前漏看，见 /docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration |
+| 2026-12-05 | grok-bot | 群聊是否自 11-30 起改为只读；「Cursor 更名为 Grok Build」的官方出处 | 只有 /docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr、/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared 的说法 |
+| 2026-12-05 | grok-bot | Ars Technica 11-17（未经批准的行动）与 TheNextWeb 10-16（Musk 称 SpaceX 承担购买失误）两篇报道正文 | /docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents 文末列出标题 |
+| 2026-12-05 | grok-bot | 事件触发与监视应用的实际用量；主 Bot 改挂触发器的判断依据；用户保存的技能存放位置；数据经纪商退订的覆盖与效果；Grok Bot 的 DPA；小企业连接器的客户规模与独立案例 | 官方文档与更新日志只有功能说明 |
 
 ## 分析中发现的资料页问题
 
@@ -355,3 +360,7 @@
 | 2026-12-05 | /docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool | products 含 manus-cue，原文 0 次提到 Cue，Manus 一节讲的是 Manus 本体（分析时只借用其 Manus 隐私政策条款） | |
 | 2026-12-05 | /docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared | products 含 manus-cue，原文 0 次提到 Cue，Manus 一行是 Manus 本体的积分 | |
 | 2026-12-05 | /docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced | products 含 manus-cue，原文 0 次提到 Cue，Manus 一栏是 Manus 本体（收录说明已写明按口径列入） | |
+| 2026-12-04 | /docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent | 称 Grok Bot「1.0 版于 11 月 2 日发布」，官方 1.0 发布稿为 2026-11-11（/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0），Chase Keating（/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents）也写 11-11；收录说明未加注 | 无需改正文：原文（original.md 第 76 行）如此；建议收集一侧在收录说明加注；分析以官方 11-11 为准，不采用 11-02 |
+| 2026-12-04 | /docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared | 称「Grok Build 在 11 月 30 日之前叫 Cursor」，Grok Bot 批准卡「只有允许一次或拒绝」；12-01 收集的官方文档仍称 Cursor 账号，官方批准卡为允许一次、始终允许、拒绝三项 | 无需改：原文（original.md 第 77、88 行）如此；分析不采用更名说法，批准卡以官方为准并注明该文说法不符 |
+| 2026-12-04 | /docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1、/docs/industry/sources/community/2026-11-18-placebench-six-assistants | 原文 Grok Bot 各只出现 3 次（排行榜行、发现），无任务级细节，products 列入 grok-bot 依据偏弱 | 无需改：Grok Bot 是被测对象并有分数，列入成立；分析只引分数 |
+| 2026-12-04 | /docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr | date 为 11-10，正文含「自 2026 年 11 月 30 日起不再有群聊」等 11-30 更新内容 | 无需改：dateNote 已写明「2026-11-10 发布，2026-11-30 更新（加入群聊只读内容）」；分析中引 11-30 内容时按更新日期写 |
