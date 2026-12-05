@@ -70,7 +70,7 @@ description: >
 
 **路线之争：先接口还是先界面。** 千问算法负责人蒋冠军描述的顺序是「能够走 MCP/API 就直接调用」，网页用 UC 浏览器内核，需要专业智能体时走 A2A，最后才用 GUI、云手机、云电脑，并称 Muse 走的是「没有结构化接口就走 GUI」（[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})）。小易的解释是家底不同：美国几家连接器不少，但要办的事很多落在别人家没有接口的网站上，所以云电脑被放得更靠前；千问自家接口多，云电脑退到兜底（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）。灵光 CTO 林怿的原则与千问相近：商家开放 MCP 就用 MCP，涉及业务逻辑的查询更适合 A2A，不愿开放的平台不硬用 Browser Use，否则「就变成对抗」（[灵光：连接器]({{< relref "/docs/lingguang/analysis/connectors" >}})）。WorkBuddy 的社区作者也建议「能用 MCP / API 解决的，绝对别用 Computer Use」（[WorkBuddy：连接器]({{< relref "/docs/workbuddy/analysis/connectors" >}})）。
 
-各产品自己的文档都把浏览器放在连接器之后：Grok Bot 称应用「比在网站上点击更可靠」，Muse 的浏览器是「没有连接器时」的兜底，Duet 只对没有连接器的网站用浏览器。分歧在于浏览器路径被推进到多深：Muse 11-20 正式推出 Chrome 扩展，借用户已登录的浏览器操作；WorkBuddy 11-20 公测电脑操控，把微信、WPS 这类没有接口的桌面软件也纳入。
+各产品自己的文档都把浏览器放在连接器之后：Grok Bot 称应用「比在网站上点击更可靠」，Muse 的浏览器是「没有连接器时」的兜底，Duet 只对没有连接器的网站用浏览器。分歧在于浏览器路径被推进到多深：Muse 11-20 正式推出 Chrome 扩展，借用户已登录的浏览器操作；WorkBuddy 11-20 公测电脑操控，把微信、WPS 这类没有接口的桌面软件也纳入。浏览器和电脑本身跑在哪里、是否持久，见[运行环境]({{< relref "/analysis/runtime" >}})主题页。
 
 ## 授权：按读写划线，停在账号级
 
