@@ -14,7 +14,7 @@ description: >
 - **用户基本选不了模型。** 12 个产品中只有 WorkBuddy（三档模式、自定义 API、本地 Ollama）和 Gemini Spark（付费档可切换模型与思考级别）让用户自选；Grok Bot、Muse、Dots、Claude Duet、Microsoft Autopilot 都明确没有模型选择器。不让选的理由各家都没有说明；Secmunch、Latent Space 的作者把「没有模型选择器」列为缺点。
 - **模型是订阅分层的手段。** Gemini Spark 按档位放开 Hydrogen、Neon、Carbon；Muse 付费档据多方说法改用 Wonder；Dots 的 Plus 版主要由 GPT-6.2 Sol 驱动，与 Pro 是否同一模型成了问题；Poke 的 Ultra 每个动作都用前沿模型。按量计费的产品（WorkBuddy、Microsoft Autopilot）则把模型写进计费倍率。
 - **为 Personal Agent 专门训练模型的只有少数几家。** Muse 按 100 多行的行为表训练和放行，灵光与百灵团队「强耦合」，Today 在做自己的交互模型；千问（未跟踪）称拆出 8000 多项原子能力要求做后训练。Dots 的适配体现在运行框架和审查策略上，系统卡写它「建立在现有模型和智能体能力之上」。
-- **第三方基准里模型差距很大，产品横评却测不出模型的作用。** ShellBench 同一框架内最好和最差模型的中位差距 45.7 个百分点，换框架只有 6.2 个百分点；MiuLifeBench 的顶级模型「几乎能稳定解出每一道任务」，最好的中国模型只有约一半。可是产品层面的横评都没有控制底层模型，差异主要来自订票通路、工具和任务设计。
+- **第三方基准里模型差距很大，产品横评却测不出模型的作用。** ShellBench 12 月版（19 个模型）中，同一框架内最好和最差模型的中位差距 47.9 个百分点，换框架只有 8.3 个百分点，但只看前五名模型时，模型间差距（7.9）反而小于框架间差距（9.6）；MiuLifeBench 的顶级模型「几乎能稳定解出每一道任务」，最好的中国模型只有约一半。可是产品层面的横评都没有控制底层模型，差异主要来自订票通路、工具和任务设计。
 - **「瓶颈不在模型」是从业者的多数意见，但模型与框架绑定很深。** 灵光、千问、腾讯科技对谈的嘉宾都认为限制在环境、生态与平台规则；千问同时说，换掉底层模型而框架不变，整体能力会大幅变化。ShellBench 中 Muse Wonder Full 换框架相差 17.9 个百分点，也说明模型与框架难以拆开评价。
 - **降本靠路由和小模型，自有模型厂商被认为有成本优势。** 行业资料一致把让便宜模型做后台检查、只在难题上唤醒前沿模型当作控制成本的主要办法；中金认为自有模型厂商不必承担 API 溢价、可把高频能力训练进专用模型。Instinct 以自建推理调度支撑免费，WorkBuddy 用自家混元 Hy4 flash 限免拉用量。
 
@@ -118,25 +118,26 @@ Instinct 和 Manus Cue 都没有公开底层模型。Instinct 的创始人把自
 | 模型 | 用在哪个产品 | ShellBench 通过率 | MiuLifeBench 每轮平均错误数（越低越好） |
 | --- | --- | --- | --- |
 | GPT-6 Astra | Dots（发布时） | 62.5%（第一） | — |
-| GPT-6.2 Astra | — | — | 1.7（最低） |
+| GPT-6.2 Astra | — | 58.8% | 1.7（最低） |
 | Claude Fable 5.2 | — | 61.9% | 2.7 |
 | GPT-6.1 Sol | Microsoft Autopilot | 61.4% | — |
-| GPT-6.2 Sol | Dots Plus 版 | — | 4.3 |
+| GPT-6.2 Sol | Dots Plus 版 | 54.7% | 4.3 |
 | Gemini 4 Carbon | Gemini Spark（Ultra）、WorkBuddy 国际版 | 58.7% | — |
 | Muse Wonder Full / Wonder 1.0 | Muse（付费档是否使用说法不一） | 47.4% / 39.7% | — |
 | Claude Opus 5.5 | Claude Duet；Grok Bot（转述） | 47.0% | 7.0 |
 | GPT-6.1 Terra | Dots | — | 9.7 |
+| Hy4 | WorkBuddy（混元 Hy4 系列） | 49.3% | 9.0 |
 | Hy4 flash | WorkBuddy（限免） | — | 14.0 |
 | DeepSeek V4.1 Flash | WorkBuddy | 39.7% | 17.3（max） |
 | Kimi K3.1 Pro | WorkBuddy 可选 Kimi 系列 | 35.4% | 15.7 |
 
-出处：[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})（100 个任务、12 个模型 × 5 个框架，单次尝试通过率）、[MiuLifeBench 中国生活评测]({{< relref "/docs/industry/sources/community/2026-11-24-miulife-bench" >}})（Lite 版 23 道中国生活任务，三次全过才算通过，表中为按能力统计的平均错误数合计）。产品与模型的对应见各产品模型页；WorkBuddy 的 Kimi 型号是否为 K3.1 Pro，资料没有写明。
+出处：[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})（11-24，100 个任务、12 个模型 × 5 个框架，单次尝试通过率）与 [ShellBench 12 月版]({{< relref "/docs/industry/sources/community/2026-12-03-shellbench-december-update" >}})（12-03，同一套任务与框架扩到 19 个模型、84,600 次尝试；原 12 个模型的数字不变，GPT-6.2 Astra、GPT-6.2 Sol、Hy4 为新增，资料页待翻译，数字据原文）、[MiuLifeBench 中国生活评测]({{< relref "/docs/industry/sources/community/2026-11-24-miulife-bench" >}})（Lite 版 23 道中国生活任务，三次全过才算通过，表中为按能力统计的平均错误数合计）。产品与模型的对应见各产品模型页；WorkBuddy 的 Kimi 型号是否为 K3.1 Pro、Hy4 是 preview 还是正式版，资料没有写明。新增模型后，Muse Wonder Full 的名次从 12 个模型中的第 5 降到 19 个中的第 8。
 
 几点观察：
 
-- **模型之间差距远大于框架之间。** ShellBench 同一框架内最高与最低模型的中位差距为 45.7 个百分点，固定模型换框架为 6.2 个百分点；报告据此认为「底层模型比包在它外面的框架更能预测任务完成情况」（[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})）。
-- **便宜的模型不一定差。** ShellBench 中 GPT-6.1 Sol 每次运行 0.19 美元，通过率只比 1.10 美元的 GPT-6 Astra 低 1.1 个百分点（[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})）；MiuLifeBench 的成本前沿低端是 Hy4 flash 与 DeepSeek V4.1 Flash，每轮 1 元与 4 元（[MiuLifeBench 中国生活评测]({{< relref "/docs/industry/sources/community/2026-11-24-miulife-bench" >}})）。Microsoft Autopilot 选的正是 Sol 这一档。
-- **稳定性比上限更难。** ShellBench 中 GPT-6 Astra 三次至少成功一次的任务占 75.1%，三次全部成功只有 48.8%；MiuLifeBench 中 Hy4 flash 至少做对过 18 道题，三次全对只有 7 道（[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})、[MiuLifeBench 中国生活评测]({{< relref "/docs/industry/sources/community/2026-11-24-miulife-bench" >}})）。
+- **整体上模型差距远大于框架差距，前沿模型之间则不然。** 11 月版中，同一框架内最高与最低模型的中位差距为 45.7 个百分点，固定模型换框架为 6.2 个百分点，报告据此认为「底层模型比包在它外面的框架更能预测任务完成情况」（[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})）。12 月版扩到 19 个模型后，两个数字变为 47.9 与 8.3；平均分最高的五个模型之间只差 7.9 个百分点，换框架却差 9.6 个百分点（11 月版为 15.2 与 9.9），报告的结论改为应当测试实际打算使用的模型与框架组合（[ShellBench 12 月版]({{< relref "/docs/industry/sources/community/2026-12-03-shellbench-december-update" >}})）。
+- **便宜的模型不一定差，新版本也不一定更强。** ShellBench 中 GPT-6.1 Sol 每次运行 0.19 美元，通过率只比 1.10 美元的 GPT-6 Astra 低 1.1 个百分点，12 月版的成本与通过率前沿止于 GPT-6.1 Sol；同版新增的 GPT-6.2 Astra（58.8%）、GPT-6.2 Sol（54.7%）都低于各自的上一版本（[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})、[ShellBench 12 月版]({{< relref "/docs/industry/sources/community/2026-12-03-shellbench-december-update" >}})）。Dots 的 Plus 版用的正是 GPT-6.2 Sol，Microsoft Autopilot 用的是 GPT-6.1 Sol。MiuLifeBench 的成本前沿低端是 Hy4 flash 与 DeepSeek V4.1 Flash，每轮 1 元与 4 元（[MiuLifeBench 中国生活评测]({{< relref "/docs/industry/sources/community/2026-11-24-miulife-bench" >}})）。
+- **稳定性比上限更难。** ShellBench 中 GPT-6 Astra 三次至少成功一次的任务占 75.1%，三次全部成功只有 48.8%，12 月版全部 94 组模型与框架配置合计，三次至少成功一次的占 59.9%，三次全部成功的只有 26.5%（报告提示重复结果的差异也可能来自评分）；MiuLifeBench 中 Hy4 flash 至少做对过 18 道题，三次全对只有 7 道（[ShellBench 12 月版]({{< relref "/docs/industry/sources/community/2026-12-03-shellbench-december-update" >}})、[MiuLifeBench 中国生活评测]({{< relref "/docs/industry/sources/community/2026-11-24-miulife-bench" >}})）。
 - **失分多在找信息和「该不该问」。** MiuLifeBench 逐条人工复查，没有一次因命令写错失分；失分最多的是找信息，其次是询问的判断。Qwen4 Max 有 14 次未询问就以用户名义给别人发消息，Claude Fable 5.2 与 Opus 5.5 也有过；作者的结论是中国模型更常未经确认就行动（[MiuLifeBench 中国生活评测]({{< relref "/docs/industry/sources/community/2026-11-24-miulife-bench" >}})）。这与[安全主题]({{< relref "/analysis/security" >}})中判断该不该先问最难的结论一致。
 - **顶级模型可能已经够用。** MiuLifeBench 作者认为「顶级模型已经超出 PA 任务的要求」，但 Lite 版只覆盖一句话指令、一次完成的任务，主动性、跨会话、长程任务留给完整版（[MiuLifeBench 中国生活评测]({{< relref "/docs/industry/sources/community/2026-11-24-miulife-bench" >}})）。
 
@@ -161,11 +162,11 @@ DataCamp 指出 Dots 与 Muse「目前两款产品都没有独立的智能体基
 - Mingke 在腾讯科技对谈中说，2016 年前后的三个障碍里，自然语言处理和推理已被大模型基本解决，供给端的「API 困境」仍在（[腾讯科技：PA 这次能成吗]({{< relref "/docs/industry/sources/media/2026-10-26-tencent-tech-can-it-work" >}})）；易论AI 的嘉宾杨攀称「现在真正的瓶颈不是 AI 的能力，而是平台限制和担责」（[易论AI：被夸大的 Personal Agent]({{< relref "/docs/industry/sources/community/2026-11-03-yilun-ai-personal-agent-overhyped" >}})）。
 - 亨利笔记、Datawhale、大数据分析与应用都把这一轮变化归于运行环境而不是模型：「全天候 Agent 的本质，是运行时的变化，而不是模型更会聊天」（[Datawhale：Personal Agent 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[亨利笔记：AI 的云端身体]({{< relref "/docs/industry/sources/community/2026-10-08-henry-chatgpt-to-muse-cloud-body" >}})、[大数据分析与应用：技术逻辑]({{< relref "/docs/industry/sources/community/2026-11-04-dashuju-technical-logic" >}})）。
 
-但同一批资料也说明模型与框架分不开。千问的受访者说，把底层模型换掉而保持 Harness 不变，「Agent 的整体能力会大幅变化」（[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})）；具体深刻把这写成「Agent = Model × Harness × Context」（[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})）。Muse 的 Wonder Full 在 ShellBench 的 Pi 框架下 56.0%、Claude Code 下 38.1%，相差 17.9 个百分点，远大于该基准 6.2 个百分点的中位差距（[Muse：模型]({{< relref "/docs/muse/analysis/models" >}})、[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})）。
+但同一批资料也说明模型与框架分不开。千问的受访者说，把底层模型换掉而保持 Harness 不变，「Agent 的整体能力会大幅变化」（[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})）；具体深刻把这写成「Agent = Model × Harness × Context」（[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})）。Muse 的 Wonder Full 在 ShellBench 的 Pi 框架下 56.0%、Claude Code 下 38.1%，相差 17.9 个百分点，远大于该基准 6.2 个百分点（12 月版为 8.3）的中位差距（[Muse：模型]({{< relref "/docs/muse/analysis/models" >}})、[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})）。
 
 还有两种更极端的说法并存：海外独角兽社群有人认为长期看「模型会是 personal agent 里最不重要的一环」，同一篇也记录了「早期重在产品，中期看模型，长期则看生态」的说法（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）；杨攀则主张用最新、最贵的模型才知道能力边界（[易论AI：被夸大的 Personal Agent]({{< relref "/docs/industry/sources/community/2026-11-03-yilun-ai-personal-agent-overhyped" >}})）。
 
-推断：「瓶颈不在模型」与 ShellBench模型最能预测完成情况并不矛盾。前者说的是在已有前沿模型的前提下，产品失败多因平台限制、工具通路和信息获取；后者是在同一组任务里横比 12 个强弱不一的模型。对跟踪的产品而言，所用模型都在前沿或接近前沿，差异更可能来自模型之外。
+推断：「瓶颈不在模型」与 ShellBench模型最能预测完成情况并不矛盾。前者说的是在已有前沿模型的前提下，产品失败多因平台限制、工具通路和信息获取；后者是在同一组任务里横比 12 至 19 个强弱不一的模型；只看前五名时，ShellBench 12 月版自己也发现框架间的差距大于模型间的差距。对跟踪的产品而言，所用模型都在前沿或接近前沿，差异更可能来自模型之外。
 
 ## 成本：路由、小模型与自有模型
 
@@ -208,6 +209,6 @@ DataCamp 指出 Dots 与 Muse「目前两款产品都没有独立的智能体基
 
 各产品的资料见上表链接的产品模型页（Claude Duet、Manus Cue、Poke 没有单独的模型页，见产品总览）。本页直接引用的 industry 资料：
 
-- 基准与实测：[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})、[MiuLifeBench 中国生活评测]({{< relref "/docs/industry/sources/community/2026-11-24-miulife-bench" >}})、[Assistant Benchmark：旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[AIMultiple：九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[Pat Simmons：三方对照]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})、[沃垠AI：WorkBuddy 横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})、[DataCamp：Dots 与 Muse 横评]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}})
+- 基准与实测：[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})、[ShellBench 12 月版]({{< relref "/docs/industry/sources/community/2026-12-03-shellbench-december-update" >}})、[MiuLifeBench 中国生活评测]({{< relref "/docs/industry/sources/community/2026-11-24-miulife-bench" >}})、[Assistant Benchmark：旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[AIMultiple：九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[Pat Simmons：三方对照]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})、[沃垠AI：WorkBuddy 横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})、[DataCamp：Dots 与 Muse 横评]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}})
 - 成本与路由：[Timeline：搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})、[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})、[AgentConnect：路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})、[AI产品阿颖：看懂 LobeHub]({{< relref "/docs/industry/sources/community/2026-11-05-ayingai-lobehub-super-agent" >}})、[Secmunch：九款智能体比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})、[中金：消费级 AI 的破晓时分]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})、[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})
 - 从业者与分析：[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})、[机器之心：对谈千问蒋冠军]({{< relref "/docs/industry/sources/media/2026-11-05-jiqizhixin-qwen-jiang-guanjun" >}})、[腾讯科技：PA 这次能成吗]({{< relref "/docs/industry/sources/media/2026-10-26-tencent-tech-can-it-work" >}})、[易论AI：被夸大的 Personal Agent]({{< relref "/docs/industry/sources/community/2026-11-03-yilun-ai-personal-agent-overhyped" >}})、[程序员鱼皮：大厂为何卷]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})、[湾区OPC指南：怎么选]({{< relref "/docs/industry/sources/community/2026-10-23-wanqu-opc-how-to-choose" >}})、[Chase Keating：八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[Datawhale：Personal Agent 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[亨利笔记：AI 的云端身体]({{< relref "/docs/industry/sources/community/2026-10-08-henry-chatgpt-to-muse-cloud-body" >}})、[大数据分析与应用：技术逻辑]({{< relref "/docs/industry/sources/community/2026-11-04-dashuju-technical-logic" >}})、[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})
