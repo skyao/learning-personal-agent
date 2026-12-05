@@ -3,9 +3,9 @@ title: "Instinct 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
-  Instinct 是住在 iMessage、WhatsApp、短信和电话里的个人智能体，由 14 人创业公司做、对用户免费、仍是邀请制；本页依据截至 2026-12-04 收集的 70 篇资料（产品资料 34 篇、行业资料 36 篇）。
+  Instinct 是住在 iMessage、WhatsApp、短信和电话里的个人智能体，由 14 人创业公司做、对用户免费、仍是邀请制；本页依据截至 2026-12-05 收集的 72 篇资料（产品资料 34 篇、行业资料 38 篇）。
 ---
 
 ## 概要

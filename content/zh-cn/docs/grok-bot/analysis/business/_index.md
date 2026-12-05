@@ -3,15 +3,15 @@ title: "Grok Bot：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
-  Grok Bot 不单独收费，捆绑在 X、Cursor 和 SuperGrok 的订阅里，用量超出部分按量计费，同时以 Team Bots 和 Enterprise 功能面向企业；规模数字只有官方的「数千家组织」「数百万个 Bot」和第三方的日活估计，Musk 在 2026-11-01 承认服务成本相对收入「高得不可持续」并收紧了用量。
+  Grok Bot 不单独收费，捆绑在 X、Cursor 和 SuperGrok 的订阅里，用量超出部分按量计费，同时以 Team Bots 和 Enterprise 功能面向企业；规模数字只有官方的「数千家组织」「数百万个 Bot」、第三方的日活估计和经中文文章转引的周用户数字，Musk 在 2026-11-01 承认服务成本相对收入「高得不可持续」并收紧了用量。
 ---
 
 ## 概要
 
 - Grok Bot 没有单独的订阅，随 The X Subscription、Cursor 订阅和 SuperGrok 捆绑提供，超出每周用量池的部分走预付额度；企业侧靠 Team Bots 和 Enterprise 专有功能（审计日志、Conversation Insights、推理钩子等）收费。
-- 规模数据都不是官方的用户数或收入：官方只说「数千家组织采用」「过去几周创建了数百万个 Bot」；日活「9 月初不足 10 万、10 月底超过 60 万」出自第三方追踪，经财联社和中文自媒体转述。
+- 规模数据都不是官方的用户数或收入：官方只说「数千家组织采用」「过去几周创建了数百万个 Bot」；日活「9 月初不足 10 万、10 月底超过 60 万」出自第三方追踪，经财联社和中文自媒体转述；另有中文估值分析转引 Bloomberg 称 9 月中旬周用户约 41.8 万、转引 MarketWatch 报道 SpaceX 第三季度财报电话会称 10 月上旬付费周用户约 80 万，资料库中没有这两份报道的原文。
 - 成本压力有明确的一手记录：据 TechCrunch，Musk 2026-11-01 在 X 上称提供 Grok Bot 服务的成本相对收入「高得不可持续」，随后收紧了每周用量限制。
 - 官方用大量内部用例（客服、采购、数据分析、销售）证明商业价值，数字都是厂商自述：客服工单量增长 175% 未加人手，采购找出超过 100,000 美元的节省。
 - 1.0（2026-11-11）把重心明确转向团队：Team Bot、会议、主动跟进项目都面向 Team 与 Enterprise。同期官方发布了会计团队用五个 Team Bot 的用例，称没有这些 Bot「需要把我们团队的人数增加一倍以上」（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}})）。UC Today 指出各家智能体都缺客户证据，Grok Bot 的厂商引用的是内部使用（[UC Today：Autopilot 与个人智能体]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）。
@@ -73,10 +73,12 @@ v1.7.0（12-03）在 Team Bot 的「分析（Analytics）」里，在「节省�
 | 日活 | 9 月初不足 10 万，10 月 26 日超过 60 万 | 黑咖啡转述财联社 10 月 31 日报道（[黑咖啡]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})）；多略功导写作「据第三方追踪」「10 月底超过 60 万」（[多略功导]({{< relref "/docs/industry/sources/community/2026-11-08-duolue-business-essence" >}})） |
 | 下载与付费 | 上线两个月全球下载 220 万+、周付费用户 80 万 | 自媒体科普文章，收录说明写明文中数字未给出处（[AI问消]({{< relref "/docs/industry/sources/community/2026-11-09-aiwenxiao-personal-agent-family-tree" >}})） |
 | 用户讨论声量 | 声量份额 25.0%、好感 0.485、综合 57.9，12 款中第 3；直接比较中 69% 的帖子选 Grok Bot 而非 dots | Enterpret Feedback Bench，2026-08-31 至 11-01 共 277,038 条公开帖子；文中称其「高分来自触达」（[Enterpret]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})） |
-
 | 智能体订单份额 | 截至 12-03 的快照：近 7 天（11-27 至 12-03）18%，第三，Muse 52%、ChatGPT 19%；90 天（09-05 至 12-03）订单 15%、支出 18%，ChatGPT 订单 25%；90 天平均订单 285 美元，全部智能体为 239 美元。11-26 的快照为：近 7 天（11-19 至 11-25）21%、第二，ChatGPT 18%；90 天订单 14%、支出 17%，ChatGPT 27%；平均订单 271 美元，全部智能体 230 美元 | Forter 自家商户网络的数据，活页指南，数据每日刷新，资料页 2026-12-04 按 12-03 版重新收集；表中写作「Grok（xAI）」，未说明是否等于 Grok Bot；Forter 自 2026-09-01 起检测到其订单，结账方式为「商店页面」（[Forter：购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})）；黑五页同一快照列出同一组数字（[Forter：黑五智能体订单]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})） |
+| 周用户 | 9 月中旬（上线约一个月）约 41.8 万 | 王安江一文据 Bloomberg 报道转引；Alpha Flow 一文写作「据报道上线一个月时周用户 41.8 万」，未点名来源（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})、[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})） |
+| 付费周用户 | 10 月上旬约 80 万 | 王安江一文据 MarketWatch 对 SpaceX 第三季度财报电话会的报道转引，并注明与周用户口径不同，不宜直接算增长率（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）；Alpha Flow 一文同一数字未注出处（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})） |
+| 用户讨论声量（新样本） | 与 Muse 合占 54.68% 声量，口碑 0.415（Muse 0.646） | Alpha Flow 一文转引 Enterpret 2026-08-31 至 11-29 的样本，口碑只计亲身用过者的发言；与上一行 08-31 至 11-01 的样本窗口和指标不同，不能直接比较（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})） |
 
-两个日活数字同出一源（财联社 / 第三方追踪），不是相互独立的证据。「周付费用户 80 万」没有出处，日活 60 万与周付费 80 万放在一起也难以对上，不应采信。
+两个日活数字同出一源（财联社 / 第三方追踪），不是相互独立的证据。「周付费用户 80 万」此前没有出处；12-05 收入的一篇中文估值分析把它写成「10 月上旬付费周用户约 80 万」，出处列为 MarketWatch 对 SpaceX 第三季度财报电话会的报道（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})），资料库中没有该报道或电话会原文，仍是转引。同文的「9 月中旬周用户约 41.8 万」据 Bloomberg。周用户 41.8 万、日活 60 万（10-26）、付费周用户 80 万（10 月上旬）三个数字口径各不相同，放在一起难以对上，不宜据此推算增长或付费率。
 
 增长的定性说法来自 Musk 本人：据 TechCrunch，他称 Grok Bot 拥有「我这辈子见过的产品中最快的增长」（[TechCrunch]({{< relref "/docs/grok-bot/sources/media/2026-11-02-techcrunch-throttles-limits" >}})）；多略功导称他 10 月 24 日在 X 上说智能体需求的增长速度超过他见过的任何增长，并强调「除了试用，它几乎没有免费层」（[多略功导]({{< relref "/docs/industry/sources/community/2026-11-08-duolue-business-essence" >}})）。
 
@@ -214,3 +216,8 @@ a16z 与 The Prompting Company 在 2026-10-22 至 11-08 对 Grok Bot、Muse、In
 
 - [搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})：内部最热门 Team Bot 的使用部门。
 - [深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})：团队 10 月的 PR 数与投入构成。
+
+**2026-12-05 增量（中文社区）**
+
+- [王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})：周用户 41.8 万、付费周用户 80 万的转引出处（Bloomberg、MarketWatch）。
+- [Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})：Enterpret 11-29 样本的声量与口碑（转引）。

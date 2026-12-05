@@ -3,7 +3,7 @@ title: "Today AI：设备"
 linkTitle: "设备"
 weight: 60
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   Today 覆盖三大桌面系统、两大移动系统、网页端和 Chrome 插件，各端共享一份记忆；电脑端承担读屏、操作应用、跑脚本等本机执行，手机承担健康数据、录音与提醒。团队称硬件将与合作伙伴一起做，不自己做。各资料对平台范围和上线时间的说法不一。
 ---
@@ -25,6 +25,8 @@ description: >
 | [产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}}) | 2026-10-22 | 3 大桌面系统、2 大移动系统、1 个网页端，加浏览器插件；iPhone 版此前走 TestFlight，这次正式上线 |
 | [集成页]({{< relref "/docs/today/sources/official/2026-11-05-integrations" >}}) | 2026-11-05 收集 | 设备能力按 macOS、Windows、Linux、iOS、Android 列出，Windows、Linux 部分为 Soon |
 | [App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}}) | 2026-12-04 收集 | iOS 15.0 或更高；iOS 首次上架 2026-08-27；Google Play 版页面 10-15 更新、下载量 1,000+ |
+| [小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}}) | 2026-11-29 | Mac、Windows、Linux、iOS、Android 都能装，国内外都能下载（转述，未注出处） |
+| [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) | 2026-12-04 | 「Today AI现在App端暂时下架」，未说明商店与版本（见[开放与价格]({{< relref "/docs/today/analysis/access-pricing" >}})） |
 
 推断：官方博客的「正式上线」与产品笔记的「iPhone 版此前走 TestFlight」可能分别指国际版与国内版，资料没有说明。
 
@@ -54,3 +56,4 @@ Today Recording 率先登陆 Mac 和 iPhone：会议室里手机开录，桌面�
 - 官方（11–12 月）：[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（iOS 要求、位置、Ask Today）；[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})。
 - 媒体（11 月）：[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（手机接口限制）。
 - 社区：[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})（平台覆盖、TestFlight）；[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})。
+- 社区（12 月）：[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（五平台可装，转述）；[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（App 端暂时下架）。

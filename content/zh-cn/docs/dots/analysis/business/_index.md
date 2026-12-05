@@ -3,7 +3,7 @@ title: "OpenAI Dots：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   dots 不单独收费，12-02 起含在 20 美元的 Plus 及 Pro、Business 中，Enterprise 2027-01-14 起计费；同期 OpenAI 用 ChatGPT Wallet 和 Salesforce 合作把 dots 推向购物和企业 CRM。官方仍没有 dots 的用户数，只有 ChatGPT 周活 12 亿的口径。
 ---
@@ -21,7 +21,7 @@ description: >
 
 发布稿写明第一个 dot 包含在 Pro 或 Business Premium 中，不额外收费；企业方向是「从有针对性的企业试点开始」的专职 dots，承担采购、发票、邮件营销、客户支持、商务合同等职责，并与微软合作接入 Agent 365 的企业治理和安全控制（[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})）。11-04 的更新称企业版 2026-11-18 起计费；管理员暂停 dot 时停止计费，说明企业侧按 dot 计费（[管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}})）。之后计费推迟到 2027-01-14（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）；单价只有一篇媒体资料给出，为每个 dot 每月 50、200 或 500 美元（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。价格细节见[开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}})。
 
-媒体和分析把这一模式与其他厂商对照：InfoQ 总结的路径是 Muse 走交易分成和广告、Instinct 暂不收费、Dots「与现有订阅体系结合，并开始面向企业推进专业 Agent 的试点」（[InfoQ]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})）。中金认为平台型助手（包括 Dots）可以复用既有的分发渠道和付费体系加快变现（[中金研报]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。多略的分析指出，用户从 20 美元的 Plus 升到 100 美元的 Pro，同一用户的月收入变为 5 倍（[多略：生意本质]({{< relref "/docs/industry/sources/community/2026-11-08-duolue-business-essence" >}})）。
+媒体和分析把这一模式与其他厂商对照：InfoQ 总结的路径是 Muse 走交易分成和广告、Instinct 暂不收费、Dots「与现有订阅体系结合，并开始面向企业推进专业 Agent 的试点」（[InfoQ]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})）。中金认为平台型助手（包括 Dots）可以复用既有的分发渠道和付费体系加快变现（[中金研报]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。多略的分析指出，用户从 20 美元的 Plus 升到 100 美元的 Pro，同一用户的月收入变为 5 倍（[多略：生意本质]({{< relref "/docs/industry/sources/community/2026-11-08-duolue-business-essence" >}})）。社区作者小易（11-29，Plus 开放之前）认为，含在订阅里的 dots 收入多半不随任务数增长，OpenAI「自己吃下第一个 dot 的成本，拿它给会员加分」，想让 dot 多干活、干得快要靠以后的加购（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）。
 
 截至 2026-11-11 的资料中没有 dots 做交易抽佣或广告的信息；11 月中旬以后的变化见下节。交易场景出现过一次：酒店集团温德姆 CEO 在三季度财报电话会上点名 Meta Muse、OpenAI Dots 等智能体可以代旅客搜索和预订（[Skift：温德姆]({{< relref "/docs/industry/sources/media/2026-10-22-skift-wyndham-ai-booking-agents" >}})）；同期也有亚马逊等平台拦截智能体的报道（见[连接器]({{< relref "/docs/dots/analysis/connectors" >}})）。
 
@@ -31,10 +31,11 @@ description: >
 | --- | --- | --- |
 | 100 万个 dots 在运行 | OpenAI 高管 Thibault Sottiaux，2026-10-11；智能体数量，不是独立用户数；二手转述，一手出处未收录 | [黑咖啡：全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}}) |
 | 上线五周 13,279 名发帖用户 | Enterpret 统计 2026-08-31 至 11-01 的 Reddit、X、YouTube、应用商店公开帖子；约为 Gemini Spark（2,960）的四倍 | [Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}}) |
+| 声量第 5，口碑 0.388 | 据 Alpha Flow 转引 Enterpret 08-31 至 11-29 的样本，声量按发言账号数计、近期加权；Muse 与 Grok Bot 合占 54.68% | [Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}}) |
 
 同一份 Enterpret 统计中，Dots 的 Feedback Bench 得分 38.5，12 款中第 12，用户好感 0.372 最低；在直接比较的帖子里，77% 选 Muse 而非 Dots，69% 选 Grok Bot 而非 Dots。其方法是用模型标注公开帖子，反映的是社交平台上的讨论，不是使用数据。
 
-作为参照，Meta 称 Muse 在美加已有超过 1000 万人设置（各资料的时点和口径不一，见 Muse 的分析），这类数字 OpenAI 没有公布。CNBC 的受访者指出，下载和设置不等于已成为日常习惯（[CNBC：OpenAI 跟随 Meta]({{< relref "/docs/industry/sources/media/2026-09-30-cnbc-openai-follows-meta" >}})）。
+作为参照，Meta 称 Muse 在美加已有超过 1000 万人设置（各资料的时点和口径不一，见 Muse 的分析），这类数字 OpenAI 没有公布。CNBC 的受访者指出，下载和设置不等于已成为日常习惯（[CNBC：OpenAI 跟随 Meta]({{< relref "/docs/industry/sources/media/2026-09-30-cnbc-openai-follows-meta" >}})）。12-05 的两篇社区文章也指出，dots 还没有功能本身的用量披露，ChatGPT 的用户数不等于 dots 的用户数，母产品的用户量只说明能触达多少人（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})、[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。
 
 ## 成本：贵在全天候运行
 
@@ -89,3 +90,4 @@ TechCrunch 转述 OpenAI 称 ChatGPT 每周有 12 亿用户、超过 1 亿付费
 - 社区：[Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})（讨论量与好感）；[黑咖啡：全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})（100 万个 dots）；[中金研报]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})（平台型变现）。
 - 2026-12 补充：[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})（Plus 与 Enterprise 计费）；[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})（Wallet 的商业意图）；[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})（Salesforce 合作、广告信号）；[Holiday Extras 客户故事]({{< relref "/docs/dots/sources/official/2026-11-16-holiday-extras-dots" >}})（Holiday Extras）；[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})（a16z 购物测试）；[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})（客户证据）。
 - 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（Enterprise 计费、媒体利益关系）；[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（Merkle 黑五测试的品牌视角）。
+- 2026-12-05 补充：[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})（Enterpret 截至 11-29 的声量与口碑、用量未披露）；[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（母产品用户数不等于 dots 用户数）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（订阅捆绑的成本判断）。

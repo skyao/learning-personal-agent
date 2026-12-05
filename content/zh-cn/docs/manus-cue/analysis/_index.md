@@ -3,9 +3,9 @@ title: "Manus Cue 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
-  Cue 是 Manus（Butterfly Effect）2026-09-28 随 Manus 2.0 推出的独立应用，给每个个人智能体一套自己的邮箱、电话、钱包和云电脑，以智能体自己的身份替用户办事。分析覆盖截至 2026-12-04 收集的 18 篇 Cue 资料和 18 篇涉及 Cue 的行业资料。
+  Cue 是 Manus（Butterfly Effect）2026-09-28 随 Manus 2.0 推出的独立应用，给每个个人智能体一套自己的邮箱、电话、钱包和云电脑，以智能体自己的身份替用户办事。分析覆盖截至 2026-12-05 收集的 18 篇 Cue 资料和 20 篇涉及 Cue 的行业资料。
 ---
 
 ## 概要

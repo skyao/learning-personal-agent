@@ -3,7 +3,7 @@ title: "Today AI：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   媒体实测对 Today 的信息整理与主动提醒评价较好，对执行环节褒贬不一：翻译、汇总、发邮件能完成，安装步骤误判、轻任务做重、交易类服务进不去。官方和第三方都没有完成率、出错率数字；官方评测框架发布时尚未打分。
 ---
@@ -50,12 +50,17 @@ description: >
 
 霞光AI实验室 11-04 的同题设闹钟测试中，灵光设的单次闹钟可能当天就响而未察觉；Today 识别出手机闹钟不能选日期，改走日历提醒，作者称「挺会变通」，但之后关闭、调整提醒不能完全靠自然语言完成；作者还称等待时间稍长，结论是灵光、Today、Alice 都还没到刚需（[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。
 
+### 12 月的社区同题实测
+
+鲸选AI 12-04 发表的五款国内 Personal Agent 同题实测（作者未署名，文中未写测试日期与产品版本）中，「每天检查各大视频平台的云包场活动，推送可抢的云包场」一题，Today AI「连四家视频网站的网页端都没进去，只能给一些参考报道」，作者称只有灵光和小微完成了一两步（[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})）。健康报告一题因 Today AI「App端暂时下架」未参与对比。
+
 K姐研究社 09-30 的上手文整体正面，称 Today 是「眼里有活」的助理（[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})）；文章标题带「限时领 1 亿 token + Pro 权益」，有推广性质。
 
 ## 用户反馈
 
 - 晚点访谈：公测一个月后用户两极分化，有人下载手机端两分钟就卸载，不习惯长对话；团队上线 multi-task 应对（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。
 - AIX财经：一位 Today 用户让 Agent 挂号、缴费、订酒店、买机票，「一个都进不去」；资深用户尚晋认为 Today AI 和 Dots 的交互仍不够自然，最终留下 Instinct 和 Muse（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。
+- 小易的拆解文（11-29）转述一位用户的反馈：Today 注册后就发早报晚报，每天推送 3 到 5 条，没有关闭选项，新用户送的 1 亿 token 两三天就见底，这位用户觉得它「更像老板」；文中未注明来源（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）。
 - Datawhale 刊发的阿里云专家综述称 Today「整体交互比较简单」（[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。
 
 晚点访谈中团队自评主动性「仍只有二三十分」，并称还没有信心说一年内能大规模普及（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。
@@ -78,3 +83,4 @@ K姐研究社 09-30 的上手文整体正面，称 Today 是「眼里有活」�
 - 媒体（11 月）：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})（六组同题实测）；[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（闹钟实测）。
 - 官方：[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（评分数据见收录说明）。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（上手实测，有推广性质）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})；[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})。
+- 社区（12 月）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（云包场同题实测）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（推送与额度的用户反馈，转述）。

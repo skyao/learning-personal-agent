@@ -2,10 +2,10 @@
 title: "蚂蚁灵光 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-05
 description: >
-  灵光 2.0 是蚂蚁集团 2026-10-27 在原灵光 App 上重构推出的个人 AI 助理，定位「能管事」：以「事项」为单元在云端持续盯价、汇总、提醒，个人数据以支付宝账单为核心，被多家媒体称为国内大厂首个 Personal Agent；分析覆盖截至 2026-12-03 收集的 32 篇灵光资料和 11 篇涉及灵光的行业资料。
+  灵光 2.0 是蚂蚁集团 2026-10-27 在原灵光 App 上重构推出的个人 AI 助理，定位「能管事」：以「事项」为单元在云端持续盯价、汇总、提醒，个人数据以支付宝账单为核心，被多家媒体称为国内大厂首个 Personal Agent；分析覆盖截至 2026-12-05 收集的 32 篇灵光资料和 12 篇涉及灵光的行业资料。
 ---
 
 ## 概要
@@ -18,7 +18,7 @@ description: >
 - 安全以 APASS 为中心，凭证与智能体分离，动作分级，支付都由用户确认；发布前做过红蓝攻防演练。没有提示注入防护的具体机制和安全事件的资料。（[安全]({{< relref "/docs/lingguang/analysis/security" >}})）
 - 模型底座是蚂蚁自研的百灵，两支团队「强耦合」；具体型号未公开，灵光负责人认为瓶颈在环境与供给而不在模型。（[模型]({{< relref "/docs/lingguang/analysis/models" >}})）
 - 免费、全量开放、不需要邀请码，只在中国提供。核心指标是「托管量」：上线一周 116 万项，11-11 累计超 300 万项（厂商自报）；2000 万用户是「灵光系列累计」。商业模式未定，团队看好服务分发与交易转化。（[开放与价格]({{< relref "/docs/lingguang/analysis/access-pricing" >}})、[商业与规模]({{< relref "/docs/lingguang/analysis/business" >}})）
-- 评测者的共同判断仍是「有管事的意图，还没有办事的工具」。最长的实测是一周，没有完成率和一个月以上的长期数据。（[实际效果与可靠性]({{< relref "/docs/lingguang/analysis/reliability" >}})）
+- 评测者的共同判断仍是「有管事的意图，还没有办事的工具」。12 月鲸选AI 的五款国内产品同题实测补充了账单梳理、云包场推送、带图表的健康报告等做得到的案例，也记录了买咖啡卡在填密钥、比价只能按网页预估。最长的实测是一周，没有完成率和一个月以上的长期数据。（[实际效果与可靠性]({{< relref "/docs/lingguang/analysis/reliability" >}})）
 
 ## 定位
 
@@ -33,7 +33,7 @@ description: >
 | 对比对象 | 差异 | 资料 |
 | --- | --- | --- |
 | Meta Muse | 智东西称灵光形式上是「中国版」Muse，内容上是「中国化」Muse：Muse 靠邮箱等开放通道和云端浏览器，灵光须接入支付宝、钉钉、飞书、米家等本土服务。APPSO 称 Muse 是「跑腿型」，灵光是「管事型」 | [智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})、[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}}) |
-| Today | 光锥智能称 Today AI 先画像再服务，更像 Muse 的复刻，灵光是「克制的管家」，授权更少、跨任务记忆更弱；霞光AI实验室称灵光是「工具型」，Today AI 是「工具 + 陪伴型」，后者有微信入口和每日简报 | [光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}}) |
+| Today | 光锥智能称 Today AI 先画像再服务，更像 Muse 的复刻，灵光是「克制的管家」，授权更少、跨任务记忆更弱；霞光AI实验室称灵光是「工具型」，Today AI 是「工具 + 陪伴型」，后者有微信入口和每日简报；鲸选AI 12-04 的同题实测称灵光提问偏生活、属「管家型」，Today AI 只问工作、偏个人助理，但 Today 的早晚报是主动的，灵光的日报要用户设置 | [光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})、[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) |
 | OpenAI Dots | 华尔街见闻称 dots 的上下文来自 Codex（工作侧），灵光离生活侧的上下文（支付宝账单、会员、出行）最近 | [华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}}) |
 | 千问 Go（未跟踪） | 都想用自家服务承接个人事务；千问能进淘宝购物车、在 App 内点单，灵光不能；比价时千问只查淘宝，灵光比对京东和淘宝 | [极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})、[生活有变量]({{< relref "/docs/industry/sources/community/2026-10-30-shenghuoyoubianliang-big-tech-defense" >}}) |
 | 字节小豆、腾讯小元（未跟踪） | 11-24、11-27 才邀请制公测或内测；灵光是国内大厂中最早全量开放的 | [新浪财经：中国时间]({{< relref "/docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina" >}}) |
@@ -77,7 +77,7 @@ description: >
 | [持续执行]({{< relref "/docs/lingguang/analysis/continuous-execution" >}}) | 盯价、定时汇总、节点提醒，频率常由灵光自定；「先读、再盯、后办」，主动提醒只做到第一层加少量第二层；没有长期数据 |
 | [连接器]({{< relref "/docs/lingguang/analysis/connectors" >}}) | 40 项增至 63 项，跨出蚂蚁阿里生态；MCP、A2A、Browser Use 的取舍；读多写少，淘宝、微信、美团等仍不通 |
 | [交互渠道]({{< relref "/docs/lingguang/analysis/channels" >}}) | App 与网页为主，提醒默认在 App 内；11-12 起可在微信、QQ 里派任务，尚无实测；没有自己的号码或邮箱 |
-| 设备 | 资料不足，不单独成页。终端以手机为主（iOS 15.0 及以上），网页版次之；11-20 起可通过快捷指令修改壁纸、备忘录；智能家居、汽车、手表、体脂秤通过连接器接入；林怿把耳机、车机、眼镜视为 3.0 的方向；没有专用硬件（[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})、[雷峰网：54 项]({{< relref "/docs/lingguang/sources/media/2026-11-20-leiphone-seven-connectors" >}})、[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})） |
+| 设备 | 资料不足，不单独成页。终端以手机为主（iOS 15.0 及以上），网页版次之；11-20 起可通过快捷指令修改壁纸、备忘录；智能家居、汽车、手表、体脂秤通过连接器接入；林怿把耳机、车机、眼镜视为 3.0 的方向；没有专用硬件。鲸选AI 实测中灵光读取手机「健康」App 同步的 Apple Watch 数据，生成带可点击图表的健康报告（[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})、[雷峰网：54 项]({{< relref "/docs/lingguang/sources/media/2026-11-20-leiphone-seven-connectors" >}})、[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})、[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})） |
 | [模型]({{< relref "/docs/lingguang/analysis/models" >}}) | 百灵是模型底座，团队强耦合训练；具体型号与路由未公开；负责人认为模型不是瓶颈 |
 | [安全]({{< relref "/docs/lingguang/analysis/security" >}}) | APASS 托管凭证，动作分级，支付都由用户确认；发布前红蓝攻防；没有注入防护细节与安全事件资料 |
 | 隐私 | 资料不足，不单独成页。官方只称 APASS 把隐私保护嵌入执行过程、授权可随时撤销；光锥智能称灵光授权比 Today AI 克制；林怿认为广告会损害用户信任。是否用于训练、保存期限、导出删除、群聊中他人信息的处理都没有资料（[官方发布]({{< relref "/docs/lingguang/sources/official/2026-10-27-ant-group-lingguang-2-0" >}})、[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})） |

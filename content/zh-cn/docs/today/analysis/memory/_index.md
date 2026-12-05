@@ -3,7 +3,7 @@ title: "Today AI：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   记忆是 Today 的核心卖点：官方称「活记忆」存为可读、可改、可删的结构化条目，所有交互放在单一长对话里。实测中跨周记忆有效，但也出现归纳不准；团队把长期积累的上下文视为主要壁垒，同时承认它「不是绝对的壁垒」。
 ---
@@ -55,9 +55,11 @@ Founder Park 实测国内版：左侧只有一个对话页，看不到会话列�
 
 11 月的两篇同题实测补充了国内版的情况。光锥智能记录 Today 索取日历、短信、本地文件、相册、应用使用时间等权限后生成数千字的个人画像，记下姓名、住址、App 使用时长；画像中有自相矛盾的推断（从凌乱的短信推断不爱整理，又从文件推断有清单感）；「鲜活记忆」页按日程、人物、偏好、目标分类，作者删除了一条误判的「爱规划」（[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）。霞光AI实验室描述的首次使用流程是先做问卷：至少连一个应用、设定称呼、给 AI 起名并选头像；授权日历后，Today 从抢演唱会门票、买火车票的历史日程推测兴趣；应用内另有把每天聊天整理成日记的 AI 日记（[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。K姐研究社称一句「关注 OPC 动态」立刻写入记忆并出现在之后的简报，英语学习进度自动更新进记忆，换设备、开新对话都能继续用（[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})）。
 
+鲸选AI 12-04 的同题实测（未写测试日期）让灵光与 Today AI 每天向作者提问以了解用户：Today AI「几乎问的都是工作方面的问题」，作者比作「面试官」，让它问生活方面时只问了一句；灵光问的几乎全是生活。作者据此把 Today AI 归为偏「个人助理」，灵光归为「管家型」（[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})）。这与二阶变量所说上下文偏办公的观察方向一致。
+
 ## 记忆作为壁垒
 
-团队自述称壁垒可能来自使用中沉淀的 Context，记忆技术上可以导出换产品，但摩擦成本高，这种 Context lock-in「不是绝对的壁垒」（[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})）。晚点访谈中受访者称长期使用积累的数据带来的切换成本是主要壁垒，并称个性化是主动化的前提，不是模型天然具备的，需要专门设计和训练（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。
+团队自述称壁垒可能来自使用中沉淀的 Context，记忆技术上可以导出换产品，但摩擦成本高，这种 Context lock-in「不是绝对的壁垒」（[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})）。晚点访谈中受访者称长期使用积累的数据带来的切换成本是主要壁垒，并称个性化是主动化的前提，不是模型天然具备的，需要专门设计和训练（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。有作者认为，记忆越多不一定越好，错误和过时的记忆反而会拖累服务，Today 的壁垒「不在存储，而在记忆的选择、更新和治理」（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。
 
 ## 资料缺口
 
@@ -73,3 +75,4 @@ Founder Park 实测国内版：左侧只有一个对话页，看不到会话列�
 - 媒体（11 月）：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})（画像、矛盾推断、删除记忆）；[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（首次使用问卷、AI 日记）；[智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})（Suki）。
 - 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（「鲜活的记忆系统」）。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（记忆写入实测）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})；[生活有变量]({{< relref "/docs/industry/sources/community/2026-10-30-shenghuoyoubianliang-big-tech-defense" >}})。
+- 社区（12 月）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（提问偏工作的同题实测）；[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（壁垒观点）。

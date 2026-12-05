@@ -3,7 +3,7 @@ title: "Manus Cue：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   Cue 仍没有公开的用户或收入数据，能看到的只有商店侧的间接指标：Google Play 下载量 11-20 超过 5 万、11-27 超过 10 万，美国 App Store 评分 4.8。资料中的其他数字都是 Manus 公司层面的。肖弘把 Manus 比作「卖电脑的生意」，Cue 的单项收费（号码、Cloud Computer）与此一致；它是 Manus 脱离 Meta 后推出的产品，被普遍看作 Muse 的直接对手。
 ---
@@ -28,6 +28,8 @@ description: >
 推断：Cue 的收费结构印证了这一点。App Store 内购里除了会员档位，还有按项收费的电话号码和 Cloud Computer（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）；也就是说，Cue 把「身份」和「电脑」都做成了可以单独售卖的资源。12-03 的内购列表又多出一项 65 美元的 Cloud Computer，号码地区也在调整（见[开放与价格]({{< relref "/docs/manus-cue/analysis/access-pricing" >}})）。
 
 中金认为独立型助手的外部模型、账户连接、电话与浏览器执行都会产生持续服务费用，抬升成本，建议聚焦高频、价值明确的场景（[中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。奇点研究社的看法相近：ARR「已经不再是这类公司的免死金牌」，智能体完成任务要大量调用模型，用户愿付的价格却不会无限涨，Token 成本比收入涨得快，这个生意就很难维系；Cue 在抢先体验期间是免费的（[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）。智能涌现引 WishSeen 的测算，通用、主动、强执行的助手每个用户每月成本至少 1000 元（[智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})，行业背景，不专指 Cue）。
+
+社区作者小易（11-29）从同一角度分析：Cue 每给智能体多发一样独立身份，Manus 就多担一份运营成本，号码和通话都要花钱，所以抢先体验免费，电话号码却要单独订阅、电话用量计入每周额度。作者的推断是，从现有设计看，Cue 有钱包、有扫码生成的商家智能体，「离交易抽成更近」（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）。资料中没有 Cue 抽成的官方说法。
 
 ## 公司背景：从 Meta 收购到恢复独立
 
@@ -55,7 +57,7 @@ AIX财经的口径是 Manus 年化收入 4 亿到 5 亿美元、估值约 40 亿
 
 反面的评价来自 Rank Agents：编辑在 10-24 撤回了推荐，理由是数据规则沿用 Manus 的通用政策，公司在 2026 年两度易主，「谁能访问我的数据、在什么规则下」不清楚（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})，见[隐私]({{< relref "/docs/manus-cue/analysis/privacy" >}})）。
 
-中金把 Cue 与 Instinct 归为「独立型助手」，与 Muse、Gemini Spark、Dots 等平台型助手相对：独立助手缺少有足够流量的获客入口，需要通过明确成果建立首次信任，服务和工具调用受平台授权限制（[中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。
+中金把 Cue 与 Instinct 归为「独立型助手」，与 Muse、Gemini Spark、Dots 等平台型助手相对：独立助手缺少有足够流量的获客入口，需要通过明确成果建立首次信任，服务和工具调用受平台授权限制（[中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。小易的看法相近：创业公司没有现成的账户和订单，Cue 只能靠给智能体发独立身份另找位置；扫码点单能覆盖哪些店，「覆盖面只能一家一家去谈」，连接器开放到哪一步，Cue 就只能办到哪一步（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）。亨利笔记（10-08）则把同日发布的两款分层看待：Manus 2.0 是执行层，Cue 是建在 Manus 基础设施上的「身份层」（[亨利笔记：AI 的云端身体]({{< relref "/docs/industry/sources/community/2026-10-08-henry-chatgpt-to-muse-cloud-body" >}})）。
 
 肖弘透露 Cue 的宣传视频是用 Manus Studio 写成代码再转成视频，不是视频模型生成的（据[财经涂鸦]({{< relref "/docs/manus-cue/sources/media/2026-09-29-caijingtuya-xiaohong-on-cue" >}})转述），可以看作 Cue 与 Manus 本体产品之间的相互展示。
 
@@ -87,3 +89,5 @@ AIX财经的口径是 Manus 年化收入 4 亿到 5 亿美元、估值约 40 亿
 - [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})：商店评分与下载量、撤回推荐
 - [Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})：下载量 10 万、日本榜单、「个人向胜负手」
 - [奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})：融资细节、Token 成本观点
+- [小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})：独立身份的运营成本、「离交易抽成更近」、商家覆盖要逐家谈
+- [亨利笔记：AI 的云端身体]({{< relref "/docs/industry/sources/community/2026-10-08-henry-chatgpt-to-muse-cloud-body" >}})：执行层与「身份层」的划分

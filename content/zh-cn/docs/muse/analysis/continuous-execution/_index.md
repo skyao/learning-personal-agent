@@ -2,8 +2,8 @@
 title: "Meta Muse：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-05
 description: >
   Muse 在用户关闭应用后仍按计划、随事件在云端工作，用户侧有提醒、周期任务、位置提醒、目标、想法和 Spaces；调度器在虚拟机之外，写操作仍逐次等批准。定时类任务的实测较稳，主动消息的控制偏弱，11 月出现了未经请求的幻觉消息和自主代理过界的案例。
 ---
@@ -92,7 +92,8 @@ Spaces 的后台刷新频率、连接中断时如何处理，Meta 都没有说�
 - **Spaces 看板能自己保持更新。** 一位小企业用户用一句话让 Muse 建了「未付发票看板」，连接应用后，看板在两周测试中一直自行更新；作者称这是「搭小型跟踪器最简单的免费方式」（[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。
 - **多步工作可以连续跑完。** 日本用户让 Muse 从 Gmail 检索、读 Drive 备忘、在 Docs 新建介绍文，约 6 分钟走通，只在发送和移动文件时停下请求确认；作者只做了一次（[Gmail 到 Docs 全程实测]({{< relref "/docs/muse/sources/community/2026-12-01-gmail-drive-docs-workflow" >}})）。
 - **离开期间做了什么，很难事后核查。** 社区作者指出，对重复出错的定时任务没有撤销，Meta 文档也没有说明怎样审计用户离开期间的动作（[撤销梯子]({{< relref "/docs/muse/sources/community/2026-11-28-muse-undo-button-what-you-cant-take-back" >}})）。另一篇推断，账户主人去世后，定时任务、提醒、监控会继续跑，需批准的动作会停住，被授予「始终允许」的动作则照常执行（[数字遗产：死后仍在工作]({{< relref "/docs/muse/sources/community/2026-11-28-muse-digital-estate-agent-keeps-working" >}})，没有真实案例）。
-- **主动巡检是成本旋钮。** 36 氪称常驻型智能体普遍每隔几个小时在后台唤醒，检查邮件、日历和业务系统；巡检越频繁越像管家，成本也越高（[ICT 厂商先赚到钱]({{< relref "/docs/industry/sources/media/2026-10-23-ict-vendors-profit-agent-wave-36kr" >}})）。
+- **主动巡检是成本旋钮。** 36 氪称常驻型智能体普遍每隔几个小时在后台唤醒，检查邮件、日历和业务系统；巡检越频繁越像管家，成本也越高（[ICT 厂商先赚到钱]({{< relref "/docs/industry/sources/media/2026-10-23-ict-vendors-profit-agent-wave-36kr" >}})）。小易一文转述扎克伯格承认 Muse 短期内算力很贵、Meta 计划明年把成本效率提升 10 倍以上，并认为 Muse 以后能在后台替用户「查多勤」，要看这一步能否做到（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）。
+- **一位中文用户的日常用法。** 作者称简报看板会持续跟踪他问过一次的话题，如各大厂的 AI 情报、3D 打印机周边资讯，「我问过一次他会持续跟踪」；他还让 Muse 每周盯机票、查邮箱取消订阅垃圾邮件，并用「定时扫」邮件的方式触发订单处理流程（见[交互渠道]({{< relref "/docs/muse/analysis/channels" >}})）（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})）。这是单个用户的自述，没有日期和截图，也没有说明失败情况。
 
 ## 资料缺口
 
@@ -132,6 +133,8 @@ Spaces 的后台刷新频率、连接中断时如何处理，Meta 都没有说�
 - [Tuya 智能家居 Skill]({{< relref "/docs/muse/sources/community/2026-11-12-tuya-cloud-devices-skill" >}})、[智能家居接入]({{< relref "/docs/muse/sources/community/2026-11-20-muse-smart-home-tuya-skill" >}})：智能家居事件触发的限制。
 - [同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})、[Gmail 到 Docs 全程实测]({{< relref "/docs/muse/sources/community/2026-12-01-gmail-drive-docs-workflow" >}})：Spaces 看板两周自行更新；多连接器工作连续跑完。
 - [撤销梯子]({{< relref "/docs/muse/sources/community/2026-11-28-muse-undo-button-what-you-cant-take-back" >}})、[数字遗产：死后仍在工作]({{< relref "/docs/muse/sources/community/2026-11-28-muse-digital-estate-agent-keeps-working" >}})：定时任务没有撤销；账户主人去世后的推断。
+- [小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})：后台巡检频率取决于算力成本的观点。
+- [山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})：中文用户的简报看板、盯机票与邮件触发流程。
 
 实测
 

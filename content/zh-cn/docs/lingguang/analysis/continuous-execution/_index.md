@@ -2,8 +2,8 @@
 title: "蚂蚁灵光：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-05
 description: >
   「帮我管」是灵光 2.0 的核心：用户交代一件事，灵光自己定检查频率和提醒时点，在云端持续盯价格、汇总群消息、出周报，有变化时通知。截至 2026-12-03，托管多停留在「盯着和提醒」；CTO 林怿称主动提醒只做到三层中的第一层加少量第二层，「整体可能太保守了」。实测中定时与盯价大多按时发生，但仍没有一个月以上的长期记录和完成率数据。
 ---
@@ -52,6 +52,7 @@ description: >
 | 演唱会票务 | 票务官宣 10:05 发出，灵光通知 10:34 送达；多源交叉确认，自动关联多位艺人的动态 | [OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}}) |
 | 自动续费 | 用户让灵光翻两年账单找自动续费，并设每半个月查一次 | [华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}}) |
 | 钉钉班级群 | 双职工家长让灵光盯班级群、整理老师通知成待办，再调用米家打印机打印复习资料 | [华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}}) |
+| 视频平台云包场 | 每天推送可抢的云包场，列出剧目、时间、余座；作者称五款产品中只有灵光和小微完成了一两步（12-04 发表，未写测试日期） | [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) |
 
 晚点引产品经理寺二列出的后台用例：把第三方小程序优惠券与订票服务组合规划最便宜的出行方案，减肥、读书打卡，跟进孩子三年级数学竞赛进度，规划 12 月 6 日搬家买行李箱的每个节点（[晚点：托管量]({{< relref "/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric" >}})）。这些是团队转述的用例，不是独立实测。
 
@@ -69,6 +70,7 @@ description: >
 
 - AI沃茨称到点了它「恨不得把所有的都推到我面前」（[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})）；光锥智能称灵光「也会每天主动跟进度」，但整体是「克制的管家」（[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）。
 - 霞光AI实验室称 Today AI 每天主动发早晚简报和问候，「相比灵光完全依赖用户发起指令」（[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。这与其他实测中灵光主动推送价格和提醒的记录不一致，可能是该文没有创建长期事务。
+- 鲸选AI 12-04 的五款国内产品同题实测（未写测试日期）中，作者让各产品每天推送行业资讯日报，灵光在指令后推送；作者称灵光安排提醒「的开始都是我设置的」，判断其「底层逻辑还是被动执行」，对比小豆未经设置就主动推送、Today AI 的早晚报开启即有（[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})）。这与霞光AI实验室的判断方向一致，与 AI沃茨「我可没让它定时」的天气提醒案例不同；差别可能在于任务是否由用户先交代。
 - OFweek 的记账实测中，灵光看到购物截图后先追问「购物金」是否计入本周支出，作者认为涉及资金和不可逆变化的事应先征得同意，灵光的做法合适（[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})）。
 
 华尔街见闻和 21世纪经济报道把灵光的路线概括为「记得住、盯得住、办得了」对应三个授权层级，「先让它读，再让它盯，最后才让它办」：先开放账单分析、航班盯盘、价格监控等只读场景，再开放订咖啡、叫车、改日程等轻执行，涉及支付和发消息的最后一步交回用户（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})）。
@@ -93,4 +95,5 @@ description: >
 - 官方：[官方发布]({{< relref "/docs/lingguang/sources/official/2026-10-27-ant-group-lingguang-2-0" >}})、[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})，主动跟进的官方描述与示例。
 - 媒体：[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})，事务生命周期与主动边界；[智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})、[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})、[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})，持续任务实测；[36氪]({{< relref "/docs/lingguang/sources/media/2026-10-27-36kr-lingguang-2-china-muse" >}})，用户确认的例子。
 - 社区：[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})、[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})，自定频率与每日汇报；[特工宇宙：内测]({{< relref "/docs/lingguang/sources/community/2026-10-13-tegongyuzhou-beta-hands-on" >}})，内测期的长期任务。
+- 新增（2026-12-05）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})，云包场推送与被动执行的同题实测。
 - 新增（2026-12-04）：[雷峰网：300 万]({{< relref "/docs/lingguang/sources/media/2026-11-11-leiphone-3-million-tasks" >}})，官方对「帮我管」的描述；[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})，林怿的三层提醒；[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})、[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})，持续任务实测；[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，与 Today AI 的主动性对照；[晚点：托管量]({{< relref "/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric" >}})、[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，团队用例、「先读再盯后办」与推送调优；[中国テック番犬]({{< relref "/docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention" >}})，托管停留在提醒阶段的判断。

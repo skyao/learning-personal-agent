@@ -3,14 +3,14 @@ title: "Meta Muse：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   Muse 在用户规模和智能体流量、订单份额上领先同类，但官方只公布过「超过 1000 万人设置」和 12 月初经 TechCrunch 转述的「月活超过 1000 万」；黑五、网络周多家监测商称 Muse 占智能体订单或请求的一半到七成，而智能体订单不足全部购买的 1%；收入押在向商家收取交易费上，费率与开始时间未公布，第三方估算的单用户成本高于订阅价，商家一侧的成交量仍小。
 ---
 
 ## 概要
 
-- 官方规模数字只有一组：据 Meta 2026-10-21 Q3 财报电话会，上线约六周美加超过 1000 万人「设置」了 Muse，约 25% 在任意一天使用，超过四分之一的周活跃用户用它购物，平均每单超过 200 美元。媒体常写成「1000 万用户」「1000 万下载」，第三方的下载和日活估算相差很大。12-01 TechCrunch 转述 Meta，Muse 月活超过 1000 万；12-03 的 Charm 稿称「数百万人」在用。第三方数字在 11 月底集中出现：J.P. Morgan 称下载破 2000 万，Evercore ISI 称日活（地域与范围未注明）从 10 月初的 210 万增至 11 月下旬的 520 万，但第 8 周留存仍在下滑。Meta 仍没有公布付费人数和收入。
+- 官方规模数字只有一组：据 Meta 2026-10-21 Q3 财报电话会，上线约六周美加超过 1000 万人「设置」了 Muse，约 25% 在任意一天使用，超过四分之一的周活跃用户用它购物，平均每单超过 200 美元。媒体常写成「1000 万用户」「1000 万下载」，第三方的下载和日活估算相差很大。12-01 TechCrunch 转述 Meta，Muse 月活超过 1000 万；12-03 的 Charm 稿称「数百万人」在用。第三方数字在 11 月底集中出现：J.P. Morgan 称下载破 2000 万，Evercore ISI 称日活（地域与范围未注明）从 10 月初的 210 万增至 11 月下旬的 520 万，但第 8 周留存仍在下滑；中文社区文章还转引 Similarweb 11 月中旬的单日日活峰值 1024 万。购物比例在各家转述中的分母和「200 美元」的含义也不一致。Meta 仍没有公布付费人数和收入。
 - 增长很大程度来自 Meta 自己的分发：据 Sensor Tower，Meta 10 月把约 39% 的广告投放支出用于推广 Muse；Apptopia 称 95% 的 Muse 用户也是 Facebook 用户。多家机构观察到首日留存高、两周后低于 ChatGPT。
 - 在智能体一侧份额领先，黑五再次印证：HUMAN 称 10 月 Muse 占其观测智能体请求的 59%；黑五前后 Forter 称 Muse 占其网络智能体订单的 52%–53%，Accertify 称约七成，DataDome 称占智能体流量 53%、结账请求 49%–58%。但商家一侧绝对量仍小：Accertify 称智能体订单不足全部购买的 1%，Uber、DoorDash、eBay、希尔顿等称智能体订单「几百」「微不足道」。
 - 收入路线是「大部分免费 + 订阅 + 向商家收交易费」，扎克伯格称交易费最终可能超过广告业务，但费率、由谁支付、何时开始都未公布；Shopify 称 Meta 直接结账目前「不涉及任何费用」。广告的说法不一：有转述称 Wang 说「没有广告计划」，CNBC 引匿名高管称最终会在 Muse 信息流投广告，11-24 Meta 已向广告主开放「看广告后由 Muse 跟进」的测试。
@@ -40,18 +40,29 @@ Meta 官方口径出自 2026-10-21 的 Q3 财报电话会。准备稿的说法�
 | 月活超过 1000 万 | Meta，经 TechCrunch 12-01，[Charm 开售与规格核查]({{< relref "/docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone" >}}) | 官方说法的转述，月活而非日活 |
 | 「数百万人」在用 | Charm 发布稿，[Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}}) | 官方，无具体数字 |
 | 周活跃用户中超过 25% 用它购物 | 扎克伯格，经路透社，[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}}) | 与 Q3 电话会口径相近 |
+| 两个多月全球下载突破 2000 万；11 月中旬日活估算从数百万到 1000 万左右不等，Similarweb 单日峰值 1024 万 | Sensor Tower、Similarweb，经 [具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}}) | 第三方估算，文中未说明日活的地域与应用、网页范围 |
+| 美加 22 天下载超过 500 万 | 「据报道」，参考资料列 TechCrunch、PPC Land，经 [Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}}) | 社区转述，未注明具体报道与时点 |
+| 11 月「海外的 Muse 环比增长 83.10%，稳占全球增速第一」 | 「AI产品榜·应用榜」，经 [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) | 未注明榜单出处，也未说明统计的是下载、访问还是活跃用户 |
 
 Evercore 同一份笔记还称：到第 8 周留存仍在下滑，而 ChatGPT 大致稳定；两个月后仍回来的用户约十分之四；日下载回到约 60 万次，约为 10 月多数时间的两倍（[日活 520 万人]({{< relref "/docs/muse/sources/community/2026-12-01-muse-dau-52m" >}})）。社区核查提醒，Evercore 的 520 万日活与 Meta 的 1000 万月活、Q3 的「1000 万设置、约 25% 日常使用」是三种口径，不能互相换算（[日活 520 万人]({{< relref "/docs/muse/sources/community/2026-12-01-muse-dau-52m" >}})、[Charm 开售与规格核查]({{< relref "/docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone" >}})）。
 
 推断：从 10 月中的约 1000 万下载到 11 月底的约 2000 万下载，再到 520 万日活，各方数字都指向 11 月仍在增长，其中一部分与日本、新加坡、墨西哥、澳大利亚、英国相继上线和黑五有关；但没有一组数字来自 Meta 的完整披露，留存下滑也说明增长主要靠新增。
 
-明一的文章把「日活超 250 万、两周留存 23%」写成 Q3 电话会披露的数字（[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})），而 Z Finance 注明这组数字出自 Sensor Tower（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。这里以 Sensor Tower 为准。有作者用 25% 乘以 1000 万推算日活约 250 万，并注明这是自己的算术，不是 Meta 的数字（[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。
+明一的文章把「日活超 250 万、两周留存 23%」写成 Q3 电话会披露的数字（[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})），而 Z Finance 注明这组数字出自 Sensor Tower（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。这里以 Sensor Tower 为准。有作者用 25% 乘以 1000 万推算日活约 250 万，并注明这是自己的算术，不是 Meta 的数字（[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）；12-05 王安江一文做了同样的推算，注明「非官方 DAU」，并拿它与微信小微的 3000 万日活对照，作者自己也说两者口径不完全可比（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。
+
+购物比例的转述口径各不相同，分母和「200 美元」的含义都不一致，资料中没有电话会原文可供判断：
+
+- Q3 准备稿：超过四分之一的使用者用于购物，平均购买金额超过 200 美元（[Muse 是怎么赚钱的]({{< relref "/docs/muse/sources/community/2026-11-28-emma-muse-monetization" >}})、[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）；
+- 路透社转述扎克伯格：周活跃用户中超过 25% 用它购物（[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})）；
+- 小易：购物是最热门的用途之一，「用它买东西的人里，超过四分之一的平均客单价在 200 美元以上」（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）；
+- 具体深刻：电话会披露「当时美加早期周活中已有超四分之一使用过购物功能」（[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})）；
+- 王安江：「超过四分之一的用户在通过它购物」，且「活跃购物用户中有超过四分之一平均客单价超过 200 美元」（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。
 
 下载榜方面：GameQuant 统计 Muse 从 9-18 到 10-19 连续 32 天居美国 App Store 免费榜第一（[连续 32 天榜首]({{< relref "/docs/muse/sources/media/2026-11-05-muse-32-days-top-app-store" >}})）；TechCrunch 称它是上线头 40 天美国下载过 1000 万的 12 款应用之一（[上线手表双平台]({{< relref "/docs/muse/sources/media/2026-11-10-techcrunch-muse-apple-watch-wear-os" >}})）；10-28 Appfigures 榜单上，Muse 在日本、加拿大、新加坡排第一（[Muse 四市场超 ChatGPT]({{< relref "/docs/muse/sources/media/2026-10-28-allthingsmuse-app-store-four-markets" >}})）。FoxData 估算截至 10-29 当周美国 App Store 下载量 Muse 约 94.2 万次、ChatGPT 约 55.6 万次，但这只限苹果美国商店，美国 Google Play 上仍是 ChatGPT 领先（[Muse 下载量超 ChatGPT]({{< relref "/docs/muse/sources/media/2026-11-04-muse-out-downloads-chatgpt" >}})）。
 
 ## 增长靠 Meta 的分发与投放，留存衰减较快
 
-- **投放。** 据 Sensor Tower，Meta 9 月把约 23%、10 月把约 39% 的广告投放支出用于推广 Muse；Sensor Tower 认为广告可能抬高了增长（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})、[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。AppGrowing 统计 Muse 自 9-08 起累计投放超过 2 万条广告（[AppGrowing：买量逻辑变了]({{< relref "/docs/industry/sources/community/2026-10-28-appgrowing-user-acquisition" >}})）。
+- **投放。** 据 Sensor Tower，Meta 9 月把约 23%、10 月把约 39% 的广告投放支出用于推广 Muse；Sensor Tower 认为广告可能抬高了增长（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})、[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。AppGrowing 统计 Muse 自 9-08 起累计投放超过 2 万条广告（[AppGrowing：买量逻辑变了]({{< relref "/docs/industry/sources/community/2026-10-28-appgrowing-user-acquisition" >}})）。Alpha Flow 一文「据报道」称 Meta 一度把每天最多 50% 的站内自有广告位给了 Muse，作者认为 Muse 的获客成本因此还包括这些广告位本可卖出的收入（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）。
 - **导流。** Apptopia 称 95% 的 Muse 用户也是 Facebook 用户（[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）；路透社称 Muse 面向 Facebook、Instagram、WhatsApp 的 36 亿多用户推广（[路透：Muse 安全事故]({{< relref "/docs/muse/sources/media/2026-11-18-muse-early-safety-mishaps-surface" >}})）。社群估算 Meta 旗下应用导流贡献约 60%–70%，没有给出原始出处（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。
 - **留存。** 雷峰网引 Sensor Tower，Muse 次日留存接近 ChatGPT 的两倍，但第 8 到 9 天被反超（[雷峰网：Muse 与 OpenClaw]({{< relref "/docs/muse/sources/media/2026-10-23-leiphone-muse-openclaw-lineage" >}})）。社群转述 Sensor Tower：第 1 天打开率高于 ChatGPT，第 14 天低于 ChatGPT（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。Similarweb 的美国 Android 数据显示，9 月安装用户第 14 天留存 23.7%（[AI应用与大模型：三家对比]({{< relref "/docs/industry/sources/community/2026-11-01-aiyingyong-grok-muse-dots" >}})）。
 
@@ -98,7 +109,7 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 
 **交易费。** 扎克伯格在 9 月 Connect 上称，Muse 在大量令牌范围内免费，随时间推移「通过从交易中收取少量费用来获利」（[TechCrunch：Connect 上的 Muse]({{< relref "/docs/muse/sources/media/2026-09-23-techcrunch-everything-new-muse" >}})）。在 Q3 电话会上，他称 Meta 要构建按 Muse 促成的交易收取手续费的商务工具，负担预计落在商家一侧（[Muse 是怎么赚钱的]({{< relref "/docs/muse/sources/community/2026-11-28-emma-muse-monetization" >}})）。据 WIRED，他还预测这部分收入最终会超过公司的广告业务（[WIRED：颠覆尚未发生]({{< relref "/docs/muse/sources/media/2026-10-31-wired-muse-commerce-reality-check" >}})）。三方面都没有公布：费率、适用商家、开始时间（[Muse 是怎么赚钱的]({{< relref "/docs/muse/sources/community/2026-11-28-emma-muse-monetization" >}})、[大厂期待 Muse 时刻]({{< relref "/docs/muse/sources/media/2026-10-27-36kr-muse-moment" >}})）。Shopify 帮助页称，在 Meta 直接结账中销售目前「不涉及任何费用」（经 [英国上线与追踪盲区]({{< relref "/docs/muse/sources/media/2026-11-12-muse-uk-affiliate-pixels-blind" >}})）。旅行方面，Meta 高管 Bhatia 称变现方式尚未决定，优先事项「首先是扩大采用和使用」（[Meta 高管谈 Muse 旅行]({{< relref "/docs/muse/sources/media/2026-11-13-meta-travel-integrations-bhatia" >}})）。
 
-**订阅。** 大部分功能免费，Power 每月 20 美元，Maximum 每月 100 美元（见 [开放与价格]({{< relref "/docs/muse/analysis/access-pricing" >}})）。CFO Susan Li 称以订阅为起点，有多条变现路径（[Muse 是怎么赚钱的]({{< relref "/docs/muse/sources/community/2026-11-28-emma-muse-monetization" >}})）。Meta 预计新的 AI 业务从 2027 年开始，通过订阅、交易、广告、企业产品贡献增量收入（[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})、[大厂期待 Muse 时刻]({{< relref "/docs/muse/sources/media/2026-10-27-36kr-muse-moment" >}})）。有行业访谈纪要估计，上线初期付费用户只有千人量级，Meta 未确认（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。
+**订阅。** 大部分功能免费，Power 每月 20 美元，Maximum 每月 100 美元（见 [开放与价格]({{< relref "/docs/muse/analysis/access-pricing" >}})）。CFO Susan Li 称以订阅为起点，有多条变现路径（[Muse 是怎么赚钱的]({{< relref "/docs/muse/sources/community/2026-11-28-emma-muse-monetization" >}})）。Meta 预计新的 AI 业务从 2027 年开始，通过订阅、交易、广告、企业产品贡献增量收入（[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})、[大厂期待 Muse 时刻]({{< relref "/docs/muse/sources/media/2026-10-27-36kr-muse-moment" >}})）。有行业访谈纪要估计，上线初期付费用户只有千人量级，Meta 未确认（[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。有社区作者认为，佣金随成交额增长，订阅档更像「一道限流阀」，挡住用量很大却不怎么下单的重度用户，这种收法会让 Muse 把力气花在购物上（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）。
 
 **广告。** 各方说法不一致：
 
@@ -107,7 +118,7 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 - MediaPost 报道，Meta 11-24 起在美加向广告主开放小范围 beta，研究 Muse 如何推动看广告后的用户行动（[Muse 跟进广告后行动]({{< relref "/docs/muse/sources/media/2026-11-24-mediapost-muse-post-ad-actions" >}})）。
 - 零售一侧的广告位之争已经公开化。据 Fortune 报道，亚马逊与 Meta 正在谈判解除对 Muse 的封锁，未决问题是搜索结果如何呈现、广告如何处理；双方都拒绝置评，各家报道都以 Fortune 为唯一来源（[亚马逊或解除 Muse 封锁]({{< relref "/docs/muse/sources/media/2026-11-25-techcrunch-amazon-muse-blockade-talks" >}})、[亚马逊 Muse 封锁谈判]({{< relref "/docs/muse/sources/community/2026-11-26-amazon-meta-muse-blockade-talks" >}})）。Digiday 称沃尔玛把智能体访问当作按自己条件分配的库存，业内预期会出现「赞助考量」式的广告机制（[沃尔玛与 Muse 的规矩]({{< relref "/docs/muse/sources/media/2026-11-24-walmart-muse-shop-on-its-terms" >}})）。
 
-推断：「无广告」说法只出自二手转述，而且早于 11 月 CNBC、MediaPost 的报道。从 11 月的资料看，Meta 至少在用 Muse 提升现有广告的转化，Muse 内部是否投放广告尚未定。交易费由商家支付时，推荐是否中立会成为问题（社区作者的质疑见 [token 计价不透明]({{< relref "/docs/muse/sources/community/2026-10-27-muse-token-price" >}})）。
+推断：「无广告」说法只出自二手转述，而且早于 11 月 CNBC、MediaPost 的报道。从 11 月的资料看，Meta 至少在用 Muse 提升现有广告的转化，Muse 内部是否投放广告尚未定。交易费由商家支付时，推荐是否中立会成为问题（社区作者的质疑见 [token 计价不透明]({{< relref "/docs/muse/sources/community/2026-10-27-muse-token-price" >}})；小易一文也提醒，Muse 比价时「绕不开和 Meta 有合作的商家」，[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）。
 
 ## 单用户成本高于订阅价（第三方估算）
 
@@ -121,7 +132,9 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 
 12 月的新资料又添了两组数字：36 氪转述的摩根士丹利模型（9-30 测算）在基准情景下，单个活跃用户每月约消耗 1.08 亿令牌，对应约 37.12 美元的直接服务支出，其中 GPU 推理 24.30 美元、CPU 沙箱与存储 12.82 美元（[ICT 厂商先赚到钱]({{< relref "/docs/industry/sources/media/2026-10-23-ict-vendors-profit-agent-wave-36kr" >}})）；Telegraph 写 Muse 对 Meta 的运行成本约每用户每月 31 英镑，但没有给出处（[记者实测 24 小时后卸载]({{< relref "/docs/muse/sources/community/2026-11-30-telegraph-muse-berlin-24-hours" >}})）。AWS 称 Muse 用了数千万个 Graviton 核心（[Muse 用 Graviton]({{< relref "/docs/muse/sources/media/2026-12-01-muse-aws-graviton-cores" >}})），36 氪据 Bernstein 等称智能体负载把算力需求推向 CPU，最先确定赚到钱的是卖算力的厂商（[ICT 厂商先赚到钱]({{< relref "/docs/industry/sources/media/2026-10-23-ict-vendors-profit-agent-wave-36kr" >}})）。
 
-另有社群讨论指出，Meta 旗下应用 2026 年 Q2 的每用户平均收入（ARPP）为 16.86 美元，即使 Muse 做到这个水平，也可能覆盖不了成本（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。CFO 在 Q3 电话会上称，随用户增长总服务成本上升（[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。据社区作者转述电话会，扎克伯格把 Muse 尚未全球上线的原因归于算力成本高（[语音化身设计分析]({{< relref "/docs/muse/sources/community/2026-11-18-voice-avatar-design" >}})）。
+另有社群讨论指出，Meta 旗下应用 2026 年 Q2 的每用户平均收入（ARPP）为 16.86 美元，即使 Muse 做到这个水平，也可能覆盖不了成本（[海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。CFO 在 Q3 电话会上称，随用户增长总服务成本上升（[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。据社区作者转述电话会，扎克伯格把 Muse 尚未全球上线的原因归于算力成本高（[语音化身设计分析]({{< relref "/docs/muse/sources/community/2026-11-18-voice-avatar-design" >}})）。中文社区文章转述，扎克伯格在财报会上承认 Muse 短期内算力很贵，Meta 计划明年把成本效率提升 10 倍以上（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）；王安江的写法是 Muse 要靠未来一年把算力效率提升 10 倍以上，才能在规模化后盈利（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。本库没有这句话的一手出处。
+
+具体深刻一文认为，独立 PA 做生活场景时，后台推理和云端沙箱成本是刚性的，而电商、打车与本地生活的分成都很薄，单靠生活代办难以覆盖服务成本；Muse 起量则依托自家社交入口与大规模广告投放（[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})）。
 
 推断：各家估算的假设差异很大（用量、GPU 单价），但多数结论都是成本高于 20 美元的订阅价。所以订阅本身难以支撑免费档，Meta 押注的是交易费和广告协同。Sources 节目也称扎克伯格在「送出大量算力」赢得市场，初创公司没有现成业务来补贴这种用量（[Sources：Zuckerberg 谈 Muse]({{< relref "/docs/muse/sources/media/2026-09-08-sources-zuckerberg-on-muse" >}})）。
 
@@ -139,7 +152,7 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 ## 战略意图：个人超级智能、Meta 的商家生态与算力
 
 - **定位。** Meta 称 Muse 是个人超级智能的「第一步」，面向全球数十亿人（[推出 Muse]({{< relref "/docs/muse/sources/official/2026-09-08-introducing-muse" >}})）。扎克伯格在 2026 年 7 月的 Q2 电话会上称，个人智能体将成为「下一波产品和收入线的基础」（经 [CNBC：Muse 发布报道]({{< relref "/docs/muse/sources/media/2026-09-08-cnbc-meta-pushes-into-personal-agents" >}})）。
-- **商家生态。** Muse for Small Business 与 Facebook 公共主页、Instagram 专业账户、Meta 广告账户打通（[Muse for Small Business]({{< relref "/docs/muse/sources/official/2026-09-29-muse-for-small-business" >}})）。Meta 称应用上有约 5 亿家自认是小企业的商家（[大厂期待 Muse 时刻]({{< relref "/docs/muse/sources/media/2026-10-27-36kr-muse-moment" >}})、[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。Poppy（Personal Agent Protocol）被 Meta 称为构建「Muse 网络」的方式之一（[Poppy 协议 1.0 发布]({{< relref "/docs/muse/sources/official/2026-11-13-poppy-personal-agent-protocol" >}})，见 [连接器]({{< relref "/docs/muse/analysis/connectors" >}})）。11 月 Muse 还进入 Facebook Marketplace 代卖商品，补上了卖家一侧（[Marketplace 代卖上线]({{< relref "/docs/muse/sources/media/2026-11-21-muse-sell-facebook-marketplace" >}})）。
+- **商家生态。** Muse for Small Business 与 Facebook 公共主页、Instagram 专业账户、Meta 广告账户打通（[Muse for Small Business]({{< relref "/docs/muse/sources/official/2026-09-29-muse-for-small-business" >}})）。Meta 称应用上有约 5 亿家自认是小企业的商家（[大厂期待 Muse 时刻]({{< relref "/docs/muse/sources/media/2026-10-27-36kr-muse-moment" >}})、[Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})）。Poppy（Personal Agent Protocol）被 Meta 称为构建「Muse 网络」的方式之一（[Poppy 协议 1.0 发布]({{< relref "/docs/muse/sources/official/2026-11-13-poppy-personal-agent-protocol" >}})，见 [连接器]({{< relref "/docs/muse/analysis/connectors" >}})）。11 月 Muse 还进入 Facebook Marketplace 代卖商品，补上了卖家一侧（[Marketplace 代卖上线]({{< relref "/docs/muse/sources/media/2026-11-21-muse-sell-facebook-marketplace" >}})）。有社区作者对照 CCIA 与 Morning Consult 11 月的调查（用过 AI 智能体功能的美国成年人里，交给它「后台做研究并汇报」的占 38%，「直接下单购买」只有 15%），认为 Muse 上购物最常见，是因为背后接着 Meta 的商家生态和支付连接，即「生态决定场景」（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。
 - **投入。** BBC 称 Meta 今年将支出 1450 亿美元，大部分用于 AI（[BBC 一周试用]({{< relref "/docs/muse/sources/media/2026-11-24-bbc-week-with-muse-uk-launch" >}})）。NVIDIA 宣布向 Meta 的股权融资投资 30 亿美元（[NVIDIA 深化 Muse 合作]({{< relref "/docs/muse/sources/media/2026-10-27-allthingsmuse-nvidia-muse-partnership" >}})）。Muse 的模型与产品团队合计不到 200 人（[Muse 是玩龙虾玩出来的]({{< relref "/docs/muse/sources/media/2026-10-12-36kr-wang-openclaw-origin" >}})）。
 
 推断：Muse 的商业价值对 Meta 来说不只是自身的订阅和交易费。它还把 Meta 的用户入口、身份、商家与广告账户串在一起，抢在亚马逊、Google 的购物入口之前。零售商的分化正说明这一点：亚马逊封锁并谈条件，沃尔玛按自己的条件开放 Agent Gateway。见 [连接器]({{< relref "/docs/muse/analysis/connectors" >}})。
@@ -152,7 +165,8 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 - Muse 内是否投放广告的官方说法（Wang「无广告」说法的原文；11-24 广告主 beta 的范围）。
 - 亚马逊谈判的结果；Fortune 以外的独立来源。
 - Forter、HUMAN、DataDome、Accertify 的方法说明与样本规模；Muse 在黑五、网络周促成的实际成交额。
-- Q3 财报电话会的一手记录（目前只有 Motley Fool 记录稿和各家转述）。
+- Q3 财报电话会的一手记录（目前只有 Motley Fool 记录稿和各家转述）；购物比例原话的分母与「200 美元」的含义；「明年成本效率提升 10 倍以上」的出处。
+- Similarweb 日活峰值 1024 万的统计范围；「AI产品榜·应用榜」83.10% 环比增长的指标与出处。
 
 ## 主要资料
 
@@ -190,3 +204,4 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 - [黑五智能体订单过半]({{< relref "/docs/muse/sources/community/2026-11-30-emma-muse-shopping-black-friday" >}})：黑五 Forter 份额与零售商划线。
 - [B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：a16z 的智能体购物数据与方法限制。
 - [Zocdoc 医疗预约接入]({{< relref "/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking" >}})、[Zocdoc 与没有网站的世界]({{< relref "/docs/muse/sources/media/2026-12-03-decoder-zocdoc-world-without-websites" >}})：Zocdoc 的智能体预订增长与访谈。
+- [小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})、[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})、[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})、[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})、[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})：12 月中文社区文章中的购物比例转述、2000 万下载与 Similarweb 日活峰值、广告位投入、「生态决定场景」与订阅「限流阀」等观点。

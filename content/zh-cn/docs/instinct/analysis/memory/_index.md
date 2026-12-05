@@ -2,8 +2,8 @@
 title: "Instinct：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-05
 description: >
   Instinct 接入邮件、日历、位置、金融账户和购物记录，记忆是一套按日整理、用 git 管理、靠关键词检索的文本文件；显式回忆表现尚可，隐式个性化和遗忘是短板，断开服务不等于删除数据。
 ---
@@ -72,7 +72,7 @@ description: >
 ## 跨渠道与跨用户的上下文
 
 - **跨渠道。** 数位時代实测，iMessage 与 WhatsApp「两边共用同一份记忆」（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）；作者按「四项测试」判断，一切都在同一个连续对话串里（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。
-- **跨用户。** 创始人称可信网络（Trusted Person）让他人把日历、邮件片段按关系开放给用户的 Instinct，带「信任权重与细粒度访问边界」（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；30 天实测的用户称她的 Instinct 能与丈夫的 Instinct 协调（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。
+- **跨用户。** 创始人称可信网络（Trusted Person）让他人把日历、邮件片段按关系开放给用户的 Instinct，带「信任权重与细粒度访问边界」（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；30 天实测的用户称她的 Instinct 能与丈夫的 Instinct 协调（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）；一位中文用户称借两人互联的 Instinct 问到了同事的近况（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})）。
 - **群聊。** 官方称群聊里的 Instinct「只知道群聊里的内容」，不知道任何人的账户，需要个人信息时经个人 Instinct 并先确认（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。详见 [交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})。
 
 ## 资料缺口
@@ -104,3 +104,4 @@ description: >
 - [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})、[搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})：条款中的数据保留与删除。
 - [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})：Plaid 金融数据接入。
 - [旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})：基准测试中的档案复用与持久上下文。
+- [山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})：互联的 Instinct 之间传递他人近况。

@@ -2,8 +2,8 @@
 title: "Claude Duet：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-05
 description: >
   Claude Duet 的「主动」由每天的晨报、每天数次的巡检（Check-in）和用户用自然语言排定的定时任务构成，按计划运行而不由事件触发；用户等待批准期间它先做完其余部分。11 月的实测显示它善于发现问题、能稳妥地等用户回来，但不是实时告警，无人回应时会自行暂停，执行已排定的任务时也不一定先问。
 ---
@@ -45,6 +45,8 @@ description: >
 - 找找AI 的结论是，Duet 的「自主」更像「周期性扫描 + 草稿生成」，不是实时告警工具（[找找AI：一周邮箱]({{< relref "/docs/claude-duet/sources/community/2026-11-20-zhaozhaoai-duet-email-week" >}})）。
 - Kushal Banda 建议，不能错过的截止日期另设日历提醒，因为检查「按计划运行，而不是在邮件到达时运行」（[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})）。
 - DEV Community 的作者称「主动」不等于「实时」，不要把它当任何时间敏感事项的告警系统（[DEV：先开口的控制权]({{< relref "/docs/claude-duet/sources/community/2026-11-14-devto-claude-duet-control" >}})）。
+
+巡检间隔与成本的关系，有作者从商业角度分析：后台唤醒频次一旦失控，单用户推理成本很容易超过常规 20 美元的个人月费，因此各家要么限制巡检频次（文中举 Duet「每数小时查一次账户」为例），要么给重度用户定更高的档位（[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})）。这是作者的推断，文中没有给出 Duet 的实际推理成本。
 
 Zoya Vasquez 还发现，Duet 的定时任务不能使用与其他应用的自定义连接，所以它做不了她的催款工作（[Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）；TechRounder 认为这一说法缺一手来源，视为未证实（[TechRounder：信息防火墙]({{< relref "/docs/claude-duet/sources/community/2026-10-22-claude-duet-information-firewall" >}})）。
 
@@ -97,3 +99,4 @@ Kushal Banda 据此给出的用法是：只交两类工作，一类是纯观察�
 - 官方：[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})（晨报、巡检、定时任务、排定任务不一定先问）、[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})（巡检间隔与用量）、[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})（等待批准）、[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})（例程的审批防护）
 - 媒体：[The Verge 一周实测]({{< relref "/docs/claude-duet/sources/media/2026-11-13-theverge-claude-duet-hands-on" >}})（一周实测）、[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})
 - 社区：[AgentConnect：路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})（Scheduled 默认配置）、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（九日定时任务实测、自行暂停）、[Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})（不实时、等用户回来）、[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})（未经确认创建定时任务）、[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})（发现与完成、用户习惯）、[找找AI：一周邮箱]({{< relref "/docs/claude-duet/sources/community/2026-11-20-zhaozhaoai-duet-email-week" >}})（一周邮箱）、[Mike Murphy：设置指南]({{< relref "/docs/claude-duet/sources/community/2026-11-25-claude-duet-setup-guide" >}})、[AI超元域：实测复盘]({{< relref "/docs/claude-duet/sources/community/2026-10-29-claude-duet-workflow-review" >}})、[Zapier 上手实测]({{< relref "/docs/claude-duet/sources/community/2026-11-04-zapier-what-is-claude-duet" >}})、[Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}})、[DEV：先开口的控制权]({{< relref "/docs/claude-duet/sources/community/2026-11-14-devto-claude-duet-control" >}})、[Claire Vo 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-26-chatprd-claire-vo-duet-review" >}})、[Aakash 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-31-aakash-claude-duet-review" >}})、[Alarcon：第一天]({{< relref "/docs/claude-duet/sources/community/2026-10-29-chris-alarcon-first-day" >}})
+- 2026-12-05 补充：[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})（巡检频次与推理成本的商业分析）。

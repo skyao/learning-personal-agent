@@ -2,8 +2,8 @@
 title: "蚂蚁灵光：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-05
 description: >
   实测评价比较一致：账单分析、盯价、票务追踪、日程整理、群消息汇总做得好；付款、下单、对外发消息、淘宝和多数超级 App 做不到。新一轮实测记录了「时而惊艳、时而掉链子」的具体例子：自动续费一漏一误、出差被判为休闲、闹钟只设单次。灵光负责人承认长程任务不保证每次成功，并算过十步任务约 74% 的整体成功率。仍没有官方完成率和一个月以上的长期数据。
 ---
@@ -25,6 +25,7 @@ description: >
 - 比价的中立性：同一问题灵光比对京东和淘宝（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。
 - 信息监控：OFweek 一周实测中，演唱会票务 10:05 官宣，灵光 10:34 送达通知，信源覆盖官方票务与工作室渠道并多源交叉确认（[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})）。
 - 日程：三次对话零返工输出日程看板，并主动发现两条提醒规则的冲突、给出兼容方案（[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})）。
+- 鲸选AI 12-04 的五款国内产品同题实测（作者未署名，未写测试日期与灵光版本）：梳理最近三个月支付宝账单并做收支与分类统计，途中普通账单查询的参数出了问题，灵光没有中断，也没有反复向用户确认，继续完成任务；每天推送可抢的云包场；连接手机「健康」App 同步 Apple Watch 数据，生成可保存的健康报告，配可视化图表、可点击查看具体数据，小豆只有文字（[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})）。
 - 场景实测：APPSO 把宠物保单、双十一算价、周末出游交给灵光，都顺利完成（[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})），文中没有失败案例，场景由作者自选。
 
 ## 做不到的部分
@@ -40,6 +41,9 @@ AI故事计划列出：暂不支持阿里邮箱，不能从亲情号转账，不
 | 会议总结 | 抓到任务但漏掉一个，时间表偏局促 | [光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}}) |
 | 读短信 | 连续读取 3 次才找到运营商回复 | [光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}}) |
 | 「明天 14:05」抢票闹钟 | 只设单次闹钟，没意识到可能当天就响；质疑后给出 App 内提醒等替代方案 | [霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}}) |
+| 买瑞幸咖啡 | 跳出「安全凭证储存」，要求填写密钥，作者未能下单 | [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) |
+| 护肤品跨平台比价 | 没有连接购物平台，需登录、没有底层数据，只按网页预估做了价格对比图，跳转链接还要登录 | [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) |
+| 查 682 路公交发车时间（已连高德） | 表明拿不到高德地图的实时车辆定位，只给了线路现状；同题中小微调用实时公交小程序给出到站时间 | [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) |
 
 光锥智能的概括是「执行时而惊艳、时而掉链子」（[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）；霞光AI实验室称灵光「AI 听懂了『设定闹钟』，却没搞明白『明天抢票不能错过』」，执行不完整，需要用户收尾（[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。
 
@@ -65,6 +69,7 @@ Z Finance 让灵光做慕田峪长城攻略，得到完整时间表并能一键�
 | 霞光AI实验室 | 「工具型」个人 Agent，听得懂上下文、受阻时给替代方案，执行不完整 | [霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}}) |
 | OFweek | 一周实测总体正面，标题称灵光「靠『管事』打了一场口碑翻身仗」；短板是提醒默认在 App 内、高频应用缺席 | [OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}}) |
 | 银杏科技 | 长程任务步骤越多，断点与误差越容易被放大 | [银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}}) |
+| 鲸选AI | 「发展最贴近个人Agent理念」，属「管家型」；但「不是插件应用越多越好，是到底能不能方便用户使用更关键」 | [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) |
 
 厂商一侧的说法：林怿称长程复杂任务不保证每次成功，有时搜索失败或超时，「可靠性是最底层的要求」（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）；蔡伟算过一笔账，一个十步任务单步成功率 97% 时，整体成功率只有约 74%，用户的信任建立得慢、毁掉一次就够（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})）。
 
@@ -86,4 +91,5 @@ Z Finance 让灵光做慕田峪长城攻略，得到完整时间表并能一键�
 
 - 媒体：[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})、[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，能力清单与失败案例；[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})、[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})、[智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})，场景实测；[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})，可验证性的质疑。
 - 社区：[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})、[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})、[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})、[小象AI]({{< relref "/docs/lingguang/sources/community/2026-10-28-xiaoxiang-lingguang-2-hands-on" >}})，个人实测与评价。
+- 新增（2026-12-05）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})，五款国内产品同题实测（账单、买咖啡、比价、云包场、公交、健康报告）。
 - 新增（2026-12-04）：[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，与 Today AI 对照的实测与错误；[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})，一周实测；[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})，场景实测；[银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}})，自动续费一漏一误；[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})、[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，厂商对可靠性的说法。

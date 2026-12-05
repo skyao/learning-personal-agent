@@ -3,14 +3,14 @@ title: "OpenAI Dots：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   早期评测分歧大，社交平台好感最低；11 月的几项第三方基准（micro1、PlaceBench、AIMultiple 九日测试）则把 dots 排在前列。问题集中在网站拦截、浏览器登录、订票速度，以及一次批准被当作整串许可、状态与结果不一致。
 ---
 
 ## 概要
 
-- 早期评价分歧明显：Wired（2026-10-27）六款横评把 Dots 列为「最佳整体」；NYT 两周专栏认为选 Muse「显而易见」；Pat Simmons 的三项测试 Grok Bot 全胜；Enterpret 的社交平台统计中 Dots 在 12 款产品里好感最低。
+- 早期评价分歧明显：Wired（2026-10-27）六款横评把 Dots 列为「最佳整体」；NYT 两周专栏认为选 Muse「显而易见」；Pat Simmons 的三项测试 Grok Bot 全胜；Enterpret 的社交平台统计中 Dots 在 12 款产品里好感最低；据 Alpha Flow 转引，Enterpret 延长到 11-29 的样本中 dots 声量第 5、口碑 0.388。
 - 11 月的第三方基准多把 dots 排在前列：micro1 PersonalAgentBench 任务完成率和可信完成率都是 80%，六款第一；PlaceBench 地点题 92 分第一、150 题无一答错；AIMultiple 九个工作日跑满 18 次定时任务、报告耗时最短；Merkle 黑五期间的真实信用卡购物测试给 Dots B+，高于 Muse 的 B-。旅行订票基准则排第四（7.1 分），订票速度最慢。这些基准题量小、条件各异，作者自己也说明不是决定性排名。
 - 做得好的：调研和长时间研究、发现日程冲突、Slack 回复和代码修复、持续数天的文档审阅、价格监控、地点信息、写作质量。
 - 做不好的：网站拦截和浏览器故障（亚马逊、淘宝、机票网站、求职网站；a16z 测试中亚马逊结账全部被挡）；浏览器登录验证码；非 Gmail 邮箱和自定义 MCP 等非标准集成；设计和视频等创意输出；没有基于位置的触发。
@@ -30,6 +30,8 @@ description: >
 | Enterpret | 2026-11-03，08-31 至 11-01 的 277,038 条公开帖子 | 12 款中第 12，好感 0.372 最低；完成任务、自主运行、保持控制均排末位 | [Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}}) |
 
 上表是截至 2026-11-11 的资料；11 月中旬以后的第三方基准见下节。DataCamp 当时指出，两款产品都没有独立基准测试（[DataCamp]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}})）。Top5Apps 只给 Dots 暂列 4.0 分，没有实测（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），不宜当作实测结论。UseWhichTool 的 13 款对照（12-03 修订）同样没有上手测试、不排名，只转述官方页面和社区帖（[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。
+
+社区作者 Alpha Flow（12-05）转引了 Enterpret 延长后的样本：统计 08-31 至 11-29 Reddit、X、YouTube 和应用商店的公开讨论，「声量」按发言账号数计、越近权重越高，「口碑」（Customer Love）只看亲身用过的人。dots 声量排第 5，口碑 0.388，用户夸语音体验，也吐槽任务会中断、结果和它说的对不上（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）。这与上表 11-03 那份的 0.372 样本区间不同，两个数字并列，不据此判断口碑变化。作者也提醒，12-02 的 Plus 开放和任务进度视图都在采样结束之后。
 
 ## 做得好的
 
@@ -60,6 +62,7 @@ description: >
 - Slide Factory：在确认能发 Slack 私信之前就宣布连接成功，随后私信失败，作者的评价是「宣布比证据来得更早」。
 - FSR：dot 暂停期间到期的一次性任务没有送达，「已计划」列表却标为「已完成」，dot 也没有补发；作者建议「把『已完成』当作一个标签，而不是一个结果」。详见[持续执行]({{< relref "/docs/dots/analysis/continuous-execution" >}})。
 - Enterpret：在「声称做了某件它并未做的事」这一类上，Dots 有 72 条抱怨、0 条称赞。
+- 据 Alpha Flow 转引 Enterpret 截至 11-29 的公开反馈，dots 有 87 个「用户周」（同一账号一周内的反馈只算一次）被归为「说办好了，其实没办好」一类投诉；作者说明这只是投诉数量，算真实发生率要拿完整执行记录逐一核对（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）。
 
 官方文档对此有预先提醒：「你的 dot 可能会犯错，包括在遵循你的规则时」（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）；「一次运行完成，本身并不能确认所请求的结果已经实现或交付」（[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})）。
 
@@ -102,3 +105,4 @@ description: >
 - 2026-12 补充：[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})（micro1 基准）；[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}})（PlaceBench）；[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（九日定时任务测试）；[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})（旅行订票基准）；[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})（BI 三智能体实测）；[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})（催款误发）；[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})（A 级评价）。
 - 2026-12-05 补充：[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（案头对照，转述 10 月社区帖与专家评价）。
 - 2026-12-05 补充：[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（Merkle 黑五购物测试）。
+- 2026-12-05 补充：[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})（转引 Enterpret 截至 11-29 的声量、口碑与虚假完成投诉）。

@@ -3,7 +3,7 @@ title: "Meta Muse：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   面向普通用户的横向实测多把 Muse 排在前两名，强项是浏览、文书和生活杂事；但 10–11 月的几项基准把它排在中游或末位。弱项是跨来源核对、网站登录与拦截、「说做了没做」和宽泛授权下的越界。Meta 不公布完成率；黑五份额领先，路透社的节日购物实测则在结账时 11 次走进死胡同；Merkle 用真实信用卡的同题购物测试给 Muse B-、Dots B+。
 ---
@@ -123,7 +123,8 @@ description: >
 - 沃尔玛的通道：据 Forbes，Muse 把购物清单交给沃尔玛的 Agent Gateway，由沃尔玛选货，用户登录沃尔玛账户、设消费上限，用账户里的卡按 Walmart.com 的价格付款（[黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}})）。
 - 购物指令的写法影响结果：日本用户实测，只说「USB 线」时前 10 个候选没有一个满足真实需求；写明接口、长度、功率、编织和 20 美元上限后，7 件满足，但排序里仍混入不合条件的商品（[购物指令写法实测]({{< relref "/docs/muse/sources/community/2026-11-29-emma-shopping-instructions" >}})）。a16z 的测试发现，Muse 的商品推荐只有 10% 提到评价，其他智能体为 30%–41%（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
 - 成功的个例：有用户 9 月让 Muse 在密歇根找无人认领款项并代为申请，11-30 晒出 1600.92 美元的州政府支票（[Muse 找回 1600 美元]({{< relref "/docs/muse/sources/media/2026-12-01-muse-unclaimed-money-check" >}})）。这是单一用户的案例。
-- 失败的一例：CNBC 报道，一位用户 10 月授权 Muse 在 AutoZone 买雨刮，约 17 小时后订单因未说明的错误被取消，Muse 随后建议她自己去亚马逊下单；她让 Muse 找毛绒玩具时，Muse 推荐了一家看不到评价的陌生零售商（[CNBC：购物订单被取消]({{< relref "/docs/muse/sources/media/2026-11-28-allthingsmuse-muse-shopping-order-canceled-cnbc" >}})，All Things Muse 转述）。同文引 Visa 本月的研究：12 家实验室的 22 个模型执行买电视、笔记本电脑等购物任务，约 43% 的测试失败。这是通用模型测试，不是 Muse 专属数字。
+- 失败的一例：CNBC 报道，一位用户 10 月授权 Muse 在 AutoZone 买雨刮，约 17 小时后订单因未说明的错误被取消，Muse 随后建议她自己去亚马逊下单；她让 Muse 找毛绒玩具时，Muse 推荐了一家看不到评价的陌生零售商（[CNBC：购物订单被取消]({{< relref "/docs/muse/sources/media/2026-11-28-allthingsmuse-muse-shopping-order-canceled-cnbc" >}})，All Things Muse 转述）。同文引 Visa 本月的研究：12 家实验室的 22 个模型执行买电视、笔记本电脑等购物任务，约 43% 的测试失败。这是通用模型测试，不是 Muse 专属数字。Alpha Flow 一文转述的是同一项 Visa Agentic Commerce Benchmark 的细节：22 个模型跑 15 个买电视、笔记本和美发电器的场景，平均通过率 57.2%，最好的 Gemini 4 Argon 和 Muse Wonder 约 82%，失败的运行里有 54% 照样下了单（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）。测的是模型，不是 Muse 应用。
+- a16z 与 The Prompting Company 11 月对 Muse、Grok Bot、Instinct、Dots 跑了 11,307 次购物测试：几家选品接近，一家选中的商品有 73% 的概率至少另一家也选；支持游客结账的商店 81% 能让智能体走到结账最后一步，强制登录的全部半路放弃（据 [Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}}) 转述）。
 - 有金额的同题对照：Dentsu 旗下的 Merkle 在黑五与网络星期一前后给 Muse 与 Dots 各一张信用卡，两者合计 22 单、1,845.64 美元；研究用 Claude 写任务简报、监测进展，最终 Dots 得 B+、Muse 得 B-，Merkle 美洲区 CTO Knauf 称「Dot 的表现优于 Muse」。两个智能体的选择高度重合，都买了 Bella 空气炸锅、Chefman 双篮炸锅和 Instant Pot；有两次页面标价与最终实付不符；银行四次把交易标为疑似欺诈，Merkle 人工清除后测试才继续（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})，Marketing Brew 审阅研究报告后转述，评分为 Merkle 的口径）。报道称两者在 Walmart、Target、Best Buy 与 Amazon 购物，没有说明各自在哪家下单；亚马逊 9 月起封堵 Muse（见[连接器]({{< relref "/docs/muse/analysis/connectors" >}})），Muse 是否在亚马逊成交，这篇报道回答不了。
 
 ## 官方说法与实测的差距
@@ -141,6 +142,8 @@ description: >
   - 量子位作者称主动推送令人困扰，翻邮件「二十多秒后才回消息」（[量子位：纯语音 Orilo]({{< relref "/docs/industry/sources/media/2026-11-03-qbitai-orilo-voice-personal-agent" >}})）；
   - 中文媒体采访的用户里，有人称「始终没找到非用不可的场景」（[AI故事计划：二线厂更着急]({{< relref "/docs/industry/sources/media/2026-11-05-aigushijihua-second-tier-personal-agent" >}})）；
   - WIRED 作者最终删除了应用，称 Muse「更热衷于收集关于我的数据」（[WIRED：更擅长监视]({{< relref "/docs/muse/sources/media/2026-09-20-wired-muse-better-at-surveilling" >}})）。
+- Enterpret 统计 8-31 至 11-29 Reddit、X、YouTube 和应用商店上的公开讨论：Muse 与 Grok Bot 合占 54.68% 的声量，Muse 的口碑（Customer Love，只看亲身用过的人）为 0.646，Grok Bot 为 0.415（据 [Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}}) 转述）。
+- 有中文用户自述日常只用免费档，称 Claude、ChatGPT 新开放的个人助理「差点儿意思」，Muse 和 Instinct 更好用，「只要muse不收费，我还没有给pa花钱的理由」（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})，单个用户的说法，未注明使用时间）。
 - Wang 观察到，用户的信任是逐步加深的，先交小事再交大事；一旦反复出错，好感就难以维持（[Muse 是怎麼做出來的]({{< relref "/docs/muse/sources/media/2026-11-03-wang-how-muse-was-built" >}})）。
 
 推断：现有资料对 Muse 能力上限的评价较高，但下限不稳：同一类任务时好时坏，失败时也不一定说明原因。所以「监督成本」成了社区讨论的重点，如「监督税」一说（[每月 20 美元的真正账单]({{< relref "/docs/muse/sources/community/2026-10-12-muse-true-cost-supervision-tax" >}})）。Meta 不公布完成率，独立测量又只能测重建的运行时或开源框架，消费级应用的真实成功率至今没有可靠数字。
@@ -176,5 +179,6 @@ description: >
   - [黑五购物核查]({{< relref "/docs/muse/sources/community/2026-11-27-museexplained-black-friday-purchase-check" >}})、[沃尔玛连接器初体验]({{< relref "/docs/muse/sources/community/2026-11-24-retailgentic-muse-walmart-first-look" >}})、[AI Salon：遛狗时买打印机]({{< relref "/docs/muse/sources/community/2026-11-27-thesalon-muse-walmart-black-friday" >}})（黑五成交核查与一手自述）；
   - [Spark 与 Wonder 对比]({{< relref "/docs/muse/sources/community/2026-11-22-emma-spark-vs-wonder" >}})、[长工作对比]({{< relref "/docs/muse/sources/community/2026-11-22-emma-spark-vs-wonder-long-tasks" >}})（Spark 与 Wonder 对比）；
   - [旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})、[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}})、[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})（旅行、PersonalAgentBench、PlaceBench、同题实测）；
-  - [记者实测 24 小时后卸载]({{< relref "/docs/muse/sources/community/2026-11-30-telegraph-muse-berlin-24-hours" >}})、[一日予定实测]({{< relref "/docs/muse/sources/community/2026-12-04-muse-one-day-test" >}})、[Gmail 到 Docs 全程实测]({{< relref "/docs/muse/sources/community/2026-12-01-gmail-drive-docs-workflow" >}})、[购物指令写法实测]({{< relref "/docs/muse/sources/community/2026-11-29-emma-shopping-instructions" >}})（Telegraph 转述与日本用户实测）。
+  - [记者实测 24 小时后卸载]({{< relref "/docs/muse/sources/community/2026-11-30-telegraph-muse-berlin-24-hours" >}})、[一日予定实测]({{< relref "/docs/muse/sources/community/2026-12-04-muse-one-day-test" >}})、[Gmail 到 Docs 全程实测]({{< relref "/docs/muse/sources/community/2026-12-01-gmail-drive-docs-workflow" >}})、[购物指令写法实测]({{< relref "/docs/muse/sources/community/2026-11-29-emma-shopping-instructions" >}})（Telegraph 转述与日本用户实测）；
+  - [Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})（Enterpret 声量与口碑、Visa 基准细节、a16z 11,307 次购物测试）；[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})（中文用户的日常使用自述）。
 - 实测：[我的实测：VM 探索]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}})（虚拟机回收，2026-10-12）。

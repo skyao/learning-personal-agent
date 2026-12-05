@@ -2,8 +2,8 @@
 title: "蚂蚁灵光：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-05
 description: >
   灵光 2.0 的安全设计以蚂蚁 APASS 为中心：授权密钥与智能体分离托管，授权按需弹出、可随时撤销。CTO 林怿称指令和动作分级、不同等级触发不同权限，支付现阶段都由用户确认；蔡伟称发布前做过红蓝攻防演练。实测中付款、转账、对外发送基本交回用户或被拦截。资料中仍没有提示注入防护的具体机制、独立审查模型或安全事件。
 ---
@@ -24,6 +24,8 @@ description: >
 财经网称 APASS 是面向跨设备、跨应用与服务场景的统一账号与安全管理基础设施，并引蚂蚁集团副总裁、支付宝及大安全事业群首席技术官陈亮在乌镇峰会的发言：智能体时代要让「身份、授权与责任进入每一次连接」（[财经网]({{< relref "/docs/industry/sources/media/2026-11-06-caijingwang-transaction-management" >}})）。36氪把蚂蚁 22 年在支付安全、身份认证和授权管理上的积累视为灵光的信任基础（[36氪]({{< relref "/docs/lingguang/sources/media/2026-10-27-36kr-lingguang-2-china-muse" >}})）。
 
 实测中能看到 APASS 的痕迹：智东西的截图注明连接钉钉「需要明确授权，通过 APASS 连接」（[智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})）；AI沃茨接入 Key 时，灵光回复「密钥已存进沙箱里单独保管」（[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})）。后者是灵光的自述。
+
+鲸选AI 12-04 的同题实测（未写测试日期）中，作者让灵光买瑞幸咖啡，灵光弹出「安全凭证储存」，点添加后要求填写密钥，作者「都懵了」，未能下单；作者的结论是「不是插件应用越多越好，是到底能不能方便用户使用更关键」（[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})）。文中没有说明要填的是哪种密钥、由谁提供；「安全凭证储存」与 APASS 托管凭证的关系资料没有说明。
 
 APASS 的具体机制（密钥存放位置、加密方式、云端浏览器登录状态如何处理）资料中没有说明。
 新一轮资料重复了这一描述：华尔街见闻、21世纪经济报道称 APASS 把身份认证、意图安全、隐私保护放进执行流程，身份认证确认授权来自本人，意图安全校验动作是否符合原意，涉及发消息、付款的最后一步交回用户确认（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})）。林怿在访谈中称灵光与蚂蚁内部的 APASS 平台合作，「用户的账号、密码会与 agent 隔离」（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）。这些仍是功能层面的描述，没有技术细节。
@@ -73,4 +75,5 @@ AI沃茨在提示语中自设规则「凡是会花钱的动作，先把费用和
 - 官方：[官方发布]({{< relref "/docs/lingguang/sources/official/2026-10-27-ant-group-lingguang-2-0" >}})、[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})，APASS 的官方描述。
 - 媒体：[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，发消息被拦截、付款跳转与协议条款；[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})，转账无权限；[财经网]({{< relref "/docs/industry/sources/media/2026-11-06-caijingwang-transaction-management" >}})，APASS 与海外对照；[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})、[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})，用户确认。
 - 社区：[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})，权限粒度；[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})，密钥托管的自述。
+- 新增（2026-12-05）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})，买咖啡时要求填写密钥的实测。
 - 新增（2026-12-04）：[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})，林怿谈账号隔离、动作分级与支付确认；[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，APASS 的执行流程与红蓝攻防；[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，发短信、飞书回复、闹钟的确认；[雷峰网：六项连接器]({{< relref "/docs/lingguang/sources/media/2026-11-12-leiphone-six-connectors" >}})，QQ 机器人的确认推送；[新浪财经：中国时间]({{< relref "/docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina" >}})，Muse 代理支付的对照。

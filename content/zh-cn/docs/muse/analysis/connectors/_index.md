@@ -3,7 +3,7 @@ title: "Meta Muse：连接器"
 linkTitle: "连接器"
 weight: 40
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   Muse 用 Meta 审核的目录连接器、用户自建的自定义连接器、云端浏览器和用户自己的 Chrome 四条路径接入外部服务；目录在两个多月里从几十家扩到一百多项，但「宣布」「上架」「可用」「有成交」之间差距明显。浏览器路线遭亚马逊、银行、eBay、美联航等封堵，Meta 的应对是 Poppy 协议与沃尔玛 Agent Gateway 这类商家自建通道，截至 2026-11-28 两者都刚起步。
 ---
@@ -124,7 +124,7 @@ description: >
 - Ulta 称自动安全防护拦下了部分请求，Meta 称 Ulta 的封锁说法「不准确」，测试中 Ulta 三次失败后改从丝芙兰买；
 - 沃尔玛 10 月起要求先登录，Meta 称这是「预期行为」。
 
-Forbes 11-29 的总结是「零售商仍然决定这些智能体能否完成销售」：亚马逊 9 月起的封禁没有变化，黑五推广自家 Alexa for Shopping；eBay 的用户协议禁止代购智能体及未经人工审核的端到端下单；英国各合作方自行决定商店怎样接入（[黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}})）。a16z 在 10-22 至 11-08 的测试里，Muse、Instinct、Dots 每次在亚马逊结账都被挡住，只有 Grok Bot 每次走到购物车（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
+Forbes 11-29 的总结是「零售商仍然决定这些智能体能否完成销售」：亚马逊 9 月起的封禁没有变化，黑五推广自家 Alexa for Shopping；eBay 的用户协议禁止代购智能体及未经人工审核的端到端下单；英国各合作方自行决定商店怎样接入（[黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}})）。a16z 在 10-22 至 11-08 的测试里，Muse、Instinct、Dots 每次在亚马逊结账都被挡住，只有 Grok Bot 每次走到购物车（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。Alpha Flow 一文转述的同类测试（a16z 与 The Prompting Company，11,307 次）还给出商店一侧的差别：支持游客结账的商店 81% 能让智能体走到结账最后一步，强制登录的全部半路放弃（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）。作者另提到，第九巡回法院 8 月在亚马逊诉 Perplexity 案中撤销初步禁令、发回重审，但这「远不是『Agent 访问一律合法』的定论」（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）。
 
 **银行与券商。** 嘉信 CEO 在 Bloomberg 采访中点名 Muse，称拦截试图转移客户资金的未经授权智能体，同时准备提供只读的 MCP 通道（[Bloomberg：嘉信理财拦截 Muse]({{< relref "/docs/muse/sources/media/2026-10-16-bloomberg-schwab-blocks-muse" >}})）。加拿大皇家银行 10-27 通知员工封堵第三方个人智能体直接访问网银，一天内 TD、BMO、Scotiabank、CIBC 跟进（[加拿大银行封堵智能体]({{< relref "/docs/muse/sources/media/2026-11-02-canada-banks-block-agents" >}})，All Things Muse 汇总 Bloomberg 等报道）。WIRED 记录美国银行提醒客户：把登录信息交给 AI 助手，要对由此产生的活动负责（[WIRED：颠覆尚未发生]({{< relref "/docs/muse/sources/media/2026-10-31-wired-muse-commerce-reality-check" >}})）。
 
@@ -204,6 +204,7 @@ Zocdoc CEO Oliver Kharraz 在 The Verge 的 Decoder 访谈里解释了这条路�
 - [机票与酒店两种通道]({{< relref "/docs/muse/sources/community/2026-11-30-muse-trip-two-pipes-flight-hotel" >}})：机票与酒店两条通道。
 - [Close 接入 Muse]({{< relref "/docs/muse/sources/community/2026-12-01-close-for-muse" >}})、[巴西上线解读]({{< relref "/docs/muse/sources/community/2026-12-04-muse-brazil-launch" >}})：Close 连接器；巴西本地连接器解读。
 - [B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：a16z 的智能体购物测试，Muse 的检索顺序。
+- [Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})：游客结账与强制登录的差别；亚马逊诉 Perplexity 案的进展。
 - [Zocdoc 医疗预约接入]({{< relref "/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking" >}})、[Zocdoc 与没有网站的世界]({{< relref "/docs/muse/sources/media/2026-12-03-decoder-zocdoc-world-without-websites" >}})：Zocdoc 经 MCP 接入，Zocdoc CEO 谈为智能体建设。
 - [Spotify 接入 Muse]({{< relref "/docs/muse/sources/community/2026-09-23-spotify-muse-integration" >}})：Spotify 接入。
 - [Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})：巴西上线稿与 25 家连接器。

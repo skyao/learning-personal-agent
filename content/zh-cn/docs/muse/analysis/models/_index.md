@@ -2,10 +2,10 @@
 title: "Meta Muse：模型"
 linkTitle: "模型"
 weight: 70
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-05
 description: >
-  Muse 只用 Meta 自研模型：发布时是 Muse Spark 1.3，10 月推出前沿模型 Muse Wonder，11 月起推送「用 Wonder 训练的特化模型」。付费档是否直接由 Wonder 运行，官方与第三方说法不一；用户不能自选模型，官方评测数字几乎全是自测，独立基准中 Wonder 位于中游。
+  Muse 只用 Meta 自研模型：发布时是 Muse Spark 1.3，10 月推出前沿模型 Muse Wonder，11 月起推送「用 Wonder 训练的特化模型」。付费档是否直接由 Wonder 运行，官方与第三方说法不一；用户不能自选模型，官方评测数字几乎全是自测，独立基准中 Wonder 在 ShellBench 位于中游，在社区文章转述的 Visa 购物基准中与 Gemini 4 Argon 并列最好。
 ---
 
 ## 概要
@@ -14,7 +14,7 @@ description: >
 - 免费档与付费档各跑哪个模型没有一手的统一说法：日本用户与 ITmedia 称付费档由 Wonder 运行、免费档用 Spark，官方 11-06 研究博客的措辞是推送特化模型而非 Wonder 本身。
 - 模型是按智能体工作训练的：官方列出零样本工具调用、长上下文、长轨迹指令遵循、多智能体协调四个训练重点；Wang 称团队用一张 100 多行的行为表格作为上线门槛，Spark 1.3 的一个版本全部达标才发布。
 - 用户不能选模型，也没有「快速」「专家」档位；会话元数据和沙箱二进制显示推理由服务端网关决定，镜像里出现的其他厂商模型名称没有证据显示被 Muse 使用。
-- 官方评测几乎都是 Meta 自测。独立结果有限：ShellBench（2026-11-24）中 Wonder Full 总体 47.4%，在 12 个模型中排第 5，低于 GPT-6 Astra、Claude Fable 5.2 等约 14 个百分点；日本用户对 Spark 与 Wonder 的聊天对照实测中两者答案几乎一致。
+- 官方评测几乎都是 Meta 自测。独立结果有限：ShellBench（2026-11-24）中 Wonder Full 总体 47.4%，在 12 个模型中排第 5，低于 GPT-6 Astra、Claude Fable 5.2 等约 14 个百分点；社区文章转述的 Visa 购物基准（11 月）中 Wonder 约 82%，与 Gemini 4 Argon 并列最好；日本用户对 Spark 与 Wonder 的聊天对照实测中两者答案几乎一致。
 
 ## 三代模型与 Muse 的关系
 
@@ -73,8 +73,9 @@ Wonder 的两项核心能力是 Active Memory（跨对话携带上下文、区�
 
 - ShellBench（OpenClaw 等发起，2026-11-24）：100 个任务、12 个模型 × 5 个框架。GPT-6 Astra 以 62.5% 居首，Claude Fable 5.2 61.9%、GPT-6.1 Sol 61.4%；Muse Wonder Full 总体 47.4%（Pi 框架下 56.0%、Claude Code 下 38.1%），Muse Wonder 1.0 总体 39.7%（[ShellBench 基准测试]({{< relref "/docs/industry/sources/community/2026-11-24-openclaw-shellbench" >}})）。同一框架内最高与最低模型的中位差距为 45.7 个百分点，固定模型换框架为 6.2 个百分点。
 - SemiAnalysis 基准（2026-11-02）把 Wonder Full 在网络安全任务上排第一，总体落后于竞争对手的前沿模型（据 [Wonder 训练模型上线]({{< relref "/docs/muse/sources/community/2026-11-09-museexplained-wonder-trained-models-live" >}}) 转述，原报告未收）。
+- Visa Agentic Commerce Benchmark（11 月）：22 个模型跑 15 个购物场景，平均通过率 57.2%，Muse Wonder 与 Gemini 4 Argon 并列最好，约 82%（据 [Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}}) 转述，原报告未收）。这是购物任务上的模型成绩，也是现有资料中 Wonder 名列前茅的少数独立结果。
 - Emma 在 Muse 聊天里对照 Spark 与 Wonder：三道短题答案全部一致（[Spark 与 Wonder 对比]({{< relref "/docs/muse/sources/community/2026-11-22-emma-spark-vs-wonder" >}})）；续篇做 30 件订单的五步处理、含矛盾备忘的长文 4 问、6 个测试用例的 Python 程序，两边也全对，唯一差别是对一处矛盾，Spark 给出倾向性判断，Wonder 只说资料无法决定（[长工作对比]({{< relref "/docs/muse/sources/community/2026-11-22-emma-spark-vs-wonder-long-tasks" >}})）。作者说明这不是纯模型对照，每题只做一次，数小时的自主作业不在测试范围。
-- 主观评价：PC Watch 作者把 Muse 与 Claude Code 的 Fable 5.2、Opus 5.5 比较，称 Spark 的表现力有「压倒性的差距」（[Muse 当 Zaurus 开发者]({{< relref "/docs/muse/sources/media/2026-11-19-pc-watch-muse-zaurus-developer" >}})）；AI问消称 Spark「中规中矩」（[AI问消：Agent 家谱与选购]({{< relref "/docs/industry/sources/community/2026-11-09-aiwenxiao-personal-agent-family-tree" >}})）；橘AI 讨论者称其在测评表上「只是中端水平」（[橘AI：深入讨论 Muse]({{< relref "/docs/muse/sources/community/2026-10-04-juai-muse-discussion" >}})）。Claire Vo 的四智能体测试中 Muse 约半秒内回应，因速度赢下作业讲解（[Claire Vo：四个智能体九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})）。
+- 主观评价：PC Watch 作者把 Muse 与 Claude Code 的 Fable 5.2、Opus 5.5 比较，称 Spark 的表现力有「压倒性的差距」（[Muse 当 Zaurus 开发者]({{< relref "/docs/muse/sources/media/2026-11-19-pc-watch-muse-zaurus-developer" >}})）；AI问消称 Spark「中规中矩」（[AI问消：Agent 家谱与选购]({{< relref "/docs/industry/sources/community/2026-11-09-aiwenxiao-personal-agent-family-tree" >}})）；橘AI 讨论者称其在测评表上「只是中端水平」（[橘AI：深入讨论 Muse]({{< relref "/docs/muse/sources/community/2026-10-04-juai-muse-discussion" >}})）；一位中文用户称 Muse 免费档用的是 Spark，「虽然不能说十分聪明，但属实是一点都不拉」，比 Grok Bot 收费的模型还好（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})，单个用户的说法）。Claire Vo 的四智能体测试中 Muse 约半秒内回应，因速度赢下作业讲解（[Claire Vo：四个智能体九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})）。
 
 推断：ShellBench 中 Wonder Full 在不同框架间相差 17.9 个百分点，远大于该基准 6.2 个百分点的中位差距，可能说明 Muse 模型与 Meta 自己的框架绑定较深，换到第三方框架时表现不稳。这只是对表格的比较，ShellBench 没有这样下结论。
 
@@ -145,6 +146,8 @@ AMD 称为 Spark Open 与 Glimmer 提供发布当日支持（据 All Things Muse
 - [Meta Muse 开源吗]({{< relref "/docs/muse/sources/community/2026-11-05-is-meta-muse-open-source" >}})：开放权重模型与 Muse 的区别。
 - [Muse 沙箱剖析]({{< relref "/docs/muse/sources/community/2026-09-01-adwankar-whats-in-a-muse" >}})、[Future Society：Muse 文件审查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})、[Peter James：文件系统导出]({{< relref "/docs/muse/sources/community/2026-09-22-peter-james-muse-filesystem-export" >}})：沙箱中的模型标识、二进制与分类器。
 - [语音化身设计分析]({{< relref "/docs/muse/sources/community/2026-11-18-voice-avatar-design" >}})：化身模型的蒸馏与延迟。
+- [Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})：Visa 购物基准中 Wonder 约 82%。
+- [山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})：中文用户对免费档 Spark 的评价。
 
 **实测**
 

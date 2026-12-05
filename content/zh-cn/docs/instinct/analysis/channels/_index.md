@@ -3,7 +3,7 @@ title: "Instinct：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   Instinct 不做独立 App，入口是 iMessage、WhatsApp、短信、电话和邮件，另有网页工作区；它有自己的 iPhone、WhatsApp 账号和邮箱，以自己的身份对外联系；10 月起可进群聊、与他人的 Instinct 协作。纯消息形态在评测中两极分化，WhatsApp 渠道还握在竞争对手 Meta 手里。
 ---
@@ -59,7 +59,7 @@ iMessage、WhatsApp、电话三项是各资料的共同部分，邮件与网页�
 
 官方帖写明，群组有自己的 Instinct，「只知道群聊里的内容，不知道任何人的账户或数据」；需要某位成员的个人事项时，经由该成员的个人 Instinct，并先向其确认（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。这篇帖子来自 LinkedIn，只显示相对时间，资料页按此前记录的全量开放时间与二手转述把日期填为 10-27（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。TechCrunch 列举的用途有旅行规划、抢票、拼车、感恩节分工，并指出 Meta 的 Muse 当时还没有群聊功能（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）。
 
-实际使用中，一位用户让自己的 Instinct 与丈夫的 Instinct 直接对话协调日程，省掉了一场 14 条消息的群聊（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。创始人在访谈中设想朋友之间的 Instinct 按细粒度权限联动，比如结合 Spotify 收听偏好选演出（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
+实际使用中，一位用户让自己的 Instinct 与丈夫的 Instinct 直接对话协调日程，省掉了一场 14 条消息的群聊（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。另一位中文用户自述，自己的助理（同事）出差期间不回消息，作者让自己的 Instinct 去打听，因为两人的 Instinct「是互联的」，它回报对方「过得挺好的，就是有点忙」（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})）；文中没有说明对方的 Instinct 透露这些信息前是否经过对方确认。创始人在访谈中设想朋友之间的 Instinct 按细粒度权限联动，比如结合 Spotify 收听偏好选演出（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。
 
 群聊里的第三方数据由条款处理：一篇解读条款的社区文章称，把 Instinct 加进群聊即授权它处理群成员写下的内容，取得许可的责任在用户，Instinct「可能」告知成员它是 AI 助手（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})，见[隐私]({{< relref "/docs/instinct/analysis/privacy" >}})）。
 
@@ -128,3 +128,4 @@ WhatsApp 属于 Meta，而 Meta 的 Muse 是 Instinct 的直接竞争者。一�
 - [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})：对话即审批。
 - [AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})：自有邮箱与电话的实测。
 - [特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})：投资人使用体验。
+- [山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})：中文用户借两人互联的 Instinct 打听同事近况。

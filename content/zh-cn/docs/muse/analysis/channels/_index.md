@@ -2,8 +2,8 @@
 title: "Meta Muse：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-05
 description: >
   所有入口都通向同一个「主对话」，用户和 Muse 说话的方式模仿给人发消息。入口从发布时的 App、网页、WhatsApp 三个，到 11 月底扩展到 Mac、Chrome 扩展、实时语音与化身、自有邮箱、商家电话和 Instagram 私信。Muse 对外沟通有两种身份：用自己的邮箱和电话时是智能体，代发短信、WhatsApp、Messenger 时是用户本人。后一种怎么向对方披露 AI 身份，是本主题最大的问题。
 ---
@@ -71,6 +71,8 @@ Connect 大会（09-23）发布了 Muse Realtime Voice 和 Realtime Avatar。Met
 - **有发送限制。** 发信数量有上限，不能用于批量营销。
 
 Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能更改，只能改发件人姓名；每封邮件发出前会显示收件人、主题和正文，用户不点批准就不发送；未验证的地址发来的邮件不会被当作指令执行（[实测 Muse 邮箱]({{< relref "/docs/muse/sources/community/2026-11-13-muse-mail-hands-on-imafumu" >}})）。
+
+一位中文用户自述把邮件当作工作流程的触发器：助理定时扫他的邮件，看到客户填表后发来的通知，就去表单里找规格、在表格里填订单，按公司模板填 2 份文档发给他，再写邮件给供应商发货（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})）。作者把 Muse 和 Instinct 放在一起说，称两者「有自己的邮箱」，没有说明这个流程用的是哪一款、扫的是 Muse Mail 还是已连接的个人邮箱，也没有提到发信前是否逐封批准。这是单个用户的叙述，没有截图或日期。
 
 推断：Muse Mail 让 Muse 有了一个以智能体名义对外的固定地址，收件人不需要 Muse 账户也能回复（[帮助：Muse 邮箱地址]({{< relref "/docs/muse/sources/official/2026-11-16-help-email-addresses" >}})）。这样 Muse 对外联系时不必借用用户的个人邮箱，与下文以用户名义代发的那些渠道正好相反。
 
@@ -155,3 +157,4 @@ Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能�
 - [Signal 消息与通知权限]({{< relref "/docs/muse/sources/community/2026-11-19-muse-signal-notification-permission" >}})：经通知权限读取 Signal
 - [Charm 进店首日核查]({{< relref "/docs/muse/sources/community/2026-12-03-muse-charm-store-day-buy-with-muse" >}})、[请 Muse 代买 Charm]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-order-via-agent" >}})：Charm 只能向 Muse 下单
 - [餐厅反弹 AI 订位来电]({{< relref "/docs/muse/sources/community/2026-11-29-uk-restaurants-ai-booking-bots" >}})：英国餐厅对 AI 订位来电的反弹，商家退出表单
+- [山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})：中文用户以邮件触发的工作流程

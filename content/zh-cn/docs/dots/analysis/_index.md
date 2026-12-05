@@ -3,9 +3,9 @@ title: "OpenAI Dots 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
-  OpenAI Dots 是内置在 ChatGPT 中、每个都有自己云端计算机的常驻智能体；发布时面向 100 美元起的 Pro 和企业，2026-12-02 起下放到 20 美元的 Plus 并开放欧洲。分析覆盖截至 2026-12-04 收集的 46 篇 Dots 资料和行业资料中与 Dots 相关的部分。
+  OpenAI Dots 是内置在 ChatGPT 中、每个都有自己云端计算机的常驻智能体；发布时面向 100 美元起的 Pro 和企业，2026-12-02 起下放到 20 美元的 Plus 并开放欧洲。分析覆盖截至 2026-12-05 收集的 46 篇 Dots 资料和行业资料中与 Dots 相关的部分。
 ---
 
 ## 概要

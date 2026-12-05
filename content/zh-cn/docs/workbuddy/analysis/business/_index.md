@@ -2,15 +2,16 @@
 title: "WorkBuddy：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-05
 description: >
-  WorkBuddy 的规模数据都来自媒体转述的腾讯口径：累计 90 亿次任务请求、Token 消耗增长 50 倍、企业版覆盖 500 强的一半，没有用户数和收入。商业上是积分订阅加企业版，10 月 29 日发布的 Buddy One 把它变成腾讯办公产品共用的 Agent 底座；腾讯称尚未给团队定收入目标。
+  WorkBuddy 的规模数据都来自媒体与社区转述的腾讯口径：累计 90 亿次任务请求、Token 消耗增长 50 倍、企业版覆盖 500 强的一半；据一篇社区文章转引腾讯 11-18 三季报与业绩电话会，日活超 1000 万、近 7 天毛收入折算年化超 5 亿美元。商业上是积分订阅加企业版，10 月 29 日发布的 Buddy One 把它变成腾讯办公产品共用的 Agent 底座；腾讯称尚未给团队定收入目标。
 ---
 
 ## 概要
 
-- 规模数据都是腾讯口径、经媒体转述：累计 90 亿次任务请求（《中国新闻周刊》、全天候科技），Token 消耗较上线初期增长 50 倍，企业版落地 50 多个行业、覆盖中国企业 500 强的 50%（全天候科技）；没有用户数、付费数、收入。
+- 规模数据都是腾讯口径、经媒体转述：累计 90 亿次任务请求（《中国新闻周刊》、全天候科技），Token 消耗较上线初期增长 50 倍，企业版落地 50 多个行业、覆盖中国企业 500 强的 50%（全天候科技）。
+- 日活与收入只有一处转引：据具体深刻 12-04 转引腾讯 2026-11-18 三季报与业绩电话会，日活已超 1000 万，三季度收入达上季度 5 倍以上，近 7 天毛收入折算年化超过 5 亿美元，其中有相当比例是企业付费；资料库中没有腾讯财报原文，付费人数仍没有。
 - 腾讯集团高级执行副总裁汤道生称尚未给 WorkBuddy 团队定明确的收入目标；企业版靠安全、可观测、管理能力收费。
 - 自家模型的用量数字：据 IT之家转述官方公告，Hy4 flash 接入两周完成超 4.8 亿个用户任务，峰值每秒处理超 16 亿 Token。
 - 收入来源是个人版订阅与加量包、企业版；积分与 WorkBuddy Code 共享（详见[开放与价格]({{< relref "/docs/workbuddy/analysis/access-pricing" >}})）。
@@ -36,7 +37,11 @@ description: >
 
 爱范儿称企业微信加 WorkBuddy 是「服务用户最多的协同办公平台」加「国内用户最多的办公智能体」（[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})），没有给出数字。
 
-资料中仍没有用户数、日活、付费人数或收入。阿言er 也提醒，发布日期先后「不能单凭这些日期证明哪一家用户最多、增长最快」（[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。
+日活与收入只见于一篇社区文章的转引。具体深刻 12-04 写道，2026-11-18「腾讯三季报披露其日活已超1,000万」，同日业绩电话会披露其三季度收入达上季度 5 倍以上、近 7 天毛收入折算年化超过 5 亿美金，作者补充「这其中也有相当比例的企业付费」，参考资料列腾讯《2026年第三季度业绩公告及业绩电话会纪要》（[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})）。资料库没有收录腾讯财报或电话会原文，日活的统计口径（是否含企业版、企业微信内的调用）和收入的计算口径无法核对；付费人数仍没有。作者把 WorkBuddy 当作「生产型PA处于顺风局」的例证：好验证的任务靠模型直接交付，需要外部数据和专业软件的环节有清晰合作基础（[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})）。
+
+推断：若转引属实，积分订阅与企业版在 2026 年第三季度已有可观收入；这与汤道生 10 月称尚未给团队提出明确收入目标的说法不冲突，后者说的是对团队的要求。本页 12-04 版写的「资料中没有日活和收入」，因这篇 12-04 的文章而改变。
+
+阿言er 也提醒，发布日期先后「不能单凭这些日期证明哪一家用户最多、增长最快」（[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。
 
 ## 商业模式：积分订阅与打包会员
 
@@ -68,7 +73,7 @@ description: >
 
 ## 资料缺口
 
-- 用户数、日活、付费人数、收入；「90 亿次任务请求」「500 强覆盖 50%」等数字的一手出处、截止日期和定义。
+- 用户数、付费人数；日活超 1000 万与年化超 5 亿美元的腾讯财报原文和口径（目前只有 [具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}}) 转引）；「90 亿次任务请求」「500 强覆盖 50%」等数字的一手出处、截止日期和定义。
 - 企业版客户数；企业版价格的官方出处。
 - Handy Bot 与 WorkBuddy 的关系；SkillPay 的分成规则。
 - 微信支付、美团助手的分成安排。
@@ -77,4 +82,4 @@ description: >
 
 - 官方：[帮助：简介]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-overview" >}})（定位）、[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})、[帮助：积分]({{< relref "/docs/workbuddy/sources/official/2026-10-09-help-credits" >}})、[帮助：Buddy One 权益]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-benefits" >}})（收费与打包）、[腾讯官网文章]({{< relref "/docs/workbuddy/sources/official/2026-10-12-tencent-six-apps" >}})（国际版文章）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（团队、企业、生态功能）
 - 媒体：[IT之家：Hy4 flash 限免延期]({{< relref "/docs/workbuddy/sources/media/2026-11-30-ithome-hy4-flash-free-extension" >}})（Hy4 flash 用量）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（Buddy One、规模口径、企业案例、收入目标、竞争）、[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})（负责人表态）、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})（企业微信）、[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})（90 亿次、包子铺案例）
-- 社区：[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})（办公入口）、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})（Handy Bot）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业版、数字同事）、[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})（与豆包工作横评）、[喻继鹏：ERP 成本还原实战]({{< relref "/docs/workbuddy/sources/community/2026-11-30-yujipeng-erp-cost-workflow" >}})（TVP 专栏约稿）、[掘金：DPE 数字样机实测]({{< relref "/docs/workbuddy/sources/community/2026-12-03-juejin-dpe-digital-twin" >}})（第三方插件）
+- 社区：[阿言er 长文]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})（办公入口）、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})（Handy Bot）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业版、数字同事）、[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})（与豆包工作横评）、[喻继鹏：ERP 成本还原实战]({{< relref "/docs/workbuddy/sources/community/2026-11-30-yujipeng-erp-cost-workflow" >}})（TVP 专栏约稿）、[掘金：DPE 数字样机实测]({{< relref "/docs/workbuddy/sources/community/2026-12-03-juejin-dpe-digital-twin" >}})（第三方插件）、[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})（转引腾讯三季报日活与收入）

@@ -3,15 +3,15 @@ title: "Instinct：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   Instinct 由 14 人的 Spear Street Technology 运营，五个月四轮融资到 100 亿美元估值；对用户免费、目前没有收入，设想向商家收交易佣金并成为「替用户花钱」的平台。规模数字多为创始人自述，第三方能核对的是购物流量份额：黑五前后约占智能体订单与请求的十分之一。
 ---
 
 ## 概要
 
-- **公司与资本。** 运营主体是旧金山的 Spear Street Technology，创始人 Noah Shinn 23 岁、前 Sierra 早期员工，团队 14 人。据潮涌AI 整理，2026-04 种子轮到 09-28 的 C 轮（10 亿美元、估值 100 亿美元）五个月四轮，累计约 13.5 亿美元；B 轮金额有 2.5 亿与 3.5 亿美元两种写法。
-- **规模主要靠创始人自述。** 用户日增约 10%，营销费用为零；年化交易额接近 10 亿美元、一半是旅行；三周内约 40% 用户绑卡、绑过敏感资产的用户留存约 80%。公司没有公布用户数，「超 10 万」「10 万出头」只见于中文媒体转述。
+- **公司与资本。** 运营主体是旧金山的 Spear Street Technology，创始人 Noah Shinn 23 岁、前 Sierra 早期员工，团队 14 人。据潮涌AI 整理，2026-04 种子轮到 09-28 的 C 轮（10 亿美元、估值 100 亿美元）五个月四轮，累计约 13.5 亿美元（王安江据 Dealroom 写约 14 亿，占 49 家 PA 创业公司 2026 年前九个月融资的约 78%）；B 轮金额有 2.5 亿与 3.5 亿美元两种写法。
+- **规模主要靠创始人自述。** 用户日增约 10%，营销费用为零；年化交易额接近 10 亿美元、一半是旅行；三周内约 40% 用户绑卡、绑过敏感资产的用户留存约 80%。公司没有公布用户数，「超 10 万」「10 万出头」只见于中文媒体与社区转述，王安江把出处写作 The Information 09-15 的报道。
 - **第三方份额约一成。** Forter 订单口径（截至 12-04 取文的 12-03 版）近 7 天与 90 天都占智能体订单约 10%，均单 240 美元；DataDome 请求口径黑五占 10.4%、结账请求 13.4%，网络星期一结账份额降到 9%。两者都远低于 Muse 的约一半。
 - **免费，没有收入，设想向商家抽佣。** 创始人称不做订阅、不做广告，像 Apple Pay、美国运通那样向成交商家收费，抽成比例未定；据潮涌AI 转引 Sacra，至今没有收入。12 月他又提到余额产品、朋友间支付，以及让供应商就用户需求竞价的「世界上最大的数字平台」设想。
 - **「不做广告」与实际动作有落差。** 9-29 上线的 Selections 一夜之间向用户推送商品建议，被用户批评像「差劲的亚马逊推荐应用」；InfoQ 访谈中阿里人士则称 Instinct「未来考虑广告模式」。
@@ -19,7 +19,7 @@ description: >
 
 ## 公司与团队
 
-Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})、[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})）。创始人 Noah Shinn 23 岁，2023 年从东北大学辍学，加入 Sierra，是最早一批员工之一，2025-09 离开 Sierra 全职做 Instinct（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})、[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。团队 14 人（[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。
+Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})、[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})）。创始人 Noah Shinn 23 岁，2023 年从东北大学辍学，加入 Sierra，是最早一批员工之一，2025-09 离开 Sierra 全职做 Instinct（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})、[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。团队 14 人（[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。一位中文社区作者写他是「25岁的韩裔创始人」（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})），年龄与上述资料的 23 岁不同，该文没有给出出处。
 
 成立时间的说法不一：社区作者称公司 2026-04 才注册（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）；TechCrunch 11-04 称它「去年成立」（[TechCrunch：Uber 的智能体订单]({{< relref "/docs/industry/sources/media/2026-11-04-techcrunch-uber-agent-orders" >}})）；Z Finance 称「成立约一年」（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；Shinn 12 月称大约一年前离开 Sierra 后开始做这个产品（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。推断：几种说法可以并存，2025 年下半年开始开发、2026-04 注册公司，但资料没有直接写明。
 
@@ -32,7 +32,7 @@ Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[�
 | 2026-08-26 | B 轮 | 2.5 亿美元，估值 25 亿美元 | Index Ventures、Benchmark 共同领投 | [TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})、[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
 | 2026-09-28 | C 轮 | 10 亿美元，估值 100 亿美元 | Sequoia、Benchmark、Coatue | [SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})、[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})、[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
 
-潮涌AI 合计约 13.5 亿美元（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；ANTI/HYPE 12-04 据 Fortune 与 TechCrunch 也写四轮合计约 13.5 亿美元，B 轮写 2.5 亿美元（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。另一位社区作者的写法是：先从包括 Conviction Partners、Greenoaks 的投资者处融了 1 亿美元，8 月 2.5 亿美元，9 月 10 亿美元（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+潮涌AI 合计约 13.5 亿美元（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；ANTI/HYPE 12-04 据 Fortune 与 TechCrunch 也写四轮合计约 13.5 亿美元，B 轮写 2.5 亿美元（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。另一位社区作者的写法是：先从包括 Conviction Partners、Greenoaks 的投资者处融了 1 亿美元，8 月 2.5 亿美元，9 月 10 亿美元（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。王安江 12-05 据 Dealroom 2026-09-30 的统计称，Dealroom 跟踪的 49 家 Personal Agent 创业公司 2026 年前九个月融资 18 亿美元，「Instinct 一家就拿走了约 14 亿，占比约 78%」，按累计融资 Instinct 约 14 亿美元，其后是 Genspark 约 6.5 亿、Today AI 超过 2 亿（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。约 14 亿与上面约 13.5 亿两种合计并存，文中没有给出 Dealroom 计入了哪几轮。
 
 **B 轮金额的两种写法。** TechCrunch 8-24 文末补充、SiliconANGLE、數位時代、潮涌AI 都写 2.5 亿美元（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})、[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})、[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；CNN 写「最近融资 3.5 亿美元」（[AI 抢订餐位]({{< relref "/docs/instinct/sources/media/2026-09-23-cnn-resy-restaurant-ban" >}})），Brit Brief 写「一轮 3.5 亿美元的 B 轮」（[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})），TechCrunch 短信智能体合集写「以 25 亿美元估值融资 3.5 亿美元」，链接的 8-26 报道网址也是 raised-350-million（[短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})、[TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})）；Gadgets Now 写「总计 3.5 亿美元」，其中含 2.5 亿美元 B 轮（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）；WIRED 转述 The Information 称 C 轮前「已筹集 3.5 亿美元」（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）。推断：3.5 亿美元更可能是 B 轮后的累计金额（种子、A 轮约 1 亿加 B 轮 2.5 亿），被部分媒体写成了 B 轮金额；资料中没有公司对此的说明。
 
@@ -52,7 +52,7 @@ Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[�
 | 月消费 | 产生购买的用户月均消费超过 1300 美元 | 甲子光年、AIX财经转引播客（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})、[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）；Colossus 节选与 Z Finance 全译中查不到 |
 | 局部爆发 | 澳大利亚、法国、沙特阿拉伯、巴西及美国教师、东北部护士等群体的用户近乎每天翻倍 | 12 月（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})） |
 
-用户总数：TechCrunch 称 Instinct「尚未说明实际有多少人在使用其产品」（[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）。潮涌AI 写「邀请制用户超 10 万」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），甲子光年写「10 万出头种子用户」，并据此和 1300 美元月消费推算年化流水超 10 亿美元（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）；两者都没有给出一手出处。ANTI/HYPE 12-04 仍写用户数量公司未公布（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
+用户总数：TechCrunch 称 Instinct「尚未说明实际有多少人在使用其产品」（[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）。潮涌AI 写「邀请制用户超 10 万」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），甲子光年写「10 万出头种子用户」，并据此和 1300 美元月消费推算年化流水超 10 亿美元（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）；两者都没有给出一手出处。王安江 12-05 写「媒体报道它的用户刚刚超过 10 万，而且还是邀请制」，参考资料列 The Information 2026-09-15 的用户规模报道，并注明这「并非日活或月活数据」；作者据此算出 100 亿美元估值相当于每个用户约 10 万美元（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。资料库中没有 The Information 的原文。ANTI/HYPE 12-04 仍写用户数量公司未公布（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
 
 ### 合作方披露
 
@@ -105,14 +105,14 @@ Forter 是每日刷新的活页，上表取自资料页 12-04 发现的 12-03 �
 - **GMV 不是收入。** AIX财经称尚未收费的 Instinct 估值是年化收入 4 亿到 5 亿美元的 Manus（估值约 40 亿美元）的两倍半，而 Instinct 披露的是平台交易额，还要考虑抽佣率和履约成本；并引多位从业者称同类产品三个月左右就能复刻（[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。
 - **智能体下单仍少。** TechCrunch 11-04 报道 Uber 万圣节那周经 AI 智能体下的打车只有 4 单、Uber Eats 约 500 单，同周总量约 3.2 亿笔，并以 Instinct 的 100 亿美元估值作对照（[TechCrunch：Uber 的智能体订单]({{< relref "/docs/industry/sources/media/2026-11-04-techcrunch-uber-agent-orders" >}})）。
 - **场景频率。** 明义价值观转述朱啸虎 10-21 的质疑：Muse 和 Instinct 用得多的旅行不是高频任务（[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})）。
-- **估值买的是入口。** 潮涌AI 称「估值买的是入口期权，不是报表」「订阅是起步价，抽佣才是终点」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；社区作者称 100 亿美元是在赌成为「人与所购之物之间的默认中间人」，利益冲突存在于设计里（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）；一周实测的作者称估值在赌它「在 Meta 和 Apple 醒悟之前成为默认入口」（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。
+- **估值买的是入口。** 潮涌AI 称「估值买的是入口期权，不是报表」「订阅是起步价，抽佣才是终点」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；王安江同样认为「今天的估值定价的是入口期权」，融资不是收入（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）；社区作者称 100 亿美元是在赌成为「人与所购之物之间的默认中间人」，利益冲突存在于设计里（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）；一周实测的作者称估值在赌它「在 Meta 和 Apple 醒悟之前成为默认入口」（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。
 - **专注是差异。** Shinn 对 The Verge 称只专注于做懂日常生活的个人助理，这是与 OpenAI、Meta 的区别，不担心竞争（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）。
 
 推断：Instinct 的估值建立在交易入口的设想上。能由第三方核对的只有融资和购物流量份额；增长率、绑卡率、留存、交易额都是创始人自述，收入为零。佣金模式能否成立，取决于商家是否愿意为智能体带来的订单付费，而资料中商家一侧只有开放库存、接入网络的表态，没有佣金条款；Selections 的推送说明，在佣金之外，推荐位变现的可能性并未排除。
 
 ## 资料缺口
 
-- 用户数、付费或交易用户数的官方口径；「超 10 万」「1300 美元月消费」的一手出处（Colossus 播客完整文字稿）。
+- 用户数、付费或交易用户数的官方口径；「超 10 万」「1300 美元月消费」的一手出处（Colossus 播客完整文字稿；王安江所列 The Information 2026-09-15 报道）。
 - 佣金比例、已签佣金的商家；余额产品的上线时间与规则。
 - Selections 的合作方、是否有分成，上线后是否调整或下线。
 - B 轮金额与累计融资的公司口径；10 月 300 亿美元估值传闻的原始报道。
@@ -156,3 +156,5 @@ Forter 是每日刷新的活页，上表取自资料页 12-04 发现的 12-03 �
 - [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})：潮涌AI，融资时间线、Sacra 称无收入、Selections 是收入实验。
 - [海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})、[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})、[中金：消费级 AI 的破晓时分]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})：成本估算、场景频率、独立型助手的劣势。
 - [5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})：Top5Apps 称创始人曾提过用广告而非订阅。
+- [王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})：王安江，Dealroom 融资集中度（约 14 亿美元、约 78%）、转引 The Information 用户超 10 万、估值定价入口期权。
+- [山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})：创始人年龄的另一种写法。

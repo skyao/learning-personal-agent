@@ -3,9 +3,9 @@ title: "Today AI 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
-  Today 是齐俊元创立的独立 Personal Agent，以可编辑的长期记忆、早晚简报式的主动性和单一长对话为核心，全球版与国内版均于 2026 年 9 月上线；2026-11-27 起为配合生成式人工智能服务评估流程，陆续从主要应用商店暂时下架。分析覆盖截至 2026-12-04 收集的 31 篇资料。
+  Today 是齐俊元创立的独立 Personal Agent，以可编辑的长期记忆、早晚简报式的主动性和单一长对话为核心，全球版与国内版均于 2026 年 9 月上线；2026-11-27 起为配合生成式人工智能服务评估流程，陆续从主要应用商店暂时下架。分析覆盖截至 2026-12-05 收集的 34 篇资料。
 ---
 
 ## 概要
@@ -16,9 +16,9 @@ description: >
 - 连接器以办公协作为主，国际站 55 项云集成，国内版接飞书、钉钉、企业微信、腾讯文档和邮箱；不碰外卖、打车、订票、购物等交易，淘宝、天猫明确不支持。（[连接器]({{< relref "/docs/today/analysis/connectors" >}})）
 - 全球版与国内版都对所有用户开放：美国区 App Store 内购列出 Pro 20、Pro+ 60、Ultra 200 美元三档月订阅；国内版基础版永久免费，注册送 3 亿 tokens 与 3 个月 Pro，团队称国内版现阶段不准备收费。（[开放与价格]({{< relref "/docs/today/analysis/access-pricing" >}})）
 - 2026-11-27 Today 发出通知，为配合「生成式人工智能服务相关评估流程的最新要求」，陆续从主要应用商店暂时下架；通知没有写明涉及哪些商店、何时恢复，美国区 App Store 12-03 仍发布了新版本。（[开放与价格]({{< relref "/docs/today/analysis/access-pricing" >}})）
-- 2026-10-21 宣布超 2 亿美元首轮融资，投资方含腾讯、蚂蚁、IDG、红杉中国；没有公开任何用户数或收入，商业模式团队自称「没有想清楚」。（[商业与规模]({{< relref "/docs/today/analysis/business" >}})）
+- 2026-10-21 宣布超 2 亿美元融资（多数资料称首轮，12 月有作者称是累计数、3 月已有天使轮），投资方含腾讯、蚂蚁、IDG、红杉中国；没有公开任何用户数或收入，商业模式团队自称「没有想清楚」。（[商业与规模]({{< relref "/docs/today/analysis/business" >}})）
 - 团队计划自研「交互模型」，理由是前沿模型 coding 变强、「说人话」变差，截至 10 月中旬有早期实验版本。（[模型]({{< relref "/docs/today/analysis/models" >}})）
-- 实测中信息整理和提醒较可靠，执行环节有误判。11 月光锥智能、霞光AI实验室把 Today 与灵光同题对比：Today 检索更全、遇到接口限制会变通，但定时要求常识别不到，比价、订票这类要进第三方平台的事做不了。官方与第三方都没有完成率数据。（[实际效果与可靠性]({{< relref "/docs/today/analysis/reliability" >}})）
+- 实测中信息整理和提醒较可靠，执行环节有误判。11 月光锥智能、霞光AI实验室把 Today 与灵光同题对比：Today 检索更全、遇到接口限制会变通，但定时要求常识别不到，比价、订票这类要进第三方平台的事做不了。12 月鲸选AI 的同题实测中，Today 的早晚报被作者称为开启即有的「结构」，但每天推送云包场的任务连视频网站网页端都没进去。官方与第三方都没有完成率数据。（[实际效果与可靠性]({{< relref "/docs/today/analysis/reliability" >}})）
 
 ## 定位
 
@@ -29,7 +29,7 @@ Today AI 由齐俊元创立。他曾创办 Teambition（2019 年被阿里收购�
 与其他跟踪产品的主要差异：
 
 - 与 Muse 相比：Founder Park 对照试用后称两者都是长对话产品，Today 更彻底地维持单一对话、更主动；Muse 有分支对话，主动消息门槛较高（[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})）。产品笔记作者称 Today 不碰交易，与 Muse 订票、扫低价不同（[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})）。
-- 与灵光相比：光锥智能同题实测称 Today 是「个人助理」，「在产品形态上更像 Muse 的复刻版」，灵光是「生活管家」；Today 向用户要日历、短信、相册、应用使用时长等大量权限，「先懂你，再帮你」，灵光取信息更克制，背靠支付宝（[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）。霞光AI实验室称 Today「工具+陪伴」两边都做，还要找到长期竞争力（[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。
+- 与灵光相比：光锥智能同题实测称 Today 是「个人助理」，「在产品形态上更像 Muse 的复刻版」，灵光是「生活管家」；Today 向用户要日历、短信、相册、应用使用时长等大量权限，「先懂你，再帮你」，灵光取信息更克制，背靠支付宝（[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）。霞光AI实验室称 Today「工具+陪伴」两边都做，还要找到长期竞争力（[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。鲸选AI 12-04 的五款国内产品同题实测得出相近的划分：Today AI 向用户提问几乎只问工作，偏「个人助理」，灵光问的偏生活，属「管家型」（[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})）。
 - 与 Instinct 相比：Instinct 住在 iMessage 里、没有独立 App；Today 试过这种形态后放弃（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})、[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})）。
 - 与国内大厂产品相比：多篇资料称 Today 是国内最早发布的 Personal Agent（[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）；团队自称「大战的引领者」（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。二阶变量认为 Today 更像信息助手，缺少千问 Go、Muse、Cue 那样的执行闭环，但大厂平台像「换壳的广告推荐系统」，中立第三方 Agent 有空间（[二阶变量]({{< relref "/docs/today/sources/media/2026-11-06-erjiebianliang-today-hands-on" >}})）。
 
@@ -38,7 +38,7 @@ Today AI 由齐俊元创立。他曾创办 Teambition（2019 年被阿里收购�
 | 日期 | 事件 | 资料 |
 | --- | --- | --- |
 | 2025-11 | 齐俊元离开字节创业；Z Finance 转述称 2026 年 3 月立项 | [Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})、[Z Finance]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}}) |
-| 2026-03 | 团队探索住在 IM 里的无 App 形态，后放弃 | [智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}}) |
+| 2026-03 | 团队探索住在 IM 里的无 App 形态，后放弃；王安江称公司当月成立，两天后 IDG 资本和阶跃星辰敲定天使轮 | [智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})、[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}}) |
 | 2026-08-03 | 官方博客 What is Today、Meet Today 发布，称已在 Mac、iOS、Android 上线、目前免费（页面更新至 09-15） | [官方：What is Today]({{< relref "/docs/today/sources/official/2026-08-03-what-is-today" >}})、[官方：Meet Today]({{< relref "/docs/today/sources/official/2026-08-03-meet-today" >}}) |
 | 2026-08-27 | iOS 版首次上架（iTunes 接口记录），版本记录从 08-29 的 1.16.0 开始 | [App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}}) |
 | 2026-09-08 | 全球版上线（晚点；智能涌现称 9 月 9 日起陆续上线） | [晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}}) |

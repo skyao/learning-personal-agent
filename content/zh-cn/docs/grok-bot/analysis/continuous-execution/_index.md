@@ -3,7 +3,7 @@ title: "Grok Bot：持续执行"
 linkTitle: "持续执行"
 weight: 30
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   Grok Bot 的持续执行以「例程」（Routine）为核心：每个 Bot 可挂最多 50 个按时间表或按 Slack、GitHub、邮件、webhook 等事件触发的例程，在云端运行、不依赖用户设备；2026-11-30 起事件触发的例程只在事件发生时运行，不再为定时检查消耗用量；限制主要来自用量额度与每小时运行次数，写操作仍要用户批准，无人在场时发起的批准约 30 分钟后过期。
 ---
@@ -89,7 +89,7 @@ Pat Simmons 的对比实验中，Grok Bot 在 YouTube 任务里「自己完成�
 
 v1.4.0 的事件触发直接针对这笔开销：官方称事件触发的例程只在事件发生时运行，「因此不会在定时检查上消耗额度」（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。触发器参考页同时提醒，繁忙频道上每条消息都触发的例程会把用量花在不需要 Bot 的消息上，应尽量收窄（[docs：例程触发器]({{< relref "/docs/grok-bot/sources/official/2026-12-01-xai-docs-routine-triggers" >}})）。
 
-推断：例程的硬上限（每小时 300 次）对个人用户很少构成约束；决定能挂多少例程、多高频率的，主要是每周用量额度。官方把「放宽日程、收窄触发器」写进文档，说明高频例程耗尽额度是常见问题。上面那位用户自建的「门控放在模型之外」，与 11-30 官方的事件触发是同一思路：不在无事时唤醒模型。事件触发实际省下多少额度，资料中还没有测量。
+推断：例程的硬上限（每小时 300 次）对个人用户很少构成约束；决定能挂多少例程、多高频率的，主要是每周用量额度。官方把「放宽日程、收窄触发器」写进文档，说明高频例程耗尽额度是常见问题。上面那位用户自建的「门控放在模型之外」，与 11-30 官方的事件触发是同一思路：不在无事时唤醒模型。事件触发实际省下多少额度，资料中还没有测量。一篇中文商业分析的图注称「Grok Bot 94% 降幅来自官方 2026 年 12 月事件触发更新公布的 HR 收件示例」，出处列为 Taskade 与 SpaceXSI 的事件触发说明（[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})）；资料库中的官方更新日志与触发器参考页未见这一数字，图本身没有文字版，无法核对口径。
 
 ## 无人值守时的批准
 
@@ -222,3 +222,7 @@ Timeline 应用的开发者称自己用 webhook 驱动的 Grok Bot 跑了一个�
 - [搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})：支持频道的答问例程与每日复盘例程。
 - [深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})：会议 Bot 与双 Bot 接力。
 - [六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})：例程适用的任务与运行检查。
+
+**2026-12-05 增量（中文社区）**
+
+- [具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})：事件触发「94% 降幅」的图注转引（未能核对）。

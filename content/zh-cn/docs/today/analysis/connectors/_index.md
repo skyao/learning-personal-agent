@@ -3,7 +3,7 @@ title: "Today AI：连接器"
 linkTitle: "连接器"
 weight: 40
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
   Today 国际站列出 55 项云集成，以办公协作、开发与健康设备为主；国内版接入飞书、钉钉、企业微信、腾讯文档和邮箱。它不碰外卖、打车、订票、购物等交易，淘宝、天猫明确不支持。团队称会一家家谈合作，并开放第三方提交集成。
 ---
@@ -11,7 +11,7 @@ description: >
 ## 概要
 
 - 国际站集成页（2026-11-05 收集）列出 55 项云集成，标题写「50+」，另有 17 项标 Soon；每项写明能读什么、能做什么。会改变事物的操作先等用户确认。
-- 国内版接入的是办公类入口：邮箱（含 163、QQ）、飞书、钉钉、企业微信、腾讯文档、腾讯会议、滴答清单、微信读书。国际站把飞书、钉钉、腾讯文档仍标为 Soon，两个版本的清单不同。
+- 国内版接入的是办公类入口：邮箱（含 163、QQ）、飞书、钉钉、企业微信、腾讯文档、腾讯会议、滴答清单、微信读书，社区文章另列金山文档、百度网盘；一位国内版用户实测连接列表有 36 个应用，微信读书连上后调不动，谷歌邮箱不支持（小易转述）。国际站把飞书、钉钉、腾讯文档仍标为 Soon，两个版本的清单不同。
 - 交易类服务基本空白：多篇资料称 Today 现阶段不碰外卖、打车、订票、购物；实测中它明确不支持淘宝、天猫；有用户称挂号、缴费、订酒店、买机票「一个都进不去」。
 - 微信不是能完整接入的数据源，但可以绑定微信作为对话入口（见[交互渠道]({{< relref "/docs/today/analysis/channels" >}})）。团队认为用户想代劳的多是非熟人网络的事，缺微信数据影响有限。
 - 国内版的微信连接只是消息收发入口，不能读聊天记录、朋友圈、公众号、通讯录和文件（霞光AI实验室）。光锥智能称设置里能深度绑定的本土国民级应用都很少，灵光「只比 Today AI，多一个支付宝」；两者都无法调用淘宝、京东、拼多多查实时到手价。
@@ -26,6 +26,8 @@ description: >
 ## 国内版：办公入口为主
 
 Founder Park 称国内版已接入邮箱（含 163、QQ 邮箱）、飞书、钉钉、腾讯文档（[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})）；智能涌现称国内版上线后迅速支持飞书、钉钉、企业微信、滴答清单（[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})）。二阶变量看到的接入列表分本机、云端、其他设备三类，云端最上面是飞书、钉钉、企业微信、腾讯会议，另有 QQ 邮箱和微信读书（[二阶变量]({{< relref "/docs/today/sources/media/2026-11-06-erjiebianliang-today-hands-on" >}})）。
+
+小易的拆解文（11-29）称国内版列表含飞书、钉钉、企业微信、腾讯文档、腾讯会议、金山文档、邮箱、微信读书和百度网盘；并转述一位国内版用户的实测：连接列表有 36 个应用，微信读书连上后「调不动」，微信、淘宝和谷歌邮箱都不支持。作者据此指出海外版靠 Gmail 约采访，国内版却接不了 Gmail，两版能接的应用不同；投资方里有腾讯和蚂蚁，但微信和淘宝都没有向它开放（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})，用户未点名）。鲸选AI 12-04 的同题实测称 Today AI 接入的插件「没有那么多」，但接入了 Notion、Slack 等海外应用（[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})）。
 
 团队称接入其他连接器暂未遇到明显阻碍，MCP、对 Agent 友好的服务商和 Phone Use 都可能打通生态；关于微信，团队认为用户想让 Agent 代劳的多是非熟人网络的琐事，微信沉淀的是熟人社交，所以没有微信数据也乐观（[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})）。
 
@@ -50,7 +52,7 @@ Today 产品经理 Suki 称微信不能垄断一个人工作和生活的全部�
 
 集成页称权限按来源授予，可以只连日历、之后再加邮件；断开某来源即移除访问权限；任何会改变事物的操作都先等用户确认；第三方可通过「List Your Integration」提交集成，会被审核用户价值、权限和数据安全（[集成页]({{< relref "/docs/today/sources/official/2026-11-05-integrations" >}})）。官方定义文建议权限分阶段给（[官方定义文]({{< relref "/docs/today/sources/official/2026-08-04-what-is-ai-personal-agent" >}})）。
 
-晚点访谈中，被问到亚马逊封禁 Muse，受访者称会尽最大努力一家家谈合作，生态不是一成不变的（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。产品笔记作者推断，腾讯、蚂蚁在投资人之列，可能为后续开放合作提供可能（[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})）。
+晚点访谈中，被问到亚马逊封禁 Muse，受访者称会尽最大努力一家家谈合作，生态不是一成不变的（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。产品笔记作者推断，腾讯、蚂蚁在投资人之列，可能为后续开放合作提供可能（[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})）。小易的拆解文则认为，超级 App 不开放时独立 Agent 在国内能做深的「只剩办公室里的那部分工作」（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）；王安江认为 Today 的执行能力很大程度上取决于平台的开放程度，因此在自己的评估中把它的「执行」一项标为「待验证」（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。
 
 ## 资料缺口
 
@@ -66,3 +68,4 @@ Today 产品经理 Suki 称微信不能垄断一个人工作和生活的全部�
 - 媒体（11 月）：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})（比价、本土应用绑定）；[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（微信只做入口、连接分类）；[智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})（Suki）。
 - 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（社区技能）。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（Gmail 筛查）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})；[黑咖啡]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})（国内生态围墙）。
+- 社区（12 月）：[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（国内版 36 项清单与不支持的应用，转述）；[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（海外应用）；[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（执行「待验证」）。

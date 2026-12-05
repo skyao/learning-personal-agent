@@ -3,9 +3,9 @@ title: "WorkBuddy 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+sourcesUntil: 2026-12-05
 description: >
-  WorkBuddy 是腾讯 2026-03-04 正式发布的桌面 AI 工作台，在用户电脑上执行任务，可经微信、企业微信等即时通讯软件远程遥控；分析覆盖截至 2026-12-04 收集的 45 篇 WorkBuddy 资料和 6 篇涉及它的行业资料。
+  WorkBuddy 是腾讯 2026-03-04 正式发布的桌面 AI 工作台，在用户电脑上执行任务，可经微信、企业微信等即时通讯软件远程遥控；分析覆盖截至 2026-12-05 收集的 45 篇 WorkBuddy 资料和 7 篇涉及它的行业资料。
 ---
 
 ## 概要
@@ -17,7 +17,7 @@ description: >
 - 连接器以腾讯自家办公服务为主，外加自定义 MCP 和兼容 OpenClaw 生态的技能市场，11-23 起连接器、技能、专家统一为「插件」；10 月 14 日以机器人身份进入企业微信，聊天消息经企业微信助手「大圆」处理，发消息前须确认。（[连接器]({{< relref "/docs/workbuddy/analysis/connectors" >}})）
 - 多模型并列（混元、GLM、MiniMax、Kimi、DeepSeek），用户按三档自选；算力紧张时排队；自家 Hy4 flash 限免到 12-31，官方称两周完成超 4.8 亿个任务；12-01 接入 Step 5；国际版另有 Gemini 4 Carbon（仅 Pro 计划）。（[模型]({{< relref "/docs/workbuddy/analysis/models" >}})、[实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}})）
 - 实测效果「及格」：汇总、整理、出图多能完成，数据遗漏、检索混入错误、PPT 与海报审美、定时任务排队是反复出现的问题；同模型横评中综合得分 142 比 170 落后于豆包工作。（[实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}})）
-- 国内个人版按积分计费，体验版免费、付费 99/199/999 元每月三档，积分与 WorkBuddy Code 共享；10 月 29 日发布的 Buddy One 让积分在腾讯文档、ima、网盘间共享，VIP 连续包月 700 元，企业旗舰版 198 元/人/月（后两者据全天候科技）。规模数据都是媒体转述的腾讯口径：累计 90 亿次任务请求、企业版覆盖 500 强的 50%，没有用户数与收入。（[开放与价格]({{< relref "/docs/workbuddy/analysis/access-pricing" >}})、[商业与规模]({{< relref "/docs/workbuddy/analysis/business" >}})）
+- 国内个人版按积分计费，体验版免费、付费 99/199/999 元每月三档，积分与 WorkBuddy Code 共享；10 月 29 日发布的 Buddy One 让积分在腾讯文档、ima、网盘间共享，VIP 连续包月 700 元，企业旗舰版 198 元/人/月（后两者据全天候科技）。规模数据都是媒体转述的腾讯口径：累计 90 亿次任务请求、企业版覆盖 500 强的 50%；据一篇社区文章转引腾讯 11-18 三季报与电话会，日活超 1000 万、近 7 天毛收入折算年化超 5 亿美元（含相当比例企业付费），资料库没有财报原文。（[开放与价格]({{< relref "/docs/workbuddy/analysis/access-pricing" >}})、[商业与规模]({{< relref "/docs/workbuddy/analysis/business" >}})）
 
 ## 定位
 
@@ -70,6 +70,7 @@ description: >
 | 2026-11 中旬 | 混元 Hy4 flash 接入并限免（11-30 称已两周） | [IT之家：Hy4 flash 限免延期]({{< relref "/docs/workbuddy/sources/media/2026-11-30-ithome-hy4-flash-free-extension" >}}) |
 | 2026-11-15 | 5.11.3；社区实测称自此版起可按分组关联最多 16 个文件夹、跨设备迁移含分组与定时任务 | [更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})、[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}}) |
 | 2026-11-15 | 国际版上线 Gemini 4 Carbon，仅 Pro 计划 | [IT之家：国际版 Gemini 4 Carbon]({{< relref "/docs/workbuddy/sources/media/2026-11-16-workbuddy-international-gemini-4-carbon" >}}) |
+| 2026-11-18 | 据社区文章转引腾讯三季报与业绩电话会：日活超 1000 万，三季度收入达上季度 5 倍以上 | [具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}}) |
 | 2026-11-20 | 电脑操控公测，macOS 与 Windows，需 5.11.0 及以上 | [IT之家：电脑操控公测]({{< relref "/docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta" >}}) |
 | 2026-11-23 | 5.12.0：插件市场，连接器、技能、专家统一为「插件」 | [更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}}) |
 | 2026-11-23 | 云电脑（BETA）帮助页：任务可选在云端运行 | [帮助：云电脑]({{< relref "/docs/workbuddy/sources/official/2026-11-23-help-cloud-computer" >}}) |
@@ -99,12 +100,12 @@ description: >
 | [安全]({{< relref "/docs/workbuddy/analysis/security" >}}) | 本机沙箱、分级审批、删除保护、自动备份、凭证检测；AI 审查与注入防护默认关闭；日志披露沙箱逃逸等修复；电脑操控与远程控制扩大操作面；电脑操控有应用禁止名单与（据社区解读的）内置分级，官方未写 |
 | [隐私]({{< relref "/docs/workbuddy/analysis/privacy" >}}) | 记忆仅本人可见、不共享；自定义与本地模型可绕开 WorkBuddy；Buddy One 检索、云电脑、电脑操控截屏扩大数据范围；只有海外版可注销；训练用途、保存期限、导出均无说明 |
 | [开放与价格]({{< relref "/docs/workbuddy/analysis/access-pricing" >}}) | 3 月正式发布，无邀请制；积分订阅 0/99/199/999 元四档，与 WorkBuddy Code 共享；Buddy One 积分跨产品共享，VIP 连续包月 700 元；企业旗舰版 198 元/人/月；优惠调整致歉返还 |
-| [商业与规模]({{< relref "/docs/workbuddy/analysis/business" >}}) | 规模数字均为媒体转述的腾讯口径（90 亿次请求、500 强覆盖 50%）；尚无收入目标；Buddy One 让它成为腾讯办公的 Agent 底座；对手是豆包工作与千问办公 |
+| [商业与规模]({{< relref "/docs/workbuddy/analysis/business" >}}) | 规模数字均为转述的腾讯口径（90 亿次请求、500 强覆盖 50%；社区文章转引三季报日活超 1000 万、年化毛收入超 5 亿美元）；尚无收入目标；Buddy One 让它成为腾讯办公的 Agent 底座；对手是豆包工作与千问办公 |
 | [实际效果与可靠性]({{< relref "/docs/workbuddy/analysis/reliability" >}}) | 十余篇实测加一篇横评：汇总类任务多能完成，迁移四篇都成功，电脑操控五篇实测能做跨应用办公与 Blender 建模，但慢、结果需人工核对；数据遗漏、检索出错、审美、排队反复出现；横评 142 比 170 落后于豆包工作 |
 
 ## 资料缺口
 
-- **规模与商业**：用户数、付费数、收入；「90 亿次任务请求」「500 强覆盖 50%」的一手出处与口径；Buddy One VIP 与企业版价格的官方出处（目前只有全天候科技）。
+- **规模与商业**：用户数、付费数；日活与收入的腾讯财报原文（目前只有社区转引）；「90 亿次任务请求」「500 强覆盖 50%」的一手出处与口径；Buddy One VIP 与企业版价格的官方出处（目前只有全天候科技）。
 - **运行环境**：云电脑的规格、额度、计费与时长限制；本地任务的并发与时长上限；电脑操控的官方技术与安全说明（目前只有社区作者对本地文件的解读）。
 - **隐私**：隐私政策原文；是否用于训练；保存期限、导出、注销；群聊等场景中他人信息的处理。
 - **安全**：外部审计、漏洞赏金；5.1.0 沙箱逃逸问题的发现经过。
