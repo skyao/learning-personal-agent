@@ -32,7 +32,7 @@
 | 主题 | 状态 | analyzedAt | 覆盖产品 | 备注 |
 | --- | --- | --- | --- | --- |
 | runtime | 完成 | 2026-12-05 | 全部 12 个（Poke 无资料） | 读 11 个产品运行环境页（折叠后约 148 KB，主对话只读概要、小节标题与需要的小节）与 26 篇带「运行环境」标签的 industry 资料（3 个 Sonnet 子 agent 提取，合并后非 products 小节约 41 KB）；Anthropic「Building always-on agents」用于「状态常驻、计算按需」与凭据代理两节 |
-| memory | | | | |
+| memory | 完成 | 2026-12-05 | 全部 12 个（Manus Cue、Poke 只有总览一两句） | 读 10 个产品记忆页（折叠后只读概要与个别小节）与 30 篇带「记忆与上下文」标签的 industry 资料（3 个 Sonnet 子 agent 提取，主对话读非 products 小节约 75 KB）；Anthropic「Building always-on agents」用于记忆存储与「做梦」 |
 | continuous-execution | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页与 30 篇带「持续执行」标签的 industry 资料（3 个 Sonnet 子 agent 提取）；Anthropic「Building always-on agents」已用上 |
 | connectors | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页（折叠后约 160 KB）与 36 篇 industry 资料（29 篇带「连接器」标签，另 7 篇按 MCP、连接器等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，43 条成立 5 条 |
 | channels | | | | |
@@ -234,6 +234,9 @@
 | 2026-12-05 | 主题 connectors | Poppy 在任何跟踪产品中的应用内实测；Shopify 开放订单类作用域的时间；OpenAI、Google、Anthropic 对 Poppy 的态度 | /docs/industry/sources/community/2026-11-14-shopify-poppy-file-live-check |
 | 2026-12-05 | 主题 connectors | 智能体实际调用连接器与走浏览器的比例（只有 a16z 购物测试）；第三方开发者平台的审核通过率与分成实际数字 | /docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy |
 | 2026-12-05 | 主题 connectors | 42 号文落地后对 WorkBuddy 电脑操控、灵光、Today 的影响；微信、淘宝向独立智能体开放的计划 | /docs/industry/sources/community/2026-12-04-personal-agent-business-depth |
+| 2026-12-05 | 主题 memory | 各家记忆保存期限、备份保留时间；「遗忘」、重置、断开连接器后数据是否真正清除的第三方验证 | Muse 记忆删除审计一文称还没有人测过 |
+| 2026-12-05 | 主题 memory | 跨产品同题的记忆测评（准确率、错误记忆比例）；MemoryBench 等厂商自报指标的复测 | MiuLifeBench 只测国内生活场景、只有 Lite 版结果 |
+| 2026-12-05 | 主题 memory | 各家记忆导出格式、能否导入竞品；Claude Duet 记忆写入与存放的官方说明；灵光、Manus Cue、Poke 记忆的查看与删除 | — |
 
 ## 分析中发现的资料页问题
 
@@ -421,3 +424,4 @@
 | 2026-12-05 | /docs/industry/sources/community/2026-11-05-ayingai-lobehub-super-agent | 标签含「连接器」不准：全文主体是任务替代 Session、验收清单、Worker 汇报，连接相关只有一句「接入 Claude Code、Codex 等 Agent 统一管理」，飞书 @ 助理属交互渠道（主题 connectors 中发现） | 待收集一侧：建议去掉「连接器」 |
 | 2026-12-05 | /docs/industry/sources/media/2026-10-26-tencent-tech-can-it-work | 标签漏「连接器」：「API 困境」、MCP 与 A2A 分工、供给端 Agent 化约占全文三分之一，摘要第一句就是 API 困境（主题 connectors 中发现） | 待收集一侧：建议补「连接器」 |
 | 2026-12-05 | /docs/industry/sources/community/2026-10-06-introducing-personal-agent-protocol、/docs/industry/sources/community/2026-11-13-releasing-personal-agent-protocol-1-0、/docs/industry/sources/community/2026-11-13-hertz-decagon-gateway-muse | 三篇都是厂商官方博客（Sierra 两篇、Decagon 一篇），按 source-types「类型由谁发布决定」应归 official/，现放在 community/；Hertz 一篇保留理由写「Hertz 成为首批试点企业」，原文为「one of the first enterprises」，漏「之一」（摘要无误） | 待收集一侧：移目录会改 relref，需同时改引用页；优先级低，沿用 community 时在收录说明注明「厂商自述」 |
+| 2026-12-05 | /docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent | 正文称 Grok Bot 1.0「于 11 月 2 日发布」，原文即如此（November 2），官方发布为 11-11（/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents 等同写 11 月 11 日） | 建议在收录说明注明原文日期有误；正文照原文不改 |
