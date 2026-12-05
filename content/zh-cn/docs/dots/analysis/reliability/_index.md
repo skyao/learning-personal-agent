@@ -2,8 +2,8 @@
 title: "OpenAI Dots：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   早期评测分歧大，社交平台好感最低；11 月的几项第三方基准（micro1、PlaceBench、AIMultiple 九日测试）则把 dots 排在前列。问题集中在网站拦截、浏览器登录、订票速度，以及一次批准被当作整串许可、状态与结果不一致。
 ---
@@ -29,7 +29,7 @@ description: >
 | AI Agents Library | 2026-10-09 发布，Dots 测于 09-30、10-01 | 六项共有任务均分 Dots 9.08、Gemini Spark 8.50、Muse 7.75；去掉网页制作后 Spark 微弱反超 | [AI Agents Library]({{< relref "/docs/industry/sources/community/2026-10-09-aiagentslibrary-dots-spark-muse" >}}) |
 | Enterpret | 2026-11-03，08-31 至 11-01 的 277,038 条公开帖子 | 12 款中第 12，好感 0.372 最低；完成任务、自主运行、保持控制均排末位 | [Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}}) |
 
-上表是截至 2026-11-11 的资料；11 月中旬以后的第三方基准见下节。DataCamp 当时指出，两款产品都没有独立基准测试（[DataCamp]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}})）。Top5Apps 只给 Dots 暂列 4.0 分，没有实测（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），不宜当作实测结论。
+上表是截至 2026-11-11 的资料；11 月中旬以后的第三方基准见下节。DataCamp 当时指出，两款产品都没有独立基准测试（[DataCamp]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}})）。Top5Apps 只给 Dots 暂列 4.0 分，没有实测（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），不宜当作实测结论。UseWhichTool 的 13 款对照（12-03 修订）同样没有上手测试、不排名，只转述官方页面和社区帖（[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。
 
 ## 做得好的
 
@@ -51,7 +51,7 @@ description: >
 
 **能力边界。** NYT 专栏中，dot 以没有基于实时位置触发的能力为由，拒绝「到健身房时推送训练计划」；OpenAI 的 Embiricos 回应称 dots 最初是为比日常杂事难得多的任务设计的。
 
-**响应与稳定性。** Slack 中一个请求约 50 分钟后才被接到（Slide Factory）；有用户称语音电话有时要反复尝试几分钟才接通，接管电脑时有卡顿（[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})）；有用户称连续任务没接上，需要重新解释前情（[十个海外案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})）。这些都是单次或单个用户的报告。
+**响应与稳定性。** Slack 中一个请求约 50 分钟后才被接到（Slide Factory）；有用户称语音电话有时要反复尝试几分钟才接通，接管电脑时有卡顿（[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})）；有用户称连续任务没接上，需要重新解释前情（[十个海外案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})）。据 UseWhichTool 转述，10-01 至 10-10 有三位 X 用户称 dot 最初几周没有响应、丢失工作或需要回退；Peter Yang 10-21 称它「比刚发布时好多了，但仍然有 bug」（[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。这些都是单次或单个用户的报告。
 
 ## 状态与结果不一致
 
@@ -99,3 +99,4 @@ description: >
 - 媒体：[Wired 全面实测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})；[NYT 五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}})；[Axios]({{< relref "/docs/industry/sources/media/2026-10-20-axios-battle-of-bots" >}})。
 - 社区：[FSR 实测]({{< relref "/docs/dots/sources/community/2026-10-09-fsr-dots-tested" >}})（计划任务状态）；[Slide Factory 第一天]({{< relref "/docs/dots/sources/community/2026-10-03-slidefactory-dots-first-day" >}})（首日集成）；[Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})、[ChatPRD 九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})、[AI Agents Library]({{< relref "/docs/industry/sources/community/2026-10-09-aiagentslibrary-dots-spark-muse" >}})（对比实测）；[Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})（用户反馈统计）。
 - 2026-12 补充：[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})（micro1 基准）；[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}})（PlaceBench）；[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（九日定时任务测试）；[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})（旅行订票基准）；[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})（BI 三智能体实测）；[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})（催款误发）；[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})（A 级评价）。
+- 2026-12-05 补充：[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（案头对照，转述 10 月社区帖与专家评价）。

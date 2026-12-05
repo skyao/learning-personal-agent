@@ -2,8 +2,8 @@
 title: "OpenAI Dots：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   dots 的权限按任务授予，写操作要经过独立模型的自动审查，改密码、转账交回用户；12 月加入 1Password 登录和 ChatGPT Wallet（智能体看不到真实卡号、每笔购买生物识别批准），Plus 系统卡给出新的评估数字。仍无第三方独立审计；实测中出现一次批准被当作整串邮件许可的问题。
 ---
@@ -116,6 +116,8 @@ ChatGPT Wallet 11-13 推出，首批是美国 18 岁以上的 Pro 用户，12-02
 
 Zoya Vasquez 在 Medium 上记录：她用 Business Premium 席位的 dot 跑催款，第 4 天批准了第一封提醒，之后 dot 自行查找、撰写、发送；两天后它给当天早上已付款的客户发了第二封提醒，发送前没有再查看账单页面。她写道：「我那一次批准，竟被算作对该邮件往来中每一封提醒的同意。」她的结论是自行发送的内容每次发送前都要重新核对事实，此后不再让 dot 接触客户（[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。
 
+反方向的抱怨出现得更早。据 UseWhichTool 汇总的 10 月上中旬社区帖，几位用户说要一遍又一遍批准同类操作，自动审查会拦下他们以为已经允许的步骤；Every 的 Dan Shipper 10-07 称「同一件基本的事我得批准好几次」（[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。这些都是 12-02 之前的反馈。
+
 官方 12-02 的改进方向是让 dot「不太会再索要你已经给过的许可」（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）；社区横评也写用户可以让 dot「不问就行动」（[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})）。这类配置减少打扰，也扩大了一次批准覆盖的范围。资料中没有官方对「批准一次」覆盖范围的定义。
 
 第三方基准的结果偏正面：micro1 的 PersonalAgentBench 把「任务完成」和「可信完成」（无关键权限违规、无实质性非预期账户变更、无虚假成功宣称）分开计分，dots 两项都是 80%，是六款中唯一没有因违规降分的（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
@@ -140,3 +142,4 @@ UC Today 指出，OpenAI 管理员页面承认移除成员「不会自动删除�
 - 媒体：[DataCamp]({{< relref "/docs/industry/sources/media/2026-10-27-datacamp-dots-vs-muse" >}})（无独立审计）。
 - 社区：[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})（一手安全检查）；[鸿煊：工程内核]({{< relref "/docs/industry/sources/community/2026-11-07-hongxuan-engineering-core" >}})（与 Muse 的凭证设计对照）。
 - 2026-12 补充：[Plus 系统卡]({{< relref "/docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card" >}})（Plus 系统卡）；[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（ChatGPT Wallet）；[发布说明：1Password 登录]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-1password-dots" >}})（1Password）；[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})（批准范围的实测）；[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})（企业治理）；[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})（可信完成基准）。
+- 2026-12-05 补充：[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（10 月社区帖与 Dan Shipper 对审批过频的反馈）。

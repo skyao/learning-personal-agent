@@ -2,8 +2,8 @@
 title: "OpenAI Dots 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   OpenAI Dots 是内置在 ChatGPT 中、每个都有自己云端计算机的常驻智能体；发布时面向 100 美元起的 Pro 和企业，2026-12-02 起下放到 20 美元的 Plus 并开放欧洲。分析覆盖截至 2026-12-03 收集的 45 篇 Dots 资料和行业资料中与 Dots 相关的部分。
 ---
@@ -34,6 +34,8 @@ description: >
 | Grok Bot | 一个 dot 是单个智能体、只回应所有者；Grok Bot 是几个有名字的 Bot 共用一台云电脑，有共享的 Team Bot | [入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})、[AgentConnect：路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}}) |
 | Claude Duet | 形态最接近（一个智能体、云电脑、已有记忆）；dot 的电脑可以打开和接管，Duet 不能；12-02 后两者都在 20 美元档，Dots 无需候补 | [入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})、[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}}) |
 | Gemini Spark / Tasks | Spark 原生整合 Google Workspace；Tasks 在六国免费，一篇实测称晨间简报效果与 dots 相当 | [AI Agents Library]({{< relref "/docs/industry/sources/community/2026-10-09-aiagentslibrary-dots-spark-muse" >}})、[Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}}) |
+
+10 月的专家评价多把 dots 放在工作一侧。据 UseWhichTool 汇总，Peter Yang 9-30 称 dots、Grok Bot 与 Muse「其实是两场不同的比赛」，前两者在工作赛道、Muse 在个人赛道，并称把 Codex、Work、dots 都塞进 ChatGPT「让人应接不暇」；Allie K. Miller 称 Dots「最适合 OpenAI 用户」，又因为「Dots 不能原生购物」，认为购物上 Muse 和 Instinct 胜出；Dan Shipper 称 Claude Duet 起草的邮件比 dots 的差（[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。这些评价早于 11-13 的 ChatGPT Wallet 和 12-02 的 Plus 开放。
 
 社区也有批评：OpenAI 的 Chat、Work、Dots 三者各自独立、没有完全打通，「用起来割裂」（[智消前沿：家谱]({{< relref "/docs/industry/sources/community/2026-11-09-aiwenxiao-personal-agent-family-tree" >}})）。
 
