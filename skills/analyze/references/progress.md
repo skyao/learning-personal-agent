@@ -36,7 +36,7 @@
 | continuous-execution | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页与 30 篇带「持续执行」标签的 industry 资料（3 个 Sonnet 子 agent 提取）；Anthropic「Building always-on agents」已用上 |
 | connectors | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页（折叠后约 160 KB）与 36 篇 industry 资料（29 篇带「连接器」标签，另 7 篇按 MCP、连接器等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，43 条成立 5 条 |
 | channels | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品交互渠道页（折叠后只读 description、概要与小节标题约 24 KB，需要时打印个别小节）与 24 篇 industry 资料（7 篇带「交互渠道」标签，另 17 篇按 iMessage、WhatsApp、短信、电话、邮箱等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，19 条成立 3 条 |
-| devices | | | | |
+| devices | 完成 | 2026-12-05 | 全部 12 个（6 个有设备页，其余 6 个只有总览一两句） | 读 6 个产品设备页（折叠后约 66 KB，先只读 description、概要与小节标题）与 6 个总览中的设备说明，另读 18 篇 industry 资料（4 篇带「设备」标签，另 14 篇按眼镜、手表、硬件、可穿戴、CarPlay 等关键词补查，排除只命中「机器人」的；2 个 Sonnet 子 agent 提取，156 条）；子 agent 标出的资料页问题主对话直接核对，成立 3 条 |
 | models | | | | |
 | security | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品安全页（只读 description、概要与小节标题，约 30 KB）与 54 篇 industry 资料（45 篇带「安全」标签，另 9 篇按提示注入、凭证、审批等关键词补查；5 个 Sonnet 子 agent 提取，合并后非 products 小节约 78 KB）；资料页问题另由 1 个 Sonnet 子 agent 核对，64 条成立 4 条 |
 | privacy | | | | |
@@ -244,6 +244,9 @@
 | 2026-12-05 | 主题 channels | 渠道接入成本：Poke 付给消息服务商、Dots 付给 Linq 的费用，WhatsApp Business 平台的实际收费；Manus Cue 电话价格的官方出处 | Datawhale、鸿煊只有无出处的用户反馈 |
 | 2026-12-05 | 主题 channels | 智能体自有邮箱（@muse.ai、mail.grokbot.com、@bot.cue.im、agent.qq.com）的送达率与商家拒收情况；各家代打电话的成功率、商家拒接率与 AI 披露的一致性 | — |
 | 2026-12-05 | 主题 channels | 以用户名义代发时的 AI 标识（Poke、Today、灵光）；Dots 短信渠道的第三方实测与 OpenAI 删去 Teams 的原因；灵光微信 ClawBot、QQ 机器人的实测 | — |
+| 2026-12-05 | 主题 devices | Muse Charm 的用户自购实测与销量；各家手机端权限的官方对照（Muse Android 默认通知权限、Grok Bot `user-phone` / `user-device` 工具、Dots Android 深度集成） | 产品设备页资料缺口 |
+| 2026-12-05 | 主题 devices | macOS 27.3 正式版后各家 Mac 端本地能力的变化；用户电脑作为执行端的独立实测（Dots 连接电脑、Grok Bot 本地命令、Manus Cue「本地电脑」） | — |
+| 2026-12-05 | 主题 devices | 跟踪产品的端侧模型或本地推理分工（资料中没有任何一家公开）；国内产品与手机厂商在系统层的合作（如 Today 与传音控股） | /docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble 只有观点 |
 
 ## 分析中发现的资料页问题
 
@@ -439,3 +442,6 @@
 | 2026-12-05 | /docs/industry/sources/media/2026-11-03-qbitai-orilo-voice-personal-agent | tags 为 [实测评测, 持续执行, 连接器]，缺「交互渠道」：全文主线是纯语音 Orilo 的入口，「语音才是真入口」一节（约 140 行，全文最长）专讲 voice-first 作为用户与智能体交流的入口，另有主动推送一段，符合 tags.md 对交互渠道的定义（用户与智能体交流的入口）（主题 channels 中发现） | 待收集一侧：tags 补「交互渠道」 |
 | 2026-12-05 | /docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent | products 含 workbuddy 依据弱：正文 workbuddy 仅 5 次，全部集中在文末一个推荐段（「国内的环境推荐稳定的 agent：workbuddy+deepseek/kimi/glm/hy」，约 114–118 行），未讨论其渠道或功能；摘要与收录说明也未提（主题 channels 中发现） | 待收集一侧：评估是否去掉 workbuddy，或保留但注明仅为推荐一句 |
 | 2026-12-05 | /docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant | products 含 microsoft-autopilot 依据弱：original.md 中 Autopilot 只出现 1 次（Perplexity Computer 一节里「Microsoft's equivalent, Scout (renamed Autopilot)…」半句），无独立小节，摘要也未涉及；同文 gemini-spark（10 次，有表格行与一段）依据尚可（主题 channels 中发现） | 待收集一侧：评估是否去掉 microsoft-autopilot |
+| 2026-12-05 | /docs/industry/sources/media/2026-11-11-yingke-agent-computer-hardware | collectedAt（2026-11-10）早于 date（dateNote 写发布时间为 2026-11-11 09:00 北京时间），两者至少有一个写错 | |
+| 2026-12-05 | /docs/industry/sources/media/2026-10-26-tencent-tech-can-it-work | products 为空，但正文多处讨论 Muse（4 次）、Dot、Cue（「从Muse、Dot到Cue，都在强调替人办事」），可考虑补 muse、dots、manus-cue | |
+| 2026-12-05 | /docs/industry/sources/media/2026-11-10-leikeji-muse-smartwatch | 摘要称文章「回顾 Muse 此前接入 AI 眼镜」，正文是 9 月 Connect 上「宣布Muse将接入AI眼镜」，未写已上线 | |
