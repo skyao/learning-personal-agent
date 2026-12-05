@@ -813,7 +813,7 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 | trade2spike「Muse Agent Says It Can Manage Your Money」（10-24） | 不收：转述 Yahoo Finance 10-22 的评测和身份盗窃资源中心的评论；Yahoo Finance 原文值得找，下一轮检索 |
 | alphaforgeusa「An Agent's Memory Is a Database」 | 不收：评论 TIME 报道的观点文 |
 | dev.to ifynx_studio 的 Secure VM 文章 | 不收：已删除（404） |
-| 微信公众号文章 1 篇 | 按 source-types 的规则暂不处理 |
+| 亨利笔记「从 ChatGPT 到 Muse：AI 正在长出“云端身体”」（微信公众号，2026-10-08，`mp.weixin.qq.com/s?__biz=MzAwNzUyNzI5Mw==&mid=2730797463&idx=1&sn=411e7f74a887748ebcbeb1ae4064d1a3`） | 待处理：当时按「暂不处理公众号」跳过；用户 2026-11-06 已决定收公众号原文，下一轮按 source-page.md「微信公众号」一节下载后按收录范围判断（2026-12-05 复查发现） |
 | IT之家其余 6 篇（亚马逊封禁、真人代拨电话、小企业版、Gadgets、Windows、Wonder） | 不收：均为转述，对应的一手资料已收 |
 | Reuters「Meta starts selling $299 Muse Charm AI device」（2026-12-03，及各站转载） | 不收：与已收官方 12-03 稿及 TechCrunch、MacRumors、Engadget 三篇首报同一事件；新增仅“首批限量”与限 18 岁以上美国用户一点，无实测 |
 | news9live「Meta Muse expands to Brazil: Could India be the next market」（2026-12-04） | 不收：巴西上线已收官方稿；印度上线为据代码中 UPI 字样的推测（Kaziukėnas 12-02 X 帖），Meta 未宣布 |
