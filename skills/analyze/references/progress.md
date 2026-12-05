@@ -2,7 +2,7 @@
 
 每完成一个产品或一个主题就更新这里。新会话从这里看下一步做什么。
 
-**当前计划**（用户 2026-11-30 决定）：先把全部 12 个产品按现有资料增量更新完（各开一个会话，`--new` 为 0 篇），再开始主题维度（一个主题一个会话）。主题维度此前从未做过，`content/zh-cn/analysis/` 下还没有主题页。2026-11-30 各产品 `--new` 篇数：gemini-spark 22、claude-duet 21、instinct 19、dots 18、lingguang 16、workbuddy 15、muse 15、manus-cue 10、microsoft-autopilot 9、today 7、poke 7、grok-bot 6；收集仍在进行，开工时重新数。
+**当前计划**（用户 2026-11-30 决定）：先把全部 12 个产品按现有资料增量更新完（各开一个会话，`--new` 为 0 篇），再开始主题维度（一个主题一个会话）。主题维度此前从未做过，`content/zh-cn/analysis/` 下还没有主题页。2026-11-30 各产品 `--new` 篇数：gemini-spark 22、claude-duet 21、instinct 19、dots 18、lingguang 16、workbuddy 15、muse 15、manus-cue 10、microsoft-autopilot 9、today 7、poke 7、grok-bot 6；收集仍在进行，开工时重新数。2026-12-05 dots 增量（只有 UseWhichTool 13 款对照 1 篇）时连同 claude-duet、gemini-spark 一并更新后，12 个产品的 `--new` 全部为 0；top5apps 12-04 重收（Tasks 190 国免费、Muse 英美加）经核对，gemini-spark、muse 页面已有一手出处、引用处的排名评分未变，不用改。
 
 ## 产品维度
 
@@ -11,13 +11,13 @@
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | muse | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 11-28 | 12-03 | 12-04 | 12-04 | 12-04 | 12-03 |
-| dots | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 |
-| claude-duet | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | — | 12-03 | — | 12-03 | — | 12-03 |
+| dots | 12-04 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 |
+| claude-duet | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | — | 12-03 | — | 12-03 | — | 12-04 |
 | grok-bot | 12-04 | 12-04 | 12-03 | 12-03 | 12-04 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | manus-cue | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | lingguang | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 | 12-03 | — | 12-03 | 12-03 | 12-03 |
 | today | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
-| gemini-spark | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 |
+| gemini-spark | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-04 | 12-04 | — | 12-04 |
 | instinct | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | workbuddy | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | microsoft-autopilot | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
@@ -202,6 +202,8 @@
 | 2026-12-05 | microsoft-autopilot | Goals、群聊与他人消息、多 Autopilot 协作、Windows PC「电脑使用」、受管设备会话的推出时间与文档 | BRK202 列为即将推出；12-03 已知问题称群聊「尚未完全支持」；Mechanics 演示有受管设备会话与自动批准开关 |
 | 2026-12-05 | microsoft-autopilot | 沙箱容器（OpenClaw 运行时）的规格与生命周期、与 MXC（Microsoft Execution Containers）的关系 | BRK202 架构说明；12 月许可指南与智能体资源页的 MXC 改称 |
 | 2026-12-05 | microsoft-autopilot | 「Scout 约 5 万周活」「数千名员工」的统计口径；2027 年初部署指南 | BRK202 口述；/docs/microsoft-autopilot/sources/official/2026-11-19-autopilot-personal-agent-era-inside-track |
+| 2026-12-05 | dots | Plus 全量推出何时完成：12-02 官方博客写「全球」，帮助中心 12-03 仍称 Plus「仍在逐步推出」 | /docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool；官方帮助中心后续更新 |
+| 2026-12-05 | gemini-spark | 六国以外各地区使用任务需要哪个套餐：帮助页（12-03）不写套餐，订阅页在 Ultra 下列「抢先使用 Tasks in Gemini 等高级功能（限部分国家）」 | /docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool；Google 订阅页、帮助页后续版本 |
 
 ## 分析中发现的资料页问题
 
