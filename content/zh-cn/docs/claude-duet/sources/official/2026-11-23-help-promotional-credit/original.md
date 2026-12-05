@@ -1,7 +1,9 @@
 来源：https://support.claude.com/en/articles/18518702-claude-duet-promotional-credit
-取文：2026-11-29，直接下载
+取文：2026-12-04，直接下载
 
-From November 23, 2026 to December 31, 2026 at 11:59 PM PT, select eligible Claude Duet users get promotional credit to use in Claude Duet. There's nothing to claim or buy. We're adding it in stages. You have it if you see it in **Settings > Usage** on the web, which is also where to check your balance. Switch to the account or Team that has it if you use more than one.
+**Update:** We've extended this promotion. It now ends on January 8, 2027 at 11:59 PM PT instead of December 31, 2026, and the total is now up to $3,500 USD instead of $3,000 USD.
+
+From November 23, 2026 to January 8, 2027 at 11:59 PM PT, select eligible Claude Duet users get promotional credit to use in Claude Duet. There's nothing to claim or buy. We're adding it in stages. You have it if you see it in **Settings > Usage** on the web, which is also where to check your balance. Switch to the account or Team that has it if you use more than one.
 
 ## Who gets it
 
@@ -19,9 +21,9 @@ From November 23, 2026 to December 31, 2026 at 11:59 PM PT, select eligible Clau
 
 ## What you get
 
-- $500 USD each week, up to $3,000 USD in total. The total counts credit you've used. You may get less than the total if you start later or leave weekly credit unused.
+- $500 USD each week, up to $3,500 USD in total. The total counts credit you've used. You may get less than the total if you start later or leave weekly credit unused.
 - Weeks follow your own weekly reset, shown in **Settings > Usage**, so your first and last week may be shorter.
-- Unused credit expires at each weekly reset and doesn't roll over. Credit from your last week lasts until December 31, 2026 at 11:59 PM PT.
+- Unused credit expires at each weekly reset and doesn't roll over. Credit from your last week lasts until January 8, 2027 at 11:59 PM PT.
 - If you switch between Pro, Max, and Ultra, what you've used still counts toward the total.
 
 ## What it covers
@@ -36,7 +38,7 @@ From November 23, 2026 to December 31, 2026 at 11:59 PM PT, select eligible Clau
 
 ## What ends it early
 
-- If you cancel, the credit works until your paid period ends. It stops while a plan is past due or paused, and if you move to the free plan. If you come back to a paid plan on the same personal account, or the same Team goes back to a paid plan, it works again until December 31, 2026 at 11:59 PM PT, if your account was on the list. If your plan has lapsed when the list closes, your account isn't on it.
+- If you cancel, the credit works until your paid period ends. It stops while a plan is past due or paused, and if you move to the free plan. If you come back to a paid plan on the same personal account, or the same Team goes back to a paid plan, it works again until January 8, 2027 at 11:59 PM PT, if your account was on the list. If your plan has lapsed when the list closes, your account isn't on it.
 - If your credit is on a Team, leaving that Team ends it.
 
 ## Other terms
