@@ -20,6 +20,9 @@ description: Personal Agent 学习笔记仓库的通用约定：git 提交与推
 
   依据：2026-11-13 WorkBuddy 分析提交时推送被拒，原因是远端多了另一个会话的 Muse 收集提交；按上面的做法 rebase 后推送成功，`--new` 仍为 0 篇。
 
+- **丢弃自己的提交时用 `git reset --keep`，不用 `--hard`；重置前先看 `git status --short` 和 `git log --oneline @{u}..HEAD`。** 共用目录里，fetch 之后到重置之前，别的会话可能已经在 `main` 上提交、在工作目录里改了文件；`--hard` 会把这些一起冲掉，未暂存的改动无法从 git 找回。只有确认 `@{u}..HEAD` 全是自己的提交、`status` 里没有别人的文件时才重置（2026-12-05 Autopilot 增量与远端重复，用户决定丢弃本地版本；`reset --hard` 冲掉了另一会话刚提交的 2 个 today 提交（已从 reflog 救回到 `rescue/` 分支）和未提交的 grok-bot 分析页改动）。
+- **开工前先 fetch，看远端是不是已有同一产品的提交。** 同一天可能有几个会话做同一个产品的增量更新；开工前 `git fetch` 后 `git log --oneline HEAD..@{u} | grep <product>`，有就停下告诉用户（同日 Autopilot、today、grok-bot 都被重复做了一遍）。
+
 ## 路径
 
 - 不在 skill、任务说明、脚本里写死 home 路径（如 `/home/sky`、`/home/claude`）。写 `$HOME/...` 或相对仓库根目录的路径；Python 脚本里用 `os.path.expanduser("~")`，或者从脚本自身位置推出仓库根目录（用户 2026-11-14 决定，此前 home 路径变动导致子 agent 读错目录）。
