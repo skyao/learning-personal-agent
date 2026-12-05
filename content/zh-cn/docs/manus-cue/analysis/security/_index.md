@@ -2,22 +2,23 @@
 title: "Manus Cue：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
-  Cue 的安全设计依赖「独立身份」：智能体用自己的邮箱、电话、钱包，不需要用户交出账号密码；付款每笔需批准、在预算内进行，Cue 不保存支付凭证。但审批规则没有设置开关，靠对话立规矩；资料库中没有针对 Cue 的漏洞报道，也没有官方安全说明。
+  Cue 的安全设计依赖「独立身份」：智能体用自己的邮箱、电话、钱包，不需要用户交出账号密码；付款每笔需批准，Cue 不保存支付信息。其他动作没有系统层的审批开关，边界写在指令里，实测中智能体在付款、验证码、条款同意处会停下交还用户。条款规定用户为智能体的行为负责。Manus 平台曾有一个经邮件触发的提示注入漏洞，已修复；没有针对 Cue 本身的漏洞报道。
 ---
 
 ## 概要
 
-- 付款有三条官方承诺（钱包弹窗）：每一笔开销都需用户批准；Cue 绝不存储支付凭证；Cue 只负责支付，订单、交付、退款由商家管理。发布文另说付款在用户设定的预算内。
-- 除付款外，其他动作的审批「由你自己设定」，但实测发现设置里没有单独的审批开关，边界要在对话中告诉智能体，它记下后遵守。
-- 独立身份被多位作者看作 Cue 的安全优势：用户不必交出自己的邮箱和账号密码，外部系统能区分是谁在行动。代价是对方看得出是 AI 代发，风控严格的平台会封号。
-- 截至 2026-11-10，资料库中没有针对 Cue 的漏洞或安全事件报道；Manus 本体的漏洞报道按收集规则未收。
+- 付款的三条承诺有两份实测截图为证：每一笔开销都要用户批准；Cue 不保存真实的支付信息；Cue 只负责支付，订单、交付、退款由商家管理。发布文另说付款在用户设定的预算内。
+- 除付款外，审批规则「由你自己设定」，但没有设置开关，靠在指令或对话里写清边界。Simon聊AI 的提醒是「指令里的要求不能代替权限设置」。
+- 实测中智能体会在关键处停下：付款前、条款同意处、PayPay 转账前，验证码填不进时请用户接管浏览器。但 innovaTopia 发现它对自己界面的说明并不总是正确。
+- 条款把风险留给用户：撤销许可不撤销已完成的操作，他人可能把智能体的行为视为用户的行为，已批准的订单由用户负责（据 Rank Agents 转述）。
+- 安全事件：Salt Labs 2026-10-01 公布，Manus 平台曾因恶意邮件中的间接提示注入导致代码执行，已修复。这是 Manus 平台的问题，资料库中仍没有针对 Cue 本身的漏洞报道，也没有官方安全说明。
 
 ## 付款：每笔批准、预算内、不存凭证
 
-发布文称智能体「在你设定的预算内付款」（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。应用商店介绍称经用户批准后购买付款，扫码点单时付款由用户确认（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})）。xiangxiang103 截到的钱包弹窗列了三条：每一笔开销都需要用户批准；Cue 绝不存储支付凭证；Cue 仅负责支付，订单、交付、退款由商家管理（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。钱包通过 Stripe Link 授权，见[连接器](../connectors/)。
+发布文称智能体「在你设定的预算内付款」（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。应用商店介绍称经用户批准后购买付款，扫码点单时付款由用户确认（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})）。xiangxiang103 截到的钱包弹窗列了三条：每一笔开销都需要用户批准；Cue 绝不存储支付凭证；Cue 仅负责支付，订单、交付、退款由商家管理（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。钱包通过 Stripe Link 授权，见[连接器](../connectors/)。innovaTopia 11-27 截到的钱包页写着同样的承诺：全部支出需本人批准，「Cue 不会保存你真实的支付信息」，Cue 只处理支付（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。极果、小墨同学、Simon聊AI 都写到在设定的预算和权限内付款、每笔需批准（[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})、[小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})、[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})）。
 
 「每笔批准」与「在预算内付款」两种说法如何并存（预算内是否仍逐笔确认），资料没有说明。AIX财经、鸿煊、AI问消都只重述「在预算内付款」（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})、[AI问消]({{< relref "/docs/industry/sources/community/2026-11-09-aiwenxiao-personal-agent-family-tree" >}})）。
 
@@ -27,6 +28,14 @@ xiangxiang103 转述官网常见问题：智能体何时需要批准「是你自
 
 在代注册 Claude 的实测中，智能体走到年龄确认和条款同意处停下来问作者，没有替人勾选（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。
 
+后来的资料补充了几点：
+
+- Cue 与 Muse 对照引官网常见问题：智能体能访问什么、哪些行动需要批准由用户管理，复核边界由用户设定（[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）。
+- Simon聊AI 区分了两者：付款每一笔都要批准，这是钱包本身的机制；其他外部操作，要先在指令里写清楚边界，「指令里的要求不能代替权限设置」（[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})）。
+- innovaTopia 请智能体用 PayPay 分摊餐费，它查了官方页面给出步骤和上限说明，说看不到双方的余额和实名认证情况，把确认交回用户后就停住了；作者没有试真实转账（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。
+- 念洲让智能体注册 Notion，验证码收到了却填不进网页，它请作者接管浏览器；作者认为授权范围和任务进度「不够透明」（[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})）。
+- innovaTopia 问麦克风按钮的作用，智能体的回答混进了电话图标的说明，再问才道歉更正；作者建议托付电话和钱包之前先试问几个问题（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。
+
 推断：审批规则存在智能体的记忆或指令里，而不是由系统强制执行。这样设置灵活，但规则是否被遵守取决于模型本身；与 Claude Duet 在模型之外另设分类器和审批层（见 [Claude Duet：安全]({{< relref "/docs/claude-duet/analysis/security" >}})）相比，约束更弱。资料只有一位用户一天的观察，无法判断规则的遵守率。
 
 ## 独立身份的安全含义
@@ -35,12 +44,26 @@ xiangxiang103 认为，只有给智能体独立身份才能避免交出用户自
 
 实测中的两面：邮件页脚写明「Sent on behalf of 用户名」，对方知道是 AI 代发（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})，见[交互渠道](../channels/)）；用 @bot.cue.im 邮箱和云电脑注册的 Claude 账号约 22 分钟后因「可疑信号」被暂停（同上，见[实际效果与可靠性](../reliability/)）。
 
+## 条款：用户为智能体的行为负责
+
+据 Rank Agents 转述的服务条款和使用政策（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）：撤销某项许可不会撤销已经完成的操作，「其他人可能把智能体的行为视为你的行为」；用户对已批准的订单负责，退款遵循商家的规则；使用政策禁止未经授权的录音、冒充他人、未经同意的批量电话或消息。评测没有找到中断的通话、支付或预订如何重试的公开说明（同上）。
+
+innovaTopia 把 Cue 和 ChatGPT Wallet、Claude Duet 放在一起看：三款应用都承诺支出由人批准、不交出真实卡号；作者还引述联合航空 11-11 限制未经批准的第三方 AI 智能体，花旗、富国银行 11 月的条款把授权给 AI 的操作视为本人操作（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})，作者引述，未逐条注明出处）。
+
+## Manus 平台的提示注入漏洞
+
+Cue 与 Muse 对照记载：Salt Labs 于 2026-10-01 公布，Manus 平台曾因一封恶意邮件中的间接提示注入导致代码执行，并能触及已连接服务的认证信息；检测机制起了作用，但那是在代码已经执行之后。该问题经 Meta 的漏洞奖励计划报告，现已修复并确认无法复现（[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）。文章把它归为 Manus 平台的问题，不是 Cue 自身的缺陷；作者另指出，Cue 让智能体自己拥有电话、邮件和钱包，「需要保护的身份本身就会变多」（同上）。
+
+Muse 替代品对照还指出，Manus 的 API 密钥拥有账户的完整访问权限，没有更细的范围（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。
+
+推断：Cue 的智能体用自己的邮箱收信，邮件派活又能直接唤醒它办事（见[持续执行]({{< relref "/docs/manus-cue/analysis/continuous-execution" >}})），恶意邮件正是 Salt Labs 报告的攻击入口。这个漏洞已修复，但同类风险与 Cue 的设计直接相关，资料中没有 Cue 对邮件来源做何限制的说明。
+
 ## 资料缺口
 
-- 官方的安全说明：提示注入、恶意网页、越权操作的防护；智能体之间、群聊中的权限隔离。
+- 官方的安全说明：提示注入、恶意网页、恶意邮件的防护；智能体之间、群聊中的权限隔离；陌生人来信能否触发任务。
 - 审批规则的系统实现：是否有强制执行的审批层，「预算」如何设置。
-- 针对 Cue 的漏洞报道、漏洞赏金、独立审计。
-- 智能体登录第三方网站时凭证的存放方式。
+- 针对 Cue 的漏洞报道、独立审计；Salt Labs 报告原文。
+- 智能体登录第三方网站时凭证的存放方式（Rank Agents 只转述了「仅用于登录」）。
 
 ## 主要资料
 
@@ -51,6 +74,14 @@ xiangxiang103 认为，只有给智能体独立身份才能避免交出用户自
 社区
 - [xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})：钱包弹窗三条、对话立规矩、条款处停下、注册被封
 - [Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[阿言er]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})：独立身份的安全含义
+- [Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})：Salt Labs 漏洞、审批边界由用户设定
+- [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})：条款中的责任安排
+- [Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})：「指令里的要求不能代替权限设置」
+- [念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})：接管浏览器、授权不够透明
+- [小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})：每笔批准
 
 媒体
 - [AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})：预算内付款
+- [innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})：钱包页承诺、PayPay 停在确认点、界面说明出错、同类产品背景
+- [极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})：预算内付款
+- [Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})：API 密钥权限

@@ -2,19 +2,19 @@
 title: "Manus Cue：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
-  Cue 的核心卖点是给每个智能体一套对外可寻址的身份：@bot.cue.im 邮箱和可选的付费电话号码，以智能体自己的名义对外沟通；用户在像即时通信软件的 Cue 应用里与智能体单聊或拉群，也可以经 iMessage、Telegram、LINE、Slack 联系，或扫商家二维码生成专用智能体。
+  Cue 给每个智能体一套对外可寻址的身份：@bot.cue.im 邮箱和电话，以智能体自己的名义对外沟通。电话分两种，共用外呼线路不另收费，专用号码按月收费。用户在像即时通信软件的 Cue 应用里与智能体单聊、语音通话或拉群，也可以经消息平台联系，或扫商家二维码生成专用智能体。群聊在五份实测中都要用户介入。
 ---
 
 ## 概要
 
-- Cue 是独立应用，界面像即时通信软件：联系人是一个个智能体，可以单聊，也可以拉进群聊分工。同一个智能体还可以接入 iMessage、Telegram、LINE、Slack（截至 2026-10-08 的帮助文档）。
-- 每个智能体有自己的邮箱（`名字@bot.cue.im`）和可选的电话号码，对外以智能体身份沟通。这是各类资料把 Cue 称为「最激进」「走得最远」的主要原因。
-- 身份并不隐藏：邮件自动带「Powered by Manus. Sent on behalf of 用户名」的页脚。电话号码收费，美国号码只支持语音、不能收发短信。
-- 线下入口是扫商家服务二维码，为该服务生成一个专用智能体，代为点单或排队，付款由用户确认。
-- 多智能体群聊是官方主推的用法，但唯一一份详细实测显示，前几轮需要用户自己分工、补信息，群聊和私聊的记忆不互通。
+- Cue 是独立应用，界面像即时通信软件：联系人是一个个智能体，可以单聊、拉群分工，也可以在应用里和智能体语音通话。消息平台方面，帮助文档列出 iMessage、Telegram、LINE、Slack；据官网常见问题，还可以从 Apple Messages、WhatsApp 发起请求。
+- 每个智能体有自己的邮箱（`名字@bot.cue.im`），但新建时不一定默认开通。身份并不隐藏，邮件带「Sent on behalf of」页脚。
+- 电话分两种（innovaTopia 11-27）：各智能体共用的外呼线路不另收费，每周额度内最多 125 分钟；要接听、回拨、收发短信，得按月租专用号码。美国号码只能通话、不能收短信，多份资料一致。
+- 线下入口是扫商家二维码，生成该服务专用的智能体（官方视频的口号是「Every QR code, an agent」）；11-25 又增加了 Explore，按所在位置展示可以代办的本地事项。两者都没有实测。
+- 群聊是官方主推的用法，五份实测结论一致：能交出东西，但前几轮要用户分工、补信息，会重复发言，群聊和私聊的信息不同步。
 
 ## 像即时通信软件的独立应用
 
@@ -28,11 +28,11 @@ xiangxiang103 记录了新建智能体的流程：第一句问它主要负责什
 
 帮助文档写明，同一个智能体可以连接多个消息平台，可以切换，也可以同时开启；目前支持 iMessage、Telegram、LINE、Slack 四种。路径是 Agent Info > Integration > Messenger > Connect，每个平台一个开关。首次 OAuth 登录失败多与应用内浏览器有关，受限的公司网络下可能要改用移动数据（[帮助：多个消息平台]({{< relref "/docs/manus-cue/sources/official/2026-10-08-help-multiple-messaging-platforms" >}})）。
 
-这篇帮助页是资料库中唯一提到这四个渠道的资料，发布文、应用商店介绍和各篇实测都没有写，也没有人实测过。
+此后 Rank Agents 和 Cue 与 Muse 对照都引了官网常见问题：请求可以从应用、网页、Apple Messages 或 WhatsApp 发起，每个智能体另可连 Slack、Telegram、LINE、iMessage，可以同时保持多个连接（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）。WhatsApp 和 Apple Messages 是托管入口还是第五、第六个渠道，两篇都没有说清。这些渠道仍然没有人实测。
 
 ## 智能体自己的邮箱：身份并不隐藏
 
-xiangxiang103 填完邀请码后，智能体自动获得 `名字@bot.cue.im` 邮箱（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。作者认为独立邮箱的价值是「你不用把自己的邮箱地址交出去」（同上）。
+xiangxiang103 填完邀请码后，智能体自动获得 `名字@bot.cue.im` 邮箱（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。念洲则发现，新增的智能体邮箱不是默认开的，要在右侧设置里手动开通（[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})）。Simon聊AI 发现客户端里的邮箱只显示信头和摘要，点开正文是空白，要让智能体取出来，或者去自己的邮箱看（[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})）。作者认为独立邮箱的价值是「你不用把自己的邮箱地址交出去」（同上）。
 
 实测发出的邮件自动带页脚：Manus 的 logo、「Powered by Manus. Sent on behalf of 你的名字」、一排社交图标和退订链接，进了收件方 Gmail 的推广栏。作者提醒，对方一看就知道是 AI 代发，邮箱地址虽然没暴露，身份并没有藏住（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。
 
@@ -46,9 +46,21 @@ Datawhale 转述用户反馈：电话像「后挂上去的」，部分热门国�
 
 硅星人在发布次日对比：Cue 可配置专属号码和邮箱、代接电话；Muse 同样在发展电话能力，但当时仍是代理使用用户的号码（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。硅星人推断，先面向美国市场、主打电话代接，是因为美国有大量需要打电话交涉的场景（同上）。
 
+## 电话分两种：共用外呼线路与专用号码
+
+innovaTopia 11-27 的截图把电话分成两种：标准的「Cue 的电话」是各智能体共用的外呼线路，不另收费，每周额度内最多 125 分钟；要接听来电、回拨，或者在支持的地区收发短信，得按月租「专用电话」号码（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。作者据此指出，发布时说的「每个智能体一个电话号码」，在标准情况下其实是共用的外呼线路（同上）。极果转述的官方说法是电话可以拨打、接听和转接，通话后留下摘要（[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})）。
+
+美国号码不能收短信，有多份资料一致：小墨同学实测能打电话、收不到短信，订阅页也写明不支持（[小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})）；Rank Agents 引 MyClaw 10-10 的评测，说法相同（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。日本号码（050）也有出售（[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})），价格见[开放与价格]({{< relref "/docs/manus-cue/analysis/access-pricing" >}})。
+
+用户自己与智能体通话是另一回事：应用右上角的电话图标可以在 Cue 里直接和智能体语音通话，通话记录留在对话历史里（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。
+
+电话代接、外呼的实测仍然很少。Rank Agents 转述一位 App Store 评论者的话：智能体让一家诊所为新病人腾出了位置，还处理了一通客服电话（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）；这是个人报告，不是实测。
+
 ## 扫商家二维码生成专用智能体
 
-应用商店介绍称，扫描商家的服务二维码（如点单二维码）会为该服务创建一个专用的 Cue，它浏览菜单、按用户口味挑选并下单，付款由用户确认（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})）。发布文的例子是在餐厅代为点餐或排队占位（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。硅星人称「扫码连接 Agent」在发布视频中有展示，并设想以后每个智能体都可以有二维码，顾客扫码后让自己的 Cue 与店铺的智能体沟通（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。资料库中没有这一功能的实测。
+应用商店介绍称，扫描商家的服务二维码（如点单二维码）会为该服务创建一个专用的 Cue，它浏览菜单、按用户口味挑选并下单，付款由用户确认（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})）。发布文的例子是在餐厅代为点餐或排队占位（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。硅星人称「扫码连接 Agent」在发布视频中有展示，并设想以后每个智能体都可以有二维码，顾客扫码后让自己的 Cue 与店铺的智能体沟通（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。资料库中没有这一功能的实测。念洲转述的官方视频里，扫点心店二维码几秒就出现一个专属智能体，下单时弹出授权卡，写着商家、预估金额 14.80 美元和信用卡尾号，口号是「Every QR code, an agent」（[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})）。
+
+2026-11-25，Cue 推出 Explore：无论用户在哪里，Cue 都会展示它能在当地代办的事项，替用户比较选项和费用，确认后才执行（[Cue 推出 Explore]({{< relref "/docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch" >}})）。官方帖没有说明覆盖哪些地区。innovaTopia 11-27 看到的日本版有「探索日本」页，卡片包括 PayPay 分摊餐费、乐天积分充 Suica、Uber Eats、关西旅行通票比较，点卡片只是把请求模板填进聊天栏（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）；它与 Explore 是不是同一个功能，资料没有明说。
 
 ## 多智能体群聊：官方主推，实测要用户当项目经理
 
@@ -60,15 +72,18 @@ Datawhale 转述用户反馈：电话像「后挂上去的」，部分热门国�
 | --- | --- | --- |
 | xiangxiang103（2026-09-29） | 三个智能体规划东京亲子游 | 三个都回复但没人开始干活；研究员同一问题问了两遍；群聊与私聊记忆不互通；最后由「秘书」主动分工。作者结论：「前面几轮你得先当项目经理」 |
 | 硅星人（2026-09-29） | 「行程规划」「预算核查」两个助手规划家庭出游 | 多轮对话，可在群里看它们交流；因未接支付权限，没有让它下单 |
+| 念洲（2026-09-29） | 调研员、核查员、编辑三个智能体做选题 | 不到 10 分钟交定稿，作者只回了一句话；等待期间群里没有进度提示；编辑推荐完后调研员又把整套内容重发了一遍 |
+| 极果（2026-09-30） | 研究员、分析师、PPT 设计师做行业分析 PPT | 极简风格、每页有出处，但有文字叠在一起，要人工逐页排版；作者认为不如直接用 Manus Studio |
+| 奇点研究社（2026-10-19，一周） | 多智能体协同处理日常事务 | 谁在回应谁、由谁收尾并不总是清楚；私聊和群聊的信息没有完全对齐；需要配置海外应用接口 |
 
-资料来源：[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})。
+资料来源：[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})、[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})、[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})、[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})。
 
 ## 资料缺口
 
-- iMessage、Telegram、LINE、Slack 渠道的实测；这些渠道上能否用群聊、电话摘要如何送达。
-- 电话的官方说明：可选国家、是否能拨出、通话时长限制、对通话对象如何披露 AI 身份。
-- 邮件页脚能否关闭；智能体邮箱的收件规则与垃圾邮件处理。
-- 扫码点单在真实商家中的覆盖与实测。
+- iMessage、Telegram、LINE、Slack、WhatsApp 渠道的实测；这些渠道上能否用群聊、电话摘要怎么送达。
+- 电话的官方说明：共用外呼线路的规则、专用号码可选的国家、通话时长限制、怎么向通话对象披露 AI 身份；电话代接的实测。
+- 邮件页脚能否关闭；陌生人来信是否也会被当成任务（Simon聊AI 称「目前还不清楚」，[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})）。
+- 扫码点单、Explore 在真实商家中的覆盖与实测。
 
 ## 主要资料
 
@@ -77,11 +92,19 @@ Datawhale 转述用户反馈：电话像「后挂上去的」，部分热门国�
 - [帮助：多个消息平台]({{< relref "/docs/manus-cue/sources/official/2026-10-08-help-multiple-messaging-platforms" >}})：iMessage、Telegram、LINE、Slack
 - [帮助：会员定价]({{< relref "/docs/manus-cue/sources/official/2026-10-23-help-membership-pricing" >}})：电话单独订阅、计入每周额度
 - [Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})、[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})：扫码专用智能体；各国号码
+- [Cue 推出 Explore]({{< relref "/docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch" >}})：Explore
 
 媒体
 - [硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})：界面、助手资料页、群聊实测、与 Muse 对比
 - [财经涂鸦]({{< relref "/docs/manus-cue/sources/media/2026-09-29-caijingtuya-xiaohong-on-cue" >}})：肖弘「人和 bot 的群」
+- [innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})：电话分两种、应用内语音通话、日本版「探索日本」
+- [极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})：电话能力、三智能体做 PPT
 
 社区
 - [xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})：邮箱、邮件页脚、电话弹窗、群聊实测
 - [Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})：电话与 IP 绑定、收不到短信（转述）
+- [念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})：邮箱需手动开通、群聊做选题、扫码视频转述
+- [Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})：邮箱正文空白
+- [小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})：美国号码不能收短信
+- [奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})：一周群聊体验
+- [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})：官网常见问题列出的消息入口

@@ -2,39 +2,40 @@
 title: "Manus Cue 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-11-13
-sourcesUntil: 2026-11-10
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
-  Cue 是 Manus（Butterfly Effect）2026-09-28 随 Manus 2.0 推出的独立应用，给每个个人智能体一套自己的邮箱、电话号码、钱包和云电脑，以智能体自己的身份替用户办事；分析覆盖截至 2026-11-10 收集的 10 篇 Cue 资料和 16 篇涉及 Cue 的行业资料。
+  Cue 是 Manus（Butterfly Effect）2026-09-28 随 Manus 2.0 推出的独立应用，给每个个人智能体一套自己的邮箱、电话、钱包和云电脑，以智能体自己的身份替用户办事。分析覆盖截至 2026-12-04 收集的 18 篇 Cue 资料和 18 篇涉及 Cue 的行业资料。
 ---
 
 ## 概要
 
-- Cue 的核心主张是给智能体独立身份：每个智能体有 `@bot.cue.im` 邮箱、可选的付费电话号码、Stripe Link 钱包和一台云电脑，以自己的名义对外沟通。行业资料普遍称这是同期产品中「最激进」「走得最远」的路线。（[交互渠道](channels/)）
-- 智能体在自己的云电脑上运行，关掉应用仍在跑。实测到的是 Ubuntu 虚拟机，配置与出口 IP 因人而异，IP 常落在非主要西方国家。（[运行环境](runtime/)）
-- 用户在像即时通信软件的应用里管理多个智能体，可单聊、拉群分工，也可经 iMessage、Telegram、LINE、Slack 联系，或扫商家二维码生成专用智能体。群聊在唯一的详细实测中表现不佳。（[交互渠道](channels/)）
-- 持续执行靠自动化（定时或按事件）加智能体自己的邮箱和电话收信息；实测认为「蹲守」类任务最有价值，问题在建任务时的确认环节。（[持续执行](continuous-execution/)）
-- 付款每笔批准、在预算内、不存凭证；其他动作的审批规则靠对话设定，没有设置开关。没有官方安全说明，也没有针对 Cue 的漏洞报道。（[安全](security/)）
-- 截至 2026-11-10 仍是邀请制抢先体验，获得资格免费附带 Plus；电话号码、Cloud Computer 和 Pro、Max 档位另行收费。官方没有定价页，电话价格有 0.99、9.9、9.99 美元三种说法。（[开放与价格](access-pricing/)）
-- 资料很薄：只有两份实测（都在发布次日），没有任何用户规模数据，官网首页因技术原因未收。反馈集中在价格、电话、IP 等落地摩擦，而非任务成功率。（[实际效果与可靠性](reliability/)、[商业与规模](business/)）
+- Cue 的核心主张是给智能体独立身份：每个智能体有 `@bot.cue.im` 邮箱、电话、钱包和一台云电脑，以自己的名义对外沟通。行业资料普遍称这是同期产品中「最激进」「走得最远」的路线。电话其实分两种：共用的外呼线路不另收费，专用号码按月收费。（[交互渠道](channels/)）
+- 智能体在云电脑上运行，关掉应用仍在跑。环境报告有两份，配置不同，还有一位作者称各智能体共用一台电脑。后台命令行任务又快又稳，需要点网页的任务慢且卡。11 月的 Windows 版可以把用户自己的电脑登记为「本地电脑」。（[运行环境](runtime/)、[设备](devices/)）
+- 持续执行靠自动化和智能体自己的邮箱：给它的邮箱发信就能派活，邮件是实测中最顺的一环；实测的客户端只有按时间触发。问题集中在建任务环节，11-25 新增的 Explore 按位置主动提出可以代办的事。（[持续执行](continuous-execution/)）
+- 付款每笔批准、不保存支付信息；其他动作的边界靠指令写，没有系统开关。条款规定用户为智能体的行为负责。Manus 平台曾有经恶意邮件触发的提示注入漏洞，已修复。（[安全](security/)）
+- 数据规则沿用 Manus 的通用政策：与 Manus 共用账号、不能只删 Cue，个人账号没有书面的训练退出方式，广告共享默认开启。Rank Agents 的编辑因此在 10-24 撤回推荐。（[隐私](privacy/)）
+- 截至 12-04 仍是邀请制抢先体验，Plus 免费附带。客户端标价 Plus 20、Pro 100、Max 200 美元/月；App Store 内购列表多次变动，12-03 已不再列 Max。抢先体验结束后的价格没有公布。（[开放与价格](access-pricing/)）
+- 实测从两份增至八份，但多在发布首日，只有一份一周实测和一份两个月后的实测。结论一致：邮件、后台任务、蹲守能用，网页操作、群聊、外部平台风控是短板；国内账号下电话和钱包走不通。仍没有用户规模数据，只有下载量和商店评分。（[实际效果与可靠性](reliability/)、[商业与规模](business/)）
 
 ## 定位
 
 发布文称 Cue 是「一款新的独立应用，用来管理你的个人智能体」，可在手机和桌面上使用，构建在与 Manus 相同的基础设施之上；每个智能体都有自己的电子邮件、电话号码、钱包和电脑（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。帮助中心称它是「供个人智能体团队使用的独立应用」，也可以只留一个个人助理做跑腿、提醒、调研（[帮助：Manus 2.0 新功能]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-what-is-new-in-manus-2-0" >}})）。应用商店的定位是线上线下的日常任务助手，从点咖啡、规划旅行到安排一天和辅助学习（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})）。
 
-Cue 与 Manus 本体分开：独立应用、独立域名（cue.im），Skills 不互通（[帮助：Skills]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-skills" >}})），电话用量计入 Cue 自己的每周额度、不消耗 Manus credits（[帮助：会员定价]({{< relref "/docs/manus-cue/sources/official/2026-10-23-help-membership-pricing" >}})）。xiangxiang103 的概括是「Cue 负责生活，Manus 本体负责干活」（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。肖弘把 Manus 比作「卖电脑的生意」，财经涂鸦认为 Cue 把出售计算资源与持续运行时间的路线推向个人智能体（[财经涂鸦]({{< relref "/docs/manus-cue/sources/media/2026-09-29-caijingtuya-xiaohong-on-cue" >}})）。
+Cue 与 Manus 本体既分又合。分开的是应用、域名（cue.im）、技能（[帮助：Skills]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-skills" >}})）和会员：电话用量计入 Cue 自己的每周额度，不消耗 Manus credits（[帮助：会员定价]({{< relref "/docs/manus-cue/sources/official/2026-10-23-help-membership-pricing" >}})），Cue 会员与 Manus 2.0 会员不通用（[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）。共用的是账号和数据，删除账号会把两者一起删掉（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。xiangxiang103 的概括是「Cue 负责生活，Manus 本体负责干活」（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）；奇点研究社的说法是，Manus 主要交回报告、幻灯片或网站，Cue 创建的是「长期存在、有名字的Agent」（[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）。肖弘把 Manus 比作「卖电脑的生意」，财经涂鸦认为 Cue 把出售计算资源与持续运行时间的路线推向了个人智能体（[财经涂鸦]({{< relref "/docs/manus-cue/sources/media/2026-09-29-caijingtuya-xiaohong-on-cue" >}})）。
 
-Cue 是 Manus 被 Meta 收购、交易遭中国监管叫停、2026-09-01 恢复独立后推出的第一款新产品，硅星人称它是「一款要和 Muse 抢用户的产品」（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。
+Cue 是 Manus 被 Meta 收购、交易遭中国监管叫停、恢复独立后推出的第一款新产品，硅星人称它是「一款要和 Muse 抢用户的产品」（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。官方表示这次更新面向海外市场，国内产品正在组队开发（[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})）。
 
 第三方资料中与其他跟踪产品的主要差异：
 
 | 对比对象 | 差异 | 资料 |
 | --- | --- | --- |
-| Meta Muse | Muse 是用用户账号办事的「分身」、一个长期了解用户的主助手；Cue 是有独立身份、可拉群分工的「一群员工」，多个固定职责的助手放在前台。发布次日 Muse 打电话仍用用户号码，Cue 有专属号码 | [xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}}) |
+| Meta Muse | Muse 是用用户账号办事的「本人的一个代理人」、一个长期了解用户的主助手；Cue 是「拥有固有身份的智能体团队」，多个固定职责的助手放在前台。发布次日 Muse 打电话仍用用户号码，Cue 有专属号码。念洲实测 Cue 的云电脑配置高于 Muse，可以直接进入 | [xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})、[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}}) |
 | Muse、Dots、Gemini Spark | 中金把它们归为依托既有平台的「平台型助手」，Cue 与 Instinct 是「独立型助手」，优势在跨生态与利益对齐，劣势是缺入口、服务成本高；鸿煊把前者归为「接入现有生态」路线，Cue 归为「独立身份」路线 | [中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}}) |
 | Instinct | 都是独立创业产品；Instinct 没有独立应用，只走短信、电话、iMessage、WhatsApp，Cue 是独立应用并给智能体发独立身份 | [AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}}) |
+| 豆包、WorkBuddy | 奇点研究社在国内账号下用同一条指令对照，Cue 的产出没有显著优于国内产品；千问Go! 借用用户的身份，Cue「给Agent发一张自己的身份证」 | [奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}}) |
 
-AIX财经称各家对 Personal Agent 定义不一，「Cue 给出的定义最激进」：一个有独立手机号、邮箱、支付和电脑的智能体（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。AI新榜、Datawhale、阿言er 都把「独立身份」看作 Cue 区别于同期产品的核心（[AI新榜]({{< relref "/docs/industry/sources/media/2026-10-12-aixinbang-do-people-need" >}})、[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[阿言er]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。
+AIX财经称各家对 Personal Agent 定义不一，「Cue 给出的定义最激进」（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。innovaTopia 把 Cue 与 ChatGPT Wallet、Claude Duet 放在一起，看作「让代理人持有金钱与身份」的潮流（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。Muse 替代品对照的选型建议是：想要有自己邮箱、电话和钱包的智能体，选 Cue（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。
 
 ## 时间线
 
@@ -42,46 +43,50 @@ AIX财经称各家对 Personal Agent 定义不一，「Cue 给出的定义最激
 | --- | --- | --- |
 | 2025-12 | Manus 宣布 ARR 突破 1 亿美元；宣布加入 Meta | [硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})、[潮涌]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
 | 2026-04 | 收购被中国监管叫停 | [硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})、[潮涌]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
-| 2026-09-01 | Manus 宣布恢复独立运营 | [硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}}) |
+| 2026-08-11 至 09 初 | Manus 恢复独立：8-11 宣布（据路透社、CNBC），8 月底老股东回购（奇点研究社），9-01 宣布、9 月初完成数据隔离（硅星人、极果） | [Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})、[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}}) |
 | 2026-09-08 | Meta 发布 Muse（对照） | [AI新榜]({{< relref "/docs/industry/sources/media/2026-10-12-aixinbang-do-people-need" >}}) |
 | 2026-09-28 | 随 Manus 2.0 发布 Cue：网页、桌面、Android，iOS 待审；抢先体验，公共邀请码 MEETCUE；当晚 Manus 称将组建团队开发国内产品 | [Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}}) |
-| 2026-09-29 | OpenAI 发布 Dots（对照）；xiangxiang103、硅星人发表首批实测 | [K姐]({{< relref "/docs/industry/sources/community/2026-10-20-kjie-mismatched-business" >}})、[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}}) |
-| 2026-10-01 | 帮助中心 Manus 2.0 页列出 Cue；Skills 与 Manus 分开 | [帮助：Manus 2.0 新功能]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-what-is-new-in-manus-2-0" >}})、[帮助：Skills]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-skills" >}}) |
+| 2026-09-29 | OpenAI 发布 Dots（对照）；xiangxiang103、硅星人、念洲、Simon聊AI、小墨同学发表首日实测；美国号码由 0.99 变为 9.99 美元/月 | [K姐]({{< relref "/docs/industry/sources/community/2026-10-20-kjie-mismatched-business" >}})、[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})、[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})、[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})、[小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}}) |
+| 2026-10-01 | 帮助中心 Manus 2.0 页列出 Cue；Skills 与 Manus 分开；Salt Labs 公布 Manus 平台提示注入漏洞（已修复） | [帮助：Manus 2.0 新功能]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-what-is-new-in-manus-2-0" >}})、[帮助：Skills]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-skills" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}}) |
 | 2026-10-08 | 帮助文档：Cue 支持 iMessage、Telegram、LINE、Slack；Manus 据报完成超 5 亿美元融资 | [帮助：多个消息平台]({{< relref "/docs/manus-cue/sources/official/2026-10-08-help-multiple-messaging-platforms" >}})、[潮涌]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
+| 2026-10-19 | 奇点研究社发表国内账号一周实测 | [奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}}) |
 | 2026-10-23 | 帮助文档：电话号码单独订阅，计入 Cue 每周额度 | [帮助：会员定价]({{< relref "/docs/manus-cue/sources/official/2026-10-23-help-membership-pricing" >}}) |
+| 2026-10-24 | Rank Agents 编辑因数据规则不清撤回推荐 | [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}}) |
 | 2026-11-04 | Google Play 介绍删去「视可用情况而定」 | [Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}}) |
 | 2026-11-05 | 美国区 App Store 已上架 iOS 版，内购列出五国号码、Pro、Max、Cloud Computer | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) |
-| 2026-11-09 | 社区称仍为邀请制内测 | [AI问消]({{< relref "/docs/industry/sources/community/2026-11-09-aiwenxiao-personal-agent-family-tree" >}}) |
+| 2026-11-20 | Rank Agents 文档核查：Google Play 下载超 5 万，App Store 评分 4.8 | [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}}) |
+| 2026-11-25 | 推出 Explore，按位置展示可以代办的本地事项 | [Cue 推出 Explore]({{< relref "/docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch" >}}) |
+| 2026-11-27 | App Store 内购新增 Plus 20 美元；Windows 版已上线，有日本本地化界面；Google Play 下载超 10 万 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})、[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}}) |
+| 2026-12-03 | App Store 内购不再列 Max，Cloud Computer 新增 65 美元，新增香港、泰国号码 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) |
 
 ## 整体架构
 
-用户在 Cue 应用（Android、iOS、M 系列 Mac，网页版说法不一）里新建一个个智能体，给每个指定职责；应用像即时通信软件，可以单聊、拉群，也可以把智能体接到 iMessage、Telegram、LINE、Slack（[交互渠道](channels/)）。每个智能体有自己的资料页，指令、记忆、文件、自动化按智能体组织（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。
+用户在 Cue 应用（网页、macOS、Windows、iOS、Android）里新建一个个智能体，给每个指定职责（[设备](devices/)）。应用像即时通信软件，可以单聊、语音通话、拉群，也可以把智能体接到消息平台（[交互渠道](channels/)）。每个智能体有自己的资料页，指令、记忆、文件、自动化按智能体组织（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})、[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})）。
 
-每个智能体在一台云端 Linux 电脑上运行，用户可以在应用里看它操作，关掉应用它继续工作（[运行环境](runtime/)）。它对外用自己的身份：@bot.cue.im 邮箱、可选的电话号码、Stripe Link 钱包；用户自己的 Gmail、日历等通过连接器授权（[连接器](connectors/)）。它按自动化的时间表或事件运行，也通过自己的邮箱和电话接收外部信息并转告用户（[持续执行](continuous-execution/)）。付款每笔需批准，其他审批规则在对话中设定（[安全](security/)）。用量按周计算，电话和云电脑另行收费（[开放与价格](access-pricing/)）。
+每个智能体在一台云端 Linux 电脑上运行，用户可以看它操作、必要时接管，关掉应用它继续工作；Windows 版还可以登记用户自己的电脑（[运行环境](runtime/)）。它对外用自己的身份：@bot.cue.im 邮箱、电话（共用外呼线路或专用号码）、钱包；用户自己的 Gmail、日历等通过应用页授权，技能单独配置（[连接器](connectors/)）。它按定时自动化运行，也通过自己的邮箱和电话接收外部信息和派活（[持续执行](continuous-execution/)）。付款每笔需批准，其他审批规则写在指令里（[安全](security/)），数据按 Manus 的通用政策处理（[隐私](privacy/)）。用量按周计算，专用号码和 Cloud Computer 另行收费（[开放与价格](access-pricing/)）。
 
 ## 主题分析
 
 | 主题 | 要点 |
 | --- | --- |
-| [运行环境](runtime/) | 每个智能体一台云端电脑，与 Manus 共用基础设施；实测为 Ubuntu 虚拟机，配置与出口 IP 因人而异，IP 问题影响注册和验证 |
-| 记忆与上下文 | —。资料不足：应用商店介绍称「Memory and Dream」帮 Cue 记住饮食偏好、出行习惯、学习进度和想坚持的计划，用户回来时从中断处继续（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})、[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）；记忆按智能体组织（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）；实测中群聊与私聊记忆不互通，审批规则通过对话记入（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）；Skills 与 Manus 不互通（[帮助：Skills]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-skills" >}})）。记忆如何形成、能否查看和删除，资料没有说明 |
-| [持续执行](continuous-execution/) | 自动化按时间表或事件运行，邮箱和电话收信息；蹲守任务实测有效，建任务时会口头答应却没建 |
-| [连接器](connectors/) | 有 Gmail、日历、GitHub、Shopify 等连接器，钱包走 Stripe Link（仅美国），Skills 与 Manus 分开；机制与授权粒度未说明 |
-| [交互渠道](channels/) | 每个智能体有 @bot.cue.im 邮箱和付费电话号码（仅语音），邮件带「Sent on behalf of」页脚；应用内单聊、群聊，另有四个消息平台和扫码入口 |
-| 设备 | —。资料不足：发布时有网页、桌面、Android，iOS 待审（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）；2026-11-05 美国区 App Store 已上架，要求 iOS 18，可在 M1 及以上 Mac 和 Vision Pro 上运行（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）；9-29 实测 Mac 版仅 M 系列，Windows「即将推出」，网页版找不到登录入口（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。没有专用硬件 |
-| 模型 | —。资料不足：资料库中没有 Cue 使用什么模型的任何说明，AI问消称「模型用的谁家的没说」（[AI问消]({{< relref "/docs/industry/sources/community/2026-11-09-aiwenxiao-personal-agent-family-tree" >}})）。Manus 2.0 的 Cascade 架构是否用于 Cue，资料没有说明 |
-| [安全](security/) | 付款每笔批准、预算内、不存凭证；其他审批靠对话设定；独立身份避免交出用户账号，但身份可识别、易被风控封号；无漏洞报道 |
-| 隐私 | —。资料不足：没有 Cue 的隐私政策、训练用途、保存期限或通话对象信息处理的资料（App Store 的 App Privacy 栏收集时未收，见 [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）。xiangxiang103 认为独立邮箱的好处是用户不必交出自己的邮箱地址（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})） |
-| [开放与价格](access-pricing/) | 邀请制抢先体验，免费附带 Plus；电话、云电脑、Pro、Max 另收费；无官方定价页，电话价格三种说法 |
-| [商业与规模](business/) | Cue 无规模数据，社交声量份额 0.5%；「卖电脑的生意」；Manus 恢复独立后的产品，对标 Muse |
-| [实际效果与可靠性](reliability/) | 只有发布次日的两份实测；邮箱、云电脑、蹲守能用，「说完成不等于完成」，群聊需要用户主导；反馈集中在落地摩擦 |
+| [运行环境](runtime/) | 每个智能体一台云电脑（有共用一台的反例），与 Manus 共用基础设施；配置因人而异；后台命令行快而稳、网页操作慢；出口 IP 问题影响注册和验证 |
+| 记忆与上下文 | —。资料不足：应用商店介绍称「Memory and Dream」帮 Cue 记住饮食偏好、出行习惯、学习进度和想坚持的计划（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})、[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）；记忆、指令（类似 Agents.md）、文件按智能体组织（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})、[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})）；多份实测发现群聊与私聊记忆不互通（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）；可以在对话里让智能体改自己的显示名（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）；有 Google Play 评论者称长对话质量会下降（据 [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。记忆如何形成、能否查看和删除，资料没有说明 |
+| [持续执行](continuous-execution/) | 定时自动化（实测只有时间触发）、邮件派活、关应用继续跑；蹲守有效；建任务时没建、日期错一年；Explore 按位置主动提出事项 |
+| [连接器](connectors/) | 应用页可搜索、按应用设权限；技能遵循 SKILL.md、与 Manus 分开；据称可经 Manus API 联系，MCP 未确认；钱包 Link 仅美国 |
+| [交互渠道](channels/) | @bot.cue.im 邮箱，电话分共用外呼与专用号码；应用内单聊、语音通话、群聊，多个消息平台；扫码与 Explore 入口；群聊实测都要用户介入 |
+| [设备](devices/) | 无专用硬件，五个平台客户端，陆续补齐；Windows 版可把用户电脑登记为「本地电脑」，尚无实测 |
+| 模型 | —。资料不足：Cue 使用的模型未公开，用户也不能自选，输入会发给第三方 AI 提供商（据 [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）；Cue 与 Muse 对照称「官方没有公布」（[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）。Manus 2.0 的 Cascade 是自研的智能体执行框架，未说明底层模型（据 [Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）；Manus 免费档用较轻量的 Manus 2.0 Lite（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})），两者是否用于 Cue，资料没有说明 |
+| [安全](security/) | 付款每笔批准、不存支付信息；其他边界写在指令里；实测会在确认点停下；条款让用户为智能体的行为负责；Manus 平台提示注入漏洞已修复 |
+| [隐私](privacy/) | 沿用 Manus 通用政策；共用账号、不能只删 Cue；个人账号没有训练退出；广告共享默认开启；沙箱保留 7 或 21 天 |
+| [开放与价格](access-pricing/) | 邀请制抢先体验、Plus 免费附带；客户端标价 Plus 20、Pro 100、Max 200；内购列表多次变动；正式价格未公布 |
+| [商业与规模](business/) | 无用户与收入数据，Google Play 下载超 10 万；「卖电脑的生意」；恢复独立日期三种说法；对标 Muse |
+| [实际效果与可靠性](reliability/) | 八份实测多在首日；邮件、后台任务、蹲守能用；「说完成不等于完成」；国内账号对照无明显优势 |
 
 ## 资料缺口
 
-- **实测**：只有 2026-09-29 的两份；没有用户自己的实测（`exploration/` 为空），没有发布一个月以上的复测；电话代接、扫码点单、付款、四个消息平台都没有实测。
-- **官网**：cue.im 首页是单页应用，六十多个示例任务只能经 xiangxiang103 转述看到；官网常见问题未收。
-- **定价**：官方定价页、各档位额度与计费周期、电话价格变化的说明。
-- **技术**：云电脑规格与持久化、出口 IP 规则、使用的模型、连接器机制。
-- **安全与隐私**：官方安全说明、隐私政策、数据用途与保存期限、通话对象信息处理。
+- **实测**：同一测试者的复测、数周以上的长期使用；美国本地环境下的电话代接、扫码点单、付款、消息平台实测；用户自己的实测（`exploration/` 为空）。
+- **官网与条款原文**：cue.im 首页与常见问题（目前经 xiangxiang103、Rank Agents、Cue 与 Muse 对照转述）；Manus 隐私政策、服务条款原文。
+- **定价**：官方定价页；抢先体验结束时间与正式价格；各档额度；Max 是否下架；Cloud Computer 两项的区别。
+- **技术**：云电脑规格与持久化、是否每个智能体一台、出口 IP 规则；「本地电脑」功能；使用的模型；连接机制、Manus API 与 MCP。
+- **安全与隐私**：官方安全说明；通话对象的知情与同意；记忆的查看与删除；个人账号的训练退出。
 - **规模**：用户数、邀请发放进度、收入；Manus 公司数字的一手出处。
-- **中文实测**：腾讯云开发者社区「Cue 的第一轮实测」等收集阶段未取得的文章。
