@@ -20,7 +20,7 @@
 | gemini-spark | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 |
 | instinct | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | workbuddy | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
-| microsoft-autopilot | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | — | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 | 11-28 |
+| microsoft-autopilot | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | poke | 12-02 | — | — | 11-29 | 11-09 | 11-29 | — | — | 11-28 | — | 11-29 | 11-29 | 11-29 |
 
 ## 主题维度
@@ -197,6 +197,11 @@
 | 2026-12-05 | grok-bot | 群聊是否自 11-30 起改为只读；「Cursor 更名为 Grok Build」的官方出处 | 只有 /docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr、/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared 的说法 |
 | 2026-12-05 | grok-bot | Ars Technica 11-17（未经批准的行动）与 TheNextWeb 10-16（Musk 称 SpaceX 承担购买失误）两篇报道正文 | /docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents 文末列出标题 |
 | 2026-12-05 | grok-bot | 事件触发与监视应用的实际用量；主 Bot 改挂触发器的判断依据；用户保存的技能存放位置；数据经纪商退订的覆盖与效果；Grok Bot 的 DPA；小企业连接器的客户规模与独立案例 | 官方文档与更新日志只有功能说明 |
+| 2026-12-05 | microsoft-autopilot | 外部用户或第三方对云端 Autopilot 的实测（新资料的使用经验全部来自微软内部） | Ignite BRK202 称「一小批外部客户」参与打磨 |
+| 2026-12-05 | microsoft-autopilot | 许可指南 12 月版删去月用量估算表的原因；Shahine「不必另付月费」与每月固定 100 credits 的关系；最终打包与 GA 日期 | /docs/microsoft-autopilot/sources/official/2026-11-28-copilot-credits-guide-autopilot-pricing、/docs/microsoft-autopilot/sources/official/2026-11-17-automate-follow-through-autopilot |
+| 2026-12-05 | microsoft-autopilot | Goals、群聊与他人消息、多 Autopilot 协作、Windows PC「电脑使用」、受管设备会话的推出时间与文档 | BRK202 列为即将推出；12-03 已知问题称群聊「尚未完全支持」；Mechanics 演示有受管设备会话与自动批准开关 |
+| 2026-12-05 | microsoft-autopilot | 沙箱容器（OpenClaw 运行时）的规格与生命周期、与 MXC（Microsoft Execution Containers）的关系 | BRK202 架构说明；12 月许可指南与智能体资源页的 MXC 改称 |
+| 2026-12-05 | microsoft-autopilot | 「Scout 约 5 万周活」「数千名员工」的统计口径；2027 年初部署指南 | BRK202 口述；/docs/microsoft-autopilot/sources/official/2026-11-19-autopilot-personal-agent-era-inside-track |
 
 ## 分析中发现的资料页问题
 
@@ -368,3 +373,5 @@
 | 2026-12-04 | /docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1、/docs/industry/sources/community/2026-11-18-placebench-six-assistants | 原文 Grok Bot 各只出现 3 次（排行榜行、发现），无任务级细节，products 列入 grok-bot 依据偏弱 | 无需改：Grok Bot 是被测对象并有分数，列入成立；分析只引分数 |
 | 2026-12-04 | /docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr | date 为 11-10，正文含「自 2026 年 11 月 30 日起不再有群聊」等 11-30 更新内容 | 无需改：dateNote 已写明「2026-11-10 发布，2026-11-30 更新（加入群聊只读内容）」；分析中引 11-30 内容时按更新日期写 |
 | 2026-12-05 | /docs/today/sources/media/2026-11-29-ifeng-today-app-store-removal | 收录说明写「说明此次下架针对国内主要应用商店、且为陆续进行」，依据只是美国区 iTunes 11-29 仍返回 1.28.0，属收集者推断；通知原文只说「主要应用商店」，未区分国内版与国际版 | 建议改为「推测」口吻；分析中已注明为收集者推断 |
+| 2026-12-05 | /docs/microsoft-autopilot/sources/official/2026-12-03-five-tips-building-ai-agent-workflows | 内容摘要写「部署两个月后出现 token 消耗超预期」，原文为「Two months into his work with agents」（正文译作「在使用智能体两个月后」），指开始用智能体两个月，不是 Autopilot 部署两个月；Lam 何时迁入 Autopilot 文中未给出 | |
+| 2026-12-05 | /docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-get-started | tags 只有运行环境、交互渠道、持续执行；12-03 改写后「先决条件」一节列出工作账户、Copilot 许可证、Frontier、支出策略与 OneDrive 前提，可补「开放与价格」（次要） | |
