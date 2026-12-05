@@ -3,7 +3,7 @@ title: "Grok Bot：持续执行"
 linkTitle: "持续执行"
 weight: 30
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-03
+sourcesUntil: 2026-12-04
 description: >
   Grok Bot 的持续执行以「例程」（Routine）为核心：每个 Bot 可挂最多 50 个按时间表或按 Slack、GitHub、邮件、webhook 等事件触发的例程，在云端运行、不依赖用户设备；2026-11-30 起事件触发的例程只在事件发生时运行，不再为定时检查消耗用量；限制主要来自用量额度与每小时运行次数，写操作仍要用户批准，无人在场时发起的批准约 30 分钟后过期。
 ---
@@ -19,6 +19,7 @@ description: >
 - 2026-11-30 的 v1.4.0 把事件触发列为主要更新：例程可由 Slack、GitHub、Origin、Microsoft Teams、Linear、Sentry、PagerDuty、Gmail、Bot 邮箱和 webhook 即时启动，可加过滤条件，官方称事件触发的例程「不会在定时检查上消耗额度」（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。12-01 的触发器参考页把触发方式列为 11 类，新增 Gmail 与「监视应用」（Watch an app），并补了一张限额表；Bot 邮箱触发从「不能按主题过滤」改为可按主题等条件过滤（[docs：例程触发器]({{< relref "/docs/grok-bot/sources/official/2026-12-01-xai-docs-routine-triggers" >}})、[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。
 - 主 Bot 有一项改动不等用户同意：把自己的、开启中的、只汇报发现的定时例程改挂到对应的事件触发器上，事后在聊天里告知（2026-12-01 文档更新，[docs.x.ai：主动性]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}})）。同一页写明主 Bot「从不自行建立例程」，只以建议卡片提出。
 - 有用户把例程从按时钟改为按手机位置触发，每周后台运行从 568 次降到 274 次，周额度从周四耗尽变为周日仍剩 40% 以上。作者的经验是「门控必须放在模型之外」：只在提示词里让 Bot 先判断，仍要烧一整轮（[Timeline：按位置省额度]({{< relref "/docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota" >}})）。
+- 2026-12-03 的官方指南给出一个团队用法：Slack 支持频道里一个例程按 /help 技能答问，另一个例程每天复盘问答、提议更新这个技能（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。同日 Latent Space 的访谈节目页提到列席会议的 Bot 和两个 Bot 接力启动云端编码智能体（[深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})）。
 
 ## 例程：按时间表或事件唤醒 Bot
 
@@ -154,6 +155,12 @@ Timeline 应用的开发者称自己用 webhook 驱动的 Grok Bot 跑了一个�
 - 六项任务对照的值守一轮（「每个工作日东京 9 点检查指定域名的紧急邮件，只在紧急时通知」）：Grok Bot 被要求「设计」，给出 cron、域名过滤、紧急定义和其余沉默的配置，只读试跑，没有保存任何东西，得 4 分；Duet 被要求「设置」，未经确认就建了真实的定时任务，得 3 分。两条提示有意不同，作者承认不完全可比，认为「先设计再确认」更适合需要审核的常驻任务（[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})）。
 - 评分类文章：Chase Keating 的八款评分卡中，Grok Bot「无需你操心」一项得 A（定时与事件触发），Dots A−、Duet B+（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。属作者评分，不是实测。
 
+## 2026-12 的团队用法：支持频道飞轮与 Bot 接力
+
+- **支持频道的两个例程。** 官方指南的作者为内部 Team Bot 建了一个 Slack 支持频道：一个例程查看进入频道的每条消息，用 /help 技能作答，答不出时提醒作者；作者称这「无法规模化」，于是加了第二个例程，每天查看问答，根据解决问题的办法提议更新 /help 技能。更新可以是启动 Cloud Agent（后台编码智能体）深挖根本原因，也可以只是说明「我们不支持这个」（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。
+- **会议与接力。** Latent Space 12-03 的节目页转述 Grok Bot 团队的两个演示：列席会议的 Bot 捕捉到与某位同事工作相关的提议，再带回给她；一个 Bot 在 X 上寻找反馈，交给第二个 Bot，由后者启动 Cursor Projects 中的云端编码智能体（[深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})）。节目页只有说明和时间码，演示细节在 63 分钟的音频和视频里，资料库未收。
+- **第三方的建议。** AI Explained 的六款对照（依据 12-03 核查的文档）建议把与特定 Bot 绑定的可重复任务交给 Grok Bot 例程，示例为把未解决的支持工单整理成每周交接简报，并提醒检查队友能否在自己工作的渠道找到输出、由谁来暂停运行（[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})）。
+
 ## 资料缺口
 
 - 例程的实际成功率、失败原因分布；「共享速率限制」已知问题的影响范围与修复时间。
@@ -209,3 +216,9 @@ Timeline 应用的开发者称自己用 webhook 驱动的 Grok Bot 跑了一个�
 - [docs：例程触发器]({{< relref "/docs/grok-bot/sources/official/2026-12-01-xai-docs-routine-triggers" >}})、[docs.x.ai：主动性]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}})、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})、[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})：事件触发与监视应用、限额表、主 Bot 改挂触发器、v1.4.0 至 v1.7.0。
 - [AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})、[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})：唤醒耗时与例程准点。
 - [九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})：九日定时完成次数、值守任务对照、评分卡。
+
+**2026-12-05 增量**
+
+- [搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})：支持频道的答问例程与每日复盘例程。
+- [深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})：会议 Bot 与双 Bot 接力。
+- [六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})：例程适用的任务与运行检查。

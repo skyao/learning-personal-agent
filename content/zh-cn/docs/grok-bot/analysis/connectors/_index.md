@@ -18,6 +18,7 @@ description: >
 - 连接器卡片承诺「在做出更改前总会询问」，读取不询问。NewCore 的网关日志记录到 Bot 在无人对话时对已连接应用发起的 31 次读取（[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})）。
 - 2026-11 底至 12 月初的变化：MCP 支持页（最后修改 11-27）写明三种传输、OAuth 2.1 等认证方式和 MCP Apps 卡片，令牌同样不进 Bot 的电脑；用户可在桌面端自行添加自定义连接器；12-02 官方公告面向小企业的 12 个连接器，新加 QuickBooks、Google Search Console、Google Analytics、Google Ads（[文档：MCP 支持]({{< relref "/docs/grok-bot/sources/official/2026-11-27-docs-mcp-support" >}})、[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})、[小企业连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-02-grok-bot-small-business-connectors" >}})）。
 - 外部阻力主要在购物和社交网站：据报道亚马逊阻止 Grok Bot 下单；Grok Bot 用 Web Bot Auth 签名向网站表明身份，并接入了 Shop Pay、Link、X Money 等智能体付款通道。
+- 2026-12-03 的官方 Team Bot 搭建指南建议把已有 API 封装成 MCP（指南称 MCP「在 Grok Bot 里也叫 App」），把每用户限额、允许域名、高风险操作审批做成 MCP 里的硬约束，并让 Bot 能读每次调用的审计日志（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。
 
 ## 应用、MCP 与浏览器三条路径
 
@@ -157,6 +158,16 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 - 一位作者用同样六项工作任务对比 Grok Bot 与 Claude Duet，结果 25 比 16，作者自己说这「主要是一个连接器分数」：Grok Bot 接了工作 Gmail、日历和 Slack，晨间简报里还带出 Notion 提及与 Linear 工单，Duet 只接了 Slack 和个人 Gmail；双方看到相同数据时谁判断更好没有测（[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})）。
 - 访谈中 Ugarte 说目标「不是重建所有的 B2B SaaS」，而是让 Bot 进入这些工具里工作，以后还要加入会议、出现在 Google Docs 里。市场团队把 Google Ads 和 Facebook Ads 的登录账号与预算交给了 Bot（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
 
+## 2026-12-03 官方指南：把防护做进 MCP
+
+官方 12-03 发布的 Team Bot 搭建指南（作者为团队成员 Eric Zakariasson）以 SpaceXSI 内部一个开通账号与订阅的 Team Bot 为例，第一步就是连接器（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）：
+
+- **封装已有 API。** 原工具是有后端 API 的网页应用，封装成 MCP 即可沿用现有的登录与权限。不想自己搭的可以交给 Bot 模板 Tinkabot：它把 API 变成 MCP 服务器与 skills，在本地测试后「打包成一个可与团队共享的插件」。
+- **规则写进工具，不靠 Bot 记住。** 指南写「不要指望 Bot 记住所有规则」，把每用户限额、允许域名、高风险操作审批做成硬约束，「让工具根本做不出错事」；调用被拦截时要告诉 Bot 失败原因和下一步，返回结果附上剩余数量等状态，省去再查一次。
+- **审计日志给 Bot 读。** 记录每次调用由谁请求、调用了什么、结果如何，并让 Bot 能访问，以便它自查表现、回答「账号创建了吗？」。Bot 还能调用内部的分析 Bot Databot 做更深入的调查。
+
+这些是写给拥有底层 API 的团队的做法，审计日志和防护由自建的 MCP 服务器实现，不是 Grok Bot 平台提供的功能。
+
 ## 资料缺口
 
 - 连接器总数与完整目录；第三方开发者能否上架应用或 Bot 模板，审核与分成规则。
@@ -210,3 +221,7 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 - [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.4.0–v1.7.0 的连接器变化。
 - [实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})：Marketplace 模板的数量与创建者。
 - [六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})：六项任务对比中连接器决定分差。
+
+**2026-12-05 增量**
+
+- [搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})：MCP 封装、内置防护、审计日志与 Tinkabot。

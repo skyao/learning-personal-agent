@@ -2,15 +2,15 @@
 title: "OpenAI Dots：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   dot 内置在 ChatGPT 中，入口有 ChatGPT 移动与桌面应用、桌面浏览器、Slack、Teams、短信测试版和 iOS 小组件；11-19 起移动端给 dot 独立标签页，可在 CarPlay 里通话。短信仍限部分 Pro 用户，dot 的独立邮箱截至 2026-12-02 是「即将推出」。
 ---
 
 ## 概要
 
-- dot 内置在 ChatGPT 中，没有独立 App。入口包括 ChatGPT 移动应用、桌面应用、桌面浏览器（不支持移动端网页），以及 Slack、Teams、短信（iMessage / RCS）、iOS 小组件和快捷指令；11-19 起新的移动端界面给 dot 一个底部标签页，12-02 推给全部 Plus、Pro、Business 用户。
+- dot 内置在 ChatGPT 中，没有独立 App。入口包括 ChatGPT 移动应用、桌面应用、桌面浏览器（不支持移动端网页），以及 Slack、Teams、短信（iMessage / RCS）、iOS 小组件和快捷指令；11-19 起新的移动端界面给 dot 一个底部标签页，12-02 推给全部 Plus、Pro、Business 用户。2026-11-28 收集时发现官方文档已删去 Teams、只剩 Slack，原因没有说明，第三方对照仍把 Teams 列为渠道。
 - 「一个 dot，多个渠道」：切换渠道不重置记忆，但各渠道的可见对话互不镜像；把私人信息带到共享频道前会先征求所有者同意。
 - 短信从发布时的「即将推出」到 2026-10-28 以测试版向美国 Pro 用户开放，经第三方服务商 Linq 收发，名额有限，Business 与 Enterprise 不可用；截至 2026-12-02 仍只对部分 Pro 用户开放，TechCrunch 写美国、加拿大、墨西哥。
 - 在 Slack 与 Teams 中，dot 可以用所有者的账户行事，也可以有自己的 Slack 身份；只有所有者能指挥它。12-02 官方预告 dot 将有自己的邮箱地址；dot 仍不能主动给用户打电话，用户可以在 ChatGPT 或 Apple CarPlay 里给它打。
@@ -58,7 +58,7 @@ Enterprise 工作区要同时开启「Use dots (Beta)」与「Add dots to Slack 
 
 用户在 dot 对话中点电话按钮即可通话，通话中可同时发文字、链接和图片，结束通话不会停止已分配的工作；由 dot 主动发起的通话「计划在发布之后推出」（[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})）。通话使用挑选出的对话上下文，可能与后台任务获得的上下文不同（[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})）。
 
-使用反馈偏负面：Datawhale 的综述转引有用户称语音不如 GPT Live、有评测者称通话在测试中没有接通（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）；一位用户对《中国新闻周刊》称，语音电话有时要反复尝试几分钟才能接通（[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})）。2026-11-04 官方称已让 dot 在通话中更快开口。
+使用反馈偏负面：Datawhale 的综述转引有用户称语音不如 GPT Live、有评测者称通话在测试中没有接通（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）；一位用户对《中国新闻周刊》称，语音电话有时要反复尝试几分钟才能接通（[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})）。2026-11-04 官方称已让 dot 在通话中更快开口。OpenAssistant 12-02 复核后写，可以在 ChatGPT 应用里呼叫 dot，但它不会呼叫其他人，尚不能加入群发短信或会议，上线时也没有自己的邮箱（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})）。
 
 ## 不一致的说法
 
@@ -66,6 +66,7 @@ Enterprise 工作区要同时开启「Use dots (Beta)」与「Add dots to Slack 
 - **独立邮箱**：帮助中心说发布时不能给 dot 独立邮箱；同日收集的隐私常见问题却写到 dot「有了自己的电子邮件或 Slack 账户」时的情形（[隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}})）。可能是在描述企业预览中的专职 dots，资料没有说明。
 - **主动来电**：官方说发布时 dot 不能主动打电话；Datawhale 转述 The Neuron 称 dot「第二天会主动打电话继续聊」。资料无法判断是功能灰度还是转述有误。
 - **短信设置入口**：消息渠道文档说移动应用里也能设置短信，帮助中心则说「请在桌面端连接消息渠道」。可能是帮助中心未及时更新。
+- **Teams**：发布稿和 11-05 收集的文档都把 Microsoft Teams 列为渠道；2026-11-28 收集一侧发现「认识 dots」「给你的 dot 发消息」、任务与记忆文档和管理员指南都删去了 Teams，联系渠道只剩 Slack（[文档：认识 dots]({{< relref "/docs/dots/sources/official/2026-11-05-docs-meet-dots" >}})、[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})、[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})、[管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}}) 资料页收录说明记载）。12-02 的官方稿没有提到 Teams。第三方资料仍写 Teams：OpenAssistant 12-02 复核后写 dot 可在 Slack 与 Teams 接受委派，雇主可设基于角色的 dots（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})）；The New Stack 转述的 Activity 视图范围则是 ChatGPT、Slack 与短信（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。资料中没有 OpenAI 对撤下 Teams 的说明，本页其他小节中 Teams 的说法来自 11-28 之前的文档版本。
 
 ## 移动端：dot 有了自己的标签页
 
@@ -78,7 +79,7 @@ iOS 的专属入口在 10-12 那周加入：主屏幕小组件「Your dot」、�
 ## 资料缺口
 
 - 短信是否使用独立号码、号码的国别，以及测试名额的分配规则和扩大计划（加拿大、墨西哥的开放只有 TechCrunch 一处说法）。
-- Teams 的行为是否与 Slack 一致；管理员页只列 Slack 的权限。
+- Teams 是否仍受支持：11-28 起官方文档不再提及，第三方对照仍列入；若仍支持，行为是否与 Slack 一致。
 - dot 独立邮箱的上线时间、地址形式和收件规则。
 - WhatsApp、Telegram 等渠道有无计划；WhatsApp 只在「Enterprise 不支持」一句中出现。
 - 短信渠道和语音通话都没有第三方实测。
@@ -89,3 +90,4 @@ iOS 的专属入口在 10-12 那周加入：主屏幕小组件「Your dot」、�
 - 媒体：[Wired 全面实测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})（独立 App 之争）；[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})（通话接通问题）。
 - 社区：[ChatPRD 九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})（Slack 任务实测）；[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})（dot 的 handle）；[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})（通话反馈转引）。
 - 2026-12 补充：[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})（邮箱预告、CarPlay、移动端推出）；[What's new：iOS 小组件]({{< relref "/docs/dots/sources/official/2026-10-12-docs-whats-new-ios-widgets" >}})、[发布说明：移动端新体验]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-new-mobile-experience" >}})（iOS 小组件与移动端标签页）；[TC：Dots 登陆 Plus]({{< relref "/docs/dots/sources/media/2026-12-02-techcrunch-dots-plus" >}})（短信范围）；[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})（Teams 治理）。
+- 2026-12-05 补充：[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})（第三方对 Teams、通话、群聊的说法）；[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（Activity 视图覆盖的渠道）。

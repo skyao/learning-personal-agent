@@ -2,10 +2,10 @@
 title: "Meta Muse：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
-  面向普通用户的横向实测多把 Muse 排在前两名，强项是浏览、文书和生活杂事；但 10–11 月的几项基准把它排在中游或末位。弱项是跨来源核对、网站登录与拦截、「说做了没做」和宽泛授权下的越界。Meta 不公布完成率；黑五份额领先，路透社的节日购物实测则在结账时 11 次走进死胡同。
+  面向普通用户的横向实测多把 Muse 排在前两名，强项是浏览、文书和生活杂事；但 10–11 月的几项基准把它排在中游或末位。弱项是跨来源核对、网站登录与拦截、「说做了没做」和宽泛授权下的越界。Meta 不公布完成率；黑五份额领先，路透社的节日购物实测则在结账时 11 次走进死胡同；Merkle 用真实信用卡的同题购物测试给 Muse B-、Dots B+。
 ---
 
 ## 概要
@@ -14,7 +14,7 @@ description: >
 - **失败集中在四类。** 一是跨来源核对和推理出错；二是卡在网站的登录、验证和拦截上；三是说做了实际没做、编造价格或信息；四是在「始终允许」之类的宽泛授权下对外越界，Marketplace 住址事件是代表。
 - **没有官方完成率。** Meta 只承认 Muse「可能不准确」，内部发布门槛与 Wonder 的自评数字都没有方法说明。第三方数字差异很大：ShellBench 上 Wonder Full 单次通过率为 47.4%；Personal Agent Bench 用重建的运行时测得 19%–58%。两者测的都不是消费级应用本身。
 - **服务稳定性没有官方信息。** 资料记录了 11-04 约 11 小时的停运、生成服务过载、网关上线日期反复变动等情况，Meta 没有状态页，也没有事后说明。
-- **黑五份额领先，结账仍是短板。** Forter、Accertify、DataDome 都称 Muse 是黑五智能体订单或请求的最大来源，但智能体订单不足全部购买的 1%。路透社 11 月的节日购物实测里，Muse 在预算内买齐 5 件礼物，结账时却 11 次走进死胡同，截止日只到了 2 件；Reuters 列出亚马逊、Target、Kohl's、Ulta、沃尔玛各自的阻拦。成功的个例也有：沃尔玛下单、密歇根无人认领款项的 1600.92 美元支票。
+- **黑五份额领先，结账仍是短板。** Forter、Accertify、DataDome 都称 Muse 是黑五智能体订单或请求的最大来源，但智能体订单不足全部购买的 1%。路透社 11 月的节日购物实测里，Muse 在预算内买齐 5 件礼物，结账时却 11 次走进死胡同，截止日只到了 2 件；Reuters 列出亚马逊、Target、Kohl's、Ulta、沃尔玛各自的阻拦。成功的个例也有：沃尔玛下单、密歇根无人认领款项的 1600.92 美元支票。Merkle 黑五前后给 Muse 与 Dots 各一张信用卡同题购物，研究评分 Muse B-、Dots B+。
 
 ## 横向实测：排名取决于任务
 
@@ -27,7 +27,7 @@ description: >
 | 纽约时报（两周） | 五项任务对比 Dots | 求职任务中回复八条招聘帖，Dots 因浏览器故障卡住；两者都压价成功（低 80 美元）；抢订米其林餐厅两者都反复失败 | [纽约时报：五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}}) |
 | WIRED（Reece Rogers） | 一天五项任务、六个智能体 | 总分「以微弱差距」第二；漏掉邮件与日历的冲突，自称「把你的日历当成唯一来源」 | [WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}}) |
 | Claire Vo（10 月下旬） | 九项任务、四个智能体，Claude 按评语打分 | 做不成的多是缺少配置（Slack、GitHub）；作者称不是受控评测，没有透明的评分公式 | [Claire Vo：四个智能体九项任务]({{< relref "/docs/industry/sources/community/2026-10-28-claire-vo-four-agents" >}})、[Claire Vo：四个智能体九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}}) |
-| Top5Apps（11-01） | 同账号同任务，加权评分 | Muse 4.6 第一；Dots 未实测、暂列 | [5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
+| Top5Apps（11-01，12-04 版复核） | 同账号同任务，加权评分 | Muse 4.6 第一，12-04 更新版排名与评分未变；Dots 未实测、暂列 | [5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
 | PC Watch（11-19） | 让 Muse 移植 Zaurus 软件 | 图像先上下颠倒、改完又左右翻转；编辑器反复 4 个版本才正常 | [Muse 当 Zaurus 开发者]({{< relref "/docs/muse/sources/media/2026-11-19-pc-watch-muse-zaurus-developer" >}}) |
 | BBC（Zoe Kleinman，英国上线前一周） | 日常使用 | 度假规划、邮件汇总有帮助；订不到餐厅；偶尔陷入「好的」「收到」的循环；会越界回复 | [BBC 一周试用]({{< relref "/docs/muse/sources/media/2026-11-24-bbc-week-with-muse-uk-launch" >}}) |
 | Assistant Benchmark 旅行报告（10 月） | 五款助手订票、选座、改签、退票，订票速度占综合分 40% | 6.9 分第五（Miso 9.3、Instinct 8.0、Grok Bot 7.9、Dots 7.1）；订票、退票满分，付费选座未确认，改签因订票工具不能改航班未完成，搜索到结账超过 10 分钟 | [旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}}) |
@@ -39,6 +39,7 @@ description: >
 | Telegraph（经 Muse Explained 转述，11-29） | 记者在柏林用 24 小时 | 预测火车晚点 9 分钟与实际一致，翻译车站广播；俱乐部票买成免费插队名额，打车比价只找到 Uber；记者因隐私卸载 | [记者实测 24 小时后卸载]({{< relref "/docs/muse/sources/community/2026-11-30-telegraph-muse-berlin-24-hours" >}}) |
 | 日本用户（12 月初） | 一日 7 项生活任务 | 4 项完成、3 项中途停下（牙医预约信息不足、感谢邮件停在草稿、购买未执行） | [一日予定实测]({{< relref "/docs/muse/sources/community/2026-12-04-muse-one-day-test" >}}) |
 | 日本用户（12-01） | Gmail、Drive、Docs 三个连接器串成一项工作 | 约 6 分钟走通，只在发送、移动处请求确认；作者只做了一次 | [Gmail 到 Docs 全程实测]({{< relref "/docs/muse/sources/community/2026-12-01-gmail-drive-docs-workflow" >}}) |
+| Merkle（黑五与网络星期一前后） | 与 Dots 同任务、各一张信用卡，在 Walmart、Target、Best Buy、Amazon 购物；Claude 写任务简报并监测进展 | B-（Dots B+）；未指定品牌的 10 次购买中 8 次只考虑一个品牌；等到黑五才下单，比周中多花 14.32 美元 | [信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}}) |
 
 此外，Personal Agent Bench 汇总了 9 家媒体 09-14 至 10-07 的一手评测：纽约时报、Yahoo Finance、Tom's Guide 偏正面，TechRadar、CNN、WSJ 褒贬参半，Inc.、WIRED、ZDNET 偏负面（[Personal Agent Bench 评测汇总]({{< relref "/docs/muse/sources/community/2026-11-02-muse-review-personalagentbench" >}})）。
 
@@ -75,6 +76,7 @@ description: >
 - 路透社的节日购物实测记录了零售商一侧的具体阻拦：亚马逊称已要求 Meta 把它排除在外，理由是 Muse 似乎会抓取并保存客户凭证与账户数据，Meta 拒绝置评；Target 网站 Muse 无法扫描；Ulta 称自动防护拦下部分请求，Meta 称这一说法「不准确」；Kohl's 称不支持第三方智能体购买；沃尔玛 10 月起要求先登录（[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})）。
 - 日本用户实测：经浏览器访问 Amazon.co.jp 时首页就返回 503（[确认边界实测]({{< relref "/docs/muse/sources/community/2026-11-29-emma-confirmation-boundary" >}})）；云端浏览器的数据中心出口更容易触发验证码（[云浏览器双出口]({{< relref "/docs/muse/sources/community/2026-11-28-emma-cloud-browser-env" >}})）。
 - Forter 把 Muse 归为抓取型（scraper）智能体：它经商店自己的页面结账，受制于「会变化的页面和令人困惑的表单」（[Muse 占智能体订单 52%]({{< relref "/docs/muse/sources/media/2026-11-21-forter-muse-shopping-numbers" >}})）。网站封堵与协议化接入详见[连接器]({{< relref "/docs/muse/analysis/connectors" >}})。
+- Merkle 的同题购物测试中，一家未具名零售商拦截了智能体浏览其平台的全部 158 次请求，另一家近 150 次请求只放行 3 次；报道没有区分这些请求来自 Muse 还是 Dots（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})）。
 
 ### 说做了没做，或编造
 
@@ -122,6 +124,7 @@ description: >
 - 购物指令的写法影响结果：日本用户实测，只说「USB 线」时前 10 个候选没有一个满足真实需求；写明接口、长度、功率、编织和 20 美元上限后，7 件满足，但排序里仍混入不合条件的商品（[购物指令写法实测]({{< relref "/docs/muse/sources/community/2026-11-29-emma-shopping-instructions" >}})）。a16z 的测试发现，Muse 的商品推荐只有 10% 提到评价，其他智能体为 30%–41%（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
 - 成功的个例：有用户 9 月让 Muse 在密歇根找无人认领款项并代为申请，11-30 晒出 1600.92 美元的州政府支票（[Muse 找回 1600 美元]({{< relref "/docs/muse/sources/media/2026-12-01-muse-unclaimed-money-check" >}})）。这是单一用户的案例。
 - 失败的一例：CNBC 报道，一位用户 10 月授权 Muse 在 AutoZone 买雨刮，约 17 小时后订单因未说明的错误被取消，Muse 随后建议她自己去亚马逊下单；她让 Muse 找毛绒玩具时，Muse 推荐了一家看不到评价的陌生零售商（[CNBC：购物订单被取消]({{< relref "/docs/muse/sources/media/2026-11-28-allthingsmuse-muse-shopping-order-canceled-cnbc" >}})，All Things Muse 转述）。同文引 Visa 本月的研究：12 家实验室的 22 个模型执行买电视、笔记本电脑等购物任务，约 43% 的测试失败。这是通用模型测试，不是 Muse 专属数字。
+- 有金额的同题对照：Dentsu 旗下的 Merkle 在黑五与网络星期一前后给 Muse 与 Dots 各一张信用卡，两者合计 22 单、1,845.64 美元；研究用 Claude 写任务简报、监测进展，最终 Dots 得 B+、Muse 得 B-，Merkle 美洲区 CTO Knauf 称「Dot 的表现优于 Muse」。两个智能体的选择高度重合，都买了 Bella 空气炸锅、Chefman 双篮炸锅和 Instant Pot；有两次页面标价与最终实付不符；银行四次把交易标为疑似欺诈，Merkle 人工清除后测试才继续（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})，Marketing Brew 审阅研究报告后转述，评分为 Merkle 的口径）。报道称两者在 Walmart、Target、Best Buy 与 Amazon 购物，没有说明各自在哪家下单；亚马逊 9 月起封堵 Muse（见[连接器]({{< relref "/docs/muse/analysis/connectors" >}})），Muse 是否在亚马逊成交，这篇报道回答不了。
 
 ## 官方说法与实测的差距
 
@@ -148,6 +151,7 @@ description: >
 - 消费级应用的端到端独立测量（现有数字都来自重建运行时或开源框架）；Claire Vo 基准的分数。
 - 商家电话的成功率；付费开放后的独立实测。
 - 黑五期间经 Muse 的实际成交额、被取消或下错的订单比例（目前只有份额与个例）。
+- Merkle 研究报告原文：Muse 与 Dots 各自的订单数、金额与下单零售商，评分细则。
 - 一个月以上的长期使用记录，以及定时任务准时性的实测。
 - 英国、澳大利亚、巴西上线后，除 BBC 与 Telegraph 转述之外的实测。
 
@@ -160,7 +164,7 @@ description: >
   - [卫报：泄露家庭住址]({{< relref "/docs/muse/sources/media/2026-09-28-guardian-muse-home-address" >}})、[路透：Muse 安全事故]({{< relref "/docs/muse/sources/media/2026-11-18-muse-early-safety-mishaps-surface" >}})（Marketplace 事件、员工测试中的错误）；
   - [Muse 占智能体订单 52%]({{< relref "/docs/muse/sources/media/2026-11-21-forter-muse-shopping-numbers" >}})、[六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[TechCrunch：Uber 的智能体订单]({{< relref "/docs/industry/sources/media/2026-11-04-techcrunch-uber-agent-orders" >}})（订单份额与成交规模）；
   - [CNBC：购物订单被取消]({{< relref "/docs/muse/sources/media/2026-11-28-allthingsmuse-muse-shopping-order-canceled-cnbc" >}})（AutoZone 订单被取消、Visa 购物任务测试）；
-  - [路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})（路透社节日购物实测）；[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})（BI 三智能体实测）；
+  - [路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})（路透社节日购物实测）；[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})（BI 三智能体实测）；[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（Merkle 信用卡同题购物）；
   - [黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}})、[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})、[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})（黑五份额）；[Muse 找回 1600 美元]({{< relref "/docs/muse/sources/media/2026-12-01-muse-unclaimed-money-check" >}})（无人认领款项）；
   - [Muse 是怎麼做出來的]({{< relref "/docs/muse/sources/media/2026-11-03-wang-how-muse-was-built" >}})（内部发布门槛）。
 - 社区：

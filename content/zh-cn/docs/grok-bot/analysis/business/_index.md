@@ -152,6 +152,11 @@ a16z 与 The Prompting Company 在 2026-10-22 至 11-08 对 Grok Bot、Muse、In
 
 测试本身以四款合计的统计为主，Grok Bot 不是主要对象，单列的数字只有上面几项。
 
+## 2026-12 的补充：最热门的内部 Team Bot 与开发节奏
+
+- 官方 12-03 的指南称，SpaceXSI 内部「最热门的团队 Bot」是一个开通账号与订阅的 Bot，使用方覆盖 GTM（为潜在客户开通试用账号）、招聘（为参加工作试用的面试者开通账号）、工程与产品（测试账号）和支持团队（赠送额度）（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。这是厂商自述，没有使用量数字。
+- Latent Space 12-03 的节目页转述 Lauren Tan：她的团队 10 月合并约 11,000 个 PR，新功能不到五分之一（[深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})）。YC 访谈中「每月约 4,000 个 PR」说的是 Tan 本人（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})），两者口径不同，不能直接比较。
+
 ## 资料缺口
 
 - 官方的用户数、日活、付费人数、Grok Bot 单独的收入；「数千家组织」「数百万个 Bot」的口径。
@@ -204,3 +209,8 @@ a16z 与 The Prompting Company 在 2026-10-22 至 11-08 对 Grok Bot、Muse、In
 - [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.7.0 Team Bot 分析卡片。
 - [文档：MCP 支持]({{< relref "/docs/grok-bot/sources/official/2026-11-27-docs-mcp-support" >}})、[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})：域名迁移、登录账号与「Cursor 更名」的说法。
 - [九款智能体比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})、[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})、[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})：捆绑价格的第三方确认与对定位的看法。
+
+**2026-12-05 增量**
+
+- [搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})：内部最热门 Team Bot 的使用部门。
+- [深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})：团队 10 月的 PR 数与投入构成。

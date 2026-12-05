@@ -2,7 +2,7 @@
 title: "Meta Muse：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-04
+analyzedAt: 2026-12-05
 sourcesUntil: 2026-12-04
 description: >
   Muse 在用户规模和智能体流量、订单份额上领先同类，但官方只公布过「超过 1000 万人设置」和 12 月初经 TechCrunch 转述的「月活超过 1000 万」；黑五、网络周多家监测商称 Muse 占智能体订单或请求的一半到七成，而智能体订单不足全部购买的 1%；收入押在向商家收取交易费上，费率与开始时间未公布，第三方估算的单用户成本高于订阅价，商家一侧的成交量仍小。
@@ -25,7 +25,7 @@ Meta 官方口径出自 2026-10-21 的 Q3 财报电话会。准备稿的说法�
 | 说法 | 来源 | 口径 |
 | --- | --- | --- |
 | 美加超过 1000 万人设置，约 25% 每天使用 | Meta Q3 电话会，经 [Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})、[Muse 是怎么赚钱的]({{< relref "/docs/muse/sources/community/2026-11-28-emma-muse-monetization" >}}) | 设置数，非活跃用户 |
-| 「用户超过 1000 万」 | [NVIDIA 深化 Muse 合作]({{< relref "/docs/muse/sources/media/2026-10-27-allthingsmuse-nvidia-muse-partnership" >}})、[上线手表双平台]({{< relref "/docs/muse/sources/media/2026-11-10-techcrunch-muse-apple-watch-wear-os" >}}) 等 | 把设置数写成用户数 |
+| 「用户超过 1000 万」 | [NVIDIA 深化 Muse 合作]({{< relref "/docs/muse/sources/media/2026-10-27-allthingsmuse-nvidia-muse-partnership" >}})、[上线手表双平台]({{< relref "/docs/muse/sources/media/2026-11-10-techcrunch-muse-apple-watch-wear-os" >}})、[DXL 目录接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog" >}})（「到 10 月在美国与加拿大约 1000 万用户」）等 | 把设置数写成用户数 |
 | 「下载量超过 1000 万次」 | 路透社，经 [路透：Muse 安全事故]({{< relref "/docs/muse/sources/media/2026-11-18-muse-early-safety-mishaps-surface" >}})；The Hindu，经 [印度订阅价已定]({{< relref "/docs/muse/sources/media/2026-11-09-india-pricing-ahead-of-launch" >}})（「两个月内」） | 写成下载数 |
 | 「用户超过 1100 万」 | The Times，[英国数周内上线]({{< relref "/docs/muse/sources/media/2026-11-09-times-muse-uk-launch" >}}) | 与 Meta 口径不一致，未说明出处 |
 | 美国头 40 天下载 1020 万，全球 1090 万（截至 10-17） | Sensor Tower，经 [Muse 101：智能体商务]({{< relref "/docs/muse/sources/community/2026-11-04-muse-101-agentic-commerce" >}})、[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}}) | 第三方下载估算 |
@@ -173,6 +173,7 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 - [大厂期待 Muse 时刻]({{< relref "/docs/muse/sources/media/2026-10-27-36kr-muse-moment" >}})：Q3 电话会的商业化表态（经 36 氪）。
 - [Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})：Sensor Tower 下载、日活、投放份额；摩根士丹利成本估算。
 - [TechCrunch：Connect 上的 Muse]({{< relref "/docs/muse/sources/media/2026-09-23-techcrunch-everything-new-muse" >}})、[Sources：Zuckerberg 谈 Muse]({{< relref "/docs/muse/sources/media/2026-09-08-sources-zuckerberg-on-muse" >}})：扎克伯格谈交易费与算力补贴。
+- [DXL 目录接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog" >}})：DXL 接入报道，把设置数写成用户数的又一例。
 - [上线手表双平台]({{< relref "/docs/muse/sources/media/2026-11-10-techcrunch-muse-apple-watch-wear-os" >}})、[连续 32 天榜首]({{< relref "/docs/muse/sources/media/2026-11-05-muse-32-days-top-app-store" >}})、[Muse 下载量超 ChatGPT]({{< relref "/docs/muse/sources/media/2026-11-04-muse-out-downloads-chatgpt" >}})：下载榜。
 - [下载破 2000 万]({{< relref "/docs/muse/sources/media/2026-11-30-muse-downloads-20-million-jpmorgan" >}})、[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})：2000 万下载；路透社节日购物实测中的规模表述。
 - [黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}})、[黑五智能体订单七成]({{< relref "/docs/muse/sources/media/2026-11-30-muse-seven-in-ten-agent-orders" >}})、[DataDome 黑五 53%]({{< relref "/docs/muse/sources/media/2026-12-01-muse-53-percent-agent-traffic-datadome" >}})、[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})：黑五、网络周的订单与请求份额。

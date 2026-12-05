@@ -58,7 +58,7 @@ AI Agents Library 的结论是，Spark 在工作位于 Google Workspace 时最�
 | AI Agents Library | 与 Dots 几乎持平 | 工作类任务，2026-08，作者自称不是受控实验 | [AI Agents Library 三方对照]({{< relref "/docs/industry/sources/community/2026-10-09-aiagentslibrary-dots-spark-muse" >}}) |
 | WIRED 六款同测 | 多数任务落后，综合最佳为 Dots | 生活类任务，一天 | [WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}}) |
 | MarkTechPost | 第 3，「Google Workspace 用户最容易的选择」 | 案头横评，口径早于免费开放 | [MarkTechPost 横评]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}}) |
-| Top5Apps | 第 4（4.2 分） | 评测 | [Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
+| Top5Apps | 第 4（4.2 分） | 评测；12-01、12-04 两次更新排名与评分未变，作者注明评分早于更名与免费扩展 | [Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
 | Enterpret | 12 款中第 8（44.2 分），「完成任务」第 10；评价高于 Dots | 2026-08-31 至 11-01 的用户帖子统计，Spark 2,960 名发帖用户 | [Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}}) |
 | UseWhichTool | 不排名、无评分；转述 09-14 至 10-13 的社区帖：有人报告任务做到一半停止或消失、定时运行没有完成，也有人印象深刻，对改版的反应两极 | 案头对照，未实测，帖子早于免费开放 | [UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}}) |
 

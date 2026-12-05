@@ -2,7 +2,7 @@
 title: "WorkBuddy：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-04
+analyzedAt: 2026-12-05
 sourcesUntil: 2026-12-04
 description: >
   截至 2026-12-04 有十余篇媒体与社区实测和一篇同模型横评：表格、图表、企业微信里的汇总类任务基本能完成，跨设备迁移在四篇实测中都成功；PPT 与海报的审美、数据准确性、定时任务的稳定性反复出问题，电脑操控能完成简单的跨应用操作但慢；横评中综合得分低于豆包工作。更新日志反映的高频问题是会话丢失、定时任务调度、渠道收发和长期运行后的内存膨胀。
@@ -12,13 +12,13 @@ description: >
 
 - 汇总、整理类任务多能完成：光锥智能的 8000 多行订单表去重、出图可直接用；智东西在企业微信里的群聊总结、纪要转文档、邮件归类三项都完成；掘金作者的 18 步视频工作流约 14 分钟跑通，中间能自己补环境、质检、修错。
 - 反复出现的问题：数据处理有遗漏（日期格式没统一），外部检索混入错误信息，PPT 与海报不够好看，内置预览打不开成片；企业微信里审批做不了。光锥智能的结论是「能力执行处于及格的水平」。
-- 电脑操控（11 月下旬三篇实测）：打开元宝提问、代发微信并读回复、总结朋友圈、在虚拟桌面里开记事本打字都完成了；问题是慢，画图第一次画成没闭合的歪线、经纠正才画好，Windows 上被命令白名单拦了几天。
+- 电脑操控（11 月下旬五篇实测）：打开元宝提问、代发微信并读回复、总结朋友圈、在虚拟桌面里开记事本打字都完成了；路人甲TM 用一句提示词让它在 Blender 建出圣诞树和带镜头运动的宝塔动画；微笑哥按一天办公流程在 Mac 上跑的五个场景都跑通，单项约 7 到 16 分钟、整轮 62.99 积分，但结果里有需人工核对的口径问题。问题是慢，画图第一次画成没闭合的歪线、经纠正才画好，Windows 上被命令白名单拦了几天。
 - 跨设备迁移四篇实测都成功，郭震 83 项约 24 秒导完，迁来的对话能接着做；限制是专家、MCP、全局记忆带不走，源电脑必须在线。
 - 沃垠AI 用相同模型横评豆包工作，六项任务中 WorkBuddy 小说和 SVG 卡片更好，海报、信息图、报告、3D 不如对方，综合 142 比 170；海报没有调用图像模型，而是写网页再截图。
 - 数智奔流（2026-10-19，企业微信）测到的是可靠性问题：定时任务首次运行因模型队列已满失败；推送内容日期错一年；执行与推送状态不同步。作者称它像「一个已经学会接活、但还需要人盯交付的实习同事」。
 - 更新日志每一两周一版，反复修复的问题集中在：会话丢失或打不开、定时任务卡死或误判补跑、即时通讯消息收发、上下文压缩、长期运行后内存膨胀。
 - 官方在多处承认局限：模型「可能存在理解偏差或非预期行为」，记忆可能有概括偏差。
-- 没有完成率、出错率或可用性数据；云电脑、远程控制尚无实测；电脑操控只有个别任务的主观描述。
+- 没有完成率、出错率或可用性数据；云电脑、远程控制尚无实测；电脑操控只有个别作者的单次实测，微笑哥一篇首次给出了逐项耗时与积分。
 
 ## 数智奔流：企业微信里的「实习同事」
 
@@ -64,8 +64,12 @@ description: >
 | 三哥（产品笔记，11-21） | 打开元宝输入问题并取回结果；刷新朋友圈总结最近 3 条；在微信置顶对话里找联系人代发消息并读回复；启动千问办公发问候 | 朋友圈任务耗时长，部分原因是微信窗口设得太小；千问办公「有点点慢」；画图时第一次画成几根没闭合的歪线，口头纠正后重画成功 |
 | 小虎（掘金，11-22，Windows） | 独立虚拟桌面里开记事本输入、浏览器点掉弹窗后输网址、文件管理器整理素材 | 首次使用时被命令白名单拦截（「schtasks.exe 操作被拒绝」），卡了几天才找到原因；单实例限制使两个桌面不能并行 |
 | cxuanAI（掘金，11-30） | 后台只读巡检两位同事的微信聊天窗口，整理出待办清单 | 一步一验，慢，积分消耗不低；文中另外五个场景只给了提示词模板，没有实测结果 |
+| 路人甲TM（公众号，11-24） | 操作 JS Paint 画出动画；一句「建一座极高细节的圣诞树」在 Blender 建模渲染成功；再让它建宝塔并「动起来」，先出静帧，最终做出镜头移动的动画，作者打了一局游戏回来已完成；全程没碰鼠标 | 作者称它「还有点笨手笨脚，能力也还在打磨」，不是什么软件都能搞定；未给耗时与积分 |
+| 微笑哥（网易号，11-28，Mac） | 五个办公场景都跑通：整理微信拍摄群与企业微信接单群消息、转发 QQ 邮箱邮件、找回微信附件并检查 Excel、整理素材写日报、检查 13 页 PPT 排版 | 首次试发时停在系统权限未开；接单群消息不断进来，它写「无法精确计数」，21 条当天到期派单都要先确认是否由作者认领；Excel 的 8 处「空价」里混有「自带」「？？？」等待定项；日报列出 36 条缺少完成记录（作者称是模拟测试） |
 
-来源：[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})、[掘金：电脑操控踩坑实测]({{< relref "/docs/workbuddy/sources/community/2026-11-22-workbuddy-computer-control" >}})、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})。三篇都没有给出成功率或计时，「慢」「很快」是作者的主观描述。
+来源：[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})、[掘金：电脑操控踩坑实测]({{< relref "/docs/workbuddy/sources/community/2026-11-22-workbuddy-computer-control" >}})、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})、[电脑操控 Blender 实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-lurenjia-computer-use-blender" >}})、[电脑操控办公五场景实测]({{< relref "/docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office" >}})。前四篇都没有给出成功率或计时，「慢」「很快」是作者的主观描述。
+
+微笑哥一篇是唯一给出计时与消耗的电脑操控实测（Mac，2026-11-28 前，作者亲测、单次）：找回微信附件约 10 分钟（文末建议一节又写约 16 分钟，两处不一致），日报核对约 7 分钟，13 页 PPT 检查约 10 分钟，回执列出 7 处确认问题（第 5 页表格两处遮字，第 6 到 10 页底部验收条与页眉文字重叠）；整轮前后余额从 2,400 降到 2,337.01，用掉 62.99 积分（[电脑操控办公五场景实测]({{< relref "/docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office" >}})）。作者的六条提醒包括先只读不回复、群名与文件名直接复制、重要数字顺着原话核对、留足执行时间并看回执的用时与积分、最后自己检查（[电脑操控办公五场景实测]({{< relref "/docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office" >}})）。
 
 ## 跨设备迁移的实测
 
@@ -121,7 +125,7 @@ description: >
 
 ## 资料缺口
 
-- 云电脑、远程控制、微信助理的实测；电脑操控的成功率与耗时；本地定时任务的长期稳定性。
+- 云电脑、远程控制、微信助理的实测；电脑操控的成功率，以及 Windows 上的耗时（现有计时只有微笑哥在 Mac 上的一次）；本地定时任务的长期稳定性。
 - 任务完成率、出错率、可用性或状态页。
 - 数周以上的长期使用反馈；用户社区（论坛、应用商店评论）的整体倾向。
 - 腾讯对实测问题（排队、日期错误、数据遗漏）的回应。
@@ -131,4 +135,4 @@ description: >
 - 官方：[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（高频问题）、[帮助：定时任务]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-automation" >}})、[帮助：记忆]({{< relref "/docs/workbuddy/sources/official/2026-07-08-help-memory" >}})、[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})（官方承认的局限）
 - 媒体：[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})
 - 媒体：[光锥实测]({{< relref "/docs/workbuddy/sources/media/2026-08-07-guangzhui-hands-on" >}})（表格、图表、PPT、企查查实测）、[智东西企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-zhidx-wecom-hands-on" >}})、[爱范儿企微实测]({{< relref "/docs/workbuddy/sources/media/2026-10-14-ifanr-appso-wecom-hands-on" >}})（企业微信实测）、[IT之家：电脑操控公测]({{< relref "/docs/workbuddy/sources/media/2026-11-20-workbuddy-computer-use-public-beta" >}})（电脑操控的局限）、[IT之家：致歉与返还]({{< relref "/docs/workbuddy/sources/media/2026-11-09-workbuddy-apology-discount-refund" >}})（优惠调整致歉）
-- 社区：[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})、[掘金：电脑操控踩坑实测]({{< relref "/docs/workbuddy/sources/community/2026-11-22-workbuddy-computer-control" >}})、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})（电脑操控实测）、[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})、[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})、[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})、[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})（迁移实测）、[喻继鹏：ERP 成本还原实战]({{< relref "/docs/workbuddy/sources/community/2026-11-30-yujipeng-erp-cost-workflow" >}})、[产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}})、[掘金：DPE 数字样机实测]({{< relref "/docs/workbuddy/sources/community/2026-12-03-juejin-dpe-digital-twin" >}})（工作流实测）、[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})（与豆包工作横评）、[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})（18 步视频工作流）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信定时任务实测）、[程序员鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})、[易论AI 对谈]({{< relref "/docs/industry/sources/community/2026-11-03-yilun-ai-personal-agent-overhyped" >}})
+- 社区：[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})、[掘金：电脑操控踩坑实测]({{< relref "/docs/workbuddy/sources/community/2026-11-22-workbuddy-computer-control" >}})、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})、[电脑操控 Blender 实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-lurenjia-computer-use-blender" >}})、[电脑操控办公五场景实测]({{< relref "/docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office" >}})（电脑操控实测）、[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})、[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})、[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})、[分组与跨设备迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-grouping-cross-device-migration" >}})（迁移实测）、[喻继鹏：ERP 成本还原实战]({{< relref "/docs/workbuddy/sources/community/2026-11-30-yujipeng-erp-cost-workflow" >}})、[产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}})、[掘金：DPE 数字样机实测]({{< relref "/docs/workbuddy/sources/community/2026-12-03-juejin-dpe-digital-twin" >}})（工作流实测）、[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})（与豆包工作横评）、[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})（18 步视频工作流）、[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信定时任务实测）、[程序员鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})、[黑咖啡全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})、[易论AI 对谈]({{< relref "/docs/industry/sources/community/2026-11-03-yilun-ai-personal-agent-overhyped" >}})

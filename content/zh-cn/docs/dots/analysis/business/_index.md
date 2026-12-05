@@ -2,8 +2,8 @@
 title: "OpenAI Dots：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   dots 不单独收费，12-02 起含在 20 美元的 Plus 及 Pro、Business 中，Enterprise 2027-01-14 起计费；同期 OpenAI 用 ChatGPT Wallet 和 Salesforce 合作把 dots 推向购物和企业 CRM。官方仍没有 dots 的用户数，只有 ChatGPT 周活 12 亿的口径。
 ---
@@ -50,7 +50,7 @@ Altman 在 DevDay 上说 dots 是一款高端产品，「它要消耗大量算�
 
 ## 下放到 Plus，企业版推迟计费
 
-12-02 OpenAI 把 dots 带到 Plus 并扩展到全部 Business 席位类型，Enterprise 默认开启，免费试用到 2027-01-13，次日起计费（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。官方稿的小企业例子是老板用 dot 管日常运营、客户关系、业绩和新业务机会。The Verge 引 OpenAI 员工称，免费用户何时可用没有时间表（[dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}})）。具体价格和地区见[开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}})。
+12-02 OpenAI 把 dots 带到 Plus 并扩展到全部 Business 席位类型，Enterprise 默认开启，免费试用到 2027-01-13，次日起计费（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。官方稿的小企业例子是老板用 dot 管日常运营、客户关系、业绩和新业务机会。The Verge 引 OpenAI 员工称，免费用户何时可用没有时间表（[dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}})）。具体价格和地区见[开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}})。The New Stack 把这次变化报道为「Enterprise 的时钟已经开始计时」；该站页尾披露其所有者 Insight Partners 是 OpenAI 的投资方（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}}) 资料页收录说明）。
 
 推断：发布两个月后把门槛从 100 美元降到 20 美元，而用量写作「暂时延长」、企业计费推迟到 2027 年，OpenAI 当前的取向是先扩大使用面，再定用量的价格。这与前文「100 美元门槛与常驻云端计算机的成本结构一致」的判断并不矛盾：成本问题被推迟，没有被回答。
 
@@ -61,6 +61,8 @@ ChatGPT Wallet 11-13 推出，首批在 dots 中使用。官方的说法是，�
 广告的线索来自 Salesforce：其 Data 360 可以把线上线下的转化信号（包括购买）共享给 OpenAI，用于 ChatGPT 广告定向，CAPI 集成已经上线（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})）。a16z 的报告提到 ChatGPT 的「Businesses in ChatGPT」允许已认证商家上传带价格的商品源，作者还称 ChatGPT 近期撤回了「合作关系不会影响产品推荐」的说法（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})，引 X 帖子，非一手）。
 
 a16z 与 The Prompting Company 的购物测试显示，各智能体有各自的「口味」：Muse 偏沃尔玛、Best Buy，Grok Bot 偏亚马逊，Dots 偏向引用专业评测；Muse 与 Dots 都偏好域名注册商 Porkbun，使它在智能体交易量中排第 9（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。
+
+Merkle（Dentsu 旗下代理公司）11 月底的黑五测试从品牌一侧看智能体购物，出发点是「2027 年的挑战：让产品不仅可被发现，还要便于智能体核实、购买和退货」。两智能体考虑的品牌都很窄：未指定品牌时 Dot 平均每任务考虑「不到两个」品牌；Knauf 建议品牌建设便于智能体浏览的基础设施，两智能体被问到给首席营销官的建议时都说网站上的政策信息要更好找、标价要就是最终价，测试中有两次不是（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})）。
 
 ## 企业客户：Salesforce、Holiday Extras
 
@@ -86,3 +88,4 @@ TechCrunch 转述 OpenAI 称 ChatGPT 每周有 12 亿用户、超过 1 亿付费
 - 媒体：[CNBC DevDay]({{< relref "/docs/dots/sources/media/2026-09-29-cnbc-devday-dots" >}})、[CNBC：OpenAI 跟随 Meta]({{< relref "/docs/industry/sources/media/2026-09-30-cnbc-openai-follows-meta" >}})（发布时的定位）；[甲子光年]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})（成本与付费意愿）；[AIX 财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})（战略动机）。
 - 社区：[Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})（讨论量与好感）；[黑咖啡：全景解读]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})（100 万个 dots）；[中金研报]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})（平台型变现）。
 - 2026-12 补充：[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})（Plus 与 Enterprise 计费）；[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})（Wallet 的商业意图）；[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})（Salesforce 合作、广告信号）；[Holiday Extras 客户故事]({{< relref "/docs/dots/sources/official/2026-11-16-holiday-extras-dots" >}})（Holiday Extras）；[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})（a16z 购物测试）；[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})（客户证据）。
+- 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（Enterprise 计费、媒体利益关系）；[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（Merkle 黑五测试的品牌视角）。

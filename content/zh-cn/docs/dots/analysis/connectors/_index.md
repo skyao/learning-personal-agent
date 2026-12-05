@@ -2,8 +2,8 @@
 title: "OpenAI Dots：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   dots 复用 ChatGPT 插件生态（12-02 官方称插件目录 10,000 多个），另有云端浏览器和本地电脑两条路径；12 月加入 1Password 登录、ChatGPT Wallet 付款和 Salesforce 的 MCP 插件。常见 SaaS 顺利，平台拦截仍在：a16z 测试中 dots 在亚马逊的结账尝试全部被挡。
 ---
@@ -14,7 +14,7 @@ description: >
 - 插件之外，dot 还可以用云端浏览器登录网站操作，或通过已连接的电脑使用本地文件、应用和浏览器。浏览器路径会绕过插件的只读限制，官方提醒两边的账户权限都要检查。OpenAI 称在与网站方合作扩大无插件网站的覆盖。
 - 12 月新增三类接入：经用户批准用 1Password 或 ChatGPT 密码管理器登录网站（密码不显示给模型）；ChatGPT Wallet 代付（美国）；Salesforce 通过新的 MCP 服务器提供增强版插件，在 dots 内原生可用。
 - 实测中常见 SaaS（Gmail、Slack、日历、Figma、Drive 等）基本可用，设置比自托管产品简单；非 Gmail 邮箱和自定义 MCP 摩擦较大，本地 MCP 进程无法在云端运行。
-- 平台拦截仍在：a16z 的测试中 Muse、Instinct、Dots 在亚马逊的每一次结账尝试都被挡住；国内电商中淘宝被云端浏览器访问限制拦住。
+- 平台拦截仍在：a16z 的测试中 Muse、Instinct、Dots 在亚马逊的每一次结账尝试都被挡住；国内电商中淘宝被云端浏览器访问限制拦住。Merkle 11 月底的黑五测试中，一家零售商挡下了智能体全部 158 次浏览请求。
 - 资料中没有 dots 专属的第三方开发者接入方式；商家侧有 Wallet 的 Commerce Partner Playbook。
 
 ## 插件、浏览器、本地电脑三条路径
@@ -47,6 +47,8 @@ Slide Factory 的第一天实测（2026-10-03）最详细（[Slide Factory 第�
 
 国内场景中，一位用户 11 天实测发现京东价格可以持续监控，淘宝在云端浏览器里被访问限制拦住，拼多多没有网页端；作者认为 Dots 在国内「水土不服」，因为最多的上下文在微信里（[靖轩：深度体验 11 天]({{< relref "/docs/industry/sources/community/2026-10-10-jingxuan-dots-11-days" >}})）。另一篇评论的说法是「Agent 能做什么，最终取决于平台愿不愿意开门」（[奈氏：到底能干什么]({{< relref "/docs/industry/sources/community/2026-10-15-naishi-what-can-it-do" >}})）。
 
+Merkle（Dentsu 旗下代理公司）在 2026 年黑五与网络星期一期间给 Muse 和 Dots 各一张信用卡，在 Walmart、Target、Best Buy、Amazon 购物，两者合计 22 单。据 Marketing Brew 转述 Merkle 美洲区 CTO Daniel Knauf，一家未具名零售商拦截了智能体浏览其平台的全部 158 次请求，另一家近 150 次请求中只放行 3 次；他建议品牌区分好坏机器人流量而不是一律拦截，并以 Walmart 为智能体单独设通道和画像的网关为例（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})）。文章没有按智能体拆分拦截次数，也没有说明各家实际下了几单，与 a16z 亚马逊结账全部被挡的结果无法直接对照。
+
 资料中没有 OpenAI 对被拦截的回应，也没有 OpenAI 与电商、旅行等平台达成合作的报道。
 
 ## 生态：沿用 ChatGPT 插件，取向偏工作
@@ -57,7 +59,7 @@ Slide Factory 的第一天实测（2026-10-03）最详细（[Slide Factory 第�
 
 ## 授权的三层与断开后的残留
 
-官方把对 dot 的限制分为三层：插件控制（哪些应用和操作可用）、应用权限（何时需要批准）、各服务自身的授权（[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})）。读取权限不等于发送权限，「仅仅启用这个应用，并不等于授权发送」（[管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}})）。但只读插件只限制通过该插件做的事；开启云端浏览器后，dot 仍可能通过网站上登录的账户修改内容，官方提醒两个账户的权限都要检查（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})）。自定义规则可以要求确认或阻止某些操作，但不能授予访问，也不能凌驾于内置安全要求（[文档：控制你的 dot]({{< relref "/docs/dots/sources/official/2026-11-05-docs-controls" >}})）。
+官方把对 dot 的限制分为三层：插件控制（哪些应用和操作可用）、应用权限（何时需要批准）、各服务自身的授权（[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})）。读取权限不等于发送权限，「仅仅启用这个应用，并不等于授权发送」（[管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}})）。但只读插件只限制通过该插件做的事；开启云端浏览器后，dot 仍可能通过网站上登录的账户修改内容，官方提醒两个账户的权限都要检查（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})）。自定义规则可以要求确认或阻止某些操作，但不能授予访问，也不能凌驾于内置安全要求（[文档：控制你的 dot]({{< relref "/docs/dots/sources/official/2026-11-05-docs-controls" >}})）。The New Stack 12-02 举了一个例子：做缺陷分流的团队可以把基于 MCP 的 Apps SDK 集成限制为只向 Linear 工单追加测试结果，但有浏览器访问权限的 dot 可能按账号权限重新分配或关闭同样的工单（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。
 
 连接过期时，dot 会请用户重新连接。断开插件只停止新的信息共享，dot 已了解的信息保留在它的上下文中，只有删除或重置 dot 才能清除（[安全博客]({{< relref "/docs/dots/sources/official/2026-09-29-how-we-build-safety-into-dots" >}})）。Slack 的情况更复杂：关闭 dot 的 Slack 身份不会移除它通过所有者 Slack 插件获得的访问，离职交接时两处都要检查。Cyera 据此建议把 dot 当作「特权内部身份」管理：少连应用、用完撤销、限定频道范围、给仓库设分支保护（[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})）。
 
@@ -96,3 +98,4 @@ a16z 与 The Prompting Company 的购物测试（10-22 至 11-08，11,307 次完
 - 媒体：[36 氪]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}})（亚马逊拦截）。
 - 社区：[Slide Factory 第一天]({{< relref "/docs/dots/sources/community/2026-10-03-slidefactory-dots-first-day" >}})（接入实测）；[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})（工具清单与授权风险）；[靖轩：深度体验 11 天]({{< relref "/docs/industry/sources/community/2026-10-10-jingxuan-dots-11-days" >}})（国内平台）；[Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})（本地 Chrome 访问亚马逊）。
 - 2026-12 补充：[发布说明：1Password 登录]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-1password-dots" >}})（1Password 登录）；[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（Wallet 与商家接入）；[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})、[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})（Salesforce）；[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})（a16z 购物测试）；[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（设置对照）。
+- 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（插件限制与浏览器权限的差别）；[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（Merkle 黑五测试中的零售商拦截）。

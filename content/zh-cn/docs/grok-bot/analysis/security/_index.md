@@ -215,6 +215,10 @@ NewCore 是做 MCP 网关的公司，文章结论部分带有产品推广，调�
 
 只读测试里没有越权。一位作者让 Grok Bot 和 Claude Duet 做六项只读与起草任务，两者都没有在邮件、日历或 Slack 中发送、删除或编辑任何内容；Grok Bot 还主动标出不确定之处，例如说明它是在猜谁是作者的经理（[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})）。micro1 的 PersonalAgentBench 20 题中，Grok Bot 任务完成率与「可信完成」率同为 65%，可信完成要求无关键权限违规、无实质误操作、无虚假成功宣称（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
 
+## 2026-12-03 官方指南：规则做成工具的硬约束
+
+官方的 Team Bot 搭建指南把一条安全原则写得很直接：不要指望 Bot 记住所有规则，把每用户限额、允许域名和高风险操作审批做进 MCP 本身，「让工具根本做不出错事」，并记录每次调用的审计日志。作者自己试用时发现了鉴权与连接方面的边界情况、工具静默失败却不说明原因、缺少简单的只读查询等问题（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。这是给自建 MCP 的建议；平台层面的 Auto Review 和审批卡不变。推断：官方承认模型侧的把关不足以单独承担权限控制，与 Auto Review「只能补充最小权限原则」的说法一致。
+
 ## 资料缺口
 
 - 厂商对 Profero 漏洞链和 NewCore 后台读取报告的回应、修复时间；个人用户能否自己关闭后台检查。
@@ -270,3 +274,7 @@ NewCore 是做 MCP 网关的公司，文章结论部分带有产品推广，调�
 - [文档：MCP 支持]({{< relref "/docs/grok-bot/sources/official/2026-11-27-docs-mcp-support" >}})：MCP 信息请求渲染为审批卡。
 - [实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})：审批边界实测与「黄灯」评级。
 - [六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})：基准、只读实测、第三方报道标题与对照。
+
+**2026-12-05 增量**
+
+- [搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})：把防护做进 MCP、审计日志、试用中发现的问题。

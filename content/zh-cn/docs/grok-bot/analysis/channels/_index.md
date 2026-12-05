@@ -3,7 +3,7 @@ title: "Grok Bot：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
 analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-03
+sourcesUntil: 2026-12-04
 description: >
   Grok Bot 以自有的桌面和手机应用为主入口，用类似消息应用的聊天线程与多个 Bot 对话，另向外延伸到 X（X Chat 与帖子中 @bot）、Slack 和 Microsoft Teams，1.0 起还能加入 Meet、Zoom、Teams 会议，并可在美国替用户给商家打电话；Bot 可认领一个永久的 mail.grokbot.com 邮箱，但非用户当场要求的外发邮件一律停在草稿，没有无人值守发送。
 ---
@@ -107,7 +107,7 @@ description: >
 - **会后。** 在聊天里发摘要和待办，更长的报告放在 Pages；用户可以随时索要过去会议的摘要或转录。会议使用发起会议者的设置。
 - **控制。** 可在 Upcoming 中禁用交互、取消或让 Bot 退出。Enterprise 管理员可在团队仪表盘 Grok Bot 页的 Bot Capabilities 下开关全员 Bot 入会。
 
-开放范围两处说法不一：1.0 发布稿写 Team、Enterprise 和 Ultra（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})），会议文档写 Team、Enterprise、Ultra 和 Super（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})）。12-01 重抓的 Teams 与 Enterprise 文档同样写「会议功能适用于 Team、Enterprise、Ultra 和 Super 套餐」（[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})），第三方对照 11-29 仍写 Team、Enterprise 和 Ultra（[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})）。官方现有两份文档一致包含 Super，发布稿的写法可能是较早的范围。
+开放范围两处说法不一：1.0 发布稿写 Team、Enterprise 和 Ultra（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})），会议文档写 Team、Enterprise、Ultra 和 Super（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})）。12-01 重抓的 Teams 与 Enterprise 文档同样写「会议功能适用于 Team、Enterprise、Ultra 和 Super 套餐」（[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})），第三方对照 11-29 仍写 Team、Enterprise 和 Ultra（[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})）。官方现有两份文档一致包含 Super，发布稿的写法可能是较早的范围。OpenAssistant 的 15 款对照在 12-02 复核时也写 Team、Enterprise、Super 与 Ultra 可加入会议（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})）。
 
 ## 电话与车载
 
@@ -131,6 +131,12 @@ description: >
 - Lauren Tan 主要在 Slack 线程和 X 上与 Bot 工作。Bot 有各自的 Slack 身份，Bot 之间也在 Slack 里对话，人能看到；只为个人服务的 Bot（如帮她选午餐的）不加入 Slack。客户成功团队把 Team Bot 放进 Slack，处理每分钟数百条客户消息，分流给合适的负责人（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
 - Offhand 对照表的电话一格写「可在应用内呼叫它，它替你给企业打电话，仅限美国」；@bot on X 不在欧洲经济区、英国和澳大利亚提供（[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。这补上了电话渠道的一点信息，但它转述自厂商页面，没有给出处页。
 
+## 2026-12 的补充：Slack 支持频道与第三方的身份说法
+
+- 官方 12-03 的指南中，内部 Team Bot 有一个专属 Slack 支持频道，相关问题都引到那里，Bot 在帖子串里答复。指南称各部门「如今大部分工作都在 Grok Bot 里完成」，切换工具只会造成摩擦，因此原先的网页表单改为在对话中完成，演示里可在 Slack 或 Grok Bot 中进行（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。
+- Latent Space 节目页：Matt Palmer 入职 Cursor 时让早期 Grok Bot 接入团队知识库，代替询问经理，结果「大量答案原来已经在 Slack 里了」（[深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})）。
+- OpenAssistant 的 15 款对照（12-02 复核）写 Grok Bot「没有自己的电话号码或邮箱」，需要它的桌面或移动应用之一（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})）。邮箱一项与官方文档不一致：每个用户可在 mail.grokbot.com 下认领一个永久地址，供自己的所有 Bot 使用（[Agent Email 帮助]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-agent-email" >}})）。推断：该文以 Manus Cue「为每个智能体配备自己的邮箱、电话号码」为参照，地址属于用户而不属于单个 Bot，可能因此被写成没有邮箱。
+
 ## 资料缺口
 
 - 群聊是否自 2026-11-30 起改为只读：目前只有 AgentMsgr 一家的说法，官方文档与更新日志均未提及。
@@ -140,6 +146,7 @@ description: >
 - Tesla 与 CarPlay 车载集成的交互方式与开放范围（官方语音指南只有一句和一张 CarPlay 截图，Not a Tesla App 引用的原报道未收）。
 - 短信、iMessage、WhatsApp 等渠道：库中未见 Grok Bot 支持的说法，也没有资料说明不支持的原因。
 - Android 分享面板只收文本、iPhone 推送逐步推出等移动端限制的后续变化。
+- OpenAssistant 称 Grok Bot 没有自己的邮箱与官方邮箱文档的出入；Bot 是否有可拨入的固定号码。
 
 ## 主要资料
 
@@ -187,3 +194,9 @@ description: >
 - [docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})、[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})：Slack 连接器身份、工作区访问的用量归属、邮件补充规则、会议开放档位。
 - [实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})：按文档转述的电话规则。
 - [七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})：第三方写的会议档位与 Tesla 平台。
+
+**2026-12-05 增量**
+
+- [搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})：内部 Team Bot 的 Slack 支持频道。
+- [深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})：用 Bot 代替询问同事。
+- [十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})：「没有自己的电话号码或邮箱」、会议含 Super。

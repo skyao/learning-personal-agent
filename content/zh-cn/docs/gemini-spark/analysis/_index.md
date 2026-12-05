@@ -2,10 +2,10 @@
 title: "Gemini Spark 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
-  Gemini Spark 是 Google 2026-05-19 在 I/O 发布的个人智能体，2026-10 改名为 Gemini 的 Task 模式，2026-11-17 起在美国、印度等六国免费，2026-12-02 起扩大到 190 个国家和地区；它在 Gemini 应用内工作，上下文来自用户的 Google 账号。分析覆盖截至 2026-12-03 收集的 43 篇 Spark / Task 资料和 21 篇涉及它的行业资料。
+  Gemini Spark 是 Google 2026-05-19 在 I/O 发布的个人智能体，2026-10 改名为 Gemini 的 Task 模式，2026-11-17 起在美国、印度等六国免费，2026-12-02 起扩大到 190 个国家和地区；它在 Gemini 应用内工作，上下文来自用户的 Google 账号。分析覆盖截至 2026-12-04 收集的 43 篇 Spark / Task 资料和 23 篇涉及它的行业资料。
 ---
 
 ## 概要
@@ -95,6 +95,6 @@ description: >
 - Gemini 隐私政策与 History 说明原文；隐私中心中电话、购物数据的条目。
 - Gemini 4 Hydrogen、Neon、Carbon 的发布资料；Argon 推出日期。
 - 同一任务在免费档与付费档上的对照；短信、邮件、电话、付款、Mac computer use 的独立实测；计划和监控的长期实测；用户自己的实测（`exploration/` 为空）。
-- 12-02 扩大免费范围的官方公告原文；美国专属功能开放到其他地区的时间表；排除欧洲经济区、英国的原因；工作账号计划。
+- 12-02 扩大免费范围的官方公告原文（AI Explained 引用了 Google Gemini 当天的 X 帖，本库未收录，[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})；Top5Apps 12-04 版的 190 国说法转述自产品页，[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；美国专属功能开放到其他地区的时间表；排除欧洲经济区、英国的原因；工作账号计划。
 - 任务记忆的保存期限与独立实测；Gemini Live 中创建的任务与 Task 的关系。
 - 漏洞奖励计划中与 Task 相关的报告、第三方安全研究；10 月表格写入故障的官方说明。

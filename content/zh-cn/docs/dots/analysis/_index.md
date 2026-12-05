@@ -5,7 +5,7 @@ weight: 20
 analyzedAt: 2026-12-05
 sourcesUntil: 2026-12-04
 description: >
-  OpenAI Dots 是内置在 ChatGPT 中、每个都有自己云端计算机的常驻智能体；发布时面向 100 美元起的 Pro 和企业，2026-12-02 起下放到 20 美元的 Plus 并开放欧洲。分析覆盖截至 2026-12-03 收集的 45 篇 Dots 资料和行业资料中与 Dots 相关的部分。
+  OpenAI Dots 是内置在 ChatGPT 中、每个都有自己云端计算机的常驻智能体；发布时面向 100 美元起的 Pro 和企业，2026-12-02 起下放到 20 美元的 Plus 并开放欧洲。分析覆盖截至 2026-12-04 收集的 46 篇 Dots 资料和行业资料中与 Dots 相关的部分。
 ---
 
 ## 概要
@@ -16,7 +16,8 @@ description: >
 - 能力向购物和企业应用延伸：11-13 的 ChatGPT Wallet 让 dot 用支付令牌代付、每笔生物识别批准；12-02 加入 1Password 登录和 Salesforce 的 MCP 插件。平台拦截仍在，a16z 测试中亚马逊结账全部被挡。（[连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[安全]({{< relref "/docs/dots/analysis/security" >}})）
 - 记忆依托 ChatGPT，这是优势；但用户看不到、也不能逐条删除 dot 自己的记忆，只能重置整个 dot，11 月的第三方横评普遍把这一点列为短板。（[记忆与上下文]({{< relref "/docs/dots/analysis/memory" >}})、[隐私]({{< relref "/docs/dots/analysis/privacy" >}})）
 - 安全说明和评估数据在同类产品中最详细，Plus 系统卡称主力模型为 GPT-6.2 Sol；仍没有第三方独立审计，实测中出现一次批准被当作整串邮件许可的问题。（[安全]({{< relref "/docs/dots/analysis/security" >}})、[模型]({{< relref "/docs/dots/analysis/models" >}})）
-- 评价从分歧转向偏正面：10 月 Wired 评为最佳而社交平台好感垫底；11 月的 micro1、PlaceBench、AIMultiple 等小规模基准多把 dots 排第一，订票、订餐等要过网站登录的任务仍落后。（[实际效果与可靠性]({{< relref "/docs/dots/analysis/reliability" >}})）
+- 评价从分歧转向偏正面：10 月 Wired 评为最佳而社交平台好感垫底；11 月的 micro1、PlaceBench、AIMultiple 等小规模基准多把 dots 排第一，订票、订餐等要过网站登录的任务仍落后；Merkle 黑五的真实信用卡购物测试给 Dots B+、Muse B-，但银行风控和零售商拦截仍要人工处理。（[实际效果与可靠性]({{< relref "/docs/dots/analysis/reliability" >}})）
+- 12-02 前后的说法有几处不一致：官方称活动视图「正在推出」，The New Stack 称其「计划中」、上线时间未定；11-28 起官方文档删去 Microsoft Teams，第三方对照仍列入；OpenAI 向 The New Stack 确认 Plus 与 Pro 每日上限不同、Pro 更高，数字未公布。（[持续执行]({{< relref "/docs/dots/analysis/continuous-execution" >}})、[交互渠道]({{< relref "/docs/dots/analysis/channels" >}})、[开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}})）
 
 ## 定位
 
@@ -55,6 +56,7 @@ description: >
 | 2026-11-13 | ChatGPT Wallet 推出，首批为美国 Pro 用户，通过 dots 使用 | [推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}}) |
 | 2026-11-18 | 符合条件的企业工作区默认开启 dots（预览免费） | [管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}})、[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}}) |
 | 2026-11-19 | 开始向少量 Plus 用户测试，向 Business Standard 推出；Health 扩展到 dots；移动端新界面给 dot 独立标签页 | [dots 向 Plus 用户测试]({{< relref "/docs/dots/sources/media/2026-11-19-openai-dots-plus-testing-business-access" >}})、[发布说明：Health]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-health-android-desktop-dots-sites" >}})、[发布说明：移动端新体验]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-new-mobile-experience" >}}) |
+| 2026-11-28 前后 | 收集时发现「认识 dots」等四份官方文档删去 Microsoft Teams，联系渠道只剩 Slack | [文档：认识 dots]({{< relref "/docs/dots/sources/official/2026-11-05-docs-meet-dots" >}})、[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}}) |
 | 2026-12-02 | Plus 全球推出，EEA、英国、瑞士开放；活动视图、1Password 登录、Wallet 扩到美国 Plus；Plus 系统卡（主要由 GPT-6.2 Sol 驱动）和 dots 隐私中心发布；Salesforce 合作 | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})、[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})、[Plus 系统卡]({{< relref "/docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card" >}})、[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})、[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}}) |
 | 2027-01-14 | Enterprise 开始计费（预告） | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}}) |
 
@@ -95,19 +97,20 @@ flowchart LR
 | [记忆与上下文]({{< relref "/docs/dots/analysis/memory" >}}) | 任务、ChatGPT 记忆、dot 笔记三层，另有自定义指令；会主动从应用形成记忆，但不能逐条查看或删除，横评普遍列为短板 |
 | [持续执行]({{< relref "/docs/dots/analysis/continuous-execution" >}}) | 自主唤醒、定时、事件监控、只读主动研究；活动视图；九日测试跑满定时任务，但有一次批准被当作整串许可 |
 | [连接器]({{< relref "/docs/dots/analysis/connectors" >}}) | ChatGPT 插件（12 月称 10,000 多个）加浏览器和本地电脑；新增 1Password、Wallet、Salesforce MCP；亚马逊拦截仍在 |
-| [交互渠道]({{< relref "/docs/dots/analysis/channels" >}}) | ChatGPT、Slack、Teams、短信测试版、CarPlay 通话；移动端独立标签页；独立邮箱「即将推出」 |
+| [交互渠道]({{< relref "/docs/dots/analysis/channels" >}}) | ChatGPT、Slack、Teams（11-28 起官方文档不再列出）、短信测试版、CarPlay 通话；移动端独立标签页；独立邮箱「即将推出」 |
 | [设备]({{< relref "/docs/dots/analysis/devices" >}}) | 云端执行，手机指挥，桌面授权本地访问；iOS 入口较多，Android 只有 APK 线索；没有专用硬件 |
 | [模型]({{< relref "/docs/dots/analysis/models" >}}) | GPT-6 Astra、GPT-6.1 Terra，Plus 版主要由 GPT-6.2 Sol 驱动；选择规则未公开 |
 | [安全]({{< relref "/docs/dots/analysis/security" >}}) | 授权绑定任务、自动审查、私密登录、Wallet 支付令牌；评估数据详细，无独立审计；批准范围的问题 |
 | [隐私]({{< relref "/docs/dots/analysis/privacy" >}}) | 个人套餐按设置决定是否训练；隐私中心称不出售个人信息；只能整体删除；欧洲 12-02 起开放 |
 | [开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}}) | 12-02 起 Plus 20 美元可用，欧洲开放；用量「暂时延长」；Enterprise 2027-01-14 起计费 |
 | [商业与规模]({{< relref "/docs/dots/analysis/business" >}}) | 订阅捆绑下放到 Plus；Wallet 与 Salesforce 合作指向交易和企业 CRM；仍无 dots 用户数 |
-| [实际效果与可靠性]({{< relref "/docs/dots/analysis/reliability" >}}) | 10 月评价分歧；11 月小规模基准多排第一；网站登录类任务仍落后 |
+| [实际效果与可靠性]({{< relref "/docs/dots/analysis/reliability" >}}) | 10 月评价分歧；11 月小规模基准多排第一；Merkle 黑五购物测试 Dots B+、Muse B-；网站登录类任务仍落后 |
 
 ## 资料缺口
 
 - **官方数据**：dots 的用户数、活跃度、收入；Plus、Pro、Business 的固定用量额度；Pro 三档和 Plus 在 dots 上的差别；云端计算机规格与任务限制；Enterprise 单价的官方说明。
 - **模型**：Astra、Terra、Sol 的分工规则，Pro 是否也改用 Sol；对 GPT-6.1 Sol 报告的回应。
 - **独立验证**：第三方安全审计；大样本的任务完成率；数周以上的计划任务稳定性；短信、语音、Android 的实测；Wallet 的实际使用情况。
+- **渠道与功能状态**：Teams 是否仍受支持；Enterprise 的 Activity 视图上线时间。
 - **规则**：「批准一次」覆盖的范围；欧洲开放后的合规措施；加州起诉 OpenAI 的一手资料。
 - **资料本身**：CNBC DevDay 直播稿只收了两条，IPO 和融资部分未收；「100 万个 dots」的一手出处；FSR 实测只收了节选。

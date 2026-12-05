@@ -112,19 +112,27 @@ ChatGPT Wallet 11-13 推出，首批是美国 18 岁以上的 Pro 用户，12-02
 
 官方称这是第一个让智能体在无法接触真实卡片信息的情况下付款、且每笔购买都要安全验证的钱包，同时提醒商家风控可能把合法的智能体购买标为可疑而拒付或取消（[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})）。
 
+Merkle 的黑五测试（给 Dots 和 Muse 各一张信用卡，文中未说明是否经 Wallet 付款）中，银行四次把交易标记为疑似欺诈，Merkle 人工清除后测试才能继续；Knauf 还称 Dot 一周内发给他的互动「超过 100 次」，认为人的参与在智能体购物中仍然起作用（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})）。
+
 ## 批准的范围比用户以为的宽
 
 Zoya Vasquez 在 Medium 上记录：她用 Business Premium 席位的 dot 跑催款，第 4 天批准了第一封提醒，之后 dot 自行查找、撰写、发送；两天后它给当天早上已付款的客户发了第二封提醒，发送前没有再查看账单页面。她写道：「我那一次批准，竟被算作对该邮件往来中每一封提醒的同意。」她的结论是自行发送的内容每次发送前都要重新核对事实，此后不再让 dot 接触客户（[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。
 
 反方向的抱怨出现得更早。据 UseWhichTool 汇总的 10 月上中旬社区帖，几位用户说要一遍又一遍批准同类操作，自动审查会拦下他们以为已经允许的步骤；Every 的 Dan Shipper 10-07 称「同一件基本的事我得批准好几次」（[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。这些都是 12-02 之前的反馈。
 
-官方 12-02 的改进方向是让 dot「不太会再索要你已经给过的许可」（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）；社区横评也写用户可以让 dot「不问就行动」（[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})）。这类配置减少打扰，也扩大了一次批准覆盖的范围。资料中没有官方对「批准一次」覆盖范围的定义。
+官方 12-02 的改进方向是让 dot「不太会再索要你已经给过的许可」（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）；社区横评也写用户可以让 dot「不问就行动」（[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})）。这类配置减少打扰，也扩大了一次批准覆盖的范围。资料中没有官方对「批准一次」覆盖范围的定义。The New Stack 同日指出，公告没有说明 dot 何时可以不经进一步批准就在 Codex 中开启对话串（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。
 
 第三方基准的结果偏正面：micro1 的 PersonalAgentBench 把「任务完成」和「可信完成」（无关键权限违规、无实质性非预期账户变更、无虚假成功宣称）分开计分，dots 两项都是 80%，是六款中唯一没有因违规降分的（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
 
 ## 企业治理的缺口
 
 UC Today 指出，OpenAI 管理员页面承认移除成员「不会自动删除他们的 dot」；发布稿提到 Teams，但管理员页只列 Slack 一项权限，Teams 中的 dots 如何治理不清楚。文章把 Microsoft Autopilot 的路线（智能体有自己的 Entra 身份、具名负责人和审计轨迹）与 dots 对比，称对手们的回答是「你签」，建议企业检查 ChatGPT Enterprise 的 dots 设置，并查清员工在个人账户上跑了哪些智能体（[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）。Salesforce 一侧强调，接入 dots 后 Salesforce 原有的权限、校验规则和审批仍然生效，IT 可以控制智能体能访问的系统和动作（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})、[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})）。
+
+## 间接提示词注入：关掉浏览器也不能消除
+
+The New Stack 2026-12-02 指出，关闭浏览器访问也消除不了间接提示词注入的风险：外部缺陷报告中可能含有指令，操纵 dot 通过集成发布的内容。OpenAI 回应称已对智能体的操作做过独立检查，并将继续用人工红队和自动化测试，结合模型的安全措施评估效果（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。同文的例子说明插件限制与浏览器权限的差别，见[连接器]({{< relref "/docs/dots/analysis/connectors" >}})。
+
+推断：原文的「independent checks on agent actions」没有说明检查方，从官方此前对自动审查（由另一个模型在操作执行前评估）的描述看，可能指的是这套机制，而不是第三方审计。
 
 ## 资料缺口
 
@@ -143,3 +151,4 @@ UC Today 指出，OpenAI 管理员页面承认移除成员「不会自动删除�
 - 社区：[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})（一手安全检查）；[鸿煊：工程内核]({{< relref "/docs/industry/sources/community/2026-11-07-hongxuan-engineering-core" >}})（与 Muse 的凭证设计对照）。
 - 2026-12 补充：[Plus 系统卡]({{< relref "/docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card" >}})（Plus 系统卡）；[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（ChatGPT Wallet）；[发布说明：1Password 登录]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-1password-dots" >}})（1Password）；[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})（批准范围的实测）；[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})（企业治理）；[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})（可信完成基准）。
 - 2026-12-05 补充：[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（10 月社区帖与 Dan Shipper 对审批过频的反馈）。
+- 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（间接提示词注入场景、Codex 对话串的批准）；[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（黑五测试中的银行风控）。

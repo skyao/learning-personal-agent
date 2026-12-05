@@ -2,7 +2,7 @@
 title: "Instinct：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-04
+analyzedAt: 2026-12-05
 sourcesUntil: 2026-12-04
 description: >
   Instinct 由 14 人的 Spear Street Technology 运营，五个月四轮融资到 100 亿美元估值；对用户免费、目前没有收入，设想向商家收交易佣金并成为「替用户花钱」的平台。规模数字多为创始人自述，第三方能核对的是购物流量份额：黑五前后约占智能体订单与请求的十分之一。
@@ -32,7 +32,7 @@ Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[�
 | 2026-08-26 | B 轮 | 2.5 亿美元，估值 25 亿美元 | Index Ventures、Benchmark 共同领投 | [TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})、[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
 | 2026-09-28 | C 轮 | 10 亿美元，估值 100 亿美元 | Sequoia、Benchmark、Coatue | [SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})、[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})、[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}}) |
 
-潮涌AI 合计约 13.5 亿美元（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。另一位社区作者的写法是：先从包括 Conviction Partners、Greenoaks 的投资者处融了 1 亿美元，8 月 2.5 亿美元，9 月 10 亿美元（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+潮涌AI 合计约 13.5 亿美元（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；ANTI/HYPE 12-04 据 Fortune 与 TechCrunch 也写四轮合计约 13.5 亿美元，B 轮写 2.5 亿美元（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。另一位社区作者的写法是：先从包括 Conviction Partners、Greenoaks 的投资者处融了 1 亿美元，8 月 2.5 亿美元，9 月 10 亿美元（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
 **B 轮金额的两种写法。** TechCrunch 8-24 文末补充、SiliconANGLE、數位時代、潮涌AI 都写 2.5 亿美元（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})、[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})、[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；CNN 写「最近融资 3.5 亿美元」（[AI 抢订餐位]({{< relref "/docs/instinct/sources/media/2026-09-23-cnn-resy-restaurant-ban" >}})），Brit Brief 写「一轮 3.5 亿美元的 B 轮」（[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})），TechCrunch 短信智能体合集写「以 25 亿美元估值融资 3.5 亿美元」，链接的 8-26 报道网址也是 raised-350-million（[短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})、[TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})）；Gadgets Now 写「总计 3.5 亿美元」，其中含 2.5 亿美元 B 轮（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）；WIRED 转述 The Information 称 C 轮前「已筹集 3.5 亿美元」（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）。推断：3.5 亿美元更可能是 B 轮后的累计金额（种子、A 轮约 1 亿加 B 轮 2.5 亿），被部分媒体写成了 B 轮金额；资料中没有公司对此的说明。
 
@@ -52,7 +52,7 @@ Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[�
 | 月消费 | 产生购买的用户月均消费超过 1300 美元 | 甲子光年、AIX财经转引播客（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})、[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）；Colossus 节选与 Z Finance 全译中查不到 |
 | 局部爆发 | 澳大利亚、法国、沙特阿拉伯、巴西及美国教师、东北部护士等群体的用户近乎每天翻倍 | 12 月（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})） |
 
-用户总数：TechCrunch 称 Instinct「尚未说明实际有多少人在使用其产品」（[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）。潮涌AI 写「邀请制用户超 10 万」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），甲子光年写「10 万出头种子用户」，并据此和 1300 美元月消费推算年化流水超 10 亿美元（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）；两者都没有给出一手出处。
+用户总数：TechCrunch 称 Instinct「尚未说明实际有多少人在使用其产品」（[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）。潮涌AI 写「邀请制用户超 10 万」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），甲子光年写「10 万出头种子用户」，并据此和 1300 美元月消费推算年化流水超 10 亿美元（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）；两者都没有给出一手出处。ANTI/HYPE 12-04 仍写用户数量公司未公布（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
 
 ### 合作方披露
 
@@ -86,6 +86,7 @@ Forter 是每日刷新的活页，上表取自资料页 12-04 发现的 12-03 �
 - 9-29 上线的 Instinct Selections 按餐饮、旅行、购物整理推荐清单，智能体一夜之间开始向用户推送商品建议；Shinn 称要与本地厨师、设计师、建筑师、旅行向导合作，未披露合作者，也未说明是否从中获利，TechCrunch 认为它「似乎很适合做某种广告、电商或联盟营销」（[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）。Array VC 的 Shruti Gandhi 称它「一夜之间变成了差劲的亚马逊推荐应用」，另有几位用户反映推送未经请求；TechCrunch 称 Muse 与 Dots 不做此类推送（[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）。潮涌AI 称 Selections 是 Instinct「第一次收入实验」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
 - InfoQ 访谈中阿里千问的蒋冠军称 Instinct「暂不计划向用户收费，未来考虑广告模式」（[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})），这是行业人士的转述。The Verge 引 IDC 分析师称消费市场「所有路最终都通向广告」（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）。
 - 甲子光年称 2026-04 底百人种子用户共创期，团队测试过「每月 20 美元订阅费 + 佣金提成」（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。
+- Top5Apps 12-04 版写「创始人曾提过用广告而非订阅」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），没有给出处，与创始人 9 月「不做广告」的说法相反。
 
 **商家侧。** 温德姆 CEO 点名向 Muse、Dots、Instinct 开放库存，经中央预订系统直接提供房态和价格；摩根士丹利分析师认为智能体每单预订成本可能低于在线旅行社（[温德姆开放库存]({{< relref "/docs/industry/sources/media/2026-10-22-skift-wyndham-ai-booking-agents" >}})）。Zocdoc 把 Instinct 纳入 Care Access Network（[Zocdoc：预约挂号合作]({{< relref "/docs/instinct/sources/community/2026-10-29-zocdoc-instinct-booking" >}})），Shopify、OpenTable 是官方宣布的合作（[与 Shopify 合作]({{< relref "/docs/instinct/sources/official/2026-09-28-instinct-shopify-partnership" >}})、[与 OpenTable 合作]({{< relref "/docs/instinct/sources/official/2026-10-30-instinct-opentable-partnership" >}})），见 [连接器]({{< relref "/docs/instinct/analysis/connectors" >}})。资料中没有任何一家商家公开与 Instinct 的佣金条款。
 
@@ -142,6 +143,7 @@ Forter 是每日刷新的活页，上表取自资料页 12-04 发现的 12-03 �
 - [InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})：InfoQ，未来考虑广告模式。
 - [温德姆开放库存]({{< relref "/docs/industry/sources/media/2026-10-22-skift-wyndham-ai-booking-agents" >}})：温德姆开放库存。
 - [短信类智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})：TechCrunch 短信智能体合集。
+- [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})：四轮合计约 13.5 亿美元、用户数未公布。
 
 **社区**
 
@@ -153,3 +155,4 @@ Forter 是每日刷新的活页，上表取自资料页 12-04 发现的 12-03 �
 - [AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})：公司注册与种子轮时间。
 - [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})：潮涌AI，融资时间线、Sacra 称无收入、Selections 是收入实验。
 - [海外独角兽：PA 社群讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})、[明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}})、[中金：消费级 AI 的破晓时分]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})：成本估算、场景频率、独立型助手的劣势。
+- [5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})：Top5Apps 称创始人曾提过用广告而非订阅。

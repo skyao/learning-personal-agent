@@ -2,8 +2,8 @@
 title: "OpenAI Dots：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   dot 的上下文分为当前任务、ChatGPT 记忆和 dot 自己的笔记三层，会主动从已连接应用形成记忆；11 月起可设自定义指令，可用 Health、Finances 插件的信息；用户仍不能逐条查看或删除 dot 的记忆，第三方横评普遍把这一点列为短板。
 ---
@@ -13,7 +13,7 @@ description: >
 - 官方把 dot 的上下文分为三层：当前对话或任务、相关的 ChatGPT 记忆、dot 自己保存的笔记。笔记独立于 ChatGPT 记忆，「不是你所说的一切的完整记录」。
 - 个人数据主要通过插件接入（邮件、日历、文件、Slack 等），插件权限与 ChatGPT、Work、Codex 共享。dot 默认会在后台查看已连接的信息并形成记忆，即使用户没有提问。12-02 官方举例时又加入了 Health、Finances 等 ChatGPT 插件的信息。
 - 2026-11-09 那周起可以给 dot 设自定义指令，在对话中更新或在「自定义 → 行为」里编辑。这是用户能直接编辑的唯一一层。
-- 用户目前不能查看、编辑或删除单条 dot 记忆；断开插件只停止新的访问，不删除已获得的信息；唯一的清除办法是删除或重置 dot。关闭 ChatGPT 记忆只停止新记忆在两者间共享，dot 仍会使用已知信息。11 月的第三方横评普遍把这一点列为 dots 相对 Muse、Claude Duet 的短板。
+- 用户目前不能查看、编辑或删除单条 dot 记忆；断开插件只停止新的访问，不删除已获得的信息；唯一的清除办法是删除或重置 dot。关闭 ChatGPT 记忆只停止新记忆在两者间共享，dot 仍会使用已知信息。11 月的第三方横评普遍把这一点列为 dots 相对 Muse、Claude Duet 的短板。12-02 OpenAI 向 The New Stack 确认仍没有删除单条记忆的机制，要求 dot「停止引用」某些信息不等于删除。
 - 同一个 dot 跨设备、跨渠道共享记忆，但各渠道的可见对话分开；把私人信息带到团队频道需要所有者许可。委派出去的任务只拿到 dot 给它的上下文。
 - 依托 ChatGPT 是 dots 的记忆优势：实测用户提到 dot 会翻出 ChatGPT 历史里的待办，记者实测中 dot 自己从旧邮件里发现会计没有确认报税；但国内用户的上下文主要在微信，dots 接不到。
 
@@ -48,6 +48,8 @@ description: >
 官方还说明 dot 的上下文不保留凭证、图片或屏幕截图；委派工作时，其他智能体被指示只保留任务所需的信息。Cyera 的评价是，断开应用后 dot 保留已学到的一切，「只有完全重置才能清除」（[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})）。记忆用于训练的规则见[隐私]({{< relref "/docs/dots/analysis/privacy" >}})。
 
 社区综述把这种设计与 Today 对照：Today 允许用户查看、编辑和删除记忆（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。
+
+The New Stack 2026-12-02 向 OpenAI 求证后的说法与帮助文档一致，并补了两点：关闭 ChatGPT Memory 后，dot 仍可使用已积累的上下文，并继续从后续对话和已授权的应用中学习；用户可以要求 dot 停止引用某些信息，但 OpenAI 称「这些信息可能仍保留在其记忆中」。OpenAI 没有删除单条 dot 记忆的机制，要清除只能删除 dot 本身，并分别管理相关的聊天记录、文件与 ChatGPT 记忆（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。
 
 推断：dot 会主动从应用中形成记忆，用户却不能逐条审查，这使得「连接哪些应用」成为唯一真正有效的控制点。官方入门文档允许创建时跳过插件、以后再加（[文档：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-docs-getting-started" >}})），Cyera 则明确建议少连应用、用完撤销。
 
@@ -85,7 +87,8 @@ micro1 的基准观察到的问题不限于 dots：撤回偏好不等于删除�
 ## 资料缺口
 
 - 笔记的存放位置、容量、保留期限，以及如何整合、压缩和遗忘。
-- 是否会提供查看和编辑单条记忆的功能（截至 2026-12-03 仍没有）。
+- 是否会提供查看和编辑单条记忆的功能（截至 2026-12-03 的资料仍没有；12-02 OpenAI 向 The New Stack 确认没有删除单条记忆的机制）。
+- 「停止引用」的指示如何生效、是否长期有效，被要求不再引用的信息何时真正清除。
 - dot 笔记与 ChatGPT 记忆双向同步的具体规则。
 - 删除 dot 后笔记多久真正清除。
 - 将来有多个 dot 时记忆如何共享。
@@ -96,3 +99,4 @@ micro1 的基准观察到的问题不限于 dots：撤回偏好不等于删除�
 - 官方：[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})（三层上下文、跨渠道规则）；[隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}})（与 ChatGPT 记忆的关系、不能逐条删除）；[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})（主动形成记忆、重置）；[安全博客]({{< relref "/docs/dots/sources/official/2026-09-29-how-we-build-safety-into-dots" >}})（主动研究笔记、断开后的残留）。
 - 社区：[靖轩：深度体验 11 天]({{< relref "/docs/industry/sources/community/2026-10-10-jingxuan-dots-11-days" >}})（读取 ChatGPT 历史、国内上下文）；[Reddit：拿棍子戳 Dots]({{< relref "/docs/dots/sources/community/2026-10-01-reddit-poking-dots-with-sticks" >}})（长任务记忆）；[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})（只能重置清除）。
 - 2026-12 补充：[What's new：自定义指令]({{< relref "/docs/dots/sources/official/2026-11-09-docs-whats-new-custom-instructions" >}})（自定义指令）；[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})（隐私中心对记忆的说明）；[发布说明：Health]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-health-android-desktop-dots-sites" >}})（Health 进入 dots）；[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（记忆可见性对照）。
+- 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（关闭记忆后的行为、「停止引用」不等于删除）。

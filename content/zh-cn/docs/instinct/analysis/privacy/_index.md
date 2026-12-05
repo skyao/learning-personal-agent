@@ -2,7 +2,7 @@
 title: "Instinct：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-12-04
+analyzedAt: 2026-12-05
 sourcesUntil: 2026-12-04
 description: >
   Instinct 默认用用户数据训练模型、退出只对之后有效，断开 Google 以外的服务不删除已收集的数据；内测期「永久且不可撤销」的许可和采集键盘输入的条款已改写，但群聊成员许可、地区差异仍把负担放在用户身上。
@@ -12,6 +12,7 @@ description: >
 
 - **训练默认开启。** 自 2026-08-26 版条款起到 11-17 版，用户数据默认用于训练，可在设置中关闭，只对之后的数据有效；已训练的模型不变，被标记为「安全审查」的数据退出后仍可用于训练。保险库（Vault）内容与 Google Workspace 数据不用于训练。
 - **内测期条款引发争议后被改写。** TechCrunch 2026-08-24 报道条款授予「永久且不可撤销」的许可，并写明从设备接收屏幕截图、光标移动和键盘输入；据 11-20 的条款解读，11-17 版中这一措辞只适用于用户提交的反馈。
+- **12-01 修订的隐私政策没有巴西章节。** 据 ANTI/HYPE，政策分设欧盟、英国、美国、印度居民章节，未提巴西与 LGPD；美国以外用户的数据转到美国或其他国家处理；删除账号最长需 90 天，已转为匿名训练数据的内容可能保留。
 - **断开与删除是两回事。** 现在断开 Google 会停止保留其数据；断开其他服务，已收集的内容仍保留，要另行请求删除。
 - **他人数据的许可由用户承担。** 官方称群聊 Instinct 不访问任何人的账户，但条款要求把它拉进群的用户自行取得群成员许可，Instinct 只是「可能」告知自己是 AI。
 - **免费的代价是数据与保管权。** 社区作者指出，邮箱钥匙、验证码和卡都存在 Instinct 的服务器上，「我们不出售你的个人信息」只出现在美国各州法律的章节；创始人则称佣金模式不需要出售数据。
@@ -34,7 +35,9 @@ WIRED 的长期试用文章也称条款宽泛，允许公司「至少使用你�
 - 11-20 的条款解读按 2026-11-17 版写：训练开关在 `app.instinct.com/settings`，只对今后有效，密码库内容不用于训练（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。
 - 11-24 的作者用埃及号码新注册账号，「这个开关从一开始就是打开的」（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。Offhand、dev.to 的对照表也写「需选择退出」或默认训练（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）。
 
-因此，从 2026-08 到 11 月下旬，「默认训练、可退出、只向后生效」没有变化。变化的是许可范围：据 [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})，11-17 版中「永久且不可撤销」只覆盖用户提交的反馈，而条款仍保留对已连接服务「访问、复制、收集和索引数据」的权利（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+- ANTI/HYPE 12-04 按 12-01 修订的隐私政策写：训练默认开启，在 app.instinct.com/settings 关闭，只对之后生效，被标记为安全复审的内容仍可能被使用；来自 Gmail 的内容与 Vault 内容不在训练范围（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。OpenAssistant 12-02 复核的对照同样写默认训练、可选择退出（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})）。
+
+因此，从 2026-08 到 12 月初，「默认训练、可退出、只向后生效」没有变化。变化的是许可范围：据 [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})，11-17 版中「永久且不可撤销」只覆盖用户提交的反馈，而条款仍保留对已连接服务「访问、复制、收集和索引数据」的权利（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。ANTI/HYPE 对同一变化的写法略有不同：11-17 版仍允许使用用户材料、包括用于训练，但「不再有永久许可」，并且可以选择关闭（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）；它没有提「只覆盖反馈」这一层。
 
 ## 数据范围、保留与删除
 
@@ -47,8 +50,9 @@ Instinct 要的数据多：Android Authority 作者需交出 Gmail、日历、�
 | 断开 Google Workspace | 停止保留或使用该账号数据（法律要求保留的除外） |
 | 断开其他服务 | 断开前收集的数据（含对话记录）保留 |
 | 停止使用 | 不自动删除，须明确请求删除账号或数据 |
+| 删除账号 | 最长需 90 天；已转为匿名训练数据的内容可能继续保留（12-01 隐私政策，据 [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})） |
 
-[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 把「断开 Google 即停止保留」看作相对 8 月的变化。创始人称「数据的主权永远属于用户自己」，权限可以一键收回（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；按上表，收回权限不等于删除已有数据。
+[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 把「断开 Google 即停止保留」看作相对 8 月的变化。创始人称「数据的主权永远属于用户自己」，权限可以一键收回（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；按上表，收回权限不等于删除已有数据。据 ANTI/HYPE，切断 Gmail 等服务的访问在 app.instinct.com/workspace 操作（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
 
 ## 第三方数据：群聊与可信网络
 
@@ -64,13 +68,15 @@ Instinct 要的数据多：Android Authority 作者需交出 Gmail、日历、�
 
 ## 地区与法律
 
+- 2026-12-01 修订的隐私政策设有欧盟、英国、美国、印度居民章节，未提巴西，也未提巴西《通用数据保护法》（LGPD）；美国以外用户的数据会转移到美国或其他国家存储和处理（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。ANTI/HYPE 12-04 已确认巴西用户可经 WhatsApp 使用，见 [开放与价格]({{< relref "/docs/instinct/analysis/access-pricing" >}})。
 - 欧盟和英国消费者不受 100 美元责任上限和仲裁条款约束；埃及用户拿到默认版本，埃及 2020 年第 151 号个人数据保护法是否适用「仍然悬而未决」（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 - 争议走个人仲裁、放弃集体诉讼，注册后 30 天内可书面退出（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。条款还指定 Instinct 作为用户的代理人签署协议和购买，对用户的约束力「如同用户亲自签署一样」（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）；授权与责任见 [安全]({{< relref "/docs/instinct/analysis/security" >}})。
 
 ## 资料缺口
 
-- 隐私政策与服务条款原文没有收进资料库，现有描述都来自转述（8-26 版经 Gadgets Now，11-17 版经两篇社区文章）。
-- 数据保存期限、删除请求的处理时间、删除是否覆盖 git 历史中的旧记忆。
+- 隐私政策与服务条款原文没有收进资料库，现有描述都来自转述（8-26 版经 Gadgets Now，11-17 版经两篇社区文章与 ANTI/HYPE，12-01 版隐私政策只经 ANTI/HYPE）。
+- 数据保存期限、删除是否覆盖 git 历史中的旧记忆（删除账号「最长 90 天」只有 ANTI/HYPE 对 12-01 隐私政策的转述）。
+- 巴西等隐私政策未设章节的地区适用哪一版规则。
 - 屏幕截图、键盘输入的采集条款在 11-17 版是否仍在。
 - 欧盟、英国以外地区（如印度、埃及）的监管反应；公司对 8 月 TechCrunch 报道的正式回应。
 
@@ -85,9 +91,11 @@ Instinct 要的数据多：Android Authority 作者需交出 Gmail、日历、�
 - [WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})：试用者对条款与数据范围的看法。
 - [TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})、[TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})、[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})：群聊、邮箱身份、推荐产品。
 - [WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})：横测记者对隐私取舍的态度。
+- [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})：12-01 隐私政策的地区章节、训练开关与 90 天删除，11-17 版去掉永久许可。
 
 **社区**
 - [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：11-17 版条款解读、新账号的默认设置、地区差异。
 - [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈数据主权与可信网络。
 - [75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})、[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})、[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})：使用者的担忧与建议。
 - [六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})、[Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：对照表中的训练默认设置。
+- [十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})：12-02 复核的对照，默认训练、可退出。

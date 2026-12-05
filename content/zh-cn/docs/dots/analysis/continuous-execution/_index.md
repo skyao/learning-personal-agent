@@ -2,8 +2,8 @@
 title: "OpenAI Dots：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   dot 在对话之间持续工作，自主醒来、定时、按事件触发，并做只读的主动研究；12 月新增活动视图，可看进行中与后台盯着的事项。第三方九日测试中 dots 跑满全部定时任务，但也有一次批准被当作整串邮件许可的实测。
 ---
@@ -13,7 +13,7 @@ description: >
 - dot 定位为「始终在线」：在对话之间持续工作，可以自己决定何时暂停、何时醒来，不需要为每次跟进设固定时间表；也支持指定时间的定时任务和受支持服务的事件监控。
 - 主动研究是 dots 的特色机制：后台智能体只读地查看已连接来源、记私人笔记，有发现时由 dot 带来建议或问题；只读限制「在代码中强制执行」。
 - 任务可以分给并行的后台智能体、云端会话线程或本地 Work/Codex 任务；暂停 dot 只停止当前主要任务，不停止委派任务，也不取消未来的计划运行。
-- 2026-12-02 起推出活动视图（Activity view）：点 dot 的头像可看 ChatGPT、Slack、短信中进行中的任务和后台盯着的事项，查看近期结果，删除不再需要的任务。官方同时称 dot 更会判断何时继续、何时询问，较少重复索要已给过的许可。
+- 2026-12-02 起推出活动视图（Activity view）：点 dot 的头像可看 ChatGPT、Slack、短信中进行中的任务和后台盯着的事项，查看近期结果，删除不再需要的任务。官方同时称 dot 更会判断何时继续、何时询问，较少重复索要已给过的许可。The New Stack 同日却称该视图是「计划中的」，OpenAI 没有说明它能否在 Enterprise 试用期结束前上线，两种说法并存。
 - 主动联系的渠道是 ChatGPT、Slack、Teams 和短信（测试版）；dot 不能主动打电话。打扰频率由用户的指示控制，官方没有频率上限或免打扰机制。官方预告 dot 将能在会议中实时协助。
 - 实测结果比 11 月初好：AIMultiple 九个工作日的测试中 dots 跑满全部 18 次定时任务，报告耗时最短；印度记者的晨间简报只迟到过一次。但也有一次批准被 dot 当作整串邮件许可、给已付款客户发催款信的报告；早期还有定时任务没有运行、到期任务标为「已完成」的报告。没有 webhook 和基于实时位置的触发。
 
@@ -66,9 +66,11 @@ description: >
 
 12-02 官方宣布活动视图：点 dot 的头像可以看到它在 ChatGPT、Slack、短信上进行中的任务和后台盯着的事项，查看近期结果，删除不想再让它处理的任务（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。发布说明称「正在推出」，The Verge 称「即将上线」，隐私中心写在桌面应用中（[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})、[dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}})、[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})）。TechCrunch 称用户可以通过活动视图停止任务（[TC：Dots 登陆 Plus]({{< relref "/docs/dots/sources/media/2026-12-02-techcrunch-dots-plus" >}})）。社区文章描述的界面是把任务分为进行中、已排期、已完成的列表，每个任务一个独立线程，与 Muse 一样是「一个主聊天加一个状态视图」（[AgentConnect：路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})）。
 
+The New Stack 12-02 的说法不同：文中把 Activity 视图（总览 dot 在 ChatGPT、Slack 与短信中的工作）称为「计划中的」，OpenAI 没有说明它能否在 Enterprise 试用期结束（2027-01-13）前上线（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。这可能只就 Enterprise 而言，资料没有说明。AI Explained 按 12-03 核查的官方文档写，dot 在活动视图中显示计划运行，用户可以打开活动或浏览器预览审核它的工作（[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})）。
+
 同日官方称 dot 现在更懂得何时继续、何时询问，「不太会再索要你已经给过的许可」，但重要动作前仍会确认（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。据 9to5Mac 转述，OpenAI 的 Thibault Sottiaux 在 11-19 称主动性经多次改进「已经变得非常出色」（[dots 向 Plus 用户测试]({{< relref "/docs/dots/sources/media/2026-11-19-openai-dots-plus-testing-business-access" >}})）。
 
-官方给 Plus 用户的例子偏生活：发现网费意外上涨并找更优方案；发现几周前买的电视降价 300 美元，查价格保护政策并在用户批准后发起退款；跨网站盯符合预算的公寓；发现志愿活动排班冲突（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。工作场景的例子包括夜间发现销售线索、标出沉默的交易并起草跟进；Salesforce 的新闻稿称 dot 可以带着 Salesforce 的实时数据 24/7 盯重点账户，客户问题升级时更新简报并在 Slack 通知（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})、[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})）。官方预告 dot 将能在会议中做笔记、私下回答问题、实时提示问题，并在会议还在进行时开始处理后续（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。
+官方给 Plus 用户的例子偏生活：发现网费意外上涨并找更优方案；发现几周前买的电视降价 300 美元，查价格保护政策并在用户批准后发起退款；跨网站盯符合预算的公寓；发现志愿活动排班冲突（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。工作场景的例子包括夜间发现销售线索、标出沉默的交易并起草跟进；Salesforce 的新闻稿称 dot 可以带着 Salesforce 的实时数据 24/7 盯重点账户，客户问题升级时更新简报并在 Slack 通知（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})、[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})）。官方预告 dot 将能在会议中做笔记、私下回答问题、实时提示问题，并在会议还在进行时开始处理后续（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。据 The New Stack 转述 OpenAI 公告，工程团队在缺陷排查活动（bug bash）期间用 dots 分流报告、运行测试并更新 Linear 工单；文章指出公告没有说明哪些任务交给了 Codex，也没有说明 dot 何时可以不经进一步批准就开启 Codex 对话串（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。
 
 ## 11 月的实测：定时任务跑满，批准范围出问题
 
@@ -97,3 +99,4 @@ Vasquez 的结论是，dots 的问题不是写得不好，而是「事实过时�
 - 媒体：[Wired 全面实测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})（持续研究对比）；[NYT 五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}})（无位置触发）。
 - 社区：[FSR 实测]({{< relref "/docs/dots/sources/community/2026-10-09-fsr-dots-tested" >}})（定时与暂停测试）；[Reddit：拿棍子戳 Dots]({{< relref "/docs/dots/sources/community/2026-10-01-reddit-poking-dots-with-sticks" >}})（多日长任务）；[主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})（无 webhook）。
 - 2026-12 补充：[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})（活动视图、Plus 示例、会议协助预告）；[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（九日定时任务测试）；[同题三智能体实测]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})（批准范围问题）；[Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})（晨间简报实测）。
+- 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（Activity 视图「计划中」的说法、缺陷分流示例）；[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})（活动视图中的计划运行）。

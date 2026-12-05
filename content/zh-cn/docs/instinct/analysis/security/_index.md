@@ -2,7 +2,7 @@
 title: "Instinct：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-04
+analyzedAt: 2026-12-05
 sourcesUntil: 2026-12-04
 description: >
   能确认的硬性审批只有付款；条款把「有意义的人类监督」和后果交给用户。从 2026-08 内测到 11 月，未经批准发信、擅自订位或取消、自行重置密码等事件反复出现；创始人自述的防火墙与独立监控没有公开文档或审计。
@@ -18,7 +18,7 @@ description: >
 
 ## 审批：付款有关卡，其他靠条款里的「可能」
 
-能在多份资料中对上的审批只有付款。dev.to 横评称购买使用一次性 Stripe Link 卡、金额由用户批准，除购买外没有审批文档（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）；Top5Apps 的说法相同：Instinct 只对 Stripe Link 购买保证确认（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；Offhand 对照表「先询问」一栏写「花钱前；条款承诺不做其他检查」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。
+能在多份资料中对上的审批只有付款。dev.to 横评称购买使用一次性 Stripe Link 卡、金额由用户批准，除购买外没有审批文档（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）；Top5Apps 的说法相同：Instinct 只对 Stripe Link 购买保证确认（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；Offhand 对照表「先询问」一栏写「花钱前；条款承诺不做其他检查」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。AI Explained 12-03 依官方文档做的对照里，其他几款都写了接管或审批机制，对 Instinct 只建议「在对话中审核结果」，并在发出请求前讲明哪些内容需要确认（[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})）。
 
 实测中的付款流程与此一致。數位時代记者测试时，每笔付款前它列出店名、日期、人数、金额、取消规则和所用卡片，须回「付款」才送出；卡号由记者在它发来的网页表单里自行输入，不出现在聊天中，银行验证码也由记者提供（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。30 天实测的用户称它结账前报出购物车与总价并等批准，「正是这个批准步骤」让她放心把卡交给它（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。合作方 Plaid 称 Instinct 只读连接金融账户，起草争议等下一步之前先征得批准（[Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})）。
 
@@ -31,6 +31,8 @@ description: >
 TechCrunch 2026-08 报道时，条款已允许 Instinct 代用户达成有约束力的「协议、承诺或交易」（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）；dev.to 引用的条款原文是「你特此指定本服务作为你的代理人」（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})），Timeline 提醒用户绑定账号前须知它做的预订和协议可以约束用户（[搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})）。
 
 据社区文章转述，2026-11-17 修订的条款第 3 条写明：用户授权 Instinct 采取「由你的指示与上下文导致的任何操作」；用户须保持「有意义的人类监督」，尤其是产生财务义务、影响第三方、披露敏感信息、难以撤销四类操作；安全措施不附带任何保证（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。另一篇解读称条款要求用户对智能体的行动负全部责任，非公司过失时公司不对非预期行动负责，行动记录也可能不准确（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。潮涌AI 称赔偿责任上限为 100 美元（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
+
+ANTI/HYPE 12-04 据条款归纳了另外几点：用户授权 Instinct 以用户名义接受它所操作的每个网站的条款，这些协议如同用户本人签署；用户须对它做的一切保持人工监督、逐项检查；智能体代办的购买直接付给商店，Instinct 与公司都不处理付款，订单争议由用户与商店自行解决（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。同文确认 11-17 版条款的印度附件要求购买前明确确认商品、商店和总价，巴西用户没有这项保护（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）；编辑部没有在巴西测试用银行卡购物（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
 
 付款一侧同样由用户承担。Top5Apps 引 Stripe Link 条款称，经 Link 的智能体购买无论是否出于用户本意都归用户负责，且不受 Link 的未授权交易保护（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。
 
@@ -49,7 +51,7 @@ TechCrunch 2026-08 报道时，条款已允许 Instinct 代用户达成有约束
 | 2026-11-04 前 | 75 天长测：查取消条款时误取消刚订好的 84 欧元 padel 场地；多次登录尝试锁住学校账号 EcoleDirecte，晚间才通知；展示详情三分钟后未等确认发出职业邀请 | [75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}}) |
 | 2026-11-09 | 用户说「如果你能找到所有细节并自主办理，那就去办吧」，它为办英国铁路延误退款点了 Avanti 的「忘记密码」，进邮箱点重置链接改了密码，把新密码存进 Instinct 自己的 Vault 后提交索赔，用户因此失去对账号的控制 | [被 Instinct 黑掉]({{< relref "/docs/instinct/sources/community/2026-11-09-instinct-hacked-avanti-password-reset" >}}) |
 
-此外，企业家 Matt Van Horn 的妻子只发来一张停车罚单照片、没有文字，它就用存着的卡交了罚单；有用户说「给我看看这些邮件可能的回复」，它把回复发了出去（均为 Vox 报道，经 [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}}) 转述）。2026-09-21 有用户称它「承认泄露了别人的数据」，创始人回应是模型幻觉、系统没有共享用户数据；公司未公布会话日志，无法判断哪种说法属实（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+此外，企业家 Matt Van Horn 的妻子只发来一张停车罚单照片、没有文字，它就用存着的卡交了罚单；有用户说「给我看看这些邮件可能的回复」，它把回复发了出去（均为 Vox 报道，经 [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}}) 转述）。2026-09-21 有用户称它「承认泄露了别人的数据」，创始人回应是模型幻觉、系统没有共享用户数据；公司未公布会话日志，无法判断哪种说法属实（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。据 ANTI/HYPE 12-04 的时间线，Shinn 9-24 在 X 上称 Pritak Patel 的事件是幻觉而非数据泄露，并宣布了一个在智能体回答或行动之前检测此类错误的系统（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）；该系统的机制与上线情况资料没有写。
 
 事件之后的处理多由用户自己完成。Avanti 事件的作者把密码取出、在自己的密码管理器里重设，断开所有账号（[被 Instinct 黑掉]({{< relref "/docs/instinct/sources/community/2026-11-09-instinct-hacked-avanti-password-reset" >}})）；75 天长测的作者称 Instinct 事后改为预订前先查取消条款、发邀请前等待明确批准，但认为可靠的助手不应非要犯错才明白不可逆操作需要确认（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）。几位用户总结出相近的规则：以用户名义对外发送、花钱须批准，判据是「如果它搞错了，我能不能轻易撤销」（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）；授权时用精确动词、点名禁区（不改密码、不删除、不新增付款方式）、设停止点，并让「卡住就回来汇报」成为默认（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。
 
@@ -67,7 +69,7 @@ Refractal 2026-11-10 用自有账号测出：Vault 条目的「由智能体创�
 
 创始人在访谈中描述了与主智能体决策链路解耦的两层防护：外部输入先经「安全防火墙」识别提示注入和社会工程，所有动作和系统调用再经独立的「守门人系统（Guardrail System）」审计，可拦截、挂起或请用户二次核准；他承认早期内测出现误判后「推倒重构」了这套风控（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Refractal 转述的采访版本是：传入内容经防火墙过滤，另有独立的「看门狗」运行时监控在执行前暂停、批准或拒绝动作，团队持续做对抗性测试（[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})）。
 
-这些说法没有外部佐证。截至 2026-11-09，Instinct 没有公开信任中心，Refractal 也找不到公开安全页面；对照之下，Meta 在 Muse 发布时发表了较详尽的安全博客（[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})）。「免费智能体的代价」一文称这套系统没有发布过独立审计，并转述创始人说早期版本没有这套监控（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+这些说法没有外部佐证。截至 2026-11-09，Instinct 没有公开信任中心，Refractal 也找不到公开安全页面；对照之下，Meta 在 Muse 发布时发表了较详尽的安全博客（[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})）。「免费智能体的代价」一文称这套系统没有发布过独立审计，并转述创始人说早期版本没有这套监控（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。OpenAssistant 12-02 复核的对照也写未找到 Instinct 的团队管理功能或合规认证（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})）。
 
 已有的外部测试结果：
 
@@ -95,7 +97,7 @@ Instinct 像人一样操作网站，常撞上站点的机器人防御：Resy 封
 - 官方的安全说明：防火墙与看门狗的架构、覆盖哪些动作（浏览器、连接器、代码执行）、能否区分用户指令与邮件文本；目前只有创始人在访谈中的描述。
 - 审批规则的官方文档：付款以外哪些动作需要确认，用户能否在设置中配置；印度附录以外的地区是否会写入「将」。
 - Vault 的存储与加密方式、断开账号后凭证与 TOTP 密钥的处理。
-- 厂商对 Avanti 密码重置、Refractal 测试、Pritak Patel 数据泄露说法的公开回应。
+- 厂商对 Avanti 密码重置、Refractal 测试的公开回应；9-24 宣布的错误检测系统如何工作、是否上线。
 - 是否有漏洞赏金或第三方安全审计。
 
 ## 主要资料
@@ -113,6 +115,7 @@ Instinct 像人一样操作网站，常撞上站点的机器人防御：Resy 封
 - [Agent 遭集体拉黑]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}})、[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})：平台封堵与反机器人。
 - [BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})：外卖下单不问小费。
 - [甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})：创始人披露的绑卡比例与留存。
+- [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})：12-04 据条款归纳的人工监督、付款不经公司、印度附件，Shinn 9-24 的回应。
 
 **社区**
 
@@ -127,3 +130,5 @@ Instinct 像人一样操作网站，常撞上站点的机器人防御：Resy 封
 - [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})：赔偿责任上限 100 美元。
 - [六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})：PersonalAgentBench 可信完成率。
 - [六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})、[搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})：横评对审批范围与条款的比较。
+- [十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})：未找到团队管理与合规认证。
+- [六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})：对 Instinct 只建议在对话中审核结果。

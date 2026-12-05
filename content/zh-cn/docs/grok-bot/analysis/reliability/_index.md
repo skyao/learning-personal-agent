@@ -135,6 +135,13 @@ AgentMsgr 的作者称每天使用 Grok Bot，2026-11-06 至 11-09 测了回复�
 推断：新一批测试支持上文的解释并加以细化。Grok Bot 领先的测试都依赖它接入的工作账号（25 比 16 的作者自己把差距归于连接器）；不依赖连接器的订票、地点问答、专家评分基准中，它与 Muse、Instinct、Duet 在同一档，Dots 两次居首。依据是 [六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}}) 与 [旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})、[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}}) 的排名对照；各测试样本小、多为一次运行，这一判断只能算方向性的。
 - 访谈中 Lauren Tan 讲了一个自述案例：她与同事和自己的 Bot 在一条约 200 条消息的 Slack 线程里做完一个功能，全程没有打开 Cursor。她还提到，首席工程师 Bot 被告知「不要这样做」后，会在给其他工程师 Bot 的消息里训导它们（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
 
+## 2026-12 的官方指南与访谈：演示和开发节奏，没有完成率
+
+- 官方 Team Bot 搭建指南的结论是「你无法一次到位地做出优秀的团队 Bot」，建议先交付小版本、自己试用、尽早建立反馈循环。演示动图里，Bot 模拟一轮对话与边界情况，第一轮 6 个用例通过 4 个（失败的是超出账号上限的过长回复和一条被重复创建的请求），修复后第二轮 6 项全部通过（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。这是厂商演示，不是独立测量。
+- 同一指南记录了一个真实问题：早期用户授权内部 MCP 服务器时常报「无法访问此网站」，实为 VPN 或本地网络问题；写进 /help 技能后，Bot 先检查服务是否正常并把用户转给 IT 支持（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。
+- Latent Space 12-03 的节目页转述 Lauren Tan：她的团队 10 月合并约 11,000 个 PR，她估计其中新功能不到五分之一，大部分投入缺陷修复、打磨、可靠性和速度。她的演讲同时展示了回滚率与应用性能指标，节目页没有列出这些数字（[深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})）。
+- Top5Apps 12-04 的更新版排名与评分未变，Grok Bot 仍是 4.4 分第三（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。
+
 ## 资料缺口
 
 - 官方的任务完成率、出错率、可用性数据或状态页；已知问题（例程共享速率限制、Zoom、SharePoint）的修复时间。
@@ -145,6 +152,7 @@ AgentMsgr 的作者称每天使用 Grok Bot，2026-11-06 至 11-09 测了回复�
 - 1.0 前后的对比实测；1.0 发布稿所称「更快、更可靠」的量化依据。
 - 默认设置下的回复延迟是否普遍（目前只有 AgentMsgr 一人四天的测试）；v1.4.0 之前「商店未确认就报告完成」的发生频率。
 - AIMultiple 事实核查一项的人工评分（作者称待人工核查后公布）。
+- Lauren Tan 演讲中的回滚率与应用性能数字（Latent Space 节目页只提到、未列出）。
 
 ## 主要资料
 
@@ -191,3 +199,8 @@ AgentMsgr 的作者称每天使用 Grok Bot，2026-11-06 至 11-09 测了回复�
 - [旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}})、[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})：订票、专家评分基准、九日定时任务、地点问答、六项工作任务的同题测试。
 - [13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})：社区舆情归纳。
 - [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})、[docs：例程触发器]({{< relref "/docs/grok-bot/sources/official/2026-12-01-xai-docs-routine-triggers" >}})、[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})：v1.4.0 至 v1.7.0 的修复、例程限额、计算机更新与重置的注意事项。
+
+**2026-12-05 增量**
+
+- [搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})：模拟用户的测试演示、VPN 问题。
+- [深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})：10 月约 11,000 个 PR 的投入构成。

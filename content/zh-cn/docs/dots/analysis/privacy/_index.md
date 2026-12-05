@@ -2,8 +2,8 @@
 title: "OpenAI Dots：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   个人套餐的 dots 数据是否用于训练取决于「为所有人改进模型」设置，企业版默认不训练；12-02 发布的 dots 隐私中心称不出售个人信息、不直接用后台研究线程训练。dot 的记忆仍无法逐条删除；EEA、英国、瑞士 12-02 起开放。
 ---
@@ -30,7 +30,7 @@ description: >
 
 ## 记忆与数据：删得掉整体，删不掉单条
 
-dot 的记忆无法逐条查看、删除或修改，断开插件不删除已获得的信息，关闭 ChatGPT 记忆只停止共享（详见[记忆与上下文]({{< relref "/docs/dots/analysis/memory" >}})）。删除或重置 dot 时，归 dot 所有的聊天、子智能体历史、私人研究笔记、云端计算机数据及备份在 30 天内删除，操作不可恢复（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})）。
+dot 的记忆无法逐条查看、删除或修改，断开插件不删除已获得的信息，关闭 ChatGPT 记忆只停止共享（详见[记忆与上下文]({{< relref "/docs/dots/analysis/memory" >}})）。删除或重置 dot 时，归 dot 所有的聊天、子智能体历史、私人研究笔记、云端计算机数据及备份在 30 天内删除，操作不可恢复（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})）。据 The New Stack 12-02 向 OpenAI 求证，用户可以要求 dot 停止引用某些信息，但信息可能仍留在记忆中；删除 dot 后，相关的聊天记录、文件与 ChatGPT 记忆要分别管理（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。
 
 不随 dot 一起删除的内容：单独存储的 ChatGPT 对话、Codex 会话线程、Space 文件、项目、已连接的存储、用户电脑上的内容、已进入 ChatGPT 记忆的信息、已经发出的消息（[隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}})）。企业文档还自述了两个未决点：删除 Space 文件不会触发删除 dot 聊天中的缓存副本，「尚未确认有单独的自助删除流程」；文件删除后可能仍出现在「产出」列表中，如何清除「仍未确认」。
 
@@ -98,3 +98,4 @@ ChatGPT Wallet 有单独的条款和隐私声明；卡号、有效期、安全�
 - 媒体：[Engadget]({{< relref "/docs/industry/sources/media/2026-10-11-engadget-dot-vs-muse" >}})（与 Muse 训练默认值的对照）。
 - 社区：[六款智能体对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})（地区限制）。
 - 2026-12 补充：[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})（dots 隐私中心）；[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})、[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})（欧洲开放）；[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（Wallet 的隐私提示）；[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})（训练与记忆的第三方对照）。
+- 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（「停止引用」与删除的区别）。

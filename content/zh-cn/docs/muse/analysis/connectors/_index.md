@@ -2,7 +2,7 @@
 title: "Meta Muse：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-04
+analyzedAt: 2026-12-05
 sourcesUntil: 2026-12-04
 description: >
   Muse 用 Meta 审核的目录连接器、用户自建的自定义连接器、云端浏览器和用户自己的 Chrome 四条路径接入外部服务；目录在两个多月里从几十家扩到一百多项，但「宣布」「上架」「可用」「有成交」之间差距明显。浏览器路线遭亚马逊、银行、eBay、美联航等封堵，Meta 的应对是 Poppy 协议与沃尔玛 Agent Gateway 这类商家自建通道，截至 2026-11-28 两者都刚起步。
@@ -12,7 +12,7 @@ description: >
 
 - **四条路径，治理强度依次递减。** 目录连接器由 Meta 与服务方合作集成并审核，在虚拟机外的权限分离进程里运行；自定义连接器由 Muse 按用户给的 API 或 MCP 文档自行接通，Meta 不审核；没有接口的网站由云端浏览器代用户操作；2026-11-20 正式宣布的 Chrome 扩展则借用用户自己已登录的浏览器。另有 Mac、安卓本机权限和 Gadgets 等设备侧接入。
 - **授权粒度在目录连接器上最细。** 官方把工具分成读取、写入、敏感写入三档，购买、发邮件等敏感写入每次都要批准、不能设成「始终允许」；许多连接器可设只读。浏览器路线没有这些控制。
-- **目录扩张快，但宣布不等于可用。** Meta 9-23 宣布十家零售商，9-30 的应用内检查一家都没找到；社区实测 11-21 目录有 143 项，地区限制和「逐步推出」使各国用户看到的并不相同。真正走到对话内结账的，截至 2026-11-28 只有 Shopify、沃尔玛（11-23/24 起）、Gopuff 等少数几家，成交证据只有零星的用户自述：Retailgentic 11-24、AI Salon 作者感恩节夜各在沃尔玛下过单；CNBC 报道的一笔 AutoZone 订单 17 小时后被取消。
+- **目录扩张快，但宣布不等于可用。** Meta 9-23 宣布十家零售商，9-30 的应用内检查一家都没找到；社区实测 11-21 目录有 143 项，地区限制和「逐步推出」使各国用户看到的并不相同。真正走到对话内结账的，截至 2026-11-28 只有 Shopify、沃尔玛（11-23/24 起）、Gopuff 等少数几家，成交证据只有零星的用户自述：Retailgentic 11-24、AI Salon 作者感恩节夜各在沃尔玛下过单；CNBC 报道的一笔 AutoZone 订单 17 小时后被取消。12-03 报道的男装大码零售商 DXL 接入只到美国的商品发现，未提结账。
 - **新市场仍以「本地大品牌连接器」打包上线。** 12-03 的巴西上线稿一次列出 25 家本地连接器，覆盖购物、时尚美妆、超市、旅行、健康、教育、娱乐，体验分批开放；多数只做搜索和比较，最终下单由用户决定。12-01 CRM 厂商 Close 宣布 Muse 官方连接器上线，是资料中少见的工作类第三方连接器。
 - **平台封堵是这个主题最大的变量。** 亚马逊 9-20 起封堵并让 Muse 的购物技能主动绕开亚马逊，路透社 11-30 报道亚马逊的理由之一是 Muse 似乎会抓取并保存客户凭证；嘉信、摩根大通和加拿大五大银行拒绝智能体用客户凭证进账户；eBay、The RealReal 收紧防御；美联航 11-11 以运输合同禁止智能体订票。亚马逊与 Meta 正在谈判解封，目前只有 Fortune 一家报道。
 - **Meta 的应对是让商家「有门可走」。** Poppy（Personal Agent Protocol）1.0 于 11-13 发布，Shopify 自动为商家发布 poppy.json；沃尔玛用 MCP 网关加自家助手 Sparky 接 Muse。但实地核查显示 Shopify 文件只开放结账一项权限、版本号为 0.4，截至 11-15 也没有 Muse 应用内使用 Poppy 的证据。
@@ -83,8 +83,9 @@ description: >
 | Spotify | 9-23 Spotify 新闻室宣布：在 muse.ai 关联后，Muse 可播放、存歌、建歌单、在 Spotify Connect 设备上播放，也能按日程自动开始播放，或把每日简报做成个人播客 | [Spotify 接入 Muse]({{< relref "/docs/muse/sources/community/2026-09-23-spotify-muse-integration" >}}) |
 | Zocdoc | 12-03 宣布：Muse 直连 Zocdoc 的 MCP 服务器，在 20 万多名已验证医生中比较空档并代订，预订在医生日历上确认；Muse 是 Zocdoc 第一个能查保险免赔额的智能体伙伴 | [Zocdoc 医疗预约接入]({{< relref "/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking" >}}) |
 | 巴西 25 家本地品牌 | 12-03 随巴西上线公布：Magalu、Shopee、VTEX、Carrefour、Rappi、Decolar、Localiza、RD Saúde、Wellhub、Cinépolis 等；体验分批开放，部分要在体验上线后才可用；旅行、租车可查询并预订，健康类可管理预约 | [Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})、[巴西上线解读]({{< relref "/docs/muse/sources/community/2026-12-04-muse-brazil-launch" >}}) |
+| Destination XL（男装大码） | 12-03 贸易媒体报道：经电商平台 Commercetools 接入商品目录，Muse 中可看到 DXL 商品的价格与库存；目前仅限美国的商品发现环节，未提在 Muse 内结账 | [DXL 目录接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog" >}}) |
 
-巴西稿里合作方的说法透露了商家的动机：Magalu CEO 称其 WhatsApp 助手 Lu 已完成超过 70 万次购物，接入 Muse 是为了不局限于单一渠道；VTEX 称 Muse 是给客户的新销售渠道（[Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})）。
+巴西稿里合作方的说法透露了商家的动机：Magalu CEO 称其 WhatsApp 助手 Lu 已完成超过 70 万次购物，接入 Muse 是为了不局限于单一渠道；VTEX 称 Muse 是给客户的新销售渠道（[Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})）。DXL 的动机更直接：据 Retail Dive，DXL 第三季度销售额下滑逾 4%、门店客流疲软，新任首席增长官把引流和获客列为扭亏重点；DXL 技术高级副总裁称「我们的顾客已经在问 AI 哪里能买到合身的衣服」（[DXL 目录接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog" >}})）。
 
 **机票与酒店是两条通道。** 社区作者对照 Skift 9-09 的实测与行业报道指出，Muse 订一趟旅行实际走两条路：机票经 Duffel 的实时 API（覆盖 500 多家航空公司，出票前重验价格，有订单对象，改退先报价后确认）；酒店则由浏览器操作 Expedia、Hotels.com 等网站，没有订单对象和客服对接（[机票与酒店两种通道]({{< relref "/docs/muse/sources/community/2026-11-30-muse-trip-two-pipes-flight-hotel" >}})，作者本人未经 Muse 订票）。旅行基准里 Muse 改签失败，原因正是「订票工具无法更改航班」（[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})），与此相符。
 
@@ -166,6 +167,7 @@ Zocdoc CEO Oliver Kharraz 在 The Verge 的 Decoder 访谈里解释了这条路�
 
 - 官方连接器总数和目录页；各国可用清单；「逐步推出」的本地连接器实际上线日期（日本 Mercari、Ticket Pia，英国各合作方）。
 - 巴西 25 家连接器的实际开放进度；Close 之外工作类连接器的情况。
+- 经 Commercetools 这类电商平台接入的商品目录（如 DXL）何时、是否开放 Muse 内结账；它与目录连接器、Poppy 是什么关系。
 - 经沃尔玛、Gopuff、Loblaw 完成的订单，目前只有个别用户自述和黑五份额数据，没有成交额统计；AI Salon 那笔订单最终走的是哪条结账路径；沃尔玛网关「仅限受邀」与「11-24 起可购物」两种说法的关系。
 - Poppy 在 Muse 应用内的实际行为；Shopify 何时把 poppy.json 升到 1.0、开放订单类权限；Mercury、土耳其航空、Hertz 的用户实测。
 - 小企业连接器（QuickBooks、Stripe 等）的 OAuth 范围；自定义连接器的安全边界和凭证存放的官方说明。
@@ -192,6 +194,7 @@ Zocdoc CEO Oliver Kharraz 在 The Verge 的 Decoder 访谈里解释了这条路�
 - [Muse 自绘购物车]({{< relref "/docs/muse/sources/media/2026-11-04-muse-instacart-shopping-cart" >}})、[Expedia 接入 Muse]({{< relref "/docs/muse/sources/media/2026-11-09-skift-expedia-live-on-muse" >}})、[Muse 接入 Gopuff]({{< relref "/docs/muse/sources/media/2026-11-24-muse-gopuff-grocery-delivery" >}})、[沃尔玛与 Muse 的规矩]({{< relref "/docs/muse/sources/media/2026-11-24-walmart-muse-shop-on-its-terms" >}})：Instacart、Expedia、Gopuff、沃尔玛的集成深度。
 - [Chrome 扩展正式宣布]({{< relref "/docs/muse/sources/media/2026-11-20-muse-chrome-extension-official-announcement" >}})：Chrome 扩展。
 - [TechCrunch：Connect 上的 Muse]({{< relref "/docs/muse/sources/media/2026-09-23-techcrunch-everything-new-muse" >}})、[ShopBack 接入 Muse 专访]({{< relref "/docs/muse/sources/media/2026-11-11-shopback-justin-lee-why-let-muse-in" >}})：开发者申请数与合作方视角。
+- [DXL 目录接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog" >}})：DXL 经 Commercetools 接入商品目录，仅限美国商品发现。
 
 社区
 

@@ -2,7 +2,7 @@
 title: "Instinct：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-04
+analyzedAt: 2026-12-05
 sourcesUntil: 2026-12-04
 description: >
   Instinct 不做独立 App，入口是 iMessage、WhatsApp、短信、电话和邮件，另有网页工作区；它有自己的 iPhone、WhatsApp 账号和邮箱，以自己的身份对外联系；10 月起可进群聊、与他人的 Instinct 协作。纯消息形态在评测中两极分化，WhatsApp 渠道还握在竞争对手 Meta 手里。
@@ -14,7 +14,7 @@ description: >
 - **智能体有自己的身份。** 创始人称 Instinct 背后是一台 iPhone，它有 WhatsApp 账号和邮箱地址；2026-09 起发放专属邮箱，用于注册账号、联系商家；Concierge 电话代办 09-16 起分批开放。
 - **从一对一走向多人。** 「可信网络」让用户的 Instinct 与家人、同事的 Instinct 协作；群聊 10-05 进入早期访问，据官方帖 10-27 起 iMessage 群聊向全部用户开放，群组有自己的 Instinct，不接触成员的个人数据。
 - **对话即审批。** 没有弹窗式的审批界面，用户在消息里回复什么，它就据此行动；这让界面极简，也让用户看不清它在做什么。
-- **评价两极，渠道受制于人。** The Verge、Android Authority 称赞它像真人一样回消息；WIRED 称纯短信是「无法接受的缺陷」，Business Insider 嫌订一份沙拉要 9 条短信。WhatsApp 属于 Meta，11-01 它曾在 WhatsApp 上停止回复，创始人称是付款配置错误。
+- **评价两极，渠道受制于人。** The Verge、Android Authority 称赞它像真人一样回消息；WIRED 称纯短信是「无法接受的缺陷」，Business Insider 嫌订一份沙拉要 9 条短信。WhatsApp 属于 Meta，11-01 它曾在 WhatsApp 上停止回复，创始人称是付款配置错误。ANTI/HYPE 12-04 用巴西号码确认它已能在 WhatsApp 上用葡萄牙语对话，Instinct 没有说明接入 WhatsApp 用的是哪种技术渠道。
 
 ## 没有独立 App：用户从哪里找到它
 
@@ -31,8 +31,11 @@ description: >
 | [Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}}) | 2026-11-25 | 短信和电话 |
 | [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) | 2026-11-24 | WhatsApp、iMessage 或 Telegram |
 | [5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) | 2026-12-04 更新 | 「完全没有应用」，通过 iMessage、WhatsApp 与电话工作 |
+| [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}}) | 2026-12-04 | 据官网：WhatsApp、iMessage、SMS 或电话，无需安装；编辑部实测 WhatsApp |
 
 iMessage、WhatsApp、电话三项是各资料的共同部分，邮件与网页工作区有官方或实测出处（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})、[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})、[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。Mac 应用、「自己的应用」、Telegram 各只有一篇资料提到，其中 Telegram 仅 [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 一文这样写，库中其他资料都没有这一说法；这些说法与官网「没有新的界面」的表述如何对应，资料无法判断。所谓「自己的应用」可能指网页工作区，这是推断。
+
+手机应用的线索：ANTI/HYPE 称 12-01 修订的隐私政策描述了一个带 Face ID 的手机应用、Vault 与设置菜单，但 12-04 美国与巴西的 App Store 上都没有 Spear Street 的应用，名为 Instinct 的应用都属于其他公司，公司没有说明发布时间（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
 
 创始人称超过 50% 的核心流量不在 iMessage 上，渠道「只是水管」，护城河是端到端执行能力与用户信任；他还说相当比例的极客用户纯用语音交互，他自己把 Instinct 绑在 iPhone 的 Action Button 上，并设想用 AirPods 做常开的近场音频（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这些是创始人自述。數位時代在台湾的实测记录了语音转文字的错误，「10月」被听成「4月」，「箱根」被听成「申根」，它在日期处会先停下确认（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。
 
@@ -83,7 +86,9 @@ iMessage、WhatsApp、电话三项是各资料的共同部分，邮件与网页�
 
 WhatsApp 属于 Meta，而 Meta 的 Muse 是 Instinct 的直接竞争者。一篇社区文章整理了相关背景：Meta 禁止通用聊天机器人使用 WhatsApp Business API 的规定于 2026-01-15 生效，3 月在意大利、巴西等地的监管压力下改为按消息收费，2026-06-09 欧盟委员会以临时措施要求 Meta 在欧洲经济区为竞争对手的 AI 助手恢复免费接入，Meta 已上诉（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-同文记录：2026-11-01 Instinct 在 WhatsApp 上停止回复，智能体告诉用户是 WhatsApp Business 账号的账单问题，创始人称是一处配置错误中断了向一家服务提供商的付款；同期有用户报告注册 Instinct 后 WhatsApp 账号被封，两件事的关联未确认，Meta 未置评（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
+同文记录：2026-11-01 Instinct 在 WhatsApp 上停止回复，智能体告诉用户是 WhatsApp Business 账号的账单问题，创始人称是一处配置错误中断了向一家服务提供商的付款；同期有用户报告注册 Instinct 后 WhatsApp 账号被封，两件事的关联未确认，Meta 未置评（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。ANTI/HYPE 的时间线写法是：11-01 至 02 Instinct 停止在 WhatsApp 上发消息、只用表情回应，Shinn 11-02 称一个配置错误中断了向供应商的付款，服务已恢复（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
+
+巴西的情况说明了这层依赖。ANTI/HYPE 12-04 用巴西号码注册，Instinct 在 WhatsApp 上以一个人的口吻用葡萄牙语对话；同文梳理的背景是：Meta 2026-01-15 禁止通用助手进入面向企业的 WhatsApp 平台，ChatGPT 随之退出；巴西反垄断机构 Cade 采取预防性措施后，Meta 文档自 3-11 起把巴西列为已开放市场并按消息收费，Cade 4 月认定这违反了该措施；Instinct 没有说明自己用哪个技术渠道接入 WhatsApp（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
 
 推断：iMessage 一侧依赖的是一台 iPhone 账号（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})），WhatsApp 一侧依赖 Business 账号与 Meta 的政策，两条主渠道都不在 Instinct 自己手里。创始人「渠道只是水管」的说法（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）可以理解为对这一风险的回应，但资料里没有 Instinct 关于渠道备份或迁移的具体说明。
 
@@ -91,7 +96,8 @@ WhatsApp 属于 Meta，而 Meta 的 Muse 是 Instinct 的直接竞争者。一�
 
 - 官方的渠道清单：Mac 应用、Telegram、网页工作区各自的功能与开放状态。
 - 智能体电话号码的形态（专属号码、能否接听来电），Concierge 是否已向全部用户开放。
-- 各渠道的地区限制与费用，WhatsApp 与 iMessage 用户的比例。
+- 各渠道的地区限制与费用，WhatsApp 与 iMessage 用户的比例；WhatsApp 接入走的是哪种技术渠道。
+- 12-01 隐私政策描述的手机应用（Face ID、Vault、设置菜单）何时发布，与网页工作区、Mac 应用的关系。
 - 11-01 WhatsApp 中断的官方说明，以及注册后 WhatsApp 账号被封的报告是否属实。
 - 群聊在 WhatsApp 上是否可用（官方帖只写 iMessage 群聊）。
 - 代发邮件落款是否可关闭。
@@ -112,6 +118,7 @@ WhatsApp 属于 Meta，而 Meta 的 Muse 是 Instinct 的直接竞争者。一�
 - [數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})：中文语音与电话功能的实测。
 - [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})、[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})、[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})：纯消息形态的不同评价。
 - [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})：渠道列法（含 Mac 应用）与确认习惯。
+- [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})：巴西 WhatsApp 葡语实测、WhatsApp 接入的监管背景、11-01 中断的时间线、隐私政策提到的手机应用尚未上架。
 
 **社区**
 

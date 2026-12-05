@@ -2,8 +2,8 @@
 title: "Meta Muse：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   Muse 把安全边界放在模型之外（每用户 VM、cell 外凭证、宿主侧 Sentinel、客户端审批卡），公开程度在同类产品中最高；但截至 2026-11-28 没有独立审计，上线不到三个月记录了十余起漏洞与事件，第三方研究已证明 Sentinel 的「读取」通道可被用来静默外传数据。
 ---
@@ -85,7 +85,7 @@ Marketplace 事件说明了「始终允许」的风险。卫报报道，用户 R
 - 官方推荐 Stripe Link 签发的一次性卡号，绑定商家、金额和时限，每次购买前批准（[帮助：付款]({{< relref "/docs/muse/sources/official/2026-09-22-help-payments" >}})）。
 - 帮助页同时写明，用户「要对你的 Muse 代表你进行的所有交易负责」（[帮助：付款]({{< relref "/docs/muse/sources/official/2026-09-22-help-payments" >}})）。
 - 社区作者引服务条款第 7.4、7.6 条：用户对 Muse 为推进其指令采取的行动负全部责任，并须进行「有意义的人工监督」（[智能体搞砸了谁买单]({{< relref "/docs/muse/sources/community/2026-10-16-muse-who-pays-when-your-agent-fails" >}})）。
-- 据 TOP5 Apps 转引，Stripe Link 的智能体条款让用户为智能体购买负责，「无论是否出于你的本意」（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。
+- 据 TOP5 Apps 转引，Stripe Link 的智能体条款让用户为智能体购买负责，「无论这些交易是否是你有意进行的」（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})，12-04 版）。
 - 同一篇社区文章称，购物保护每宗交易错误索赔最高赔 500 美元（[智能体搞砸了谁买单]({{< relref "/docs/muse/sources/community/2026-10-16-muse-who-pays-when-your-agent-fails" >}})）。
 - 英国条款与美国不同。据社区作者转述 Politico Europe 11-27 的条款对照：美国条款把 Meta 的责任上限定为 250 美元，并在法律允许的最大范围内免除 Muse 执行非本意、错误或未经授权操作造成的损失；英国条款没有金额上限。CMA 对 Politico 称，经数周沟通，Meta 修改了英国条款，使其对消费者更公平。作者 11-27 打开条款页时出错，没有核对条款原文（[下错单谁负责]({{< relref "/docs/muse/sources/community/2026-11-28-museexplained-muse-order-liability-uk-terms" >}})）。
 - 零售商一方由谁承担错单成本，仍没有答案：作者查了《卫报》11-27 的报道和 Sainsbury's、M&S、JD Sports、Currys 的页面，没有一家说明错单成本归谁；Sainsbury's 只说客服会像处理普通订单一样处理问题。作者特别指出，「每次购买前批准」和「错了谁负责」是两个问题（[下错单谁负责]({{< relref "/docs/muse/sources/community/2026-11-28-museexplained-muse-order-liability-uk-terms" >}})）。
@@ -156,7 +156,7 @@ Marketplace 事件说明了「始终允许」的风险。卫报报道，用户 R
 
 ## 外部的防线：网站、银行、操作系统
 
-- **银行和零售：** 亚马逊上线两周内封堵 Muse，理由之一是智能体不声明身份、获取并存储顾客凭证（[GeekWire：亚马逊屏蔽 Muse]({{< relref "/docs/muse/sources/media/2026-09-20-geekwire-amazon-blocks-muse" >}})）。摩根大通、嘉信和加拿大五大银行以安全风险为由，不让外部智能体转账（[谁在封堵智能体]({{< relref "/docs/muse/sources/media/2026-11-06-who-blocks-agents" >}})）。Muse 的身份识别（Web Bot Auth 签名、11 月改用 muse.ai 签名）见[连接器]({{< relref "/docs/muse/analysis/connectors" >}})。
+- **银行和零售：** 亚马逊上线两周内封堵 Muse，理由之一是智能体不声明身份、获取并存储顾客凭证（[GeekWire：亚马逊屏蔽 Muse]({{< relref "/docs/muse/sources/media/2026-09-20-geekwire-amazon-blocks-muse" >}})）。摩根大通、嘉信和加拿大五大银行以安全风险为由，不让外部智能体转账（[谁在封堵智能体]({{< relref "/docs/muse/sources/media/2026-11-06-who-blocks-agents" >}})）。Muse 的身份识别（Web Bot Auth 签名、11 月改用 muse.ai 签名）见[连接器]({{< relref "/docs/muse/analysis/connectors" >}})。Merkle 黑五前后的信用卡同题购物测试中，银行四次把 Muse 与 Dots 的交易标为疑似欺诈，需人工清除，测试才能继续（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})，未区分是哪个智能体的交易）。
 - **Signal：** 11-20 默认开启截图限制，称此类集成是「生存威胁」，并承认 macOS 无法可靠保护（[Signal 限制截图防读取]({{< relref "/docs/muse/sources/media/2026-11-21-signal-screenshots-block-ai-agents" >}})）。
 - **苹果：** macOS 27.3 beta 2 新增了针对完全磁盘访问的警告屏（[苹果重写 Mac 权限提示]({{< relref "/docs/muse/sources/community/2026-11-19-apple-rewrote-mac-permission-screen" >}})）。
 
@@ -187,6 +187,7 @@ Marketplace 事件说明了「始终允许」的风险。卫报报道，用户 R
 - [路透：Muse 安全事故]({{< relref "/docs/muse/sources/media/2026-11-18-muse-early-safety-mishaps-surface" >}})：路透 11 月内部事故调查。
 - [Signal 限制截图防读取]({{< relref "/docs/muse/sources/media/2026-11-21-signal-screenshots-block-ai-agents" >}})、[Meta 拒绝 FCA 联合测试]({{< relref "/docs/muse/sources/media/2026-11-26-wired-meta-refused-fca-muse-test" >}})：Signal 限制、FCA。
 - [路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})、[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})：零售商阻拦与凭证争议、错选付款卡。
+- [信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})：银行风控把智能体交易标为疑似欺诈。
 
 **社区**
 - [Muse 沙箱剖析]({{< relref "/docs/muse/sources/community/2026-09-01-adwankar-whats-in-a-muse" >}})、[Future Society：Muse 文件审查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})：沙箱与自带文档剖析。

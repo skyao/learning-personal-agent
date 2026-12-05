@@ -2,7 +2,7 @@
 title: "WorkBuddy：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-12-04
+analyzedAt: 2026-12-05
 sourcesUntil: 2026-12-04
 description: >
   WorkBuddy 2026-03-04 正式发布，不设邀请制；国内个人版按积分计费，7 月起分体验版（免费）、标准 99 元、高级 199 元、旗舰 999 元四档，积分与 WorkBuddy Code 共享。10 月底起积分升级为 Buddy One 积分，与腾讯文档、ima、网盘共享；Buddy One VIP 连续包月 700 元，企业旗舰版 198 元/人/月（均据全天候科技）。
@@ -75,10 +75,11 @@ description: >
 
 ## 典型任务消耗多少积分
 
-两篇实测给出了数据点，都是单次测试：
+三篇实测给出了数据点，都是单次测试：
 
 - 掘金作者的视频工作流中，写 4 镜分镜脚本一步消耗 1.56 积分（[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})）。
 - 产品笔记用 Step 5 做 24 节气光影历单文件网页，20 多分钟、80 多积分（[产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}})）。电脑操控每步都要截图交给视觉模型，cxuanAI 称积分消耗「不算低」，没有给数字（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})）。
+- 微笑哥 11-28 在 Mac 上用电脑操控跑完五个办公场景（整理群消息、转发邮件、找附件查 Excel、写日报、查 13 页 PPT），账户从 2,400 积分降到 2,337.01，用掉 62.99 积分；作者称「Buddy 加油站」每天可领 100 积分，这样一天的用量领一次就够（[电脑操控办公五场景实测]({{< relref "/docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office" >}})）。开启电脑操控时的确认框提示它会额外消耗积分（[电脑操控办公五场景实测]({{< relref "/docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office" >}})）。
 - 沃垠AI 把 WorkBuddy 与字节的豆包工作放在一起横评，比较标准档：WorkBuddy 连续包月 70 元、4,000 积分，豆包工作 68 元、9,000 额度。逐项消耗（WorkBuddy 积分对豆包工作额度）：小说 4.75 对 2.27，海报 35.62 对 12.7，群聊信息图 8.49（含返工）对免费，票房调研报告 8.93 对免费，SVG 卡片 210 对 300.9，3D 场景 401 对 428（[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})）。两家的积分与额度单位不同，作者的比较是按各自套餐额度的比例看的。
 
 4,000 积分与帮助中心标准版的 2,000 基础加 2,000 加赠一致（[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})）。
@@ -115,4 +116,4 @@ description: >
 
 - 官方：[帮助：价格]({{< relref "/docs/workbuddy/sources/official/2026-09-24-help-pricing" >}})（价目表、过渡规则）、[帮助：积分]({{< relref "/docs/workbuddy/sources/official/2026-10-09-help-credits" >}})（积分规则、企业版有效期）、[帮助：Buddy One 权益]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-benefits" >}})（Buddy One VIP）、[帮助：Buddy One 积分]({{< relref "/docs/workbuddy/sources/official/2026-10-28-help-buddy-one-credits" >}})（共享积分规则、各档积分）、[帮助：模型配置]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-model" >}})（自定义模型费用）、[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})（发布、海外版、计费功能）、[帮助：助理接入指南]({{< relref "/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide" >}})（渠道的账号要求）
 - 媒体：[IT之家：Hy4 flash 限免延期]({{< relref "/docs/workbuddy/sources/media/2026-11-30-ithome-hy4-flash-free-extension" >}})（Hy4 flash 限免延期）、[全天候科技]({{< relref "/docs/workbuddy/sources/media/2026-10-30-quantianhoukeji-buddy-one-integration" >}})（VIP 与企业版价格）、[IT之家：致歉与返还]({{< relref "/docs/workbuddy/sources/media/2026-11-09-workbuddy-apology-discount-refund" >}})（致歉返还）、[IT之家：国际版 Gemini 4 Carbon]({{< relref "/docs/workbuddy/sources/media/2026-11-16-workbuddy-international-gemini-4-carbon" >}})（国际版 Pro 计划）、[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})（Buddy One 的另一种说法）
-- 社区：[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信试用）、[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})（与豆包工作的价格与消耗对比）、[产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}})（Step 5 倍率与消耗）、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})（电脑操控的消耗）、[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})（单步积分消耗）
+- 社区：[数智奔流企业微信实测]({{< relref "/docs/workbuddy/sources/community/2026-10-19-shuzhibenliu-wecom-hands-on" >}})（企业微信试用）、[沃垠AI横评豆包工作]({{< relref "/docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao" >}})（与豆包工作的价格与消耗对比）、[产品笔记：Step 5 上线实测]({{< relref "/docs/workbuddy/sources/community/2026-12-01-chanpinbiji-step5-hands-on" >}})（Step 5 倍率与消耗）、[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})、[电脑操控办公五场景实测]({{< relref "/docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office" >}})（电脑操控的消耗）、[掘金：自动化工作流实测]({{< relref "/docs/workbuddy/sources/community/2026-11-07-workbuddy-automation-workflow-video" >}})（单步积分消耗）

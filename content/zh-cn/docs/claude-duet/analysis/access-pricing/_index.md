@@ -2,8 +2,8 @@
 title: "Claude Duet：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   Claude Duet 仍是候补名单制的研究预览，开放范围从美国扩到印度、印度尼西亚、巴西、日本（截至 2026-12-01 的帮助文档），Team 套餐已可开启；不另收费，但后台工作与聊天、Claude Code 共用套餐限额，实测中消耗很快，官方先后用限额重置和美国用户每周 500 美元的推广额度补偿。
 ---
@@ -13,7 +13,7 @@ description: >
 - 开放范围在 11 月下旬扩大：10-21 发布时只对美国的 Pro、Max、Ultra 订阅者开放候补名单；11-25 起扩到印度，据第三方转述截至 12-01 的帮助文档，适用国家为美国、印度、印度尼西亚、巴西、日本。仍是研究预览，仍要候补名单邀请，免费档不能用。
 - Team 的状态各资料说法不一：产品页 FAQ 仍写 Team 与 Enterprise「尚未包含」；官方推广额度条款（11-23）却把 Team 列为合格套餐，并提到「之后才开启 Claude Duet 的 Team」；BusinessLine 称印度 Team 公开测试、企业私有测试。可以确定的是 Team 管理员至少在美国已能开启 Duet，Enterprise 仍不在范围内。
 - 研究预览期间不另收费，入门成本仍是 Claude Pro 每月 20 美元。代价在用量：Duet 没有自己的额度，晨报、巡检、任务与聊天、Claude Code 共用五小时和每周限额。实测中消耗很快：有用户第一天用掉 Pro 每周额度约 75%，有用户头两天用光会话限额。
-- 官方的补偿手段换了几轮：先是每人一次限额重置（11-30 到期），11 月上旬改为 Pro 三次、Max 与 Ultra 各一次（12-15 到期），之后有用户的重置次数又被加到四次；11-23 起，名单内的美国用户在 12-31 前每周获得 500 美元推广额度（总额最多 3,000 美元），按标准 API 费率计，先于套餐限额扣除。
+- 官方的补偿手段换了几轮：先是每人一次限额重置（11-30 到期），11 月上旬改为 Pro 三次、Max 与 Ultra 各一次（12-15 到期），之后有用户的重置次数又被加到四次；11-23 起，名单内的美国用户每周获得 500 美元推广额度，按标准 API 费率计，先于套餐限额扣除；推广期原定至 12-31、总额最多 3,000 美元，12-04 收集时帮助页已改为延至 2027-01-08、总额最多 3,500 美元。
 - 官方仍没有公布研究预览之后的定价，也没有公布每档能跑多少任务。第三方评分把 Duet 的「价格与准入」列为几款常驻智能体中最差的一档。
 
 ## 开放范围：从美国扩到五个国家
@@ -25,7 +25,7 @@ description: >
 | 2026-11-25（周三） | 扩到印度：Pro、Max、Ultra 用户经候补名单，Team 公开测试，企业客户私有测试（媒体报道） | [Duet 印度上线]({{< relref "/docs/claude-duet/sources/media/2026-11-25-businessline-duet-india-team-beta" >}}) |
 | 截至 2026-12-01 | 帮助文档的适用国家为美国、印度、印度尼西亚、巴西、日本，适用套餐 Pro、Max、Ultra；作者 11-29 查询时还没有写日本 | [note.com：语音实务 14/17]({{< relref "/docs/claude-duet/sources/community/2026-12-01-duet-voice-office-test-14-17" >}})（转述帮助文档） |
 
-Chase Keating 称 Duet「在 25 日前后新增了四个国家」（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）；Toolcolumn 的套餐对照表 12-02 核对时也写五国候补（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。资料库中的帮助文档快照（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})）早于这次扩展，仍写仅限美国；五国的说法来自第三方转述，没有官方页面原文。
+Chase Keating 称 Duet「在 25 日前后新增了四个国家」（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）；Toolcolumn 的套餐对照表 12-02 核对时也写五国候补（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。资料库中的帮助文档快照（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})）早于这次扩展，仍写仅限美国；五国的说法来自第三方转述，没有官方页面原文。AI Explained 12-03 核查时据 Anthropic 帮助页写 Duet 在五个国家邀请制研究预览，随 Pro、Max、Ultra 提供并消耗套餐限额（[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})）；Top5Apps 12-04 版仍写「美国候补名单」预览（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），与五国说法不一致，应是没有跟上 11 月下旬的扩展。
 
 印度的个例：Kushal Banda 称 Duet 11-25 在印度开放后不久就拿到访问（[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})）；Jovin 用印度的 Pro 账号加入候补名单，没有美国账单地址、没用 VPN 也获得了邀请（[Jovin：重置 1 到 4 次]({{< relref "/docs/claude-duet/sources/community/2026-12-02-jovin-duet-usage-resets" >}})）。BusinessLine 引 Anthropic 称，Duet 会引起印度创始人、运营者、顾问和小企业主的共鸣（[Duet 印度上线]({{< relref "/docs/claude-duet/sources/media/2026-11-25-businessline-duet-india-team-beta" >}})）。
 
@@ -74,11 +74,11 @@ Kushal Banda 认为，对用 Claude 写代码的人，共用额度「才是真�
 
 到期日 12-15 与 12-16 相差一天，可能是时区或核查时间不同。Jovin 称 Anthropic 不保证每位候补名单用户都有额外重置（[Jovin：重置 1 到 4 次]({{< relref "/docs/claude-duet/sources/community/2026-12-02-jovin-duet-usage-resets" >}})）。
 
-## 美国用户的推广额度（2026-11-23 至 12-31）
+## 美国用户的推广额度（2026-11-23 至 2027-01-08）
 
-官方帮助文档 11-23 公布了一项只面向美国的推广额度（[帮助：推广额度]({{< relref "/docs/claude-duet/sources/official/2026-11-23-help-promotional-credit" >}})）：
+官方帮助文档 11-23 公布了一项只面向美国的推广额度（[帮助：推广额度]({{< relref "/docs/claude-duet/sources/official/2026-11-23-help-promotional-credit" >}})）。条款有过一次延长：11-23 版写推广至 2026-12-31、总额最多 3,000 美元；12-04 收集时帮助页顶部新增更新说明，称推广「将于太平洋时间 2027 年 1 月 8 日晚上 11:59 结束，而不是 2026 年 12 月 31 日」，总额最高 3,500 美元，每周 500 美元不变；页面没有标注更新日期（[帮助：推广额度]({{< relref "/docs/claude-duet/sources/official/2026-11-23-help-promotional-credit" >}}) 及其收录说明）。下列条款按 12-04 版：
 
-- 金额：每周 500 美元，总额最多 3,000 美元；总额按已用掉的计，晚开始或某周没用完可能拿不到全额；未用完的每周失效、不累积，最后一周保留到 12-31。周次按用户自己的每周重置周期。
+- 金额：每周 500 美元，总额最多 3,500 美元；总额按已用掉的计，晚开始或某周没用完可能拿不到全额；未用完的每周失效、不累积，最后一周保留到太平洋时间 2027-01-08 23:59。周次按用户自己的每周重置周期。
 - 资格：11-23 太平洋时间零点名单关闭前，同时拥有 Duet 和付费套餐的美国账号；个人套餐按账单国家，Team 按备案的账单国家。包含 Pro、Max、Ultra 与 Team，不含 Enterprise；政府及公共部门 Team、Anthropic 员工不符合。名单关闭后任何人都不能再加入。
 - 范围：Duet 内的大部分工作，包括 Duet 自己任务中的编码，按标准 API 费率计；不覆盖 Cowork 会话、Duet 发起的 Claude Code 会话、fast mode、Claude Fable、需用量额度的长上下文。
 - 顺序：先于套餐限额使用，每周额度用完后改用套餐限额；这项额度「绝不会开启用量额度」。
@@ -101,7 +101,7 @@ Kushal Banda 认为，对用 Claude 写代码的人，共用额度「才是真�
 - 研究预览结束后的定价；是否单独收费或设专门档位。
 - 帮助文档五国开放的原文与生效日期；印度 Team 公开测试、企业私有测试的官方说明；产品页 FAQ 与推广额度条款对 Team 的不同说法。
 - 每档套餐能支撑多少晨报、巡检和任务的官方数据（目前只有用户自报）。
-- 推广额度的实际使用情况；12-31 之后的安排。
+- 推广额度的实际使用情况、延长的原因；2027-01-08 之后的安排。
 - 美国以外地区是否有推广额度或其他补偿。
 
 ## 主要资料
@@ -109,3 +109,4 @@ Kushal Banda 认为，对用 Claude 写代码的人，共用额度「才是真�
 - 官方：[帮助：推广额度]({{< relref "/docs/claude-duet/sources/official/2026-11-23-help-promotional-credit" >}})（推广额度条款、Team 资格）、[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})（准入条件、用量、重置）、[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})（可用性取决于套餐与国家）、[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})、[发布说明]({{< relref "/docs/claude-duet/sources/official/2026-10-21-relnotes-claude-duet-research-preview" >}})
 - 媒体：[Duet 印度上线]({{< relref "/docs/claude-duet/sources/media/2026-11-25-businessline-duet-india-team-beta" >}})（印度上线、Team 测试）、[The Verge 一周实测]({{< relref "/docs/claude-duet/sources/media/2026-11-13-theverge-claude-duet-hands-on" >}})、[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})（企业 IT 视角）
 - 社区：[note.com：语音实务 14/17]({{< relref "/docs/claude-duet/sources/community/2026-12-01-duet-voice-office-test-14-17" >}})（五国、Team 口径不一）、[Jovin：重置 1 到 4 次]({{< relref "/docs/claude-duet/sources/community/2026-12-02-jovin-duet-usage-resets" >}})（印度注册、重置 1 到 4 次）、[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})（用量自报）、[Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}})、[Zapier 上手实测]({{< relref "/docs/claude-duet/sources/community/2026-11-04-zapier-what-is-claude-duet" >}})、[找找AI：一周邮箱]({{< relref "/docs/claude-duet/sources/community/2026-11-20-zhaozhaoai-duet-email-week" >}})（用量个例）、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})（评分）、[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})、[Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})、[Alarcon：第一天]({{< relref "/docs/claude-duet/sources/community/2026-10-29-chris-alarcon-first-day" >}})、[DEV：先开口的控制权]({{< relref "/docs/claude-duet/sources/community/2026-11-14-devto-claude-duet-control" >}})、[TechRounder：信息防火墙]({{< relref "/docs/claude-duet/sources/community/2026-10-22-claude-duet-information-firewall" >}})
+- 2026-12-05 补充：[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})（12-03 核查的五国口径）、[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})（12-04 版仍写美国候补名单）；[帮助：推广额度]({{< relref "/docs/claude-duet/sources/official/2026-11-23-help-promotional-credit" >}}) 12-04 原文更新（推广延长、总额上调）。
