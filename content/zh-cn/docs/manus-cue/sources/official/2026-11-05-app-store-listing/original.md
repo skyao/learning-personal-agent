@@ -1,5 +1,5 @@
 来源：https://apps.apple.com/us/app/cue-by-manus/id6808613358
-取文：2026-12-04，直接下载（美国区）；取应用介绍正文、Information 栏和 In-App Purchases 列表；版本记录只记最新版本号（26.19.9），评分、评论、App Privacy 栏未取
+取文：2026-12-05，直接下载（美国区）；取应用介绍正文、Information 栏和 In-App Purchases 列表；版本记录只记最新版本号（26.19.10），评分、评论、App Privacy 栏未取
 
 Cue has its own identity and can use the apps you authorize to help with everyday tasks, online and in person. From choosing a coffee and planning a trip to organizing your day and helping you learn, Cue can be there to lend a hand.
 
@@ -31,14 +31,14 @@ Have Cue put together your daily agenda, help prepare a weekly shopping list, or
 
 Cue currently requires an invitation code. You can create an account for free and enter your code after signing in. Once you have access, Plus membership is included at no charge.
 
-Privacy Policy: https://manus.im/privacy
+Privacy Policy: https://cue.im/privacy
 
-Terms of Use: https://manus.im/terms
+Terms of Use: https://cue.im/terms
 
 ## Information
 
 - **Seller**: BUTTERFLY EFFECT PTE. LTD.
-- **Size**: 310.3 MB
+- **Size**: 314 MB
 - **Category**: Productivity
 - **Compatibility**: Requires iOS 18.0 or later.
   - iPhone
@@ -58,11 +58,11 @@ Terms of Use: https://manus.im/terms
 
 - US Phone Number: $9.99
 - Cue Plus: $20.00
+- Hong Kong Phone Number: $9.99
 - Cue Pro: $100.00
 - US Phone Number: $9.99
-- Hong Kong Phone Number: $9.99
+- Cue Max: $200.00
 - Cloud Computer: $39.00
 - Israel Phone Number: $9.99
+- UK Phone Number: $9.99
 - Singapore Phone Number: $9.99
-- US Phone Number: $9.99
-- Cloud Computer: $65.00
