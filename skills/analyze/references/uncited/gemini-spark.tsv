@@ -1,3 +1,4 @@
 # 已读、有意不引用的资料（inventory.py --new 据此排除）。列：路径、记录日期、说明
 /docs/industry/sources/community/2026-10-28-pmjiutong-what-is-personal-agent	2026-11-13	2026-11-13 初次分析时已读，页面未引用：只在产品列表和云端运行一句中提及 Spark，内容已被官方资料覆盖
 /docs/industry/sources/community/2026-12-01-personal-agent-eight-assistants	2026-12-04	2026-12-04 增量更新时已读，页面未引用：对 Gemini Task 只有「结合个人信息和应用推进任务」「本机浏览需在线」一两句概括，已被官方与实测资料覆盖
+/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026	2026-12-05	2026-12-05 增量更新时已读，对 Spark 只复述官方（六国免费、190 个国家和地区、60+ 应用），Enterpret 榜单未给 Spark 数字

@@ -4,7 +4,9 @@
 
 **当前计划**（用户 2026-11-30 决定）：先把全部 12 个产品按现有资料增量更新完（各开一个会话，`--new` 为 0 篇），再开始主题维度（一个主题一个会话）。主题维度此前从未做过，`content/zh-cn/analysis/` 下还没有主题页。2026-11-30 各产品 `--new` 篇数：gemini-spark 22、claude-duet 21、instinct 19、dots 18、lingguang 16、workbuddy 15、muse 15、manus-cue 10、microsoft-autopilot 9、today 7、poke 7、grok-bot 6；收集仍在进行，开工时重新数。2026-12-05 dots 增量（只有 UseWhichTool 13 款对照 1 篇）时连同 claude-duet、gemini-spark 一并更新后，12 个产品的 `--new` 全部为 0；top5apps 12-04 重收（Tasks 190 国免费、Muse 英美加）经核对，gemini-spark、muse 页面已有一手出处、引用处的排名评分未变，不用改。
 
-**2026-12-05 更新**：12-04 收进的 10 篇新资料（3 篇多产品横评与 7 篇单产品资料），以及 Duet 推广额度页、top5apps 横评的原文更新，已在一个会话里补进 muse、dots、grok-bot、instinct、workbuddy、gemini-spark、claude-duet 的分析页；manus-cue、microsoft-autopilot、poke 只涉及 OpenAssistant 横评，记入 uncited。此时 12 个产品 `--new` 均为 0，产品维度完成，下一步开始主题维度。遗留：dots 的 channels 页正文、总览「整体架构」段与 Mermaid 图仍按 11-28 前的官方文档写 Teams（多篇官方文档的收录说明记载 11-28 起已删去 Teams），这次只在「不一致的说法」里加了一条，下次改 dots 时整理。
+**2026-12-05 更新**：12-04 收进的 10 篇新资料（3 篇多产品横评与 7 篇单产品资料），以及 Duet 推广额度页、top5apps 横评的原文更新，已在一个会话里补进 muse、dots、grok-bot、instinct、workbuddy、gemini-spark、claude-duet 的分析页；manus-cue、microsoft-autopilot、poke 只涉及 OpenAssistant 横评，记入 uncited。此时 12 个产品 `--new` 均为 0，产品维度完成，下一步开始主题维度。
+
+**2026-12-05 第二次更新**：12-05 收进的 7 篇中文 industry 社区文章（亨利笔记、小易拆解、具体深刻、鲸选AI、山泥菌、Alpha Flow、王安江）在一个会话里补进 9 个产品的分析页（改 42 页）；gemini-spark、microsoft-autopilot 没有新事实，记入 uncited。12 个产品 `--new` 均为 0。这批多为转述，一手内容只有鲸选AI 对灵光与 Today 的同题实测和山泥菌的 Instinct、Muse 使用自述；新增的 Enterpret 11-29 样本、WorkBuddy 日活与收入、Grok Bot 周用户数等都只有转引，原文缺口已记入下表。Anthropic「Building always-on agents」（12-05 收、已翻译，products 为空）留给主题维度。遗留：dots 的 channels 页正文、总览「整体架构」段与 Mermaid 图仍按 11-28 前的官方文档写 Teams（多篇官方文档的收录说明记载 11-28 起已删去 Teams），这次只在「不一致的说法」里加了一条，下次改 dots 时整理。
 
 ## 产品维度
 
@@ -12,16 +14,16 @@
 
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| muse | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 11-28 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
-| dots | 12-04 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-03 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
-| claude-duet | 12-04 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | — | 12-03 | — | 12-04 | — | 12-04 |
-| grok-bot | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
-| manus-cue | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
-| lingguang | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 | 12-03 | — | 12-03 | 12-03 | 12-03 |
-| today | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
+| muse | 12-05 | 12-03 | 12-04 | 12-05 | 12-05 | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-05 | 12-05 | 12-05 |
+| dots | 12-05 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-03 | 12-03 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
+| claude-duet | 12-05 | 12-03 | 12-03 | 12-05 | 12-03 | 12-03 | — | — | 12-03 | — | 12-05 | — | 12-05 |
+| grok-bot | 12-05 | 12-04 | 12-04 | 12-05 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
+| manus-cue | 12-05 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-05 | 12-04 |
+| lingguang | 12-05 | 12-03 | 12-05 | 12-05 | 12-05 | 12-03 | — | 12-03 | 12-05 | — | 12-03 | 12-03 | 12-05 |
+| today | 12-05 | 12-04 | 12-05 | 12-05 | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 | 12-05 |
 | gemini-spark | 12-04 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-04 | 12-04 | — | 12-04 |
-| instinct | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
-| workbuddy | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
+| instinct | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-05 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
+| workbuddy | 12-05 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-04 |
 | microsoft-autopilot | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | poke | 12-02 | — | — | 11-29 | 11-09 | 11-29 | — | — | 11-28 | — | 11-29 | 11-29 | 11-29 |
 
@@ -213,6 +215,14 @@
 | 2026-12-05 | workbuddy | 电脑操控的成功率；Windows 上的计时与积分消耗 | /docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office |
 | 2026-12-05 | gemini-spark | Google 12-02 Tasks 全球扩展的官方公告原文（AI Explained 引的 X 帖未收） | /docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai |
 | 2026-12-05 | claude-duet | 推广额度延长的官方说明与生效日期；2027-01-08 之后的安排 | /docs/claude-duet/sources/official/2026-11-23-help-promotional-credit |
+| 2026-12-05 | grok-bot | Bloomberg 周用户 41.8 万的报道原文；MarketWatch 关于 SpaceX 第三季度电话会（付费周用户 80 万）的报道或电话会原文 | /docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte |
+| 2026-12-05 | grok-bot | 事件触发「94% 降幅」HR 收件示例的官方原文 | /docs/industry/sources/community/2026-12-04-personal-agent-business-depth |
+| 2026-12-05 | grok-bot、claude-duet、dots、muse | Enterpret Feedback Bench 11-29 版原始榜单（声量、Customer Love 计分方法、虚假完成「用户周」明细），目前只有 Alpha Flow 转引 | /docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026 |
+| 2026-12-05 | instinct | The Information 2026-09-15 用户规模报道原文（「用户超 10 万」的一手出处）；Dealroom「Personal AI agents are back」（2026-09-30）原文，约 14 亿美元计入哪几轮 | /docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte |
+| 2026-12-05 | workbuddy | 腾讯 2026 年第三季度业绩公告及业绩电话会纪要（11-18），日活超 1000 万、年化毛收入超 5 亿美元的原文与口径 | /docs/industry/sources/community/2026-12-04-personal-agent-business-depth |
+| 2026-12-05 | muse | 「明年成本效率提升 10 倍以上」与每日电话数（Power 10 / Maximum 20）的一手出处；Similarweb 日活峰值 1024 万的报告；「AI产品榜·应用榜」83.10% 的出处与指标；Visa Agentic Commerce Benchmark 原文；「50% 站内广告位」「22 天 500 万下载」的原始报道 | /docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown、/docs/industry/sources/community/2026-12-04-personal-agent-business-depth、/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao、/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026 |
+| 2026-12-05 | today | 天使轮金额与时间、阶跃星辰是否在投资方中、2 亿美元是首轮还是累计；下架后各平台各地区能否安装；推送能否关闭；国内版 36 项连接器清单与可用性 | /docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte、/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao、/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown |
+| 2026-12-05 | lingguang | 「安全凭证储存」要填的是什么密钥、与 APASS 的关系，瑞幸连接器能否下单；鲸选AI 实测的日期与灵光版本，高德走哪种连接方式 | /docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao |
 
 ## 分析中发现的资料页问题
 
@@ -393,3 +403,6 @@
 | 2026-12-05 | /docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog | frontmatter 没有 basedOn，但收录说明写明底稿为 Commercetools 11-23 新闻稿（PR Newswire），原文 DXL 高管引语注明「said in a statement」，属二手报道 | 待收集一侧处理：建议补 basedOn（Commercetools 2026-11-23 新闻稿）与 basedOnUrl（原文第 6 行的 PR Newswire 链接） |
 | 2026-12-05 | /docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office | 摘要与保留理由把日报「0 条已完成、36 条缺少完成记录」当作产品局限，原文第 304 行写明「因为是我模拟测试」；另原文找附件一节写「约 10 分钟」，文末提醒写「约 16 分钟」，摘要未引用该耗时 | 待收集一侧处理：建议摘要注明日报 0/36 是作者模拟测试所致；耗时前后不一是原文如此，摘要未引用，无需改 |
 | 2026-12-05 | /docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp | products 只列 instinct，原文 Muse 出现 7 次，含「Instinct、Muse 与 ChatGPT 对照」一节（Muse 12-03 巴西上线、R$86 与 R$429 两档付费、24 家合作品牌）；该节为转述，编辑部只实测 Instinct | 无需改：Muse 部分是对照性转述，巴西上线已有官方资料（/docs/muse/sources/official/2026-12-03-muse-brazil-launch）；汇率换算（1 美元兑 5.69 雷亚尔）为原文自带，AI 协助声明收录说明已写明 |
+| 2026-12-05 | /docs/industry/sources/community/2026-12-04-personal-agent-business-depth | products 列 workbuddy、lingguang 依据偏弱：WorkBuddy 正文只出现 1 次（但为腾讯三季报日活与收入数字，workbuddy 商业页已引用），灵光 3 次为转述公开实测 | 无需改：有实质内容，保留 |
+| 2026-12-05 | /docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent | 正文另评价了 Duet、dot、Grok Bot（「已弃用」「备用」），products 未列；三者都只一句个人评价 | 无需改：一句带过，不列合理 |
+| 2026-12-05 | /docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown | 多处「据报道」未点名媒体（Grok Bot 价格档与越权事件、Autopilot 扣 Credits、Today 推送与连接器）；所述 Today 约采访、飞书 10 天两个案例即品玩与极客公园已收实测；Cue「iOS 还在等审核」已过时 | 待收集一侧判断是否在收录说明中注明 |
