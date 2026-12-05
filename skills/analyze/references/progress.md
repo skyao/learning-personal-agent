@@ -37,7 +37,7 @@
 | connectors | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页（折叠后约 160 KB）与 36 篇 industry 资料（29 篇带「连接器」标签，另 7 篇按 MCP、连接器等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，43 条成立 5 条 |
 | channels | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品交互渠道页（折叠后只读 description、概要与小节标题约 24 KB，需要时打印个别小节）与 24 篇 industry 资料（7 篇带「交互渠道」标签，另 17 篇按 iMessage、WhatsApp、短信、电话、邮箱等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，19 条成立 3 条 |
 | devices | 完成 | 2026-12-05 | 全部 12 个（6 个有设备页，其余 6 个只有总览一两句） | 读 6 个产品设备页（折叠后约 66 KB，先只读 description、概要与小节标题）与 6 个总览中的设备说明，另读 18 篇 industry 资料（4 篇带「设备」标签，另 14 篇按眼镜、手表、硬件、可穿戴、CarPlay 等关键词补查，排除只命中「机器人」的；2 个 Sonnet 子 agent 提取，156 条）；子 agent 标出的资料页问题主对话直接核对，成立 3 条 |
-| models | 完成 | 2026-12-05 | 全部 12 个（Claude Duet、Manus Cue、Poke 只有总览一两句） | 读 9 个产品模型页（折叠后只读 description、概要与小节标题，需要时打印个别小节）与 3 个产品总览的模型一行；28 篇 industry 资料（5 篇带「模型」标签，另 23 篇按模型名、路由、基准等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，25 条全不成立 |
+| models | 完成 | 2026-12-05 | 全部 12 个（Claude Duet、Manus Cue、Poke 只有总览一两句） | 读 9 个产品模型页（折叠后只读 description、概要与小节标题，需要时打印个别小节）与 3 个产品总览的模型一行；28 篇 industry 资料（5 篇带「模型」标签，另 23 篇按模型名、路由、基准等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，25 条全不成立；同日补入 ShellBench 12 月版（12-05 收集，待翻译，数字据原文）：19 个模型，前五名模型间差距 7.9 小于框架间 9.6 |
 | security | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品安全页（只读 description、概要与小节标题，约 30 KB）与 54 篇 industry 资料（45 篇带「安全」标签，另 9 篇按提示注入、凭证、审批等关键词补查；5 个 Sonnet 子 agent 提取，合并后非 products 小节约 78 KB）；资料页问题另由 1 个 Sonnet 子 agent 核对，64 条成立 4 条 |
 | privacy | | | | |
 | access-pricing | | | | |
