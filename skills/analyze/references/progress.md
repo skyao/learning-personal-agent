@@ -4,20 +4,22 @@
 
 **当前计划**（用户 2026-11-30 决定）：先把全部 12 个产品按现有资料增量更新完（各开一个会话，`--new` 为 0 篇），再开始主题维度（一个主题一个会话）。主题维度此前从未做过，`content/zh-cn/analysis/` 下还没有主题页。2026-11-30 各产品 `--new` 篇数：gemini-spark 22、claude-duet 21、instinct 19、dots 18、lingguang 16、workbuddy 15、muse 15、manus-cue 10、microsoft-autopilot 9、today 7、poke 7、grok-bot 6；收集仍在进行，开工时重新数。2026-12-05 dots 增量（只有 UseWhichTool 13 款对照 1 篇）时连同 claude-duet、gemini-spark 一并更新后，12 个产品的 `--new` 全部为 0；top5apps 12-04 重收（Tasks 190 国免费、Muse 英美加）经核对，gemini-spark、muse 页面已有一手出处、引用处的排名评分未变，不用改。
 
+**2026-12-05 更新**：12-04 收进的 10 篇新资料（3 篇多产品横评与 7 篇单产品资料），以及 Duet 推广额度页、top5apps 横评的原文更新，已在一个会话里补进 muse、dots、grok-bot、instinct、workbuddy、gemini-spark、claude-duet 的分析页；manus-cue、microsoft-autopilot、poke 只涉及 OpenAssistant 横评，记入 uncited。此时 12 个产品 `--new` 均为 0，产品维度完成，下一步开始主题维度。遗留：dots 的 channels 页正文、总览「整体架构」段与 Mermaid 图仍按 11-28 前的官方文档写 Teams（多篇官方文档的收录说明记载 11-28 起已删去 Teams），这次只在「不一致的说法」里加了一条，下次改 dots 时整理。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
 
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| muse | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 11-28 | 12-03 | 12-04 | 12-04 | 12-04 | 12-03 |
-| dots | 12-04 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 |
-| claude-duet | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | — | 12-03 | — | 12-03 | — | 12-04 |
-| grok-bot | 12-04 | 12-04 | 12-03 | 12-03 | 12-04 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
+| muse | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 12-03 | 12-04 | 11-28 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
+| dots | 12-04 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-03 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
+| claude-duet | 12-04 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | — | 12-03 | — | 12-04 | — | 12-04 |
+| grok-bot | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | manus-cue | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | lingguang | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | — | 12-03 | 12-03 | — | 12-03 | 12-03 | 12-03 |
 | today | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
-| gemini-spark | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-04 | 12-04 | — | 12-04 |
+| gemini-spark | 12-04 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-04 | 12-04 | — | 12-04 |
 | instinct | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | workbuddy | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | microsoft-autopilot | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
@@ -204,6 +206,13 @@
 | 2026-12-05 | microsoft-autopilot | 「Scout 约 5 万周活」「数千名员工」的统计口径；2027 年初部署指南 | BRK202 口述；/docs/microsoft-autopilot/sources/official/2026-11-19-autopilot-personal-agent-era-inside-track |
 | 2026-12-05 | dots | Plus 全量推出何时完成：12-02 官方博客写「全球」，帮助中心 12-03 仍称 Plus「仍在逐步推出」 | /docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool；官方帮助中心后续更新 |
 | 2026-12-05 | gemini-spark | 六国以外各地区使用任务需要哪个套餐：帮助页（12-03）不写套餐，订阅页在 Ultra 下列「抢先使用 Tasks in Gemini 等高级功能（限部分国家）」 | /docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool；Google 订阅页、帮助页后续版本 |
+| 2026-12-05 | muse | Merkle 节日购物研究报告原文：Muse 与 Dots 各自的订单、金额、下单零售商与评分细则；经电商平台接入的商品目录（如 DXL）是否开放 Muse 内结账 | /docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test、/docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog |
+| 2026-12-05 | dots | Teams 是否已撤下（官方未说明）；Plus 与 Pro 的具体每日额度；活动视图上线时间 | /docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise |
+| 2026-12-05 | grok-bot | Latent Space 访谈的音频或文字稿（未存档）；Lauren Tan CODE 演讲中的回滚率与性能数字 | /docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0 |
+| 2026-12-05 | instinct | 等候名单的时限与放行规则、邀请名额为何因账号而异；隐私政策所述手机应用的发布时间；WhatsApp 接入的技术渠道 | /docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp |
+| 2026-12-05 | workbuddy | 电脑操控的成功率；Windows 上的计时与积分消耗 | /docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office |
+| 2026-12-05 | gemini-spark | Google 12-02 Tasks 全球扩展的官方公告原文（AI Explained 引的 X 帖未收） | /docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai |
+| 2026-12-05 | claude-duet | 推广额度延长的官方说明与生效日期；2027-01-08 之后的安排 | /docs/claude-duet/sources/official/2026-11-23-help-promotional-credit |
 
 ## 分析中发现的资料页问题
 
@@ -377,3 +386,10 @@
 | 2026-12-05 | /docs/today/sources/media/2026-11-29-ifeng-today-app-store-removal | 收录说明写「说明此次下架针对国内主要应用商店、且为陆续进行」，依据只是美国区 iTunes 11-29 仍返回 1.28.0，属收集者推断；通知原文只说「主要应用商店」，未区分国内版与国际版 | 2026-12-05 收录说明改为「推测」口吻，并注明通知原文未区分国内版与国际版 |
 | 2026-12-05 | /docs/microsoft-autopilot/sources/official/2026-12-03-five-tips-building-ai-agent-workflows | 内容摘要写「部署两个月后出现 token 消耗超预期」，原文为「Two months into his work with agents」（正文译作「在使用智能体两个月后」），指开始用智能体两个月，不是 Autopilot 部署两个月；Lam 何时迁入 Autopilot 文中未给出 | |
 | 2026-12-05 | /docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-get-started | tags 只有运行环境、交互渠道、持续执行；12-03 改写后「先决条件」一节列出工作账户、Copilot 许可证、Frontier、支出策略与 OneDrive 前提，可补「开放与价格」（次要） | |
+| 2026-12-05 | /docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps | 12-04 版原文自身前后不一：排名表与 Muse 小节已改为「美国、加拿大、英国」「每周使用上限」，Muse 缺点仍写「仅限美国与加拿大」，FAQ 仍写「每周 1 亿 tokens」；Dots 条目仍写「仅限 Pro」；Claude 小节写 Duet「预览版，美国候补名单」，与 11-25 起五国开放的第三方转述（AI Explained 12-03 核查）不符。收录说明只记了 11 月版的 Muse、Dots 问题 | 待收集一侧处理：建议收录说明补一句 12-04 版的残留旧句（Muse 缺点与 FAQ、Dots「仅限 Pro」、Duet「美国候补名单」），照录原文 |
+| 2026-12-05 | /docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai | 标「实测评测」，收录说明自己写明是案头对照、表格按 12-03 官方文档填写、未见实测过程，站点声明 AI 协助起草；文中「Try the same task」一节只是建议读者自测的方案 | 待收集一侧处理：建议去掉「实测评测」（先例：2026-11-13 dots-muse-grok-bot-duet-costs 一文因只依据厂商文档删去该标签） |
+| 2026-12-05 | /docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant | 标「实测评测」，实为发布方博客的案头对照（文末约 40 个来源，未见实测；发布方自家产品在列，收录说明已写明）；收录说明称 12-02 复核后价格与可用性已更新，但 Gemini 条目（对照表与正文）仍写 Spark「测试版；需要 Google AI Pro 或 Ultra 订阅」，与 11-17 六国免费、12-02 扩至 190 个国家和地区不符；Poke「一位评测者发现可靠性不稳定」未注出处 | 待收集一侧处理：建议去掉「实测评测」；收录说明加注 Gemini 条目未随复核更新，照录原文 |
+| 2026-12-05 | /docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant | products 列 microsoft-autopilot 依据弱：原文只出现 1 次（Perplexity Computer 段末一句「Scout（已更名 Autopilot）11-17 以有限的美国 Frontier 预览向 Microsoft 365 组织开放」），所述事实 Autopilot 分析页已有官方出处 | 待收集一侧处理：建议去掉 microsoft-autopilot（与 2026-11-28 用量对照一文的处理同理，只是这里有 1 次而非 0 次，请收集一侧判断） |
+| 2026-12-05 | /docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog | frontmatter 没有 basedOn，但收录说明写明底稿为 Commercetools 11-23 新闻稿（PR Newswire），原文 DXL 高管引语注明「said in a statement」，属二手报道 | 待收集一侧处理：建议补 basedOn（Commercetools 2026-11-23 新闻稿）与 basedOnUrl（原文第 6 行的 PR Newswire 链接） |
+| 2026-12-05 | /docs/workbuddy/sources/community/2026-11-28-weixiaoge-computer-use-office | 摘要与保留理由把日报「0 条已完成、36 条缺少完成记录」当作产品局限，原文第 304 行写明「因为是我模拟测试」；另原文找附件一节写「约 10 分钟」，文末提醒写「约 16 分钟」，摘要未引用该耗时 | 待收集一侧处理：建议摘要注明日报 0/36 是作者模拟测试所致；耗时前后不一是原文如此，摘要未引用，无需改 |
+| 2026-12-05 | /docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp | products 只列 instinct，原文 Muse 出现 7 次，含「Instinct、Muse 与 ChatGPT 对照」一节（Muse 12-03 巴西上线、R$86 与 R$429 两档付费、24 家合作品牌）；该节为转述，编辑部只实测 Instinct | 无需改：Muse 部分是对照性转述，巴西上线已有官方资料（/docs/muse/sources/official/2026-12-03-muse-brazil-launch）；汇率换算（1 美元兑 5.69 雷亚尔）为原文自带，AI 协助声明收录说明已写明 |

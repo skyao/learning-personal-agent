@@ -29,7 +29,7 @@ description: Personal Agent 学习笔记仓库的通用约定：git 提交与推
 
   依据：2026-11-13 WorkBuddy 分析提交时推送被拒，原因是远端多了另一个会话的 Muse 收集提交；按上面的做法 rebase 后推送成功，`--new` 仍为 0 篇。
 
-- **丢弃自己的提交时用 `git reset --keep`，不用 `--hard`；重置前先看 `git status --short` 和 `git log --oneline @{u}..HEAD`。** 共用目录里，fetch 之后到重置之前，别的会话可能已经在 `main` 上提交、在工作目录里改了文件；`--hard` 会把这些一起冲掉，未暂存的改动无法从 git 找回。只有确认 `@{u}..HEAD` 全是自己的提交、`status` 里没有别人的文件时才重置（2026-12-05 Autopilot 增量与远端重复，用户决定丢弃本地版本；`reset --hard` 冲掉了另一会话刚提交的 2 个 today 提交（已从 reflog 救回到 `rescue/` 分支）和未提交的 grok-bot 分析页改动）。
+- **丢弃自己的提交时用 `git reset --keep`，不用 `--hard`；重置前先看 `git status --short` 和 `git log --oneline @{u}..HEAD`。** 共用目录里，fetch 之后到重置之前，别的会话可能已经在 `main` 上提交、在工作目录里改了文件；`--hard` 会把这些一起冲掉，未暂存的改动无法从 git 找回。只有确认 `@{u}..HEAD` 全是自己的提交、`status` 里没有别人的文件时才重置（2026-12-05 Autopilot 增量与远端重复，用户决定丢弃本地版本；`reset --hard` 冲掉了另一会话刚提交的 2 个 today 提交（曾从 reflog 救回到 `rescue/` 分支，远端已有同一增量，后经用户决定删除）和未提交的 grok-bot 分析页改动）。
 
 ## 路径
 
