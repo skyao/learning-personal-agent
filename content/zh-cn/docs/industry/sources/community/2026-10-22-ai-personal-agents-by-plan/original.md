@@ -1,5 +1,5 @@
 来源：https://www.toolcolumn.com/learn/ai-personal-agents-by-plan
-取文：2026-12-03，直接下载
+取文：2026-12-03 直接下载，2026-12-04 按新版更新价格核查日期
 
 AI Personal Agents by Plan: Dots, Muse, Grok Bot, Duet and Cue
 
@@ -62,11 +62,11 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
 | Product | Free tier | Cheapest paid plan | Top plan | Last checked |
 | --- | --- | --- | --- | --- |
 | [ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots) | No free plan | From $20/mo[ChatGPT Plus and Pro plan access](https://www.toolcolumn.com/tools/chatgpt-dots) | — | Prices checked December 3, 2026 |
-| [Meta Muse](https://www.toolcolumn.com/tools/meta-muse) | FreeUsage limit that refreshes; Meta does not publish the amount. | $20/mo + usagePower500 million Muse tokens per week and 10 phone calls per day. | $100/mo + usageMaximum | Prices checked December 2, 2026 |
-| [Grok Bot](https://www.toolcolumn.com/tools/grok-bot) | No free plan | From $25/mo[The X Subscription Premium and up](https://www.toolcolumn.com/tools/grok-bot) | — | Prices checked December 2, 2026 |
-| [Claude Duet](https://www.toolcolumn.com/tools/claude-duet) | No free plan | From $17/mo[Claude Pro, Max or Ultra plan access](https://www.toolcolumn.com/tools/claude-duet) | — | Prices checked December 2, 2026 |
+| [Meta Muse](https://www.toolcolumn.com/tools/meta-muse) | FreeUsage limit that refreshes; Meta does not publish the amount. | $20/mo + usagePower500 million Muse tokens per week and 10 phone calls per day. | $100/mo + usageMaximum | Prices checked December 4, 2026 |
+| [Grok Bot](https://www.toolcolumn.com/tools/grok-bot) | No free plan | From $25/mo[The X Subscription Premium and up](https://www.toolcolumn.com/tools/grok-bot) | — | Prices checked December 4, 2026 |
+| [Claude Duet](https://www.toolcolumn.com/tools/claude-duet) | No free plan | From $17/mo[Claude Pro, Max or Ultra plan access](https://www.toolcolumn.com/tools/claude-duet) | — | Prices checked December 4, 2026 |
 | [Manus Cue](https://www.toolcolumn.com/tools/manus-cue) | Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus-cue) | [See pricing](https://www.toolcolumn.com/tools/manus-cue) | — | Last verified November 26, 2026 |
-| [Manus](https://www.toolcolumn.com/tools/manus) | Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $20/moPro[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $200/moMax | Prices checked December 3, 2026 |
+| [Manus](https://www.toolcolumn.com/tools/manus) | Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $20/moPro[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $200/moMax | Prices checked December 4, 2026 |
 
 
 ## Official sources
