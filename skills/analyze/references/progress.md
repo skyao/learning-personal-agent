@@ -39,7 +39,7 @@
 | devices | 完成 | 2026-12-05 | 全部 12 个（6 个有设备页，其余 6 个只有总览一两句） | 读 6 个产品设备页（折叠后约 66 KB，先只读 description、概要与小节标题）与 6 个总览中的设备说明，另读 18 篇 industry 资料（4 篇带「设备」标签，另 14 篇按眼镜、手表、硬件、可穿戴、CarPlay 等关键词补查，排除只命中「机器人」的；2 个 Sonnet 子 agent 提取，156 条）；子 agent 标出的资料页问题主对话直接核对，成立 3 条 |
 | models | 完成 | 2026-12-05 | 全部 12 个（Claude Duet、Manus Cue、Poke 只有总览一两句） | 读 9 个产品模型页（折叠后只读 description、概要与小节标题，需要时打印个别小节）与 3 个产品总览的模型一行；28 篇 industry 资料（5 篇带「模型」标签，另 23 篇按模型名、路由、基准等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，25 条全不成立；同日补入 ShellBench 12 月版（12-05 收集，待翻译，数字据原文）：19 个模型，前五名模型间差距 7.9 小于框架间 9.6 |
 | security | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品安全页（只读 description、概要与小节标题，约 30 KB）与 54 篇 industry 资料（45 篇带「安全」标签，另 9 篇按提示注入、凭证、审批等关键词补查；5 个 Sonnet 子 agent 提取，合并后非 products 小节约 78 KB）；资料页问题另由 1 个 Sonnet 子 agent 核对，64 条成立 4 条 |
-| privacy | | | | |
+| privacy | 完成 | 2026-12-05 | 全部 12 个（Claude Duet、灵光、Poke 只有总览一两句） | 读 9 个产品隐私页（折叠后约 80 KB，整读）与 3 个总览的隐私一行；23 篇 industry 资料（7 篇带「隐私」标签，另 16 篇按隐私、训练、监管、删除等关键词补查；3 个 Sonnet 子 agent 提取，非 products 小节约 40 KB）；子 agent 报的 13 条资料页问题主对话直接核对，全不成立（多为各文地区口径不同、收录说明已自述的无出处转述） |
 | access-pricing | | | | |
 | business | | | | |
 | reliability | | | | |
@@ -250,6 +250,9 @@
 | 2026-12-05 | 主题 models | 按任务选模型的产品（Grok Bot、Today、Poke）的分配规则与比例；Dots 在 Astra、Terra、Sol 之间的选择规则与 Pro 所用模型；Muse 付费档实际运行的模型 | 官方帮助页、系统卡、模型卡的后续更新 |
 | 2026-12-05 | 主题 models | 控制或标注底层模型的产品级评测；跟踪产品本身在 ShellBench、MiuLifeBench 一类基准上的成绩；Instinct「接近 Opus 5 级别」的独立验证 | ShellBench、MiuLifeBench 完整版的后续报告 |
 | 2026-12-05 | 主题 models | 审查模型（CrossCheck、Auto Review、Duet 分类器）的型号与误判率；各厂商不提供模型选择器的理由 | 安全文档、访谈 |
+| 2026-12-05 | 主题 privacy | 多数产品隐私政策原文（Muse 各地区版、Instinct、Manus、Today 两版、WorkBuddy、灵光、Gemini History 说明、Cursor）；个人账户训练开关默认值（Dots、Claude Duet、Grok Bot 个人用户） | 现有说法多来自第三方转述；Poke 隐私政策按收录规则不收 |
+| 2026-12-05 | 主题 privacy | 正常使用中对话、记忆、云端计算机数据的保存期限；非用户（通话对象、邮件往来人、群聊成员）的知情、同意与删除途径 | 只有 Dots、Grok Bot 企业文档较完整；他人信息只有 Muse 有官方表态 |
+| 2026-12-05 | 主题 privacy | Gemini Spark、Grok Bot、Claude Duet 排除欧洲的原因；国内产品在个人信息保护法与 42 号文下的具体做法；Today 11-27 下架所涉评估的内容 | /docs/industry/sources/community/2026-12-04-personal-agent-business-depth |
 
 ## 分析中发现的资料页问题
 
