@@ -21,4 +21,5 @@ description: >
 | [持续执行]({{< relref "/analysis/continuous-execution" >}}) | 12 个产品都能按时间表在后台工作，分歧在事件触发、平台自发检查和无人在场时的批准；频率的实际上限是用量，主动消息缺少硬性控制 |
 | [连接器]({{< relref "/analysis/connectors" >}}) | 连接器多继承宿主生态（ChatGPT、Claude、Cursor、Microsoft 365、Google），授权按读写划线、停在账号级，浏览器会绕过连接器的限制；能办成多少事取决于服务方开不开门，商家通道与 Poppy 协议刚起步 |
 | [交互渠道]({{< relref "/analysis/channels" >}}) | 多数以自有 App 或宿主平台为主入口，再向消息应用、团队工具和电话延伸，只有 Instinct、Poke 只住在消息里；消息渠道的门握在苹果、Meta、运营商和微信手里；智能体对外用自己的邮箱号码还是用户的账号分两条路线，代打电话 9 月起成为标配但只打给商家 |
+| [设备]({{< relref "/analysis/devices" >}}) | 10 个产品在厂商云端执行，终端退为入口、数据源和审批器；用户电脑正成为可选的第二执行场所（Dots、Grok Bot、Gemini Spark）；手机与 Mac 的本地权限由操作系统决定并开始收紧；手表、眼镜、车只做提醒和确认；只有 Meta 做了专用硬件 Muse Charm，业内多把 Agent 硬件看作过渡形态 |
 | [安全]({{< relref "/analysis/security" >}}) | 付款与对外发送是共同的硬关卡，其余动作的审批正从用户逐项确认转向模型之外的审查模型；凭证不进模型、付款改用一次性卡与钱包令牌；提示注入无人宣称解决，事件集中在 Muse、Grok Bot、Instinct，责任由条款留给用户 |
