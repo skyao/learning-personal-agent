@@ -31,7 +31,7 @@
 
 | 主题 | 状态 | analyzedAt | 覆盖产品 | 备注 |
 | --- | --- | --- | --- | --- |
-| runtime | | | | |
+| runtime | 完成 | 2026-12-05 | 全部 12 个（Poke 无资料） | 读 11 个产品运行环境页（折叠后约 148 KB，主对话只读概要、小节标题与需要的小节）与 26 篇带「运行环境」标签的 industry 资料（3 个 Sonnet 子 agent 提取，合并后非 products 小节约 41 KB）；Anthropic「Building always-on agents」用于「状态常驻、计算按需」与凭据代理两节 |
 | memory | | | | |
 | continuous-execution | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页与 30 篇带「持续执行」标签的 industry 资料（3 个 Sonnet 子 agent 提取）；Anthropic「Building always-on agents」已用上 |
 | connectors | | | | |
@@ -226,6 +226,10 @@
 | 2026-12-05 | 主题 continuous-execution | 多产品同条件的定时任务长期对照（一个月以上）、各家定时任务成功率 | 目前最长为 AIMultiple 九个工作日（/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day）与 Vasquez 两周 |
 | 2026-12-05 | 主题 continuous-execution | 平台自发后台检查（Dots 主动研究、Grok Bot 主 Bot 检查、Muse 系统作业）的频率与是否计入额度；一个典型定时任务每天的实际用量 | 各产品页资料缺口均列有此项 |
 | 2026-12-05 | 主题 continuous-execution | 主动消息频率上限与免打扰设置的官方说明（多数产品未公布）；「一次批准」作用范围的官方定义 | /docs/industry/sources/community/2026-11-26-ai-that-texts-you-first 只覆盖 Dots、Poke |
+| 2026-12-05 | 主题 runtime | 各家虚拟机规格、单任务超时、并发上限、磁盘容量的官方说明（只有 Gemini Spark 公布了同时 15 个任务）；Dots、Claude Duet、Gemini Spark、Autopilot 的休眠阈值与冷启动时间 | Muse 只有用户实测（/docs/muse/analysis/runtime），Grok Bot 有官方文档加社区拆解 |
+| 2026-12-05 | 主题 runtime | 灵光、Today 是否每用户一台环境、持久化与休眠策略；Today「云电脑实为沙箱」的出处 | 目前只见于 Datawhale 综述与鸿煊「到底新在哪」，均无出处 |
+| 2026-12-05 | 主题 runtime | 不以 Muse 为样本的环境成本数据；中金研报完整测算 | /docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook 只有摘要 |
+| 2026-12-05 | 主题 runtime | 网站方对 Claude-Agent 标记、Web Bot Auth 等智能体身份声明的接受情况 | — |
 
 ## 分析中发现的资料页问题
 
@@ -409,3 +413,4 @@
 | 2026-12-05 | /docs/industry/sources/community/2026-12-04-personal-agent-business-depth | products 列 workbuddy、lingguang 依据偏弱：WorkBuddy 正文只出现 1 次（但为腾讯三季报日活与收入数字，workbuddy 商业页已引用），灵光 3 次为转述公开实测 | 无需改：有实质内容，保留 |
 | 2026-12-05 | /docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent | 正文另评价了 Duet、dot、Grok Bot（「已弃用」「备用」），products 未列；三者都只一句个人评价 | 无需改：一句带过，不列合理 |
 | 2026-12-05 | /docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown | 多处「据报道」未点名媒体（Grok Bot 价格档与越权事件、Autopilot 扣 Credits、Today 推送与连接器）；所述 Today 约采访、飞书 10 天两个案例即品玩与极客公园已收实测；Cue「iOS 还在等审核」已过时 | 待收集一侧判断是否在收录说明中注明 |
+| 2026-12-05 | /docs/industry/sources/media/2026-11-11-yingke-agent-computer-hardware、/docs/industry/sources/community/2026-11-11-archieli-grok-bot-work-mode | date 为 2026-11-11，collectedAt 为 2026-11-10，早于发布日期；Archieli 的 dateNote 写发布时间为北京时间 11-11 07:00，可能是 collectedAt 按 UTC 记日期所致 | 待收集一侧核对 collectedAt 的时区口径 |

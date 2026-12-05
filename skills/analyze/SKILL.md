@@ -86,6 +86,7 @@ content/zh-cn/
    - industry 资料按大小均分成 3 组（各约 210 KB、10 篇），交给 3 个 Sonnet 子 agent。任务说明改成主题版：按 `products`（每条以 `[产品slug]` 开头）、`comparisons`、`frameworks`、`others`（未跟踪产品）、`source-issues` 分节。主对话只读后四节（约 80 KB）；`products` 一节与产品页大多重复，需要时再 grep。
    - 草稿写短宏：资料 `[[键]]`，产品主题页 `[[p:slug]]`，产品的其他主题页 `[[ps:slug/topic|文字]]`。用一个临时脚本展开（`expand_drafts.py` 只认产品维度）。还没写的主题页不能 relref，否则构建报 `REF_NOT_FOUND`，改链到相关产品的同主题页。
    - 写完在 `analysis/_index.md` 的主题索引表里加一行。
+   - 第二个主题 runtime（2026-12-05）：11 个产品页折叠后约 148 KB，主对话先用脚本只打印各页的 description、「概要」和小节标题（约 25 KB），起草时再按需打印个别小节，没有整页读完，够用。industry 资料 26 篇按大小均分 3 组；主对话只读合并后的 `comparisons`、`frameworks`、`others`、`source-issues`（约 41 KB），`products` 只 grep 成本、规格等关键词。子 agent 标出的资料页问题要回资料页核对：「奈势AI 的淘宝案例出自千问Go 而非灵光」核对后只是案例归属，灵光在正文出现 6 次，products 无误；灵光产品页的淘宝一事另有极客公园出处。引语写进页面前用 `/usr/bin/grep -F` 回资料页逐条核对，繁体原文（iThome）照原文写。
 
 ## 增量更新
 
