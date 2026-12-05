@@ -18,3 +18,4 @@ description: >
 | --- | --- |
 | [运行环境]({{< relref "/analysis/runtime" >}}) | 10 个产品以厂商云端环境为主、WorkBuddy 以用户电脑为主；「全天候」普遍是状态常驻、计算按需；隔离的共同做法是把凭据放在智能体环境之外；云端浏览器常被拦截，各家转向借用户的浏览器或公开身份 |
 | [持续执行]({{< relref "/analysis/continuous-execution" >}}) | 12 个产品都能按时间表在后台工作，分歧在事件触发、平台自发检查和无人在场时的批准；频率的实际上限是用量，主动消息缺少硬性控制 |
+| [连接器]({{< relref "/analysis/connectors" >}}) | 连接器多继承宿主生态（ChatGPT、Claude、Cursor、Microsoft 365、Google），授权按读写划线、停在账号级，浏览器会绕过连接器的限制；能办成多少事取决于服务方开不开门，商家通道与 Poppy 协议刚起步 |
