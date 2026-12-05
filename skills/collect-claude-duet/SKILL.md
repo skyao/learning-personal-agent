@@ -113,7 +113,7 @@ anthropic.com 的 news 下没有 Claude Duet 页面（`/news/claude-duet` 返回
 | 产品页 | 原文更新：页首与 FAQ 的开放地区同上，其余不变；改 original.md 的两句，移除旧译文 |
 | 帮助页 18234133「How do Anthropic-hosted browsers identify themselves…」（11-04） | 收：点名 Claude Duet，说明它的托管浏览器带 `Claude-Agent` 标识，IP 公布在 `claude.com/.well-known/sail` |
 | 帮助页 18185620「Use Personal Finance in Claude」 | 不收：只有一句「Claude Duet 中不提供 Personal Finance」，入门页已有 |
-| claude.com「Building always-on agents」（William Hu，2026-11-13） | 不收：Claude Platform 的开发者最佳实践，全文不提 Claude Duet。若用户想收进 industry，可再议 |
+| claude.com「Building always-on agents」（William Hu，2026-11-13） | 不收（claude-duet 范围内）：Claude Platform 的开发者最佳实践，全文不提 Claude Duet。2026-12-05 用户决定收进 industry（`industry/sources/official/2026-11-13-building-always-on-agents`，products 留空） |
 | No Code MBA「Claude Duet Review: What Happened When I Set It Up」（11-11） | 收：第一次设置的上手记录（导入、频道、Tasks、固定模型）；站点是课程与通讯站，文末有联盟链接声明 |
 | Natalie Walls「My First Day with Claude Duet」（11-13） | 收：第一天的多项实测（迁移数据库、邮件替代方案、购物车停在结账），记了 $20 套餐用掉约 75% 的周限额；文末说明文章由 Claude 起草、作者审阅 |
 | AgentConnect「How always-on agents split routing, execution, and permissions」（11-23） | 收入 industry/community：比较 dsh-superagent、Grok Bot、Claude Duet 等的路由与权限设计，含 Duet 预览账号的观察；作者是自家编排产品的团队，收录说明写明。有官方中文版，填 `altUrls` |
