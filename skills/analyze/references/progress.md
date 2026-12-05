@@ -40,7 +40,7 @@
 | models | 完成 | 2026-12-05 | 全部 12 个（Claude Duet、Manus Cue、Poke 只有总览一两句） | 读 9 个产品模型页（折叠后只读 description、概要与小节标题，需要时打印个别小节）与 3 个产品总览的模型一行；28 篇 industry 资料（5 篇带「模型」标签，另 23 篇按模型名、路由、基准等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，25 条全不成立；同日补入 ShellBench 12 月版（12-05 收集，待翻译，数字据原文）：19 个模型，前五名模型间差距 7.9 小于框架间 9.6 |
 | security | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品安全页（只读 description、概要与小节标题，约 30 KB）与 54 篇 industry 资料（45 篇带「安全」标签，另 9 篇按提示注入、凭证、审批等关键词补查；5 个 Sonnet 子 agent 提取，合并后非 products 小节约 78 KB）；资料页问题另由 1 个 Sonnet 子 agent 核对，64 条成立 4 条 |
 | privacy | 完成 | 2026-12-05 | 全部 12 个（Claude Duet、灵光、Poke 只有总览一两句） | 读 9 个产品隐私页（折叠后约 80 KB，整读）与 3 个总览的隐私一行；23 篇 industry 资料（7 篇带「隐私」标签，另 16 篇按隐私、训练、监管、删除等关键词补查；3 个 Sonnet 子 agent 提取，非 products 小节约 40 KB）；子 agent 报的 13 条资料页问题主对话直接核对，全不成立（多为各文地区口径不同、收录说明已自述的无出处转述） |
-| access-pricing | | | | |
+| access-pricing | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品开放与价格页（折叠后只读 description、概要与小节标题，约 27 KB）；58 篇 industry 资料（41 篇带「开放与价格」标签，另 17 篇按定价、订阅、免费、等候名单、套餐等关键词补查；6 个 Sonnet 子 agent 提取，约 660 条，主对话读 comparisons、frameworks 约 75 KB）；子 agent 报的 59 条资料页问题主对话直接核对，全不成立（多为各文时点不同、收录说明已注明，或原文自身前后不一；周某人随笔 products 为空，正文 Muse、Grok、Duet 各只出现 2 次，不必补） |
 | business | | | | |
 | reliability | | | | |
 | landscape | | | | |
@@ -253,6 +253,9 @@
 | 2026-12-05 | 主题 privacy | 多数产品隐私政策原文（Muse 各地区版、Instinct、Manus、Today 两版、WorkBuddy、灵光、Gemini History 说明、Cursor）；个人账户训练开关默认值（Dots、Claude Duet、Grok Bot 个人用户） | 现有说法多来自第三方转述；Poke 隐私政策按收录规则不收 |
 | 2026-12-05 | 主题 privacy | 正常使用中对话、记忆、云端计算机数据的保存期限；非用户（通话对象、邮件往来人、群聊成员）的知情、同意与删除途径 | 只有 Dots、Grok Bot 企业文档较完整；他人信息只有 Muse 有官方表态 |
 | 2026-12-05 | 主题 privacy | Gemini Spark、Grok Bot、Claude Duet 排除欧洲的原因；国内产品在个人信息保护法与 42 号文下的具体做法；Today 11-27 下架所涉评估的内容 | /docs/industry/sources/community/2026-12-04-personal-agent-business-depth |
+| 2026-12-05 | 主题 access-pricing | 各产品每档套餐能跑多少智能体任务（各家只公布令牌、积分、倍数或不公布）；同一任务集在各档上的实际用量实测 | allthingsmuse、Toolcolumn 均称无法按任务排名 |
+| 2026-12-05 | 主题 access-pricing | 各产品付费转化率、付费用户数、ARPU 的官方数字；Muse 免费档额度的官方出处 | 目前只有第三方估计与访谈转述 |
+| 2026-12-05 | 主题 access-pricing | Dots 临时用量结束后的额度、Duet 研究预览后定价、Manus Cue 抢先体验后价格、Instinct 收费计划、国内产品（灵光、Today 国内版、字节小豆）收费计划 | 各产品官方帮助页与发布说明后续更新 |
 
 ## 分析中发现的资料页问题
 
