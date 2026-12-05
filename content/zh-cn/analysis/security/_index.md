@@ -55,6 +55,8 @@ description: >
 
 行业资料对此的处方集中在「审批绑定到具体动作」：Datawhale 综述提出权限随请求传递，「审批应绑定最后执行的动作与资源」，撤销要影响已启动的任务（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）；阿里技术的文章写成「授权跟着子任务走，不跟着目标走」（[阿里技术：主动性从哪来]({{< relref "/docs/industry/sources/community/2026-10-26-alibaba-tech-proactivity" >}})）；PAP 规范的 Operations 扩展区分「授权访问账户」与「授权某项具体操作」（[PAP 协议深挖]({{< relref "/docs/industry/sources/community/2026-10-10-pap-personal-agent-protocol-deep-dive" >}})）。阿言er 进一步指出，聊天里说「确认」也不一定批准了正确的那张卡，确认要做成软件执行的状态而不是模型自行宣布（[阿言er：产品形态到技术架构]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。
 
+撤销授权也不等于收回已经交出去的信息。[PersonalAgentBench]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}}) 观察到「撤回偏好不等于删除记忆」，重置或排除后早期上下文有时重新出现；[常驻智能体的路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}}) 的作者指出，撤销权限只阻止下一次读取，不清除已拉进上下文的片段。各家记忆的查看、修改与删除控制见[记忆与上下文主题]({{< relref "/analysis/memory" >}})。
+
 ### 审批疲劳与「过度确认」
 
 逐项审批的问题有三家厂商自己说出来。Microsoft 称逐项审批时用户 99% 都批准、约四分之一请求过期，工作因此停摆，这是它改用 CrossCheck 的理由；Anthropic 承认 Duet 的审批疲劳是「严重问题」（[Microsoft Autopilot：安全]({{< relref "/docs/microsoft-autopilot/analysis/security" >}})、[Claude Duet：安全]({{< relref "/docs/claude-duet/analysis/security" >}})）。用户侧也有抱怨，UseWhichTool 汇总的专家评论里，Every 的 Dan Shipper 谈 ChatGPT 的个人智能体时说「同一件基本的事我得批准好几次」（[UseWhichTool 13 款对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。
@@ -101,7 +103,7 @@ description: >
 
 Datawhale 综述对独立身份路线的评价是：「独立身份有助于审计，但不会自动带来安全」，仍需限额、有效期、撤销和执行记录（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。
 
-共用凭证是另一个问题。Grok Bot 同一用户的所有 Bot 共用一台电脑上的文件、浏览器会话和命令行凭证，官方文档写明不要把不同的 Bot 当作安全边界；Shane Mac 的财务审计就是被另一个 Bot 发到了公司 Slack（[Grok Bot：安全]({{< relref "/docs/grok-bot/analysis/security" >}})）。[主动型智能体六款对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}}) 的作者把「一台共享电脑」列为六款中最明确的风险设计，[Chase Keating 八款评分卡]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}}) 的评分卡在「你的数据」一列给 Grok Bot 和 Muse 打 D，理由包括「多个 Bot 共用登录信息」和安全事件。
+共用凭证是另一个问题。Grok Bot 同一用户的所有 Bot 共用一台电脑上的文件、浏览器会话和命令行凭证，官方文档写明不要把不同的 Bot 当作安全边界；Shane Mac 的财务审计就是被另一个 Bot 发到了公司 Slack（[Grok Bot：安全]({{< relref "/docs/grok-bot/analysis/security" >}})）。Grok Bot 的记忆则是每个 Bot 一份，按智能体隔离的是上下文而不是凭证（见[记忆与上下文主题]({{< relref "/analysis/memory" >}})）。[主动型智能体六款对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}}) 的作者把「一台共享电脑」列为六款中最明确的风险设计，[Chase Keating 八款评分卡]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}}) 的评分卡在「你的数据」一列给 Grok Bot 和 Muse 打 D，理由包括「多个 Bot 共用登录信息」和安全事件。
 
 ### 付款：一次性卡、钱包令牌与限额
 
@@ -139,7 +141,7 @@ Datawhale 综述梳理后的结论是，Muse、Dots、Gemini Spark 的公开资�
 
 技能和插件是新的入口。WorkBuddy 官方写明非官方 Skill 可能有提示注入、越权、后门，安装前自动扫描（[WorkBuddy：安全]({{< relref "/docs/workbuddy/analysis/security" >}})）。资料中的规模数字来自 OpenClaw 生态：Snyk 的 ToxicSkills 审计称 36.82% 的受审技能（1,467 个）至少有一个安全缺陷（[搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})）。
 
-推断：注入防护的分界不在模型，而在「读不可信内容」与「持有行动权限」是否被分开。Futurum 对企业自建智能体的建议是把读取不可信内容的部分与行动权限隔离（[三种智能体之别]({{< relref "/docs/industry/sources/community/2026-12-02-three-kinds-of-ai-agents-futurum" >}})），AgentConnect 把注入的记忆标记为参考数据而非指令（[常驻智能体的路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})）；被跟踪的产品里，公开说明做到这一层的只有 Muse 的宿主侧出站检查，而它的「读取」通道恰恰是被利用的那一处。
+推断：注入防护的分界不在模型，而在「读不可信内容」与「持有行动权限」是否被分开。Futurum 对企业自建智能体的建议是把读取不可信内容的部分与行动权限隔离（[三种智能体之别]({{< relref "/docs/industry/sources/community/2026-12-02-three-kinds-of-ai-agents-futurum" >}})），AgentConnect 把注入的记忆标记为参考数据而非指令（[常驻智能体的路由与权限]({{< relref "/docs/industry/sources/community/2026-11-23-agentconnect-always-on-routing" >}})）；被跟踪的产品里，公开说明做到这一层的只有 Muse 的宿主侧出站检查，而它的「读取」通道恰恰是被利用的那一处。各家记忆如何写入、能否查看和修改，见[记忆与上下文主题]({{< relref "/analysis/memory" >}})。
 
 ## 已披露的漏洞、事件与厂商回应
 
