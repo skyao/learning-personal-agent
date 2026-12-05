@@ -37,7 +37,7 @@
 | connectors | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页（折叠后约 160 KB）与 36 篇 industry 资料（29 篇带「连接器」标签，另 7 篇按 MCP、连接器等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，43 条成立 5 条 |
 | channels | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品交互渠道页（折叠后只读 description、概要与小节标题约 24 KB，需要时打印个别小节）与 24 篇 industry 资料（7 篇带「交互渠道」标签，另 17 篇按 iMessage、WhatsApp、短信、电话、邮箱等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，19 条成立 3 条 |
 | devices | 完成 | 2026-12-05 | 全部 12 个（6 个有设备页，其余 6 个只有总览一两句） | 读 6 个产品设备页（折叠后约 66 KB，先只读 description、概要与小节标题）与 6 个总览中的设备说明，另读 18 篇 industry 资料（4 篇带「设备」标签，另 14 篇按眼镜、手表、硬件、可穿戴、CarPlay 等关键词补查，排除只命中「机器人」的；2 个 Sonnet 子 agent 提取，156 条）；子 agent 标出的资料页问题主对话直接核对，成立 3 条 |
-| models | | | | |
+| models | 完成 | 2026-12-05 | 全部 12 个（Claude Duet、Manus Cue、Poke 只有总览一两句） | 读 9 个产品模型页（折叠后只读 description、概要与小节标题，需要时打印个别小节）与 3 个产品总览的模型一行；28 篇 industry 资料（5 篇带「模型」标签，另 23 篇按模型名、路由、基准等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，25 条全不成立 |
 | security | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品安全页（只读 description、概要与小节标题，约 30 KB）与 54 篇 industry 资料（45 篇带「安全」标签，另 9 篇按提示注入、凭证、审批等关键词补查；5 个 Sonnet 子 agent 提取，合并后非 products 小节约 78 KB）；资料页问题另由 1 个 Sonnet 子 agent 核对，64 条成立 4 条 |
 | privacy | | | | |
 | access-pricing | | | | |
@@ -247,6 +247,9 @@
 | 2026-12-05 | 主题 devices | Muse Charm 的用户自购实测与销量；各家手机端权限的官方对照（Muse Android 默认通知权限、Grok Bot `user-phone` / `user-device` 工具、Dots Android 深度集成） | 产品设备页资料缺口 |
 | 2026-12-05 | 主题 devices | macOS 27.3 正式版后各家 Mac 端本地能力的变化；用户电脑作为执行端的独立实测（Dots 连接电脑、Grok Bot 本地命令、Manus Cue「本地电脑」） | — |
 | 2026-12-05 | 主题 devices | 跟踪产品的端侧模型或本地推理分工（资料中没有任何一家公开）；国内产品与手机厂商在系统层的合作（如 Today 与传音控股） | /docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble 只有观点 |
+| 2026-12-05 | 主题 models | 按任务选模型的产品（Grok Bot、Today、Poke）的分配规则与比例；Dots 在 Astra、Terra、Sol 之间的选择规则与 Pro 所用模型；Muse 付费档实际运行的模型 | 官方帮助页、系统卡、模型卡的后续更新 |
+| 2026-12-05 | 主题 models | 控制或标注底层模型的产品级评测；跟踪产品本身在 ShellBench、MiuLifeBench 一类基准上的成绩；Instinct「接近 Opus 5 级别」的独立验证 | ShellBench、MiuLifeBench 完整版的后续报告 |
+| 2026-12-05 | 主题 models | 审查模型（CrossCheck、Auto Review、Duet 分类器）的型号与误判率；各厂商不提供模型选择器的理由 | 安全文档、访谈 |
 
 ## 分析中发现的资料页问题
 
