@@ -173,7 +173,8 @@ basedOnUrl: ""                           # 二手报道：原始报道的地址
 5. 标题层级：公众号常把一级标题当小节标题用，抽取后先删去只有 `#` 的空标题行，再按「正文规则」的标题层级规则降级（多个一级标题时全部降一级）。正文整体用一级标题字号排版的（几十上百段都是 `#`），按普通段落保存，在收录说明写明。文末的 `---` 分隔线若只是引出推广内容，随推广一起删去。
 6. 文章主要写某个跟踪产品时（例如写 Today 创始人的融资），仍按用户指定的位置放；用户要求放行业综合的，`products` 里列出该产品。
 7. `publisher` 写公众号名，所属媒体不同名时加括注，如「亿邦AI（亿邦动力）」；类型目录按发布方判断：媒体的公众号放 `media/`，个人公众号放 `community/`。
-8. 文字消息（短文）格式（2026-11-10 遇到）：页面脚本里 `item_show_type: '10'`，页面约 2 MB，没有 `#js_content` 元素，`extract.py` 会报 `NoneType` 错误。这种页面的正文在脚本变量 `content_noencode: '…'` 里（换行写作 `\x0a`），配图在 `picture_page_info_list` 的 `cdn_url`；公众号名取 `nick_name: '…'`，发布时间取 `ori_create_time: '<Unix 时间>'`，长地址的 `__biz` 取 `bizuin`，`mid`、`idx`、`sn` 取同名字段的非空值。`var nickname`、`create_time = "…"` 这些变量在这种页面里取不到。
+8. 浏览器标识也可能拿到验证页（2026-12-05 遇到）：页面约 18 KB，正文是「环境异常，完成验证后即可继续访问」（`secitptpage/verify.html`）。不换微信客户端标识等方式绕过；先查 Wayback 与转载，都没有时请用户在浏览器里打开链接、另存为完整网页（HTML），从保存的文件抽取。浏览器另存时 `src` 被改成本地 `_files/` 路径，真实图片地址仍在 `data-src`，抽取前要用 `data-src` 覆盖 `src`（只替换缺 `src` 的情况不够）。收录说明写明「用户在浏览器中另存的网页」。
+9. 文字消息（短文）格式（2026-11-10 遇到）：页面脚本里 `item_show_type: '10'`，页面约 2 MB，没有 `#js_content` 元素，`extract.py` 会报 `NoneType` 错误。这种页面的正文在脚本变量 `content_noencode: '…'` 里（换行写作 `\x0a`），配图在 `picture_page_info_list` 的 `cdn_url`；公众号名取 `nick_name: '…'`，发布时间取 `ori_create_time: '<Unix 时间>'`，长地址的 `__biz` 取 `bizuin`，`mid`、`idx`、`sn` 取同名字段的非空值。`var nickname`、`create_time = "…"` 这些变量在这种页面里取不到。
 
 ## 原文更新
 
