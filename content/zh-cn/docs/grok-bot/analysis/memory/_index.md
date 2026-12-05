@@ -2,8 +2,8 @@
 title: "Grok Bot：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-11-30
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-03
 description: >
   Grok Bot 的记忆按 Bot 隔离，只有姓名、时区等少数事实全账号共享；记忆由 Bot 自行决定保存，个人 Bot 没有记忆管理界面，查看、纠正、删除都靠聊天；Team Bot 为每个用户分别保存记忆，面向全队的「学到的内容」须经管理者批准才共享。
 ---
@@ -16,6 +16,7 @@ description: >
 - 团队场景分两层。Team Bot 为每个用户分别保存上下文和私人笔记；面向全队的「学到的内容」要经所有者或 Manager 批准才共享。Enterprise 可以设定数据保留期限，期满自动删除 Bot 及其记忆。
 - 1.0（2026-11-11）把「向团队学习」列为主线：Team Bot 向每个与它共事的人学习，有人教了更好的做法，所有使用者都受益；所有者或 Manager 可在新增的 Bot 设置与分析里管理 Team Bot 知道什么（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。每位队友与 Team Bot 的聊天私密，所有者和 Manager 也读不到（[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})）。
 - Bot 对自己行为的「记忆」只有聊天记录。NewCore 的报告中，服务端发起的后台轮次不在聊天历史里，Bot 被问到时真诚地否认自己夜里调用过应用（[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})）。
+- 截至 2026-12-03 的资料，记忆的管理方式没有变：仍没有记忆界面。独立实测（2026-11-14）同样只能在聊天中管理记忆；第三方评分卡因「只能通过询问看到」给「记忆与技能」打 C（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。新变化在技能一侧：团队成员可以让 Bot 把技能只存给它自己，共享该 Bot 时技能随之共享（[docs.x.ai：技能与例程]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-skills-routines-and-automations" >}})）。
 - 官方反复提醒：记忆「不能替代权威来源」，重要决策要让 Bot 重新查当前数据，安全边界要靠审批而不是记忆。
 
 ## 每个 Bot 一份记忆，少数事实全账号共享
@@ -108,6 +109,14 @@ NewCore 的报告暴露了记忆的一个盲区。作者问 Bot 前一晚是否�
 - 第三方对照表把记忆写为「每个 Bot 各一份」，与官方文档一致（[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。
 - 访谈中核心团队成员 Lauren Tan 说「你的代码库就是一种记忆」：工程项目的上下文放在 Slack 线程和代码库里的技能、agents.md 中，不全靠 Bot 记忆。多个 Bot 怎么分工由用户决定，可以按客户横向分，也可以按职能纵向分（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
 
+## 2026-12 的补充：技能随 Bot 走，实测仍无记忆界面
+
+- **技能可以只存给一个 Bot。** 2026-11-28 发现的技能文档更新写明，团队成员可以让 Bot 把技能只存给它自己，「日后你共享这个 Bot 时，技能会随之共享」（[docs.x.ai：技能与例程]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-skills-routines-and-automations" >}})）。此前技能一律放在账户层级、所有 Bot 共用；这一项让技能也可以像记忆一样跟着单个 Bot。
+- **Vault 资料优先于追问。** v1.7.0（2026-12-03）起，Bot 在聊天中索要姓名、地址、电话或邮箱前先填 Vault 中已有的内容，「只询问还缺的部分」；v1.6.0（2026-12-01）让搜索过往聊天能找到简短的中日韩词汇（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。这两条都不经过记忆，而是 Vault 和聊天历史。
+- **独立实测（Windows 应用 1.1.0，2026-11-14）。** exsitu 让主 Bot 新建 Bot 并把角色和四条禁令存入记忆，新 Bot 在新对话里第一次提问就复述正确。作者「没有在应用中找到单独的记忆界面」。Bot 把一次成功的任务存成技能，写得比要求更严格，但这个技能没有出现在 Private skills 下（显示 "No private skills yet"），保存位置作者未核实。模板页能看到 Memories、Skills、Routines、Integrations 四个标签，其中 Memories 以文本形式可见（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。推断：个人 Bot 没有记忆界面，但从模板页可以间接看到 Bot 的部分记忆。
+- **第三方评价。** AIMultiple 的对照写明 Grok Bot「没有记忆界面」，要在聊天中询问才能查看、纠正或删除；Hermes、OpenClaw、Muse 的记忆是可编辑的文本文件，Duet 用 Claude 账号的记忆，Dots 清除记忆就是删除该 dot（[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})）。Chase Keating 的评分卡写 Bot「会在不询问的情况下保存记忆」，「记忆与技能」一项给 Grok Bot C（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。
+- **跨产品的删除问题。** PersonalAgentBench 观察到「撤回偏好不等于删除记忆」，重置后早期上下文有时重现；这一条是对六款智能体的总体观察，没有单列 Grok Bot（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
+
 ## 资料缺口
 
 - 记忆的存放位置、保存期限，以及是否用于训练，都缺官方说明。帮助文档只写「后端保留遵循适用的 Cursor 条款」；存储细节只有 Peter Piekarczyk 的二手整理。
@@ -116,6 +125,7 @@ NewCore 的报告暴露了记忆的一个盲区。作者问 Bot 前一晚是否�
 - 群聊中私聊内容被带入的边界，以及多人群聊中的泄露风险，缺实测。
 - 后台轮次的记录在哪里、用户能否查看；Bot 能否在聊天中说明自己做过的后台工作。
 - 1.0 新增的「Bot 设置与分析」能看到和修改哪些团队记忆。
+- 用户保存的技能存在哪里、怎样查看：实测中 Bot 存的技能没有出现在 Private skills 下（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。
 - 记忆导入功能的实测，以及导入内容如何进入主 Bot、能否分发给其他 Bot，资料中没有。
 
 ## 主要资料
@@ -135,3 +145,10 @@ NewCore 的报告暴露了记忆的一个盲区。作者问 Bot 前一晚是否�
 - [Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})：教任务。
 - [Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：每个 Bot 各一份记忆。
 - [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：代码库作为项目上下文、多 Bot 的分工方式。
+
+**2026-12-04 增量**
+
+- [docs.x.ai：技能与例程]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-skills-routines-and-automations" >}})：技能可只存给一个 Bot。
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.6.0、v1.7.0 的聊天搜索与 Vault 填写。
+- [实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})：独立实测，记忆只能经聊天管理，技能保存位置不明。
+- [九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})：第三方对记忆界面的评价与删除问题。

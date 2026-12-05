@@ -2,8 +2,8 @@
 title: "Grok Bot：模型"
 linkTitle: "模型"
 weight: 70
-analyzedAt: 2026-11-30
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   Grok Bot 不绑定单一模型，由系统为每个任务挑选后端模型（xAI 第一方模型或子处理方名单上的第三方模型）。用户看不到、选不了，也屏蔽不了某个模型。具体用的是哪个模型，第三方说法互相矛盾：有说 Grok 4.7 的，也有说 Claude Opus 5.5 的。
 ---
@@ -94,6 +94,8 @@ Peter Piekarczyk 的博客文章大部分转述自 Cursor 的 Lee Robinson 关�
 - **Latent Space 的作者**在 beta 期称 Grok Bot 没有模型选择器，「Grok Bot 在幕后做路由决定」，想为简单工作选小而快的模型而做不到（[Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})）。他的办法是在 Bot 的虚拟机里装上 Claude Code、Codex 和 Grok Build CLI，让一个「智能体工程师」Bot 按任务分派：视觉、设计和前端给 Claude Code，调试和细致读码给 Codex，简单任务给 Grok Build CLI。这是用户自己在 Bot 的计算机上搭的路由，不是 Grok Bot 自身的模型选择。
 
 2026-11 下旬的两篇对照同样没有点名：Offhand 的模型一格写「未说明，由 Cursor 选择」（[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）；AI Engineer Insights 转述官方安全页，称每个请求路由到第一方或第三方模型，所用模型不显示（[AI Engineer Insights：Muse 的 9 款替代品]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。核心团队访谈只提到「模型团队和框架团队」在考虑安全，也没有说用哪个模型（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
+
+截至 2026-12-03 收集的资料仍没有点名。2026-12-01 重抓的 Teams 与 Enterprise 文档在部署清单里只写「Grok Bot 管理模型选择」（[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。第三方对照都按官方 FAQ 复述：Secmunch 把「没有模型选择器」列为缺点（[九款智能体比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})），AIMultiple 写 Cursor 为每项任务挑选模型、文档未指明具体模型（[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})），Chase Keating 写 Bot 会自己选择模型，「包括第三方模型」（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。AgentMsgr 归纳 X 上 91 条正面评测，「回答质量」是最常提到的主要优点（15 条），同时认为写成品文档或编写软件方面「Claude 更强」（[AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})）；这是该站对帖子的归纳和自身看法，不涉及 Grok Bot 用的是哪个模型。
 
 ## 资料缺口
 

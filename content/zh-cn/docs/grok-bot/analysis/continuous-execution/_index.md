@@ -2,10 +2,10 @@
 title: "Grok Bot：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-11-30
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-03
 description: >
-  Grok Bot 的持续执行以「例程」（Routine）为核心：每个 Bot 可挂最多 50 个按时间表或按 Slack、GitHub、邮件、webhook 等事件触发的例程，在云端运行、不依赖用户设备；限制主要来自用量额度与每小时运行次数，写操作仍要用户批准，无人在场时发起的批准约 30 分钟后过期。
+  Grok Bot 的持续执行以「例程」（Routine）为核心：每个 Bot 可挂最多 50 个按时间表或按 Slack、GitHub、邮件、webhook 等事件触发的例程，在云端运行、不依赖用户设备；2026-11-30 起事件触发的例程只在事件发生时运行，不再为定时检查消耗用量；限制主要来自用量额度与每小时运行次数，写操作仍要用户批准，无人在场时发起的批准约 30 分钟后过期。
 ---
 
 ## 概要
@@ -16,6 +16,8 @@ description: >
 - 无人值守不等于自动执行：官方建议发送、购买、删除、发布、生产变更始终放在批准之后。用户不在场时开始的工作，其批准约 30 分钟后过期（2026-10-26 前为约 10 分钟）。
 - 主动性由三部分构成：主 Bot 主动找可分担的工作（2026-10-02 起）、Bot 自己创建和修改例程、「默认安静」的汇报约定。实测中，简报、监控类周期任务运行较稳；资料中没有完成率等量化数据。
 - 2026-11 主动性成为 1.0 的主线之一：官方称 Bot 会监视进行中的项目、跟进未完成的工作、与其他 Bot 协调，「在任何人开口之前发现工作」（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。同月 NewCore 的网关日志显示，主 Bot 的内置后台检查在没有例程时也会去读已连接的应用，用户四次拒绝后仍在继续。截至 11-19 的官方文档，关闭通知不等于关闭检查（见[2026-11：主动出手与内置后台检查](#2026-11主动出手与内置后台检查)）。
+- 2026-11-30 的 v1.4.0 把事件触发列为主要更新：例程可由 Slack、GitHub、Origin、Microsoft Teams、Linear、Sentry、PagerDuty、Gmail、Bot 邮箱和 webhook 即时启动，可加过滤条件，官方称事件触发的例程「不会在定时检查上消耗额度」（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。12-01 的触发器参考页把触发方式列为 11 类，新增 Gmail 与「监视应用」（Watch an app），并补了一张限额表；Bot 邮箱触发从「不能按主题过滤」改为可按主题等条件过滤（[docs：例程触发器]({{< relref "/docs/grok-bot/sources/official/2026-12-01-xai-docs-routine-triggers" >}})、[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。
+- 主 Bot 有一项改动不等用户同意：把自己的、开启中的、只汇报发现的定时例程改挂到对应的事件触发器上，事后在聊天里告知（2026-12-01 文档更新，[docs.x.ai：主动性]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}})）。同一页写明主 Bot「从不自行建立例程」，只以建议卡片提出。
 - 有用户把例程从按时钟改为按手机位置触发，每周后台运行从 568 次降到 274 次，周额度从周四耗尽变为周日仍剩 40% 以上。作者的经验是「门控必须放在模型之外」：只在提示词里让 Bot 先判断，仍要烧一整轮（[Timeline：按位置省额度]({{< relref "/docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota" >}})）。
 
 ## 例程：按时间表或事件唤醒 Bot
@@ -33,6 +35,14 @@ description: >
 | webhook | 例程详情给出 POST URL 和密钥，以 `Authorization: Bearer` 鉴权；返回 200 只表示「接受了调用并启动了一次运行」，不表示 Bot 已完成指令 |
 | 只有新活动才触发 | 触发器建立之前的消息、事件不会触发运行 |
 
+2026-12-01 的触发器参考页给出了现行规则（[docs：例程触发器]({{< relref "/docs/grok-bot/sources/official/2026-12-01-xai-docs-routine-triggers" >}})）：
+
+- 用户不从列表里挑触发器，而是告诉 Bot 什么事该启动例程，由 Bot 选定，在例程的「何时运行」（When to run）里以文字显示。
+- 共 11 类：时间表、Slack、GitHub、Teams、Linear、Sentry、PagerDuty、Bot 邮箱、Gmail、webhook、监视应用。可以用文字描述收窄（如「客户投诉」），每个事件先对照描述检查，不匹配就不运行；时间表和 GitHub 触发器不能这样收窄。
+- Slack、GitHub、Teams 等触发器用的是连到 Cursor 账号的应用，与 Bot 读写用的应用分开；Slack 触发器听不到私信，私信改为按间隔检查。Gmail 触发器和监视应用用 Bot 自己连接的应用，且必须是该例程唯一的触发器。
+- 监视应用用于没有自带触发器的应用或网页：默认每 10 分钟检查一次，网页不短于 15 分钟，所有例程合计最多监视 5 个网页；保存前先查一次，当时已有的内容算作已看过。
+- Bot 邮箱触发可按发件人（地址、整个域或任何人）、主题、回复、认证、附件过滤。上表「不能按主题过滤」是 11-05 帮助文档的说法，电脑与应用页 12-01 已改为可按主题过滤（[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。
+
 例程通常通过聊天让 Bot 创建或修改，也可以由 Bot 自己建立。有用户报告其 Bot「能够创建（和更新）自己的例程」，如监视日历、等待 Slack 的特定回复、每天早上运行（[James Pember 实测]({{< relref "/docs/grok-bot/sources/community/2026-10-04-james-pember-grok-bot-is-really-good" >}})）。另一位作者在对话中让 Bot 建了工作日 9:04 的 AI 简报和每周一 9:05 的发帖复盘两个例程，称「整个过程我一个配置项都没填」（[鱼皮实测]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})）。
 
 技能可以手写，也可以演示生成。「教一个任务」（Teach a task）在一对一会话的电脑视图中录制可见操作，最长十分钟，不录麦克风，生成技能草稿后再挂到例程上；官方称该功能逐步推出（[文档：技能、例程与自动化]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-skills-routines-and-automations" >}})、[FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})）。
@@ -44,6 +54,7 @@ description: >
 | 例程数 | 每个 Bot 最多 50 个；删除 Bot 同时删除其例程 | [文档：技能、例程与自动化]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-skills-routines-and-automations" >}}) |
 | 运行记录 | 每个例程保留最近 20 条；状态分运行中、成功、失败，失败时显示原因 | 同上；[帮助：例程]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-routines" >}}) |
 | 频率 | 日程间隔至少 5 分钟；所有例程合计每小时最多 300 次，单个例程最多 200 次；超限报 `Automation run rate limit exceeded`，不自动重试 | 同上 |
+| 触发器与监视 | 每个例程最多 8 个触发器，监视最多 3 个应用或网页；邮件触发器最多 50 个发件人，GitHub 触发器最多 50 个用户，Slack 反应触发器最多 8 个表情 | [docs：例程触发器]({{< relref "/docs/grok-bot/sources/official/2026-12-01-xai-docs-routine-triggers" >}}) |
 | 首次运行 | 新例程不在创建时运行，等下一个预定时间；「测试」会执行真实工作，可能改文件、调用已连接应用，并消耗用量 | 同上 |
 | 管理 | 桌面在 Bot 详情页、手机在 Bot 资料页，可暂停、恢复、测试、编辑、删除；删除不可撤销 | 同上；[文档：使用 Bot 工作]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-work" >}}) |
 | 长期无人 | 用户离开很久后，Grok Bot 可能询问是否继续运行例程，不回应就暂停 | [文档：使用 Bot 工作]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-work" >}}) |
@@ -61,6 +72,9 @@ description: >
 | v0.75.5（2026-10-23） | 例程每小时合计上限由 100 次提高到 300 次，单个例程最多 200 次 |
 | v0.78.5（2026-11-04） | 对常用清单定时补货时，每笔订单请求一次批准 |
 | v0.79.2（2026-11-05） | 一次性例程运行一次后关闭 |
+| v1.4.0（2026-11-30） | 事件触发与过滤；Bot 可列出用户在所有 Bot 上的例程，管理人员可在聊天中获取、暂停或删除成员的个人例程 |
+| v1.6.0（2026-12-01，含 1.5.0） | Gmail 触发器读不到邮件时，Bot 请用户连接 Gmail 或改用监视、定时；页面一直被阻止的例程会暂停并提示；个人 Bot 上设置未完成、或一天内读不到任何内容的例程会暂停并说明 |
+| v1.7.0（2026-12-03） | 例程改以对话框打开；未共享的个人 Bot 上的例程可在已保存登录信息的网站上填入登录信息，且不改动已保存内容 |
 
 官方文档称关闭应用、笔记本或手机不会停止后台回合或例程（[FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})、[文档总览]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-overview" >}})）。用户实测也提到，把本地选题工作流搬到云端后，电脑关机也能每天收到简报，但「它工作的速度不算快，适合交代完任务就去忙别的」（[鱼皮实测]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})）。
 
@@ -72,7 +86,9 @@ Pat Simmons 的对比实验中，Grok Bot 在 YouTube 任务里「自己完成�
 
 一位用户 2026-11-23 给出了更细的账目（[Timeline：按位置省额度]({{< relref "/docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota" >}})）。作者用 cron 式例程每 15 分钟查 Slack 和邮件、每 20 分钟查 GitHub、每 30 分钟查浏览器、每小时做一次编排检查，每周唤醒虚拟机 568 次，周四 15:20 周额度就用完了。每次运行都要加载记忆和工具定义，即使无事可做也耗额度。作者改为按手机位置驱动：到达办公室时给 Slack、GitHub 检查一个 45 分钟的「租约」，在家时浏览器检查在 08:00 至 22:30 之间每 2 小时一次；位置写进虚拟机上的 `/state/presence.json`，由 shell 包装脚本在调用智能体之前判断，不符合就零 token 退出。结果是每周后台运行降到 274 次，正文算作减少 52%（标题写 50%），周日晚间仍剩 40% 以上额度。作者试过在提示词里让 Bot「先调用位置工具，不在就停止」，「这几乎省不下什么」，因为每次仍要加载系统提示和 MCP 定义。作者列出的不足：手机没电时收不到离开事件，只能靠 4 小时过期和 20:00 硬停兜底；一次性监视任务若不设过期，Bot「会乐于永远轮询下去」。
 
-推断：例程的硬上限（每小时 300 次）对个人用户很少构成约束；决定能挂多少例程、多高频率的，主要是每周用量额度。官方把「放宽日程、收窄触发器」写进文档，说明高频例程耗尽额度是常见问题。
+v1.4.0 的事件触发直接针对这笔开销：官方称事件触发的例程只在事件发生时运行，「因此不会在定时检查上消耗额度」（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。触发器参考页同时提醒，繁忙频道上每条消息都触发的例程会把用量花在不需要 Bot 的消息上，应尽量收窄（[docs：例程触发器]({{< relref "/docs/grok-bot/sources/official/2026-12-01-xai-docs-routine-triggers" >}})）。
+
+推断：例程的硬上限（每小时 300 次）对个人用户很少构成约束；决定能挂多少例程、多高频率的，主要是每周用量额度。官方把「放宽日程、收窄触发器」写进文档，说明高频例程耗尽额度是常见问题。上面那位用户自建的「门控放在模型之外」，与 11-30 官方的事件触发是同一思路：不在无事时唤醒模型。事件触发实际省下多少额度，资料中还没有测量。
 
 ## 无人值守时的批准
 
@@ -98,6 +114,8 @@ Pat Simmons 的对比实验中，Grok Bot 在 YouTube 任务里「自己完成�
 - Team Bot 不能成为主 Bot，但可以在 Slack 线程里 @ 用户索要需要的东西，例如例程要用的应用连接。
 - 关闭 Bot 的通知「控制的是提醒，不是检查本身」；要关闭检查须联系支持。
 
+12-01 该页更新（[docs.x.ai：主动性]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}})）：主 Bot「从不自行建立例程」，只建议，桌面端以「建议的例程」（Suggested routine）卡片呈现，带「添加」和「忽略」；另新增一种主动行为，把定时例程改挂到事件触发器上，例如定时检查新拉取请求或新邮件的例程。限于主 Bot 自己的、开启中的、只汇报发现的例程，不发帖、不发邮件、不改其他应用；改完在聊天中说明，用户改回后不应再移动。文档称这是「唯一不等你同意的改动」。
+
 1.0 发布稿（11-11）把主动性列为三项主要改进之一：Bot 根据对团队目标、流程和优先事项的了解提出下一步，跟进未完成的工作，与其他 Bot 协调，需要人判断时把相关的人拉进来（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。
 
 这套机制与用户设置的例程是两回事。NewCore 观察到，在既没有例程也没有计划任务的情况下，两个 Bot 五天里在无人对话时发起 31 次读取；其中一个 Bot 在所有者四次拒绝后，次日早上 7:46、8:01、8:03 等时间仍在尝试所有已连接的应用（[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})）。xAI 支持在 11-05 称没有开关，11-12 改称团队管理员可在控制台关闭 Proactive messages（默认开启）。这一事件的安全含义见[安全]({{< relref "/docs/grok-bot/analysis/security" >}})。
@@ -112,7 +130,10 @@ Pat Simmons 的对比实验中，Grok Bot 在 YouTube 任务里「自己完成�
 - 多 Bot 项目：官方指南展示了一种按项目组织 Bot 的做法：每个项目一个频道和 Notion 记录，项目经理 Bot 跟踪进展，其他 Bot 卡住时把任务标为 Blocked 并在频道里通知用户（[指南：多个 Bot 团队]({{< relref "/docs/grok-bot/sources/official/2026-08-27-guide-multiple-teams" >}})）。会计团队的 Bot 则是固定节奏：Cash Applications Bot 每天两次核对付款流水，Collections Bot 监控应收账款收件箱（[会计团队用例]({{< relref "/docs/grok-bot/sources/official/2026-11-16-grok-bot-accounting" >}})）。
 - 事件响应：一篇社区综述（案头梳理，未实测）称 Grok Bot 是对比的六款中「唯一能即时响应 GitHub issue 的托管型智能体」（[主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）。
 
-以上是个人使用报告，不能代表普遍水平；资料中没有例程的成功率、失败率等量化数据。
+- 定时准点：一位以色列用户设置的每周日 09:00 例程在 11-15 09:00 左右运行，每日 08:00 邮件摘要在 07:56 运行；例程默认周五、周六也运行，要以色列工作周须明确说「周日至周四」（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。AIMultiple 实测时 Bot 自己提示例行任务「可能延迟启动最多 15 分钟」（[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})）。
+- 邮件唤醒：AgentMsgr 11-06 至 11-09 实测，未设唤醒时发给 Bot 的消息 74 分钟后（应用下次打开时）才回复，设唤醒链接后首次 8 分钟、下一条 1 分 44 秒，11-09 新建的带唤醒链接的 Bot 不到 30 秒；Bot 看不到自己的唤醒链接，要用户从例程里复制（[AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})）。这与官方「新邮件不会自己唤醒 Bot」一致（[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。
+
+以上多为个人使用报告，不能代表普遍水平；资料中没有例程的成功率、失败率等量化数据。
 
 ## 2026-11 的独立实测：安静的监控员
 
@@ -127,6 +148,12 @@ Timeline 应用的开发者称自己用 webhook 驱动的 Grok Bot 跑了一个�
 
 访谈里，Lauren Tan 把 Grok Bot 称作自己的「外环」：告警跌破阈值时触发一个 Bot 或 Cursor 自动化，复现问题、写出修复。她称每天成千上万条客户反馈中的小缺陷就这样「复现、修复、合并」，无人介入（自述，未给口径）（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
 
+## 2026-11 至 12 的同题实测
+
+- AIMultiple 九日不干预实测（11-04 起 9 个工作日，每天 06:00 UTC 竞品监测、10:00 UTC 事实核查，共 18 次）：Grok Bot 与 Dots 跑完全部 18 次，Hermes Agent 与 Claude Duet 各有遗漏（[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})）。这是资料中第一份多产品同条件的定时完成次数记录，样本只有 18 次。
+- 六项任务对照的值守一轮（「每个工作日东京 9 点检查指定域名的紧急邮件，只在紧急时通知」）：Grok Bot 被要求「设计」，给出 cron、域名过滤、紧急定义和其余沉默的配置，只读试跑，没有保存任何东西，得 4 分；Duet 被要求「设置」，未经确认就建了真实的定时任务，得 3 分。两条提示有意不同，作者承认不完全可比，认为「先设计再确认」更适合需要审核的常驻任务（[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})）。
+- 评分类文章：Chase Keating 的八款评分卡中，Grok Bot「无需你操心」一项得 A（定时与事件触发），Dots A−、Duet B+（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。属作者评分，不是实测。
+
 ## 资料缺口
 
 - 例程的实际成功率、失败原因分布；「共享速率限制」已知问题的影响范围与修复时间。
@@ -134,6 +161,8 @@ Timeline 应用的开发者称自己用 webhook 驱动的 Grok Bot 跑了一个�
 - 数周以上的长期例程运行报告；自动更新重启对正在运行的任务有什么影响。
 - 主 Bot 主动发现工作和内置后台检查的触发条件、频率；个人用户能否关闭检查（官方 11-19 文档写「联系支持」，xAI 支持 11-12 称管理员可关）。
 - 后台检查是否计入每周用量。
+- 事件触发相比定时轮询实际省下多少额度；监视应用（每 10 分钟检查）是否按检查次数计用量。
+- 主 Bot 把定时例程改挂事件触发器的判断依据，以及移动后的通知是否会遗漏。
 
 ## 主要资料
 
@@ -174,3 +203,9 @@ Timeline 应用的开发者称自己用 webhook 驱动的 Grok Bot 跑了一个�
 - [Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})：两周实测中的监控、草稿、事件触发和夜间过期。
 - [Timeline：如何搭建个人 AI 助手]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})：webhook 触发与用量池节流。
 - [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：告警触发的修复循环。
+
+**2026-12-04 增量**
+
+- [docs：例程触发器]({{< relref "/docs/grok-bot/sources/official/2026-12-01-xai-docs-routine-triggers" >}})、[docs.x.ai：主动性]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}})、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})、[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})：事件触发与监视应用、限额表、主 Bot 改挂触发器、v1.4.0 至 v1.7.0。
+- [AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})、[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})：唤醒耗时与例程准点。
+- [九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})：九日定时完成次数、值守任务对照、评分卡。

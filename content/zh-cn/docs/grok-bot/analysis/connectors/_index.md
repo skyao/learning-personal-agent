@@ -2,8 +2,8 @@
 title: "Grok Bot：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-11-30
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   Grok Bot 用「应用」（OAuth 连接器）、与 Cursor 通用的 MCP 服务器、插件和技能接入第三方服务，没有应用时退回到云端电脑上的浏览器；令牌留在 Cursor 的连接器后端，Bot 拿不到。连接器面向工作场景，覆盖办公、开发、数据和 CRM，企业管理沿用 Cursor 的团队市场策略。
 ---
@@ -16,6 +16,7 @@ description: >
 - 连接器是账号级的，同一账号下所有 Bot 共用；能力不超出所连账号本身的权限。Teams/Enterprise 管理员沿用 Cursor 团队市场的允许与阻止策略，但不能向成员推送连接器；阻止某应用不会阻止对应网站，堵住网页路径需要 Enterprise 的网络控制。
 - 2026-11 的变化：1.0 称改进了 Gmail、Google Calendar、GitHub 的连接；服务既没有应用也没有 MCP 时，市场里的 tinkabot 可以把它的 API 包装成插件并测试，经用户同意才发布（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})）。Team Bot 默认用所有者的应用，所有者可以「共享你的账号」给所有使用者（[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})）。
 - 连接器卡片承诺「在做出更改前总会询问」，读取不询问。NewCore 的网关日志记录到 Bot 在无人对话时对已连接应用发起的 31 次读取（[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})）。
+- 2026-11 底至 12 月初的变化：MCP 支持页（最后修改 11-27）写明三种传输、OAuth 2.1 等认证方式和 MCP Apps 卡片，令牌同样不进 Bot 的电脑；用户可在桌面端自行添加自定义连接器；12-02 官方公告面向小企业的 12 个连接器，新加 QuickBooks、Google Search Console、Google Analytics、Google Ads（[文档：MCP 支持]({{< relref "/docs/grok-bot/sources/official/2026-11-27-docs-mcp-support" >}})、[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})、[小企业连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-02-grok-bot-small-business-connectors" >}})）。
 - 外部阻力主要在购物和社交网站：据报道亚马逊阻止 Grok Bot 下单；Grok Bot 用 Web Bot Auth 签名向网站表明身份，并接入了 Shop Pay、Link、X Money 等智能体付款通道。
 
 ## 应用、MCP 与浏览器三条路径
@@ -32,6 +33,25 @@ MCP 一侧与 Cursor 打通。官方指南写明「Grok Bot 支持与 Cursor 相
 | v0.67.0（2026-10-02） | Marketplace 更名为 Connect Apps，加分类标签与推荐 |
 | v0.70.2（2026-10-11） | 不连 X 账户即可搜索 X、读帖子与资料；Figma、Notion、Canva 等可在聊天中显示为交互式卡片；可用 X Money 或 Stripe Link 付款 |
 | 之后各版 | 可用技能上限由 24 个提高到 200 个；使用私有证书颁发机构的自定义 MCP 服务器在用户批准后可用；私有 Tailscale 网络上的 MCP 服务器先建议用 Tailscale Funnel 暴露，后改为提示从 Tailscale 插件连接 tailnet；连接器登录可在开始后最长一小时内完成 |
+| v1.4.0（2026-11-30） | 连接 Google Docs、Sheets、Slides 时先提供 Google Drive；无需登录即可读公开的 LinkedIn 个人资料和公司页面；连接 QuickBooks 不再要求开启隐私模式；Mac 上内置的 Obsidian 连接器移除，市场中的保留 |
+| v1.6.0（2026-12-01） | 连接 Google Docs、Sheets、Slides 时还询问账户邮箱，没有勾选该产品自身的权限会被拒绝并提示重连 |
+| v1.7.0（2026-12-03） | SharePoint 无法添加时说明原因（需要一个团队、团队尚未设置等） |
+
+截至 12-01 的「电脑与应用」文档，桌面端 Connect apps 底部可「Add a custom connector」，类型为远程 HTTPS（服务器 URL，可选 HTTP 头和 OAuth Client ID/secret）或命令；团队管理员的 MCP 策略拦截时无法保存。添加位于私有网络或使用私有 CA 的服务器前，Bot 会先征求批准。网页授权要在大约 10 分钟内完成，否则从卡片重新开始（[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。这与更新日志所记「最长一小时内完成」口径不同，文档没有说明是否调整过。
+
+### MCP 支持的范围（2026-11-27 文档）
+
+MCP 支持页逐项列出协议能力（[文档：MCP 支持]({{< relref "/docs/grok-bot/sources/official/2026-11-27-docs-mcp-support" >}})）：
+
+| 方面 | 支持情况 |
+| --- | --- |
+| 传输 | Streamable HTTP（默认，出站请求来自公布的静态出口 IP）、HTTP+SSE（旧版回退）、stdio（在 Bot 的云端电脑上运行） |
+| 认证 | OAuth 2.1 + PKCE（预注册客户端与动态注册）、Client ID Metadata Document、静态 Bearer 令牌与自定义 HTTP 头；「令牌保留在连接器后端，绝不暴露给 Bot 的电脑」；同一插件可有多个实例，各有凭据槽 |
+| 原语 | 支持 tools 与 ui:// 资源（最大 8 MiB）；Elicitation 渲染为应用内审批卡片；Prompts 不暴露给模型（改用插件技能）；不支持 Sampling；资源订阅与 MCP Events「计划在 beta 之后支持」 |
+| MCP Apps | 聊天内的沙箱 iframe 卡片，兼容 OpenAI Apps SDK；标 readOnlyHint 的工具可直接调用，写入类「需要用户近期的点击」；仅内联显示 |
+| 追踪 | 每次调用带会话 ID 与工具调用 ID；Enterprise 可经 Action Recording 导出 MCP 调用的时间、时长与状态 |
+
+推断：卡片内只对写入调用要求点击、读取直接放行，与连接器卡片「在做出更改前总会询问」的口径一致，都是按读写划线（读取不询问的后果见下文「授权、凭证与失效处理」）。
 
 Bot 还可以把编码工作交给 Cursor 的 Cloud Agent，完成后把报告中的截图、视频、文件拷回 Bot 的电脑并附在回复里，手机端卡片可「View PR」或「Open in Cursor」（[文档：文件与结果]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-files-and-results" >}})）。官方称一个工程 Team Bot 引导的 Cursor Project 编排了数百个 Cloud Agents，帮一个五人团队「每天发布超过 100 个 PR」（[Team Bots 发布]({{< relref "/docs/grok-bot/sources/official/2026-09-28-team-bots" >}})）。
 
@@ -54,6 +74,10 @@ Bot 还可以把编码工作交给 Cursor 的 Cloud Agent，完成后把报告�
 | 工程、数据 | Notion、Linear、Hex、Datadog、Cursor；Data Bot 用共享只读凭证查询 Databricks | [Team Bots 发布]({{< relref "/docs/grok-bot/sources/official/2026-09-28-team-bots" >}})、[Data Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-02-data-bot" >}}) |
 | 销售 | Salesforce、Gong、Ironclad、CPQ 工具 | [销售 Bot]({{< relref "/docs/grok-bot/sources/official/2026-10-27-grok-bot-sales" >}}) |
 
+2026-12-02 官方第一次专门面向小企业介绍连接器（[小企业连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-02-grok-bot-small-business-connectors" >}})）：12 个连接器分四类，财务（QuickBooks、Gusto）、销售与线索（GoHighLevel、HubSpot、Zoho、WhatsApp Business、Jobber）、店铺（Shopify）、增长（Search Console、Analytics、Ads、TikTok Business），其中 QuickBooks 与三个 Google 增长工具是新加的。公告没有写开放档位和地区。文中三个客户自述的用例：四人健身软件公司的财务 Bot 汇总 Stripe、Mercury、QuickBooks 出损益表；营养品公司的 Bot 把大额订单发到与制造商共享的 Slack 频道，再把跟踪单号回写 Shopify 触发客户通知；一家影视公司用 GoHighLevel 给线索发短信。这些都是官方挑选的案例，没有独立验证。
+
+推断：此前的官方案例集中在 xAI 内部和中大型团队（采购、客服、销售、数据），小企业公告把同一套连接器体系往记账、线索、网店方向延伸，与 Team Bot 一起拉宽了面向对象，但接入方式没有变。
+
 个人用户的实测给出相似的图景。产品负责人 James Pember 称 Gmail、日历、Drive、Slack、GitHub 五个原生连接器覆盖了他约 80% 的工作场景（[James Pember]({{< relref "/docs/grok-bot/sources/community/2026-10-04-james-pember-grok-bot-is-really-good" >}})）。Pat Simmons 的咖啡公司模拟实验中，各智能体通过作者自建的 MCP 服务器连接订单后台，并使用 Notion、HubSpot、Asana、GitHub（[Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})）。Claire Vo 一周测试后的评价（经 Top5Apps 转引）是「连接器是顶级的」（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。
 
 X 是自家平台，单独处理。2026-08-29 官方推出 X 连接器：没有开发者账号的会代为创建，付费用户可获得免费的 X API 额度，可搜索帖子、读时间线、看提及（[Grok Bot 与 X]({{< relref "/docs/grok-bot/sources/official/2026-08-29-grok-bot-and-x" >}})）。截至 10 月底的文档，不连接 X 账户也能只读搜索公开内容；私信、书签、主页时间线需添加 X 插件登录，而 X 插件需要用户 X 开发者账户里有 API 额度（[文档：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。
@@ -68,7 +92,9 @@ X 是自家平台，单独处理。2026-08-29 官方推出 X 连接器：没有�
 - Gmail 同一时间只能连一个邮箱，「你不能让个人邮箱和工作邮箱同时连接到 Gmail」。
 - Power BI 全部只读；Databricks Genie 需管理员先配置 OAuth；Vanta 登录时选美国、欧洲或澳大利亚区域。
 
-Gmail 的说法前后不一。Claire Vo 2026-08-18 的上手评测称可以连接「全部四个 Gmail 账户和全部七个 Slack」，并说仅这一点就让产品对她形成产品市场契合（[Claire Vo]({{< relref "/docs/grok-bot/sources/community/2026-08-18-chatprd-claire-vo-grokbot" >}})）；2026-09-11 的官方指南也说「每个服务可以连接多个账号」（[官方指南：Grok Bot 101]({{< relref "/docs/grok-bot/sources/official/2026-09-11-guide-grok-bot-101" >}})）。而 2026-11-05 的帮助中心明确 Gmail 一次一个邮箱。资料没有说明是功能调整还是仅针对 Gmail 应用的限制。
+Gmail 的说法前后不一。Claire Vo 2026-08-18 的上手评测称可以连接「全部四个 Gmail 账户和全部七个 Slack」，并说仅这一点就让产品对她形成产品市场契合（[Claire Vo]({{< relref "/docs/grok-bot/sources/community/2026-08-18-chatprd-claire-vo-grokbot" >}})）；2026-09-11 的官方指南也说「每个服务可以连接多个账号」（[官方指南：Grok Bot 101]({{< relref "/docs/grok-bot/sources/official/2026-09-11-guide-grok-bot-101" >}})）。而 2026-11-05 的帮助中心明确 Gmail 一次一个邮箱。资料没有说明是功能调整还是仅针对 Gmail 应用的限制。截至 12-01 的文档仍写 Gmail 一次一个邮箱，同时新增「连接第二个账号」一节：Notion 等应用可再连一个账号并加 work、personal 之类的标签，提示语里用标签指定账号；看不到「Add Another Account」的应用不支持（[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。由此看，多账户是按应用区分的能力，Gmail 属于不支持的一类。
+
+同一页对几个应用补了说明：Stripe 的连接在登录后一段固定时间就结束，需要不时重连；BigQuery 也以 Grok 身份登录 Google，管理员可换用团队自己的 OAuth 客户端；Power BI 渲染需要 Premium、Embedded 或 Fabric 容量（[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。
 
 文件可在 Bot 的电脑与 Google Drive、OneDrive、SharePoint、Gmail、Outlook 之间搬运；Google 文档类文件到达时转为 docx、xlsx、pptx 或 png，保存到 Google Drive 总是新建文件，OneDrive、SharePoint 遇同名文件会拒绝，除非要求覆盖（[文档：文件与结果]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-files-and-results" >}})）。
 
@@ -76,7 +102,7 @@ Gmail 的说法前后不一。Claire Vo 2026-08-18 的上手评测称可以连�
 
 **令牌不进电脑。** 应用登录信息不会落在 Bot 的电脑上，OAuth 令牌保存在 Cursor 的连接器后端，Bot 调用工具时不会收到它们（[文档：工作方式]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-work" >}})、[文档：安全]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security" >}})）。连接是账号级的，对该账号下所有 Bot 可用；某个 Bot 不该用某邮箱时只能断开 Gmail（[帮助：连接应用]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-connect-apps" >}})）。推理钩子文档则提醒，模型放进 `AddMcpServer` 调用里的凭据不会被脱敏（[文档：推理钩子]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-inference-hooks" >}})）。
 
-**网站登录的顺序。** 先用 Vault，再用已连接的密码管理器，最后用聊天里的安全表单询问用户；单点登录、通行密钥、验证码等交给用户接管（[文档：工作方式]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-work" >}})）。Vault 可从 1Password、Chrome、Safari、Firefox、Bitwarden、LastPass 等的 CSV 导出导入，文件「在你的电脑上读取，从不上传」且须小于 5 MB（[文档：Vault]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-vault" >}})）。1Password 新集成逐步推出，需 1Password 8.12.42 以上，只适用个人和 Family 账户：每次登录在 1Password 中批准后填入 Bot 的浏览器，Bot 看不到值；只提供个人保险库的登录，不填支付卡；不再使用服务账户，旧用户需重连（[帮助：连接应用]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-connect-apps" >}})、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+**网站登录的顺序。** 先用 Vault，再用已连接的密码管理器，最后用聊天里的安全表单询问用户；单点登录、通行密钥、验证码等交给用户接管（[文档：工作方式]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-work" >}})）。Vault 可从 1Password、Chrome、Safari、Firefox、Bitwarden、LastPass 等的 CSV 导出导入，文件「在你的电脑上读取，从不上传」且须小于 5 MB（[文档：Vault]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-vault" >}})）。1Password 新集成逐步推出，需 1Password 8.12.42 以上，只适用个人和 Family 账户：每次登录在 1Password 中批准后填入 Bot 的浏览器，Bot 看不到值；只提供个人保险库（家庭版称 Private）的登录，不提供共享保险库，不填支付卡；不再使用服务账户，旧用户需重连（[帮助：连接应用]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-connect-apps" >}})、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 
 **企业账户的门槛。** Grok Bot 以「Grok」而不是 Cursor 的身份登录 Google，公司 Google Workspace 管理员需在 API 控制中把 Grok 设为受信任，换浏览器无法绕过；Microsoft 365 的 Outlook、日历、OneDrive、Teams 同样需管理员批准（[文档：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})、[帮助：连接应用]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-connect-apps" >}})）。
 
@@ -114,9 +140,11 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 
 官方 Bot 市场中的模板（如 Haggle Bot）可复制导入，但原有插件要重新安装，MCP 服务器、脚本等非标准插件不随模板带走，模板也不含秘密（[官方指南：模板]({{< relref "/docs/grok-bot/sources/official/2026-09-08-guide-templates" >}})）。Puranik 称市场里「几百个 bot，且大多免费」（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。资料没有提到面向第三方开发者的上架、审核或分成机制。
 
+数量说法不一：Puranik 说几百个，2026-11 一篇社区安装实测记录的 Marketplace 分 Sales、Marketing、Operations、Personal 四类，测试时约 35 个 Bot。作者还发现，即使在「From Grok Bot Team」分区，有些模板的创建者是个人而不是 xAI；公开模板会暴露其设置、技能和例程；导入模板「不会自行连接任何内容」，由 Bot 询问要连哪些应用（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。
+
 ## 网站拦截与智能体身份
 
-据 Not a Tesla App 转述一位 X 用户的帖子，亚马逊在阻止 Grok Bot 下单；Musk 此前对屏蔽的回应是让用户的 Bot 去别的商店买，这次回复「Maybe we should start a competitor to Amazon」，文章强调这不是正式宣布（[Not a Tesla App]({{< relref "/docs/grok-bot/sources/media/2026-10-15-notateslaapp-amazon-blocked" >}})）。36 氪转述 The Verge 称，xAI 的 Grok 与 Muse、Instinct、Dots 一样无法访问亚马逊（[36 氪]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}})）。Puranik 也提到 LinkedIn 明文禁止 bot，Zillow、亚马逊会直接把 Agent 挡回（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。
+据 Not a Tesla App 转述一位 X 用户的帖子，亚马逊在阻止 Grok Bot 下单；Musk 此前对屏蔽的回应是让用户的 Bot 去别的商店买，这次回复「Maybe we should start a competitor to Amazon」，文章强调这不是正式宣布（[Not a Tesla App]({{< relref "/docs/grok-bot/sources/media/2026-10-15-notateslaapp-amazon-blocked" >}})）。36 氪转述 The Verge 称，xAI 的 Grok 与 Muse、Instinct、Dots 一样无法访问亚马逊（[36 氪]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}})）。Puranik 也提到 LinkedIn 明文禁止 bot，Zillow、亚马逊会直接把 Agent 挡回；而 2026-11-30 的 v1.4.0 写明 Bot 无需登录即可读取公开的 LinkedIn 个人资料和公司页面（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})），资料没有说明这是经 LinkedIn 同意的接口还是网页读取（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。
 
 在身份上，社区作者 nightd 发现 Grok Bot 的浏览器请求带 Web Bot Auth 签名（`Signature`、`Signature-Input`、`Signature-Agent` 请求头），签名由 Cursor 的 API 提供、通过 CDP 注入 Chrome，`Signature-Agent` 为 `cursorusercontent.com`；作者还引 Cloudflare 博客称，自 2026-09-15 起 Cloudflare 默认允许 AI 爬虫（[nightd]({{< relref "/docs/grok-bot/sources/community/2026-10-07-nightd-impersonating-grok-bot" >}})）。
 
@@ -126,6 +154,7 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 
 - Offhand 的对照表写连接器「约 400 个」，取自 Cursor 插件目录，另可接用户自己的 MCP 服务器。这一格标为该站自家实测所见，对照的 Duet 是 6,000 以上（[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。AI Engineer Insights 把「托管智能体里接自定义 MCP」列为选 Grok Bot 的理由（[AI Engineer Insights：Muse 的 9 款替代品]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。
 - a16z 与 The Prompting Company 在 2026-10-22 至 11-08 的购物测试中，Grok Bot 在 5% 的运行里主动提出连接应用，Instinct、Muse、Dots 都不到 1%。据活动日志，Grok Bot 的搜索用 Exa；结账用 Stripe 的 Link 钱包（[a16z：B2A 经济]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。作者的结论是智能体目前主要靠自有目录和浏览器操作，外部连接器用得少。
+- 一位作者用同样六项工作任务对比 Grok Bot 与 Claude Duet，结果 25 比 16，作者自己说这「主要是一个连接器分数」：Grok Bot 接了工作 Gmail、日历和 Slack，晨间简报里还带出 Notion 提及与 Linear 工单，Duet 只接了 Slack 和个人 Gmail；双方看到相同数据时谁判断更好没有测（[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})）。
 - 访谈中 Ugarte 说目标「不是重建所有的 B2B SaaS」，而是让 Bot 进入这些工具里工作，以后还要加入会议、出现在 Google Docs 里。市场团队把 Google Ads 和 Facebook Ads 的登录账号与预算交给了 Bot（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})）。
 
 ## 资料缺口
@@ -137,6 +166,8 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 - Web Bot Auth 签名的官方说明；nightd 的发现只是单一社区来源。
 - 读取类调用是否会加入审批或记录；后台检查读取了什么，用户能否查看。
 - tinkabot 生成的插件由谁审核、是否进入公开市场。
+- 小企业连接器的开放档位与地区；Marketplace 模板的数量与审核（社区实测约 35 个，有个人创建者混在官方分区）。
+- 读取公开 LinkedIn 页面的方式与授权。
 
 ## 主要资料
 
@@ -171,3 +202,11 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 - [Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[AI Engineer Insights：Muse 的 9 款替代品]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})：连接器数量与自定义 MCP。
 - [a16z：B2A 经济]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：购物测试中的连接应用比例、Exa 与 Link 钱包。
 - [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：进入现有工具、广告账号交给 Bot。
+
+**2026-12-04 增量**
+
+- [文档：MCP 支持]({{< relref "/docs/grok-bot/sources/official/2026-11-27-docs-mcp-support" >}})、[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})：MCP 协议支持范围、自定义连接器、第二个账号与各应用说明。
+- [小企业连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-02-grok-bot-small-business-connectors" >}})：小企业 12 个连接器与客户用例。
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.4.0–v1.7.0 的连接器变化。
+- [实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})：Marketplace 模板的数量与创建者。
+- [六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})：六项任务对比中连接器决定分差。

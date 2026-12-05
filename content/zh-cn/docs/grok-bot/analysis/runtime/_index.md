@@ -2,8 +2,8 @@
 title: "Grok Bot：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-11-30
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   Grok Bot 给每个用户一台位于美国的 Cursor 云端 Firecracker 微虚拟机，同一用户的所有 Bot 共用这台计算机，共享文件、浏览器会话和登录状态，各 Bot 只有各自的屏幕；空闲休眠、按需唤醒，持久磁盘跨重建保留，装过的软件包不保留。
 ---
@@ -13,7 +13,7 @@ description: >
 - 计算机按用户分配，不按 Bot 分配。发布稿和设计文章写的是「Bot 有自己的计算机」；10 月以后的官方文档写明「这台电脑分配给你的用户账户，而不是某个 Bot」。同一用户的 Bot 共享文件、浏览器 Cookie 和命令行凭据，每个 Bot 只有一块自己的屏幕，屏幕「不是安全边界」（见[一台计算机，多个 Bot](#一台计算机多个-bot屏幕不是安全边界)）。
 - 用户之间的隔离靠硬件虚拟化：官方称每个用户一台专用的 Firecracker 微虚拟机，运行在 Cursor 托管的云上，位于美国，不支持本地部署和自带镜像（见[每个用户一台 Cursor 云上的微虚拟机](#每个用户一台-cursor-云上的微虚拟机)）。
 - 计算机不常驻运行。它空闲时休眠，用户打开预览、来电或有新任务时唤醒。磁盘上的文件、浏览器会话和登录状态跨更新与重建保留；用户自己装的应用、软件包、`node_modules` 和 Python 虚拟环境不保留。对话历史存放在计算机之外（见[休眠、更新与重建](#休眠更新与重建持久磁盘保留装过的东西不保留)）。
-- 企业版把这台计算机变成可管理的资产：可以统一安装脚本和网络客户端、注入团队机密、批量重建或终止计算机、设置不活跃计算机的保留期。默认出口是 Cursor 的共享静态 IP，可以改为经成员自己的桌面出网（见[企业对计算机的管理](#企业对计算机的管理)）。
+- 企业版把这台计算机变成可管理的资产：可以统一安装脚本和网络客户端、注入团队机密、批量重建或终止计算机、设置不活跃计算机的保留期。默认出口是 Cursor 的共享静态 IP，可以改为经成员自己的桌面出网。2026-11-30 起官方把「连接 Tailscale」列为接入私有网络的推荐方式：公司 tailnet 一次接通，成员以自己的 Tailscale 身份接入，团队计算机上不装任何东西（见[企业对计算机的管理](#企业对计算机的管理)）。
 - Team Bot 是例外：在 Slack 频道、群聊等共享聊天里，它用「Bot 自己的一台共享计算机」，不进任何成员的电脑；成员与它的私聊仍在成员自己的计算机上运行（[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})，2026-11-16）。
 - 2026-11 两份社区拆解补上了官方没写的结构：决策循环跑在 Cursor 的服务器上，虚拟机「只是一双手」，空闲时整体休眠；虚拟机内另有一层 Linux 容器，同一账号的所有 Bot 以同一个无特权用户运行；持久存储放在 AWS S3。安全公司 Profero 报告可从容器逃逸到虚拟机的 root（见[社区拆解出的分层结构](#社区拆解出的分层结构)）。
 - 社区报告的问题集中在共享与并行两处：Bot 多了会变慢，6 个 Bot 并行时浏览器配置文件重置、崩溃。另有一位开发者指出，云端浏览器的指纹补丁不足，遇到托管式 Cloudflare 挑战时会陷入循环。这些都是个案，没有官方数据（见[实测中的表现与问题](#实测中的表现与问题)）。
@@ -39,6 +39,8 @@ Grok Bot 由 SpaceXAI（xAI）在 2026-08-11 发布。产品文档和帮助页�
 | v0.68.1 | 2026-10-07 | 屏幕从 1280×800 提高到 1920×1200；浏览器页面卡住 25 秒后放弃 |
 | v0.79.2 | 2026-11-05 | 可以运行 `ssh` 和 `psql` |
 
+2026-11-27 的 MCP 文档写明，以 stdio（本地命令）方式接入的 MCP 服务器「运行在 Bot 的云端电脑上，你账号下的每个 Bot 都可用」（[文档：MCP 支持]({{< relref "/docs/grok-bot/sources/official/2026-11-27-docs-mcp-support" >}})）。这把共用计算机的范围延伸到了工具层：在这台计算机上装的 MCP 服务器，同样不分 Bot。
+
 企业版的「Allow Sudo on Bot Computers」默认开启，允许 Bot 在自己的计算机上以 root 身份运行命令，见[文档：面向 Teams 和 Enterprise 的 Grok Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})。
 
 社区实测与官方描述一致。程序员鱼皮在 Bot 详情页的「电脑」标签打开云电脑，先显示「正在唤醒」，「稍等十几秒就能进入桌面」，桌面上有 Chrome、文件管理器和终端，见[鱼皮：大厂为什么都在做 Personal Agent]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})。Claire Vo 在 8 月的试用中把它描述为 OpenClaw 的轻量版，「自带一台虚拟计算机，配有 Chrome、终端和文件系统」，见[ChatPRD：Claire Vo 试用 Grok Bot]({{< relref "/docs/grok-bot/sources/community/2026-08-18-chatprd-claire-vo-grokbot" >}})。
@@ -60,6 +62,8 @@ Grok Bot 由 SpaceXAI（xAI）在 2026-08-11 发布。产品文档和帮助页�
 - 文件：共享工作区在 `/workspace`，一个 Bot 可以接着另一个 Bot 保存的工作继续。
 - 浏览器 Cookie 和登录状态：用一个 Bot 登录过的网站，其他 Bot 也能访问。
 - 命令行凭据。
+
+官方给出的隔离办法只有一个：「当某项工作负载需要自己的计算机和凭证集时，为它单独设一个 Cursor 用户」（[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。
 
 删除 Bot 不会移除计算机上的文件和浏览器会话，见[文档：Grok Bot 安全]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security" >}})。
 
@@ -84,6 +88,8 @@ Grok Bot 由 SpaceXAI（xAI）在 2026-08-11 发布。产品文档和帮助页�
 - [Archie Li：Grok Bot 工作模式]({{< relref "/docs/industry/sources/community/2026-11-11-archieli-grok-bot-work-mode" >}})
 
 推断：早期发布稿和设计文章说的「自己的计算机」，指的是相对用户本机而言 Bot 在云端有一台计算机，不是在描述隔离粒度。10 月的官方文档和 11 月 Cursor 托管的文档都按用户分配计算机，应以文档为准。引用早期说法的二手资料会把这一点写错。
+
+截至 2026-11-21，这个分歧还留在官方页面之间。UseWhichTool 的案头对照核查了 x.ai/bot 产品页和 docs.x.ai 文档，列出「产品页称每个 Bot 都有自己的计算机」，文档则称按用户分配，作者「以文档为准」（[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。11 月下旬以后的第三方资料都按共用来写，包括 AgentMsgr 的日常使用评测（[AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})）、一篇安装与运行实测指南（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）、SecMunch 比价（[九款智能体比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})）、AIMultiple 九日实测（[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})）和两篇多产品对照（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。早期「每个 Bot 一台云主机」的误读在这批资料里没有再出现。
 
 ## 后端：持久化工作流与按需唤醒的计算机
 
@@ -137,6 +143,8 @@ Grok Bot 由 SpaceXAI（xAI）在 2026-08-11 发布。产品文档和帮助页�
 - 系统密钥环中的应用密钥（如 Okta Verify）在计算机重建后保留。
 - 浏览器在最后一个窗口关闭后保留网站登录状态。
 - 重置或恢复遇到持续拒绝保存时，保留当前磁盘，而不是恢复较旧的备份。
+- v1.6.0（12-01，含 1.5.0）：与计算机的连接断开后，服务器上空闲的 Bot 显示为空闲，不再显示为仍在工作；聊天过长、Bot 无法继续时在该处停止，不再把整个回合重跑一遍。
+- v1.7.0（12-03）：计算机的屏幕无法启动时，Bot 请用户运行「更新 Bot 的电脑」，并说明文件和登录信息都会保留（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 
 官方不提供客户自行操作的单台计算机时间点还原。Cursor 的生产控制平面每天做加密备份，并复制到单独的恢复设施，见[文档：Grok Bot 安全]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security" >}})。
 
@@ -159,7 +167,7 @@ Grok Bot 由 SpaceXAI（xAI）在 2026-08-11 发布。产品文档和帮助页�
 - **重建（Recreate）：** 用最新镜像和团队设置脚本构建替换机。运行中的 Bot 在安全点暂停，在新机上继续。
 - **终止（Terminate）：** 删除计算机，运行中的工作停止，成员的下一条消息会在同一块持久磁盘上启动新机。重新连接可能要几分钟，「正在运行的回合会丢失」。
 
-两种操作都保留持久磁盘，移除成员自己装的应用和软件包；终止不会撤销成员的访问权限。一台计算机服务成员所在的每个团队，从任一团队发起的操作都作用于同一台。
+两种操作都保留持久磁盘，移除成员自己装的应用和软件包；终止不会撤销成员的访问权限。截至 2026-12-01 收集的 Teams 文档又列出第三种批量操作：「删除（Delete）」移除计算机及其存储的文件，成员的下一次会话启动一台空计算机。三种操作都不移除访问权限（[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。一台计算机服务成员所在的每个团队，从任一团队发起的操作都作用于同一台。
 
 ### 不活跃计算机与保留期
 
@@ -183,12 +191,26 @@ Enterprise 的 Team Setup Scripts 可以在每台团队计算机上安装组织�
 
 计算机默认经 Cursor 的共享静态出口 IP 访问互联网，官方不提供每客户专用的出口 IP，见[文档：连接私有网络]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-private-networks" >}})和[文档：配置 TLS 检查代理]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-proxies" >}})。
 
-访问私有网络有两种办法：
+访问私有网络的办法，11 月 5 日版的文档写了两种，2026-11-30 收集的新版增加了第三种并改为首推（[文档：私有网络]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-private-networks" >}})）：
 
-- **成员桌面转出：** 成员在设置中开启「通过这台计算机路由流量」，计算机的流量改走该成员桌面的网络。据更新日志，此功能在 v0.50.0（09-11）加入，管理员可以关闭。目标站点看到的是设备 IP，私有和 VPN 地址仍默认阻止。
-- **团队网络客户端：** Enterprise 用 Team Setup Scripts 在每台计算机上安装组织自己的网络客户端。文档以 Tailscale 为已验证的配置。
+| 方式 | 做法 | 适用 |
+| --- | --- | --- |
+| 连接 Tailscale（Connect Tailscale） | 管理员在仪表盘一次接通公司 tailnet；每位成员用自己的 Tailscale 账号登录，每人每个 tailnet 一个以 `grokbot-team-` 开头的 Grok Bot 设备 | 官方称「这是访问 tailnet 的推荐方式，团队计算机上无需安装任何东西」 |
+| 成员桌面转出 | 成员开启「通过这台计算机路由流量」，目标站点看到设备 IP | 站点只允许办公 IP 等情形；私有和 VPN 地址仍默认阻止 |
+| 团队网络客户端 | Enterprise 用 Team Setup Scripts 在每台计算机上安装网络客户端 | 使用 Cloudflare Tunnel 等其他客户端，或希望每台计算机都装客户端 |
 
-Cursor 不安装、不运营也不监控客户的网络客户端。
+连接 Tailscale 的几处限制，据同一文档：
+
+- 成员连接后，Bot 在 tailnet 上的 MCP 服务器经该成员的设备连接。
+- Bot 计算机上的命令和浏览器要访问 tailnet 主机，管理员还要另开「Bot computers can reach」开关，默认关闭。访问时只能用完整的 MagicDNS 名，短名称和 Tailscale IP 不可用。
+- 团队网络策略为仅允许列表模式时，只能以网页流量访问 tailnet 主机，不能用 SSH、数据库等 TCP 服务。
+
+另外两种方式也有变化（[文档：私有网络]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-private-networks" >}})）：
+
+- **桌面转出：** 此功能据更新日志在 v0.50.0（09-11）加入。管理员的控制从「关闭」改为可锁定 Always on 或 Always off，Always off 时用户组设置仍可为组内成员放行。
+- **团队网络客户端：** 经出口节点运行 Tailscale 客户端仍是已验证的配置，但现在只建议在希望客户端本身装在每台计算机上时使用。Cloudflare Tunnel 未在团队计算机上验证过。
+
+Cursor 不安装、不运营也不监控客户的网络客户端。更新日志 v1.6.0（12-01）、v1.7.0（12-03）随后改进了这两条路径：桌面转出时过期令牌会替换、计算机网络自行恢复；公司 Tailscale 设备显示「正在连接」「无法连接」等状态，过期设备可以不经重新批准再登录（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 
 ### 身份与代理的兼容问题
 
@@ -243,6 +265,8 @@ Cursor 不安装、不运营也不监控客户的网络客户端。
 - **Bot 多了会变慢。** 一位投资人用户的分享中提到，Bot 市场里的 Bot「没有各自独立的电脑，数量一多就会变慢」，见[特工宇宙：投资人的日常]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})。
 - **6 个 Bot 并行时不稳定。** 一篇汇总海外案例的文章转述一位 Reddit 用户部署 6 个 Bot 的经历：浏览器配置文件会重置，账户需要重新登录，有时浏览器崩溃、运行中的任务中断，多个 Bot 没有按预期稳定并行，第一天就用掉约 42% 的每周额度，见[十个海外案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})。该文是对 Reddit 截图的二手转述，没有原帖链接。
 - **计算机操作环节失败过。** Claire Vo 的四款智能体对比中，「操作员层（operator layer）则没那么可靠：计算机操作功能坏了」，作者需要介入，见[ChatPRD：四款智能体九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})。这里的计算机操作指测试框架驱动各产品的方式，不是 Grok Bot 自身的计算机。
+- **浏览器自动化走官网，卡住时要人点。** Assistant Benchmark 2026 年 10 月的旅行报告让五款助手走同一趟订票全流程，Grok Bot 归入「浏览器自动化：在航司官网操作」一类，不走订票接口。付费升舱「需要浏览器协助」；改签成功，但要在浏览器卡住后由测试者点击「更改航班」（[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})）。
+- **多项数据拉取可以并行。** 一位用户 2026-11-28 用同一组六项工作任务测 Grok Bot 和 Claude Duet，Grok Bot「大约三分钟完成了全部六项」，其中部分数据拉取并行进行（[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})）。
 - **配置被认为较高。** Datawhale 的作者称「这台电脑的配置确实也非常高」，并把这一点与较高的价格联系起来，见[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})。资料中没有具体规格。
 
 推断：浏览器配置文件重置、并行变慢、屏幕被占满导致操作失败（更新日志中的那条修复），都指向同一个设计取舍：一个用户的所有 Bot 挤在一台计算机上。官方后续的修复集中在登录状态保留、屏幕释放和崩溃恢复，与这些报告的问题对得上，但资料不足以判断问题是否已经解决。
@@ -261,8 +285,9 @@ Cursor 不安装、不运营也不监控客户的网络客户端。
 - 计算机的规格：CPU、内存、磁盘容量、屏幕数上限；官方没有公布，社区只有「配置很高」的评价。
 - 官方的休眠阈值和唤醒时间；目前只有 Piekarczyk 转述的「约两分钟」和鱼皮实测的「十几秒」。
 - 后端架构的一手资料：Lee Robinson 演讲的原始视频或文字稿；官方对容器、账号虚拟机、宿主三层结构的说明。目前只有 Piekarczyk 的转述加推测，以及 NewCore、Profero 对自己账号的拆解（2026-11）。
-- 早期「每个 Bot 有自己的计算机」到「计算机按用户分配」，是表述变化还是架构变化；官方没有说明。截至 2026-11-23 的官方文档一律写「所有 Bot 共用一台电脑」。
+- 早期「每个 Bot 有自己的计算机」到「计算机按用户分配」，是表述变化还是架构变化；官方没有说明。截至 2026-12-01 收集的官方文档一律写「所有 Bot 共用一台电脑」，但 x.ai/bot 产品页到 2026-11-21 仍写每个 Bot 有自己的计算机（[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。
 - Team Bot 的共享计算机由谁付费、保留多久、能否由管理员重建。
+- 连接 Tailscale 开放给哪些套餐；文档只把团队网络客户端标为 Enterprise，没有写明 Connect Tailscale 的档位。
 - 多 Bot 并行的官方并发上限，以及 6 个 Bot 并行不稳定的一手报告（Reddit 原帖）。
 - 云端浏览器被网站拦截的系统性测试；目前只有 FlightHub、Amazon 和 Cloudflare 的个案。
 
@@ -303,3 +328,13 @@ Cursor 不安装、不运营也不监控客户的网络客户端。
 
 - [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：三条设计原则、Cursor Cloud Agent、Electron 桌面应用。
 - [Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})：共用计算机下登录状态对所有 Bot 开放。
+
+**2026-12-04 增量**
+
+- [文档：私有网络]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-private-networks" >}})：连接 Tailscale 成为推荐的私有网络接入方式，桌面转出改为 Always on / Always off 锁定。
+- [文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})：单独设一个 Cursor 用户作为隔离办法，批量删除计算机。
+- [文档：MCP 支持]({{< relref "/docs/grok-bot/sources/official/2026-11-27-docs-mcp-support" >}})：stdio MCP 服务器运行在共用计算机上。
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.6.0、v1.7.0 的连接状态、网络与屏幕修复。
+- [13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})：产品页与文档在计算机归属上仍不一致（截至 2026-11-21）。
+- [AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})、[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})、[九款智能体比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})：第三方资料对共用计算机的一致描述。
+- [旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})：订票流程中的浏览器自动化，六项任务的并行速度。

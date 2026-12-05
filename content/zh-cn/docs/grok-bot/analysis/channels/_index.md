@@ -2,10 +2,10 @@
 title: "Grok Bot：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-11-30
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-03
 description: >
-  Grok Bot 以自有的桌面和手机应用为主入口，用类似消息应用的聊天线程与多个 Bot 对话，另向外延伸到 X（X Chat 与帖子中 @bot）、Slack 和 Microsoft Teams，1.0 起还能加入 Meet、Zoom、Teams 会议；Bot 可认领一个永久的 mail.grokbot.com 邮箱，但非用户当场要求的外发邮件一律停在草稿，没有无人值守发送。
+  Grok Bot 以自有的桌面和手机应用为主入口，用类似消息应用的聊天线程与多个 Bot 对话，另向外延伸到 X（X Chat 与帖子中 @bot）、Slack 和 Microsoft Teams，1.0 起还能加入 Meet、Zoom、Teams 会议，并可在美国替用户给商家打电话；Bot 可认领一个永久的 mail.grokbot.com 邮箱，但非用户当场要求的外发邮件一律停在草稿，没有无人值守发送。
 ---
 
 ## 概要
@@ -15,7 +15,8 @@ description: >
 - 团队场景走 Slack 和 Microsoft Teams：共享 Bot 有自己的 Slack 应用和账号名，可在频道、线程、私信中被提及；Slack 的规则写得最细（账号关联、未关联成员的受限使用、@here 不 ping 人）。Microsoft Teams 在 2026-11-12 有了专门文档：需要团队管理员启用，并由 Teams 管理员在 Teams 管理中心逐个批准 Bot（[文档：Microsoft Teams]({{< relref "/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams" >}})）。
 - 1.0（2026-11-11）新增会议渠道：Bot 可加入 Google Meet、Zoom、Microsoft Teams 通话，旁听、记笔记、在会议聊天里回答问题，会后发摘要和待办；以「Bot 名（某人的 Bot）- transcribing」的名字入会，要由主持人放行（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})、[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。
 - Bot 可以有自己的邮箱：每个用户可在 mail.grokbot.com 下认领一个永久地址，供所有自己的 Bot 使用；但例程等非用户当场发起的外发邮件一律停在草稿，官方写明「没有无人值守发送的选项」（[Agent Email 帮助]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-agent-email" >}})）。
-- 对外沟通默认以草稿为闸门：邮件和 Slack 消息默认先出可编辑草稿卡，群聊中不出现审批卡、密钥请求和草稿。打电话的能力，官方更新日志与 11-10 的用户比较说法不一。
+- 对外沟通默认以草稿为闸门：邮件和 Slack 消息默认先出可编辑草稿卡，群聊中不出现审批卡、密钥请求和草稿。
+- 语音是 2026-11 底的重点。11-30 的官方语音指南把口述、语音备忘、通话、车载（CarPlay、Tesla）、代打电话和会议旁听串成一条线（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})），更新日志 v1.4.0 至 v1.7.0（11-30 至 12-03）连续改进语音通话（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。代打电话已有官方说明：仅在美国提供，每通先确认，用户可接管（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。2026-11-30 版本页曾把电话列为「官方没有说明」，这次更新时修正。
 
 ## 自有应用：类似消息应用的多 Bot 聊天
 
@@ -24,6 +25,7 @@ description: >
 交互形态是聊天线程。Claire Vo 2026-08-18 上手时形容其沿用「熟悉的 iMessage 风格聊天体验」，并鼓励为不同工作创建多个专门 Bot（[Claire Vo 上手]({{< relref "/docs/grok-bot/sources/community/2026-08-18-chatprd-claire-vo-grokbot" >}})）。官方文档列出的对话方式包括 @ 提及、回复特定消息、回应（reactions）、工作进行中追加指令；对话记录中与普通消息并列显示工具活动、计算机使用、生成的文件、问题、批准请求和语音备忘（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。
 
 - **语音**：官方称语音聊天「一次只与一个 Bot 进行，不能在群聊中使用」，桌面端也可与共享 Bot 语音聊天；更新日志记有断线后自动重连、语音通话可利用此前通话和近期聊天（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})；[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+- **语音的后续改进**：官方语音指南（2026-11-30，作者 John Bai）称口述留在已有聊天里、Bot 可回发语音备忘；通话不占满屏幕，用户「可以配置 Bot、继续聊天，甚至关掉应用而不结束通话」，结束后聊天里留摘要和完整文字稿；声音可在声音选择器中自定义（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})）。更新日志随后加入：通话中关闭 Quick Chat 后留一个带静音、挂断的小胶囊，新声音 Claudia（v1.4.0，11-30）；语速滑块 0.5 至 2.0 倍、通话结束后 Bot 可从主聊天回看通话内容（v1.6.0，12-01）；最多 5 秒的停顿仍算同一段话（v1.7.0，12-03）（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 - **附件与分享**：桌面端一条消息最多 20 个附件；iPhone 可通过系统分享面板把照片、文件、链接、文本发进 Grok Bot，Android 分享面板「目前只接受文本」（[文件与结果文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-files-and-results" >}})）。更新日志记 0.70.2 起单条消息附件上限从 6 个升到 20 个，文件最大 250 MB、视频最大 1 GB（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 - **通知**：用户在 Mac 或 Windows 上使用时，回复通知发到电脑而不是手机（0.70.2 起）；iPhone 上推送投递截至 11-05「正在逐步推出」（[设置文档]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-settings" >}})）。
 
@@ -34,6 +36,8 @@ description: >
 用户可把多个 Bot 拉进群组，用 @ 提及、回复或 @everyone 指派任务。官方文档写明「批准请求、密钥和登录请求，以及电子邮件或 Slack 草稿不会出现在群组中」，Bot 发到群里的交接消息只有文本（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。更新日志记有 Bot 之间可以互发消息，团队管理员可在「Bot 能力」下关闭 Bot 间消息传递（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 
 用户实例：一位作者展示了 5 个 Bot 组成的群协作写小说，「经过好几小时的折腾，一本小说就写完了」（[archieli]({{< relref "/docs/industry/sources/community/2026-11-11-archieli-grok-bot-work-mode" >}})）。另一种用法是收敛入口：官方博客中的用户设置了 Inbox Manager、Calendar EA、Intel Scout 三个 Bot，再由「作为唯一入口的 Bot Boss」汇总它们的汇报，避免被多个 Bot 分别打扰（[工作中的 Grok Bot]({{< relref "/docs/grok-bot/sources/official/2026-09-24-guide-grok-bot-for-work" >}})）。
+
+据 AgentMsgr 2026-11-30 更新的评测，2026-11-30 之前可以在两到六个 Bot 组成的群聊里看它们协作，「群聊现在已改为只读」，Bot 之间改为一对一交接工作（[AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})）。截至 2026-12-03 的官方文档和更新日志（v1.4.0 至 v1.7.0）都没有写这项改动；AgentMsgr 自己提供跨厂商的智能体群聊产品，这一说法带有产品立场，尚待官方资料确认。
 
 推断：群聊里不出现审批、密钥和草稿，说明涉及权限与对外发送的操作被收回到一对一线程处理；多 Bot 的设计让入口数量变多，Bot Boss 这类用户自建的汇总 Bot 是对打扰问题的回应。
 
@@ -57,6 +61,8 @@ description: >
 更新日志补充了团队 Bot 在 Slack 中的行为：记录每条帖子由谁请求、在共享对话中发送前检查帖子对相应人员是否可见、可提及 Slack 用户组，而「@here 和 @channel 仍不会 ping 任何人」；未关联账号的人不能借所有者的 Bot 使用所有者的登录信息或私人数据。截至 11-06，Microsoft Teams 只在更新日志中以修复条目出现（管理员登录失败提示、移除重连后不再留下重复项等，标注 [Teams]），设置清单含「Slack 或 Microsoft Teams」步骤（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 
 2026-11-13 的创建文档补充了 Slack 的两条规则：在线程里，Bot 代表提及它的那位队友行动，「并可以把工作交给那个人自己的 Bot」；共享给团队或指定的人时，只有这些人能提及它，个人 Bot 只与所有者对话（[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})）。
+
+2026-12-01 重抓的文档补了两点。一是 Slack 有两种身份：连接器以用户自己的 Slack 身份发帖，不是需要被邀请的独立 Bot，只能在该用户能发帖的频道发帖，这与例程的 Slack 触发器是两回事（[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。二是 Slack 工作区访问（Slack Workspace Access）默认开启，未关联账号的成员使用 Team Bot 时「回复使用团队的用量」，Slack 访客与 Slack Connect 频道一律不包括（[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。
 
 2026-11-12 的 Microsoft Teams 文档给出了完整的接入流程（[文档：Microsoft Teams]({{< relref "/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams" >}})）：
 
@@ -86,6 +92,8 @@ description: >
 
 更新日志把 Bot 自有邮箱记在 v0.70.2（10-11）（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。用户实测中，作者把邮箱用于接收验证码、收据、新闻简报（[鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})）。
 
+2026-12-01 重抓的电脑与应用文档已把 Agent Email 的规则并入，与上表一致，另补两点：未通过垃圾邮件或病毒扫描的来信会保留，但不含正文或附件，「永远不会启动例程」；同时连了 Gmail 或 Outlook 时，Bot 发信前会问用哪个账号（[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。
+
 邮件之外，Bot 发邮件或 Slack 消息时默认也先出可编辑草稿卡，可对单个 Bot 关闭草稿；但 Bot 从自己地址主动发出的邮件「始终会作为草稿等待」（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。
 
 推断：邮箱给了 Bot 一个独立于用户的对外身份，用来注册服务和收验证码；永久不可改、不可回收、一人一个，加上外发强制草稿和新联系人上限，看起来是为了防止地址被滥用来群发。
@@ -99,12 +107,23 @@ description: >
 - **会后。** 在聊天里发摘要和待办，更长的报告放在 Pages；用户可以随时索要过去会议的摘要或转录。会议使用发起会议者的设置。
 - **控制。** 可在 Upcoming 中禁用交互、取消或让 Bot 退出。Enterprise 管理员可在团队仪表盘 Grok Bot 页的 Bot Capabilities 下开关全员 Bot 入会。
 
-开放范围两处说法不一：1.0 发布稿写 Team、Enterprise 和 Ultra（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})），会议文档写 Team、Enterprise、Ultra 和 Super（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})）。
+开放范围两处说法不一：1.0 发布稿写 Team、Enterprise 和 Ultra（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})），会议文档写 Team、Enterprise、Ultra 和 Super（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})）。12-01 重抓的 Teams 与 Enterprise 文档同样写「会议功能适用于 Team、Enterprise、Ultra 和 Super 套餐」（[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})），第三方对照 11-29 仍写 Team、Enterprise 和 Ultra（[七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})）。官方现有两份文档一致包含 Super，发布稿的写法可能是较早的范围。
 
-## 电话与车载：资料较少的渠道
+## 电话与车载
 
-- **电话**：更新日志 11-06 的条目有「通话卡片」「无人接听」、实时转写，以及「要把文本分享给正在进行的电话，卡片会询问『将此发送到你的通话？』」，说明 Bot 已有对外通话的能力（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。而特工宇宙 11-10 转述的投资人使用比较称 Grok Bot「和 Muse 能力相近，能对话，但不能替人打电话」（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。两者并存：官方没有发布稿或帮助文档说明电话功能的开放范围，可能尚未对所有用户开放。
-- **车载**：Not a Tesla App 2026-10-15 的报道提到「上个月 Tesla 将 Grok Bot 集成到其车辆中」，只有一句（[Not a Tesla App]({{< relref "/docs/grok-bot/sources/media/2026-10-15-notateslaapp-amazon-blocked" >}})）。库中没有车载使用方式的资料。
+**电话。** 帮助文档写明，Bot 可以替用户给商家打电话，例如订位或询问订单，并回报结果（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）：
+
+- 仅在美国提供，桌面和手机应用均可用。首次使用要同意通话条款，其中包括只拨打「已同意接听你电话的商家和个人」。
+- 每通电话前，卡片显示打给谁，用户选 Call 或 Cancel。通话中卡片显示状态和实时文字稿，可结束通话或接管（Take over）。对方问到 Bot 答不上的问题时，卡片显示问题和剩余回应时间，用户在 Your answer 中输入或跳过；Bot 想向对方提供更多细节时先问用户。
+- 结束后可读文字稿、播放录音，桌面端可导出文字稿、下载录音。文档称「无论你的隐私设置如何，Bot 拨打的电话都不会用于训练」SpaceXSI 的模型。
+
+官方语音指南（11-30）称「我们最近做了一个让 Grok Bot 代你打这些电话的方式」，强调接听方要知道是谁、为什么打来，并有审批和事后回顾（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})）。更新日志 v1.4.0（11-30）称呼出电话打给华盛顿或伊利诺伊的人或号码时「不再被拒绝」，没有说明此前限制的原因；同一版本还写道已验证的来电号码 30 天后过期，从临时号码打来的通话结束后，Bot 会提议设置用户自己的号码（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。从这条看，用户也可以打电话给 Bot，但没有资料说明拨入的方式。
+
+一份社区安装指南按文档转述电话规则，补充「通话会表明 Bot 是虚拟助手，可能会被录音，责任由你承担」，作者未测试电话，并称费用未公布（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。
+
+结论变化：2026-11-30 版本页依据更新日志的通话卡片与特工宇宙「不能替人打电话」的说法，判断电话「可能尚未对所有用户开放」、缺官方说明。截至 2026-12-03 的资料，官方已有完整说明，开放范围是美国。特工宇宙那句来自 11-10 的投资人使用比较（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})），可能早于该功能开放，也可能是测试者不在美国，资料无法区分。
+
+**车载。** Not a Tesla App 2026-10-15 的报道提到「上个月 Tesla 将 Grok Bot 集成到其车辆中」（[Not a Tesla App]({{< relref "/docs/grok-bot/sources/media/2026-10-15-notateslaapp-amazon-blocked" >}})）。官方语音指南写「CarPlay 与 Tesla 把同样的机会带到车里」，在路上告诉 Bot 需要什么、到达后再接着做，附一张 CarPlay 截图，界面以音频和一眼可读的反馈为主（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})）。第三方横评也列出 Tesla 汽车为可用平台之一（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。具体的车载交互方式仍无文档。
 
 ## 2026-11 的补充：X 私信、Slack 用法与电话
 
@@ -114,10 +133,11 @@ description: >
 
 ## 资料缺口
 
-- 电话功能的官方说明：开放范围、能否拨打商家或个人、如何向对方披露 AI 身份、是否计入用量；特工宇宙「不能替人打电话」的说法与更新日志不一致。
+- 群聊是否自 2026-11-30 起改为只读：目前只有 AgentMsgr 一家的说法，官方文档与更新日志均未提及。
+- 电话的费用与是否计入用量；通话条款全文；v1.4.0 前对华盛顿、伊利诺伊的呼出限制原因；用户拨入 Bot 的方式（更新日志只提到「已验证的来电号码」）。
 - X Chat 与 @bot 的使用情况、逐步推出的进度，以及地区排除的原因。
 - 会议功能的开放档位（Super 是否包含）；会议转录的保存期限、参会者是否知情并同意。
-- Tesla 车载集成的形态与范围（只有 Not a Tesla App 一句转述，其引用的原报道未收）。
+- Tesla 与 CarPlay 车载集成的交互方式与开放范围（官方语音指南只有一句和一张 CarPlay 截图，Not a Tesla App 引用的原报道未收）。
 - 短信、iMessage、WhatsApp 等渠道：库中未见 Grok Bot 支持的说法，也没有资料说明不支持的原因。
 - Android 分享面板只收文本、iPhone 推送逐步推出等移动端限制的后续变化。
 
@@ -159,3 +179,11 @@ description: >
 
 - [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})：X 默认私信、Slack 中的 Bot 身份与客户成功用法。
 - [Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：电话仅限美国、@bot 的地区限制。
+
+**2026-12-04 增量**
+
+- [指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})：口述、语音备忘、通话、车载、代打电话、会议旁听。
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.4.0 至 v1.7.0 的语音通话改进、呼出地区限制解除。
+- [docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})、[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})：Slack 连接器身份、工作区访问的用量归属、邮件补充规则、会议开放档位。
+- [实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})：按文档转述的电话规则。
+- [七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})：第三方写的会议档位与 Tesla 平台。

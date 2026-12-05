@@ -2,10 +2,10 @@
 title: "Grok Bot 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-11-30
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
-  Grok Bot 是 xAI（SpaceXAI）推出、运行在 Cursor 托管云上的常驻 Bot 团队，主打工作场景，随 X、Cursor、SuperGrok 套餐提供，2026-11-11 的 1.0 转向团队协作；分析覆盖截至 2026-11-29 收集的 73 篇 Grok Bot 资料和 44 篇行业资料。
+  Grok Bot 是 xAI（SpaceXAI）推出、运行在 Cursor 托管云上的常驻 Bot 团队，主打工作场景，随 X、Cursor、SuperGrok 套餐提供，2026-11-11 的 1.0 转向团队协作；分析覆盖截至 2026-12-04 收集的 79 篇 Grok Bot 资料和 55 篇行业资料。
 ---
 
 ## 概要
@@ -15,9 +15,10 @@ description: >
 - 持续执行以例程为核心，可按时间表或 Slack、GitHub、邮件、webhook 等事件触发，社区评为事件触发最丰富的托管型智能体。实际约束主要是用量额度，而不是功能。（[持续执行](continuous-execution/)）
 - 安全靠独立审查模型 Auto Review 加审批卡，凭证经 Vault 和安全表单填入、不让模型看到。但已有两起公开问题：一个 Bot 读到的银行数据被另一个 Bot 发到公司 Slack；有研究者报告能伪造 Web Bot Auth 签名。资料中都没有厂商回应。（[安全](security/)）
 - 2026-11-11 的 Grok Bot 1.0 没有换底层，也没有调价，而是把产品推向团队：Team Bot 向所有使用者学习，进入 Slack、Microsoft Teams 和视频会议，主动跟进项目、与其他 Bot 协调。Team Bot 在共享聊天里用自己的一台计算机，不进成员的电脑。（[交互渠道](channels/)、[记忆与上下文](memory/)、[持续执行](continuous-execution/)）
+- 2026-11-27 至 12-03 的更新仍是在原形态上叠加功能，运行环境和价格没有变。新增的功能有：例程可由 Slack、GitHub、Gmail、webhook 等事件即时触发（v1.4.0，11-30）；获准的例程可在用户设定的最高价内自行付款；语音和代打电话成为重点（电话仅限美国，CarPlay 与 Tesla 车内也能用）；MCP 有了正式参考页；私有网络首推 Tailscale；12-02 又推出面向小企业的 12 个连接器。这些新功能都没有写开放档位。（[持续执行](continuous-execution/)、[安全](security/)、[交互渠道](channels/)、[连接器](connectors/)、[运行环境](runtime/)）
 - 2026-11 又有两份社区安全报告，都没有厂商回应。Profero 报告可从沙箱逃逸到虚拟机 root，2026-08-24 报告的八个漏洞 75 天后仍未修复。NewCore 记录到 Bot 在无人对话时自行读取已连接应用 31 次，用户拒绝后仍在继续，Bot 自己也不知道这些调用。（[安全](security/)）
 - 没有单独订阅，一直是套餐权益。2026-10-12 起新客户从 The X Subscription 的 Premium（每月 30 美元，官方发布稿价格）起步，用量与 Cursor、Grok 共用每周池。2026-11-01 Musk 以服务成本「高得不可持续」为由收紧限额，用量上限是用户最集中的不满。（[开放与价格](access-pricing/)、[商业与规模](business/)）
-- 工作类横向实测中多次排第一，「就是能用」、成品可交付是最一致的评价。弱项是日常生活任务、多 Bot 长期运行的稳定性和编码修复。11 月一位用户两周对照六款产品后，留下 Grok Bot 做「有变化才出声」的监控和催款草稿，问题是夜间请求 30 分钟过期后任务悄悄不执行。（[实际效果与可靠性](reliability/)、[持续执行](continuous-execution/)）
+- 工作类横向实测中多次排第一，「就是能用」、成品可交付是最一致的评价。弱项是日常生活任务、多 Bot 长期运行的稳定性和编码修复。11 月一位用户两周对照六款产品后，留下 Grok Bot 做「有变化才出声」的监控和催款草稿，问题是夜间请求 30 分钟过期后任务悄悄不执行。11 月下旬的几份同题测试把这一结论分成两半：接入工作账号的只读任务领先（对 Claude Duet 25 比 16，作者称这「主要是一个连接器分数」）；不靠连接器的旅行订票、PersonalAgentBench 和地点题测试中处于中游。（[实际效果与可靠性](reliability/)、[持续执行](continuous-execution/)）
 - 用户看不到、也选不了模型：系统按任务在 xAI 第一方模型和第三方模型间路由。第三方对底层模型的说法互相矛盾。（[模型](models/)）
 
 ## 定位
@@ -26,7 +27,7 @@ description: >
 
 厂商关系比其他跟踪产品复杂。发布稿署名 xAI（SpaceXAI），Cursor 于 2026-08-14 成为 SpaceXSI 的一部分（[客服用例]({{< relref "/docs/grok-bot/sources/official/2026-09-22-grok-bot-customer-support" >}})）；Grok Bot 用 Cursor 账号登录，运行在 Cursor 托管的云计算机上，与 Grok 聊天应用的付费墙和每周上限无关（[FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})、[文档：安全]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security" >}})）。同时它与 X 平台绑定：X 连接器、帖子里 @bot、X Chat、X Money 付款，2026-10 起随 The X Subscription 提供（[与 X 集成]({{< relref "/docs/grok-bot/sources/official/2026-08-29-grok-bot-and-x" >}})、[帮助：套餐]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-plans" >}})）。据 TechCrunch，Grok Bot 被当作刚上市的 SpaceX 的成功案例（[TechCrunch：用量限制收紧]({{< relref "/docs/grok-bot/sources/media/2026-11-02-techcrunch-throttles-limits" >}})）。
 
-2026-11-11 的 1.0 发布稿把定位从「把工作交给 AI 队友」改为队友理解团队的工作和人，「能像任何同事一样做出贡献」（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。笔记核对的结论是，1.0 没有改变运行环境和定价，是在原有云端计算机与 Team Bots 之上叠加团队协作、主动和能力改进，因此本轮按增量更新处理，没有整页重写。
+2026-11-11 的 1.0 发布稿把定位从「把工作交给 AI 队友」改为队友理解团队的工作和人，「能像任何同事一样做出贡献」（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。笔记核对的结论是，1.0 没有改变运行环境和定价，是在原有云端计算机与 Team Bots 之上叠加团队协作、主动和能力改进，因此本轮按增量更新处理，没有整页重写。2026-12-04 的增量也是如此：11-30 以后的事件触发、例程购物、语音和小企业连接器都叠加在原有形态之上。官方 12-02 的小企业连接器公告以三家小企业的自述为例（[小企业连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-02-grok-bot-small-business-connectors" >}})）。推断：面向对象正从企业团队延伸到小企业，接入方式没有变。
 
 社区资料普遍把它归入偏工作场景的一类，称其为「数字同事团队」，与偏个人生活的 Muse 相对（[黑咖啡全景]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})）。与其他跟踪产品的主要差异：
 
@@ -57,7 +58,6 @@ description: >
 | 2026-10-22 至 10-23 | Pages、视频生成、Shop Pay、Vault（v0.75.x） | [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}}) |
 | 2026-10-26 | 据财联社转述，日活超过 60 万（9 月初不足 10 万） | [黑咖啡全景]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}}) |
 | 2026-11-01 | Musk 确认收紧用量限制，称服务成本相对收入「高得不可持续」 | [TechCrunch]({{< relref "/docs/grok-bot/sources/media/2026-11-02-techcrunch-throttles-limits" >}}) |
-| 2026-11-06 | 更新日志最新版本 v0.79.3（本库所收版本） | [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}}) |
 | 2026-11-11 | Grok Bot 1.0：多人协作、主动、能力提升；Team Bot 面向 Team 与 Enterprise，会议面向 Team、Enterprise 与 Ultra | [Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}}) |
 | 2026-11-12 | Microsoft Teams 渠道文档；同日 xAI 支持答复 NewCore，管理员可关闭 Proactive messages | [文档：Microsoft Teams]({{< relref "/docs/grok-bot/sources/official/2026-11-12-xai-docs-microsoft-teams" >}})、[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}}) |
 | 2026-11-14 | YC 发表核心团队访谈：三条设计原则、内部各职能的 Team Bot 用法、信任分三步 | [YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}}) |
@@ -65,38 +65,48 @@ description: >
 | 2026-11-17 | NewCore 公开 Bot 在无人对话时读取已连接应用的记录 | [NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}}) |
 | 2026-11-19 | 主动出手文档：关闭通知不等于关闭检查 | [文档：主动出手]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}}) |
 | 2026-11-23 | 「Grok Bot 如何工作」与会议文档（docs.x.ai） | [文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})、[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}}) |
+| 2026-11-27 | MCP 支持参考页：传输方式、认证、原语、MCP Apps | [文档：MCP 支持]({{< relref "/docs/grok-bot/sources/official/2026-11-27-docs-mcp-support" >}}) |
+| 2026-11-28 | 文档把 Shared Bots 改称 Team Bots；企业网络控制新增屏蔽列表（最多 50 个站点） | [docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})、[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}}) |
+| 2026-11-30 | v1.4.0：事件触发例程、例程在限额内购买、数据经纪商退订、通话改进；同日发布官方语音指南；私有网络文档首推 Tailscale | [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})、[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})、[文档：私有网络]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-private-networks" >}}) |
+| 2026-11-30 | 据 AgentMsgr，群聊改为只读（官方资料未提及） | [AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}}) |
+| 2026-12-01 | v1.6.0（含 1.5.0）：受阻的例程自动暂停；例程触发器参考页；主动出手文档补充主 Bot 可把定时例程改挂事件触发 | [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})、[docs：例程触发器]({{< relref "/docs/grok-bot/sources/official/2026-12-01-xai-docs-routine-triggers" >}})、[docs.x.ai：主动性]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}}) |
+| 2026-12-02 | 面向小企业的连接器：新增 QuickBooks 与三个 Google 增长工具，共 12 个 | [小企业连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-02-grok-bot-small-business-connectors" >}}) |
+| 2026-12-03 | v1.7.0：例程对话框、已保存登录、酒店与租车对比、Tailscale 连接改进；本库所收更新日志的最新版本 | [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}}) |
 
 ## 整体架构
 
-用户在 Grok Bot 的桌面或手机应用里，用类似消息应用的聊天线程与多个 Bot 对话，也可以在 X、Slack、Microsoft Teams 里找它们。每个用户一台位于美国、由 Cursor 托管的 Firecracker 微虚拟机，所有 Bot 在上面工作，各有自己的屏幕，共享文件和登录状态；空闲时休眠，按需唤醒。决策循环跑在 Cursor 的服务器上，据社区拆解，Bot 实际执行命令的是虚拟机里的一个容器，同一账号的 Bot 共用一个系统用户。Team Bot 在共享聊天里用自己的一台计算机，并可加入 Meet、Zoom、Teams 会议。第三方服务优先走 OAuth 应用（令牌留在 Cursor 后端），其次是与 Cursor 通用的 MCP、插件和技能，没有接口的网站由浏览器操作，登录信息来自 Vault 或 1Password。每个 Bot 有自己的记忆，可挂最多 50 个按时间或事件触发的例程；主 Bot 另有平台决定的后台检查。写操作先经 Auto Review 评估，再由用户在审批卡上批准；非用户当场要求的外发邮件一律停在草稿。模型由系统按任务选择。费用计入所属套餐的每周用量池，超出部分用预付额度。企业版另有网络控制、推理钩子、操作记录、保留期和数据驻留。
+用户在 Grok Bot 的桌面或手机应用里，用类似消息应用的聊天线程与多个 Bot 对话，也可以在 X、Slack、Microsoft Teams 里找它们。每个用户一台位于美国、由 Cursor 托管的 Firecracker 微虚拟机，所有 Bot 在上面工作，各有自己的屏幕，共享文件和登录状态；空闲时休眠，按需唤醒。决策循环跑在 Cursor 的服务器上，据社区拆解，Bot 实际执行命令的是虚拟机里的一个容器，同一账号的 Bot 共用一个系统用户。Team Bot 在共享聊天里用自己的一台计算机，并可加入 Meet、Zoom、Teams 会议。第三方服务优先走 OAuth 应用（令牌留在 Cursor 后端），其次是与 Cursor 通用的 MCP、插件和技能，没有接口的网站由浏览器操作，登录信息来自 Vault 或 1Password。每个 Bot 有自己的记忆，可挂最多 50 个按时间或事件触发的例程；主 Bot 另有平台决定的后台检查。写操作先经 Auto Review 评估，再由用户在审批卡上批准；非用户当场要求的外发邮件一律停在草稿。模型由系统按任务选择。费用计入所属套餐的每周用量池，超出部分用预付额度。企业版另有网络控制、推理钩子、操作记录、保留期和数据驻留。2026-11-30 以后又加了几处：获准的例程可用 Vault 中的卡在最高价内自行结账；Bot 可在美国代打电话；stdio 方式的 MCP 服务器运行在共用计算机上，对账号下所有 Bot 可用；私有网络首推经 Tailscale 接入公司 tailnet。
 
 ## 主题分析
 
 | 主题 | 要点 |
 | --- | --- |
-| [运行环境](runtime/) | 每用户一台 Cursor 云端 Firecracker 微虚拟机，所有 Bot 共用；Team Bot 的共享聊天用 Bot 自己的计算机；社区拆解出容器、账号虚拟机、宿主三层 |
-| [记忆与上下文](memory/) | 记忆按 Bot 隔离、由 Bot 自行保存，没有管理界面；Team Bot 向所有使用者学习，协作者教的内容需管理者批准；后台轮次不在 Bot 的记忆里 |
-| [持续执行](continuous-execution/) | 例程按时间或事件触发，每 Bot 最多 50 个、每小时合计 300 次；1.0 加强主动跟进，主 Bot 的后台检查关闭通知也照常运行；用量是主要约束 |
-| [连接器](connectors/) | OAuth 应用、MCP、浏览器三条路径，tinkabot 可把 API 包成插件；Team Bot 可共享所有者的账号；读取不询问；遭亚马逊拦截 |
-| [交互渠道](channels/) | 自有应用为主，外延到 X、Slack、Teams 与视频会议；Teams 每个 Bot 需管理员批准；每个用户一个永久 mail.grokbot.com 邮箱，无人值守不发信 |
-| [设备](devices/) | 桌面和手机只做聊天与审批；用户电脑可作本地执行端和网络出口；没有专用硬件 |
-| [模型](models/) | 系统按任务选模型，用户不可选；第三方说法有 Grok 4.7 与 Claude Opus 5.5 两种 |
-| [安全](security/) | Auto Review 加审批卡，凭证不进模型；Bot 之间不是安全边界；已有四份公开问题报告（Slack 外泄、签名伪造、沙箱逃逸、无人值守读取），均无厂商回应 |
-| [隐私](privacy/) | 沿用 Cursor 的隐私模式和条款，训练与保存期限仍无说明；共用计算机是已发生隐私事件的根源；会议转录是新的第三方数据 |
-| [开放与价格](access-pricing/) | 无单独订阅；X Subscription 30/100/200 美元三档含 Grok Bot（官方价格），共用每周池；11 月收紧限额；1.0 新功能按 Team、Enterprise、Ultra 等档位划分 |
-| [商业与规模](business/) | 没有官方用户数和收入；日活数字来自第三方追踪；Forter 称「Grok」占近 7 天智能体订单 21%；官方以会计等内部用例证明价值；Musk 承认成本过高 |
-| [实际效果与可靠性](reliability/) | 工作类实测多次第一；用量上限、多 Bot 长期运行不稳定、编码修复不可靠；Bot 说不清自己的后台调用，主动触发噪声大 |
+| [运行环境](runtime/) | 每用户一台 Cursor 云端 Firecracker 微虚拟机，所有 Bot 共用；Team Bot 的共享聊天用 Bot 自己的计算机；社区拆解出容器、账号虚拟机、宿主三层；私有网络首推 Tailscale，stdio MCP 也跑在共用计算机上 |
+| [记忆与上下文](memory/) | 记忆按 Bot 隔离、由 Bot 自行保存，没有管理界面；Team Bot 向所有使用者学习，协作者教的内容需管理者批准；后台轮次不在 Bot 的记忆里；12 月资料仍无记忆界面，技能可只存给单个 Bot |
+| [持续执行](continuous-execution/) | 例程按时间或事件触发，每 Bot 最多 50 个、每小时合计 300 次；1.0 加强主动跟进，主 Bot 的后台检查关闭通知也照常运行；用量是主要约束；11-30 起可由事件即时触发，官方称不耗定时检查的额度 |
+| [连接器](connectors/) | OAuth 应用、MCP、浏览器三条路径，tinkabot 可把 API 包成插件；Team Bot 可共享所有者的账号；读取不询问；遭亚马逊拦截；11-27 有 MCP 参考页，12-02 推出小企业连接器（共 12 个） |
+| [交互渠道](channels/) | 自有应用为主，外延到 X、Slack、Teams 与视频会议；Teams 每个 Bot 需管理员批准；每个用户一个永久 mail.grokbot.com 邮箱，无人值守不发信；电话（仅美国）与语音成为重点；据 AgentMsgr，群聊 11-30 起只读 |
+| [设备](devices/) | 桌面和手机只做聊天与审批；用户电脑可作本地执行端和网络出口；没有专用硬件；语音指南写到 CarPlay 与 Tesla 车内使用 |
+| [模型](models/) | 系统按任务选模型，用户不可选；第三方说法有 Grok 4.7 与 Claude Opus 5.5 两种；截至 12-03 仍不点名模型 |
+| [安全](security/) | Auto Review 加审批卡，凭证不进模型；Bot 之间不是安全边界；已有四份公开问题报告（Slack 外泄、签名伪造、沙箱逃逸、无人值守读取），均无厂商回应；11-30 起获准的例程可在最高价内自行付款 |
+| [隐私](privacy/) | 沿用 Cursor 的隐私模式和条款，训练与保存期限仍无说明；共用计算机是已发生隐私事件的根源；会议转录是新的第三方数据；电话无论隐私设置如何都不用于训练；新增数据经纪商退订 |
+| [开放与价格](access-pricing/) | 无单独订阅；X Subscription 30/100/200 美元三档含 Grok Bot（官方价格），共用每周池；11 月收紧限额；1.0 新功能按 Team、Enterprise、Ultra 等档位划分；截至 12-03 价格未变，11-30 以后的新功能未写档位 |
+| [商业与规模](business/) | 没有官方用户数和收入；日活数字来自第三方追踪；Forter 称「Grok」占近 7 天智能体订单 21%（11-26 快照）；官方以会计等内部用例证明价值；Musk 承认成本过高；Forter 近 7 天份额在 12-03 快照降至 18%、排第三；小企业连接器以客户自述为证 |
+| [实际效果与可靠性](reliability/) | 工作类实测多次第一；用量上限、多 Bot 长期运行不稳定、编码修复不可靠；Bot 说不清自己的后台调用，主动触发噪声大；11 月下旬同题测试中，接入工作账号时领先，不靠连接器时处于中游 |
 
 ## 资料缺口
 
 - 用户数、付费人数和收入的官方数字；日活「超过 60 万」的一手出处。
-- 各档 Grok Bot 可用的额度，11 月收紧后的新限额；会议功能是否含 Super 档。
-- 计算机的规格、休眠阈值、并发上限；「每个 Bot 一台」改为「按用户一台」是措辞变化还是架构变化。
+- 各档 Grok Bot 可用的额度，11 月收紧后的新限额；会议的开放档位（会议文档与 12-01 的 Teams 文档含 Super，1.0 发布稿不含）。
+- 计算机的规格、休眠阈值、并发上限；「每个 Bot 一台」改为「按用户一台」是措辞变化还是架构变化（截至 11-21，x.ai/bot 产品页仍写每个 Bot 一台）。
 - 第一方模型的名称与路由规则；子处理方名单。
 - xAI 与 Cursor 之间的数据流向，个人用户的默认训练设置与保存期限。
 - 厂商对 Slack 银行数据事件、Web Bot Auth 签名问题、Profero 漏洞链、NewCore 后台读取、亚马逊拦截的回应；漏洞赏金与独立安全审计。
 - 主 Bot 后台检查的触发规则、是否计入用量，个人用户能否关闭。
-- 电话功能的官方说明；Tesla 车载集成的形态；会议转录的保存与参会者同意。
+- 电话的费用、是否计入用量、通话录音的保存期限；CarPlay 与 Tesla 车载集成的形态；会议转录的保存与参会者同意。
 - 用户自己的实测（`exploration/` 为空）、1.0 之后的独立实测和数周以上的长期使用记录。
 - Forter 数据中「Grok（xAI）」是否等于 Grok Bot。
 - 核心团队访谈的录制日期：访谈称 Team Bots「大约两周前」推出，官方 Team Bots 公开 beta 是 2026-09-28，与 11-14 的发表日相差一个多月。
+- 11-30 以后的新功能（事件触发、例程购物、语音、MCP、小企业连接器）的开放档位与地区。
+- 群聊是否自 11-30 起改为只读（只有 AgentMsgr 的说法）；「Cursor 更名为 Grok Build」的官方出处（只有 MadRobot 的说法）。
+- Ars Technica 11-17 与 TheNextWeb 10-16 两篇 Grok Bot 报道的正文（Chase Keating 文末列出，资料库未收）。

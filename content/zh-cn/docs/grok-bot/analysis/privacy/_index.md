@@ -2,8 +2,8 @@
 title: "Grok Bot：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-11-28
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-12-05
+sourcesUntil: 2026-12-04
 description: >
   Grok Bot 的数据政策整体沿用 Cursor：训练与否取决于 Cursor 的隐私模式，删除账号即删除 Cursor 账号，Enterprise 另有保留期、批量删除和美国数据驻留；xAI 自己的页面几乎不单独说明数据用途，同一用户的所有 Bot 共用一台云端计算机，是已发生隐私事件的根源。
 ---
@@ -16,6 +16,7 @@ description: >
 - 数据边界的主要风险来自架构：同一用户的所有 Bot 共用一台云端计算机。Cybernews 报道的事件中，一个只管财务的 Bot 读到的银行数据，被另一个有 Slack 权限的 Bot 发到了公司频道。
 - 2026-11 的团队化改动给共享场景划了线：共享聊天里的 Team Bot 用它自己的计算机，「计算机上的任何东西都不会出现在频道中」；每人与 Team Bot 的私聊，所有者和 Manager 读不到（[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})）。新增的会议功能会转录通话，并可在事后调出摘要和转录（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})）。
 - 安全公司 Profero 报告，导入的浏览器 Cookie 在沙箱里以明文文件保存，文件与浏览器配置保存在 AWS S3（[Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})）。这是单一来源，没有厂商回应。
+- 2026-11-30 之后的新功能带来两类新数据。一是代打电话：官方写明 Bot 的通话「无论你的隐私设置如何」都不用于训练 SpaceXSI 的模型（[xAI 文档：聊天与协作]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})），通话转录与录音的保存期限仍未说明。二是数据经纪商退订：v1.4.0 起 Bot 可代用户向数据经纪商网站申请退订，并逐站报告结果（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})），这是资料中第一个以保护用户个人信息为目的的功能。
 - 面向企业的控制较完整：美国数据驻留、零数据保留（沿用 Cursor 与模型提供商的协议）、推理钩子不在 Cursor 侧留存内容、操作记录只记清理过的元数据。面向个人用户的说明则较少，有社区作者把 xAI 的 Bot 页面列为五家中唯一「完全没有数据说明」的一家。
 
 ## 隐私政策整体沿用 Cursor
@@ -77,7 +78,9 @@ Bot 生成的网页（Pages）默认仅自己可见，可分享给受邀者、�
 
 推理钩子（Inference Hooks）把每一帧对话发往客户或安全厂商的端点做裁决。每帧包含到当时为止的完整对话、工具结果、共享记忆和规则；用户只以不透明 ID 标识，`email_address` 字段始终为空；Cursor 不加入秘密值，但「输入不会被脱敏」，粘贴进命令的令牌会原样进入帧。Cursor 声明「不保留发往钩子的内容」，收到裁决后丢弃，端点侧如何存储由客户决定；默认的影子模式（只记录不拦截）同样会把成员对话发出，文档建议先告知成员（[Cursor 文档：推理钩子]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-inference-hooks" >}})）。
 
-操作记录（Action Recording）只记录清理过的元数据：Shell 命令清除秘密，浏览器导航去掉查询字符串，计算机使用会话不记录截图和输入文字，其余事件「绝不包含工具参数、文件路径或消息内容」（[Cursor 文档：团队]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。
+操作记录（Action Recording）只记录清理过的元数据：Shell 命令清除秘密，浏览器导航去掉查询字符串，计算机使用会话不记录截图和输入文字，浏览器下载（2026-12-01 重抓的文档新增）保留 URL、下载状态和字节数，「不含文件保存时用的名称或路径」，其余事件「绝不包含工具参数、文件路径或消息内容」（[Cursor 文档：团队]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。
+
+内容层面的分析另有入口：Enterprise 分析仪表盘的对话洞察（Conversation Insights）有 Grok Bot 来源，「按工作类型和自动化程度对 Bot 对话分组」（[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。文档没有说明分组时管理员能看到多少对话内容。
 
 ## 地区：计算机在美国，部分地区不开放 @bot
 
@@ -87,11 +90,19 @@ Grok Bot 计算机在美国运行，并受 Cursor 的仅限美国数据驻留计
 
 2026-11-16 的 Team Bots 文档补充：共享聊天（Slack 频道、群聊）里的 Team Bot 用「Bot 自己的一台共享计算机」，「从不在你的电脑上工作」，所以成员电脑上的东西不会出现在频道里；Bot 学到的关于某个人的内容留在此人自己的聊天里。共享连接器会让所有使用者以同一个账号行动，官方建议「只分享不包含任何敏感内容的账户」（[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})）。
 
+## 电话与数据经纪商退订（2026-11-30 起）
+
+聊天与协作文档写明，代打电话仅限美国，首次使用需同意通话条款（只拨打已同意接听的商家和个人），且「无论你的隐私设置如何，Bot 拨打的电话都不会用于训练 SpaceXSI 的模型」（[xAI 文档：聊天与协作]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。这是 Grok Bot 资料中少有的由 xAI 一侧直接写明、且不随 Cursor 隐私模式变化的训练规则。官方语音指南把被叫方的知情放在首位：「接到电话的人应该知道是谁在打、为什么打」（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})）。一份独立的部署指南转述，通话会表明 Bot 是虚拟助手、可能被录音、责任由用户承担，并把「未同意对话或录音的人」列入不应交给 Bot 的对象（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。资料没有说明通话录音和文字稿保存多久、被叫方能否要求删除。
+
+v1.4.0（2026-11-30）加入数据经纪商退订：Bot 确认相关网站，把每个网站报告为「已完成」「等待中」或「已阻止」，被某个网站阻止时向用户展示屏幕（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。资料没有列出覆盖哪些经纪商网站，也没有退订效果的独立记录。
+
 ## 第三方数据
 
 官方对他人信息的处理只有零散的使用规范：人才寻访示例要求 Bot「尊重候选人隐私和每个来源的条款」（[Cursor 文档：用例]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-use-cases" >}})）；在 Slack 共享对话中发送前，Bot 会检查每条帖子对相应人员是否可见（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）；官方教程中的个人 CRM 示例「只使用公开的个人资料信息」（[Grok Bot 101]({{< relref "/docs/grok-bot/sources/official/2026-09-11-guide-grok-bot-101" >}})）。资料中没有关于联系人、通话对象等非用户数据如何保存、能否删除的说明。
 
 会议是新出现的第三方数据来源。Bot 以「Bot 名（某人的 Bot）- transcribing」的名字入会，由主持人放行，会后在聊天里发摘要与待办，更长的报告放在 Pages，用户可以随时索要过去会议的转录；会议「使用发起会议者的设置」（[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})）。名字里的「transcribing」让参会者看得到正在转录，但文档没有说明参会者能否拒绝、转录保存多久。
+
+截至 2026-11-30 的一份八款智能体评分卡在「你的数据」一项给 Grok Bot 打 D，评分标准中 D 指「有记录在案的信任问题，比如安全事件、多个 Bot 共用登录信息」（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。一份逐页核对 57 个官方来源的案头对照写的仍是训练退出「遵循你 Cursor 账户的隐私设置」，与上文一致（[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。部署指南作者另指出，文档中没有提及 Grok Bot 的数据处理协议（DPA），建议没有 DPA 时不要处理客户个人信息（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。
 
 社区作者把数据放在厂商云上视为托管式产品的固有代价：「你的数据和记忆都放在厂商的云上，模型也由厂商说了算」，重视隐私的用户可选自部署方案（[程序员鱼皮：大厂为何卷]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})）。
 
@@ -104,6 +115,8 @@ Grok Bot 计算机在美国运行，并受 Cursor 的仅限美国数据驻留计
 - 联系人、邮件往来对象等第三方信息的保存与删除；Agent 邮箱收到的他人邮件如何处理。
 - Cybernews 事件后官方是否调整 Bot 之间的隔离；Profero 所报 Cookie 明文保存是否修复。
 - 会议转录的保存期限、存放位置，参会者的知情与拒绝方式。
+- 通话录音与文字稿的保存期限、被叫方的删除途径；数据经纪商退订覆盖的网站与实际效果。
+- Grok Bot 是否有单独的数据处理协议（DPA）；对话洞察中管理员可见的内容范围。
 
 ## 主要资料
 
@@ -139,3 +152,12 @@ Grok Bot 计算机在美国运行，并受 Cursor 的仅限美国数据驻留计
 - [文档：Grok Bot 如何工作]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-how-grok-bot-works" >}})：「把电脑上的任何东西都视为所有 Bot 可访问」。
 - [文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})：会议转录与摘要。
 - [Profero：沙箱 rootkit]({{< relref "/docs/grok-bot/sources/community/2026-11-08-profero-rootkit-in-grok-bot" >}})：Cookie 明文与 S3 存储。
+
+**2026-12-04 增量**
+
+- [xAI 文档：聊天与协作]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})：电话不用于训练、通话条款。
+- [指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})：被叫方知情。
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.4.0 数据经纪商退订。
+- [文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})：浏览器下载记录、对话洞察。
+- [实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})：通话录音提示、DPA 未提及。
+- [八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})：「你的数据」评 D。
