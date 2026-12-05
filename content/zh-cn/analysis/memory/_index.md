@@ -98,11 +98,13 @@ MarkTechPost 把记忆设计分为三种：用户自己拥有的文件（Hermes�
 
 完全清除普遍只有重置智能体或删除账号。Microsoft Autopilot 的管理员只能导出，批量与离职删除须经微软支持（[Microsoft Autopilot：记忆与上下文]({{< relref "/docs/microsoft-autopilot/analysis/memory" >}})）。记忆之外还有遗留：Grok Bot 删除 Bot 会清掉记忆，但共用电脑上的文件和登录可能保留（[Grok Bot：记忆与上下文]({{< relref "/docs/grok-bot/analysis/memory" >}})）。
 
+撤销授权在安全上的后果是同一个问题的另一面：撤销只挡住下一次读取，已经拉进上下文或写进记忆的内容不随之清除，见[安全主题]({{< relref "/analysis/security" >}})。
+
 推断：「可查看」与「删得干净」是两件事。目前产品之间的差别集中在前者；后者没有一家给出可验证的保证，Meta 帮助页对「遗忘」的措辞是「尽其所能」。数据保存期限见各产品的隐私页，如 [Muse：隐私]({{< relref "/docs/muse/analysis/privacy" >}})。
 
 ## 共享与隔离：按账号、按智能体、按场景
 
-- **按智能体分。** Grok Bot 每个 Bot 一份记忆，工具和技能在账户层级共享，官方的说法是「能力可以广泛共享，而上下文留在需要它的角色那里」；只有姓名、时区等少数事实全账号共享（[Grok Bot：记忆与上下文]({{< relref "/docs/grok-bot/analysis/memory" >}})）。Manus Cue 的记忆、指令、文件按智能体组织，多份实测发现群聊与私聊记忆不互通（[Manus Cue 总览]({{< relref "/docs/manus-cue/analysis" >}})）。
+- **按智能体分。** Grok Bot 每个 Bot 一份记忆，工具和技能在账户层级共享，官方的说法是「能力可以广泛共享，而上下文留在需要它的角色那里」；只有姓名、时区等少数事实全账号共享（[Grok Bot：记忆与上下文]({{< relref "/docs/grok-bot/analysis/memory" >}})）。Manus Cue 的记忆、指令、文件按智能体组织，多份实测发现群聊与私聊记忆不互通（[Manus Cue 总览]({{< relref "/docs/manus-cue/analysis" >}})）。 记忆按 Bot 分开，凭证和云端电脑却是同一用户的所有 Bot 共用，官方说明不要把不同的 Bot 当作安全边界，见[安全主题]({{< relref "/analysis/security" >}})。
 - **一个智能体跨渠道共享。** Claude Duet 主线程与各频道共享一份记忆，但频道的常设指令要逐个设置；Dots 同一个 dot 跨设备、跨渠道共享记忆，各渠道的可见对话分开；Instinct 的 iMessage 与 WhatsApp 共用一份记忆；Today 干脆只有一个长对话（[Claude Duet：记忆与上下文]({{< relref "/docs/claude-duet/analysis/memory" >}})、[Dots：记忆与上下文]({{< relref "/docs/dots/analysis/memory" >}})、[Instinct：记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}})、[Today：记忆与上下文]({{< relref "/docs/today/analysis/memory" >}})）。
 - **按场景收窄。** Microsoft Autopilot 一对一对话可用所有者的上下文，群组只用该共享空间的上下文；Dots 把私人信息带到团队频道须所有者许可；Instinct 在群聊里不碰个人账户（[Microsoft Autopilot：记忆与上下文]({{< relref "/docs/microsoft-autopilot/analysis/memory" >}})、[Dots：记忆与上下文]({{< relref "/docs/dots/analysis/memory" >}})、[Instinct：记忆与上下文]({{< relref "/docs/instinct/analysis/memory" >}})）。
 - **团队记忆须审批。** Grok Bot 的 Team Bot 为每个用户分别保存上下文，面向全队的「学到的内容」须所有者或 Manager 批准；队友与 Team Bot 的聊天私密，所有者也读不到（[Grok Bot：记忆与上下文]({{< relref "/docs/grok-bot/analysis/memory" >}})）。小易提醒，共享 Bot「教错了，所有人都会跟着受影响」，改动应在生效前确认（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）。
