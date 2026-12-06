@@ -56,7 +56,7 @@ skyao.net（本机在 `$HOME/work/code/skyao/skyao.net`）的 `content/talk/` �
 - **表情包页**：借一张大家熟悉的剧照或梗图，配一句台词点出态度。例如 2019 年用的是小品剧照，标上 AWS 和 Google，配文「AWS：我原以为只有我这长相的会背叛革命，想不到你这浓眉大眼的家伙也背叛革命了。」一场一两张就够了，放在最想让人记住的判断上。
 - **阵营页**：用一片 logo 墙表示「谁站在哪边」，页标题点出谁缺席。
 - **总结页做成一张拼图**：每个问题一块，每块配一个关键词，比如「落地，落地，落地」「优化，创新」「标准化，生态共建」。旁边写一句「每一个问题和答案，都会深刻影响未来几年……请密切关注」。
-- **视觉**：2017 年用的是左上角色条、棕橙配色的模板；2019 年用公司模板，白底配浅色几何纹，技术示意图是蓝橙色块。本项目做成 pptx、用微软雅黑（见「做 PPT 的工具链」），模板和配色开工时再定。
+- **视觉**：2017 年用的是左上角色条、棕橙配色的模板；2019 年用公司模板，白底配浅色几何纹，技术示意图是蓝橙色块。本项目做成 pptx、用文泉驿微米黑（见「做 PPT 的工具链」），模板和配色开工时再定。
 
 ## 讲稿（逐页）的口语特征
 
@@ -75,8 +75,11 @@ skyao.net（本机在 `$HOME/work/code/skyao/skyao.net`）的 `content/talk/` �
 
 - **生成 pptx**：python-pptx（1.0.2）或 pptxgenjs，二选一。pptxgenjs 是全局安装的，Node 默认找不到，运行时要带上 `NODE_PATH="$(npm root -g)"`。
 - **检查排版**：`soffice --headless --convert-to pdf x.pptx` 转成 PDF，再用 Read 加 `pages` 参数逐页渲染出来看。每一页都要看过：中文是否显示、字有没有溢出、颜色对不对。
-- **格式和字体（用户 2026-12-06 决定）**：做成 **pptx**，字体用**微软雅黑**。python-pptx 里 `font.name` 只设置西文字体，中文字体要另外在 run 的 `rPr` 下写 `<a:ea typeface="微软雅黑"/>`，西文写 `Microsoft YaHei`，两个都要设置。
-- **本机预览的偏差**：本机没有微软雅黑，LibreOffice 转 PDF 时中文用 Noto Sans CJK SC 代替，英文用 DejaVu Sans 代替（用 `pdffonts` 可以查看）。字宽和雅黑不完全一样，所以文字快要撑满文本框的页面要留余量，最终以用户在 PowerPoint 里看到的效果为准。如果用户把 `msyh.ttc`、`msyhbd.ttc` 放进 `~/.local/share/fonts/` 并执行 `fc-cache -f`，预览就和实际一致了。
+- **格式和字体（用户 2026-12-06 决定）**：做成 **pptx**，字体用**文泉驿微米黑**。用户原本习惯用微软雅黑，但本机装不了雅黑（商业字体，没有 apt 包），所以改用微米黑，本机预览和实际效果就一致了。
+  - python-pptx 里 `font.name` 只设置西文字体，要写 `WenQuanYi Micro Hei`；中文字体要另外在 run 的 `rPr` 下写 `<a:ea typeface="文泉驿微米黑"/>`。两个都要设置。
+  - 微米黑只有常规体（`/usr/share/fonts/truetype/wqy/wqy-microhei.ttc`），加粗由软件模拟，笔画会比真粗体虚一些。强调优先用字号和颜色，不靠加粗。
+  - 转出 PDF 后用 `pdffonts` 检查，应该只有 `WenQuanYiMicroHei` 一种字体（2026-12-06 实测，中英文都用微米黑渲染）。
+  - **放映和编辑的电脑也要装微米黑**，否则 PowerPoint 会换成别的字体。交付 PPT 时提醒用户；也可以同时给一份 PDF，PDF 里已经嵌入了字体。
 - 临时文件放会话的 scratchpad 目录，不放进仓库。
 - ImageMagick 没有装（可选，用来处理截图、拼 logo 墙），需要时再请用户装。
 
