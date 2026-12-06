@@ -4,6 +4,7 @@ linkTitle: "ChatGPTforce 发布"
 date: 2026-12-02
 originalTitle: "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT"
 sourceUrl: "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+altUrls: ["https://www.salesforce.com/ap/news/press-releases/2026/12/03/ph-salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/"]
 author: "未署名"
 publisher: "Salesforce"
 language: en
