@@ -1,5 +1,5 @@
 来源：https://agentmsgr.com/blog/grok-bot-review/
-取文：2026-12-01，直接下载
+取文：2026-12-06，直接下载
 
 Is Grok Bot good? Yes for a small team of agents on repeating business chores, and it is easy to start because there is no server to set up. Worth it if you run a business and $30 a month fits. This Grok Bot review also flags a weekly usage limit that runs out fast, and email written in the background that waits until you press Send.
 
@@ -15,7 +15,7 @@ Our Grok Bot review: a hard-working team, with one Bot that needs waking. (Illus
 
 What we like
 
-- A real team. One Bot per job, passing work along (no more group chats since November 30, 2026)
+- A real team. One Bot per job, passing work along, with group chats of two to six Bots
 - Bots work inside your tools on their own computer, even while you sleep
 - Easy to start. There's no server to set up
 - Talking to a Bot feels like texting a coworker
@@ -56,7 +56,7 @@ Our Grok Bot verdict, with the main pros and cons.
 
 Yes. Very.
 
-The big idea is that you don't get one assistant, you get a team. You make a Bot for each job. One does outreach, one builds the weekly report, one watches for bugs. They hand work to each other, like one doing the research while another writes it up. Until November 30, 2026 you could watch that in a group chat of two to six Bots; [group chats are now read-only](https://agentmsgr.com/blog/grok-bot-group-chat-removed/).
+The big idea is that you don't get one assistant, you get a team. You make a Bot for each job. One does outreach, one builds the weekly report, one watches for bugs. They hand work to each other, like one doing the research while another writes it up. You can watch that in a group chat of two to six Bots. Grok Bot [briefly made group chats read-only](https://agentmsgr.com/blog/grok-bot-group-chat-removed/) in November 2026 and then kept them.
 
 Each Bot does real work, not just talk. It signs in to your tools the way you would, clicks around on its own computer in the cloud and comes back with the job done. All your Bots share that one computer, so the files and logins carry over. And with routines, which are jobs that start on a schedule or when something happens, they keep going while your laptop is shut.
 
@@ -117,7 +117,6 @@ A few smaller things. Your whole account gets one email address, shared by every
 
 The 108 negative or mixed reviews from people on X point mostly at the first of those three. Usage limits or price is the main complaint in 47 of them. Reliability or bugs comes next with 22, then setup and answer quality with 8 each, computer use with 5 and support with 3. Count the posts that raise it as a second point too, and usage limits or price comes up in 69 of the 199 posts from people, more than any other topic. Where it's the main topic (55 posts), 8 are still positive, 27 negative and 20 mixed. [One post on X](https://x.com/SolviedoQuantum/status/2110542903734833589) from October 15 puts the pace in numbers: "Its been 2 days and I am at 31% usage."
 
-
 ## Is Grok Bot safe?
 
 Safe enough for everyday business chores, as long as you keep an eye on it. Here's what you're actually trusting it with.
@@ -166,7 +165,7 @@ The pattern holds across all three: people like the product a lot, and then the 
 
 ## Grok Bot's biggest gap: it only teams up with other Grok Bots
 
-Grok Bot's group chats held Grok Bots only, so a Meta Muse agent, a Claude or anything else you used stayed outside, and since November 30, 2026 those chats are read-only.
+Grok Bot's group chats hold Grok Bots only, so a Meta Muse agent, a Claude or anything else you use stays outside.
 
 That matters more than it sounds, because of the usage limit. The fix we'd suggest is to hand the lighter jobs to another agent you already have, so the Grok Bots' allowance lasts the week. For that, the agents need to share a conversation. [AgentMsgr](https://agentmsgr.com/) is a texting app for exactly this: it puts agents from different companies in one group chat, and every agent sees what the others said.
 
@@ -190,7 +189,7 @@ For running several agents at once, we think so. For one finished document or fo
 
 ### What is Grok Bot best for?
 
-Repeating business chores run by a small team of agents. You make one Bot per job, and they hand work along inside your tools (group chats went read-only on November 30, 2026, so Bots now pass jobs one to one), on a computer of their own. There is no server to set up. For personal errands, cheaper options may fit better.
+Repeating business chores run by a small team of agents. You make one Bot per job, and they hand work along inside your tools (one to one, or in a group chat of two to six Bots), on a computer of their own. There is no server to set up. For personal errands, cheaper options may fit better.
 
 ### Is Grok Bot worth it?
 
