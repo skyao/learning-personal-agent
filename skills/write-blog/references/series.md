@@ -72,7 +72,7 @@
 - 这是分析一侧的工作，先读 `skills/analyze/SKILL.md`；旧仓库里引用的外部一手资料（论文、官方博客、文档）如果要作为依据，按 `skills/collect-sources/SKILL.md` 收成资料页（建议放 `docs/industry/sources/`），由收集一侧写。哪些要收、哪些只作背景，开工时先列清单给用户看。
 - 页面结构按旧版前四部分：AI Agent 定义、个人智能体定义与判断方法、能做什么、与 OpenClaw 和 Harness 的层次、发展历程；完成后在 `analysis/_index.md` 的主题表里加一行，在 `skills/analyze/references/progress.md` 记一笔。
 - 一个会话做完这件事，再开会话写总览篇初稿。
-- 进度（2026-12-06）：资料已收。用户决定收旧版引用的 21 篇关键资料（定义 2、2022–2024 演进 7、2025 演进 8、OpenClaw 官方文档 4），次要的 7 篇只作背景；旧参照产品的帮助页、Subscription Insider、Cue 应用商店页不收，「能做什么」改以本仓库 12 个产品的分析页为依据。21 篇在 `docs/industry/sources/` 下，`collectedAt: 2026-12-06`，外文 20 篇待翻译（综述约 28 万字符、ReAct 约 11 万字符，篇幅很大）。下一步：新会话写 `analysis/concepts/`（不必等翻译，分析可直接读 original.md）。
+- 进度（2026-12-06）：资料已收。用户决定收旧版引用的 21 篇关键资料（定义 2、2022–2024 演进 7、2025 演进 8、OpenClaw 官方文档 4），次要的 7 篇只作背景；旧参照产品的帮助页、Subscription Insider、Cue 应用商店页不收，「能做什么」改以本仓库 12 个产品的分析页为依据。21 篇在 `docs/industry/sources/` 下，`collectedAt: 2026-12-06`，外文 20 篇待翻译（综述约 28 万字符、ReAct 约 11 万字符，篇幅很大）。21 篇都打了新标签「概念与演进」（用户 2026-12-06 决定加入词表），写主题页时可用 `inventory.py tag 概念与演进` 列出；写主题页时在 `skills/analyze/references/topics.md` 加 concepts 一行，主要标签填它。下一步：新会话写 `analysis/concepts/`（不必等翻译，分析可直接读 original.md）。
 
 ### 文风：沉稳、中立
 
