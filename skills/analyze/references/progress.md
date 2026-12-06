@@ -41,7 +41,7 @@
 | security | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品安全页（只读 description、概要与小节标题，约 30 KB）与 54 篇 industry 资料（45 篇带「安全」标签，另 9 篇按提示注入、凭证、审批等关键词补查；5 个 Sonnet 子 agent 提取，合并后非 products 小节约 78 KB）；资料页问题另由 1 个 Sonnet 子 agent 核对，64 条成立 4 条 |
 | privacy | 完成 | 2026-12-05 | 全部 12 个（Claude Duet、灵光、Poke 只有总览一两句） | 读 9 个产品隐私页（折叠后约 80 KB，整读）与 3 个总览的隐私一行；23 篇 industry 资料（7 篇带「隐私」标签，另 16 篇按隐私、训练、监管、删除等关键词补查；3 个 Sonnet 子 agent 提取，非 products 小节约 40 KB）；子 agent 报的 13 条资料页问题主对话直接核对，全不成立（多为各文地区口径不同、收录说明已自述的无出处转述） |
 | access-pricing | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品开放与价格页（折叠后只读 description、概要与小节标题，约 27 KB）；58 篇 industry 资料（41 篇带「开放与价格」标签，另 17 篇按定价、订阅、免费、等候名单、套餐等关键词补查；6 个 Sonnet 子 agent 提取，约 660 条，主对话读 comparisons、frameworks 约 75 KB）；子 agent 报的 59 条资料页问题主对话直接核对，全不成立（多为各文时点不同、收录说明已注明，或原文自身前后不一；周某人随笔 products 为空，正文 Muse、Grok、Duet 各只出现 2 次，不必补） |
-| business | | | | |
+| business | 完成 | 2026-12-06 | 全部 12 个（Claude Duet、Gemini Spark 只有总览一两句） | 读 10 个产品商业与规模页（只读 description、概要与小节标题，约 30 KB）与 2 个总览的商业一行；54 篇 industry 资料（51 篇带「商业与规模」标签，另 3 篇按用户数、收入、融资、估值、抽佣等关键词补查；4 个 Sonnet 子 agent 提取，631 条，主对话读 comparisons、frameworks 约 94 KB，others 截断扫读）；子 agent 报的 32 条资料页问题主对话直接核对，成立 1 条 |
 | reliability | | | | |
 | landscape | | | | |
 
@@ -256,6 +256,9 @@
 | 2026-12-05 | 主题 access-pricing | 各产品每档套餐能跑多少智能体任务（各家只公布令牌、积分、倍数或不公布）；同一任务集在各档上的实际用量实测 | allthingsmuse、Toolcolumn 均称无法按任务排名 |
 | 2026-12-05 | 主题 access-pricing | 各产品付费转化率、付费用户数、ARPU 的官方数字；Muse 免费档额度的官方出处 | 目前只有第三方估计与访谈转述 |
 | 2026-12-05 | 主题 access-pricing | Dots 临时用量结束后的额度、Duet 研究预览后定价、Manus Cue 抢先体验后价格、Instinct 收费计划、国内产品（灵光、Today 国内版、字节小豆）收费计划 | 各产品官方帮助页与发布说明后续更新 |
+| 2026-12-06 | 主题 business | 12 个产品的付费人数与智能体本身的收入；Muse 交易费的费率、对象与开始时间；WorkBuddy 日活与年化收入的一手出处（腾讯 11-18 三季报与业绩电话会原文） | /docs/industry/sources/community/2026-12-04-personal-agent-business-depth 只是转引 |
+| 2026-12-06 | 主题 business | 任何一家的单用户实际服务成本或「每次成功交付的完整成本」；主动巡检在总成本中的占比；摩根士丹利 Muse 成本模型原研报 | 目前只有 Z Finance、36氪 转述与匿名社群估算 |
+| 2026-12-06 | 主题 business | 交易监测中「Grok」与 Grok Bot、「ChatGPT」与 Dots 的对应关系；Forter、DataDome 以外的智能体交易数据（Stripe 只给倍数不给金额）；Dealroom 49 家公司名单与口径原文 | /docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked、/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte |
 
 ## 分析中发现的资料页问题
 
@@ -454,3 +457,4 @@
 | 2026-12-05 | /docs/industry/sources/media/2026-11-11-yingke-agent-computer-hardware | collectedAt（2026-11-10）早于 date（dateNote 写发布时间为 2026-11-11 09:00 北京时间），两者至少有一个写错 | |
 | 2026-12-05 | /docs/industry/sources/media/2026-10-26-tencent-tech-can-it-work | products 为空，但正文多处讨论 Muse（4 次）、Dot、Cue（「从Muse、Dot到Cue，都在强调替人办事」），可考虑补 muse、dots、manus-cue | |
 | 2026-12-05 | /docs/industry/sources/media/2026-11-10-leikeji-muse-smartwatch | 摘要称文章「回顾 Muse 此前接入 AI 眼镜」，正文是 9 月 Connect 上「宣布Muse将接入AI眼镜」，未写已上线 | |
+| 2026-12-06 | /docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls | 摘要称 Sensor Tower 数据显示 Muse「在美国首日下载超 73 万」，正文与原文都是上线「头几天」（in the first few days）超过 73 万次，摘要多出「首日」 | 待收集一侧改摘要 |
