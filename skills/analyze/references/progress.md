@@ -8,6 +8,8 @@
 
 **2026-12-05 第二次更新**：12-05 收进的 7 篇中文 industry 社区文章（亨利笔记、小易拆解、具体深刻、鲸选AI、山泥菌、Alpha Flow、王安江）在一个会话里补进 9 个产品的分析页（改 42 页）；gemini-spark、microsoft-autopilot 没有新事实，记入 uncited。12 个产品 `--new` 均为 0。这批多为转述，一手内容只有鲸选AI 对灵光与 Today 的同题实测和山泥菌的 Instinct、Muse 使用自述；新增的 Enterpret 11-29 样本、WorkBuddy 日活与收入、Grok Bot 周用户数等都只有转引，原文缺口已记入下表。Anthropic「Building always-on agents」（12-05 收、已翻译，products 为空）留给主题维度。遗留：dots 的 channels 页正文、总览「整体架构」段与 Mermaid 图仍按 11-28 前的官方文档写 Teams（多篇官方文档的收录说明记载 11-28 起已删去 Teams），这次只在「不一致的说法」里加了一条，下次改 dots 时整理。
 
+**2026-12-06 截止**（用户决定）：产品维度和主题维度都按已做完的状态收尾，不再补资料。还有 19 篇资料没写进产品页，collectedAt 都是 2026-12-05，来自当天后面几轮收集。它们影响 10 个产品：muse 10 篇、claude-duet 6 篇、dots 3 篇、lingguang 2 篇，grok-bot、manus-cue、today、gemini-spark、instinct、workbuddy 各 1 篇。其中 Qiita 三产品对比、ShellBench 12 月版、CNET 买菜实测等几篇已在主题页用过。这些资料留到以后统一处理，在此之前 `--new` 不为 0 属正常，不要据此开会话更新。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
