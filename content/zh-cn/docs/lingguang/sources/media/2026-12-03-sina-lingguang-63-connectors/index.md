@@ -3,7 +3,7 @@ title: "灵光App上线Steam、Notion、同花顺、高德、知乎等63项连�
 linkTitle: "连接能力增至 63 项"
 date: 2026-12-03
 sourceUrl: "https://k.sina.com.cn/article_5953466437_162dab0450670bj9wh.html"
-altUrls: ["https://wallstreetcn.com/livenews/3209964", "https://eu.36kr.com/en/p/4097141816263681"]
+altUrls: ["https://wallstreetcn.com/livenews/3209964", "https://eu.36kr.com/en/p/4097141816263681", "https://www.webull.com/news/16029071990858752", "https://www.163.com/dy/article/LD9PDNVV05118DFD.html"]
 author: "行业动态"
 publisher: "新浪新闻"
 language: zh

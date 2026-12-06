@@ -3,6 +3,7 @@ title: "聊聊中国版MUSE：蚂蚁灵光2.0，支付宝，超级App的生态�
 linkTitle: "硅谷101：对话灵光 CTO"
 date: 2026-11-12
 sourceUrl: "https://www.tmtpost.com/8203056.html"
+altUrls: ["https://ainrk.com/en/article/article-31243"]
 author: "硅谷101"
 publisher: "硅谷101（钛媒体）"
 language: zh
