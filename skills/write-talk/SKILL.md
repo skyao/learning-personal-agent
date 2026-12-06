@@ -82,6 +82,10 @@ skyao.net（本机在 `$HOME/work/code/skyao/skyao.net`）的 `content/talk/` �
 - 临时文件放会话的 scratchpad 目录，不放进仓库。
 - ImageMagick 没有装（可选，用来处理截图、拼 logo 墙），需要时再请用户装。
 
+## 系列文章的两份 PPT
+
+介绍篇每篇配两份 PPT（演讲版、配图版），配图版的页面取自演讲版、风格一致，详见 `skills/write-blog/references/series.md`「PPT」一节（用户 2026-12-06 决定）。
+
 ## 写作流程
 
 1. 按 `write-blog` 的「事实纪律」，从分析页取事实，列出这一场的要点和每个要点的出处。

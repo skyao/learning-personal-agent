@@ -31,6 +31,8 @@
 
 ## 主题维度
 
+**待做（2026-12-06，第三阶段前置）**：新建主题页 `analysis/concepts/`（概念与演进），从旧仓库 learning-ai-agent 的总览篇与调研记录搬入并补充完善，供介绍篇总览使用。做法见 `skills/write-blog/references/series.md`「前置任务」。
+
 | 主题 | 状态 | analyzedAt | 覆盖产品 | 备注 |
 | --- | --- | --- | --- | --- |
 | runtime | 完成 | 2026-12-05 | 全部 12 个（Poke 无资料） | 读 11 个产品运行环境页（折叠后约 148 KB，主对话只读概要、小节标题与需要的小节）与 26 篇带「运行环境」标签的 industry 资料（3 个 Sonnet 子 agent 提取，合并后非 products 小节约 41 KB）；Anthropic「Building always-on agents」用于「状态常驻、计算按需」与凭据代理两节 |
