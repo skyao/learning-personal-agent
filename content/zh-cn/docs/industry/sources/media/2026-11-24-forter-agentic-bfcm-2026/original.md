@@ -1,11 +1,12 @@
 来源：https://ai.forter.com/agentic-bfcm
-取文：2026-12-05，直接下载
+取文：2026-12-06，直接下载
 
 AI agents now shop for people: they fill the cart, enter the shipping and payment details and check out. Agentic BFCM is their part of Black Friday and Cyber Monday, November 27–30, 2026. This page follows it live from inside Forter's global network of merchants: how many orders agents place against last year's peak season, which agents place them, what they spend, how they check out, and what a store needs ready before the weekend.
 
+
 - **204×** agentic orders vs. peak season 2025, this Cyber Week on Forter’s network (Nov 26 – Dec 1, 2026)
 - **$224** the average agentic order this peak season, against $99 for direct purchases
-- **17.5×** agentic orders against the first week of the latest 90 days (Sep 6 – Dec 4, 2026)
+- **16.5×** agentic orders against the first week of the latest 90 days (Sep 7 – Dec 5, 2026)
 - **19%** of agentic orders checked out through a commerce protocol in the week of Nov 23, 2026
 
 ## What is agentic BFCM?
@@ -24,7 +25,7 @@ Forter's [live BFCM dashboard](/peak-season) charts them day by day, with each a
 
 ## How fast agentic orders are growing
 
-At the end of the latest 90 days, agentic orders on Forter's network were 17.5× their level in its first week (Sep 6 – Dec 4, 2026).
+At the end of the latest 90 days, agentic orders on Forter's network were 16.5× their level in its first week (Sep 7 – Dec 5, 2026).
 
 The week Forter first detected Meta's Muse agent, September 21, 2026, agentic orders were up 229% on a month earlier.
 
@@ -32,19 +33,19 @@ Meta introduced Muse in September 2026 ([Meta](https://about.fb.com/news/2026/09
 
 ## Which AI agents shop over BFCM
 
-The agents placing orders on Forter's network over the last 7 days (Nov 28 – Dec 4, 2026), by share of agentic orders: Muse 52%, Grok 18%, ChatGPT 18%, Instinct 10% and Google 1%.
+The agents placing orders on Forter's network over the last 7 days (Nov 29 – Dec 5, 2026), by share of agentic orders: Muse 53%, Grok 19%, ChatGPT 17%, Instinct 10% and Google 1%.
 
 AI agents by share of agentic orders on Forter's network
 
 | Agent | Orders, last 7 days | Orders, 90 days | Spend, 90 days | Average order | Checks out |
 | --- | --- | --- | --- | --- | --- |
-| Muse (Meta) | 52% | 48% | 46% | $231 | Store pages |
-| Grok (xAI) | 18% | 16% | 18% | $283 | Store pages |
-| ChatGPT (OpenAI) | 18% | 25% | 25% | $234 | Protocol (ACP) and store pages |
-| Instinct | 10% | 10% | 10% | $239 | Store pages |
-| Google | 1% | 2% | 1% | $117 | Protocol (UCP) |
+| Muse (Meta) | 53% | 48% | 47% | $231 | Store pages |
+| Grok (xAI) | 19% | 16% | 19% | $283 | Store pages |
+| ChatGPT (OpenAI) | 17% | 25% | 24% | $234 | Protocol (ACP) and store pages |
+| Instinct | 10% | 10% | 10% | $238 | Store pages |
+| Google | 1% | 2% | 1% | $118 | Protocol (UCP) |
 
-The last 7 days are Nov 28 – Dec 4, 2026; the 90 days, Sep 6 – Dec 4, 2026. Average orders are over the 90 days, against $238 for all agents.
+The last 7 days are Nov 29 – Dec 5, 2026; the 90 days, Sep 7 – Dec 5, 2026. Average orders are over the 90 days, against $238 for all agents.
 
 The [AI shopping agents guide](/ai-shopping-agents) has each one and how it buys, and [Meta's Muse, by the numbers](/meta-muse-shopping) covers Muse on its own.
 
@@ -52,11 +53,11 @@ The [AI shopping agents guide](/ai-shopping-agents) has each one and how it buys
 
 This peak season the average agentic order on Forter's network is $224, against $99 for direct purchases.
 
-Over the latest 90 days it's $238 (Sep 6 – Dec 4, 2026).
+Over the latest 90 days it's $238 (Sep 7 – Dec 5, 2026).
 
 By size: 26% under $50, 46% $50–$200, 18% $200–$500, 6% $500–$1,000 and 4% over $1,000.
 
-By industry: travel $517, physical goods $249, digital goods $138 and food delivery $119.
+By industry: travel $520, physical goods $248, digital goods $139 and food delivery $119.
 
 ## How AI agents check out
 
@@ -88,7 +89,7 @@ On Forter’s network, agentic orders are at 204× vs. peak season 2025, this Cy
 
 ### Which AI agents shop on Black Friday?
 
-The agents placing orders on Forter’s network over the last 7 days (Nov 28 – Dec 4, 2026), by share of agentic orders: Muse 52%, Grok 18%, ChatGPT 18%, Instinct 10% and Google 1%.
+The agents placing orders on Forter’s network over the last 7 days (Nov 29 – Dec 5, 2026), by share of agentic orders: Muse 53%, Grok 19%, ChatGPT 17%, Instinct 10% and Google 1%.
 
 ### Do AI agents spend more per order than other shoppers?
 
@@ -108,7 +109,7 @@ No. AI-referred traffic counts shoppers who click through to a store from an AI 
 
 ## About the data
 
-Orders Forter's network identified as placed by AI agents, aggregated and anonymized across Forter's global network of merchants and refreshed daily. Shares are of agentic orders, or of agentic spend, over the latest 90 days the data has (Sep 6 – Dec 4, 2026) unless a sentence says the last 7 days; order values are in US dollars.
+Orders Forter's network identified as placed by AI agents, aggregated and anonymized across Forter's global network of merchants and refreshed daily. Shares are of agentic orders, or of agentic spend, over the latest 90 days the data has (Sep 7 – Dec 5, 2026) unless a sentence says the last 7 days; order values are in US dollars.
 
 Protocol agents (ChatGPT and Google) check out through commerce protocols and are identified by where the shopper came from; scraper agents (Muse, Instinct and Grok) drive the store's own checkout pages and are identified by the agent platform. ChatGPT is both: its protocol checkout and its agent mode, which drives the store's pages like a scraper agent, are counted together as ChatGPT. "All agents" counts each agentic order once. Instinct and Grok are counted from September 1, 2026 and Muse from September 21, the days Forter started detecting them reliably, which may be later than they started placing orders; growth since the first week includes them arriving.
 
