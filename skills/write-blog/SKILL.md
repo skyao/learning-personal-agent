@@ -163,7 +163,7 @@ skyao.net（本机在 `$HOME/work/code/skyao/skyao.net`，在线地址 https://s
 - 博客放 `content/post/<YYYYMM>-<slug>/index.md`，front matter 用 TOML（`+++`），字段参考 `post/202610-muse-research-analysis`。
 - 演讲放 `content/talk/<YYYYMM>-<slug>/index.md`，front matter 用 YAML（`publication_short`、`abstract`、`links` 等），参考 `talk/202111-important-of-api-standardization-for-dapr`。
 - 配图单独绘制、单独命名，不用 PPT 截图（用户 2026-12-06 提到，后期稿件都这样做）。
-- 草稿写在本仓库还是直接写进 skyao.net，第三阶段开工时由用户定，定了记在这里。
+- 草稿位置（用户 2026-12-06 决定）：写在本仓库 `content/zh-cn/articles/`，定稿后再搬到 skyao.net。两套系列文章（介绍篇、深度解读篇）的定位、篇目、写法和进度见 [references/series.md](references/series.md)。
 
 ## 校准记录
 
