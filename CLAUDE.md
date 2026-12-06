@@ -13,6 +13,8 @@ Hugo（Docsy 主题）站点，收集并分析各家 Personal Agent 产品的资
 | 收集某个产品 | `skills/collect-<product>/SKILL.md`（进度、渠道、逐篇判断） |
 | 翻译外文资料 | `skills/collect-sources/references/translator.md` |
 | 分析（产品维度、主题维度） | `skills/analyze/SKILL.md`，进度见 `skills/analyze/references/progress.md` |
+| 以用户的文风写博客（第三阶段） | `skills/write-blog/SKILL.md` |
+| 以用户的风格写演讲讲稿和 PPT（第三阶段） | `skills/write-talk/SKILL.md`（先读 `write-blog`） |
 
 ## 几条最要紧的规则
 
