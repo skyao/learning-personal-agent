@@ -31,7 +31,7 @@
 
 ## 主题维度
 
-**待做（2026-12-06，第三阶段前置）**：新建主题页 `analysis/concepts/`（概念与演进），从旧仓库 learning-ai-agent 的总览篇与调研记录搬入并补充完善，供介绍篇总览使用。做法见 `skills/write-blog/references/series.md`「前置任务」。
+**待做（2026-12-06，第三阶段前置）**：新建主题页 `analysis/concepts/`（概念与演进），从旧仓库 learning-ai-agent 的总览篇与调研记录搬入并补充完善，供介绍篇总览使用。做法见 `skills/write-blog/references/series.md`「前置任务」。资料已于 2026-12-06 收齐（industry 21 篇，`collectedAt: 2026-12-06`），下一步写主题页。
 
 | 主题 | 状态 | analyzedAt | 覆盖产品 | 备注 |
 | --- | --- | --- | --- | --- |
