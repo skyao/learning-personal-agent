@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 待翻译
 collectedAt: 2026-12-06
 dateNote: "页面显示 September 29, 2025，与 article:published_time 一致"
-tags: [运行环境, 记忆与上下文, 连接器]
+tags: [概念与演进, 运行环境, 记忆与上下文, 连接器]
 products: []
 ---
 

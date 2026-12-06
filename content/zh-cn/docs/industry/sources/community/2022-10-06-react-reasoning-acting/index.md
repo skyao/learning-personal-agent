@@ -13,7 +13,7 @@ translation: 待翻译
 collectedAt: 2026-12-06
 updatedAt: "2023-03-10"
 dateNote: "arXiv v1 提交于 2022-10-06；存档依据 ar5iv 渲染的最新版（v3，2023-03-10）"
-tags: [模型, 持续执行]
+tags: [概念与演进, 模型, 持续执行]
 products: []
 ---
 

@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 待翻译
 collectedAt: 2026-12-06
 dateNote: "取自页面内嵌数据的 createdAt（2025-06-26，UTC），文末署名 June 26th 2025"
-tags: [功能更新, 连接器]
+tags: [概念与演进, 功能更新, 连接器]
 products: []
 ---
 

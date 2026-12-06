@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 待翻译
 collectedAt: 2026-12-06
 dateNote: "页面显示 Oct 22, 2024，与 article:published_time 一致；article:modified_time 为 2026-10-13"
-tags: [运行环境, 模型, 发布]
+tags: [概念与演进, 运行环境, 模型, 发布]
 products: []
 ---
 

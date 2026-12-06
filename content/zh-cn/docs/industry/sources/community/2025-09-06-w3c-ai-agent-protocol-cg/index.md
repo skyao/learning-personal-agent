@@ -10,7 +10,7 @@ fidelity: 全文
 translation: 不需要
 collectedAt: 2026-12-06
 dateNote: "PDF 不标日期；取 PDF 元数据的创建时间（2025-09-06 UTC）。原文为中英双语"
-tags: [连接器, 安全]
+tags: [概念与演进, 连接器, 安全]
 products: []
 ---
 

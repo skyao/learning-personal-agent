@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 待翻译
 collectedAt: 2026-12-06
 dateNote: "取自页面内嵌数据的 createdAt（2025-07-18，UTC），正文开头写 2025/7/18"
-tags: [记忆与上下文, 运行环境]
+tags: [概念与演进, 记忆与上下文, 运行环境]
 products: []
 ---
 

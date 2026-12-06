@@ -13,7 +13,7 @@ translation: 待翻译
 collectedAt: 2026-12-06
 updatedAt: "2026-10-03"
 dateNote: "文档页不标日期；取 GitHub 仓库中该文件最后一次提交的日期（2026-10-03）"
-tags: [运行环境, 记忆与上下文]
+tags: [概念与演进, 运行环境, 记忆与上下文]
 products: []
 ---
 

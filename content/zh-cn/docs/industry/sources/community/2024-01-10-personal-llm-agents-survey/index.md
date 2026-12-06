@@ -13,7 +13,7 @@ translation: 待翻译
 collectedAt: 2026-12-06
 updatedAt: "2024-05-08"
 dateNote: "arXiv v1 提交于 2024-01-10，存档依据 2024-05-08 的 v2（arXiv HTML 版）"
-tags: [记忆与上下文, 模型, 安全, 隐私]
+tags: [概念与演进, 记忆与上下文, 安全, 隐私]
 products: []
 ---
 

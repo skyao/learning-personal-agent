@@ -13,7 +13,7 @@ translation: 待翻译
 collectedAt: 2026-12-06
 updatedAt: "2024-02-12"
 dateNote: "arXiv v1 提交于 2023-10-12；存档依据 ar5iv 渲染的最新版（v2，2024-02-12）"
-tags: [记忆与上下文]
+tags: [概念与演进, 记忆与上下文]
 products: []
 ---
 

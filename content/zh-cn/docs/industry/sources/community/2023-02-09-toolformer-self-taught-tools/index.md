@@ -12,7 +12,7 @@ fidelity: 全文
 translation: 待翻译
 collectedAt: 2026-12-06
 dateNote: "arXiv v1 提交于 2023-02-09，仅此一版"
-tags: [模型, 连接器]
+tags: [概念与演进, 模型, 连接器]
 products: []
 ---
 
