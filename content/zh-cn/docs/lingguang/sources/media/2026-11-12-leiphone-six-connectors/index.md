@@ -3,7 +3,7 @@ title: "灵光生态再扩容！新增微信 ClawBot、QQ机器人、瑞幸咖�
 linkTitle: "雷峰网：新增六个连接器"
 date: 2026-11-12
 sourceUrl: "https://www.leiphone.com/category/industrynews/nKpbdFlkI7WUDqOl.html"
-altUrls: ["https://finance.ifeng.com/c/8xzOkQ0cepS", "https://www.aibase.com/news/32264"]
+altUrls: ["https://finance.ifeng.com/c/8xzOkQ0cepS", "https://www.aibase.com/news/32264", "https://www.163.com/dy/article/LBHI4SAR05118HA4.html"]
 author: "Nemo"
 publisher: "雷峰网"
 language: zh
