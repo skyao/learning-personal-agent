@@ -8,7 +8,7 @@ author: "Forter Intelligence"
 publisher: "Forter"
 language: en
 fidelity: 全文
-translation: 待翻译
+translation: 已翻译
 collectedAt: 2026-12-08
 tags: [商业与规模]
 products: [muse, grok-bot, instinct]
@@ -23,3 +23,132 @@ dateNote: "活页数据指南：2026-11-21 发布、2026-12-07 更新，数据�
 **内容摘要**：近 7 天（12 月 1–7 日）智能体订单份额为 Muse 52%、Grok 20%、ChatGPT 16%、Instinct 10%、Google 1%，Claude Duet 不足 1%（新列入排名）；90 天里 Muse 占订单 48%、支出 47%，ChatGPT 占订单 24%、支出 23%。结账方式分两类：Muse、Grok、Instinct、Claude Duet 走商店自有页面（scraper），ChatGPT 走 ACP 协议与自有页面、Google 走 UCP 协议；90 天内 scraper 占订单 77%、协议占 23%，最新完整一周（自 11 月 30 日起）scraper 占 84%。平均订单方面，全部智能体为 237 美元，Grok 282 美元、Instinct 240 美元、ChatGPT 231 美元、Muse 230 美元、Google 119 美元、Claude Duet 230 美元；按金额分布，26% 不足 50 美元、46% 在 50–200 美元。近 7 天订单 85% 落在北美，欧洲占 6%、亚洲和中东占 6%；90 天末智能体订单量为首周的 14.9 倍。
 
 **保留理由**：这是七款智能体同口径的对照表（订单、支出、平均订单、结账方式），此前已收资料只有 Muse 单产品的数据，没有多智能体横向对照。
+
+---
+
+AI 购物智能体不止于推荐商品：它们会把商品装入购物车、填写配送与支付信息并完成结账。本指南按它们在 Forter 全球商户网络中实际下达的订单对其排名，说明每款智能体如何购买，以及这对网店意味着什么。
+
+- **52%** 的智能体订单在近 7 天内由 Meta 的 Muse 下达（2026 年 12 月 1–7 日）
+- **14.9 倍**：最近 90 天（2026 年 9 月 9 日–12 月 7 日）末的智能体订单量为该区间首周的 14.9 倍
+- **77%** 的智能体订单来自通过商店自有页面购物的智能体（2026 年 9 月 9 日–12 月 7 日）
+- **237 美元**：智能体平均订单金额（2026 年 9 月 9 日–12 月 7 日）
+
+## 什么算 AI 购物智能体
+
+只推荐商品并给出商店链接的 AI 助手发送的是推荐流量：购物者仍需自己点击进入并购买。AI 购物智能体走得更远：它把商品加入购物车、填写配送与支付信息，并代表购物者下单，通常会在下单前请购物者确认。本指南统计的正是这类订单，即 Forter 网络识别为由智能体下达的订单。还有其他助手也在帮助人们购物，包括 Amazon 的 Rufus、Perplexity 与 Microsoft 的 Copilot；本指南排名的，是 Forter 数据单独列出的智能体。
+
+## 真正下单的 AI 智能体
+
+**按 Forter 网络智能体订单份额排名的 AI 智能体**
+
+| 智能体 | 近 7 天订单 | 90 天订单 | 90 天支出 | 平均订单 | 结账方式 |
+| --- | --- | --- | --- | --- | --- |
+| Muse（Meta） | 52% | 48% | 47% | 230 美元 | 商店自有页面 |
+| Grok（xAI） | 20% | 16% | 19% | 282 美元 | 商店自有页面 |
+| ChatGPT（OpenAI） | 16% | 24% | 23% | 231 美元 | 协议（ACP）与商店自有页面 |
+| Instinct | 10% | 10% | 10% | 240 美元 | 商店自有页面 |
+| Google | 1% | 2% | 不足 1% | 119 美元 | 协议（UCP） |
+| Claude Duet（Anthropic） | 不足 1% | 不足 1% | 不足 1% | 230 美元 | 商店自有页面 |
+
+近 7 天为 2026 年 12 月 1–7 日；90 天为 2026 年 9 月 9 日–12 月 7 日。平均订单按 90 天统计，全部智能体的平均订单为 237 美元。
+
+## 逐个智能体
+
+### Muse（Meta）
+
+Meta 于 2026 年 9 月 8 日推出 Muse——其个人 AI 智能体。它运行在一台专用的安全电脑上，配有自己的浏览器，会填写表单，并在购买前征求批准；它使用 Link by Stripe 付款，Link by Stripe 会生成一次性卡（[Meta](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)）。它通过商店自有页面购物；Forter 自 9 月 21 日起检出其订单。
+
+Muse 在近 7 天内下达了 52% 的智能体订单。其平均订单为 230 美元，比全部智能体低 3%。更多内容见 [Muse 购物：数据详解](https://ai.forter.com/meta-muse-shopping)。
+
+### Grok（xAI）
+
+Grok 在近 7 天内下达了 20% 的智能体订单，平均订单为 282 美元，比全部智能体高 19%。与 Muse 一样，它通过商店自有页面购物；Forter 自 2026 年 9 月 1 日起检出其订单。
+
+### ChatGPT（OpenAI）
+
+OpenAI 于 2025 年 9 月 29 日在 ChatGPT 中推出即时结账（Instant Checkout），采用其与 Stripe 共同开发的智能体商务协议（Agentic Commerce Protocol，ACP）（[OpenAI](https://openai.com/index/buy-it-in-chatgpt/)）。2026 年 3 月 24 日，OpenAI 表示将允许商户使用自己的结账体验，而自身专注于商品发现，并将 ACP 扩展到商品发现（[OpenAI](https://openai.com/index/powering-product-discovery-in-chatgpt/)）。
+
+ChatGPT 在近 7 天内在 Forter 网络上下达了 16% 的智能体订单，平均订单为 231 美元，比全部智能体低 2%。这一数字包含它购物的两种方式：通过 ACP，以及通过其智能体——该智能体自行操作浏览器，因此可以在没有集成的商店购买。
+
+ChatGPT 订单的 84% 落在北美，而全部智能体的这一比例为 87%。
+
+### Google
+
+Google 于 2026 年 1 月 11 日推出通用商务协议（Universal Commerce Protocol，UCP），与商务平台和零售商共同开发，用于为搜索中的 AI Mode 与 Gemini 应用内的结账提供支持（[Google](https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/)）。
+
+Google 在近 7 天内下达了 1% 的智能体订单，平均订单为 119 美元，比全部智能体低 50%。
+
+### Instinct
+
+Instinct 通过商店自有页面购物。它在近 7 天内下达了 10% 的智能体订单，平均订单为 240 美元；Forter 自 2026 年 9 月 1 日起检出其订单。
+
+### Claude Duet（Anthropic）
+
+Claude Duet 是 Anthropic 的智能体，通过商店自有页面购物。它在近 7 天内下达了不足 1% 的智能体订单，平均订单为 230 美元，比全部智能体低 3%；Forter 自 2026 年 10 月 21 日起统计其订单。
+
+## 爬取 vs 协议：智能体如何结账
+
+**爬取型智能体（scraper agents）**像人一样购物：加载商店页面、填写表单、点击完成结账。这种方式适用于任何商店，但速度较慢，且页面一变就会出问题。**协议型智能体（protocol agents）**通过商务协议（ACP 或 UCP）结账，订单直接进入商店的系统；它们只能在已集成该协议的商店购买。
+
+在最近 90 天（2026 年 9 月 9 日–12 月 7 日）内，爬取型智能体下达了 77% 的智能体订单，协议型智能体下达了 23%。
+
+在最近一个完整周（自 2026 年 11 月 30 日起），爬取型智能体下达了 84%。
+
+三种协议的对照见：[ACP vs UCP vs AP2](https://ai.forter.com/agentic-commerce-protocols)。
+
+## AI 智能体每单花多少钱
+
+智能体平均订单为 237 美元（2026 年 9 月 9 日–12 月 7 日）。
+
+按金额分布：26% 不足 50 美元，46% 在 50–200 美元，18% 在 200–500 美元，6% 在 500–1,000 美元，4% 超过 1,000 美元。
+
+按行业分布：旅行 518 美元，实物商品 247 美元，数字商品 143 美元，外卖 120 美元。
+
+## AI 智能体在哪里购物
+
+在近 7 天（2026 年 12 月 1–7 日）内，智能体订单落在北美占 85%，亚洲和中东占 6%，欧洲占 6%，大洋洲占 2%，南美洲不足 1%。
+
+自 11 月 23 日起，Forter 的[实时黑五网一数据](https://ai.forter.com/peak-season)展示了本假日季哪些智能体在购物，并与 2025 年对照。
+
+## 这对你的商店意味着什么
+
+- **大多数智能体订单都经由你自己的页面完成。**爬取型智能体需要能够读取并完成的产品页面、价格、库存与结账步骤；页面一变，或一道验证拦住所有自动化浏览器，它们就会卡住。
+- **在购物者的智能体所在之处集成协议。**ChatGPT 的商务通过 ACP 实现，Google 在 AI Mode 与 Gemini 中的结账通过 UCP 实现。
+- **凭订单背后是谁，分辨智能体与欺诈者。**智能体代表真实客户行事，有真实身份与支付方式：拦截所有自动化会把这些客户拒之门外，而全部放行又会让欺诈混入。[AI 智能体欺诈](https://ai.forter.com/ai-agent-fraud)中有具体做法。
+- **像智能体那样看你的商店。**免费的 [AI 就绪检查（AI readiness check）](https://ai.forter.com/ai-readiness)会扫描智能体能否在你的商店中找到、读取、使用商品并完成支付。
+
+## 问答
+
+### AI 智能体能替你买东西吗？
+
+能。Meta 的 Muse、Grok、ChatGPT 与 Google 在 AI Mode 中的结账等智能体，会把商品加入购物车并完成购买，通常会在你批准之后。在 Forter 网络上，最近 90 天末的智能体订单量为该区间首周的 14.9 倍（2026 年 9 月 9 日–12 月 7 日）。
+
+### 哪款 AI 购物智能体下的订单最多？
+
+在近 7 天（2026 年 12 月 1–7 日）内，按 Forter 网络智能体订单份额计：Muse 占 52%，Grok 占 20%，ChatGPT 占 16%，Instinct 占 10%，Google 占 1%，Claude Duet 不足 1%。
+
+### ChatGPT 能替你买东西吗？
+
+能，Forter 观察到两种方式：通过 OpenAI 的智能体商务协议（ACP），该协议随 2025 年 9 月推出的即时结账（Instant Checkout）一同上线；以及通过 ChatGPT 的智能体，它自行操作商店自有页面。2026 年 3 月，OpenAI 表示将允许商户使用自己的结账体验，而自身专注于商品发现。
+
+### Google 的 AI 能替我结账吗？
+
+Google 在 AI Mode 与 Gemini 应用中的结账运行在通用商务协议（UCP）上，该协议由 Google 于 2026 年 1 月推出，适用于已集成它的商店。
+
+### AI 购物智能体如何付款？
+
+爬取型智能体通过商店自有结账付款，与人无异；例如 Muse 使用 Link by Stripe 付款，Link by Stripe 会生成一次性卡。协议型智能体通过协议传递支付令牌：ACP 使用的共享支付令牌（Shared Payment Tokens）限定于单个商户和单个订单总额。
+
+## 关于数据
+
+本页数据为 Forter 网络识别为由 AI 智能体下达的订单，在 Forter 全球商户网络范围内汇总并匿名化，每日刷新。占比为智能体订单或智能体支出在数据现有的最近 90 天（2026 年 9 月 9 日–12 月 7 日）内的份额，个别句子注明为近 7 天的除外；订单金额以美元计。
+
+协议型智能体（ChatGPT 与 Google）通过商务协议结账，按购物者来源识别；爬取型智能体（Muse、Instinct、Grok 与 Claude Duet）操作商店自有结账页面，按智能体平台识别。ChatGPT 两者兼有：其协议结账与智能体模式（像爬取型智能体一样操作商店页面）合并计为 ChatGPT。「全部智能体」对每笔智能体订单只计一次。Instinct 与 Grok 自 2026 年 9 月 1 日起计入，Muse 自 9 月 21 日起、Claude Duet 自 10 月 21 日起，这些是 Forter 开始可靠检出它们的日期，可能晚于它们实际开始下单的时间；自首周以来的增长包含了它们陆续被计入的因素（译注：原文为 "growth since the first week includes them arriving"）。
+
+同样的数据可通过[公开 API](https://intelligence.forter.com/openapi.json)免费获取 JSON 格式，本页也有 [Markdown 版本](https://ai.forter.com/ai-shopping-agents.md)。
+
+## 每款智能体，实时数据
+
+每款智能体的订单、增长、结账方式、购物篮与地区，每日刷新。
+
+本页：https://ai.forter.com/ai-shopping-agents
