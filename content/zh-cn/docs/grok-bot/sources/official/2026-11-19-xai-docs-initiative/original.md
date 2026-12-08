@@ -1,5 +1,5 @@
 来源：https://docs.grok.com/grok-bot/initiative
-取文：2026-12-01，直接下载（站点提供的 Markdown 版本 https://docs.grok.com/grok-bot/initiative.md）
+取文：2026-12-07，直接下载（站点提供的 Markdown 版本 https://docs.grok.com/grok-bot/initiative.md）
 
 
 # When your Bot takes initiative
@@ -46,6 +46,19 @@ and privacy](https://docs.grok.com/grok-bot/approvals-security-and-privacy).
 One change doesn't wait for a yes: moving a routine to an event trigger. The Bot
 tells you after each move.
 
+## What does my Bot read during a check-in?
+
+From time to time, your primary Bot checks in on its own to look for work worth
+offering. During a check-in it reads your [connected
+apps](https://docs.grok.com/grok-bot/computer-and-apps#connect-an-app), such as Google Calendar,
+without you asking, along with its chats, memory, and routines. It reads them to
+decide whether anything is worth bringing to you, and it stays quiet when
+nothing is.
+
+A check-in can read only what your connected apps can already reach. To keep
+check-ins out of an app, disconnect that app. Apps are account-wide, so this
+also removes it from your other Bots.
+
 ## How do I get fewer alerts from my Bot?
 
 Turn off **Notifications** for that Bot. On the phone, the switch is in the
@@ -54,3 +67,4 @@ Bot's profile. On desktop, ask the Bot to turn its notifications off. See
 
 Notifications control alerts, not the check-ins themselves. If you'd like your
 Bot's check-ins turned off, [contact support](https://docs.grok.com/grok-bot/troubleshooting#before-contacting-support).
+
