@@ -4,7 +4,7 @@ linkTitle: "连接器增至 63 项详版"
 date: 2026-12-03
 originalTitle: "Lingguang App's connectivity capabilities increase to 63, with 9 new services including Steam, Notion, Ctrip, and Amap"
 sourceUrl: "https://www.aibase.com/news/32693"
-altUrls: ["https://aitest123.com/news/v9r0aq"]
+altUrls: ["https://news.dayoo.com/finance/202612/03/171077_55030260.htm", "https://aitest123.com/news/v9r0aq"]
 author: "未署名"
 publisher: "AIbase"
 language: en
