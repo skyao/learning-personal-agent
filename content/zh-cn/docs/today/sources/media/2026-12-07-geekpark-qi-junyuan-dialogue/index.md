@@ -3,7 +3,7 @@ title: "对话齐俊元：大厂都在做的 Personal AI，创业公司还有「
 linkTitle: "极客公园：对话齐俊元"
 date: 2026-12-07
 sourceUrl: "https://www.skwnet.cn/sys-nd/9405.html"
-altUrls: ["https://m.x-techcon.com/article/216016.html", "https://www.dujian.net/content/fef89d647b?column=ai-daily-brief&issue=2026-12-09&entry=fef89d647b"]
+altUrls: ["https://m.x-techcon.com/article/216016.html", "https://www.dujian.net/content/fef89d647b?column=ai-daily-brief&issue=2026-12-09&entry=fef89d647b", "https://m.aitntnews.com/newDetail.html?newId=32019"]
 author: "未署名"
 publisher: "极客公园（数科网转载）"
 language: zh
