@@ -9,10 +9,10 @@ publisher: "Rework"
 language: en
 fidelity: 转载全文
 translation: 已翻译
-collectedAt: 2026-11-28
+collectedAt: 2026-12-09
 tags: [商业与规模, 安全, 开放与价格]
 products: [dots, gemini-spark, poke]
-dateNote: "2026-11-03 更新"
+dateNote: "2026-11-03 更新；2026-12-09 核查：页面署名行改为 Updated Dec 3, 2026（JSON-LD 发布与修改日均为 2026-12-03），正文与 2026-11-28 存档比对无实质变化（仅一处站内链接文案改动），原文存档与译文未覆盖"
 ---
 
 {{< source-info >}}

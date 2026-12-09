@@ -1,0 +1,68 @@
+来源：https://lifehacker.com/tech/chatgpt-dots-vs-meta-muse
+取文：2026-12-09，直接下载
+
+AI apps are no longer just chatbots answering questions, thinking up ideas, writing poetry, and so on; they're also now agents, acting on your behalf to dig through emails, code websites and apps, clean up digital files, [shop for stuff online](https://lifehacker.com/tech/i-tried-meta-ais-shopping-assistant-and-i-wont-be-using-it-again), and generally become more autonomous and capable.
+
+If you work in software or web development, then you may already be very familiar with AI agents, but they're pushing further into the consumer market too. So, what exactly can they do? And can they be trusted? With [ChatGPT Dots](https://lifehacker.com/tech/openai-just-announced-dots-its-take-on-metas-muse) and [Meta Muse](https://www.cnet.com/tech/services-and-software/metas-muse-mascot-agentic-ai-privacy-violations-security-data/ "open in a new window") both launching in my part of the world recently, I've been able to put them to the test.
+
+To use Dots, you need to subscribe to at least the $20-per-month ChatGPT plan. You can use Meta Muse for free, on the other hand, but faster speeds and higher usage limits are available for a $20-per-month subscription. (Meta is rather vague about how much usage you get without paying, as is the norm with AI tools like this.)
+
+## Dots vs. Muse: Emails and calendars
+
+Let's start with email and calendar management, as both Dots and Muse can connect to Gmail and Google Calendar if you give them permission—which I did. They both proved perfectly capable of scanning through my inbox and telling me what was in there, but these AI agents don't really have an understanding of what is or isn't important, except through the most basic signals (like how recent something is, or how many replies there are in a thread).
+
+I asked Dots and Muse to do a bit of multitasking and email my schedule for the next week to a specific contact, and both passed the test without any problem—queueing up the calendar events in a draft email that I got to confirm before sending. Muse was slightly easier here, as I could just tap a button as confirmation, rather than having to type it out.
+
+![Meta Muse](images/img-01-0a9ef1.webp)
+
+Muse will fire off emails on your behalf.
+Credit: Lifehacker
+
+Next, I asked the agents to look for an email I knew was in my inbox and set a calendar event matching the press briefing event it mentioned. Both did the task equally well, and I can see this frequently saving me time if there's something buried in my inbox that I half-remember and need to take action on.
+
+Muse is definitely the AI that nags the most, which I wasn't a fan of. At one stage it asked if it should draft an email reply to someone, and before I had a chance to reply, it drafted it anyway (though it wasn't sent). At another point I asked about a calendar event, and then after the event, completely unprompted, Muse asked me how it had gone. I need a tool, not a digital friend—dial this down please, Meta.
+
+## Dots vs. Muse: Looking for hotels
+
+The Muse and Dot agents can look up information on the web and get back to you with their findings. They can even make purchases (assuming [the relevant website permits it](https://www.cnet.com/tech/services-and-software/amazon-blocks-metas-muse-ai/ "open in a new window")), though you'll always be asked for confirmation before any money leaves your account or any bookings are made.
+
+I tasked both the AIs with finding a reasonably priced hotel stay in a nearby city and specified what I was looking for—a particular price range for the stay, a hotel that wasn't a chain and had some character to it, and one with a gym included—and then let the agents go away and get on with it. It's the sort of AI agent task that can save a lot of browsing time and clicking through tabs.
+
+![ChatGPT Dots](images/img-02-a80562.webp)
+
+Dots looking up hotel stays.
+Credit: Lifehacker
+
+Both the AIs came back with the same shortlist, which suggests they use the same underlying search portal, and provided a decent amount of information to help me make a choice. They also linked to more information and the official booking pages for the hotels, though I didn't ask them to make reservations.
+
+Personally, this is still the sort of job I'd still rather do myself: I'd always be worried that the AI would miss something (or misinterpret something) in the hotel listing, in a photo, or in a review that would skew its recommendations. I suppose if all you need is somewhere to stay at the lowest price, though, these agents do the job.
+
+## Dots vs. Muse: Tracking information over time
+
+Both Dots and Muse keep track of things you've said and what you've asked them to do in the past. Using this context, one of the ways they can be most useful is when working in the background and getting back to you periodically. I put this to the test by asking the AIs to keep me updated on the driving time to a specific location (with traffic factored in) every hour.
+
+That's something that's genuinely useful for me: knowing when the morning traffic has died down, and my journey is going to be faster. The agents were as good as each other at supplying the information promptly, though Muse included a little embedded map, which I liked—Dots simply gave me the information in a text message.
+
+![Meta Muse](images/img-03-4bd11c.webp)
+
+Muse showing its working in the browser.
+Credit: Lifehacker
+
+Along similar lines, I asked for a tech news briefing to arrive in the middle of the day, pulled from current headlines on the web. Both Dots and Muse managed the job, though Muse basically listed the same story across five different outlets, so it didn't really cover the trending topics of the day in any real depth.
+
+Dots did better, though again there was overlap in a couple of stories. It picked out what were undoubtedly the main tech headlines of the day, though I would be a little worried about missing out on a story just because an AI misinterpreted it or didn't categorize it properly—something that doesn't happen when I'm reading the news myself.
+
+## Dots vs. Muse: An agentic future
+
+An article of this length can't really do justice to everything these agents can already do. I didn't test Dots or Muse on any long-term projects, or install the desktop apps for macOS. If you do that, you can get them to interact with files as well. You might want to ask them to tidy up folders, or rename photos, for example.
+
+That said, I was mostly impressed by how well the AI agents handled everything I threw at them. There were no egregious errors and no hallucinations, and on several occasions I found their searching and organizing capabilities to be genuinely useful.
+
+![ChatGPT Dots](images/img-04-0f21c3.webp)
+
+ChatGPT looking up tour dates.
+Credit: Lifehacker
+
+Muse is definitely the pushier of the two, sending messages without prompting, and even throwing in a few tips and tricks when there are long gaps in the conversation. In general, Dots and Muse are on roughly the same level in terms of what they can do and how well they do it, though I'd be most likely to go for Dots in the future, given how much information I've already got in ChatGPT.
+
+Everyone's going to have different thresholds for how much control and autonomy they're prepared to hand over to these AI agents, and there's also the question of how readily websites and other apps will allow agents to work—whether it's booking holidays or scraping information. Clearly, though, this is the way these AI apps are heading: personal, active assistants available around the clock.
