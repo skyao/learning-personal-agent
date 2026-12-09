@@ -24,7 +24,7 @@ An AI assistant that suggests a product and links to a store sends a referral: t
 | ChatGPT (OpenAI) | 16% | 24% | 23% | $231 | Protocol (ACP) and store pages |
 | Instinct | 10% | 10% | 10% | $240 | Store pages |
 | Google | 1% | 2% | under 1% | $119 | Protocol (UCP) |
-| Claude Duet (Anthropic) | under 1% | under 1% | under 1% | $230 | Store pages |
+| Claude Duet (Anthropic) | under 1% | under 1% | under 1% | $231 | Store pages |
 
 The last 7 days are Dec 1 – Dec 7, 2026; the 90 days, Sep 9 – Dec 7, 2026. Average orders are over the 90 days, against $237 for all agents.
 
@@ -60,7 +60,7 @@ Instinct shops through stores' own pages. It placed 10% of agentic orders in the
 
 ### Claude Duet (Anthropic)
 
-Claude Duet, Anthropic's agent, shops through stores' own pages. It placed under 1% of agentic orders in the last 7 days, with an average order of $230, 3% below all agents’; Forter has counted its orders since October 21, 2026.
+Claude Duet, Anthropic's agent, shops through stores' own pages. It placed under 1% of agentic orders in the last 7 days, with an average order of $231, 3% below all agents’; Forter has counted its orders since October 21, 2026.
 
 ## Scrapers vs protocols: how agents check out
 
@@ -78,11 +78,11 @@ The average agentic order is $237 (Sep 9 – Dec 7, 2026).
 
 By size: 26% under $50, 46% $50–$200, 18% $200–$500, 6% $500–$1,000 and 4% over $1,000.
 
-By industry: travel $518, physical goods $247, digital goods $143 and food delivery $120.
+By industry: travel $518, physical goods $246, digital goods $143 and food delivery $120.
 
 ## Where AI agents shop
 
-Over the last 7 days (Dec 1 – Dec 7, 2026), agentic orders landed in North America 85%, Asia & Middle East 6%, Europe 6%, Oceania 2% and South America under 1%.
+Over the last 7 days (Dec 1 – Dec 7, 2026), agentic orders landed in North America 85%, Asia & Middle East 7%, Europe 6%, Oceania 2% and South America under 1%.
 
 From November 23, Forter's [live Black Friday and Cyber Monday data](https://ai.forter.com/peak-season) shows which agents are shopping this holiday season, against 2025.
 

@@ -44,7 +44,7 @@ The agents placing orders on Forter's network over the last 7 days (Dec 1 – De
 | ChatGPT (OpenAI) | 16% | 24% | 23% | $231 | Protocol (ACP) and store pages |
 | Instinct | 10% | 10% | 10% | $240 | Store pages |
 | Google | 1% | 2% | under 1% | $119 | Protocol (UCP) |
-| Claude Duet (Anthropic) | under 1% | under 1% | under 1% | $230 | Store pages |
+| Claude Duet (Anthropic) | under 1% | under 1% | under 1% | $231 | Store pages |
 
 The last 7 days are Dec 1 – Dec 7, 2026; the 90 days, Sep 9 – Dec 7, 2026. Average orders are over the 90 days, against $237 for all agents.
 
@@ -58,7 +58,7 @@ Over the latest 90 days it's $237 (Sep 9 – Dec 7, 2026).
 
 By size: 26% under $50, 46% $50–$200, 18% $200–$500, 6% $500–$1,000 and 4% over $1,000.
 
-By industry: travel $518, physical goods $247, digital goods $143 and food delivery $120.
+By industry: travel $518, physical goods $246, digital goods $143 and food delivery $120.
 
 ## How AI agents check out
 

@@ -1,14 +1,15 @@
 来源：https://madrobot.blog/2026/12/02/dots-vs-muse-claude-duet-grok-bot/
-取文：2026-12-03，直接下载
+取文：2026-12-08，直接下载
 
 ![Overhead view of a person on a sofa typing on a laptop with one hand and holding a smartphone showing 10:10 in the other.](images/img-01-0eee95.jpg)
 
 A person working on a laptop while holding a smartphone. Illustrative photo, January 2026. Cropped. Image: [Shixart1985](https://commons.wikimedia.org/wiki/File:Person_works_on_laptop_while_holding_smartphone_in_living_room.jpg) / Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped
 
-ChatGPT dots, Meta Muse, Claude Duet and Grok Bot are all AI agents that work in the background on their own cloud computer, but they differ most on price and on where you live. Dots now come with a $20 ChatGPT Plus plan and reach Europe, Muse has a free plan in seven countries, Duet comes with any paid Claude plan but has a waitlist, and Grok Bot starts at $30 a month.
 
-*Last checked: December 2, 2026, against each company’s pricing and help pages.*
 
+ChatGPT dots, Meta Muse, Claude Duet and Grok Bot are all AI agents that work in the background on their own cloud computer, but they differ most on price and on where you live. Dots now come with a $20 ChatGPT Plus plan and reach Europe, Muse has a free plan in seven countries and the EU, Duet comes with any paid Claude plan but has a waitlist, and Grok Bot starts at $30 a month.
+
+*Last checked: December 7, 2026, against each company’s pricing and help pages.*
 
 ## Dots vs Muse vs Claude Duet vs Grok Bot at a glance
 
@@ -20,7 +21,7 @@ All four do the same basic job: you give them a goal, they work through it on a 
 | Cheapest way in | ChatGPT Plus, $20 a month | Free plan (card needed) | Claude Pro, $20 a month ($17 billed yearly) | Premium, $30 a month (free trial credit) |
 | Higher tiers | Pro: $100, $200, $500 | Power $20, Maximum $100 | Max $100, Ultra $200 | Super $100, Ultra $200 |
 | Waitlist? | Gradual rollout on Plus | No | Yes (research preview) | No |
-| Europe (EU) | Yes | No | No | No country limits listed |
+| Europe (EU) | Yes | Yes (since December 7) | No | No country limits listed |
 | Apps | Web, Mac and Windows apps, iPhone, Android | Web, Mac, iPhone, Android, WhatsApp | iPhone, Android, claude.ai | Mac, iPhone, Android, Tesla cars |
 | Best known for | Long projects, coding through Codex | Everyday errands, shopping, bills | Morning brief, small business admin | Several bots working as a team |
 
@@ -38,7 +39,7 @@ The catch with all four is usage. None of them gives a fixed number of tasks, an
 
 ## Which countries can get each one?
 
-Where you live narrows the choice more than anything else. OpenAI’s help centre says dots work in supported ChatGPT regions, which now include the European Economic Area, the UK and Switzerland, for anyone aged 18 or over. Muse is in seven countries, Duet in five, and SpaceXSI’s pricing page doesn’t list any country limits for Grok Bot.
+Where you live narrows the choice more than anything else. OpenAI’s help centre says dots work in supported ChatGPT regions, which now include the European Economic Area, the UK and Switzerland, for anyone aged 18 or over. Muse is in seven countries plus the EU, where Meta [launched it on December 7](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/), Duet in five, and SpaceXSI’s pricing page doesn’t list any country limits for Grok Bot.
 
 | Country | Dots | Muse | Duet |
 | --- | --- | --- | --- |
@@ -46,7 +47,7 @@ Where you live narrows the choice more than anything else. OpenAI’s help centr
 | UK | Yes | Yes (since November 24) | No |
 | Canada | Yes | Yes | No |
 | Australia | Yes | Yes | No |
-| Germany, France and the rest of the EU | Yes | No | No |
+| Germany, France and the rest of the EU | Yes | Yes (since December 7) | No |
 | India | Yes | No | Yes (waitlist) |
 | Japan | Yes | Yes | Yes (waitlist) |
 | Brazil, Indonesia | Yes | No | Yes (waitlist) |
@@ -54,7 +55,7 @@ Where you live narrows the choice more than anything else. OpenAI’s help centr
 
 Dots: OpenAI help centre. Muse: Meta’s launch posts for each country. Duet: Anthropic’s Claude Duet page. Grok Bot is left out because SpaceXSI doesn’t publish a country list.
 
-So in Germany, France or anywhere else in the EU, dots are the only one of the four that officially works. In the UK, Canada and Australia it’s dots or Muse, and in India, Brazil and Indonesia it’s dots or Duet. Our guides to [dots in the UK and Europe](https://madrobot.blog/2026/09/29/chatgpt-dots-uk-europe-release-date/) and [Muse in the UK](https://madrobot.blog/2026/09/25/meta-muse-uk-release-date/) cover the European side in more detail.
+So in Germany, France or anywhere else in the EU, as in the UK, Canada and Australia, it’s dots or Muse, and in India, Brazil and Indonesia it’s dots or Duet. Our guides to [dots in the UK and Europe](https://madrobot.blog/2026/09/29/chatgpt-dots-uk-europe-release-date/) and [Muse in the UK and Europe](https://madrobot.blog/2026/09/25/meta-muse-uk-release-date/) cover the European side in more detail.
 
 ## ChatGPT dots: best if you already pay for ChatGPT
 
@@ -92,16 +93,17 @@ None of that makes them foolproof. Muse [gave a Marketplace buyer a user’s hom
 ## Which one should you choose?
 
 - **You already pay for ChatGPT Plus or Pro:** try dots first, at no extra cost.
-- **You live in the EU:** dots are your only official option for now.
-- **You want to try an agent for free:** Muse, if you’re in one of its seven countries, or Grok Bot’s trial credit.
+- **You live in the EU:** it’s dots or Muse, which reached the EU on December 7.
+- **You want to try an agent for free:** Muse, if you’re in one of its seven countries or the EU, or Grok Bot’s trial credit.
 - **You run a small business in the US, India, Japan, Brazil or Indonesia:** join the Duet waitlist, especially if you already use Claude.
 - **You want several agents splitting up the work:** Grok Bot, from $30 a month, which also includes Grok Build for coding.
+
 
 ## Frequently asked questions
 
 ### Dots vs Muse: which is better?
 
-It depends on what you need and where you live. Dots suit people who already pay for ChatGPT Plus or Pro and want help with long projects, documents and code, and they work in the EU. Muse is better for everyday errands such as shopping, bookings and bills, has a free plan, and is available in the US, UK, Canada, Australia, Mexico, Japan and Singapore.
+It depends on what you need and where you live. Dots suit people who already pay for ChatGPT Plus or Pro and want help with long projects, documents and code, and they work in the EU. Muse is better for everyday errands such as shopping, bookings and bills, has a free plan, and is available in the US, UK, EU, Canada, Australia, Mexico, Japan and Singapore.
 
 ### Claude Duet vs Muse vs dots: what’s the difference?
 
@@ -129,7 +131,6 @@ Yes. OpenAI added dots to ChatGPT Plus at no extra cost on December 2, 2026, but
 
 ### Which AI agent works in Europe?
 
-ChatGPT dots are the only one of the four officially available in the EU, since OpenAI added the European Economic Area, the UK and Switzerland on December 2, 2026. Muse is in the UK but not the EU, and Claude Duet isn’t in Europe. SpaceXSI doesn’t publish a country list for Grok Bot.
+ChatGPT dots and Meta Muse. OpenAI added the European Economic Area, the UK and Switzerland on December 2, 2026, and Meta launched Muse in the EU on December 7 (it was already in the UK). Claude Duet isn’t in Europe. SpaceXSI doesn’t publish a country list for Grok Bot.
 
 *Sources: OpenAI: [Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/); Meta: [Introducing Muse](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/), [Muse now available in the UK](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/); Anthropic: [Introducing Claude Duet](https://claude.com/resources/articles/claude-duet), [Claude Duet](https://claude.com/product/claude-duet), [Claude pricing](https://claude.com/pricing); SpaceXSI: [Grok pricing](https://grok.com/pricing), [Grok Bot plans and billing](https://grok.com/help/grok-bot/plans), [Grok Bot docs](https://docs.grok.com/grok-bot/overview).*
-
