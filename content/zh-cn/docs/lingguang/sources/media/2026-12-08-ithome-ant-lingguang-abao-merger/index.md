@@ -4,6 +4,7 @@ linkTitle: "灵光阿宝团队整合"
 date: 2026-12-08
 originalTitle: "消息称蚂蚁整合灵光阿宝，加码个人智能体"
 sourceUrl: "https://www.ithome.com/1/038/545.htm"
+altUrls: ["https://technode.com/2026/12/09/ant-merges-lingguang-and-abao-development-teams-to-focus-on-personal-ai-agents/", "https://en.theblockbeats.news/flash/381676"]
 author: "潞源"
 publisher: "IT之家"
 language: zh

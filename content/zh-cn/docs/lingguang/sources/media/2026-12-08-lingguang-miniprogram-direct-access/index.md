@@ -4,7 +4,7 @@ linkTitle: "灵光直连小程序"
 date: 2026-12-08
 originalTitle: "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等 16 项商家服务"
 sourceUrl: "https://hy.stock.cnfol.com/hangyejingcui/20261208/32441663.shtml"
-altUrls: ["https://finance.ifeng.com/c/8ygoaievlas", "https://news.cnfol.com/chanyejingji/20261208/32441497.shtml", "https://www.mpaypass.com.cn/news/202612/08141202.html"]
+altUrls: ["https://finance.ifeng.com/c/8ygoaievlas", "https://news.cnfol.com/chanyejingji/20261208/32441497.shtml", "https://www.mpaypass.com.cn/news/202612/08141202.html", "https://retailnews.asia/ant-group-connects-16-merchant-services-to-lingguang-ai"]
 author: "未署名"
 publisher: "中金在线"
 language: zh
