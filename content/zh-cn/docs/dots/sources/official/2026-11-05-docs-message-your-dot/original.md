@@ -1,5 +1,5 @@
 来源：https://learn.chatgpt.com/docs/dots/channels
-取文：2026-11-28，直接下载
+取文：2026-12-08，直接下载
 
 You reach the same dot through each connected contact method. Changing channels doesn’t reset its memory. Slack conversations show the messages exchanged there; they don’t mirror every message from other channels. Your dot can use relevant context across those conversations. Before sharing information from a private conversation with other people, it checks that you’ve allowed it. See [Context and memory](https://learn.chatgpt.com/codex/dots/tasks-and-memory#context-and-memory).
 
@@ -14,6 +14,16 @@ To call your dot, open its conversation and select the phone button. In the desk
 （界面示意：通话界面；Today 9:41 AM；Help me prepare for tomorrow’s launch review.；I’ll pull together the launch checklist, open issues, and decisions that need your input.；Focus on blockers. Keep the readout to five minutes.；The mobile sign-in issue is still open. I’m preparing a short brief with the impact, owner, and decision needed for each blocker.；Alfred 02:34）
 
 You can keep typing in the chat while you’re on a call with your dot. It’s a great way to share context like links or images.
+
+## Email your dot
+
+If email is available, forward a thread to your dot and ask, “Can you get rolling on a draft proposal based on what we agreed to here?” You don’t need to connect Gmail or Outlook. Giving your dot an address doesn’t give it access to the rest of your inbox.
+
+1. In a desktop browser or the ChatGPT desktop app, open your dot’s profile and select **Email**. If you don’t see it, check **Customize** > **Contact info**.
+2. Choose a handle or review the address your workspace assigns. Check the full address (`@dotmail.com` or a workspace subdomain such as `@acme.dotmail.com`) before you select **Connect email**. You can’t change it later.
+3. From the address you use for ChatGPT, send your dot a request or reply to its welcome email. Only you can give your dot tasks by email.
+
+For a private reply, forward the thread to your dot alone. If you include a teammate in **To** or **Cc**, your dot may reply to both of you without asking first. Workspace settings can limit who your dot can email.
 
 ## Slack
 
