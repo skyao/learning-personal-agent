@@ -3,6 +3,7 @@ title: "灵光融合支付宝生态再进一步，接入AI付打通交易闭环"
 linkTitle: "灵光接入支付宝AI付"
 date: 2026-12-09
 sourceUrl: "https://www.ithome.com/1/039/344.htm"
+altUrls: ["https://www.163.com/tech/article/LDNK3AI300099BK0.html", "https://finance.ifeng.com/c/8yijGAGJuPk"]
 author: "未署名"
 publisher: "IT之家"
 language: zh
