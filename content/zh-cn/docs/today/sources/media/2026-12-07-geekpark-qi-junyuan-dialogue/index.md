@@ -3,7 +3,7 @@ title: "对话齐俊元：大厂都在做的 Personal AI，创业公司还有「
 linkTitle: "极客公园：对话齐俊元"
 date: 2026-12-07
 sourceUrl: "https://www.skwnet.cn/sys-nd/9405.html"
-altUrls: ["https://m.x-techcon.com/article/216016.html", "https://www.dujian.net/content/fef89d647b?column=ai-daily-brief&issue=2026-12-09&entry=fef89d647b", "https://m.aitntnews.com/newDetail.html?newId=32019"]
+altUrls: ["https://m.x-techcon.com/article/216016.html", "https://www.dujian.net/content/fef89d647b?column=ai-daily-brief&issue=2026-12-09&entry=fef89d647b", "https://m.aitntnews.com/newDetail.html?newId=32019", "https://www.sohu.com/a/1111897465_122014422", "https://hub.baai.ac.cn/view/60469"]
 author: "未署名"
 publisher: "极客公园（数科网转载）"
 language: zh
@@ -17,7 +17,7 @@ products: [today]
 
 {{< source-info >}}
 
-**收录说明**：原文为极客公园创新大会 2027 上极客公园创始人张鹏与 Today AI 创始人齐俊元的对话，极客公园原文地址未找到，依据数科网的转载全文存档（转载页注明来源为极客公园）；科技区角与 dujian.net 有同文转载，记入 altUrls，其中 dujian.net 转载页顶部另有 AI 生成的要点摘要，非原文内容，不作来源。转载页尾的免责声明、上下篇链接与分享评论区未收入；正文中的一张大会现场配图已下载到 images/，替代文本按图面补写。
+**收录说明**：原文为极客公园创新大会 2027 上极客公园创始人张鹏与 Today AI 创始人齐俊元的对话，极客公园原文地址未找到，依据数科网的转载全文存档（转载页注明来源为极客公园）；科技区角与 dujian.net 有同文转载，记入 altUrls，其中 dujian.net 转载页顶部另有 AI 生成的要点摘要，非原文内容，不作来源。2026-12-09 补入搜狐与智源社区的同文转载地址（与已收页逐段一致）。转载页尾的免责声明、上下篇链接与分享评论区未收入；正文中的一张大会现场配图已下载到 images/，替代文本按图面补写。
 
 **内容摘要**：齐俊元称 Personal AI 的关键是主动性、always-on、个性化与低成本四点，个性化是主动性的前提，低成本是 always-on 的前提。技术上 Today 分 Interaction、Execution、Memory 三层 Harness，之下是云端 Infra 与模型层，现有模型不适合做 Personal AI，团队在做 Post-training 与专用模型，并新近上线了打电话能力。面对国内不够 Agent-friendly 的环境，Today 分通用能力（Browser Use、Phone Use、打电话）、标准化接口（MCP、CLI）与人类通用接口三层连接世界。他认为创业公司的「两线生机」在于 PA 形态远未定型、可凭更快迭代积累势能，以及作为中立公司可成为生态的共同伙伴。商业化有广告分佣、计算变现、服务价值涌现三种可能，2027 年最想验证的是多模态交互、长程执行交付与硬件连接。
 
