@@ -1,9 +1,93 @@
 来源：https://grok.com/product/bot/changelog
-取文：2026-12-08，直接下载（官方 RSS 全文；本次仅新增 v1.9.0 条目，旧条目未动）
+取文：2026-12-09，直接下载（官方 RSS 全文；本次仅新增 v1.10.0 条目，旧条目未动）
 
 Grok Bot Changelog
 
-Latest v1.9.0·Dec 8, 2026·[RSS](https://grok.com/product/bot/changelog/rss.xml)
+Latest v1.10.0·Dec 9, 2026·[RSS](https://grok.com/product/bot/changelog/rss.xml)
+
+December 9, 2026
+
+[v1.10.0](#v1.10.0)
+
+## Hidden Bots, animated pictures, app connecting
+
+### New
+
+- Drag a Bot onto Hidden Bots to hide it, or drag it back onto the list to show it again.
+
+- A Bot with a custom picture animates that picture while it works, thinks and listens. (Requires Grok Bot 1.3.0 or later)
+
+- The Bot won't call a number on the Do Not Call list, and tells you that person asked not to be called.
+
+- Team admins can hand a Team Bot to a new owner with Transfer ownership, and the Bot shows Transferring while it moves.
+
+- When Private Inference is locked for your team or organization, every member uses it, and changes to who is enrolled are refused.
+
+### Improved
+
+- Names, prices, figures and the text on Bot pages, places, events and results can be selected and copied, while labels and controls still can't.
+
+- Purchases you set to approve automatically can pay for a one-item order you asked for even if you never saw its product card, within your order and per-order limits. An order that doesn't match waits for Pay.
+
+- Connect apps has taller Connect buttons, shows Add a custom connector only under the whole catalog, and marks a connector your team admin blocked with a Blocked by team admin pill.
+
+- The Tailscale page lists Accounts, one row for each tailnet you can use, and the Bot's computer reaches short names and 100.x addresses on your tailnet.
+
+- Replying to a message shows a compact quote chip beside your text, notices share one card with a Dismiss button, and the quick reaction bar has larger emoji.
+
+- A Page link in a file, the Library, routine instructions or a Bot's knowledge opens in the app, and saving a file the Bot sent saves code as .txt and refuses types it doesn't allow.
+
+- When you ask to clean up your inbox, the Bot now always offers every suggested sender on one card where you can tick several.
+
+- After a product search, the Bot offers to buy only options a source said are in stock, and offers to tell you when a sold-out one is back.
+
+- Flight search can show fares in the currency you use, and asking to cancel a flight before its ticket is issued shows a cancel card that waits for the ticket, then cancels for the refund shown.
+
+### Fixed
+
+- While you scroll a chat, replies with images, tables, lists, headings and code blocks keep their own space instead of overlapping the next message. A message that can't be shown reads Couldn't render this, and the rest of the chat stays.
+
+- When you switch accounts or sign out, calls, actions, dialogs, toasts and voice picks from the account you left stay with it, and its teams and tool permissions are never shown as yours.
+
+- When you can't use the Bot's computer view, the Computer tab says Bot's computer view isn't available instead of offering Wake. Opening a waking computer drops stale can't-reach messages, and a busy screen offers Cancel.
+
+- Checking out or going back to chat from the cart lands you in the chat, and paid cart lines clear once a replacement order is placed. When Pay can't go through, the order card asks you to try Pay again or shows Check price again.
+
+- When booking a restaurant, the Bot reports a reservation as done only after it sees a confirmation, checks for one before submitting again, and asks you for payment when the restaurant wants a card or deposit.
+
+- When a saved flight price has expired, Book searches again and keeps the same flight and fare. Canceling a flight tries the airline again after a temporary error, and a ticket that can still be voided shows its refund card.
+
+- An X Money payment you approve in the X app after the Bot stopped waiting still goes through, and the Bot tells you it is done. (Requires Grok Bot 1.4.0 or later)
+
+- An image that is slow to load, such as while the Bot's computer wakes, shows Couldn't load image with Retry and loads once the computer is up.
+
+- A Bot's computer no longer freezes when its system log fills, a chat with very large messages opens and the Bot answers, and when a site blocks the Bot's browser it clears that site's bot-check cookies and reloads once.
+
+- Saving a file on a slow connection finishes instead of ending on Couldn't save this file, and a refused image save shows the same Couldn't save this file box.
+
+- Opening Connect apps lets you type in its search at once, a renamed connector account shows its new name at once, and a refused sign-in says Authentication failed with the reason.
+
+- Names that only your tailnet's nameservers or search domains know now open on the Bot's computer, and after a Tailscale sign-in the tab says All set! Feel free to return to Grok Bot.
+
+- A routine run that fails is marked failed in its run history instead of staying running, a run waits for a helper's result before it reports, and a scheduled automation waits longer for its connectors to load.
+
+- In a meeting, the Bot's voice plays without chopping, and the report afterward says what it didn't do and why instead of listing it under Next Steps.
+
+- On a call the Bot places, the live transcript and Take over show as soon as it connects, and during a voice call the call bar's controls and the Bot's picture are back to their earlier size.
+
+- A Bot's Notifications switch keeps what you saved after a reload, and mouse Back and Forward step through an open dialog instead of switching the Bot behind it.
+
+- When a chat can't post to Slack, the Bot says nothing was sent instead of claiming it was, and a teammate's answer on a helper's approval card reaches that helper.
+
+- On a phone your organization manages, sign-in follows its device sign-in policy, and pull request cards on the phone show the live merge status.
+
+### Removed
+
+- A Personal tailnet you never connected is left off the Tailscale page when your team has a company tailnet.
+
+- When the Bot starts or mentions a cloud agent, it sends a link named after the agent instead of a card.
+
+- Only members your organization enrolls use Private Inference, and an enrolled member can't switch back to the standard models.
 
 December 8, 2026
 
