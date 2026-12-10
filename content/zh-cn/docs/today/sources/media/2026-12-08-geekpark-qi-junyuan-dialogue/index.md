@@ -1,29 +1,31 @@
 ---
 title: "对话齐俊元：大厂都在做的 Personal AI，创业公司还有「两线生机」"
 linkTitle: "极客公园：对话齐俊元"
-date: 2026-12-07
-sourceUrl: "https://www.skwnet.cn/sys-nd/9405.html"
-altUrls: ["https://m.x-techcon.com/article/216016.html", "https://www.dujian.net/content/fef89d647b?column=ai-daily-brief&issue=2026-12-09&entry=fef89d647b", "https://m.aitntnews.com/newDetail.html?newId=32019", "https://www.sohu.com/a/1111897465_122014422", "https://hub.baai.ac.cn/view/60469"]
+date: 2026-12-08
+sourceUrl: "https://www.geekpark.net/news/375093"
+altUrls: ["https://www.skwnet.cn/sys-nd/9405.html", "https://m.x-techcon.com/article/216016.html", "https://www.dujian.net/content/fef89d647b?column=ai-daily-brief&issue=2026-12-09&entry=fef89d647b", "https://m.aitntnews.com/newDetail.html?newId=32019", "https://www.sohu.com/a/1111897465_122014422", "https://hub.baai.ac.cn/view/60469"]
 author: "未署名"
-publisher: "极客公园（数科网转载）"
+publisher: "极客公园"
 language: zh
-fidelity: 转载全文
+fidelity: 全文
 translation: 不需要
 collectedAt: 2026-12-08
-dateNote: "转载页未标注原文发布日期；数科网转载显示发表于 2026-12-08 15:38、来源为极客公园，另一转载（科技区角）显示 2026-12-08 13:11，检索时转载已更新约 1 天，转载配图时间戳为 2026-12-07 21:03，推断极客公园原文发布于 2026-12-07，待找到原文后核对"
+dateNote: "极客公园网站页标注 2026/12/09（published_at 2026-12-09T10:22:40+08:00）；数科网、科技区角、搜狐、智源社区等转载已于 2026-12-08 出现，学习笔记与极客范引文亦标极客公园 2026-12-08 发布，故日期取 2026-12-08；对话本身于 2026-12-06 上午在极客公园创新大会 2027 主舞台举行（据学习笔记整理）"
 tags: [记忆与上下文, 持续执行, 模型, 商业与规模]
 products: [today]
 ---
 
 {{< source-info >}}
 
-**收录说明**：原文为极客公园创新大会 2027 上极客公园创始人张鹏与 Today AI 创始人齐俊元的对话，极客公园原文地址未找到，依据数科网的转载全文存档（转载页注明来源为极客公园）；科技区角与 dujian.net 有同文转载，记入 altUrls，其中 dujian.net 转载页顶部另有 AI 生成的要点摘要，非原文内容，不作来源。2026-12-09 补入搜狐与智源社区的同文转载地址（与已收页逐段一致）。转载页尾的免责声明、上下篇链接与分享评论区未收入；正文中的一张大会现场配图已下载到 images/，替代文本按图面补写。
+**收录说明**：原文为极客公园创新大会 2027 上极客公园创始人张鹏与 Today AI 创始人齐俊元的对话。2026-12-08 收集时极客公园原文地址未找到，依据数科网转载全文存档；2026-12-10 找到极客公园原文（geekpark.net/news/375093），逐段比对正文与转载版一致，改以原文为 sourceUrl，数科网、科技区角、dujian.net、aitntnews、搜狐、智源社区转载记入 altUrls（dujian.net 转载页顶部另有 AI 生成的要点摘要，非原文内容，不作来源），日期由原推断的 2026-12-07 改为 2026-12-08（见 dateNote），目录随之改名。原文页首摘要「Jarvis 不会自己出现，有人很认真地去做，才会发生」补入正文开头；原文头图下载超时未取得，正文中的大会现场配图为转载版已下载图片，替代文本按图面补写；页尾标签与分享区未收入。
 
 **内容摘要**：齐俊元称 Personal AI 的关键是主动性、always-on、个性化与低成本四点，个性化是主动性的前提，低成本是 always-on 的前提。技术上 Today 分 Interaction、Execution、Memory 三层 Harness，之下是云端 Infra 与模型层，现有模型不适合做 Personal AI，团队在做 Post-training 与专用模型，并新近上线了打电话能力。面对国内不够 Agent-friendly 的环境，Today 分通用能力（Browser Use、Phone Use、打电话）、标准化接口（MCP、CLI）与人类通用接口三层连接世界。他认为创业公司的「两线生机」在于 PA 形态远未定型、可凭更快迭代积累势能，以及作为中立公司可成为生态的共同伙伴。商业化有广告分佣、计算变现、服务价值涌现三种可能，2027 年最想验证的是多模态交互、长程执行交付与硬件连接。
 
 **保留理由**：极客公园创新大会 2027 上的创始人对话，首次系统讲清 Today 的三层 Harness 架构、模型自研路线与打电话等新能力，以及 2027 年多模态、长程交付、硬件连接三项目标；「两线生机」与三种商业模式的说法在已收资料里没有。
 
 ---
+
+摘要：Jarvis 不会自己出现，有人很认真地去做，才会发生。
 
 Personal AI 这个赛道，Today AI 作为国内第一款产品，和 Muse 几乎同一时期推出。
 
@@ -284,3 +286,5 @@ Agent 帮你干活，它不看广告，也不嫌累。为什么人希望 App 足
 我们在生活里的那些时间，和朋友聊天、和大家 brainstorm、听一场分享、听一个讲座，这些才是更重要的上下文。我们希望这些上下文能通过硬件的形式，和大家的 Personal AI 系统连在一起。
 
 ****张鹏：感谢俊元，应该也是第一次出来讲 today.ai 这个十几年前就有的想法和名字，走到今天变成了一个真实的产品。虽然未来还面临很多挑战和摸索，但期待在 2027 年拿到这些问题的答案，并且是好的结果。****
+
+*头图来源：极客公园
