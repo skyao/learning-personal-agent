@@ -1,9 +1,9 @@
 来源：https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
-取文：2026-12-03，直接下载
+取文：2026-12-10，直接下载
 
 Learn how to set up your dot in ChatGPT, connect apps, and manage tasks and controls.
 
-Updated: 5 hours ago
+Updated: 11 hours ago
 
 *Dots are available on ChatGPT Business Standard and Premium seats in supported ChatGPT regions, subject to workspace eligibility requirements.*
 
@@ -27,13 +27,13 @@ ChatGPT Pro and Plus include dots for users aged 18 and older in supported regio
   
 Dots are available on ChatGPT Business Standard and Premium seats in supported ChatGPT regions, subject to workspace eligibility requirements. If you have a Standard seat, you can create one personal dot in your Business workspace, subject to usage limits.  
   
-Dots are generally available to eligible ChatGPT Enterprise, Edu, and Healthcare workspaces. During the admin preview through November 18, 2026, you can use dots if your workspace admin enables access for your role. Starting November 18, 2026, dots become available by default unless your admin opts out. Dots are not available for workspaces with UAE data or inference residency. Each member can create one personal dot.  
+Dots are generally available to eligible ChatGPT Enterprise, Edu, and Healthcare workspaces. Your workspace settings and role determine whether you can use dots. Dots are not available for workspaces with UAE data or inference residency. Each member can create one personal dot.  
   
 For use in a regulated or Healthcare workspace, review [HIPAA eligible products and functionality](https://help.openai.com/articles/20001069). For Enterprise controls, see [Manage dots in ChatGPT workspaces](https://help.openai.com/articles/20001554). Workspace settings, encryption, and data or inference residency requirements can also affect eligibility.
 
 ### Why can’t I find my dot on ChatGPT Plus?
 
-Make sure you’re signed in to your Plus account and using your personal workspace. Open [chatgpt.com/dots](https://chatgpt.com/dots) in a desktop browser.
+Make sure you’re signed in to your Plus account and using your personal workspace. Open [chatgpt.com/dots](https://chatgpt.com/dots) in a desktop browser. If you’ve never had access on Plus, the rollout may not have reached your account yet. If your dot appears on the web but not in the app, check that you’re using the same account and personal workspace in both places. You can use your dot on the web while you check for app updates.
 
 ### What happens to my dot if I switch from Pro to Plus?
 

@@ -1,7 +1,9 @@
 来源：https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
-取文：2026-12-08，直接下载
+取文：2026-12-10，直接下载
 
 Learn how to give your dot an email address, send it tasks, and choose who gets its replies.
+
+Updated: 15 hours ago
 
 Your dot can have its own email address. Email it a task, forward it a thread or attachment, or CC it on a conversation you’d like help with. You don’t need to connect your Gmail or Outlook inbox.
 
@@ -17,7 +19,7 @@ On your phone, ask your dot in chat to set up an email address and follow the pr
 
 1. Select your dot’s name to open its profile. Open **Customize**. Under **Contact info**, select **Set up** next to **Email**.
 2. On **Enterprise**, review the address assigned to you based on your work email. On a **personal or Business account**, choose the part of the address before the @ sign and enter it in **Handle**. Use 1–30 lowercase letters, numbers, hyphens, or periods. You can’t start or end with a period or use two periods in a row.
-3. Check the full address, such as alex@dotmail.com for a personal account or alex@acme.dotmail.com for a workspace. Your dot can have only one email address, and you can’t change it later. Select **Connect email**. If you chose a handle and it’s taken, try a different one.
+3. Check the full address, such as alex@dotmail.com for a personal account or alex@acme.dotmail.com for a workspace. Once you set up email, you can’t change your handle, the part before @. On ChatGPT Business, the part after @ depends on your workspace. Select **Set up**. If you chose a handle and it’s taken, try a different one.
 
 Your dot sends a welcome email to the address on the ChatGPT account that owns your dot.
 
@@ -34,6 +36,27 @@ Use the email address on the ChatGPT account that owns your dot. For example, if
 If someone else replies, your dot won’t read their reply or add anyone they copy. To share their update, forward it to your dot and tell it what to do.
 
 ## Email FAQ
+
+### Why does my Business address include numbers?
+
+ChatGPT usually adds four random digits to your workspace name to create a unique address. For example, in alex@acme-0042.dotmail.com, acme-0042 is the part shared by everyone in the Acme workspace.
+
+Ask your workspace owner whether a shorter version is available. If the owner chooses one, you’ll get an additional address for the same dot.
+
+### How can a workspace owner shorten the address?
+
+The shared part of the address is called the organization slug. If you’re a workspace owner with access to Dotmail, you can shorten it for the whole workspace. Open **Workspace Settings** from your profile menu on the web.
+
+- If **Workspace Settings** opens in **ChatGPT**, select **Identity & access**. On the **Identity & provisioning** tab, find **Organization identity**.
+- If **Workspace Settings** opens in the **Admin Console**, select **Sites** and find **Sites URLs**.
+
+In either place, open the **Organization slug** dropdown. Choose a name from the list of suggestions based on your workspace’s verified domains. Once you confirm the change, you can’t change the slug again.
+
+Select **Permanently save**, check the confirmation box, then select **Permanently save** again.
+
+### Will my original address still work?
+
+Yes. If your workspace owner shortens the slug from acme-0042 to acme, your original address, alex@acme-0042.dotmail.com, keeps working. The new address, alex@acme.dotmail.com, may take some time to become active. Once it’s active, both addresses reach the same dot.
 
 ### Who sees my dot’s reply?
 
@@ -59,7 +82,7 @@ Your dot can misunderstand a request or send a reply sooner than you expect. If 
 
 ### Are there limits on how I can use my dot’s email?
 
-Your dot’s email is designed for everyday correspondence, and each dot has a sending limit. Don’t use your dot to send spam, run scams, impersonate someone, or threaten, harass, or stalk anyone. See [OpenAI’s Usage Policies](https://openai.com/policies/usage-policies/).
+Your dot’s email is designed for everyday correspondence, and each dot has a sending limit. Don’t use your dot to send spam, run scams, impersonate someone, or threaten, harass, or stalk anyone. See [OpenAI’s Usage Policies](https://openai.com/policies/usage-policies/?utm_source=chatgpt.com).
 
 ### How does OpenAI use information from Dotmail?
 
@@ -99,7 +122,7 @@ By default, emails from your dot include a line identifying it as an AI assistan
 
 ### Turn off email
 
-Under **Contact info**, open the **more options menu (•••)** next to your dot’s email address and select **Turn off email**. Your dot stops sending and receiving email at that address. The address stays reserved for you. If you reconnect email, you’ll use the same address.
+Under **Contact info**, open the **more options menu (•••)** next to your dot’s email address and select **Turn off email**. Your dot stops sending and receiving email at that address. The address stays reserved for you. If you set up email again, you’ll use the same address.
 
 ## Troubleshoot email
 
@@ -111,7 +134,7 @@ If you use ChatGPT Enterprise, check with your workspace admin. During the previ
 
 ### I can’t find the welcome email
 
-Check the inbox for the email address on the ChatGPT account that owns your dot, including your spam or junk folder. In your dot’s profile, select **Customize** and look for the address under **Contact info**. If you’re asked to finish setup or reconnect, follow the prompts first. Once email is connected, you can send a task directly to the address shown there.
+Check the inbox for the email address on the ChatGPT account that owns your dot, including your spam or junk folder. In your dot’s profile, select **Customize** and look for the address under **Contact info**. If you’re asked to finish setup, follow the prompts first. Once email is set up, you can send a task directly to the address shown there.
 
 ### My dot didn’t act on my email
 

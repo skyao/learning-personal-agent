@@ -1,10 +1,9 @@
 来源：https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet
-取文：2026-12-02，直接下载
-
-## Making purchases with ChatGPT Wallet
+取文：2026-12-10，直接下载
 
 Learn how to add a card to ChatGPT Wallet, review and approve purchases, manage saved cards, and get help.
 
+Updated: 14 hours ago
 
 Dots are rolling out gradually on ChatGPT Plus. If you’re an eligible ChatGPT Plus or Pro user in the United States and you have a dot, you can use Wallet. Ask your dot to help you add a card.
 
@@ -107,7 +106,7 @@ Choose who to contact based on the issue:
 
 - For order status, cancellations, returns, or refunds, contact the merchant using the details on its receipt or website. The merchant handles these requests under its own policy.
 - For declined, pending, disputed, or unrecognized charges, or bank verification problems, contact your card issuer. Report an unrecognized charge promptly.
-- For Wallet errors, suspected unauthorized access to your ChatGPT account, or a purchase different from what you approved, [contact OpenAI Support](https://help.openai.com/articles/6614161).
+- If a purchase differs from the details you approved in ChatGPT, [contact OpenAI Support](https://help.openai.com/articles/6614161).
 
 ### What to do about fraud
 
@@ -120,11 +119,9 @@ For an unrecognized card charge, contact your card issuer promptly using its off
 
 Never share your full card number, security code, password, or bank verification codes in a support message.
 
-### Contact OpenAI for help with Wallet
+### If you need to remove a card or secure your Wallet
 
-For trouble adding or removing a card, opening a payment request, or completing the approval flow, [contact OpenAI Support](https://help.openai.com/articles/6614161).  
-  
-Include the app or browser and version, when the problem happened and your time zone, the exact error, and the step that failed. For a checkout issue, include the merchant, amount, currency, and any order reference. Redact sensitive details from screenshots. Do not send full card numbers, security codes, passwords, or verification codes.
+If you can’t remove a saved card yourself or need to freeze your Wallet, [contact OpenAI Support](https://help.openai.com/articles/6614161). Removing a card or freezing your Wallet doesn’t cancel an existing order.
 
 ## FAQ
 
@@ -132,7 +129,7 @@ Include the app or browser and version, when the problem happened and your time 
 
 Some cards are not supported. For Chase cards, you must also be the primary cardholder. Confirm your card details in the secure form and complete any bank verification needed.  
   
-If **Add card** is disabled, correct any errors shown for the card number, expiration date, or security code in the secure form. If the button stays disabled, a card is unavailable for payments, or a Wallet error persists, [contact OpenAI Support](https://help.openai.com/articles/6614161) with the exact message and device details.
+If **Add card** is disabled, correct any errors shown for the card number, expiration date, or security code in the secure form.
 
 ### Can I use a debit card with ChatGPT Wallet?
 
@@ -168,4 +165,4 @@ Check for an order confirmation and contact the merchant to find out whether the
 
 ### What if checkout expires or the conversation stops responding?
 
-Check the merchant’s receipt or order status first. If there is no clear result, contact the merchant rather than immediately repeating the purchase. [Contact OpenAI Support](https://help.openai.com/articles/6614161) if the conversation or approval flow is stuck.
+Check the merchant’s receipt or order status first. If the result is unclear, ask the merchant whether the order went through. Don’t retry the purchase until you know the outcome. [Contact OpenAI Support](https://help.openai.com/articles/6614161) if the merchant can’t confirm the outcome of a payment you approved in ChatGPT.
