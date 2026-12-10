@@ -1,5 +1,5 @@
 来源：https://support.google.com/gemini/answer/17094196?hl=en
-取文：2026-11-06，直接下载
+取文：2026-12-10，直接下载；与存档比对仅一处用词更新：「Keep Activity」改称「History」，其余未变
 
 You can find tasks you’ve assigned to Gemini in the side bar with your chats. In the side bar, you can:
 
@@ -11,7 +11,7 @@ You can find tasks you’ve assigned to Gemini in the side bar with your chats. 
 **Important:**
 
 - For now, assigning tasks to Gemini isn’t available to everyone. [Check the availability of tasks in Gemini](https://support.google.com/gemini/answer/17094507#reqs).
-- Tasks are only listed in the side bar if you have [Keep Activity](https://myactivity.google.com/product/gemini?utm_source=help) on.
+- Tasks are only listed in the side bar if you have [History](https://myactivity.google.com/product/gemini?utm_source=help) on.
 
 ## Find your recent task threads & their progress
 

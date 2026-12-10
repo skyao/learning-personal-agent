@@ -9,8 +9,9 @@ publisher: "Google（Gemini Apps 帮助中心）"
 language: en
 fidelity: 全文
 translation: 已翻译
-collectedAt: 2026-11-05
-dateNote: "帮助页不标日期，结构化数据中也没有；日期取收集日期（美东时间）。2026-10 Spark 改名为 Task 后，帮助页的用词已改为 tasks / task mode"
+collectedAt: 2026-12-10
+updatedAt: 2026-12-10
+dateNote: "帮助页不标日期，结构化数据中也没有；日期取收集日期（美东时间）。2026-10 Spark 改名为 Task 后，帮助页的用词已改为 tasks / task mode；2026-12-10 发现原文更新：侧栏列出任务的条件中「Keep Activity」改称「History」，其余未变。原文存档与译文同步改此一词，译文其余未动"
 tags: [持续执行, 隐私]
 products: [gemini-spark]
 ---
@@ -35,7 +36,7 @@ products: [gemini-spark]
 **重要提示：**
 
 - 目前，并非所有人都能向 Gemini 分配任务。[查看 Gemini 中任务的可用情况](https://support.google.com/gemini/answer/17094507#reqs)。
-- 只有开启[保留活动（Keep Activity）](https://myactivity.google.com/product/gemini?utm_source=help)时，任务才会列在侧栏中。
+- 只有开启[历史记录（History）](https://myactivity.google.com/product/gemini?utm_source=help)时，任务才会列在侧栏中。
 
 ## 查找最近的任务线程及其进度
 
