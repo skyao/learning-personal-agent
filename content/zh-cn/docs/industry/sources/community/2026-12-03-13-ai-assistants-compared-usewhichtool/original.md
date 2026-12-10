@@ -1,5 +1,5 @@
 来源：https://usewhichtool.com/compare/ai-assistants
-取文：2026-12-04，直接下载后用 extract.py 抽取（main 容器）
+取文：2026-12-09，直接下载后用 extract.py 抽取（main 容器）；核查截止 2026-12-08
 
 Muse vs Dots vs Grok Bot: 13 AI assistants compared
 
@@ -7,11 +7,11 @@ Featured guide · Editorial, not sponsored
 
 # Muse vs Dots vs Grok Bot, plus Alexa+, Claude Duet, Comet, Copilot Cowork, Gemini and more
 
-Thirteen personal AI assistants that take actions for you, compared on price, free options, approvals, unused credits, regions and platforms. Every fact links to the vendor's own page, all checked Nov 21 to Dec 3, 2026.
+Thirteen personal AI assistants that take actions for you, compared on price, free options, approvals, unused credits, regions and platforms. Every fact links to the vendor's own page, all checked Nov 21 to Dec 8, 2026.
 
 - 13 assistants
 - 57 official sources
-- Checked Nov 21 to Dec 3, 2026
+- Checked Nov 21 to Dec 8, 2026
 - No hands-on testing
 - Alphabetical, no ranking
 
@@ -308,7 +308,7 @@ Starting points tied to a use case, not a ranking.
 
   ### Check where it is offered
 
-  Gemini tasks are not offered in the EEA, Nigeria, Switzerland or the UK[[40]](#src-gem-tasks); since Dec 2, 2026 Dots on Plus and Pro includes the EEA, Switzerland and the UK[[10]](#src-dots-plus). Claude Duet is offered in the US, India, Indonesia, Brazil and Japan[[27]](#src-duet-page), Gemini in Chrome auto browse is US only[[44]](#src-gem-chrome), and Muse launched in North America in September, in Japan on Oct 23, 2026[[3]](#src-muse-japan), in Singapore on Oct 27, 2026[[4]](#src-muse-singapore) and in Australia on Nov 17, 2026[[5]](#src-muse-australia). Amazon lists Alexa+ in the US and 10 more countries, most of them through an Early Access program, and Early Access in India and, since Oct 29, 2026, Japan; in Canada Early Access has ended, and Alexa+ costs CA$27.99 a month without Prime[[46]](#src-alexa-intl). Auto browse in Gemini in Chrome needs Google AI Plus, Pro or Ultra and is for users 18 and over in the US[[44]](#src-gem-chrome).
+  Gemini tasks are not offered in the EEA, Nigeria, Switzerland or the UK[[40]](#src-gem-tasks); since Dec 2, 2026 Dots on Plus and Pro includes the EEA, Switzerland and the UK[[10]](#src-dots-plus). Claude Duet is offered in the US, India, Indonesia, Brazil and Japan[[27]](#src-duet-page), Gemini in Chrome auto browse on a computer is offered in the US and India[[44]](#src-gem-chrome), and Muse launched in North America in September, in Japan on Oct 23, 2026[[3]](#src-muse-japan), in Singapore on Oct 27, 2026[[4]](#src-muse-singapore) and in Australia on Nov 17, 2026[[5]](#src-muse-australia). Amazon lists Alexa+ in the US and 10 more countries, most of them through an Early Access program, and Early Access in India and, since Oct 29, 2026, Japan; in Canada Early Access has ended, and Alexa+ costs CA$27.99 a month without Prime[[46]](#src-alexa-intl). Auto browse in Gemini in Chrome needs Google AI Plus, Pro or Ultra and is for users 18 and over in the US and India[[44]](#src-gem-chrome).
 - Responsibility
 
   ### You own what the agent does
@@ -343,7 +343,7 @@ Starting points tied to a use case, not a ranking.
 | [ChatGPT Work](/tools/chatgpt-work) | Free plan, desktop app only; web and mobile from Plus at $20/mo[[18]](#src-work-page)[[19]](#src-work-pricing) | Shared allowance with Codex; five-hour and weekly windows on Plus and Business Standard[[19]](#src-work-pricing) | macOS and Windows desktop apps on all plans; web and mobile on Plus, Pro, Business, Enterprise and Edu[[18]](#src-work-page) |
 | [Claude](/tools/claude) | Free plan; Pro $17/mo billed annually or $20 monthly[[22]](#src-claude-pricing) | Plan usage limits; Max gives 5x Pro usage, and Ultra 10x Pro weekly usage with no 5-hour limit for verified accounts[[22]](#src-claude-pricing)[[24]](#src-claude-ultra) | Claude apps and claude.ai; local files, browser and computer use need Claude Desktop open[[25]](#src-claude-help) |
 | [Claude Duet](/tools/claude-duet) | Part of Claude Pro, Max or Ultra, by waitlist[[27]](#src-duet-page) | Shares your Claude plan's usage limits; background checks count[[27]](#src-duet-page) | Standalone iOS and Android app; claude.ai on a computer[[27]](#src-duet-page) |
-| [Comet](/tools/perplexity-comet) | Free; Pro $17/mo and Max $167/mo billed annually[[30]](#src-pplx-pricing); Max $200 monthly[[31]](#src-pplx-max) | Bonus credits: 4,000 on Pro, 35,000 on Max, and Max also includes 10,000 credits a month[[30]](#src-pplx-pricing)[[32]](#src-pplx-credits); Max credit charges have a monthly cap, $200 by default and adjustable up to $5,000[[32]](#src-pplx-credits); Max has the highest weekly limit on browser agent queries[[31]](#src-pplx-max). Comet Assistant in Search mode uses no credits; Work mode runs Computer and uses credits, at 100 credits to $1[[32]](#src-pplx-credits) | Mac, Windows, iOS and Android[[29]](#src-comet-page) |
+| [Comet](/tools/perplexity-comet) | Free; Pro $17/mo and Max $167/mo billed annually[[30]](#src-pplx-pricing); Max $200 monthly[[31]](#src-pplx-max) | New-subscriber bonus credits worth $40 on Pro and $350 on Max[[30]](#src-pplx-pricing) (4,000 and 35,000 credits), and Max also includes 10,000 credits a month[[32]](#src-pplx-credits); Max credit charges have a monthly cap, $200 by default and adjustable up to $5,000[[32]](#src-pplx-credits); Max has the highest weekly limit on browser agent queries[[31]](#src-pplx-max). Comet Assistant in Search mode uses no credits; Work mode runs Computer and uses credits, at 100 credits to $1[[32]](#src-pplx-credits) | Mac, Windows, iOS and Android[[29]](#src-comet-page) |
 | [Copilot Cowork](/tools/copilot-cowork) | Personal Microsoft account with Microsoft 365 Premium or Pro[[34]](#src-ms-cowork)[[38]](#src-ms-changes); Premium $19.99 a month[[36]](#src-ms-premium), Pro $99.99 a month[[39]](#src-ms-pro) | Not stated on the pages we checked | m365.cloud.microsoft, the Copilot desktop app and the Cowork mobile app[[34]](#src-ms-cowork) |
 | [Dots](/tools/openai-dots) | ChatGPT Plus ($20/mo) since Dec 2, 2026[[10]](#src-dots-plus), ChatGPT Pro from $100/mo[[11]](#src-oai-pro), or a Business Premium seat at $100/mo billed annually[[12]](#src-oai-biz); Business Standard seats can create one personal dot in supported regions, and the help center says Plus is still rolling out gradually[[9]](#src-dots-help) | Included allowance, with extended limits in the first month; dot conversations do not count toward ChatGPT limits, but Codex and Work tasks it starts do[[8]](#src-dots-news) | ChatGPT mobile (iOS, Android), desktop (including Windows) and desktop web, not mobile web[[9]](#src-dots-help); Slack and Teams[[8]](#src-dots-news) |
 | [Gemini](/tools/google-gemini) | Free of charge in the US, Canada, India, Japan, South Korea and Australia[[41]](#src-gem-free); Google does not say which plan tasks need elsewhere; Google AI Pro is $19.99/mo[[43]](#src-gem-plans) | Compute-based limits that rise with your plan; up to 15 tasks at once[[40]](#src-gem-tasks) | Gemini mobile app, the Gemini app on Mac and gemini.google.com[[40]](#src-gem-tasks) |
@@ -395,7 +395,7 @@ Starting points tied to a use case, not a ranking.
 
 ## Where official pages disagree
 
-- **Gemini tasks plans:** Google's release notes say tasks are free of charge in the US, Canada, India, Japan, South Korea and Australia[[41]](#src-gem-free). Since Dec 3, 2026 the help article lists tasks everywhere Gemini Apps are supported except the EEA, Nigeria, Switzerland and the UK, without saying which plan you need[[40]](#src-gem-tasks), while the subscriptions page lists "first access to advanced features like Tasks in Gemini (in select countries)" under Ultra[[43]](#src-gem-plans). We do not state a plan requirement outside those six countries.
+- **Gemini tasks plans:** Google's release notes say tasks are free of charge in the US, Canada, India, Japan, South Korea and Australia[[41]](#src-gem-free). Since Dec 3, 2026 the help article lists tasks everywhere Gemini Apps are supported except the EEA, Nigeria, Switzerland and the UK, without saying which plan you need[[40]](#src-gem-tasks), while the subscriptions page comes in two versions: one (since Dec 5, 2026) lists Tasks in Gemini on every plan, from limited access on Free to the most on Ultra, and the other, still served on Dec 6, 2026, lists "first access to advanced features like Tasks in Gemini (in select countries)" under Ultra; both say availability varies by country[[43]](#src-gem-plans). We do not state a plan requirement outside those six countries.
 - **Grok Bot usage multipliers:** the Grok Bot page describes Super as 3.5x and Ultra as 12x Premium usage[[13]](#src-grok-bot), while the pricing page lists Premium at 4x, Super at 15x and Ultra at 50x Plus usage[[14]](#src-grok-pricing). We quote prices only.
 - **Grok Bot platforms:** the product page offers a macOS download and mentions the app on desktop and iOS[[13]](#src-grok-bot); the docs list macOS, Windows and Linux desktop apps and iOS and Android companion apps[[16]](#src-grok-faq). We use the docs.
 - **Grok Bot computer:** the product page says every Bot has its own computer[[13]](#src-grok-bot), while the docs say the computer is assigned per user, not per Bot, and that separate Bots are not a security boundary[[16]](#src-grok-faq)[[17]](#src-grok-sec). We follow the docs.
@@ -919,13 +919,13 @@ They do not change any vendor fact or price. They shape what we flag: the repeat
 
 ## How we put this together
 
-We read each vendor's pricing page, product page, docs and help center from Nov 21 to Dec 3, 2026, wrote the comparison from those pages only, then fetched every source again to check each claim, and ran a third, independent sweep of every link and number. Where a page would not load or a claim could not be confirmed, we left it out. The community and expert sections are separate: we searched X and Reddit for posts from the last 60 days, kept only themes raised by at least two different people, linked every post, and labeled all of it as opinion. We have not used these assistants for this comparison, so there are no test results, scores or ratings here. Prices are in US dollars and exclude tax. More in our [methodology](/methodology).
+We read each vendor's pricing page, product page, docs and help center from Nov 21 to Dec 8, 2026, wrote the comparison from those pages only, then fetched every source again to check each claim, and ran a third, independent sweep of every link and number. Where a page would not load or a claim could not be confirmed, we left it out. The community and expert sections are separate: we searched X and Reddit for posts from the last 60 days, kept only themes raised by at least two different people, linked every post, and labeled all of it as opinion. We have not used these assistants for this comparison, so there are no test results, scores or ratings here. Prices are in US dollars and exclude tax. More in our [methodology](/methodology).
 
 ## FAQ
 
 ### Did you test these assistants yourself?
 
-No. This comparison is built from each vendor's own pricing pages, docs and help centers, checked Nov 21 to Dec 3, 2026. We have not run hands-on tests, and nothing here is a benchmark or a rating.
+No. This comparison is built from each vendor's own pricing pages, docs and help centers, checked Nov 21 to Dec 8, 2026. We have not run hands-on tests, and nothing here is a benchmark or a rating.
 
 ### Is any assistant favored?
 
@@ -964,7 +964,7 @@ No. No vendor paid for this guide or for placement in it. If we ever run sponsor
 9. [OpenAI help center: Getting started with your dot](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) (help.openai.com/en/articles/20001530-getting-started-with-your-dot, checked 2026-12-03)
 10. [OpenAI: Bringing dots to more people in ChatGPT (Dec 2, 2026)](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/) (openai.com/index/bringing-dots-to-more-people-in-chatgpt/, checked 2026-12-03)
 11. [OpenAI help center: ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) (help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers, checked 2026-12-03)
-12. [OpenAI: ChatGPT Business pricing](https://openai.com/business/pricing/) (openai.com/business/pricing/, checked 2026-12-03)
+12. [OpenAI: ChatGPT Business pricing](https://openai.com/business/pricing/) (openai.com/business/pricing/, checked 2026-12-05)
 13. [xAI: Grok Bot page](https://x.ai/bot) (x.ai/bot, checked 2026-11-21)
 14. [xAI: pricing](https://x.ai/pricing) (x.ai/pricing, checked 2026-11-21)
 15. [xAI docs: Grok Bot in The X Subscription](https://docs.x.ai/x-subscription/grok-bot) (docs.x.ai/x-subscription/grok-bot, checked 2026-11-21)
@@ -982,7 +982,7 @@ No. No vendor paid for this guide or for placement in it. If we ever run sponsor
 27. [Anthropic: Claude Duet product page](https://claude.com/product/claude-duet) (claude.com/product/claude-duet, checked 2026-11-26)
 28. [Anthropic: Claude Tag product page](https://claude.com/product/tag) (claude.com/product/tag, checked 2026-11-21)
 29. [Perplexity: Comet](https://www.perplexity.ai/comet) (www.perplexity.ai/comet, checked 2026-11-21)
-30. [Perplexity: pricing](https://www.perplexity.ai/hub/pricing) (www.perplexity.ai/hub/pricing, checked 2026-11-21)
+30. [Perplexity: pricing](https://www.perplexity.ai/hub/pricing) (www.perplexity.ai/hub/pricing, checked 2026-12-08)
 31. [Perplexity help center: Perplexity Max](https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max) (www.perplexity.ai/help-center/en/articles/11680686-perplexity-max, checked 2026-11-21)
 32. [Perplexity help center: How credits work on Perplexity](https://www.perplexity.ai/help-center/en/articles/13838041-how-credits-work-on-perplexity) (www.perplexity.ai/help-center/en/articles/13838041-how-credits-work-on-perplexity, checked 2026-11-21)
 33. [Perplexity help center: Control what Comet Assistant can use](https://www.perplexity.ai/help-center/comet/en/articles/12658082-control-what-comet-assistant-can-use) (www.perplexity.ai/help-center/comet/en/articles/12658082-control-what-comet-assistant-can-use, checked 2026-11-21)
@@ -995,8 +995,8 @@ No. No vendor paid for this guide or for placement in it. If we ever run sponsor
 40. [Google help center: Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507) (support.google.com/gemini/answer/17094507, checked 2026-12-03)
 41. [Google: Gemini release notes, Tasks in Gemini free of charge (Nov 17, 2026)](https://gemini.google/release-notes/) (gemini.google/release-notes/, checked 2026-12-03)
 42. [Google blog: Gemini 4 Argon comes to the Gemini app (Oct 13, 2026)](https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/) (blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/, checked 2026-11-21)
-43. [Google: Gemini subscriptions](https://gemini.google/subscriptions/) (gemini.google/subscriptions/, checked 2026-12-03)
-44. [Google help center: auto browse in Gemini in Chrome](https://support.google.com/gemini/answer/16821166) (support.google.com/gemini/answer/16821166, checked 2026-11-21)
+43. [Google: Gemini subscriptions](https://gemini.google/subscriptions/) (gemini.google/subscriptions/, checked 2026-12-06)
+44. [Google help center: auto browse in Gemini in Chrome](https://support.google.com/gemini/answer/16821166) (support.google.com/gemini/answer/16821166, checked 2026-12-08)
 45. [Amazon: Alexa+ available to everyone in the US](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us) (www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us, checked 2026-11-21)
 46. [Amazon: Alexa+ international launch (updated Oct 28, 2026)](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch) (www.aboutamazon.com/news/devices/alexa-plus-international-launch, checked 2026-11-21)
 47. [Amazon: Alexa+ plans](https://www.amazon.com/dp/B0DCCNHWV5) (www.amazon.com/dp/B0DCCNHWV5, checked 2026-11-21)
