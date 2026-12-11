@@ -1,5 +1,5 @@
 来源：https://apps.apple.com/us/app/today-personal-ai-assistant/id6760608312
-取文：2026-11-28，直接下载（美国区）；应用介绍取自 iTunes 查询接口的 description，Information 栏、In-App Purchases 与版本记录取自页面内嵌数据；2026-12-04 更新 1.29.0 条目与应用大小（iTunes 查询接口）；2026-12-06 更新 1.29.1 条目与应用大小（iTunes 查询接口）
+取文：2026-11-28，直接下载（美国区）；应用介绍取自 iTunes 查询接口的 description，Information 栏、In-App Purchases 与版本记录取自页面内嵌数据；2026-12-04 更新 1.29.0 条目与应用大小（iTunes 查询接口）；2026-12-06 更新 1.29.1 条目与应用大小（iTunes 查询接口）；2026-12-11 更新 1.30.0 条目（台/港/日/英区 iTunes 查询接口，美区当时仍为 1.29.1）
 
 Today is an AI personal assistant that understands your context, remembers what matters, and proactively helps move your day forward.
 
@@ -49,6 +49,14 @@ Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/st
 - Today Pro+ Monthly: $60.00
 
 ## Version History
+
+### 1.30.0（2026-12-11 UTC）
+
+- Customize your chat with wallpapers, matching themes, and bubble styles
+- Listen to messages with Read Aloud
+- Choose your preferred chat avatar size
+- Smoother chat animations and bug fixes
+
 
 ### 1.29.1（2026-12-06 UTC）
 
