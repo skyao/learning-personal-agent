@@ -9,27 +9,17 @@ author: "未署名"
 publisher: "Instinct（Spear Street Technology, Inc.）"
 language: en
 fidelity: 全文
-translation: 已翻译
-collectedAt: 2026-11-28
-dateNote: "首页不标日期，取收集日期（美东时间）。早期报道（TechCrunch、人人都是产品经理）链接的是 instinct.co，现在官网为 instinct.com。2026-11-28 发现原文更新：页面底部的三个入口（Try Instinct、Log in、Invite a friend）换成一个「Text Instinct」，仍指向 app.instinct.com/login；三段正文未变"
+translation: 待翻译
+collectedAt: 2026-12-11
+dateNote: "首页不标日期，取收集日期（美东时间）。早期报道（TechCrunch、人人都是产品经理）链接的是 instinct.co，现在官网为 instinct.com。2026-11-28 发现原文更新：页面底部的三个入口（Try Instinct、Log in、Invite a friend）换成一个「Text Instinct」，仍指向 app.instinct.com/login；三段正文未变。2026-12-11 发现原文整体改版：新增多渠道与 App、隐私安全、连接器三节，官网首次提 App，已按新版覆盖存档，旧译文删除"
 tags: [发布]
 products: [instinct]
 ---
 
 {{< source-info >}}
 
-**收录说明**：Instinct 目前唯一的官方介绍页，全文只有三段和入口链接；页面由脚本渲染，静态 HTML 中已有全部文字，按 HTML 整理，示例旁的小图标未收。公司没有博客、帮助中心或文档站（2026-11-05 检查 `/blog`、`/faq`、`docs.`、`help.` 均无内容），产品公告主要发在 X 上。原文存于本目录的 original.md，网站上不显示，已翻译。
+**收录说明**：Instinct 官方介绍页，直接下载静态 HTML 全文存档，图片本地化；图注在页面中重复出现两次，存档只保留一次。2026-12-11 发现首页整体改版，与 12 月 10 日宣布的独立 App 与多渠道扩张同步，已按新版覆盖原文存档，旧译文已删除，待重新翻译。/blog 仍为「No posts yet」。
 
-**内容摘要**：首页称 Instinct 是一个了解用户在做什么、什么对用户重要的个人助理；界面很简单，没有新界面，用户可以给它发短信或打电话，它能像人一样使用手机和电脑。举的例子有为新菜谱订购食材、订周末回家的火车票、买菜、给朋友送花、找周末的球场。页面上只有一个入口「Text Instinct」（指向网页工作区的登录页 app.instinct.com/login）；2026-11-05 收集时是「Try Instinct」「Log in」「Invite a friend」三个。
+**内容摘要**：新版首页称 Instinct 是了解什么对用户重要的个人助理，可交办订餐、订机票、付账单、与朋友计划旅行、改期牙医与晚餐，航班延误时主动改签接送。「Use it wherever you are」一节称除短信与电话外，还可在 Signal、Telegram、RCS 使用，或下载 iOS 与 Android 应用，未区分 Android 已发布、iOS 早期访问。「Private and secure by design」称只看用户连接的内容、购买前确认、可随时移除访问，可用 Link 或信用卡付款；连接器一节称可连接邮箱、日历、文档与购物应用。入口仍有「Text Instinct」指向 app.instinct.com/login。
 
-**保留理由**：官方对产品形态的自述：没有独立 App、通过短信和电话交互、用自己的手机和电脑执行任务。
-
----
-
-## Instinct 是一个了解你正在做什么、什么对你重要的个人助理。
-
-界面很简单：没有新的界面。你可以给它发短信或打电话。它能像你一样使用手机和电脑。
-
-它可以为新菜谱订购食材、订周末回家的火车票、订购杂货、给朋友送花，或找一个周末用的球场。
-
-- [给 Instinct 发短信（Text Instinct）](https://app.instinct.com/login)
+**保留理由**：官方产品形态自述的最新版：从「没有新界面」变为多渠道加独立 App，官网口径变化本身即时间线证据。
