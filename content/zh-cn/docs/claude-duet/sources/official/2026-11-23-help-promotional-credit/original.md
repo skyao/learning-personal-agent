@@ -1,5 +1,5 @@
 来源：https://support.claude.com/en/articles/18518702-claude-duet-promotional-credit
-取文：2026-12-07，直接下载
+取文：2026-12-10，直接下载
 
 **Update:** We've extended this promotion. It now ends on January 8, 2027 at 11:59 PM PT instead of December 31, 2026, and the total is now up to $3,500 USD instead of $3,000 USD.
 
@@ -28,9 +28,9 @@ From November 23, 2026 to January 8, 2027 at 11:59 PM PT, select eligible Claude
 
 ## What it covers
 
-- It covers most work you do in Claude Duet, including coding in its own tasks, at standard API rates.
-- On Max and Ultra, it also covers Claude Fable in Claude Duet from December 7, 2026. We're adding this in stages. If you don't have it yet, Claude Fable uses your plan limits, then usage credits if they're on. Claude Fable uses this credit faster.
-- It doesn't cover Claude Cowork sessions, Claude Code sessions that Claude Duet starts, fast mode, Claude Fable on Pro and Team, or long context that needs usage credits. Those use your plan limits and usage credits as usual.
+- It covers most work you do in Claude Duet, including coding in its own tasks, at or below standard API rates.
+- On Max and Ultra, it also covers Claude Fable in Claude Duet from December 7, 2026. It does the same on Team Premium seats from December 10, 2026. We're adding this in stages. If you don't have it yet, Claude Fable uses your plan limits, then usage credits if they're on. Claude Fable uses this credit faster.
+- It doesn't cover Claude Cowork sessions, Claude Code sessions that Claude Duet starts, fast mode, Claude Fable on Pro and on Team Standard seats, or long context that needs usage credits. Those use your plan limits and usage credits as usual.
 
 ## How it's used
 
