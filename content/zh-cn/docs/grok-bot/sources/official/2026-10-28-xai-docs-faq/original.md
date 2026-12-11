@@ -1,5 +1,5 @@
-来源：https://docs.x.ai/grok-bot/faq
-取文：2026-11-28，直接下载（站点提供的 Markdown 版本 https://docs.x.ai/grok-bot/faq.md）
+来源：https://docs.grok.com/grok-bot/faq
+取文：2026-12-10，直接下载（站点提供的 Markdown 版本 https://docs.grok.com/grok-bot/faq.md）
 
 # Frequently asked questions
 
@@ -13,17 +13,17 @@ background, keep role-specific context, and coordinate with other Bots.
 
 No. Grok (the chat app from SpaceXSI) and Grok Bot are two different apps. A
 paywall or a **Weekly SuperGrok Limit** in the Grok app is not about Grok Bot.
-Grok Bot signs in with your Cursor account. See
-[Sign in](https://docs.x.ai/grok-bot/get-started#2-sign-in).
+Grok Bot signs in with your Grok Build account. See
+[Sign in](https://docs.grok.com/grok-bot/get-started#2-sign-in).
 
 ## Where do I talk to Grok Bot?
 
 Use the Grok Bot desktop app on macOS, Windows, or Linux, or the companion app
 on iOS or Android. The same Bots and conversations sync across your signed-in
 devices. You can also chat with your Bots in
-[X Chat](https://docs.x.ai/grok-bot/chat-and-collaboration#chat-in-x-chat),
-[tag @bot on X](https://docs.x.ai/grok-bot/tag-on-x) to hand a post to your Bot, and talk to a
-[Team Bot in Slack](https://docs.x.ai/grok-bot/create-a-team-bot#add-it-to-slack).
+[X Chat](https://docs.grok.com/grok-bot/chat-and-collaboration#chat-in-x-chat),
+[tag @bot on X](https://docs.grok.com/grok-bot/tag-on-x) to hand a post to your Bot, and talk to a
+[Team Bot in Slack](https://docs.grok.com/grok-bot/create-a-team-bot#add-it-to-slack).
 
 ## Does Grok Bot keep working when my laptop is closed?
 
@@ -37,7 +37,7 @@ only if you allow it. The setting is under
 **Settings → Computer → Your computer**, labeled
 **Execution on this computer**. If no desktop is listed there yet, the same
 page shows **Execution on local computer**. By default it asks you each time.
-See [Run commands on your desktop](https://docs.x.ai/grok-bot/settings-and-notifications#run-commands-on-your-desktop).
+See [Run commands on your desktop](https://docs.grok.com/grok-bot/settings-and-notifications#run-commands-on-your-desktop).
 
 ## Do my Bots share one computer?
 
@@ -61,7 +61,7 @@ facts about you, such as your name and time zone, are shared by all your Bots.
 Shared files, browser sessions, group messages, and direct handoffs can also
 move context between them. To check what a Bot remembers, ask it: "What do you
 remember about me?" See
-[What a Bot remembers](https://docs.x.ai/grok-bot/bots#what-a-bot-remembers).
+[What a Bot remembers](https://docs.grok.com/grok-bot/bots#what-a-bot-remembers).
 
 For important decisions, ask the Bot to check the current source rather than
 relying on memory.
@@ -78,7 +78,7 @@ you the step, and you can sign in yourself on the Bot's computer. You can also
 turn on **Route traffic through this computer** in **Settings → Computer**,
 under **Your computer**, so sites see your own connection. If a site times out
 or shows a connection error instead, see
-[A website times out or won't connect](https://docs.x.ai/grok-bot/troubleshooting#a-website-times-out-or-wont-connect).
+[A website times out or won't connect](https://docs.grok.com/grok-bot/troubleshooting#a-website-times-out-or-wont-connect).
 
 Use a connector when one is available for a more structured and reliable
 integration.
@@ -87,7 +87,7 @@ integration.
 
 The answer depends on the tool, the risk of the action, and—when enforcement is
 enabled—your Auto-review rules. Sensitive or consequential actions can stop for
-approval. Bots sign in with logins from [Vault](https://docs.x.ai/grok-bot/vault), a connected
+approval. Bots sign in with logins from [Vault](https://docs.grok.com/grok-bot/vault), a connected
 password manager, or a Secure Form without seeing the values; single sign-on,
 passkeys, CAPTCHAs, and similar human-only steps use a computer takeover.
 
@@ -99,7 +99,7 @@ changing production systems.
 Approvals from work that started without you, like a routine or a message from
 another Bot, expire after about 30 minutes. Approvals in a chat you are in wait
 for you. See
-[An approval expired or is blocked](https://docs.x.ai/grok-bot/troubleshooting#an-approval-expired-or-is-blocked).
+[An approval expired or is blocked](https://docs.grok.com/grok-bot/troubleshooting#an-approval-expired-or-is-blocked).
 
 ## Can I pick the model?
 
@@ -116,29 +116,29 @@ name. Routing a task to Opus 5.5 doesn't change what it costs you per token;
 how fast you use your usage depends on the kind of work you give Grok Bot and
 how much effort each task takes.
 
-Your team's Cursor
-[model allowlist or blocklist](https://cursor.com/docs/enterprise/model-and-integration-management#model-access-control)
+Your team's
+[model allowlist or blocklist](https://docs.grok.com/build/agents-window/enterprise/model-and-integration-management#model-access-control)
 does not apply to Grok Bot. Teams with a model allowlist see this notice when
-they [enable Grok Bot](https://docs.x.ai/grok-bot/teams-and-enterprises#enabling-grok-bot-for-your-team).
+they [enable Grok Bot](https://docs.grok.com/grok-bot/teams-and-enterprises#enabling-grok-bot-for-your-team).
 Only providers on the sub-processor list can process your data, and the set of
 models changes over time. See
-[Models and data](https://docs.x.ai/grok-bot/security#models-and-data).
+[Models and data](https://docs.grok.com/grok-bot/security/data-and-privacy).
 
 ## How does Grok Bot handle data and privacy?
 
-Grok Bot uses Cursor authentication and account data settings. Training opt-out
-follows the applicable Cursor account and privacy settings.
+Grok Bot uses Grok Build authentication and account data settings. Training opt-out
+follows your account and privacy settings.
 
 Grok Bot requires cloud data storage, so Legacy Privacy Mode is not supported.
 All of your Bots can access the same cloud computer assigned to your account. See
-[Approvals, security, and privacy](https://docs.x.ai/grok-bot/approvals-security-and-privacy) for the
-full boundary and links to current Cursor security information.
+[Approvals, security, and privacy](https://docs.grok.com/grok-bot/approvals-security-and-privacy) for the
+full boundary and links to current security information.
 
 ## Do I need a separate Grok Bot subscription?
 
 No. Grok Bot comes with **Premium**, **Super**, and **Ultra** on The X
-Subscription, and with legacy **Cursor Pro**, **Pro+**, **Ultra**, and
-self-serve **Teams**. On a legacy Cursor account you can also link an
+Subscription, and with legacy Grok Build **Pro**, **Pro+**, **Ultra**, and
+self-serve **Teams**. On a legacy account you can also link an
 individual **SuperGrok**, **SuperGrok Plus**, **SuperGrok Heavy**, or
 **X Premium+** account, or sign in with a Grok account that has an assigned
 seat on a self-serve **Grok Business** plan. On Enterprise, ask your account
@@ -149,22 +149,21 @@ team.
 Availability and billing depend on the account and plan. On The X Subscription,
 where new customers start, Grok Bot is included on Premium, Super, and Ultra,
 for individuals and team seats; Plus and Free don't include it. There, Grok Bot
-draws from the same weekly usage pool as Cursor and the Grok apps, and prepaid
+draws from the same weekly usage pool as Grok Build and the Grok apps, and prepaid
 credit covers usage past the pool. Super and Ultra include larger weekly pools
 than Premium. Check usage under **Usage** at
 [grok.com/dashboard](https://grok.com/dashboard).
 
-On a legacy Cursor plan, Grok Bot is included with every paid individual plan
-and with Cursor Teams, and you can link an individual SuperGrok, SuperGrok Plus,
+On a legacy Grok Build plan, Grok Bot is included with every paid individual plan
+and with Teams, and you can link an individual SuperGrok, SuperGrok Plus,
 SuperGrok Heavy, or X Premium+ subscription. **Pro** includes weekly usage,
 **Pro+** generous weekly usage, and **Ultra** the highest weekly usage. When the
 **Weekly usage limit** runs out, extra usage continues as **On-demand usage**
-if on-demand is enabled, billed through Cursor. Grok Bot usage is metered on
-your Cursor account, not on Grok or X, and macOS and iOS share the same usage.
+if on-demand is enabled, billed through Grok Build. Grok Bot usage is metered on
+your Grok Build account, not on Grok or X, and macOS and iOS share the same usage.
 
-See [Grok Bot on The X Subscription](https://docs.x.ai/x-subscription/grok-bot) and
-[Plans and billing](https://grok.com/help/grok-bot/plans). Enterprise
-customers should contact their Cursor account team.
+See [Grok Bot on The X Subscription](https://docs.grok.com/x-subscription/grok-bot). Enterprise
+customers should contact their account team.
 
 ## Which Grok plans can I link?
 
@@ -176,33 +175,32 @@ Grok account that holds the seat. Grok Bot usage matches the license on your
 seat: a **SuperGrok** license gets SuperGrok usage, and a **SuperGrok Heavy**
 license gets SuperGrok Heavy usage. If an admin removes your seat, Grok Bot
 access from the seat ends. On The X Subscription there's nothing to link: Grok
-Bot draws from your plan's shared weekly pool. See
-[Link SuperGrok for Grok Bot](https://grok.com/help/grok-bot/supergrok).
+Bot draws from your plan's shared weekly pool.
 
-If you see an error that the Grok account is already linked to another Cursor
+If you see an error that the Grok account is already linked to another Grok Build
 account, or you still don't have access after signing in with the right Grok
-account, [contact support](https://docs.x.ai/grok-bot/troubleshooting#before-contacting-support)
-with your Cursor account email and the Grok account email.
+account, [contact support](https://docs.grok.com/grok-bot/troubleshooting#before-contacting-support)
+with your Grok Build account email and the Grok account email.
 
-## I don't see Link Grok Account.
+## I don't see link Grok account.
 
-**Link Grok Account** is on the **Get Started with Grok Bot** page at
-[cursor.com/bot/onboarding](https://cursor.com/bot/onboarding), and on the
+**Link Grok Account** is on the
+[**Get Started with Grok Bot**](https://cursor.com/bot/onboarding) page, and on the
 phone's paywall screen. If you already have access, open
 **Settings → Usage & billing** and look under **Manage plan** for
 **Get access with Grok**. It appears only when linking would raise your usage.
 
-## I linked SuperGrok to the wrong Cursor account. Can I unlink it?
+## I linked SuperGrok to the wrong Grok Build account. Can I unlink it?
 
 No. A link is permanent, and you cannot move it yourself.
-[Contact support](https://docs.x.ai/grok-bot/troubleshooting#before-contacting-support) with the
+[Contact support](https://docs.grok.com/grok-bot/troubleshooting#before-contacting-support) with the
 account that got the link and the account that should have it. Linking is a
-usage grant, not a Cursor plan, so it doesn't change or cancel the Cursor plan
+usage grant, not a Grok Build plan, so it doesn't change or cancel the plan
 on either account.
 
-## Do a Cursor plan and SuperGrok add together?
+## Do a Grok Build plan and SuperGrok add together?
 
-No. On a legacy Cursor account, Grok Bot uses whichever one grants more weekly
+No. On a legacy account, Grok Bot uses whichever one grants more weekly
 usage. Legacy **Pro**, **SuperGrok**, and **X Premium+** are the same tier,
 **Pro+** matches **SuperGrok Plus**, and **Ultra** matches **SuperGrok Heavy**.
 A Grok Business seat works the same way as a SuperGrok link. For more usage,
@@ -215,7 +213,7 @@ If you upgrade SuperGrok after linking, allow up to 24 hours for the
 ## Why doesn't my SuperGrok limit match my Grok Bot usage?
 
 They are two separate meters for two products. Grok Bot usage lives on your
-Cursor account. See it in Grok Bot under **Settings → Usage & billing**, not in
+Grok Build account. See it in Grok Bot under **Settings → Usage & billing**, not in
 the Grok app.
 
 ## How do I stop charges after my weekly usage runs out?
@@ -223,9 +221,9 @@ the Grok app.
 On The X Subscription, leave Auto Top-up off or set a monthly additional usage
 limit under **Additional usage credits** at
 [grok.com/dashboard/billing](https://grok.com/dashboard/billing). On a legacy
-Cursor plan, turn off on-demand or set a cap: in Grok Bot, open
+Grok Build plan, turn off on-demand or set a cap: in Grok Bot, open
 **Settings → Usage & billing → On-demand monthly limit**, or on the web go to
-[cursor.com/dashboard](https://cursor.com/dashboard) and set **Monthly Limit**
+your [dashboard](https://grok.com/dashboard) and set **Monthly Limit**
 under **Spending**. The cap does not stop a Bot in the middle of a run, so a
 running task can go a little past it. If on-demand is off, Grok Bot stops when
 weekly usage runs out and resumes when weekly usage resets.
@@ -248,38 +246,38 @@ again. On a paid plan or Teams seat, the trial ends on its own.
 
 An App Store free trial started in the iOS app is different: Apple runs it, and
 it turns into a paid Apple subscription unless you cancel first. See
-[Manage or cancel a phone subscription](https://docs.x.ai/grok-bot/mobile#manage-or-cancel-a-phone-subscription).
+[Manage or cancel a phone subscription](https://docs.grok.com/grok-bot/mobile#manage-or-cancel-a-phone-subscription).
 
 ## How do refunds work for Grok Bot?
 
 Grok Bot does not have a separate subscription, so it does not have a separate
 refund path. On The X Subscription, refunds follow
-[Invoices and refunds](https://docs.x.ai/x-subscription/invoices-and-refunds), and prepaid
-credit you've already spent isn't refundable. On a legacy Cursor plan,
-subscription refunds follow Cursor's
-[Refunds](https://cursor.com/help/account-and-billing/refunds) policy;
+[Invoices and refunds](https://docs.grok.com/x-subscription/invoices-and-refunds), and prepaid
+credit you've already spent isn't refundable. On a legacy Grok Build plan,
+subscription refunds follow the
+[Refunds](https://docs.grok.com/x-subscription/invoices-and-refunds) policy;
 on-demand usage Grok Bot has already consumed and mid-cycle downgrades with
 usage are not refundable. Apple or Google handles refunds for store purchases.
-SuperGrok and X Premium+ are billed by SpaceXSI or X, not Cursor; see the
-[Grok FAQ](https://docs.x.ai/grok/faq#can-i-get-a-refund-for-my-grok-or-supergrok-subscription)
+SuperGrok and X Premium+ are billed by SpaceXSI or X, not Grok Build; see the
+[Grok FAQ](https://docs.grok.com/grok/faq#can-i-get-a-refund-for-my-grok-or-supergrok-subscription)
 for SuperGrok, and contact X for X Premium+.
 
 ## Is Grok Bot available to teams and enterprises?
 
-Yes. On a self-serve Cursor Teams plan, every member gets Grok Bot on their
-Cursor account, without a Premium seat or an admin request, and on legacy Teams
+Yes. On a self-serve Grok Build Teams plan, every member gets Grok Bot on their
+account, without a Premium seat or an admin request, and on legacy Teams
 plans on-demand usage is enabled by default. On a team on The X Subscription,
-every paid seat (Premium, Super, or Ultra) includes it. On Cursor Enterprise,
-an admin enables Grok Bot for the team; contact your Cursor account team.
+every paid seat (Premium, Super, or Ultra) includes it. On Grok Build Enterprise,
+an admin enables Grok Bot for the team; contact your account team.
 Request-based Teams plans and Enterprise seats do not take a personal SuperGrok
 link. See
-[Grok Bot for teams and enterprises](https://docs.x.ai/grok-bot/teams-and-enterprises).
+[Grok Bot for teams and enterprises](https://docs.grok.com/grok-bot/teams-and-enterprises).
 
 ## Can I change the email on my account?
 
-No. The email on a Cursor account cannot change. To use a different email, make
+No. Your account's email cannot change. To use a different email, make
 a new account. See
-[Change your email address](https://cursor.com/help/account-and-billing/change-email).
+[Change your email address](https://docs.grok.com/build/agents-window/help/account-and-billing/change-email).
 
 ## Can I dictate or talk to a Bot?
 
@@ -290,7 +288,7 @@ Android. Bots can also send a **voice memo** you can play in the transcript.
 
 ## What keyboard shortcuts does the desktop app have?
 
-See [Keyboard shortcuts](https://docs.x.ai/grok-bot/chat-and-collaboration#keyboard-shortcuts).
+See [Keyboard shortcuts](https://docs.grok.com/grok-bot/chat-and-collaboration#keyboard-shortcuts).
 Dictate uses `Cmd/Ctrl+D`. Settings uses `Cmd/Ctrl+,`. **Start voice chat** is
 a button and has no keybinding.
 
@@ -324,7 +322,7 @@ On desktop, open the account menu and choose **Switch account** or
 * Android 9 or later
 
 The iOS app also runs on iPad with iPadOS 18 or later. Get the desktop app from
-the Grok Bot page at [cursor.com/dashboard/bot](https://cursor.com/dashboard/bot).
+the [Grok Bot dashboard](https://grok.com/dashboard/grok-bot).
 
 ## What is the difference between a skill and a routine?
 
@@ -352,41 +350,41 @@ limits template sharing, the app doesn't offer **Create a copy**.
 The link exposes the Bot's configuration. Strip secrets and anything
 confidential before you share. Adding a Team Bot accepts the
 [third-party bot terms](https://x.ai/legal/bot-sharing-terms). See
-[Share a Bot](https://docs.x.ai/grok-bot/bots#share-a-bot).
+[Share a Bot](https://docs.grok.com/grok-bot/bots#share-a-bot).
 
 To give the team one Bot they all talk to, rather than a copy each person
-customizes, publish a [Team Bot](https://docs.x.ai/grok-bot/team-bots).
+customizes, publish a [Team Bot](https://docs.grok.com/grok-bot/team-bots).
 
 ## What happens if I delete a Bot?
 
 Deletion removes the Bot's active profile, conversation, and routines from Grok
 Bot. Because Bots share a computer, files and logins on that computer may
-remain. Backend retention follows the applicable Cursor terms. Hide the Bot
+remain. Backend retention follows Grok Build's terms. Hide the Bot
 instead if you may need its work later.
 
 ## How do I delete my Grok Bot account?
 
-Grok Bot uses your Cursor account, so deleting it deletes the Cursor account.
+Grok Bot uses your Grok Build account, so deleting one deletes both.
 Deletion is self-serve and permanent. Signing out of Grok Bot or uninstalling
 the app leaves the account in place, and there is no way to delete Grok Bot
-without deleting your Cursor account.
+without deleting your Grok Build account.
 
 * **On iPhone or Android:** tap your account avatar to open **Settings**, tap
   your account, then tap **Delete Account** and confirm. In the browser page
   that opens, sign in, type **Delete**, and confirm again.
 * **On desktop or the web:** cancel your subscription first if it is active.
-  Then go to [cursor.com/dashboard](https://cursor.com/dashboard), open
+  Then go to your [dashboard](https://grok.com/dashboard), open
   **Settings**, find **Delete Account** in **More**, choose **Delete**, and
   confirm. Desktop Grok Bot can sign you out, but it doesn't delete the
   account.
 
-Deletion removes your Cursor account and Grok Bot access; Grok Bot agents,
-chats, computers, and connected apps; and Cursor chat history and settings.
+Deletion removes your Grok Build account and Grok Bot access; Grok Bot agents,
+chats, computers, and connected apps; and Grok Build chat history and settings.
 All data is removed within 30 days. Files on your own computer stay there. An
 App Store or Google Play subscription, a linked SuperGrok subscription, and a
 linked X Premium+ subscription are separate: cancel each with Apple, Google,
 Grok, or X if you no longer want it.
 
-On cursor.com, **Delete Account** appears for personal accounts. If you are on
-a Cursor Teams or Enterprise seat, ask a team admin or
-[contact support](https://docs.x.ai/grok-bot/troubleshooting#before-contacting-support).
+On [the web](https://cursor.com), **Delete Account** appears for personal accounts. If you are on
+a Teams or Enterprise seat, ask a team admin or
+[contact support](https://docs.grok.com/grok-bot/troubleshooting#before-contacting-support).

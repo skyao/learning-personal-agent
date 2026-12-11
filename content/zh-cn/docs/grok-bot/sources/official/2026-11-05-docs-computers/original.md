@@ -1,18 +1,18 @@
-来源：https://docs.x.ai/grok-bot/computers
-取文：2026-11-28，直接下载（站点提供的 Markdown 版本 https://docs.x.ai/grok-bot/computers.md）
+来源：https://docs.grok.com/grok-bot/computers
+取文：2026-12-10，直接下载（站点提供的 Markdown 版本 https://docs.grok.com/grok-bot/computers.md）
 
 # Manage Grok Bot computers
 
 Each member of your team gets one hosted computer where every Bot they run does
 its work. **Manage Member Computers and Data**, under **Security & Compliance**
-on the [Grok Bot page of the Cursor dashboard](https://cursor.com/dashboard/bot),
+on the [Grok Bot page of the dashboard](https://grok.com/dashboard/grok-bot),
 lets admins recreate or terminate computers across many members at once,
 [delete computers along with their data](#delete-vms-and-data), or
 [delete all of a member's Grok Bot data](#delete-all-grok-bot-data).
 **Retention Period for Computers**, under **Data Retention**,
 [deletes inactive computers](#delete-inactive-computers-automatically) for you.
 For the rest of the admin controls, see
-[Grok Bot for teams and enterprises](https://docs.x.ai/grok-bot/teams-and-enterprises).
+[Grok Bot for teams and enterprises](https://docs.grok.com/grok-bot/teams-and-enterprises).
 
 **Manage Member Computers and Data is Enterprise only**. Organization admins
 and Enterprise team admins can use it. Members never see this control. Team
@@ -28,7 +28,7 @@ the new computer.
 
 | Action | What happens | When to use it |
 | --- | --- | --- |
-| **Recreate** | Builds a replacement computer on the latest image and runs [Team Setup Scripts](https://docs.x.ai/grok-bot/private-networks). The current computer stays available until the replacement is ready, then Grok Bot switches over. A Bot that is mid-turn pauses at a safe point and resumes on the new computer. If it cannot pause in time, that member's recreate is not started and shows as failed. | Roll out a new image or an updated Team Setup manifest to many members at once. [Network policy](https://docs.x.ai/grok-bot/security#network-policy) changes reach computers without a recreate. |
+| **Recreate** | Builds a replacement computer on the latest image and runs [Team Setup Scripts](https://docs.grok.com/grok-bot/private-networks). The current computer stays available until the replacement is ready, then Grok Bot switches over. A Bot that is mid-turn pauses at a safe point and resumes on the new computer. If it cannot pause in time, that member's recreate is not started and shows as failed. | Roll out a new image or Team Setup manifest to many members at once. Running computers need **Restart all VMs** for [network policy](https://docs.grok.com/grok-bot/security/network-and-connectivity#when-changes-take-effect) changes. |
 | **Terminate** | Deletes the member's computer, running or hibernated. Running work stops. The computer does not restart on its own; the member's next message starts a fresh one on the same durable disk. | End a member's current work, or clear a computer that is stuck. Terminating does not remove access; see the [FAQ](#faq). |
 
 ## Delete VMs and data
@@ -38,25 +38,25 @@ Bots and conversations stay, and their next message starts an empty computer.
 
 * **At most 1,000 members** per operation.
 * **It can't be undone.** Each operation is recorded in the
-  [Audit Log](https://cursor.com/dashboard/audit-log).
+  [Audit Log](https://grok.com/dashboard/audit-logs).
 
 ## Delete all Grok Bot data
 
 **Delete All Grok Bot Data** permanently deletes a member's Bots,
 conversations, memory, routines, and computer across every team they belong to.
 That includes Team Bots that teammates use, connected apps, email inboxes,
-and files. Their Cursor account stays, and they stay on the team and start
+and files. Their account stays, and they stay on the team and start
 fresh the next time they use Grok Bot.
 
 * **At most 100 members** per operation.
 * **It can't be undone.** Each operation is recorded in the
-  [Audit Log](https://cursor.com/dashboard/audit-log).
+  [Audit Log](https://grok.com/dashboard/audit-logs).
 
 ## Run an operation
 
-### Open Manage Member Computers and Data
+### Open manage member computers and data
 
-Go to [Grok Bot in the Cursor dashboard](https://cursor.com/dashboard/bot), find
+Go to [Grok Bot in the dashboard](https://grok.com/dashboard/grok-bot), find
 **Manage Member Computers and Data** under **Security & Compliance**, and select
 **Manage**.
 
@@ -86,7 +86,7 @@ and each member's row shows its status. When the operation finishes, select
 
 ## How an operation runs
 
-* **It runs on Cursor's side.** Closing the dialog or the browser does not stop
+* **It runs server-side.** Closing the dialog or the browser does not stop
   it. Reopen **Manage** in the same browser to pick the progress back up.
 * **Large operations take a while.** Members are processed in batches, and each
   recreate waits for the replacement computer to be ready before it counts as
@@ -115,7 +115,7 @@ operation started from either place blocks the other until it finishes.
 
 The API needs an Organization API key with the `admin:*` scope. For the
 endpoints, request fields, and error codes, see
-[Grok Bot computers](https://cursor.com/docs/account/organizations/organization-admin-api#grok-bot-computers)
+[Grok Bot computers](https://docs.grok.com/build/agents-window/account/organizations/organization-admin-api#grok-bot-computers)
 in the Organization API reference.
 
 ## Skipped and failed members
@@ -127,11 +127,11 @@ A finished operation lists a result for every member you selected.
 | **Skipped**, No VM | The member had no running or hibernated computer. | Nothing. |
 | **Skipped**, Action could not be completed | The member left the team or has never signed in, or their account changed while the operation was queued. | Nothing. |
 | **Failed**, Another recreation is in progress | The member's computer is already being recreated, by an update or another admin. | Wait for it to finish, then run again for this member. |
-| **Failed**, VM scan incomplete | Cursor could not confirm the state of the member's computer, so it made no change. | Run the operation again in a few minutes. |
+| **Failed**, VM scan incomplete | Grok Build couldn't confirm the state of the member's computer, so it made no change. | Run the operation again in a few minutes. |
 | **Failed**, Another deletion is in progress | This member's Grok Bot data is already being deleted. | Wait for it to finish. |
-| **Failed**, Grok Bot data could not be deleted | The deletion did not finish. | Run the operation again. If it fails twice, [contact support](https://grok.com/help/grok-bot/get-help). |
-| **Failed**, Action could not be completed | The recreate or terminate did not finish. For a recreate, a Bot on the member's computer may have been unable to pause in time, and the member keeps their current computer. | Run the operation again for the affected members, once their Bots are idle if you can. If it fails twice, [contact support](https://grok.com/help/grok-bot/get-help) with the member's email and the time of the operation. |
-| **Failed**, Recreation status unavailable | Cursor could not tell whether a recreate was already running on the member's computer, so it made no change. | Run the operation again in a few minutes. |
+| **Failed**, Grok Bot data could not be deleted | The deletion did not finish. | Run the operation again. If it fails twice, [contact support](https://docs.grok.com/grok-bot/troubleshooting#before-contacting-support). |
+| **Failed**, Action could not be completed | The recreate or terminate did not finish. For a recreate, a Bot on the member's computer may have been unable to pause in time, and the member keeps their current computer. | Run the operation again for the affected members, once their Bots are idle if you can. If it fails twice, [contact support](https://docs.grok.com/grok-bot/troubleshooting#before-contacting-support) with the member's email and the time of the operation. |
+| **Failed**, Recreation status unavailable | Grok Build couldn't tell whether a recreate was already running on the member's computer, so it made no change. | Run the operation again in a few minutes. |
 
 ## Restart after a settings change
 
@@ -151,7 +151,7 @@ A hibernated computer stays around until someone deletes it, even when the
 member has moved on or stopped using Grok Bot. **Retention Period for
 Computers**, under **Data Retention** on the same dashboard page, does that
 cleanup for you. When nobody has messaged any of a member's Bots for the period
-you choose, Cursor deletes their computer and its durable disk the next time it
+you choose, Grok Build deletes their computer and its durable disk the next time it
 is asleep. Messages count from the app or Slack, whether the member or a
 teammate sends them. Routines and other work a Bot starts on its own don't
 count. Sending a message restarts the count.
@@ -169,7 +169,7 @@ confirmation first.
   to, so it follows the shortest period set by any of their Enterprise teams.
 
 Each deletion is recorded in the
-[Audit Log](https://cursor.com/dashboard/audit-log). Turning the setting off
+[Audit Log](https://grok.com/dashboard/audit-logs). Turning the setting off
 stops further deletions.
 
 ## What members see
@@ -200,11 +200,11 @@ work. Their next message starts a fresh computer on the same durable disk, with
 their Bots, files, and logins. To remove access, remove the member from the
 team or turn off their access with **Manage Group Access**, and revoke their
 sessions in your identity provider. See
-[Enable Grok Bot](https://docs.x.ai/grok-bot/teams-and-enterprises#enable-grok-bot).
+[Enable Grok Bot](https://docs.grok.com/grok-bot/teams-and-enterprises#enable-grok-bot).
 
 ### Can automatic deletion interrupt a Bot that is still working?
 
-No. Cursor only deletes a computer that is asleep. A computer that is awake,
+No. It only deletes a computer that is asleep. A computer that is awake,
 because a Bot is working or the member is using Grok Bot, is never deleted by
 this setting, even when the member's Bots have gone the whole period without a
 message.

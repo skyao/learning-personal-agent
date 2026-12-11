@@ -1,10 +1,10 @@
 来源：https://docs.grok.com/grok-bot/private-networks
-取文：2026-11-30，直接下载（站点提供的 Markdown 版本 https://docs.grok.com/grok-bot/private-networks.md）
+取文：2026-12-10，直接下载（站点提供的 Markdown 版本 https://docs.grok.com/grok-bot/private-networks.md）
 
 # Connect to private networks
 
-Grok Bot computers run in Cursor's cloud and reach the internet through
-[shared static egress IP addresses](https://docs.grok.com/grok-bot/security#static-egress-ips).
+Grok Bot computers run in the cloud and reach the internet through
+[shared static egress IP addresses](https://docs.grok.com/grok-bot/security/network-and-connectivity#where-traffic-comes-from).
 If the systems your Bots need live on a private network, connect your company
 tailnet with Tailscale, route traffic through a member's desktop, or install
 your organization's networking client on every team computer through **Team
@@ -12,7 +12,7 @@ Setup Scripts**.
 
 > **Team Setup Scripts is Enterprise only.** It does not appear on other plans.
 > **Network Controls is also Enterprise only.** That
-> [network policy](https://docs.grok.com/grok-bot/security#network-policy) is a separate layer that
+> [network policy](https://docs.grok.com/grok-bot/security/network-and-connectivity#network-access) is a separate layer that
 > still applies; private network reach does not replace your destination
 > allowlist.
 
@@ -114,22 +114,22 @@ the whole team with **Always on** or **Always off** from
 
 ### Install a networking client with team setup
 
-This is a pattern you run, not a Cursor-managed network mode. Cursor provides
-the hook: Team Setup Scripts runs your install scripts on every team computer. You own
+This is a pattern you run, not a managed network mode. The hook is Team Setup
+Scripts, which runs your install scripts on every team computer. You own
 the rest: installing the client, configuring it, authenticating computers,
-maintaining access rules, and keeping up with your vendor's changes. Cursor
+maintaining access rules, and keeping up with your vendor's changes. It
 installs nothing by default, does not operate or monitor your network client, and
 the dashboard shows no client status. Your vendor's documentation is the source
-of truth for installing and configuring their software; this page covers the
-Cursor side.
+of truth for installing and configuring their software; this page covers Team
+Setup Scripts.
 
 ## Before you start
 
 * You are a team admin on the Enterprise plan. **Team Setup Scripts is
   Enterprise only** and does not appear on other plans.
-* Your networking client runs on Debian-based Linux and can be installed and
-  started from a shell script. Team computers run Linux, and scripts run as the
-  computer user with `sudo` available.
+* Your networking client runs on Debian-based Linux and installs from a shell
+  script. Scripts can run privileged commands even when **Allow Sudo on Bot
+  Computers** is off.
 * Your network has a way in for that client: a gateway, exit node, or tunnel
   connector inside the VPC or intranet you want to reach, per your vendor's
   architecture.
@@ -148,8 +148,9 @@ the group's Grok Bot tab instead; see
 [Group settings](https://docs.grok.com/grok-bot/teams-and-enterprises#group-settings). Group
 manifests follow the same rules as the ones below.
 
-* Scripts run as the computer user on every team computer; use `sudo` for
-  privileged installs.
+* Setup and Check Scripts run as the non-root computer user with passwordless
+  `sudo` when **Allow Sudo on Bot Computers** is on, and directly as `root`
+  when it is off (while Bots run without `sudo`).
 * They run when a computer starts, and on a periodic refresh, roughly daily,
   while it runs.
 * If a Check Script is present and exits 0, the Setup Script is skipped; use it
@@ -194,13 +195,11 @@ editor. The manifest has this structure:
 }
 ```
 
-> Do not paste secret values into scripts. Setup scripts run as the computer
-> user on every team computer, and manifests are plain text applied to your
-> whole fleet. If a script needs an auth key, token, or other credential, store
-> it as a [Team Secret](https://docs.grok.com/grok-bot/teams-and-enterprises#team-secrets) and read
-> it from the environment, for example `"$MY_AUTH_KEY"`. Where your vendor
-> supports it, prefer having members authenticate interactively in the
-> computer's browser, where your identity provider's policies apply.
+> Do not paste secret values into scripts; manifests are plain text applied to
+> your whole fleet. Store auth keys or tokens as
+> [Team Secrets](https://docs.grok.com/grok-bot/teams-and-enterprises#team-secrets) and read them
+> from the environment, such as `"$MY_AUTH_KEY"`. Where supported, prefer
+> interactive browser login so your identity provider's policies apply.
 
 ## Set up your networking client
 
@@ -338,7 +337,7 @@ Setup steps; validate yours on a pilot computer before rolling out.
 
 ## Work with the network policy
 
-The Grok Bot [network policy](https://docs.grok.com/grok-bot/security#network-policy) is a separate
+The Grok Bot [network policy](https://docs.grok.com/grok-bot/security/network-and-connectivity#network-access) is a separate
 layer that controls which destinations team computers may reach.
 If your team uses **Team allowlist only**, add the destinations your networking
 client needs, such as coordination servers, relays, and gateways, from your
@@ -353,12 +352,12 @@ databases, or other TCP services.
 
 ## Limitations
 
-* Team Setup is a pattern you operate, not a Cursor-managed network mode.
-  Cursor does not install, operate, or monitor your networking client, and
+* Team Setup is a pattern you operate, not a managed network mode.
+  Grok Build does not install, operate, or monitor your networking client, and
   support for the client itself comes from your vendor.
-* Regular internet traffic still egresses through Cursor's shared static IP
-  ranges unless you route it through your own network. Dedicated per-customer
-  egress IPs are not available.
+* Internet traffic uses static IP ranges unless routed through your network.
+  Dedicated egress IPs are available on Enterprise via your SpaceXSI account
+  team.
 * There is no fleet view of script results today. Verify a pilot computer before
   rolling out team-wide.
 * This is not the Cloud Agents setup. The Cloud Agents docs have their own
@@ -399,8 +398,8 @@ it from the desktop app.
 For traffic routed through your network, yes. Traffic to your private network
 arrives from inside your network, via your exit node, gateway, or tunnel
 connector. With [Connect Tailscale](#connect-tailscale), traffic to your tailnet
-comes from the member's Grok Bot device. Everything else continues to egress
-from Cursor's shared static ranges.
+comes from the member's Grok Bot device. Everything else egresses from the
+shared static ranges.
 
 ### We use a strict network allowlist. Will our client work?
 
