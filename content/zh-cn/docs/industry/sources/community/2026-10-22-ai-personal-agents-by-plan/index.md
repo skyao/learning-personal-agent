@@ -8,7 +8,7 @@ author: "Rick Finch"
 publisher: "Toolcolumn"
 language: en
 fidelity: 全文
-translation: 待翻译
+translation: 已翻译
 collectedAt: 2026-12-11
 tags: [开放与价格]
 products: [dots, muse, grok-bot, claude-duet, gemini-spark, manus-cue]
@@ -18,7 +18,7 @@ dateNote: "2026-10-22 发布、2026-12-03 更新；表中各产品价格核查�
 
 {{< source-info >}}
 
-**收录说明**：直接下载后用 extract.py 抽取；去掉了站内导航、目录占位、广告与文末相关阅读及分享按钮；站内相对链接已改为绝对地址。页面为案头整理，编辑 Rick Finch，标注价格核查日期；未见实测过程。**2026-12-11 发现原文更新至 12 月 11 日版，已按新版覆盖原文存档，旧译文已删除，待重新翻译。**Perplexity Teammates 与 Hermes Agent 两节在 12 月 3 日版存档中已有，非本轮新增；本轮新增 Gemini Minis 一节。
+**收录说明**：直接下载后用 extract.py 抽取；去掉了站内导航、目录占位、广告与文末相关阅读及分享按钮；站内相对链接已改为绝对地址。页面为案头整理，编辑 Rick Finch，标注价格核查日期；未见实测过程。**2026-12-11 发现原文更新至 12 月 11 日版，已按新版覆盖原文存档，旧译文已删除，已重新翻译。**Perplexity Teammates 与 Hermes Agent 两节在 12 月 3 日版存档中已有，非本轮新增；本轮新增 Gemini Minis 一节。
 
 **内容摘要**：文章按订阅套餐对照个人智能体：ChatGPT Dots 全球随 Plus（每月 20 美元）、Pro 与 Business 提供，含欧洲；Claude Duet 在 153 国免候补随 Pro（每月 20 美元、年付 17 美元）、Max、Ultra 与 Team 提供，欧洲除外；Tasks in Gemini 随 Google AI Pro（每月 19.99 美元）与 Ultra 提供，欧洲与尼日利亚除外；Grok Bot 随 The X Subscription Premium 及以上提供，表内起价每月 25 美元；Perplexity Teammates 需个人版 Max（每月 200 美元）；Meta Muse 有永久免费档与每月 20、100 美元两档，Manus Cue 邀请内测期间免费。各产品价格核查日期标为 2026 年 12 月 11 日（Cue 为 11-26）。12 月 11 日版新增：Dots「Email your dot」12-08 起在 Pro/Business 全球推送；Duet 表内注明 12-17 自动启用；新增 Google Gemini Minis（Workspace 域名、排除个人 Google One）一节；Tasks 限额补至多 15 个任务、50 个排程与美国大学生一年免费 AI Pro。
 
@@ -32,25 +32,25 @@ dateNote: "2026-10-22 发布、2026-12-03 更新；表中各产品价格核查�
 
 编辑：[Rick Finch](https://www.toolcolumn.com/about#editor)
 
-·更新于 2026 年 12 月 10 日·27 个官方来源
+·更新于 2026 年 12 月 11 日·29 个官方来源
 
 工具定价
 
-![](https://files.toolcolumn.com/media/chatgpt-256x256.png?v=2026-04-14T08%3A17%3A40.746Z)
+![](images/img-01-49317c.png)
 
 ## ChatGPT Dots
 
 每月 20 美元起
 
-价格核查于 2026 年 12 月 10 日
+价格核查于 2026 年 12 月 11 日
 
 [查看 ChatGPT Dots 的套餐与限额](https://www.toolcolumn.com/tools/chatgpt-dots)
 
 简而言之
 
-你今天能用的个人智能体，大体取决于你已经在付费的订阅。[**ChatGPT Dots**](https://www.toolcolumn.com/tools/chatgpt-dots) 全球随 ChatGPT Plus（每月 20 美元）、Pro 和 Business 提供（含欧洲经济区（EEA）、英国和瑞士）；[**Claude Duet**](https://www.toolcolumn.com/learn/what-is-claude-duet) 在 153 个国家（欧洲以外）免候补包含在 Claude Pro（每月 20 美元，年付 17 美元）、Max、Ultra 和 Team 中；**Tasks in Gemini** 在欧洲和尼日利亚以外随 Google AI Pro（每月 19.99 美元）提供；**Grok Bot** 自 X Subscription Premium（每月 30 美元）起提供；**Perplexity Teammates** 需要个人版 Max（每月 200 美元）。只有 **Meta Muse** 在每月 20/100 美元套餐之外提供永久免费档，而 **Manus Cue** 在仅限邀请的抢先体验期间免费。
+你今天能用的个人智能体，大体取决于你已经在付费的订阅。[**ChatGPT Dots**](https://www.toolcolumn.com/tools/chatgpt-dots) 全球随 ChatGPT Plus（每月 20 美元）、Pro 和 Business 提供（含欧洲经济区（EEA）、英国和瑞士）；[**Claude Duet**](https://www.toolcolumn.com/learn/what-is-claude-duet) 在 153 个国家（EEA、英国和瑞士以外）免候补包含在 Claude Pro（每月 20 美元，年付 17 美元）、Max、Ultra 和 Team 中；**Tasks in Gemini** 在 EEA、英国、瑞士和尼日利亚以外随 Google AI Pro（每月 19.99 美元）提供；**Grok Bot** 自 X Subscription Premium（每月 30 美元）起提供；**Perplexity Teammates** 需要个人版 Max（每月 200 美元）。只有 **Meta Muse** 在每月 20/100 美元套餐之外提供永久免费档，而 **Manus Cue** 在仅限邀请的抢先体验期间免费。
 
-本页内容 6
+本页内容 7
 
 套餐与价格
 
@@ -60,14 +60,14 @@ dateNote: "2026-10-22 发布、2026-12-03 更新；表中各产品价格核查�
 
 | 产品 | 免费档 | 最便宜的付费套餐 | 顶级套餐 | 上次核查 |
 | --- | --- | --- | --- | --- |
-| [ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots) | 无免费套餐 | 每月 20 美元起[ChatGPT Plus 和 Pro 套餐的访问权限](https://www.toolcolumn.com/tools/chatgpt-dots) | — | 价格核查于 2026 年 12 月 10 日 |
-| [Meta Muse](https://www.toolcolumn.com/tools/meta-muse) | 免费会刷新的使用限额；Meta 不公布额度。 | 每月 20 美元 + 用量 Power 每周 5 亿 Muse tokens 和每天 10 次电话。 | 每月 100 美元 + 用量 Maximum | 价格核查于 2026 年 12 月 10 日 |
-| [Grok Bot](https://www.toolcolumn.com/tools/grok-bot) | 无免费套餐 | 每月 25 美元起[The X Subscription Premium 及以上](https://www.toolcolumn.com/tools/grok-bot) | — | 价格核查于 2026 年 12 月 10 日 |
-| [Claude Duet](https://www.toolcolumn.com/tools/claude-duet) | 无免费套餐 | 每月 17 美元起[Claude Pro、Max、Ultra 或 Team 套餐的访问权限](https://www.toolcolumn.com/tools/claude-duet) | — | 价格核查于 2026 年 12 月 10 日 |
+| [ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots) | 无免费套餐 | 每月 20 美元起[ChatGPT Plus 和 Pro 套餐的访问权限](https://www.toolcolumn.com/tools/chatgpt-dots) | — | 价格核查于 2026 年 12 月 11 日 |
+| [Meta Muse](https://www.toolcolumn.com/tools/meta-muse) | 免费会刷新的使用限额；Meta 不公布额度。 | 每月 20 美元 + 用量 Power 每周 5 亿 Muse tokens 和每天 10 次电话。 | 每月 100 美元 + 用量 Maximum | 价格核查于 2026 年 12 月 11 日 |
+| [Grok Bot](https://www.toolcolumn.com/tools/grok-bot) | 无免费套餐 | 每月 25 美元起[The X Subscription Premium 及以上](https://www.toolcolumn.com/tools/grok-bot) | — | 价格核查于 2026 年 12 月 11 日 |
+| [Claude Duet](https://www.toolcolumn.com/tools/claude-duet) | 无免费套餐 | 每月 17 美元起[Claude Pro、Max、Ultra 或 Team 套餐的访问权限](https://www.toolcolumn.com/tools/claude-duet) | — | 价格核查于 2026 年 12 月 11 日 |
 | [Manus Cue](https://www.toolcolumn.com/tools/manus-cue) | 免费[在工具页面查看套餐](https://www.toolcolumn.com/tools/manus-cue) | [查看定价](https://www.toolcolumn.com/tools/manus-cue) | — | 上次核实于 2026 年 11 月 26 日 |
-| [Manus](https://www.toolcolumn.com/tools/manus) | 免费[在工具页面查看套餐](https://www.toolcolumn.com/tools/manus) | 每月 20 美元 Pro[在工具页面查看套餐](https://www.toolcolumn.com/tools/manus) | 每月 200 美元 Max | 价格核查于 2026 年 12 月 10 日 |
+| [Manus](https://www.toolcolumn.com/tools/manus) | 免费[在工具页面查看套餐](https://www.toolcolumn.com/tools/manus) | 每月 20 美元 Pro[在工具页面查看套餐](https://www.toolcolumn.com/tools/manus) | 每月 200 美元 Max | 价格核查于 2026 年 12 月 11 日 |
 
-- [![](https://files.toolcolumn.com/media/chatgpt-256x256.png?v=2026-04-14T08%3A17%3A40.746Z)ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots)
+- [![](images/img-01-49317c.png)ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots)
 
   免费档
   :   无免费套餐
@@ -79,8 +79,8 @@ dateNote: "2026-10-22 发布、2026-12-03 更新；表中各产品价格核查�
   :   —
 
   上次核查
-  :   价格核查于 2026 年 12 月 10 日
-- [![](https://files.toolcolumn.com/media/meta-muse-256x256.png?v=2026-10-13T05%3A48%3A06.734Z)Meta Muse](https://www.toolcolumn.com/tools/meta-muse)
+  :   价格核查于 2026 年 12 月 11 日
+- [![](images/img-02-92cd72.png)Meta Muse](https://www.toolcolumn.com/tools/meta-muse)
 
   免费档
   :   免费会刷新的使用限额；Meta 不公布额度。
@@ -92,8 +92,8 @@ dateNote: "2026-10-22 发布、2026-12-03 更新；表中各产品价格核查�
   :   每月 100 美元 + 用量 Maximum
 
   上次核查
-  :   价格核查于 2026 年 12 月 10 日
-- [![](https://files.toolcolumn.com/media/grok-bot-256x256.png?v=2026-10-22T03%3A54%3A05.845Z)Grok Bot](https://www.toolcolumn.com/tools/grok-bot)
+  :   价格核查于 2026 年 12 月 11 日
+- [![](images/img-03-99f687.png)Grok Bot](https://www.toolcolumn.com/tools/grok-bot)
 
   免费档
   :   无免费套餐
@@ -105,8 +105,8 @@ dateNote: "2026-10-22 发布、2026-12-03 更新；表中各产品价格核查�
   :   —
 
   上次核查
-  :   价格核查于 2026 年 12 月 10 日
-- [![](https://files.toolcolumn.com/media/claude-duet-256x256.png?v=2026-10-22T03%3A51%3A10.761Z)Claude Duet](https://www.toolcolumn.com/tools/claude-duet)
+  :   价格核查于 2026 年 12 月 11 日
+- [![](images/img-04-768748.png)Claude Duet](https://www.toolcolumn.com/tools/claude-duet)
 
   免费档
   :   无免费套餐
@@ -118,8 +118,8 @@ dateNote: "2026-10-22 发布、2026-12-03 更新；表中各产品价格核查�
   :   —
 
   上次核查
-  :   价格核查于 2026 年 12 月 10 日
-- [![](https://files.toolcolumn.com/media/manus-cue-256x256.png?v=2026-10-22T05%3A25%3A03.538Z)Manus Cue](https://www.toolcolumn.com/tools/manus-cue)
+  :   价格核查于 2026 年 12 月 11 日
+- [![](images/img-05-1acdbd.png)Manus Cue](https://www.toolcolumn.com/tools/manus-cue)
 
   免费档
   :   免费[在工具页面查看套餐](https://www.toolcolumn.com/tools/manus-cue)
@@ -132,7 +132,7 @@ dateNote: "2026-10-22 发布、2026-12-03 更新；表中各产品价格核查�
 
   上次核查
   :   上次核实于 2026 年 11 月 26 日
-- [![](https://files.toolcolumn.com/media/manus-256x256.png?v=2026-10-22T03%3A49%3A12.479Z)Manus](https://www.toolcolumn.com/tools/manus)
+- [![](images/img-06-8ba342.png)Manus](https://www.toolcolumn.com/tools/manus)
 
   免费档
   :   免费[在工具页面查看套餐](https://www.toolcolumn.com/tools/manus)
@@ -144,7 +144,7 @@ dateNote: "2026-10-22 发布、2026-12-03 更新；表中各产品价格核查�
   :   每月 200 美元 Max
 
   上次核查
-  :   价格核查于 2026 年 12 月 10 日
+  :   价格核查于 2026 年 12 月 11 日
 
 过去 7 天内核查过
 
@@ -154,7 +154,7 @@ dateNote: "2026-10-22 发布、2026-12-03 更新；表中各产品价格核查�
 
 | 智能体 | 包含它的套餐 | 最便宜的入门方式 | 地区 | 其工作量如何计算 |
 | --- | --- | --- | --- | --- |
-| ChatGPT Dots | 自 2026 年 12 月 2 日起全球的 ChatGPT Plus（20 美元）、Pro 100/200/500、Business Standard 和 Premium；符合条件的 Enterprise、Edu 和 Healthcare 工作区（除非退出，否则自 11 月 18 日起默认开启，2027 年 1 月 13 日之前不收费，2027 年 1 月 14 日开始计费） | ChatGPT Plus 每月 20 美元（或 Business Standard 年付每席位 20 美元） | 全球受支持的 ChatGPT 地区，包括 EEA、英国和瑞士（18 岁以上）；Business/Enterprise 排除阿联酋常驻；Pro 短信测试版在美国、加拿大、墨西哥 | 与 dot 聊天不占 ChatGPT 限额；Plus 有暂时提高的每日工作限额；它启动的 Work 和 Codex 任务照常计数 |
+| ChatGPT Dots | 自 2026 年 12 月 2 日起全球的 ChatGPT Plus（20 美元）、Pro 100/200/500、Business Standard 和 Premium；符合条件的 Enterprise、Edu 和 Healthcare 工作区（除非退出，否则自 11 月 18 日起默认开启，2027 年 1 月 13 日之前不收费，2027 年 1 月 14 日开始计费） | ChatGPT Plus 每月 20 美元（或 Business Standard 年付每席位 20 美元） | 全球受支持的 ChatGPT 地区，包括 EEA、英国和瑞士（18 岁以上）；Business/Enterprise 排除阿联酋常驻；「Email your dot」正在 Pro 和 Business 上全球推送（Enterprise 选择加入预览）；Pro 短信测试版在美国、加拿大、墨西哥 | 与 dot 聊天不占 ChatGPT 限额；Plus 有暂时提高的每日工作限额；它启动的 Work 和 Codex 任务照常计数 |
 | Meta Muse | Free、Power、Maximum | 0 美元，其后每月 20 美元 | 美国、加拿大、日本、新加坡、澳大利亚和英国（自 2026 年 11 月 23 日起）；iOS、Android、muse.ai、Mac、Chrome 扩展程序、美国和英国推出的 WhatsApp | 每周 Muse tokens：Power 为 5 亿 + 每天 10 次电话，Maximum 为 30 亿 + 每天 20 次电话，Free 未公布 |
 | Grok Bot（1.0） | The X Subscription Premium、Super、Ultra | 每月 30 美元（年付 25 美元） | 桌面和移动应用、Slack、Microsoft Teams、视频通话和 Grok Bot Marketplace；无国家列表 | 该席位的每周额度池，与 Grok 和 Cursor 共享；超出后可用充值信用额度（top-up credit） |
 | Claude Duet | Claude Pro、Max、Ultra 和 Team（除非保持禁用，否则 12 月 17 日自动启用）；Enterprise 私人测试版；无候补名单 | 每月 20 美元（年付 17 美元） | 按付费套餐账单国家计的 153 个国家（目前不含 EEA、英国和瑞士）；iOS、Android、Mac 和 `claude.ai/duet` | 交互式工作使用 Claude 的五小时和每周限额；主动的晨间简报和签到（check-ins）只计入每周限额 |
@@ -178,7 +178,7 @@ Nous Research 的开源智能体 Hermes Agent，用你自己的模型密钥、�
 
 ## Dots 还是 Muse：ChatGPT Plus（20 美元）对免费的 Muse 档
 
-比较这两款的读者，通常是在包含在 ChatGPT 订阅中的智能体与单独试用一款之间做选择。现在 dot 全球包含在 ChatGPT Plus（每月 20 美元）、Pro（Pro 短信测试版在美国、加拿大和墨西哥）和 Business Standard 或 Premium 席位中——自 2026 年 12 月 2 日起含 EEA、英国和瑞士——外加符合条件的 Enterprise、Edu 和 Healthcare 工作区，在 2027 年 1 月 14 日计费之前，2027 年 1 月 13 日之前免费访问。它增加的是触及 ChatGPT 自有工具的能力，因为 dot 可以启动并跟进 Codex 和 ChatGPT Work 任务（这些会消耗那些产品的限额），外加美国 Plus 和 Pro 账户的 ChatGPT Wallet 结账。Muse 单独销售，有免费档和每周 tokens 加每日电话（Power 每天 10 次，Maximum 每天 20 次），Meta 已宣布在美国、加拿大、日本、新加坡、澳大利亚和英国推出（自 2026 年 11 月 23 日起）。
+比较这两款的读者，通常是在包含在 ChatGPT 订阅中的智能体与单独试用一款之间做选择。现在 dot 全球包含在 ChatGPT Plus（每月 20 美元）、Pro（Pro 短信测试版在美国、加拿大和墨西哥）和 Business Standard 或 Premium 席位中——自 2026 年 12 月 2 日起含 EEA、英国和瑞士——外加符合条件的 Enterprise、Edu 和 Healthcare 工作区，在 2027 年 1 月 14 日计费之前，2027 年 1 月 13 日之前免费访问。2026 年 12 月 8 日，OpenAI 还开始在 Pro 和 Business 上全球推送 **Email your dot**（Enterprise 预览中默认关闭；Plus 未列出），给 dot 一个自己的转发/抄送地址，而无需连接你的整个收件箱。它增加的是触及 ChatGPT 自有工具的能力，因为 dot 可以启动并跟进 Codex 和 ChatGPT Work 任务（这些会消耗那些产品的限额），外加美国 Plus 和 Pro 账户的 ChatGPT Wallet 结账。Muse 单独销售，有免费档和每周 tokens 加每日电话（Power 每天 10 次，Maximum 每天 20 次），Meta 已宣布在美国、加拿大、日本、新加坡、澳大利亚和英国推出（自 2026 年 11 月 23 日起）。
 
 广告
 
@@ -189,6 +189,10 @@ Grok Bot 的成本与 The X Subscription 挂钩，所以其价值取决于你是
 ## 如果你已经为 Claude 或 ChatGPT 付费，选 Duet 还是 Dots
 
 对于现有订阅者，较便宜的智能体是已经在套餐中的那款。Claude Pro（每月 20 美元，年付 17 美元）和 ChatGPT Plus（每月 20 美元）都在相同的入门档包含其个人智能体，无候补名单：Dots 在全球可用（含 EEA、英国和瑞士），Plus 上有暂时提高的每日任务上限，而 [Claude Duet](https://www.toolcolumn.com/learn/what-is-claude-duet) 在 153 个国家随 Pro、Max、Ultra 和 Team 提供（2026 年 12 月 17 日自动启用），目前仍不含 EEA、英国和瑞士。交互式 Duet 工作取用你的五小时和每周 Claude 限额，而主动简报和签到只计入每周限额（预览限额重置若未使用，将于 2026 年 12 月 15 日过期）。在 ChatGPT Dots 上，与你的 dot 聊天保持在 ChatGPT 使用限额之外，而委托的 Work 和 Codex 运行则计入那些工具的额度。[Claude Duet 对 ChatGPT Dots 对 Meta Muse](https://www.toolcolumn.com/learn/claude-duet-vs-chatgpt-dots-vs-meta-muse) 说明三者中哪款用于哪项工作。
+
+## Google Gemini Minis 面向 Workspace Business 和 Enterprise 推出——不含个人版 Google One
+
+2026 年 12 月 9 日，Google 在 Google Workspace 内推出了 [**Google Gemini Minis**](https://www.toolcolumn.com/learn/what-is-google-gemini-minis)，把 **Personal Minis**（在你的个人 Workspace 登录下运行）与共享的 **Team Minis** 分开，后者作为单独的、经验证的 `@agents.yourcompany.com` 同事账户开通，初始私有数据访问为零，并可实时在 Chat/Docs 中共同出现。与 Tasks in Gemini（搭载于个人版 Google AI Pro 和 Ultra）不同，Google 最初的 Gemini Minis 推送面向符合条件的 **Google Workspace Business 和 Enterprise** 域名（Business Standard 和 Plus 率先获得完整的应用内 + 独立访问；Business Starter 最初只获得独立的网页/移动智能体；Team Minis 的创建在 Enterprise 上默认关闭，位于 `gemini.admin.google.com`），并明确排除个人版 Google One 账户、Google Workspace for Education 和 Enterprise Starter。
 
 套餐比较
 
@@ -213,7 +217,7 @@ Grok Bot 的成本与 The X Subscription 挂钩，所以其价值取决于你是
 - [Muse 在日本推出（Meta，日文）](https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan)
 - [介绍面向小企业的 Muse（Meta）](https://about.fb.com/news/2026/09/introducing-muse-small-business)
 
-显示全部 27 个来源
+显示全部 29 个来源
 
 - [下载 Muse（Meta）](https://ai.meta.com/muse/download)
 - [你的 Muse 智能体如何浏览网页（Meta 帮助中心）](https://www.meta.com/help/superintelligence/2124746764949121)
@@ -234,6 +238,8 @@ Grok Bot 的成本与 The X Subscription 挂钩，所以其价值取决于你是
 - [Muse 现已在英国提供（Meta，2026 年 11 月 23 日）](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control)
 - [在 ChatGPT 中将 dots 带给更多人（OpenAI，2026 年 12 月 2 日）](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
 - [Claude Duet 已脱离研究预览并免候补提供（Anthropic，2026 年 12 月 10 日）](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+- [ChatGPT 发布说明（Email your dot，2026 年 12 月 8 日）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+- [介绍 Google Workspace 中的 Gemini 智能体和 Minis（2026 年 12 月 9 日）](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)
 
 常见问题
 
@@ -256,10 +262,3 @@ Duet、Grok Bot 和 Tasks in Gemini 会：交互式 Duet 工作使用 Claude 的
 自 2026 年 12 月 2 日起，ChatGPT Dots 在受支持的 ChatGPT 地区全球随 Plus、Pro 和 Business 可用，包括欧洲经济区、英国和瑞士（不含具有阿联酋数据或推理常驻的工作区；Pro 短信测试版仍为美国、加拿大和墨西哥）。自 2026 年 12 月 10 日起，Claude Duet 在 153 个国家免候补提供（由你的付费套餐账单国家决定，目前不含 EEA、英国和瑞士）。Meta 未公布 Muse 的国家列表，但已宣布在美国、加拿大、日本（2026 年 10 月 23 日）、新加坡（10 月 27 日）、澳大利亚（11 月 17 日）和英国（2026 年 11 月 23 日）推出。Google 在 Gemini 应用受支持的所有地方提供 Tasks in Gemini，EEA、尼日利亚、瑞士和英国除外。SpaceXAI 和 Manus 未公布 Grok Bot 或 Cue 的国家列表。
 
 下一步
-
-## 迈出下一步评估
-
-- [工具简介 ChatGPT Dots ChatGPT Dots 的简介以及包含 dot 的 ChatGPT 套餐。](https://www.toolcolumn.com/tools/chatgpt-dots)
-- [工具简介 Grok Bot Grok Bot 的简介及其 X Subscription 途径。](https://www.toolcolumn.com/tools/grok-bot)
-- [指南：按套餐划分的 Claude 使用限额：Free 对 Pro 对 Max 对 Ultra Duet 的工作如何计入 Claude Pro、Max、Ultra 和 Team 限额。](https://www.toolcolumn.com/learn/claude-usage-limits-by-plan)
-
