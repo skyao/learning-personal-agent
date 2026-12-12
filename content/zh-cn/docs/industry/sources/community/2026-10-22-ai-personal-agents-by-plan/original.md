@@ -1,5 +1,5 @@
 来源：https://www.toolcolumn.com/learn/ai-personal-agents-by-plan
-取文：2026-12-11，直接下载（页面 dateModified 2026-12-10T22:43:49Z）
+取文：2026-12-11，直接下载（活页更新至 2026-12-11 版，覆盖 12-10 版存档）
 
 AI Personal Agents by Plan: Dots, Muse, Grok Bot, Duet and Cue
 
@@ -7,25 +7,25 @@ Which subscription gets you each personal AI agent: ChatGPT Dots worldwide on Pl
 
 Edited by[Rick Finch](https://www.toolcolumn.com/about#editor)
 
-·UpdatedDecember 10, 2026·27 official sources
+·UpdatedDecember 11, 2026·29 official sources
 
 Tool pricing
 
-![](https://files.toolcolumn.com/media/chatgpt-256x256.png?v=2026-04-14T08%3A17%3A40.746Z)
+![](images/img-01-49317c.png)
 
 ## ChatGPT Dots
 
 From $20/mo
 
-Prices checked December 10, 2026
+Prices checked December 11, 2026
 
 [See ChatGPT Dots plans & limits](https://www.toolcolumn.com/tools/chatgpt-dots)
 
 In short
 
-The personal agent you can use today mostly follows the subscription you already pay for. [**ChatGPT Dots**](https://www.toolcolumn.com/tools/chatgpt-dots) ship worldwide on ChatGPT Plus ($20/month), Pro and Business (including the EEA, UK and Switzerland); [**Claude Duet**](https://www.toolcolumn.com/learn/what-is-claude-duet) is included without a waitlist across 153 countries (outside Europe) on Claude Pro ($20/month, $17 yearly), Max, Ultra and Team; **Tasks in Gemini** comes with Google AI Pro ($19.99/month) outside Europe and Nigeria; **Grok Bot** starts on X Subscription Premium ($30/month); and **Perplexity Teammates** require individual Max ($200/month). Only **Meta Muse** offers a permanent free tier alongside $20/$100 plans, while **Manus Cue** is free during invite-only early access.
+The personal agent you can use today mostly follows the subscription you already pay for. [**ChatGPT Dots**](https://www.toolcolumn.com/tools/chatgpt-dots) ship worldwide on ChatGPT Plus ($20/month), Pro and Business (including the EEA, UK and Switzerland); [**Claude Duet**](https://www.toolcolumn.com/learn/what-is-claude-duet) is included without a waitlist across 153 countries (outside the EEA, UK and Switzerland) on Claude Pro ($20/month, $17 yearly), Max, Ultra and Team; **Tasks in Gemini** comes with Google AI Pro ($19.99/month) outside the EEA, UK, Switzerland and Nigeria; **Grok Bot** starts on X Subscription Premium ($30/month); and **Perplexity Teammates** require individual Max ($200/month). Only **Meta Muse** offers a permanent free tier alongside $20/$100 plans, while **Manus Cue** is free during invite-only early access.
 
-On this page6
+On this page7
 
 Plans and prices
 
@@ -35,14 +35,14 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
 
 | Product | Free tier | Cheapest paid plan | Top plan | Last checked |
 | --- | --- | --- | --- | --- |
-| [ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots) | No free plan | From $20/mo[ChatGPT Plus and Pro plan access](https://www.toolcolumn.com/tools/chatgpt-dots) | — | Prices checked December 10, 2026 |
-| [Meta Muse](https://www.toolcolumn.com/tools/meta-muse) | FreeUsage limit that refreshes; Meta does not publish the amount. | $20/mo + usagePower500 million Muse tokens per week and 10 phone calls per day. | $100/mo + usageMaximum | Prices checked December 10, 2026 |
-| [Grok Bot](https://www.toolcolumn.com/tools/grok-bot) | No free plan | From $25/mo[The X Subscription Premium and up](https://www.toolcolumn.com/tools/grok-bot) | — | Prices checked December 10, 2026 |
-| [Claude Duet](https://www.toolcolumn.com/tools/claude-duet) | No free plan | From $17/mo[Claude Pro, Max, Ultra or Team plan access](https://www.toolcolumn.com/tools/claude-duet) | — | Prices checked December 10, 2026 |
+| [ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots) | No free plan | From $20/mo[ChatGPT Plus and Pro plan access](https://www.toolcolumn.com/tools/chatgpt-dots) | — | Prices checked December 11, 2026 |
+| [Meta Muse](https://www.toolcolumn.com/tools/meta-muse) | FreeUsage limit that refreshes; Meta does not publish the amount. | $20/mo + usagePower500 million Muse tokens per week and 10 phone calls per day. | $100/mo + usageMaximum | Prices checked December 11, 2026 |
+| [Grok Bot](https://www.toolcolumn.com/tools/grok-bot) | No free plan | From $25/mo[The X Subscription Premium and up](https://www.toolcolumn.com/tools/grok-bot) | — | Prices checked December 11, 2026 |
+| [Claude Duet](https://www.toolcolumn.com/tools/claude-duet) | No free plan | From $17/mo[Claude Pro, Max, Ultra or Team plan access](https://www.toolcolumn.com/tools/claude-duet) | — | Prices checked December 11, 2026 |
 | [Manus Cue](https://www.toolcolumn.com/tools/manus-cue) | Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus-cue) | [See pricing](https://www.toolcolumn.com/tools/manus-cue) | — | Last verified November 26, 2026 |
-| [Manus](https://www.toolcolumn.com/tools/manus) | Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $20/moPro[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $200/moMax | Prices checked December 10, 2026 |
+| [Manus](https://www.toolcolumn.com/tools/manus) | Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $20/moPro[See plans on the tool page](https://www.toolcolumn.com/tools/manus) | $200/moMax | Prices checked December 11, 2026 |
 
-- [![](https://files.toolcolumn.com/media/chatgpt-256x256.png?v=2026-04-14T08%3A17%3A40.746Z)ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots)
+- [![](images/img-01-49317c.png)ChatGPT Dots](https://www.toolcolumn.com/tools/chatgpt-dots)
 
   Free tier
   :   No free plan
@@ -54,8 +54,8 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
   :   —
 
   Last checked
-  :   Prices checked December 10, 2026
-- [![](https://files.toolcolumn.com/media/meta-muse-256x256.png?v=2026-10-13T05%3A48%3A06.734Z)Meta Muse](https://www.toolcolumn.com/tools/meta-muse)
+  :   Prices checked December 11, 2026
+- [![](images/img-02-92cd72.png)Meta Muse](https://www.toolcolumn.com/tools/meta-muse)
 
   Free tier
   :   FreeUsage limit that refreshes; Meta does not publish the amount.
@@ -67,8 +67,8 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
   :   $100/mo + usageMaximum
 
   Last checked
-  :   Prices checked December 10, 2026
-- [![](https://files.toolcolumn.com/media/grok-bot-256x256.png?v=2026-10-22T03%3A54%3A05.845Z)Grok Bot](https://www.toolcolumn.com/tools/grok-bot)
+  :   Prices checked December 11, 2026
+- [![](images/img-03-99f687.png)Grok Bot](https://www.toolcolumn.com/tools/grok-bot)
 
   Free tier
   :   No free plan
@@ -80,8 +80,8 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
   :   —
 
   Last checked
-  :   Prices checked December 10, 2026
-- [![](https://files.toolcolumn.com/media/claude-duet-256x256.png?v=2026-10-22T03%3A51%3A10.761Z)Claude Duet](https://www.toolcolumn.com/tools/claude-duet)
+  :   Prices checked December 11, 2026
+- [![](images/img-04-768748.png)Claude Duet](https://www.toolcolumn.com/tools/claude-duet)
 
   Free tier
   :   No free plan
@@ -93,8 +93,8 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
   :   —
 
   Last checked
-  :   Prices checked December 10, 2026
-- [![](https://files.toolcolumn.com/media/manus-cue-256x256.png?v=2026-10-22T05%3A25%3A03.538Z)Manus Cue](https://www.toolcolumn.com/tools/manus-cue)
+  :   Prices checked December 11, 2026
+- [![](images/img-05-1acdbd.png)Manus Cue](https://www.toolcolumn.com/tools/manus-cue)
 
   Free tier
   :   Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus-cue)
@@ -107,7 +107,7 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
 
   Last checked
   :   Last verified November 26, 2026
-- [![](https://files.toolcolumn.com/media/manus-256x256.png?v=2026-10-22T03%3A49%3A12.479Z)Manus](https://www.toolcolumn.com/tools/manus)
+- [![](images/img-06-8ba342.png)Manus](https://www.toolcolumn.com/tools/manus)
 
   Free tier
   :   Free[See plans on the tool page](https://www.toolcolumn.com/tools/manus)
@@ -119,7 +119,7 @@ Tools in this guide: free tier, cheapest paid plan, top plan and last checked da
   :   $200/moMax
 
   Last checked
-  :   Prices checked December 10, 2026
+  :   Prices checked December 11, 2026
 
 Checked in the last 7 days
 
@@ -129,7 +129,7 @@ Each vendor attaches its agent to a different plan and counts its work different
 
 | Agent | Plans that include it | Cheapest way in | Where | How its work is counted |
 | --- | --- | --- | --- | --- |
-| ChatGPT Dots | ChatGPT Plus ($20), Pro 100/200/500, Business Standard and Premium worldwide since December 2, 2026; eligible Enterprise, Edu and Healthcare workspaces (on by default Nov 18 unless opted out, no fee through January 13, 2027, billing starts January 14, 2027) | $20 a month on ChatGPT Plus (or $20/seat billed yearly on Business Standard) | Supported ChatGPT regions globally including the EEA, UK and Switzerland (18+); Business/Enterprise exclude UAE residency; Pro texting beta in US, Canada, Mexico | Chat with the dot is free of ChatGPT limits; Plus has a temporarily raised daily work limit; Work and Codex tasks it starts count as usual |
+| ChatGPT Dots | ChatGPT Plus ($20), Pro 100/200/500, Business Standard and Premium worldwide since December 2, 2026; eligible Enterprise, Edu and Healthcare workspaces (on by default Nov 18 unless opted out, no fee through January 13, 2027, billing starts January 14, 2027) | $20 a month on ChatGPT Plus (or $20/seat billed yearly on Business Standard) | Supported ChatGPT regions globally including the EEA, UK and Switzerland (18+); Business/Enterprise exclude UAE residency; Email your dot rolling out globally on Pro & Business (Enterprise opt-in preview); Pro texting beta in US, Canada, Mexico | Chat with the dot is free of ChatGPT limits; Plus has a temporarily raised daily work limit; Work and Codex tasks it starts count as usual |
 | Meta Muse | Free, Power, Maximum | $0, then $20 a month | US, Canada, Japan, Singapore, Australia and the UK (since November 23, 2026); iOS, Android, muse.ai, Mac, Chrome extension, WhatsApp in US and UK launches | Weekly Muse tokens: 500 million + 10 phone calls/day on Power, 3 billion + 20 phone calls/day on Maximum, unpublished on Free |
 | Grok Bot (1.0) | The X Subscription Premium, Super, Ultra | $30 a month ($25 billed yearly) | Desktop and mobile apps, Slack, Microsoft Teams, video calls & Grok Bot Marketplace; no country list | The seat's weekly pool, shared with Grok and Cursor; top-up credit beyond it |
 | Claude Duet | Claude Pro, Max, Ultra and Team (auto-enabling Dec 17 unless kept disabled); Enterprise in private beta; no waitlist | $20 a month ($17 billed yearly) | 153 countries by paid plan billing country (excluding the EEA, UK and Switzerland for now); iOS, Android, Mac and `claude.ai/duet` | Interactive work uses Claude's five-hour and weekly limits; proactive morning briefs and check-ins count toward the weekly limit only |
@@ -153,7 +153,7 @@ Hermes Agent, Nous Research's open-source agent, costs nothing to run on your ow
 
 ## Dots or Muse: ChatGPT Plus ($20) against a free Muse tier
 
-Readers comparing these two are usually choosing between an agent included in a ChatGPT subscription and trying one on its own. A dot is now included globally on ChatGPT Plus ($20/month), Pro (with Pro texting beta in the US, Canada and Mexico) and Business Standard or Premium seats—including the EEA, UK and Switzerland since December 2, 2026—plus eligible Enterprise, Edu and Healthcare workspaces on free access through January 13, 2027 ahead of January 14 billing. What it adds is reach into ChatGPT's own tools, since a dot can start and follow up Codex and ChatGPT Work tasks (which spend those products' limits), plus ChatGPT Wallet checkout for US Plus and Pro accounts. Muse is sold separately with a free tier and weekly tokens plus daily phone calls (10/day on Power, 20/day on Maximum), and Meta has announced launches in the US, Canada, Japan, Singapore, Australia and the UK (since November 23, 2026).
+Readers comparing these two are usually choosing between an agent included in a ChatGPT subscription and trying one on its own. A dot is now included globally on ChatGPT Plus ($20/month), Pro (with Pro texting beta in the US, Canada and Mexico) and Business Standard or Premium seats—including the EEA, UK and Switzerland since December 2, 2026—plus eligible Enterprise, Edu and Healthcare workspaces on free access through January 13, 2027 ahead of January 14 billing. On December 8, 2026, OpenAI also began rolling out **Email your dot** globally on Pro and Business (Enterprise off by default in preview; not listed on Plus), giving a dot its own forwarding/CC address without connecting your full inbox. What it adds is reach into ChatGPT's own tools, since a dot can start and follow up Codex and ChatGPT Work tasks (which spend those products' limits), plus ChatGPT Wallet checkout for US Plus and Pro accounts. Muse is sold separately with a free tier and weekly tokens plus daily phone calls (10/day on Power, 20/day on Maximum), and Meta has announced launches in the US, Canada, Japan, Singapore, Australia and the UK (since November 23, 2026).
 
 Advertisement
 
@@ -164,6 +164,10 @@ Grok Bot's cost is tied to The X Subscription, so its value depends on whether y
 ## Duet or Dots if you already pay for Claude or ChatGPT
 
 For an existing subscriber, the cheaper agent is the one already in the plan. Both Claude Pro ($20 a month, $17 yearly) and ChatGPT Plus ($20 a month) include their personal agent at the same entry tier with no waitlist: Dots is available worldwide (including the EEA, UK and Switzerland) under a temporarily raised daily task cap on Plus, while [Claude Duet](https://www.toolcolumn.com/learn/what-is-claude-duet) ships across 153 countries on Pro, Max, Ultra and Team (auto-enabling December 17, 2026), still excluding the EEA, UK and Switzerland for now. Interactive Duet work draws on your five-hour and weekly Claude limits, while proactive briefs and check-ins count toward the weekly limit only (preview limit resets expire unused on December 15, 2026). On ChatGPT Dots, chatting with your dot stays outside ChatGPT usage limits while delegated Work and Codex runs count against those tools' allowances. [Claude Duet vs ChatGPT Dots vs Meta Muse](https://www.toolcolumn.com/learn/claude-duet-vs-chatgpt-dots-vs-meta-muse) sets out which of the three to use for which job.
+
+## Google Gemini Minis launch for Workspace Business and Enterprise—not personal Google One
+
+On December 9, 2026, Google introduced [**Google Gemini Minis**](https://www.toolcolumn.com/learn/what-is-google-gemini-minis) inside Google Workspace, splitting **Personal Minis** (running under your individual Workspace login) from shared **Team Minis** provisioned as separate verified `@agents.yourcompany.com` coworker accounts with zero initial private data access and live Chat/Docs co-presence. Unlike Tasks in Gemini (which rides on personal Google AI Pro and Ultra), Google's initial Gemini Minis rollout targets eligible **Google Workspace Business and Enterprise** domains (Business Standard and Plus first for full in-app + standalone access; Business Starter gets the standalone web/mobile agent only initially; Team Minis creation starts off by default on Enterprise at `gemini.admin.google.com`) and explicitly excludes personal Google One accounts, Google Workspace for Education, and Enterprise Starter.
 
 Plans compared
 
@@ -188,7 +192,7 @@ Editorial guidance grounded in official product sources.
 - [Muse launches in Japan (Meta, Japanese)](https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan)
 - [Introducing Muse for small business (Meta)](https://about.fb.com/news/2026/09/introducing-muse-small-business)
 
-Show all 27 sources
+Show all 29 sources
 
 - [Download Muse (Meta)](https://ai.meta.com/muse/download)
 - [How your Muse agent browses the web (Meta Help Center)](https://www.meta.com/help/superintelligence/2124746764949121)
@@ -209,6 +213,8 @@ Show all 27 sources
 - [Muse Now Available in the UK (Meta, November 23, 2026)](https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control)
 - [Bringing dots to more people in ChatGPT (OpenAI, December 2, 2026)](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
 - [Claude Duet is out of research preview and available without a waitlist (Anthropic, December 10, 2026)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+- [ChatGPT Release Notes (Email your dot, December 8, 2026)](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+- [Introducing the Gemini agent and Minis in Google Workspace (December 9, 2026)](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)
 
 FAQ
 
@@ -231,9 +237,3 @@ Which agents work outside the US?
 Since December 2, 2026, ChatGPT Dots work globally on Plus, Pro and Business in supported ChatGPT regions including the European Economic Area, the UK and Switzerland (excluding workspaces with UAE data or inference residency; Pro texting beta remains US, Canada and Mexico). Since December 10, 2026, Claude Duet is available without a waitlist in 153 countries (determined by your paid plan's billing country, excluding the EEA, UK and Switzerland for now). Meta publishes no country list for Muse but has announced launches in the US, Canada, Japan (October 23, 2026), Singapore (October 27), Australia (November 17) and the UK (November 23, 2026). Google offers Tasks in Gemini wherever Gemini Apps are supported except the EEA, Nigeria, Switzerland and the UK. SpaceXAI and Manus publish no country list for Grok Bot or Cue.
 
 Next steps
-
-## Take the next evaluation step
-
-- [Tool profileChatGPT DotsChatGPT Dots' profile and the ChatGPT plans that include a dot.](https://www.toolcolumn.com/tools/chatgpt-dots)
-- [Tool profileGrok BotGrok Bot's profile and its X Subscription routes.](https://www.toolcolumn.com/tools/grok-bot)
-- [GuideClaude Usage Limits by Plan: Free vs Pro vs Max vs UltraHow Duet's work counts against Claude Pro, Max, Ultra and Team limits.](https://www.toolcolumn.com/learn/claude-usage-limits-by-plan)
