@@ -1,9 +1,104 @@
 来源：https://grok.com/product/bot/changelog
-取文：2026-12-09，直接下载（官方 RSS 全文；本次仅新增 v1.10.0 条目，旧条目未动）
+取文：2026-12-11，直接下载（官方 RSS 全文；本次新增 v1.10.2 与 v1.11.1 条目，旧条目未动；Android 1.31.0 移动端条目按既有口径未收入）
 
 Grok Bot Changelog
 
-Latest v1.10.0·Dec 9, 2026·[RSS](https://grok.com/product/bot/changelog/rss.xml)
+Latest v1.11.1·Dec 11, 2026·[RSS](https://grok.com/product/bot/changelog/rss.xml)
+
+December 11, 2026
+
+[v1.11.1](#v1.11.1)
+
+## Point and Chat, Pages maps, and auto-approve
+
+Also includes 1.11.0
+
+### New
+
+* On macOS, Point and Chat opens from the menu bar or its keyboard shortcut so you can point a Bot at anything on your screen and ask or start work in context.
+* Pages can include interactive street maps for places, spots, and routes.
+* You can ask a Bot in chat to turn purchase auto-approve on or off, or say "pay now, auto approve" to approve a single-item or multi-item order on the spot.
+* A Bot can edit a named Google Slides deck in place, duplicate slides, skip the outline for one- or two-slide edits, and style a new deck from a PDF, image, HTML, or Google Slides reference.
+* When a security key has more than one account for a site, you can choose which account to sign in with.
+* The team audit log records when a guardrail or hook blocks or pauses an agent's action.
+
+### Improved
+
+* Dictation in chat and New chat stays one continuous gesture as the mic button grows into a stop, timer, and waveform pill, and dictated words fade in as you speak.
+* Calls to your own verified number dial immediately without an approval card once phone call terms are accepted, a Bot says when a call cannot leave a voicemail, and voicemails play without pausing after the introduction.
+* Pay on a single order stays available for 24 hours before asking to check the price again, and items stay in your shopping cart for 14 days.
+* Finance transaction and spending cards can filter by up to five categories at once.
+* On the dashboard, a Bot's Billing and Monthly spend limit settings are combined into one Spend section, and the account picker labels team and enterprise seats.
+* Search uses a more compact layout, the Browse Team Bots row shows your three most-used Team Bots side by side, and hidden Team Bots include an Add action to restore them.
+* See more on an email reply draft opens the full email with nested quotes, Library sections show 10 rows before Show more, reactions sit cleanly on bubbles, and Show more animates smoothly on long messages.
+* Finished PowerPoint decks save with versioned filenames, include a companion PDF for new decks, and refine slide lint checks for line breaks and decorative shapes.
+* Before saving a routine, a Bot checks the connectors it needs and asks you to connect any missing ones; runs that need a Mac or phone app pause and explain why, and Create a routine starts a guided setup request.
+* Tailscale sign-in and join errors explain what happened and how to fix it, the Tailscale row in Settings describes what it routes, and a Bot opens tailnet pages in the tailnet browser.
+* Auto-review summarizes large media blobs in connector calls, flags fewer ordinary workspace file writes for approval, and no longer double-escalates paired file write and shell actions.
+* Long-running background helpers check in with progress updates and wrap up research when hitting their time limit, and tasks started from a voice call stick closely to what you asked.
+* When a reopened flight's price has expired, the Bot searches that trip again automatically, and searches without fare rules note when other fares on the same flights include bags, changes, or refunds.
+* Helper app lookup cards fold cleanly in chat, and when an X post or X Chat draft has no card the Bot shows the exact draft text and asks before sending.
+* A Bot's Knowledge tab shows how many additional skills it can use, Private skills load from the server library when the Bot's computer is unavailable, and desktop dialogs use updated layouts including radio-button account pickers.
+* When your plan does not include building published apps, the Bot explains the upgrade or billing step needed and offers to build a Page instead.
+
+### Fixed
+
+* Downloading a Bot's HTML, SVG, XML, or code file saves it under its own name, copying from a Slack draft preserves link URLs, order cards wrap long item titles in full, and clicking a Coding row opens the run again.
+* The unread dock badge clears using server read state, Open Grok Bot brings the app forward after sign-in on Windows and Linux, the Back shortcut closes an open Bot exchange first, and a Bot shows as working as soon as your message is accepted.
+* Calls to a shared Bot keep its saved voice, description, and playback speed, Bots set to Claudia keep that voice on calls, and the disconnect chime finishes after hanging up.
+* Zero-due card holds are recognized in more English, Spanish, French, and German wordings, restaurant confirmations work across more European and East Asian languages and survive partial browser stops, and stalled dining runs recover or stop sooner.
+* Product search uses your country, payment-provider popups open in the Bot's browser, cancelling checkout revokes open linked-card approvals, replacement order cards stay held after an unconfirmed checkout, and saved logins work on newer domain suffixes.
+* When an outbound call fails before connecting, the Bot says nothing was dialed and offers to retry, and an answered call where nobody spoke reports no transcript instead of inventing dialogue.
+* Library saves now support up to 10,000 files instead of stopping at 1,000, a Bot keeps secrets out of attached files as well as chat messages, and image descriptions work reliably again.
+* Sharing a personal Bot in place succeeds on the first try and updates immediately after joining a team, Usage shows when auto top-up pauses after card declines, plugin sign-ins clearly say when a Client ID and Client Secret are needed, and Create address requires a name.
+* Server-saved routines still load when a Bot's computer does not respond, the routine dialog close button stays clickable, sending a Gmail draft retries brief quota errors, and one-time check-in asks stay out of standing check-in rules.
+* Paperclip files in Teams channels load as the sender, Slack searches return Team Bot mentions, teammates' own Team Bot chats keep turn order and check their connectors before browsing, and the Bot retries a page once after a site-side network error.
+
+December 10, 2026
+
+[v1.10.2](#v1.10.2)
+
+## Settings redesign, check-ins, and Team Bots
+
+Also includes 1.10.1
+
+### New
+
+* Team Bots can be shared with another team in your organization or with the whole organization.
+* You can give a Bot standing instructions for the messages it starts on its own: what to raise, what to skip, how often to write, and the tone.
+* When a helper keeps working in the background, the Bot sends a short progress update instead of staying quiet.
+* Before signing in to a site for the first time, a Bot checks whether you already have an account there and asks whether to use it or sign up for a new one.
+* Videos a linked teammate shares in Slack are saved so a Bot can watch them.
+* A Team Bot's AWS plugin takes an access key, secret, session token, and region, and the Bot calls AWS with them.
+
+### Improved
+
+* Settings opens in a larger window with fewer pages: Account and Bot have their own pages, updates moved into General, and computer controls moved into Permissions. Requires Grok Bot 1.9.0 or later.
+* Asked for a table for a party on a date, a Bot checks live availability nearby before recommending places, and it recognizes Chinese, Japanese, and Korean booking pages and confirmation screens.
+* When you ask a Bot to place a phone call in another language, it uses that language for the entire opening.
+* Shopping cards include an about paragraph and a few reasons drawn from the full product listing.
+* A Gmail routine you just turned on no longer acts on mail from before it started, and a one-off routine set for an exact minute runs within seconds of it.
+* Web search results carry a publication date, so answers about dated pages use the right year, and on a voice call a search of past chats returns more of each match.
+* A connector call with a long list of short items is checked in parts, so it asks for your approval only when a part needs it.
+* When a model isn't available to you, the refusal names it, and Auto says it couldn't find an available model.
+* Pay on an order that uses Link shows Confirm in Link instead of asking you to pay again.
+* When a Bot finishes a slide deck, it checks the PowerPoint file for errors and fixes them before sending it.
+* When a Bot changes a file attached to an email you haven't sent, the draft card is replaced with a new one.
+
+### Fixed
+
+* When Gmail's quota runs out, a Bot stops retrying and says so, a draft you already chose to send waits and tries again, and a routine's large Gmail call can still go through.
+* A booked card appears only after the reservation is confirmed, including after you sign in on the site and hand the computer back, and a confirmation page is no longer mistaken for an unfinished checkout.
+* When a phone call never starts, the Bot tells you nothing was dialed and offers to try again.
+* After you press Pay and the order isn't confirmed, a Bot no longer sends another order card on its own, a cart line already bought isn't bought again, and an X Money card can cover tax or shipping differences up to 5 percent (between $1 and $20) over the approved total.
+* Spend over time, Cost per output, and Routines on the dashboard load instead of timing out on merged teams and teams with shared credit, and a busy routine shows its real run count and cost per run.
+* Team connectors use the team's network route, a connect card clears after you sign in, a Slack sign-in button still arrives after a reply, and a connector that can't register asks for a Client ID and Client Secret.
+* Outside Slack, replies show people's names instead of raw Slack mention codes, and a video you upload in Slack loads even when Slack transcribed it.
+* Email search works again for older mailboxes, and an email that can't be indexed can still be found by its subject and text.
+* A teammate's message to a Team Bot gets a reply on the default model when the owner's model isn't available to them, and a Bot keeps answering when a model fails over.
+* Tailscale connectors and hosts route correctly again, and a device waiting for approval is named on its card.
+* Before saying it can't do something, a Bot checks Grok Bot's docs, a question about whether check-ins cost money or a yes to a usage offer gets a usage review, and the working line says sending or paying only once that happens.
+* Deleting a file frees attachment space so a refused send can go through, and a Bot no longer retries an unavailable Google Slides import in a loop.
 
 December 9, 2026
 
