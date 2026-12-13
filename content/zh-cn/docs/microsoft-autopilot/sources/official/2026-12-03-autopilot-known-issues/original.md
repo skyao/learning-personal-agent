@@ -1,5 +1,5 @@
 来源：https://learn.microsoft.com/en-us/copilot/autopilot/known-issues
-取文：2026-12-03，直接下载
+取文：2026-12-12，直接下载（原文更新，覆盖 2026-12-03 版）
 
 Autopilot known issues and limitations
 
@@ -19,6 +19,7 @@ Autopilot is in preview and rolls out to eligible tenants in phases. It's initia
 To successfully provision Autopilots in your environment, the following must be enabled:
 
 - OneDrive creation is required for the Autopilot agent identity. For more information, see [Restrict OneDrive and SharePoint site creation by users](https://learn.microsoft.com/en-us/en-us/sharepoint/restricted-site-creation) and [Restrict OneDrive access by security group](https://learn.microsoft.com/en-us/en-us/sharepoint/limit-access).
+- Ensure that your admin account is enrolled in the [Frontier program](https://adoption.microsoft.com/copilot/frontier-program/). This is necessary to see Autopilot within the spending policy configuration.
 
 ## Is Autopilot enabled in your tenant?
 
@@ -54,6 +55,7 @@ Seeing **Autopilot (Frontier)** under **Agents** > **All agents**, or in the **P
 | Users still don't see Autopilot after you activated them and added them to a spending policy. | Changes can take a day or two to appear. Check that each user is in both the activation group and a spending policy. |
 | Autopilot stops responding or stops running routines. | The user's spending policy may be out of credits. Autopilot doesn't show a message for this yet. Check the policy's usage, and set spending alerts. |
 | Setup never finishes for anyone in your organization. | Each Autopilot has its own account and OneDrive, and SharePoint settings can block it. In the SharePoint admin center, check that:  - **Create personal site** is allowed for everyone except external users, or for a group that includes the Autopilot accounts. Go to **User profiles** > **Manage user permissions**.  - the OneDrive root site keeps its default access for everyone except external users. |
+| Admin doesn't see the Autopilot checkbox in the spending policy | Ensure that your admin account is enrolled in the [Frontier program](https://adoption.microsoft.com/copilot/frontier-program/). Note that it can take a few hours to sync the updated membership. |
 
 ## Current limitations
 
