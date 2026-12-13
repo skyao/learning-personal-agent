@@ -20,6 +20,8 @@
 
 **2026-12-13 WorkBuddy 增量**：23 篇新资料（12-05 至 12-12 收集）加 4 篇原文更新（助理、助理接入指南、模型配置 12-08 版，更新日志 5.13.0、5.13.1），2 个 Sonnet 子 agent 提取，4 个 general-purpose 子 agent 改折叠稿，改了全部 12 页；设备新建为单独一页（官网 8 个入口、鸿蒙、Flyme AIOS、雷鸟 iO、远程控制回归，资料已够）。`--new` 为 0。跨产品主题页只改了 channels 表中 WorkBuddy 一格（六种改五种）；devices 主题页的 WorkBuddy 仍按「只有总览」写，留给主题维度下次更新。其他产品开工时重新数 `--new`。
 
+**2026-12-13 Today、Autopilot、Manus Cue、Poke 合并增量**（用户要求：四个产品新资料少，合在一个会话里做）：开工时 `--new` 为 today 4、microsoft-autopilot 4、manus-cue 4、poke 3，去重后 12 篇（6 篇多产品 industry 资料、6 篇单产品资料），另有 3 篇已引用资料重收（Cue App Store 页 12-05 至 12-10 七次变动与 12-09 改名、Autopilot 已知问题页 12-12 新增管理员须加入 Frontier、Today App Store 页 1.30.0）。2 个 Sonnet 子 agent 提取（industry 6 篇一组，单产品 6 篇加重收 3 篇一组，笔记约 53、112 条），主对话直接改页，改了 30 页（today 11、microsoft-autopilot 7、manus-cue 5、poke 7）。主要新内容：Autopilot 第一份微软以外的实测（新西兰 MVP Mark Smith 三篇：OpenClaw 工作区路径与 12 个文件、浏览器到 12-11 仍连不上、两个对话答案不同、管理员在 All agents 与 Purview 都找不到它）；Today 齐俊元 12-06 极客公园对话（三层 Harness、新上线打电话、Post-training 与专用模型、三种商业化、2027 年三项目标）；MatrAIx PersonalAgentEval（Cue 19.1% 为 10 个案例中最低，Today 19.2%、Poke 33.3% 只有排行榜总分）；Poke 补上了此前缺的 Product Hunt 一周评测（2025-09）。四个产品 `--new` 均为 0，没有需要记入 uncited 的资料。做法：小改动直接用「旧文本恰好出现一次」的编辑脚本和一个按小节插入的脚本（概要末尾加条、某小节前插入新节、资料缺口加条、主要资料按「- 社区：」行追加），写 `[[N1]]` 短宏，最后统一原地展开、按页内新引用资料的最晚 collectedAt 改 sourcesUntil；「」检查 105 条里 16 条不在资料中，8 条是引本页小节名，其余为自己加的引号或简体改写，已改。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
@@ -30,14 +32,14 @@
 | dots | 12-05 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-03 | 12-03 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
 | claude-duet | 12-05 | 12-03 | 12-03 | 12-05 | 12-03 | 12-03 | — | — | 12-03 | — | 12-05 | — | 12-05 |
 | grok-bot | 12-05 | 12-04 | 12-04 | 12-05 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
-| manus-cue | 12-05 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-05 | 12-04 |
+| manus-cue | 12-10 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-09 | 12-04 | 12-10 | 12-09 | 12-07 |
 | lingguang | 12-05 | 12-03 | 12-05 | 12-05 | 12-05 | 12-03 | — | 12-03 | 12-05 | — | 12-03 | 12-03 | 12-05 |
-| today | 12-05 | 12-04 | 12-05 | 12-05 | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 | 12-05 |
+| today | 12-11 | 12-08 | 12-11 | 12-08 | 12-08 | 12-11 | 12-08 | 12-08 | 12-04 | 12-04 | 12-11 | 12-11 | 12-07 |
 | gemini-spark | 12-04 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-04 | 12-04 | — | 12-04 |
 | instinct | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-05 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
 | workbuddy | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 |
-| microsoft-autopilot | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
-| poke | 12-02 | — | — | 11-29 | 11-09 | 11-29 | — | — | 11-28 | — | 11-29 | 11-29 | 11-29 |
+| microsoft-autopilot | 12-12 | 12-10 | 12-12 | 12-12 | 12-04 | 12-04 | — | 12-04 | 12-09 | 12-04 | 12-12 | 12-04 | 12-12 |
+| poke | 12-11 | — | — | 12-10 | 12-10 | 12-11 | — | — | 12-11 | — | 12-10 | 11-29 | 12-10 |
 
 ## 主题维度
 
@@ -302,6 +304,10 @@
 | 2026-12-13 | workbuddy | 远程控制下线与回归的官方说明和日期；微信客服号被删的原因；截图提问出自哪个版本（社区称 5.12.3，更新日志 5.12.3 只有修复） | /docs/workbuddy/sources/community/2026-12-11-workbuddy-remote-control-returns、/docs/workbuddy/sources/community/2026-12-09-workbuddy-screenshot-question |
 | 2026-12-13 | workbuddy | 雷鸟 iO、Flyme AIOS 接入的方式与可用范围；苹果 iWork 接入的官方原文、版本要求 | /docs/workbuddy/sources/media/2026-12-11-rayneo-io-workbuddy、/docs/workbuddy/sources/media/2026-12-08-ithome-workbuddy-apple-iwork |
 | 2026-12-13 | workbuddy | QuestMobile 10 月办公赛道报告原文；「年化收入是腾讯会议两倍以上」比的是哪项指标 | /docs/industry/sources/media/2026-12-05-techstar-office-agent-personal-agent |
+| 2026-12-13 | microsoft-autopilot | Mark Smith 单租户三天实测之外的外部实测，尤其美国客户的长期使用；浏览器使用到达 Autopilot 的时间 | nz365guy.com 后续文章；Message Center 关于 Autopilot 浏览器的通告 |
+| 2026-12-13 | today | 打电话能力的官方说明（上线日期、地区、收费）；张小珺访谈的文字稿 | Today 官网与更新日志；小宇宙节目文字稿或第三方整理 |
+| 2026-12-13 | today、poke | PersonalAgentEval 中两者的分项与案例（目前只有排行榜总分） | MatrAIx 排行榜页的各产品详情 |
+| 2026-12-13 | manus-cue | Cloud Computer 两档 12-10 不再列出的原因；12-09 改名的官方说明 | Cue 帮助中心、官方 X 帐号 |
 
 ## 分析中发现的资料页问题
 
@@ -523,3 +529,6 @@
 | 2026-12-13 | /docs/workbuddy/sources/community/2026-12-07-smzdm-billing-points-analysis、/docs/workbuddy/sources/community/2026-12-11-workbuddy-remote-control-returns、/docs/workbuddy/sources/community/2026-12-10-workbuddy-temporary-chat、/docs/workbuddy/sources/community/2026-12-04-yupi-workbuddy-hands-on、/docs/workbuddy/sources/community/2026-12-07-wawashuoai-stock-system、/docs/workbuddy/sources/community/2026-12-01-daliu-step5-hands-on、/docs/workbuddy/sources/community/2026-12-03-beike-bb-video-shorts、/docs/workbuddy/sources/community/2026-12-07-juzi-editable-design-poster | 积分有效期与官方口径不一、用户晒单无法核对；下线与恢复日期未给；版本发布日期未给、线索来自读者截图；营销话术、倍率依赖限免模型；演示性质；Step 5 参数转述无出处；第三方开源技能 | 无需改：均为各文自身的局限或作者说法，不是资料页的标签、摘要错误，分析页按「社区实测」写并注明口径 |
 | 2026-12-13 | /docs/workbuddy/sources/media/2026-12-02-xinlangcaijing-workbuddy-ai4s | 内容摘要称开放平台「覆盖 55 个专业场景、超 30 个垂直领域」，正文找不到这组数字 | 待收集一侧处理：核对原文，正文没有就从摘要删去或注明出处 |
 | 2026-12-13 | /docs/workbuddy/sources/community/2026-12-07-wawashuoai-stock-system | 内容摘要写日报筛「业绩变脸、交易所问询」，正文提示词是「业绩变动」与监管问询 | 待收集一侧处理：摘要措辞改成与正文一致 |
+| 2026-12-13 | /docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues | 12-12 原文更新后，内容摘要没有补上新增的「管理员账号须加入 Frontier」与「管理员在支出策略中看不到 Autopilot 复选框」两条 | 待收集一侧处理：摘要补上 12-12 的两条 |
+| 2026-12-13 | /docs/today/sources/community/2026-12-11-zhangxiaojun-qi-junyuan-interview | tags 含「记忆与上下文」，但收录的只是节目页大纲，正文没有涉及记忆 | 待收集一侧处理：去掉该标签，或在取得文字稿后再定 |
+| 2026-12-13 | /docs/today/sources/official/2026-11-26-app-store-listing | 内容摘要的应用大小仍写 117.6 MB（1.29.1），dateNote 记 1.30.0 约 115.3 MB | 待收集一侧处理：摘要的大小随版本更新或去掉 |
