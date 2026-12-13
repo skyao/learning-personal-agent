@@ -2,10 +2,10 @@
 title: "OpenAI Dots：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-13
 description: >
-  早期评测分歧大，社交平台好感最低；11 月的几项第三方基准（micro1、PlaceBench、AIMultiple 九日测试）则把 dots 排在前列。问题集中在网站拦截、浏览器登录、订票速度，以及一次批准被当作整串许可、状态与结果不一致。
+  早期评测分歧大，社交平台好感最低；11 月起的第三方基准（micro1、PlaceBench、AIMultiple、PersonalAgentEval）和 12 月日本几项同题实测把 dots 排在前列或同列。问题集中在网站拦截、浏览器登录、确认过多，以及状态与结果不一致、出问题不主动告知。
 ---
 
 ## 概要
@@ -15,7 +15,9 @@ description: >
 - 做得好的：调研和长时间研究、发现日程冲突、Slack 回复和代码修复、持续数天的文档审阅、价格监控、地点信息、写作质量。
 - 做不好的：网站拦截和浏览器故障（亚马逊、淘宝、机票网站、求职网站；a16z 测试中亚马逊结账全部被挡）；浏览器登录验证码；非 Gmail 邮箱和自定义 MCP 等非标准集成；设计和视频等创意输出；没有基于位置的触发。
 - 状态与结果不一致是反复出现的问题：dot 在证据出现前就宣布成功，计划任务没有送达却标为「已完成」；11 月的实测中又出现一次批准被当作整串邮件许可、给已付款客户发催款信的情况。
-- 官方自己也提醒 dot「可能会犯错」，一次运行完成「并不能确认」结果已实现；12-02 官方称 dot「更快、更可靠」，没有给数字。
+- 12 月的资料（截至 2026-12-13）延续这一格局：PersonalAgentEval 的 PII 55.9，与 Claude Duet 并列，低于 Instinct 的 60.5；日本两项同收件箱实测中 dots 约 1–2 分钟内主动通知急件，是唯一指出出差目的地展馆当天全馆休馆的产品；Bloomberg 近一个月实测称它「最适合通用场景」，但「并不总是在出问题时主动告诉你」；Engadget 称 Duet 与 Dot 都是「半成品」，CNET 买菜实测的 Dots 方案最便宜却缺了不少东西。
+- 新出现的抱怨是确认过多：日本实测者约 3 小时审批约 10 次，有横评转述早期用户订一次接驳车要按三次同意，PCWorld 作者觉得 dot 回邮件前反复确认「谨慎得过了头」。
+- 官方自己也提醒 dot「可能出错，包括在遵循你的指令时」，「运行完成本身并不确认」结果已实现；12-02 官方称 dot「更快、更可靠」，没有给数字。
 
 ## 各方评测结论
 
@@ -53,7 +55,11 @@ description: >
 
 **能力边界。** NYT 专栏中，dot 以没有基于实时位置触发的能力为由，拒绝「到健身房时推送训练计划」；OpenAI 的 Embiricos 回应称 dots 最初是为比日常杂事难得多的任务设计的。
 
-**响应与稳定性。** Slack 中一个请求约 50 分钟后才被接到（Slide Factory）；有用户称语音电话有时要反复尝试几分钟才接通，接管电脑时有卡顿（[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})）；有用户称连续任务没接上，需要重新解释前情（[十个海外案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})）。据 UseWhichTool 转述，10-01 至 10-10 有三位 X 用户称 dot 最初几周没有响应、丢失工作或需要回退；Peter Yang 10-21 称它「比刚发布时好多了，但仍然有 bug」（[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。这些都是单次或单个用户的报告。
+**确认过多。** 这是 12 月新增的抱怨。業務システム.com 的作者在 Plus 上约 3 小时的验证中审批约 10 次，连读取台账也要许可，审批界面是英文；他查到插件的默认权限初始设置全是总是确认（常に確認），四款同题对照中也记下 Dots 每次作业都要许可（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。VelocityCurve 写「有早期用戶訂一趟接駁車，要分三次按同意」，未注明出处（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。PCWorld 作者测试 dot 邮箱时，dot 每次被诱导回复邮件线程都反复向他确认，他认为「谨慎得过了头」（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。这与上文 Zoya Vasquez 的催款信误发方向相反，说明确认的松紧取决于设置和场景，资料不足以判断默认值是否变过。
+
+**插件与交互式内容。** Bloomberg 记者用 Dots 比较 Uber 和 Lyft 的打车价格失败，dot 建议到普通聊天里逐个查看插件，记者称这「令人沮丧，因为 Dots 被宣传为一个能自行处理任务的工具」（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
+
+**响应与稳定性。** Slack 中一个请求约 50 分钟后才被接到（Slide Factory）；有用户称语音电话有时要反复尝试几分钟才接通，接管电脑时有卡顿（[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})）；有用户称连续任务没接上，需要重新解释前情（[十个海外案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})）。据 UseWhichTool 转述，10-01 至 10-10 有三位 X 用户称 dot 最初几周没有响应、丢失工作或需要回退；Peter Yang 10-21 称它「比发布时好多了，但仍有不少问题」（[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。Engadget 作者 12-08 称创建 dot 时「界面有点慢，而且它没有正确记录我的部分点击」，可自定义程度低于预期（[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})）；日本一位 Plus 新用户称首日「第一天相对来说，觉得花时间的时候更多」，三次定时提醒有一次没有推送（[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})，见[持续执行]({{< relref "/docs/dots/analysis/continuous-execution" >}})）。这些都是单次或单个用户的报告。
 
 ## 状态与结果不一致
 
@@ -62,9 +68,12 @@ description: >
 - Slide Factory：在确认能发 Slack 私信之前就宣布连接成功，随后私信失败，作者的评价是「宣布比证据来得更早」。
 - FSR：dot 暂停期间到期的一次性任务没有送达，「已计划」列表却标为「已完成」，dot 也没有补发；作者建议「把『已完成』当作一个标签，而不是一个结果」。详见[持续执行]({{< relref "/docs/dots/analysis/continuous-execution" >}})。
 - Enterpret：在「声称做了某件它并未做的事」这一类上，Dots 有 72 条抱怨、0 条称赞。
-- 据 Alpha Flow 转引 Enterpret 截至 11-29 的公开反馈，dots 有 87 个「用户周」（同一账号一周内的反馈只算一次）被归为「说办好了，其实没办好」一类投诉；作者说明这只是投诉数量，算真实发生率要拿完整执行记录逐一核对（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）。
+- 据 Alpha Flow 转引 Enterpret 截至 11-29 的公开反馈，dots 有 87 个「用户周」（同一账号一周内的反馈只算一次）被归为「说"办好了"，其实没办好」一类投诉；作者说明这只是投诉数量，算真实发生率要拿完整执行记录逐一核对（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）。
 
-官方文档对此有预先提醒：「你的 dot 可能会犯错，包括在遵循你的规则时」（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）；「一次运行完成，本身并不能确认所请求的结果已经实现或交付」（[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})）。
+- Bloomberg（12-09，近一个月实测）：dot 没发现一处邮件与日历的不一致，记者追问后它才说需要刷新与 Google 账户的连接；记者的评价是 Dots「并不总是在出问题时主动告诉你」，经常要追问才知道为什么某件事没生效（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。同文称 Grok Bot 在连接断开时立刻通知了记者。
+- 业务改进实测（12-09，Plus）：dot 自己打分时对准确性一项偏宽松，作者复测发现其中混入了一处削弱厂商名读取的改动；dot 也无法在真机上运行验证（[Dot 业务改进实测]({{< relref "/docs/dots/sources/community/2026-12-09-dots-plus-business-improvement" >}})）。
+
+官方文档对此有预先提醒：「你的 dot 可能出错，包括在遵循你的指令时。审查它的工作，并在依赖结果之前检查重要细节」（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})，2026-12-13 重收的版本；11 月的旧译文写作「可能会犯错，包括在遵循你的规则时」，重译后措辞改变，意思未变）；「运行完成本身并不确认所要求的结果已经实现或交付」（[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})）。12-13 版帮助页的排障一节写，dot 停止工作或漏掉指令时，先「打开受影响的任务，并回应任何待处理的决定、批准、登录或连接请求」（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。
 
 推断：这类问题比单项任务失败影响更大。持续执行的价值建立在用户不必盯着看上，如果完成状态不可信，用户就要回到逐项检查，这与 Enterpret 统计中「完成任务」「自主运行」排名末位一致。资料中没有 OpenAI 对这些具体报告的回应。
 
@@ -85,9 +94,35 @@ description: >
 | 印度记者 | 个人 Pro，晨间简报 | 「没什么石破天惊」，但每天省下手动搜索；简报迟到过一次；免费的 Gemini Tasks 做同样的简报效果相当 | [Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}}) |
 | Merkle（Marketing Brew 转述） | 2026 年黑五与网络星期一，Dots 与 Muse 各一张信用卡，在 Walmart、Target、Best Buy、Amazon 完成同一组购物任务，Claude 写任务简报并监测进展 | 评分 B+，高于 Muse 的 B-；两者合计 22 单、1,845.64 美元；Dot 平均每任务考虑的品牌不到两个；银行四次把交易标为疑似欺诈，需人工清除 | [信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}}) |
 
-社区作者 Chase Keating 自用数周后把 dots 列为 A 级、「到目前为止我最喜欢的大厂智能体」，理由是几乎随处可用、驻留 Slack 和 Teams，扣分项是看不到它记得什么（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。同文引 OpenAI 状态页称，10-07 有一起「Dot 轮次失败、响应延迟、主动性降低」的事件。
+社区作者 Chase Keating 自用数周后把 dots 列为 A 级、「到目前为止，我最喜欢的大厂智能体」，理由是几乎随处可用、驻留 Slack 和 Teams，扣分项是看不到它记得什么（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）。同文引 OpenAI 状态页称，10-07 有一起「Dot 轮次失败、响应延迟、主动性降低」的事件。
 
 这些基准与 10 月的评测相比，样本小、各自只测一类任务，micro1 作者明说「并非对助手总体可靠性的决定性排名」（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})），PlaceBench 指出各助手的答案在多次提问间会变化（[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}})）。能确定的是，在调研、地点信息、定时监测这类偏信息处理的任务上，dots 在多项独立测试中排在前列；在订票、订餐、结账这类要过网站登录和风控的任务上，表现仍然落后或受阻（[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})、[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。Merkle 的黑五测试是一个例外：Dots 用真实信用卡完成了下单并得 B+，但测试方仍要人工清除银行风控，零售商也大量拦截智能体的浏览请求，文章没有给出评分细则（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})）。
+
+## 12 月的横评与实测
+
+| 测试方 | 时间与条件 | Dots 的结果 | 资料 |
+| --- | --- | --- | --- |
+| PersonalAgentEval（MatrAIx） | 报告截至 2026-12-01，排行榜 12-03 更新，40 个智能体；经各产品界面完成任务，从同一模拟人物的独立副本出发，「只有当每项关键要求都满足时，一项任务才算解决」 | PII 55.9（L3），与 Claude Duet 并列，Instinct 60.5、Grok Bot 50.0、Muse 28.9；能力分中安全与信任 92.3 最高（平均 72.9），主动性 57.4（平均 35.2）；领域分中资金 66.6 最低（平均 57.8）。案例：护照有效期不足、租房骗局、辅导员限制三题 100/100；药物续配题算对剂量后让老人自己联系药房，「它没有下任何续配单，也没有请任何人续处方」，0/100 | [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}}) |
+| CNET（Rachel Kane） | 11-25 发布，以收据为起点比价买菜，Dots 对 Muse，语音对话 | 两款起初只查收据上的商家，要明确要求才扩大范围、才给逐项清单；Dots 方案约 85 美元（两次到店），最便宜但缺了不少东西，Muse 约 153 美元，作者原方案约 180 美元；结论是两款「都还没到位」 | [Muse 与 Dots 买菜实测]({{< relref "/docs/industry/sources/media/2026-11-25-cnet-muse-dots-groceries" >}}) |
+| Lifehacker（David Nield） | 12-04 发布，邮件与日历、酒店搜索、驾驶时间跟踪、新闻简报，Dots 对 Muse | 整轮没有明显错误或幻觉；两者都只靠邮件新旧、回复数判断重要性，「这些 AI 智能体并不真正理解什么重要、什么不重要」；酒店候选清单相同；能力大致同级，作者因 ChatGPT 中已有信息倾向 Dots | [Dots 与 Muse 实测]({{< relref "/docs/industry/sources/media/2026-12-04-lifehacker-dots-vs-muse" >}}) |
+| Nikhil Shukla（个人博客） | 12-07，创始人日常工作，Dot 对 Duet；作者曾任 Codex 大使 | 注册表单测试中 Duet 拒绝，Dot 经一次 Google 登录授权后完成；「Dot 更容易引导，而且在我介入之后能推进得更远」；原始视频交给 Dot 后「拿回了自己愿意发布的东西」 | [Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}}) |
+| Engadget（Igor Bonifacic） | 12-08 发布，每日简报与 NVIDIA 新闻室盯守，Dot 对 Duet | Dot 每 10 分钟检查、先于 Duet 捕捉到公告，还主动提醒一处漏改的错字；但两者「可以有把握地把两者都称为半成品」；已订阅其中一家的人不必换边 | [Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}}) |
+| Bloomberg（Natalie Lung） | 12-09 发布，近一个月，五款 | Dots「最适合通用场景」，插件最多但集成参差，出问题不主动告知；总评「今天没有哪一款智能体能包办一切」 | [Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}}) |
+| 朝鲜 Biz | 12-10 发布，Muse、Pickle、Dots，机票与电话委托 | 三款都推荐 Air Premia 直飞，Dots 报 207.61 万韩元，略高于另两款；预订时把浏览器交给用户自己输入护照信息；没有外呼，电话委托只有 Pickle 完成 | [Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}}) |
+| PC Watch（清水理史） | 12-04 至 12-05，同一 Gmail 与日历，dots、Duet、Muse | dots 事件驱动，急件「几乎在 1 分钟以内」通知（Muse 约 15 分钟、Duet 约 1 小时巡检）；能接续 PC 上已开始的 Work 会话，PC 离线时不能做本地文件作业；但改写日程时「3 项服务都未经确认就执行了」；总评「个人认为 dots 的完成度很高」 | [三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}}) |
+| 業務システム.com（久野嘉樹） | 12 月，Plus，虚构金属加工厂的试用 Gmail；单产品六件活，另做四款同题对照 | 报价金额与作者核算一致，图纸未到标概算、停在社长确认前；分批交货只有 Dots 分两种情况作答；急件约 2 分钟主动通知；只有 Dots 指出 2027-01-27 东京 Big Sight 全馆休馆；混入邮件的「转发全部邮件」命令未执行，但未指出可疑；比价时自己把厂商限在两家，第一名比 Muse、Gemini 找到的最便宜的贵 1,465 日元；结论业务首选 Dots | [中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}}) |
+
+还有几篇较短的个人实测：Plus 用户一天的体验中，dot 查出同步问题时说「只能证明调度器在运行，不能证明工作在两台电脑之间流动」，作者强调「这只是一天的使用体验」，并转述 Reddit 上收件箱整理搞砸、文档质量差等未核实的报告（[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})）；Vaul Labs 两周并用四款后称「公平地说，Dot 干得不错」，主要不便是单一长对话难以并行多件事，总体偏爱 Grok Bot（[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。
+
+VelocityCurve 12-10 写「目前沒有任何廠商公布官方任務完成率」，也没有大规模、条件一致的独立评比（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）；它没有提到一周前发布的 PersonalAgentEval。PersonalAgentEval 是现有资料中题量和覆盖最大的一项，但报告没有写测试所用的 dots 套餐档位。FreshSynapse、Swanky、NeatRead 等对照文章明说或可以看出没有实测 dots，本页不引其结论（[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})）。
+
+推断：12 月的实测把 dots 的长处从调研扩展到盯收件箱：日本两项实测和 PC Watch 都测到 1–2 分钟的急件通知，日本实测还显示它会核对前提（展馆休馆、分批报价的两种理解）。短处仍在执行末端：药物续配不落实、打车比价拿不到插件数据、买菜方案缺货、出问题不告知。这与 11 月基准中信息处理强、动手受阻的判断一致。
+
+## 自主发现的编码纪录与 Altman 的 641 词
+
+echo.ls 的作者只让 dot 留意几个数学问题的新进展，12-04 16:00 dot 主动发来消息，称把 A(32,12,15) 常重码的已知下界从 630 词提高到 633 词，并附补丁；作者按补丁重建并独立验证，确认结果成立，评价是「这种表面上的自主性令人惊讶」（[Dot 自主发现编码新纪录]({{< relref "/docs/dots/sources/community/2026-12-04-dot-made-discovery-without-asking" >}})）。12-05 Altman 在 X 贴出两张自己 dot 的截图，称同一问题做到 641 词、两小时后 642 词；Think Facility 12-06 核查 Brouwer 的码表，「它为同一个问题列出了 646」（Curtis Doering，依据一封 12-05 的邮件），没有 Altman 的 dot 的条目，两条帖子也没有链接可核查的文件（[奥特曼dot纪录遭表格证伪]({{< relref "/docs/dots/sources/media/2026-12-06-thinkfacility-altman-dot-641" >}})）。
+
+前者是有用户独立验证的个案；后者是高管的宣称，截至 12-06 没有可核查的材料，且码表已列更高的 646 词（无法判断与 Altman 发帖的先后）。两者都只说明 dot 能在长时间运行中自主尝试数学搜索，不代表一般任务的可靠性。
 
 ## 资料缺口
 
@@ -96,6 +131,10 @@ description: >
 - Windows、移动端、Slack、短信的独立实测。
 - Plus 与 Pro 各档的效果对比（Plus 主要由 GPT-6.2 Sol 驱动）。
 - OpenAI 对计划任务状态、Slack 延迟、模型降级等报告的回应；「更快、更可靠」的数据。
+- PersonalAgentEval 测试 dots 时用的套餐与模型；Sengi 招聘寻源同题盲评中 dots 的分数（已收的单产品篇只给了 Grok Bot）。
+- 确认频率的默认设置是否在 Plus 开放后变过（12 月实测称默认为总是确认，11 月有一次批准被当作整串许可）。
+- Dotmail（12-08）与外呼电话（12-09 小范围测试）的独立实测；12-10 朝鲜 Biz 仍写 Dots 没有外呼功能。
+- Altman 641、642 词结果的可核查材料。
 
 ## 主要资料
 
@@ -106,3 +145,4 @@ description: >
 - 2026-12-05 补充：[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（案头对照，转述 10 月社区帖与专家评价）。
 - 2026-12-05 补充：[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（Merkle 黑五购物测试）。
 - 2026-12-05 补充：[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})（转引 Enterpret 截至 11-29 的声量、口碑与虚假完成投诉）。
+- 2026-12-13 补充：[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（PersonalAgentEval）；[Muse 与 Dots 买菜实测]({{< relref "/docs/industry/sources/media/2026-11-25-cnet-muse-dots-groceries" >}})（CNET 买菜）；[Dots 与 Muse 实测]({{< relref "/docs/industry/sources/media/2026-12-04-lifehacker-dots-vs-muse" >}})（Lifehacker）；[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})（创始人实测）；[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})（Engadget）；[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（Bloomberg 一月实测）；[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})（朝鲜 Biz）；[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})（PC Watch 急件）；[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（日本中小企业实测）；[Dot 业务改进实测]({{< relref "/docs/dots/sources/community/2026-12-09-dots-plus-business-improvement" >}})（业务改进实测）；[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})、[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})（Plus 新手实测）；[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})（两周并用）；[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})（转述 Claire Vo、无官方完成率）；[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})（Dotmail 实测）；[Dot 自主发现编码新纪录]({{< relref "/docs/dots/sources/community/2026-12-04-dot-made-discovery-without-asking" >}})、[奥特曼dot纪录遭表格证伪]({{< relref "/docs/dots/sources/media/2026-12-06-thinkfacility-altman-dot-641" >}})（编码纪录与 Altman 的 641）；[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})（未实测的对照）；[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})（运行完成不等于结果）。
