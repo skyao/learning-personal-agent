@@ -1,5 +1,5 @@
 来源：https://play.google.com/store/apps/details?id=ai.manus.agents&hl=en
-取文：2026-11-05，直接下载；只取「About this app」的应用介绍正文（页面显示 Updated on Nov 4, 2026，下载量 50K+），未取评分、评论与数据安全栏
+取文：2026-12-13，直接下载；只取「About this app」的应用介绍正文（页面显示 Updated on Dec 12, 2026，下载量 100K+，应用名已改为 Cue: Your Personal AI Agent），未取评分、评论与数据安全栏
 
 Cue has its own identity and can use the apps you authorize to help with everyday tasks, online and in person. From choosing a coffee and planning a trip to organizing your day and helping you learn, Cue can be there to lend a hand.
 
@@ -17,9 +17,7 @@ From planning a trip to everyday shopping, Cue can help you take care of daily t
 
 LET CUE USE YOUR APPS
 
-With your permission, Cue can connect to and use supported apps, including email, calendar, and messaging services. It can help organize travel details, plan everyday activities, and adjust your schedule when plans change.
-
-You can decide at any time which apps Cue can use and what permissions to grant.
+With your permission, Cue can connect to and use supported apps, including email, calendar, and messaging services. It can help organize travel details, plan everyday activities, and adjust your schedule when plans change. You can decide at any time which apps Cue can use and what permissions to grant.
 
 REMEMBER WHAT MATTERS
 
@@ -29,5 +27,4 @@ AUTOMATE EVERYDAY ROUTINES
 
 Have Cue put together your daily agenda, help prepare a weekly shopping list, or watch for changes that matter to you. Automations can run on a schedule or respond to supported events and conditions. You decide what starts each workflow and what your Cue does next.
 
-Cue currently requires an invitation code. You can create an account for free and enter your code after signing in. Once you have access, Plus membership is included at no charge.
-
+Cue currently requires an invitation code. You can create an account for free and enter your code after signing in.
