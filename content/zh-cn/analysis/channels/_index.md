@@ -31,7 +31,7 @@ description: >
 | Today | 自有 App（桌面、移动、网页） | 国内版绑定微信；国际站 WhatsApp 标为 Soon | 无 | 用户名义，先经确认 | [Today：交互渠道]({{< relref "/docs/today/analysis/channels" >}}) |
 | Gemini Spark | Gemini 应用的 Chat / Task 切换 | 短信（RCS）、gemini@google.com、Google Messages 测试版（均限美国） | 无；短信与电话用 Google 的号码 | 用户的 Gmail；代打电话时声明是 AI 助手 | [Gemini Spark：交互渠道]({{< relref "/docs/gemini-spark/analysis/channels" >}}) |
 | Instinct | 无独立 App；网页工作区管设置 | iMessage、WhatsApp、短信、电话、邮件；iMessage 群聊 | 自己的 iPhone、WhatsApp 账号、邮箱 | 智能体自己 | [Instinct：交互渠道]({{< relref "/docs/instinct/analysis/channels" >}}) |
-| WorkBuddy | 桌面客户端 | 手机 App；微信、微信客服号、企业微信、QQ、飞书、钉钉六种「助理」；企业微信通讯录机器人 | agent.qq.com 邮箱 | 自己的邮箱；回复、转发须确认 | [WorkBuddy：交互渠道]({{< relref "/docs/workbuddy/analysis/channels" >}}) |
+| WorkBuddy | 桌面客户端 | 手机 App；微信、企业微信、QQ、飞书、钉钉五种「助理」（12-08 版帮助页删去微信客服号）；企业微信通讯录机器人 | agent.qq.com 邮箱 | 自己的邮箱；回复、转发须确认 | [WorkBuddy：交互渠道]({{< relref "/docs/workbuddy/analysis/channels" >}}) |
 | Microsoft Autopilot | Copilot 网页或桌面应用 | Teams 一对一、邮件；移动端借 Microsoft 365 Copilot、Teams、Outlook | 名称、头像、邮箱、日历、Entra 代理身份 | 一对一可用所有者身份，自主工作或对他人只用自己的身份 | [Microsoft Autopilot：交互渠道]({{< relref "/docs/microsoft-autopilot/analysis/channels" >}}) |
 | Poke | 无独立 App | Apple Messages、Telegram、WhatsApp、RCS（各处列法不一） | 以「新联系人」出现；可认领 @poke.com 邮箱 | 资料未说明代发时如何标识 | [Poke：交互渠道]({{< relref "/docs/poke/analysis/channels" >}}) |
 

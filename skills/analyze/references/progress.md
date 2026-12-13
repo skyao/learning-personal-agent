@@ -18,6 +18,8 @@
 
 **2026-12-13 Muse 增量**（用户要求「分析 Muse 的新资料」，在 12-06 截止之后单独恢复）：114 篇（muse 89、industry 25，collectedAt 12-05 至 12-12）加 4 篇重收（Charm 页 meta.com 版、Forter 活页、MadRobot 四款对照、Toolcolumn），7 组 Sonnet 提取、7 个 general-purpose 子 agent 改折叠稿，主对话改总览，13 页全改。产品形态未变，按增量处理。主要新内容：12-07 欧盟、12-10 韩国台湾香港新西兰海湾挪威等多地同日开放；Messenger、Facebook、CarPlay 入口；12-10 七个商务连接器与 Meta One 专业订阅测试；PSIVal 长周期评测；Sensor Tower 增长停滞与摩根士丹利下载加速两组相反数字；Charm 媒体评测。15 篇读过未引用，记入 uncited。其余产品仍按 12-06 截止的状态，`--new` 不为 0 属正常。
 
+**2026-12-13 WorkBuddy 增量**：23 篇新资料（12-05 至 12-12 收集）加 4 篇原文更新（助理、助理接入指南、模型配置 12-08 版，更新日志 5.13.0、5.13.1），2 个 Sonnet 子 agent 提取，4 个 general-purpose 子 agent 改折叠稿，改了全部 12 页；设备新建为单独一页（官网 8 个入口、鸿蒙、Flyme AIOS、雷鸟 iO、远程控制回归，资料已够）。`--new` 为 0。跨产品主题页只改了 channels 表中 WorkBuddy 一格（六种改五种）；devices 主题页的 WorkBuddy 仍按「只有总览」写，留给主题维度下次更新。其他产品开工时重新数 `--new`。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
@@ -33,7 +35,7 @@
 | today | 12-05 | 12-04 | 12-05 | 12-05 | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 | 12-05 |
 | gemini-spark | 12-04 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-04 | 12-04 | — | 12-04 |
 | instinct | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-05 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
-| workbuddy | 12-05 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-04 |
+| workbuddy | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 |
 | microsoft-autopilot | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 |
 | poke | 12-02 | — | — | 11-29 | 11-09 | 11-29 | — | — | 11-28 | — | 11-29 | 11-29 | 11-29 |
 
@@ -296,6 +298,10 @@
 | 2026-12-13 | muse runtime | 虚拟机规格与回收 10 月与 12 月实测不一（2 vCPU、100 GB、空闲几分钟回收 对 4 vCPU、150 GiB、每几小时替换），不明是规格变化还是测量条件不同 | /docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison、/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide |
 | 2026-12-13 | muse models | Charm 语音模型的名称、规模与和 Wonder、Spark 的分工；PSIVal 只公布 Meta 自家模型；台湾社区稿称订阅帮助页写两档都跑 Wonder，库存 11-04 版帮助页无此说法，宜重收 | /docs/muse/sources/community/2026-12-07-muse-charm-model-gap、/docs/muse/sources/official/2026-12-11-psival-personal-superintelligence-benchmark、/docs/muse/sources/official/2026-09-08-help-about-subscriptions |
 | 2026-12-13 | muse devices | CarPlay 无官方公告与国家名单；Mac 应用各市场可用性；美国以外 Charm 高级语音、笔记、电话、短信不可用且无日期；商店规格无拆解核实，无经 Muse 下单 Charm 的买家记录 | /docs/muse/sources/media/2026-12-07-macrumors-muse-carplay、/docs/muse/sources/official/2026-12-07-muse-eu-launch、/docs/muse/sources/media/2026-12-08-muse-charm-review-impress-watch |
+| 2026-12-13 | workbuddy | 国际版开放地区、Pro+ 与 Ultra 的上线日期、具体模型列表；各模型积分倍率的官方出处（目前只有社区截图）；「订阅优先」「夜间折扣」规则 | /docs/workbuddy/sources/official/2026-12-11-intl-pricing-details、/docs/workbuddy/sources/community/2026-12-07-smzdm-billing-points-analysis |
+| 2026-12-13 | workbuddy | 远程控制下线与回归的官方说明和日期；微信客服号被删的原因；截图提问出自哪个版本（社区称 5.12.3，更新日志 5.12.3 只有修复） | /docs/workbuddy/sources/community/2026-12-11-workbuddy-remote-control-returns、/docs/workbuddy/sources/community/2026-12-09-workbuddy-screenshot-question |
+| 2026-12-13 | workbuddy | 雷鸟 iO、Flyme AIOS 接入的方式与可用范围；苹果 iWork 接入的官方原文、版本要求 | /docs/workbuddy/sources/media/2026-12-11-rayneo-io-workbuddy、/docs/workbuddy/sources/media/2026-12-08-ithome-workbuddy-apple-iwork |
+| 2026-12-13 | workbuddy | QuestMobile 10 月办公赛道报告原文；「年化收入是腾讯会议两倍以上」比的是哪项指标 | /docs/industry/sources/media/2026-12-05-techstar-office-agent-personal-agent |
 
 ## 分析中发现的资料页问题
 
@@ -502,3 +508,18 @@
 | 2026-12-13 | /docs/industry/sources/community/2026-12-03-shellbench-december-update | products 列 muse 依据弱：original.md 中 Muse 只出现 2 次，都是榜单里 Muse Wonder Full / 1.0 两个模型名，测的是模型而非 Muse 产品（与 11-24 版同类问题） | |
 | 2026-12-13 | /docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test | products 列 muse 依据弱：original.md 中 Muse 只出现 1 次（一句「与 ChatGPT dots、Meta Muse、Viktor 同题」），无 Muse 内容 | |
 | 2026-12-13 | /docs/muse/sources/official/2026-09-08-help-about-subscriptions | 库存为 11-04 版，未提模型；台湾社区稿（/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide）引同一帮助页称两档都在 Muse Wonder 上运行，帮助页可能已更新，宜重收 | |
+| 2026-12-13 | /docs/workbuddy/sources/community/2026-12-09-workbuddy-screenshot-question | tags 含「交互渠道」，但该标签指消息应用、邮箱、电话等交流入口；正文是「截图提问」的输入方式（菜单与快捷键唤起、标注工具），只在比较截图工具时顺带提到微信截图，没有渠道内容（主题 workbuddy 提取中发现） | 待收集一侧处理：建议 tags 去掉「交互渠道」，保留功能更新、实测评测 |
+| 2026-12-13 | /docs/workbuddy/sources/official/2026-11-02-help-assistant、/docs/workbuddy/sources/official/2026-11-02-help-assistant-guide | 解绑按钮的措辞两页不一致：助理页写「取消链接」，接入指南写「取消连接」；接入指南同页仍有「企微 AIBot 集成」「先解绑后重新扫码」旧称与「可使用成员围」笔误 | 无需改：原文如此（原站 12-08 版两页措辞不一，页面 dateNote 已分别注明），资料页照录 |
+| 2026-12-13 | /docs/workbuddy/sources/official/2026-11-02-help-assistant、/docs/workbuddy/sources/official/2026-11-02-help-model | 收录说明仍写「旧笔记 learning-ai-agent 的 WorkBuddy 资料索引引用过这一页」，12-08 改版后微信客服号已删除 | 无需改：收录说明记的是收录来源，不是对内容的断言；改版情况已写进 dateNote 与摘要，分析页按 12-08 版写即可 |
+| 2026-12-13 | /docs/workbuddy/sources/official/2026-11-02-help-model | 内置模型表无积分倍率；Kimi-K3 与 Kimi-K2.8-Preview、GLM-5.4 与 GLM-5.3-Flash 说明文字相同；「辅助任务模型」一节排在「声明」之后；摘要的模型清单以「等」省略 | 无需改：原文如此（说明重复、章节顺序、未写倍率都是原站页面的样子）；摘要已注明「以客户端实际展示为准」，分析页以正文表为准 |
+| 2026-12-13 | /docs/workbuddy/sources/official/2026-11-03-changelog | 5.13.0、5.13.1 仍标「灰度中」；目录名日期（11-03）与最新条目日期（12-10）不一致；修复项多于新增项，国内版与国际版未区分 | 无需改：目录日期取首次收录时的页面日期，更新规则就是目录名不变、frontmatter date 随新版；灰度标注与条目口径是原文内容 |
+| 2026-12-13 | /docs/workbuddy/sources/official/2026-12-11-intl-about-credits、/docs/workbuddy/sources/official/2026-12-11-intl-pricing-details | 国际版积分页「Bonus credits」行有效期、获取方式单元格为空；Free plan 100 credits 与欢迎积分 250 并存未说明叠加关系；定价页「限时」权益无截止日期 | 无需改：原站表格与说明如此，积分示例日期是文档示例；分析页注明口径不明即可 |
+| 2026-12-13 | /docs/workbuddy/sources/community/2026-11-30-workbuddy-deepseek-v41-flash-free | 限免窗口为 12 月 1–14 日，千问办公文章称 WorkBuddy 把限免模型延至 12 月 31 日，口径不一；fidelity 为仅链接、窗口未注明时区 | 无需改：本页收录说明与摘要已写明仅链接占位、时区未注、仅限国际版；与千问文章的差异是两篇各自的说法（国内版或另一次延期），分析页并列写出 |
+| 2026-12-13 | /docs/industry/sources/media/2026-12-05-techstar-office-agent-personal-agent | 摘要里「日活」「11 月初」「11 月 18 日」时间点并存；「Persoanl Agent」笔误；转载页无原文链接 | 无需改：摘要忠实于原文（原文第 47 行写 11 月 18 日财报电话会，第 57 行写截至 11 月初日活超 1000 万）；笔误与无原文链接收录说明已注明 |
+| 2026-12-13 | /docs/workbuddy/sources/media/2026-12-02-xinlangcaijing-workbuddy-ai4s、/docs/workbuddy/sources/community/2026-12-03-ecarx-flyme-aios-workbuddy | 前者归 media 但正文是腾讯云公告转载；后者发布方是合作方 ECARX 而非腾讯，归 community | 无需改：两页收录说明都已写明（前者「正文注明来源为腾讯云」，后者「发布方是合作方 ECARX，按来源类型规则归 community」），证据性质分析页自行注明 |
+| 2026-12-13 | /docs/workbuddy/sources/community/2026-12-08-juejin-opc-course | 证据性质应标「官方课程解读」而非官方课程原文；文中自认官网「核心能力」条数表述不一致 | 无需改：资料页作者与摘要已写明是作者核实后的解读（鹿邑网爬，掘金），归 community；条数不一是原文自述 |
+| 2026-12-13 | /docs/industry/sources/community/2026-12-05-doubao-work-vs-workbuddy-cost、/docs/industry/sources/community/2026-12-10-qwenwork-organizational-path | 作者未署名、「公开资料显示」无出处、套餐档位与日期未注明；WorkBuddy 数字多为转引、口径不一 | 无需改：原文如此，属资料可信度，分析页注明即可 |
+| 2026-12-13 | /docs/workbuddy/sources/media/2026-12-11-rayneo-io-workbuddy、/docs/workbuddy/sources/media/2026-11-24-tiangongkaizhi-workbuddy-hands-on、/docs/workbuddy/sources/media/2026-12-09-workbuddy-harmonyos-annual-app | 快讯仅一句话、「眼睛」疑为「眼镜」之误；天工开智文数字无出处、排队名次为网友截图转述；鸿蒙获奖文为官方数据转述 | 无需改：均为原文内容的局限（雷鸟页已注明笔误），分析页按「媒体转述」写、不写成已可用 |
+| 2026-12-13 | /docs/workbuddy/sources/community/2026-12-07-smzdm-billing-points-analysis、/docs/workbuddy/sources/community/2026-12-11-workbuddy-remote-control-returns、/docs/workbuddy/sources/community/2026-12-10-workbuddy-temporary-chat、/docs/workbuddy/sources/community/2026-12-04-yupi-workbuddy-hands-on、/docs/workbuddy/sources/community/2026-12-07-wawashuoai-stock-system、/docs/workbuddy/sources/community/2026-12-01-daliu-step5-hands-on、/docs/workbuddy/sources/community/2026-12-03-beike-bb-video-shorts、/docs/workbuddy/sources/community/2026-12-07-juzi-editable-design-poster | 积分有效期与官方口径不一、用户晒单无法核对；下线与恢复日期未给；版本发布日期未给、线索来自读者截图；营销话术、倍率依赖限免模型；演示性质；Step 5 参数转述无出处；第三方开源技能 | 无需改：均为各文自身的局限或作者说法，不是资料页的标签、摘要错误，分析页按「社区实测」写并注明口径 |
+| 2026-12-13 | /docs/workbuddy/sources/media/2026-12-02-xinlangcaijing-workbuddy-ai4s | 内容摘要称开放平台「覆盖 55 个专业场景、超 30 个垂直领域」，正文找不到这组数字 | 待收集一侧处理：核对原文，正文没有就从摘要删去或注明出处 |
+| 2026-12-13 | /docs/workbuddy/sources/community/2026-12-07-wawashuoai-stock-system | 内容摘要写日报筛「业绩变脸、交易所问询」，正文提示词是「业绩变动」与监管问询 | 待收集一侧处理：摘要措辞改成与正文一致 |
