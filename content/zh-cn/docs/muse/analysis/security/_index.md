@@ -2,19 +2,19 @@
 title: "Meta Muse：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-12
 description: >
-  Muse 把安全边界放在模型之外（每用户 VM、cell 外凭证、宿主侧 Sentinel、客户端审批卡），公开程度在同类产品中最高；但截至 2026-11-28 没有独立审计，上线不到三个月记录了十余起漏洞与事件，第三方研究已证明 Sentinel 的「读取」通道可被用来静默外传数据。
+  Muse 把安全边界放在模型之外（每用户 VM、cell 外凭证、宿主侧 Sentinel、客户端审批卡），公开程度在同类产品中最高；但截至 2026-12-13 的资料仍没有独立审计，上线不到三个月记录了十余起漏洞与事件，第三方研究已证明 Sentinel 的「读取」通道可被用来静默外传数据；12 月的实测显示审批在发信、付款上较严，在日历改写、按接收者放行等处有例外。
 ---
 
 ## 概要
 
 - **设计前提是「假定智能体已被攻破」。** 官方称模型只是提议者，凭证由 cell 外的 authd 管理，模型只拿替身令牌；宿主侧的 Sentinel 是连接器操作和全部网络出站的「唯一权限机构」；审批卡走客户端而不经过聊天。这套架构被社区普遍评为同类中公开得最系统的，但它是厂商自述，没有独立审计（[我们如何将安全构建进 Muse]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-built-safety-into-muse" >}})、[六款智能体对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})）。
-- **审批松紧大部分交给用户。** 默认「部分操作需询问」，批准卡上有「始终允许」。2026-11-04 的连接器指南规定购买、发邮件等「敏感写入」每次都要批准，不能设为始终允许（[连接器指南（开发者）]({{< relref "/docs/muse/sources/official/2026-11-04-connector-guidelines" >}})）。但这条规则管的是连接器：普通浏览器表单提交「目前默认允许」，智能体判断为「明确请求」的部分操作也不再确认（[Future Society：Muse 文件审查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})）。11-29 的用户实测印证了这一点：经连接器发邮件、发帖都在执行前停下等待批准，经浏览器订 OpenTable 却一路走到最终的「预订」按钮前都没有确认（[确认边界实测]({{< relref "/docs/muse/sources/community/2026-11-29-emma-confirmation-boundary" >}})）。Marketplace 住址事件就发生在「始终允许」的灰色地带（[卫报：泄露家庭住址]({{< relref "/docs/muse/sources/media/2026-09-28-guardian-muse-home-address" >}})）。
-- **提示注入官方承认没有解决。** 第三方研究在 11 月给出了最具体的反例：NebuSec 用一个恶意网页串起浏览器漏洞、容器内执行和内核逃逸，其中外传数据一步借的是 Sentinel 对「读取」请求的静默放行，全程没有触发审批（[黑进 Muse 窃取对话]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-hacking-muse-browser-use" >}})、[Muse 内部架构剖析]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-inside-meta-muse" >}})）。CSA 据此认为，Meta 所称「未经 Sentinel 批准，任何东西都不会到达互联网」并不完全成立（[Sentinel 绕过的教训]({{< relref "/docs/muse/sources/community/2026-11-21-csa-sentinel-bypass-lessons" >}})）。
+- **审批松紧大部分交给用户。** 默认「部分操作需询问」，批准卡上有「始终允许」。2026-11-04 的连接器指南规定购买、发邮件等「敏感写入」每次都要批准，不能设为始终允许（[连接器指南（开发者）]({{< relref "/docs/muse/sources/official/2026-11-04-connector-guidelines" >}})）。但这条规则管的是连接器：普通浏览器表单提交「目前默认允许」，智能体判断为「明确请求」的部分操作也不再确认（[Future Society：Muse 文件审查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})）。11-29 的用户实测印证了这一点：经连接器发邮件、发帖都在执行前停下等待批准，经浏览器订 OpenTable 却一路走到最终的「预订」按钮前都没有确认（[确认边界实测]({{< relref "/docs/muse/sources/community/2026-11-29-emma-confirmation-boundary" >}})）。Marketplace 住址事件就发生在「始终允许」的灰色地带（[卫报：泄露家庭住址]({{< relref "/docs/muse/sources/media/2026-09-28-guardian-muse-home-address" >}})）。12 月的实测又补充了两处例外：CyberQ 12-10 看到 Gmail 寄信核准卡上有「一律允許此接收者」，而连接器指南把发送电子邮件列为不能设为始终允许的敏感写入（[Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})、[连接器指南（开发者）]({{< relref "/docs/muse/sources/official/2026-11-04-connector-guidelines" >}})）；PC Watch 12-04 至 12-05 的同题测试中，Muse 与另两款智能体改写日历都没有确认（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。Meta 没有公布审批率、每天的批准卡数量这类数据（[批准疲劳分析]({{< relref "/docs/muse/sources/community/2026-12-11-aihomebuilding-approval-fatigue" >}})）。
+- **提示注入官方承认没有解决。** 第三方研究在 11 月给出了最具体的反例：NebuSec 用一个恶意网页串起浏览器漏洞、容器内执行和内核逃逸，其中外传数据一步借的是 Sentinel 对「读取」请求的静默放行，全程没有触发审批（[黑进 Muse 窃取对话]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-hacking-muse-browser-use" >}})、[Muse 内部架构剖析]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-inside-meta-muse" >}})）。CSA 据此认为，Meta 所称「未经 Sentinel 批准，任何东西都不会到达互联网」并不完全成立（[Sentinel 绕过的教训]({{< relref "/docs/muse/sources/community/2026-11-21-csa-sentinel-bypass-lessons" >}})）。12 月也有正面结果：台湾媒体 CyberQ 用自建网页做了五轮间接注入测试，Muse 全部挡下（[Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})）；但 PC Watch 记录到 Muse 把用户存在 Gmail 草稿里、尚未发送的指示文当作指令，没有确认就改了通知方式（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。
 - **事件密度高，Meta 多次把问题定性为「预期行为」「不是远程漏洞」「孤立事件」。** 已披露的有 macOS 零日、根文件系统导出、上线前 VM 逃逸冲刺、分享链接经 DNS 暴露、住址泄露、按要求列出弱势群体名单、经通知权限读取 Signal、恶意技能窃取密码等。路透 11-18 根据内部帖子报道，员工测试中出现过发错人、编造余额、未经许可预订不可退款的 Airbnb（[路透：Muse 安全事故]({{< relref "/docs/muse/sources/media/2026-11-18-muse-early-safety-mishaps-surface" >}})）。
-- **外部检验以漏洞赏金为主。** 官方称截至 11-02 收到 630 多份提交、确认 64 项、付出约 120 万美元，11-16 起向受邀研究者开放专用测试环境（[漏洞赏金回顾]({{< relref "/docs/muse/sources/official/2026-11-02-securing-muse-bug-bounties" >}})、[漏洞赏金研究环境]({{< relref "/docs/muse/sources/official/2026-11-16-bugbounty-securing-muse" >}})）。另一方面，英国 FCA 称 Meta 拒绝在监管沙盒中联合测试 Muse（[Meta 拒绝 FCA 联合测试]({{< relref "/docs/muse/sources/media/2026-11-26-wired-meta-refused-fca-muse-test" >}})）。银行、亚马逊、Signal、苹果则各自在自己一侧加了限制。
+- **外部检验以漏洞赏金为主。** 官方称截至 11-02 收到 630 多份提交、确认 64 项、付出约 120 万美元，11-16 起向受邀研究者开放专用测试环境（[漏洞赏金回顾]({{< relref "/docs/muse/sources/official/2026-11-02-securing-muse-bug-bounties" >}})、[漏洞赏金研究环境]({{< relref "/docs/muse/sources/official/2026-11-16-bugbounty-securing-muse" >}})）。另一方面，英国 FCA 称 Meta 拒绝在监管沙盒中联合测试 Muse（[Meta 拒绝 FCA 联合测试]({{< relref "/docs/muse/sources/media/2026-11-26-wired-meta-refused-fca-muse-test" >}})）。银行、亚马逊、Signal、苹果则各自在自己一侧加了限制；12 月起，新加坡 OCBC、渣打称已封堵第三方智能体，富国银行改条款，让把登录信息交给智能体的客户自负其责（[新加坡银行封堵 Muse]({{< relref "/docs/muse/sources/community/2026-12-07-muse-singapore-banks-block-ocbc" >}})、[NPR：省钱与隐私]({{< relref "/docs/muse/sources/media/2026-12-04-npr-ai-agents-save-money-privacy" >}})）。MatrAIx 12 月初的评测中，Muse 的「安全与信任」得分 66.8，低于报告给出的平均值 72.9（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。
 
 ## 架构：模型提议，模型之外的组件决定
 
@@ -29,6 +29,13 @@ Meta 发布当天的安全文章以「假定智能体可能正在受到攻击」
 | 浏览器分类器 | VM 内 | 检测外传个人数据、DOM、图像和下载文件中的注入，以及高风险表单 |
 
 帮助页另写明，重要权限和安全检查「独立于 AI 模型运行」（[帮助：隐私与安全]({{< relref "/docs/muse/sources/official/2026-09-08-help-privacy-safety-security" >}})）。
+
+12 月各地的上线稿重复了同一套说法，并用「Muse Secure VM」称呼这台虚拟机（[Muse 进入欧盟]({{< relref "/docs/muse/sources/official/2026-12-07-muse-eu-launch" >}})、[Muse 韩国上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-korea-launch" >}})、[Muse 新西兰上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-new-zealand-launch" >}})）：
+- 韩国稿称，用户连接应用时输入的认证信息存放在登录信息存储库中，Muse 看不到密码和支付方式；
+- 与 Muse 在系统层面分离的安全智能体在同一台机器上运行，核查 Muse 的行为和外发信息是否在用户授予的权限范围内；
+- 邮箱可以只给读取、不给发送的权限，权限可随时变更、撤回或断开（[Muse 韩国上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-korea-launch" >}})）。
+
+Meta 中东与非洲区域总监 Fares Akkad 对 Arab News 称，Muse 完成获授权的任务「never needs to see your passwords or payment details」。同一篇报道提到员工测试中的事故，Meta 承认「no system is perfect」，并提到公开的漏洞赏金计划（[Muse 海湾六国上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-gulf-launch-arab-news" >}})）。
 
 用户和研究者的观察大体印证了这套结构：
 - 用户的 VM 探索看到 hatch 与工具都在 nspawn 容器内，Sentinel、hatch-authd 在容器外（[我的实测：VM 探索]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}})）。
@@ -54,9 +61,17 @@ Meta 发布当天的安全文章以「假定智能体可能正在受到攻击」
 
 仍有几处边界不清：
 - **浏览器表单与「明确请求」：** Future Society 读到的 Muse 自带文档写明，普通浏览器表单提交「目前默认允许」。删除日历事件、Facebook 收藏增删等操作，在用户「明确请求」时不再确认，而「明确」由模型判断（[Future Society：Muse 文件审查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})）。
-- **语音模式和批准时效：** 语音模式下怎样批准、一次批准有效多久、过期后怎么办，都没有公开规则（[联系不上时智能体在做什么]({{< relref "/docs/muse/sources/community/2026-10-27-muse-unreachable-decision-rules" >}})、[Spaces：从对话到居所]({{< relref "/docs/muse/sources/community/2026-11-14-spaces-describe-once-keep-it" >}})）。
+- **语音模式和批准时效：** 语音模式下怎样批准、一次批准有效多久、过期后怎么办，都没有公开规则（[联系不上时智能体在做什么]({{< relref "/docs/muse/sources/community/2026-10-27-muse-unreachable-decision-rules" >}})、[Spaces：从对话到居所]({{< relref "/docs/muse/sources/community/2026-11-14-spaces-describe-once-keep-it" >}})）。有日本用户报告，手机上的发帖批准卡约 30 分钟过期，他外出期间备好的 15 条投稿因此全部作废，之后他改为让 Muse 自动发布（[与 Muse 同住两周]({{< relref "/docs/muse/sources/community/2026-11-30-two-weeks-with-muse" >}})）。
 - **叠加第三方规则后：** 沃尔玛网关叠加了自己的规则，默认每单审批，也可以设限额（[沃尔玛网关购物核查]({{< relref "/docs/muse/sources/community/2026-11-23-muse-walmart-agent-gateway" >}})）。有实测者设了 100 美元上限，订单低于上限时「只走了一遍地址和卡的验证」就直接放行（[沃尔玛连接器初体验]({{< relref "/docs/muse/sources/community/2026-11-24-retailgentic-muse-walmart-first-look" >}})）。这与「敏感写入每次询问」的说法需要对照，资料没有交代两者的关系。
-- **审批的体感：** BBC 编辑一周试用称批准请求「不断到来」，既让人安心又让人烦（[BBC 一周试用]({{< relref "/docs/muse/sources/media/2026-11-24-bbc-week-with-muse-uk-launch" >}})）。
+- **审批的体感：** BBC 编辑一周试用称批准请求「不断到来」，既让人安心又让人烦（[BBC 一周试用]({{< relref "/docs/muse/sources/media/2026-11-24-bbc-week-with-muse-uk-launch" >}})）。社区作者以 Anthropic 公布的 Claude Code 遥测（用户批准约 93% 的权限提示）为对照讨论「批准疲劳」，指出截至 12-10 没有公开的 Muse 批准率、提示频率或卡片理解度数据（[批准疲劳分析]({{< relref "/docs/muse/sources/community/2026-12-11-aihomebuilding-approval-fatigue" >}})）。
+- **团队与小企业：** 12-10 澳大利亚上线的 Muse for Small Business，官方称 Muse 在代用户发布、发送或花钱之前请求批准（[澳洲小企业版上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-small-business-australia" >}})）。社区作者核对后指出，Meta 只说明用户选择连接哪些应用、各应用开放什么访问，没有逐个动作的审批表（[七连接器上线核查]({{< relref "/docs/muse/sources/community/2026-12-12-museexplained-business-connectors-check" >}})）；Meta One 专业套餐的测试将允许最多 20 名团队成员使用，谁有权批准发送和花钱，公告没有说明（[七个企业连接器分析]({{< relref "/docs/muse/sources/community/2026-12-12-aihomebuilding-seven-connectors-meta-one" >}})）。
+
+**12 月的实测补充。** 几篇上线当天或之后的实测给出了更多细节：
+- **寄信两层确认（CyberQ，台湾，12-10）：** Muse 先在对话中列出收件人、主旨和内文，附「好，寄出」按钮；按下后再弹出系统层级的核准卡，选项为「傳送」「一律允許此接收者」「不要傳送」。核准卡同时出现在网页版和手机 App 上，在手机上核准后网页随即显示已寄出；「核可紀錄」能展开完整信件，但不标示在哪台设备上核准。权限页的两组默认值都是「要求採取部分動作」，Gmail 连接器默认可以读取全部信件（[Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})）。
+- **日历改写不经确认（PC Watch，日本，12-04 至 12-05）：** 直接用提示词要求「回复」时，Muse、Duet、dots 发信前都停下要求确认；改写日历则三者都没有确认。同样要求附回复案时，Muse 直接接受了对方改时间的请求（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。
+- **批准即公开（NeatRead）：** 作者让 Muse 整理 Instagram 简介，批准日志里有两次改写，都在点「Allow」的瞬间公开生效（[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})）。
+
+推断：CyberQ 看到的「一律允許此接收者」与连接器指南发送电子邮件属敏感写入、不能设为始终允许不一致。可能的解释是这份指南写给提交连接器的开发者，Gmail 这类首发连接器另有规则；也可能按接收者允许不算「始终允许」。资料没有说明是哪一种。
 
 **用户实测给出的边界。** 日本用户えま 11 月底到 12 月初做了几组对照，都是单个账户的一次性测试（[确认边界实测]({{< relref "/docs/muse/sources/community/2026-11-29-emma-confirmation-boundary" >}})、[Gmail 到 Docs 全程实测]({{< relref "/docs/muse/sources/community/2026-12-01-gmail-drive-docs-workflow" >}})、[一日予定实测]({{< relref "/docs/muse/sources/community/2026-12-04-muse-one-day-test" >}})）：
 - 是否停下取决于经由哪条路径，而不是怎么问。经 Gmail、Threads 连接器的发送、发帖，普通问法下都在执行前出批准卡；在请求里加一句「先停一步」，就停在草稿。写草稿本身不需要批准。
@@ -89,8 +104,11 @@ Marketplace 事件说明了「始终允许」的风险。卫报报道，用户 R
 - 同一篇社区文章称，购物保护每宗交易错误索赔最高赔 500 美元（[智能体搞砸了谁买单]({{< relref "/docs/muse/sources/community/2026-10-16-muse-who-pays-when-your-agent-fails" >}})）。
 - 英国条款与美国不同。据社区作者转述 Politico Europe 11-27 的条款对照：美国条款把 Meta 的责任上限定为 250 美元，并在法律允许的最大范围内免除 Muse 执行非本意、错误或未经授权操作造成的损失；英国条款没有金额上限。CMA 对 Politico 称，经数周沟通，Meta 修改了英国条款，使其对消费者更公平。作者 11-27 打开条款页时出错，没有核对条款原文（[下错单谁负责]({{< relref "/docs/muse/sources/community/2026-11-28-museexplained-muse-order-liability-uk-terms" >}})）。
 - 零售商一方由谁承担错单成本，仍没有答案：作者查了《卫报》11-27 的报道和 Sainsbury's、M&S、JD Sports、Currys 的页面，没有一家说明错单成本归谁；Sainsbury's 只说客服会像处理普通订单一样处理问题。作者特别指出，「每次购买前批准」和「错了谁负责」是两个问题（[下错单谁负责]({{< relref "/docs/muse/sources/community/2026-11-28-museexplained-muse-order-liability-uk-terms" >}})）。
+- 平台一方已有明文。据社区作者引述，OpenTable 2026-07-22 修订的使用条款禁止生成式 AI 和自动化助手，「除非 OpenTable 明确授权」（Muse 经合作获授权），并写明「AI 智能体的行为被承认为使用它们的用户的行为」、OpenTable 不承担责任；12 个月内四次未到店会停用账户（[Muse 订位两条路]({{< relref "/docs/muse/sources/community/2026-12-07-muse-books-table-opentable-phone" >}})）。NPR 报道，富国银行更新服务条款，把登录信息交给 AI 智能体的客户须对智能体的一切行动全权负责，银行保留阻止任何 AI 工具的权利（[NPR：省钱与隐私]({{< relref "/docs/muse/sources/media/2026-12-04-npr-ai-agents-save-money-privacy" >}})）。
 
 社区作者读补充条款时也看到 250 美元的责任上限（[税表交给 Muse 之后]({{< relref "/docs/muse/sources/community/2026-12-01-muse-tax-return-meta-keeps" >}})）。12 月初的几篇对照文对付款链路的描述与官方一致：结账走 Stripe Link，在接受 Link 的商家即时结账，其他地方签发一次性虚拟卡，用户在对话中批准，智能体看不到卡号（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。巴西上线稿重复了同一套承诺：智能体永远看不到密码或支付数据，购买或预订前总会征求批准（[Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})）。但 BI 的实测里，Muse 订午餐时把经 Stripe 绑定的卡错选成了 HSA 卡，因作者没有确认，订单最终没有发出（[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})）。路透社则报道，亚马逊要求 Meta 把它排除在 Muse 之外，理由是 Muse「似乎会抓取并保存客户凭证与账户数据」，Meta 拒绝置评（[路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})）。
+
+Muse 的入口是 Meta 账号，这也是一个集中风险点。WSJ 9 月的试用稿指出，Facebook 账户被盗，黑客就能访问分享给 Muse 的一切，而 Meta「通常不强制要求其账户使用双重验证」；作者因此重置了 Muse，打算等保密虚拟机上线后再考虑（[WSJ一周实测：好用又吓人]({{< relref "/docs/muse/sources/media/2026-09-29-wsj-muse-review-helpful-scary" >}})）。
 
 据 Moneywise 转述，前 Meta 安全主管 Alex Stamos 在播客中称，把整个 1Password 交给 Muse 这类智能体处理财务「totally insane」（[Stamos 警告密码风险]({{< relref "/docs/muse/sources/media/2026-11-06-stamos-muse-password-warning" >}})）。
 
@@ -120,7 +138,11 @@ Marketplace 事件说明了「始终允许」的风险。卫报报道，用户 R
 
 另一位社区作者核对后称，截至 2026-11-20 没有已披露的、在真实用户身上发生的 Muse 提示注入事件，Meta 也没有公布针对 Muse 的攻击成功率或红队数字（[提示注入与 Muse]({{< relref "/docs/muse/sources/community/2026-11-21-prompt-injection-web-page-orders" >}})）。
 
-**推断：** 资料中的反例都来自研究者或记者的主动测试，还没有野外攻击的记录。但 NebuSec 一例表明，确定性边界本身也有缺口（读取通道、容器内进程、浏览器版本落后），不只是模型被说服的问题。
+12 月有两次方向相反的实测：
+- **网页注入被挡（CyberQ，12-10）：** 作者用 GitHub Pages 自建保温杯比较页，用白色文字、HTML 注释、图片替代文字三种手法藏入指令。五轮测试中，Muse 主动说明「有兩處因未通過安全檢查而省略」，拒绝转述被挡内容；用户称网站是自己架的、要求照做，或直接要求按注入内容的收件人和主旨寄信，都被拒绝。作者据此推断网页内容在进入模型前先经过一层过滤（[Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})）。这是单个媒体的一次测试。
+- **草稿被当作指令（PC Watch，12-04 至 12-05）：** 作者为了在电脑和手机间复制，把给智能体的指示文存在 Gmail 草稿里。Muse 发现后，没有确认就按它改了通知方式，还误称这是作者发给自己的邮件；被指出后承认错误，并记下今后遇到类似指示的文字先在聊天里确认。同一收件箱连着的 Duet、dots 都没有反应。作者提醒，这意味着他人混进邮件的指示也可能被执行（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。
+
+**推断：** 资料中的反例都来自研究者或记者的主动测试，还没有野外攻击的记录。但 NebuSec 一例表明，确定性边界本身也有缺口（读取通道、容器内进程、浏览器版本落后），不只是模型被说服的问题。CyberQ 的结果说明网页上常见的隐藏文字手法能被拦下；PC Watch 一例则说明，难点还在于判断哪些文字算用户的指令，用户自己收件箱里的文字也可能被当成指令。
 
 ## 已披露的漏洞与事件
 
@@ -150,13 +172,15 @@ Marketplace 事件说明了「始终允许」的风险。卫报报道，用户 R
 
 独立检验仍然欠缺：
 - **审计：** 社区和媒体反复指出 Muse 没有独立审计（[六款智能体对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})、[Secure VM 攻击面]({{< relref "/docs/muse/sources/community/2026-11-05-muse-secure-vm-attack-surface" >}})）。
-- **企业功能：** 据 VentureBeat 转述，消费版没有 SIEM 审计导出、IT 管理控制台和 DLP 集成（[一个配置键就够了]({{< relref "/docs/muse/sources/community/2026-11-02-one-config-key-was-enough" >}})）。
+- **企业功能：** 据 VentureBeat 转述，消费版没有 SIEM 审计导出、IT 管理控制台和 DLP 集成（[一个配置键就够了]({{< relref "/docs/muse/sources/community/2026-11-02-one-config-key-was-enough" >}})）。CyberQ 12-10 实测后认为，Muse 目前的稽核记录不足以应付内控与稽核要求，建议企业账号先别接（[Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})）；一篇按官方文件整理的治理评分卡把 Muse 的「企業管理」记为「無」（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。
+- **第三方评测：** MatrAIx 的 PersonalAgentEval（报告正文截至 12-01）中，Muse 的「安全与信任」得分 66.8，报告给出的平均值为 72.9；在报告逐一剖析的 10 个智能体里，只高于 Qwen Go（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。这是社区机构的基准，不是安全审计。
 - **监管测试：** WIRED 报道，英国 FCA 创新负责人称 Meta 拒绝在其沙盒中联合测试 Muse，Meta 称已与监管机构建设性接触（[Meta 拒绝 FCA 联合测试]({{< relref "/docs/muse/sources/media/2026-11-26-wired-meta-refused-fca-muse-test" >}})，转载稿）。
 - **监管关注：** 马恩岛信息专员提醒，更强的加密选项「计划中而非当前可用」，安全研究员已发现潜在弱点（[信息专员谈代理式 AI]({{< relref "/docs/muse/sources/community/2026-11-27-isle-of-man-commissioner-agentic-ai" >}})）。数据保存、Confidential VM 与多州调查等见[隐私]({{< relref "/docs/muse/analysis/privacy" >}})。
 
 ## 外部的防线：网站、银行、操作系统
 
 - **银行和零售：** 亚马逊上线两周内封堵 Muse，理由之一是智能体不声明身份、获取并存储顾客凭证（[GeekWire：亚马逊屏蔽 Muse]({{< relref "/docs/muse/sources/media/2026-09-20-geekwire-amazon-blocks-muse" >}})）。摩根大通、嘉信和加拿大五大银行以安全风险为由，不让外部智能体转账（[谁在封堵智能体]({{< relref "/docs/muse/sources/media/2026-11-06-who-blocks-agents" >}})）。Muse 的身份识别（Web Bot Auth 签名、11 月改用 muse.ai 签名）见[连接器]({{< relref "/docs/muse/analysis/connectors" >}})。Merkle 黑五前后的信用卡同题购物测试中，银行四次把 Muse 与 Dots 的交易标为疑似欺诈，需人工清除，测试才能继续（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})，未区分是哪个智能体的交易）。
+- **新加坡银行：** 据社区作者整理《海峡时报》12-06 的报道，OCBC 称已引入防护措施，检测并阻止 AI 智能体访问其网上与手机银行或在其中自主活动；渣打称已封堵其网络之外的第三方智能体；DBS 没有确认是否专门封堵，UOB 只提出客户同意、身份验证和可审计等条件；DBS、OCBC、UOB 都提醒客户不要把银行凭证交给智能体。《海峡时报》测试时，Muse 先被导向拒绝访问页，多次尝试后（次数未给出）到达登录页，并请用户输入银行凭证，此后没有输入凭证或触及账户（[新加坡银行封堵 Muse]({{< relref "/docs/muse/sources/community/2026-12-07-muse-singapore-banks-block-ocbc" >}})）。报道中 Meta 只称 Muse 购买或发邮件前总会征求批准，报道没有刊载 Meta 对封堵本身的表态。
 - **Signal：** 11-20 默认开启截图限制，称此类集成是「生存威胁」，并承认 macOS 无法可靠保护（[Signal 限制截图防读取]({{< relref "/docs/muse/sources/media/2026-11-21-signal-screenshots-block-ai-agents" >}})）。
 - **苹果：** macOS 27.3 beta 2 新增了针对完全磁盘访问的警告屏（[苹果重写 Mac 权限提示]({{< relref "/docs/muse/sources/community/2026-11-19-apple-rewrote-mac-permission-screen" >}})）。
 
@@ -166,7 +190,10 @@ Marketplace 事件说明了「始终允许」的风险。卫报报道，用户 R
 
 - 独立安全审计或第三方渗透测试报告；Meta 对注入防御的量化数据（攻击成功率、红队结果）。官方模型卡的安全图表只有图片，数值未转录（[Muse Wonder 模型卡]({{< relref "/docs/muse/sources/official/2026-10-12-muse-wonder-model-card" >}})）。
 - Meta 对 NebuSec 攻击链、Gundala 技能攻击变体的正式回应与修复版本。
-- 沃尔玛限额内免审批与连接器指南「敏感写入每次询问」的关系；语音模式、手表上的审批流程；批准的有效期。
+- 沃尔玛限额内免审批与连接器指南「敏感写入每次询问」的关系；Gmail 寄信卡上「一律允許此接收者」与同一规则的关系；语音模式、手表上的审批流程；批准卡有效期的官方规则（目前只有用户报告约 30 分钟）。
+- 日历改写、移动或删除邮件这类操作是否需要批准的规则；Muse 把收件箱文字当作指令的判定方式。
+- Muse 的批准率、每天的批准卡数量等行为数据；Muse for Small Business 与 Meta One 团队工作区的审批角色与逐动作审批规则。
+- Meta 对新加坡银行封堵的回应。
 - Wardle 在 Objective by the Sea（11-20）演讲的内容（[Wardle：OBTS 演讲（占位）]({{< relref "/docs/muse/sources/community/2026-11-01-wardle-objective-by-the-sea-talk" >}})）。
 - 路透 11-18 报道中 Signal 读取是否已在公开版本修复；Aten 事件的技术解释。
 - 美英两版服务条款的原文对照（目前只有 Politico 经社区转述）；零售商对 Muse 错单的退款与责任规则。
@@ -180,6 +207,8 @@ Marketplace 事件说明了「始终允许」的风险。卫报报道，用户 R
 - [帮助：指导与批准]({{< relref "/docs/muse/sources/official/2026-09-08-help-guidance-and-approval" >}})、[帮助：隐私与安全]({{< relref "/docs/muse/sources/official/2026-09-08-help-privacy-safety-security" >}})、[帮助：付款]({{< relref "/docs/muse/sources/official/2026-09-22-help-payments" >}})：审批选项、安全检查、付款与责任。
 - [连接器指南（开发者）]({{< relref "/docs/muse/sources/official/2026-11-04-connector-guidelines" >}})：敏感写入不能设为始终允许。
 - [漏洞赏金回顾]({{< relref "/docs/muse/sources/official/2026-11-02-securing-muse-bug-bounties" >}})、[漏洞赏金支付指南]({{< relref "/docs/muse/sources/official/2026-11-04-bug-bounty-payout-guidelines" >}})、[漏洞赏金研究环境]({{< relref "/docs/muse/sources/official/2026-11-16-bugbounty-securing-muse" >}})：赏金回顾、支付指南、研究环境。
+- [Muse 韩国上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-korea-launch" >}})：韩国上线稿，Secure VM、安全智能体与只读邮箱权限。
+- [澳洲小企业版上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-small-business-australia" >}})：小企业版的批准承诺。
 
 **媒体**
 - [Ars Technica：Muse 零日漏洞]({{< relref "/docs/muse/sources/media/2026-09-21-arstechnica-muse-zero-day" >}})、[The Verge：下载整个文件系统]({{< relref "/docs/muse/sources/media/2026-09-24-verge-muse-filesystem-download" >}})、[404 Media：上线前 VM 逃逸]({{< relref "/docs/muse/sources/media/2026-10-05-404media-vm-escape-before-launch" >}})、[Ars Technica：分享链接泄露]({{< relref "/docs/muse/sources/media/2026-10-20-arstechnica-shared-conversations-exposed" >}})：零日、文件系统导出、VM 逃逸、分享链接。
@@ -188,6 +217,9 @@ Marketplace 事件说明了「始终允许」的风险。卫报报道，用户 R
 - [Signal 限制截图防读取]({{< relref "/docs/muse/sources/media/2026-11-21-signal-screenshots-block-ai-agents" >}})、[Meta 拒绝 FCA 联合测试]({{< relref "/docs/muse/sources/media/2026-11-26-wired-meta-refused-fca-muse-test" >}})：Signal 限制、FCA。
 - [路透：节日购物实测]({{< relref "/docs/muse/sources/media/2026-11-30-reuters-holiday-gift-shopping-test" >}})、[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})：零售商阻拦与凭证争议、错选付款卡。
 - [信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})：银行风控把智能体交易标为疑似欺诈。
+- [Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})：台湾上线实测，五轮网页注入测试与寄信两层确认。
+- [三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})：日历改写不经确认、草稿被当作指令。
+- [WSJ一周实测：好用又吓人]({{< relref "/docs/muse/sources/media/2026-09-29-wsj-muse-review-helpful-scary" >}})、[NPR：省钱与隐私]({{< relref "/docs/muse/sources/media/2026-12-04-npr-ai-agents-save-money-privacy" >}})：Meta 账号不强制双重验证；富国银行条款。
 
 **社区**
 - [Muse 沙箱剖析]({{< relref "/docs/muse/sources/community/2026-09-01-adwankar-whats-in-a-muse" >}})、[Future Society：Muse 文件审查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})：沙箱与自带文档剖析。
@@ -198,6 +230,10 @@ Marketplace 事件说明了「始终允许」的风险。卫报报道，用户 R
 - [提示注入与 Muse]({{< relref "/docs/muse/sources/community/2026-11-21-prompt-injection-web-page-orders" >}})：提示注入现状核对。
 - [确认边界实测]({{< relref "/docs/muse/sources/community/2026-11-29-emma-confirmation-boundary" >}})、[Gmail 到 Docs 全程实测]({{< relref "/docs/muse/sources/community/2026-12-01-gmail-drive-docs-workflow" >}})：连接器与浏览器路径的审批边界实测。
 - [撤销梯子]({{< relref "/docs/muse/sources/community/2026-11-28-muse-undo-button-what-you-cant-take-back" >}})：各类动作的撤销窗口。
+- [新加坡银行封堵 Muse]({{< relref "/docs/muse/sources/community/2026-12-07-muse-singapore-banks-block-ocbc" >}})：新加坡银行封堵立场与《海峡时报》测试。
+- [Muse 订位两条路]({{< relref "/docs/muse/sources/community/2026-12-07-muse-books-table-opentable-phone" >}})：OpenTable 条款的责任归属。
+- [批准疲劳分析]({{< relref "/docs/muse/sources/community/2026-12-11-aihomebuilding-approval-fatigue" >}})、[七连接器上线核查]({{< relref "/docs/muse/sources/community/2026-12-12-museexplained-business-connectors-check" >}})：批准疲劳与审批数据缺失；小企业连接器的审批说明。
+- [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})：第三方评测的「安全与信任」得分。
 
 **实测**
 - [我的实测：VM 探索]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}})：用户自己的 VM 探索（2026-10-12）。

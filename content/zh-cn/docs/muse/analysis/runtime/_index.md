@@ -2,8 +2,8 @@
 title: "Meta Muse：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-03
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-12
 description: >
   每个用户一台云端 Linux 虚拟机，智能体跑在虚拟机内的容器里，凭证、审批、出站检查放在容器之外；计算按需拉起、空闲即回收，状态只靠一块 100 GB 加密卷延续。11 月起多了用户自己的 Chrome 和 Mac 两个本地执行面；12 月起用户可以把整台虚拟机切到 Meta 也看不到内部的 Confidential VM。
 ---
@@ -11,7 +11,7 @@ description: >
 ## 概要
 
 - **一人一台云端虚拟机，智能体跑在容器里。** 官方称每个用户有一台专用的 Linux 虚拟机 Muse Secure VM，智能体和用户数据都在里面；harness（内部代号 Hatch）运行在虚拟机内的 systemd-nspawn 运行时容器（runtime cell）中，凭证代理、审批、出站检查 Sentinel 等服务放在容器之外。这一层次已有三份独立拆解和用户自己的实测相互印证，是同类产品中公开得最细的运行环境。
-- **「常驻」是产品体验，计算并不常驻。** 实测显示虚拟机空闲几分钟到几十分钟就被回收，再次使用时冷启动一台新机器，挂上原来的加密用户卷；两天内换了 9 台、宿主 CPU 在 AMD 与 Intel 之间切换。跨机器延续的只有约 100 GB 的用户卷，配置是 2 vCPU、约 8 GB 内存，空闲内存被气球驱动大量回收。
+- **「常驻」是产品体验，计算并不常驻。** 实测显示虚拟机空闲几分钟到几十分钟就被回收，再次使用时冷启动一台新机器，挂上原来的加密用户卷；两天内换了 9 台、宿主 CPU 在 AMD 与 Intel 之间切换。跨机器延续的只有加密的用户卷。10 月实测的配置是 2 vCPU、约 8 GB 内存、约 100 GB 用户卷，空闲内存被气球驱动大量回收；12-10 台湾免费方案的社区实测为 4 vCPU、7.8 GiB 内存、150 GiB 家目录，分层结构不变。官方至今没有公布规格。
 - **环境对用户高度开放。** 用户可以看到命令、子智能体和浏览器，接管浏览器，安装软件，甚至打包导出整个根文件系统；Meta 称导出是「预期中的行为」。开放带来了可审计性，也让架构细节（以及攻击面）完全公开。
 - **网页操作分两条路。** 默认是云端的 Chromium（独立租用的浏览器虚拟机，或回退到本机容器），出口在云与 CDN 网段，常被网站识别和拦截；2026-11-13 上架、11-20 正式宣布的 Chrome 扩展让 Muse 在用户自己的浏览器标签组里操作。Mac 应用则在本机读取文件和 Messages，形成云端为主、本地补充的混合结构。
 - **隔离边界有两处公开的弱点。** 容器与虚拟机共享内核，第三方研究称内核逃逸后进程可经虚拟机自己的公网 IPv6 绕过 Sentinel；Meta 也写明默认的 Secure VM 不阻止 Meta 在运营必要时访问数据。12-03 前后，运行在专用硬件上的 Confidential VM 作为可选项上线，与 Secure VM 双向切换；代价是语音、电话、Muse Mail 等功能暂不可用。
@@ -19,14 +19,14 @@ description: >
 
 ## 每个用户一台虚拟机，智能体在容器里
 
-官方的说法从发布起没有变：[发布稿]({{< relref "/docs/muse/sources/official/2026-09-08-introducing-muse" >}})称每位用户有一台专用虚拟机，「同时容纳智能体和个人的数据」，并自带浏览器；[安全架构文章]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-built-safety-into-muse" >}})写明这是一台隔离的 Linux 机器，用于编译智能体写的代码、开发自定义技能、处理并发子智能体和定时任务，是用户放入 Muse 的一切内容的「记录系统」。各地上线稿沿用同一表述（[日本]({{< relref "/docs/muse/sources/official/2026-10-23-japan-launch" >}})、[澳大利亚]({{< relref "/docs/muse/sources/official/2026-11-17-muse-available-australia" >}})），[英国稿]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})改用更通俗的「就像一台只属于你的笔记本电脑」，并称信息和登录凭证不在 Meta 的其他服务里。Meta 高管 David Singleton 让用户把它看作「云端的免费计算机」（[The Verge]({{< relref "/docs/muse/sources/media/2026-09-24-verge-muse-filesystem-download" >}})）。
+官方的说法从发布起没有变：[发布稿]({{< relref "/docs/muse/sources/official/2026-09-08-introducing-muse" >}})称每位用户有一台专用虚拟机，「同时容纳智能体和个人的数据」，并自带浏览器；[安全架构文章]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-built-safety-into-muse" >}})写明这是一台隔离的 Linux 机器，用于编译智能体写的代码、开发自定义技能、处理并发子智能体和定时任务，是用户放入 Muse 的一切内容的「记录系统」。各地上线稿沿用同一表述（[日本]({{< relref "/docs/muse/sources/official/2026-10-23-japan-launch" >}})、[澳大利亚]({{< relref "/docs/muse/sources/official/2026-11-17-muse-available-australia" >}})），[英国稿]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})改用更通俗的「就像一台只属于你的笔记本电脑」，并称信息和登录凭证不在 Meta 的其他服务里；12-07 的[欧盟上线稿]({{< relref "/docs/muse/sources/official/2026-12-07-muse-eu-launch" >}})沿用这一表述，并称别人的 Muse 无法访问它们。Meta 高管 David Singleton 让用户把它看作「云端的免费计算机」（[The Verge]({{< relref "/docs/muse/sources/media/2026-09-24-verge-muse-filesystem-download" >}})）。
 
 虚拟机内部的分层，官方文章与第三方拆解一致：
 
 | 层 | 内容 | 出处 |
 | --- | --- | --- |
 | 宿主与虚拟化 | Linux 宿主 → KVM → Cloud Hypervisor（不是 Firecracker） | [Adwankar 拆解]({{< relref "/docs/muse/sources/community/2026-09-01-adwankar-whats-in-a-muse" >}})、[NebuSec]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-inside-meta-muse" >}})、[用户实测]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}}) |
-| 用户虚拟机 | Ubuntu，2 vCPU、约 8 GB 内存，无 GPU，PCI 设备全是 virtio | [用户实测]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}})、[NebuSec]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-inside-meta-muse" >}}) |
+| 用户虚拟机 | Ubuntu，2 vCPU、约 8 GB 内存，无 GPU，PCI 设备全是 virtio（2026-10）；12-10 台湾实测为 4 vCPU、7.8 GiB，Ubuntu 24.04.5 LTS | [用户实测]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}})、[NebuSec]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-inside-meta-muse" >}})、[Muse 台灣上線比較]({{< relref "/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide" >}}) |
 | 运行时容器 | systemd-nspawn；容器内 root 映射为虚拟机中的非特权 uid 131072；过滤系统调用（无 io_uring）、去掉 CAP_SYS_PTRACE 和 CAP_NET_ADMIN | [安全架构文章]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-built-safety-into-muse" >}})、[用户实测]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}}) |
 | 容器内 | harness Hatch（327 MB 的 Rust 二进制，与系统镜像分开以「实时更新包」交付）、工作区文件、工具二进制 | [Adwankar 拆解]({{< relref "/docs/muse/sources/community/2026-09-01-adwankar-whats-in-a-muse" >}})、[安全架构文章]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-built-safety-into-muse" >}}) |
 | 容器外 | hatch-safety（审查输入输出）、privsep、hatch-authd（代管连接器凭证）、Sentinel（出站检查）、postgres 状态库、推理与遥测代理；容器内外经带对端校验的 Unix 套接字通信 | [安全架构文章]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-built-safety-into-muse" >}})、[NebuSec]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-inside-meta-muse" >}})、[CodePick]({{< relref "/docs/muse/sources/community/2026-09-24-codepick-muse-architecture" >}}) |
@@ -50,6 +50,14 @@ Adwankar 记录的另一面是机器池化：虚拟机以「无身份」状态�
 
 其他来源的规格说法不一：PC Watch 作者实测为「4 核 EPYC、内存只有 8GB」（[PC Watch]({{< relref "/docs/muse/sources/media/2026-11-19-pc-watch-muse-zaurus-developer" >}})）；ITmedia 称存储官方未公布，有人调查约 100 GB（[ITmedia]({{< relref "/docs/muse/sources/media/2026-11-22-itmedia-muse-explainer" >}})）；Arcjet 从网站一侧看到的 Muse 浏览器报告 6 个逻辑 CPU、约 16 GB（有时 8 GB）内存，作者提醒这些值不稳定（[Arcjet]({{< relref "/docs/muse/sources/community/2026-10-14-detect-muse-ai-agent" >}})）。浏览器可能运行在另一台虚拟机上，这些数字测的不一定是同一台机器。
 
+12 月的两份社区实测给出的数字与 10 月不同：
+- Qiita 作者 hisashi-ito 在自己的 Muse 上测得实际可用 1.5 核、7.7 GiB 内存，可写区（含加密的 /home）共 250 GB；虚拟机持续运行、每数小时更换一次，约 39 秒是虚拟机更换的观测值（[三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}})，2026-12-03 发布）。
+- klab.tw 作者 2026-12-10 在台湾免费方案账号的云端电脑上用 Linux 命令量测：AMD EPYC 9D25，4 个 vCPU；内存 7.8 GiB，另有 1 GiB Swap；家目录是 150 GiB 的磁盘，系统根目录另有 7.5 GiB；Ubuntu 24.04.5 LTS，kernel 7.0；KVM 虚拟机里的 systemd-nspawn 容器，未检测到 GPU。量测当下可用内存只有约 680 MiB，但实际分配 3 GiB 时占用会被释放，分配可以成功（[台湾免费方案实测]({{< relref "/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide" >}})）。作者提醒 Muse 官方只写这台电脑有足够的存储、CPU 与内存，数字可能随帐号、方案与电脑更新而变动。
+
+两份实测都确认了 KVM 加 nspawn 容器、无 GPU 的分层结构；约 39 秒的更换时间与 Adwankar 记录的版本滚动中断约 40 秒相当。
+
+推断：与 10 月 [用户实测]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}}) 的 2 vCPU、100 GB 用户卷相比，12 月的 vCPU 数和家目录容量都更大，可能是 Meta 调整了实例规格，也可能因账号、地区或宿主不同。hisashi-ito 所说「每数小时更换一次」，与 10 月实测空闲 3 至 28 分钟即被回收的观察也不一致；两者的观测条件（是否有后台任务、观察时长）都没有写全，资料不足以判断回收策略是否改变。
+
 推断：官方和媒体讲的「7×24 小时在后台工作」，落到实现上是「状态常驻、计算按需」。后台任务由定时器唤醒新机器执行，用户感受不到回收；代价是冷启动延迟和对空闲判定的依赖。这也解释了第三方成本测算的分歧：Z Finance 转述的摩根士丹利模型按 2 vCPU、8GB 沙箱计价，并指出 24/7 常驻与「按需拉起 + 状态快照休眠」相差一个数量级（[Z Finance]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）；海外独角兽讨论转述的同一机构估算 CPU 沙箱每用户每月 5 至 8 美元（[海外独角兽讨论]({{< relref "/docs/industry/sources/community/2026-10-23-haiwaidujiaoshou-discussion" >}})）。实测的回收行为更接近后一种模式。
 
 ## 环境对用户开放：看得见、接管得了、导得出
@@ -65,9 +73,9 @@ Adwankar 记录的另一面是机器池化：虚拟机以「无身份」状态�
 
 **云端浏览器。** 官方称浏览器是真实、保持最新的 Chromium，运行在虚拟化层之后；驱动它的子智能体只看页面的无障碍树快照，不能在页面里运行 JavaScript，DevTools 被禁用；用户接管或凭证库填表时智能体暂停（[安全架构文章]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-built-safety-into-muse" >}})）。用户可以「打开浏览器」旁观、「接管浏览器」、「停止任务」（[帮助：浏览网页]({{< relref "/docs/muse/sources/official/2026-09-08-help-browse-web" >}})）。拆解显示浏览器通常从专门的浏览器虚拟机池中租用，租期 15 分钟，容器没有直达浏览器代理的路径（[Adwankar 拆解]({{< relref "/docs/muse/sources/community/2026-09-01-adwankar-whats-in-a-muse" >}})）；NebuSec 列出四种浏览器后端，按任务选择，后三种用 Chromium 155.0.8059.80（[NebuSec]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-inside-meta-muse" >}})）。远程浏览器每个网站都要单独登录，审批卡约 30 分钟后过期，可能让任务中途终止（[两个浏览器]({{< relref "/docs/muse/sources/community/2026-11-25-muse-two-browsers" >}})）。
 
-云端运行的直接后果是出口 IP 在机房。DataDome 统计 99.3% 的 Muse 请求来自云与 CDN 基础设施（Cloudflare 81.2%、Fastly 18.1%），只有 0.6% 来自消费级网络（[DataDome]({{< relref "/docs/muse/sources/media/2026-10-15-datadome-muse-29-million-requests" >}})）；用户实测小红书封禁了 Muse 的机房 IP，视频号登录态只能维持一两天（[村长七天实测]({{< relref "/docs/muse/sources/community/2026-10-03-cunzhang-seven-day-automation" >}})）；Muse 在 FlightHub 被机器人检查拦住后改经 Expedia 订票（[Pat Simmons 实测]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})）。网站的封堵和 Meta 的应对见[连接器]({{< relref "/docs/muse/analysis/connectors" >}})。另一个副作用是购物者手机上的联盟 cookie 不在 Meta 托管的浏览器里（[Hello Partner]({{< relref "/docs/muse/sources/media/2026-11-12-muse-uk-affiliate-pixels-blind" >}})）。
+云端运行的直接后果是出口 IP 在机房。DataDome 统计 99.3% 的 Muse 请求来自云与 CDN 基础设施（Cloudflare 81.2%、Fastly 18.1%），只有 0.6% 来自消费级网络（[DataDome]({{< relref "/docs/muse/sources/media/2026-10-15-datadome-muse-29-million-requests" >}})）；用户实测小红书封禁了 Muse 的机房 IP，视频号登录态只能维持一两天（[村长七天实测]({{< relref "/docs/muse/sources/community/2026-10-03-cunzhang-seven-day-automation" >}})）；Muse 在 FlightHub 被机器人检查拦住后改经 Expedia 订票（[Pat Simmons 实测]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})）。日本博主 2026-12-03 在 Web 版 muse.ai 上让 Muse 直接访问 Amazon.co.jp 商品页，12.4 秒后被拒，返回错误页，也没有出现可操作的 CAPTCHA；改为比较国内电商、输出比较表与网址后，酒店与商品比较都能跑完（[日本购物代行实测]({{< relref "/docs/muse/sources/community/2026-12-05-muse-shopping-test-jp" >}})）。Velocity Curve 的横向对照指出，纯云端路线遇到需要登录公司内网或封锁云端连线的网站时无能为力（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。网站的封堵和 Meta 的应对见[连接器]({{< relref "/docs/muse/analysis/connectors" >}})。另一个副作用是购物者手机上的联盟 cookie 不在 Meta 托管的浏览器里（[Hello Partner]({{< relref "/docs/muse/sources/media/2026-11-12-muse-uk-affiliate-pixels-blind" >}})）。
 
-**Chrome 扩展。** 2026-11-13 扩展被发现上架，11-20 Alexandr Wang 正式宣布，称已有 20 万人使用（[Wang 宣布扩展]({{< relref "/docs/muse/sources/media/2026-11-20-muse-chrome-extension-official-announcement" >}})、[扩展上架]({{< relref "/docs/muse/sources/media/2026-11-13-muse-chrome-extension" >}})）。Muse 在用户自己的 Chrome 侧边栏里工作，只能在专属标签组内操作，网站看到的是已登录的用户本人，所以不用重新登录，也不被当作智能体拦截；把标签拖出标签组即收回控制权（[两个浏览器]({{< relref "/docs/muse/sources/community/2026-11-25-muse-two-browsers" >}})，作者未安装实测）。
+**Chrome 扩展。** 2026-11-13 扩展被发现上架，11-20 Alexandr Wang 正式宣布，称已有 20 万人使用（[Wang 宣布扩展]({{< relref "/docs/muse/sources/media/2026-11-20-muse-chrome-extension-official-announcement" >}})、[扩展上架]({{< relref "/docs/muse/sources/media/2026-11-13-muse-chrome-extension" >}})）。Muse 在用户自己的 Chrome 侧边栏里工作，只能在专属标签组内操作，网站看到的是已登录的用户本人，所以不用重新登录，也不被当作智能体拦截；把标签拖出标签组即收回控制权（[两个浏览器]({{< relref "/docs/muse/sources/community/2026-11-25-muse-two-browsers" >}})，作者未安装实测）。台湾 CyberQ 的上线实测中，Muse 在比价过程里主动推荐安装 Muse for Chrome，理由是比较不容易失败；作者认为这等于让智能体操作带着用户全部登录状态的浏览器，风险比云端电脑高得多，不建议一般用户开启（[Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})）。
 
 **云端浏览器的两个出口环境。** 日本用户 2026-11-28 实测，云端浏览器有 Environment 1、Environment 2 两个环境，每项浏览器作业用其中一个（[云浏览器双出口]({{< relref "/docs/muse/sources/community/2026-11-28-emma-cloud-browser-env" >}})）：
 - Env 1 的出口是 Cloudflare（AS13335），Env 2 是 NTT DOCOMO BUSINESS（AS4713，主机名属家庭宽带线路）；作者据此判断前者是数据中心系、后者是家庭宽带系，内部怎样构成无法从外部确认；
@@ -81,7 +89,14 @@ Adwankar 记录的另一面是机器池化：虚拟机以「无身份」状态�
 
 ## 本地执行面：Mac 应用与小设备
 
-Mac 应用在用户电脑上查找、整理文件，读取 iMessage、备忘录、提醒事项、邮件和日历，需要 macOS 授予完全磁盘访问、自动化、通知三项权限；官方称完全磁盘访问覆盖所有文件，但智能体只用用户让它处理的部分（[帮助：Mac]({{< relref "/docs/muse/sources/official/2026-10-08-help-mac" >}})）。2026-09-23 Connect 大会称 Mac 版可操作 Mac 上的任何应用（[Connect 2026]({{< relref "/docs/muse/sources/official/2026-09-23-connect-2026-everything-announced" >}})）。不开这些权限时，智能体仍从云端电脑处理邮件、日历和浏览（[Mac 权限提示]({{< relref "/docs/muse/sources/community/2026-11-19-apple-rewrote-mac-permission-screen" >}})）。安卓版沿用 OpenClaw 的说法，把手机称为「节点」，云端下命令、手机执行（[雷峰网]({{< relref "/docs/muse/sources/media/2026-10-23-leiphone-muse-openclaw-lineage" >}})）。手表应用相当于云端 Muse 的遥控器（[手表与 Wear OS]({{< relref "/docs/muse/sources/community/2026-11-12-muse-on-apple-watch-wear-os" >}})）；Gadgets SDK 让 Raspberry Pi 等设备上可以部署常驻程序接收事件（[涂鸦技能]({{< relref "/docs/muse/sources/community/2026-11-12-tuya-cloud-devices-skill" >}})）。设备细节见[设备]({{< relref "/docs/muse/analysis/devices" >}})。
+Mac 应用在用户电脑上查找、整理文件，读取 iMessage、备忘录、提醒事项、邮件和日历，需要 macOS 授予完全磁盘访问、自动化、通知三项权限；官方称完全磁盘访问覆盖所有文件，但智能体只用用户让它处理的部分（[帮助：Mac]({{< relref "/docs/muse/sources/official/2026-10-08-help-mac" >}})）。2026-09-23 Connect 大会称 Mac 版可操作 Mac 上的任何应用（[Connect 2026]({{< relref "/docs/muse/sources/official/2026-09-23-connect-2026-everything-announced" >}})）。不开这些权限时，智能体仍从云端电脑处理邮件、日历和浏览（[Mac 权限提示]({{< relref "/docs/muse/sources/community/2026-11-19-apple-rewrote-mac-permission-screen" >}})）。本地执行面依赖电脑在线：彭博的作者称，Muse 与 Grok 的 Mail、Calendar 集成只在 Mac 开机时有效，而 dots 有 iCloud Mail 和 Calendar 插件，设备关机时也能远程管理（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
+
+12 月的一篇日文整理把让 Muse 操作用户电脑的途径归为三条（[Muse 操作电脑的风险]({{< relref "/docs/muse/sources/community/2026-12-08-muse-pc-control-security" >}})）：
+- 官方的 Muse for Mac「电脑操作」，许可后可操作 Mac 上的应用，没有面向 Windows 的官方应用；作者称这项功能在日本是否提供「公式に未確認」（2026 年 12 月）；
+- Muse for Chrome 扩展，只操作 Muse 打开的标签组，不是整台电脑；
+- 用户在自己电脑上搭 MCP 服务器，经自定义连接器接入，这种用法没有官方的操作文档。
+
+作者还转述官方帮助：电脑操作的交互里可能包含屏幕截图。浏览器版 muse.ai 的作业在 Muse Secure VM 里进行，碰不到用户电脑的文件和应用。PC Watch 的同条件测试也因 Muse 连接电脑需要 Tailscale 之类的工具，没有把 Muse 纳入从外出地点向电脑分派工作的那一场景（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。安卓版沿用 OpenClaw 的说法，把手机称为「节点」，云端下命令、手机执行（[雷峰网]({{< relref "/docs/muse/sources/media/2026-10-23-leiphone-muse-openclaw-lineage" >}})）。手表应用相当于云端 Muse 的遥控器（[手表与 Wear OS]({{< relref "/docs/muse/sources/community/2026-11-12-muse-on-apple-watch-wear-os" >}})）；Gadgets SDK 让 Raspberry Pi 等设备上可以部署常驻程序接收事件（[涂鸦技能]({{< relref "/docs/muse/sources/community/2026-11-12-tuya-cloud-devices-skill" >}})）。设备细节见[设备]({{< relref "/docs/muse/analysis/devices" >}})。
 
 ## 隔离边界与 Meta 自身的访问
 
@@ -101,14 +116,15 @@ Mac 应用在用户电脑上查找、整理文件，读取 iMessage、备忘录�
 | Muse | 每用户一台 Linux 虚拟机，智能体在容器内；另有 Chrome 扩展、Mac 应用 | — | 上文 |
 | Grok Bot | 每账户一台共享云电脑，所有 Bot 共用文件、浏览器会话和登录 | Muse 是单智能体，不存在多 Bot 共享凭证的问题 | [四款入门成本]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})、[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
 | Dots | 每个 dot 一台云电脑，可选连接用户本机 | 路线最接近；Dots 可借用户 Chrome 绕过拦截，Muse 到 11 月才有扩展 | [四款入门成本]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})、[Pat Simmons 实测]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}}) |
-| Claude Duet | 自己的云电脑，用户看不到也不能接管浏览器 | Muse 的可见性和接管能力明显更强 | [四款入门成本]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}}) |
+| Claude Duet | 自己的云电脑，用户看不到也不能接管浏览器；社区观测为 Firecracker 系小型虚拟机，按每条消息启动 | Muse 的可见性和接管能力明显更强；Muse 的虚拟机持续运行、定期更换 | [四款入门成本]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})、[三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}}) |
 | Gemini Spark | iThome 称每项任务一台临时虚拟机（未注出处） | Muse 的状态跨任务保留在用户卷中 | [iThome]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}}) |
 
-在 2026-11 的四款 20 美元档对比中，作者称 Muse 是唯一自带常驻电脑、不依赖用户笔记本或桌面应用的一款（[20 美元四家]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})，作者未实测）。从上面的实测看，「常驻」指的是状态，不是计算。
+在 2026-11 的四款 20 美元档对比中，作者称 Muse 是唯一自带常驻电脑、不依赖用户笔记本或桌面应用的一款（[20 美元四家]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})，作者未实测）。从上面的实测看，「常驻」指的是状态，不是计算。史旺基 12-10 的九款对照按「工作在谁的电脑上跑」分类，把 Muse 与 dots、Grok Bot 归为厂商提供云端电脑的一类（[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})）；klab.tw 的同表实测中，Muse 的 4 vCPU、7.8 GiB 只有 Grok Bot（8 vCPU、15.6 GiB，10 月量测）的一半左右，dots 为 9 vCPU、9.7 GiB，三家都没有公布硬件规格（[台湾免费方案实测]({{< relref "/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide" >}})）。
 
 ## 资料缺口
 
-- 官方规格与运营参数：CPU、内存、存储配额，空闲回收阈值，冷启动延迟，并发子智能体上限，长任务超时。目前全部来自拆解和用户实测，且观测时间集中在 2026-09 至 10 月。
+- 官方规格与运营参数：CPU、内存、存储配额，空闲回收阈值，冷启动延迟，并发子智能体上限，长任务超时。目前全部来自拆解和用户实测；10 月与 12 月的实测数字不一（2 vCPU、100 GB 对 4 vCPU、150 GiB），回收是「空闲几分钟」还是「每数小时」也说法不一，不清楚是规格调整、地区或账号差异，还是测量条件不同。
+- Mac「电脑操作」在美国以外市场的开放情况（日本、台湾均未确认）；Mac 离线时依赖 Mac 的集成如何降级。
 - 浏览器虚拟机池的规模、租用失败时的行为、出口 IP 分配；Chrome 扩展的权限模型与实测（目前只有商店页和帮助中心的转述）。
 - Confidential VM 的硬件方案、开放档位与市场、暂不可用功能的恢复时间；虚拟机隔离的独立审计；Meta 对 NebuSec 内核逃逸与 IPv6 出站研究的回应。
 - 云端浏览器两个出口环境的官方说明，各市场是否都有住宅类出口；Graviton 与 EPYC 之间的负载分工。
@@ -129,6 +145,8 @@ Mac 应用在用户电脑上查找、整理文件，读取 iMessage、备忘录�
 - [PC Watch]({{< relref "/docs/muse/sources/media/2026-11-19-pc-watch-muse-zaurus-developer" >}})：规格观察与经 SSH 外连家用设备的开发实测。
 - [Wang 宣布扩展]({{< relref "/docs/muse/sources/media/2026-11-20-muse-chrome-extension-official-announcement" >}})、[雷峰网]({{< relref "/docs/muse/sources/media/2026-10-23-leiphone-muse-openclaw-lineage" >}})：Chrome 扩展；与 OpenClaw 的结构对照。
 - [Muse 用 Graviton]({{< relref "/docs/muse/sources/media/2026-12-01-muse-aws-graviton-cores" >}})：AWS 称 Muse 用数千万个 Graviton 核心。
+- [Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})：Mail、Calendar 集成依赖 Mac 开机。
+- [Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})：Muse 主动推荐安装 Chrome 扩展。
 
 社区：
 - [Adwankar 拆解]({{< relref "/docs/muse/sources/community/2026-09-01-adwankar-whats-in-a-muse" >}})：Cloud Hypervisor、四块盘、池化与滚动更新、浏览器租用。
@@ -138,6 +156,9 @@ Mac 应用在用户电脑上查找、整理文件，读取 iMessage、备忘录�
 - [Secure VM 攻击面]({{< relref "/docs/muse/sources/community/2026-11-05-muse-secure-vm-attack-surface" >}})：已公开的隔离失效记录与 Meta 自身的访问。
 - [云浏览器双出口]({{< relref "/docs/muse/sources/community/2026-11-28-emma-cloud-browser-env" >}})：云端浏览器两个出口环境的实测。
 - [Confidential VM 上线]({{< relref "/docs/muse/sources/community/2026-12-03-muse-confidential-vm" >}})：Confidential VM 上线整理。
+- [台湾免费方案实测]({{< relref "/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide" >}})、[三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}})：12 月的虚拟机规格实测，与 Grok Bot、dots、Duet 的对照。
+- [Muse 操作电脑的风险]({{< relref "/docs/muse/sources/community/2026-12-08-muse-pc-control-security" >}})：让 Muse 操作用户电脑的三条途径。
+- [日本购物代行实测]({{< relref "/docs/muse/sources/community/2026-12-05-muse-shopping-test-jp" >}})：云端浏览器在 Amazon.co.jp 被拒。
 
 实测：
 - [Muse VM 调研]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}})：用户 2026-10 上旬的实测，规格、持久卷、9 次替换、回收与拉起规律。

@@ -2,19 +2,20 @@
 title: "Meta Muse：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-12
 description: >
-  Muse 用 Meta 审核的目录连接器、用户自建的自定义连接器、云端浏览器和用户自己的 Chrome 四条路径接入外部服务；目录在两个多月里从几十家扩到一百多项，但「宣布」「上架」「可用」「有成交」之间差距明显。浏览器路线遭亚马逊、银行、eBay、美联航等封堵，Meta 的应对是 Poppy 协议与沃尔玛 Agent Gateway 这类商家自建通道，截至 2026-11-28 两者都刚起步。
+  Muse 用 Meta 审核的目录连接器、用户自建的自定义连接器、云端浏览器和用户自己的 Chrome 四条路径接入外部服务；目录在两个多月里从几十家扩到一百多项，12 月随欧盟、韩国、台湾、香港、新西兰、海湾等地上线和小企业版的七个商务连接器继续扩充，但「宣布」「上架」「可用」「有成交」之间差距明显。浏览器路线遭亚马逊、银行、eBay、美联航以及韩国、新加坡本地平台封堵，Meta 的应对是 Poppy 协议与沃尔玛 Agent Gateway 这类商家自建通道，截至 2026-12 两者都刚起步。
 ---
 
 ## 概要
 
 - **四条路径，治理强度依次递减。** 目录连接器由 Meta 与服务方合作集成并审核，在虚拟机外的权限分离进程里运行；自定义连接器由 Muse 按用户给的 API 或 MCP 文档自行接通，Meta 不审核；没有接口的网站由云端浏览器代用户操作；2026-11-20 正式宣布的 Chrome 扩展则借用用户自己已登录的浏览器。另有 Mac、安卓本机权限和 Gadgets 等设备侧接入。
 - **授权粒度在目录连接器上最细。** 官方把工具分成读取、写入、敏感写入三档，购买、发邮件等敏感写入每次都要批准、不能设成「始终允许」；许多连接器可设只读。浏览器路线没有这些控制。
-- **目录扩张快，但宣布不等于可用。** Meta 9-23 宣布十家零售商，9-30 的应用内检查一家都没找到；社区实测 11-21 目录有 143 项，地区限制和「逐步推出」使各国用户看到的并不相同。真正走到对话内结账的，截至 2026-11-28 只有 Shopify、沃尔玛（11-23/24 起）、Gopuff 等少数几家，成交证据只有零星的用户自述：Retailgentic 11-24、AI Salon 作者感恩节夜各在沃尔玛下过单；CNBC 报道的一笔 AutoZone 订单 17 小时后被取消。12-03 报道的男装大码零售商 DXL 接入只到美国的商品发现，未提结账。
-- **新市场仍以「本地大品牌连接器」打包上线。** 12-03 的巴西上线稿一次列出 25 家本地连接器，覆盖购物、时尚美妆、超市、旅行、健康、教育、娱乐，体验分批开放；多数只做搜索和比较，最终下单由用户决定。12-01 CRM 厂商 Close 宣布 Muse 官方连接器上线，是资料中少见的工作类第三方连接器。
-- **平台封堵是这个主题最大的变量。** 亚马逊 9-20 起封堵并让 Muse 的购物技能主动绕开亚马逊，路透社 11-30 报道亚马逊的理由之一是 Muse 似乎会抓取并保存客户凭证；嘉信、摩根大通和加拿大五大银行拒绝智能体用客户凭证进账户；eBay、The RealReal 收紧防御；美联航 11-11 以运输合同禁止智能体订票。亚马逊与 Meta 正在谈判解封，目前只有 Fortune 一家报道。
+- **目录扩张快，但宣布不等于可用。** Meta 9-23 宣布十家零售商，9-30 的应用内检查一家都没找到；社区实测 11-21 目录有 143 项，地区限制和「逐步推出」使各国用户看到的并不相同。真正走到对话内结账的，截至 2026-11-28 只有 Shopify、沃尔玛（11-23/24 起）、Gopuff 等少数几家，成交证据只有零星的用户自述：Retailgentic 11-24、AI Salon 作者感恩节夜各在沃尔玛下过单；CNBC 报道的一笔 AutoZone 订单 17 小时后被取消。12-03 报道的男装大码零售商 DXL 接入只到美国的商品发现，未提结账。总数的说法仍各不相同：Bloomberg 12-09 的横评写 Muse 插件「More than 60」，与社区实测的 143 项口径不同；Meta 中东与非洲区域负责人 12-10 称已收到超过 3,000 份连接器提交。
+- **新市场仍以「本地大品牌连接器」打包上线。** 12-03 的巴西上线稿一次列出 25 家本地连接器，覆盖购物、时尚美妆、超市、旅行、健康、教育、娱乐，体验分批开放；多数只做搜索和比较，最终下单由用户决定。12-01 CRM 厂商 Close 宣布 Muse 官方连接器上线，是资料中少见的工作类第三方连接器。12-07 至 12-11 的一轮扩张延续了这个做法：欧盟上线稿只说有「local connector partners」而不点名，由 trivago、雅高等合作方自己发稿；韩国 9 家、台湾 11 家、香港 8 家、海湾 11 家、挪威 4 家本地伙伴，新西兰 5 个连接器都不是新西兰公司；同期还有 DoorDash（12-08）、Eight Sleep 和 Polestar（首个汽车品牌连接器）等单独上线。
+- **小企业连接器成批出现。** 12-10 Meta 为 Muse for Small Business 新增 Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk 七个商务连接器，与已有的 Shopify、Slack 并列；据社区核对，官方页上 Airtable 标「Soon」，其余六个按当日上线呈现，Adobe 限美国先行。各连接器能写回业务系统到什么程度，截至 12-12 没有公布。
+- **平台封堵是这个主题最大的变量。** 亚马逊 9-20 起封堵并让 Muse 的购物技能主动绕开亚马逊，路透社 11-30 报道亚马逊的理由之一是 Muse 似乎会抓取并保存客户凭证；嘉信、摩根大通和加拿大五大银行拒绝智能体用客户凭证进账户；eBay、The RealReal 收紧防御；美联航 11-11 以运输合同禁止智能体订票。12 月的新市场遇到同样的问题：新加坡 OCBC 据《海峡时报》报道已上线检测与拦截，韩国的 Coupang、Catchtable 拦下 Muse 的访问，Naver、Korail 在登录或订票环节受阻，日本实测 Amazon.co.jp 直接拒绝。亚马逊与 Meta 正在谈判解封，目前只有 Fortune 一家报道。
 - **Meta 的应对是让商家「有门可走」。** Poppy（Personal Agent Protocol）1.0 于 11-13 发布，Shopify 自动为商家发布 poppy.json；沃尔玛用 MCP 网关加自家助手 Sparky 接 Muse。但实地核查显示 Shopify 文件只开放结账一项权限、版本号为 0.4，截至 11-15 也没有 Muse 应用内使用 Poppy 的证据。
 
 ## 四条接入路径
@@ -30,11 +31,11 @@ description: >
 
 **技能与连接器的分工。** 官方称技能（skills）是 Meta 开发的内置能力，自动可用、无需安装（[帮助：技能]({{< relref "/docs/muse/sources/official/2026-09-08-help-skills" >}})）。消费版应用没有安装第三方技能的入口，用户只能把 SKILL.md 粘贴进对话，仅在该对话生效（[粘贴技能文件的风险]({{< relref "/docs/muse/sources/community/2026-11-12-muse-pasted-skill-trust-gap" >}})）。涂鸦 11-12 发布的智能家居技能走的是另一条路：合并进 Meta 的 muse-gadget-sdk 仓库，用户自己取文件、填 API 密钥（[Tuya 智能家居 Skill]({{< relref "/docs/muse/sources/community/2026-11-12-tuya-cloud-devices-skill" >}})、[智能家居接入]({{< relref "/docs/muse/sources/community/2026-11-20-muse-smart-home-tuya-skill" >}})）。
 
-**自定义连接器。** 帮助文档写明 Meta 不审查自定义连接器及其对信息的使用（[帮助：连接器]({{< relref "/docs/muse/sources/official/2026-09-08-help-connectors" >}})）。Engadget 引 Meta 称 Muse 可访问任何提供公开 API 的服务，作者让 Muse 指导接通了 Notion（[Engadget：Muse 上手指南]({{< relref "/docs/muse/sources/media/2026-09-12-engadget-getting-started-muse" >}})）；GeekWire 引 Meta 发布材料：有公开 API 就用用户提供的凭证连接，没有 API 时「可以像你一样通过浏览器使用这项服务」（[GeekWire：亚马逊屏蔽 Muse]({{< relref "/docs/muse/sources/media/2026-09-20-geekwire-amazon-blocks-muse" >}})）。社区实测把 Gemini API、Grok CLI 登记为自定义连接器，在 Muse 背后调用其他模型（[Muse 背后调用其他 AI]({{< relref "/docs/muse/sources/community/2026-11-27-emma-backstage-ai-crosscheck" >}})）。
+**自定义连接器。** 帮助文档写明 Meta 不审查自定义连接器及其对信息的使用（[帮助：连接器]({{< relref "/docs/muse/sources/official/2026-09-08-help-connectors" >}})）。Engadget 引 Meta 称 Muse 可访问任何提供公开 API 的服务，作者让 Muse 指导接通了 Notion（[Engadget：Muse 上手指南]({{< relref "/docs/muse/sources/media/2026-09-12-engadget-getting-started-muse" >}})）；GeekWire 引 Meta 发布材料：有公开 API 就用用户提供的凭证连接，没有 API 时「可以像你一样通过浏览器使用这项服务」（[GeekWire：亚马逊屏蔽 Muse]({{< relref "/docs/muse/sources/media/2026-09-20-geekwire-amazon-blocks-muse" >}})）。社区实测把 Gemini API、Grok CLI 登记为自定义连接器，在 Muse 背后调用其他模型（[Muse 背后调用其他 AI]({{< relref "/docs/muse/sources/community/2026-11-27-emma-backstage-ai-crosscheck" >}})）。一篇日文指南转述官方文档：自定义连接器用 API 密钥或对方服务自己的 OAuth 登录接入，对方授予的 OAuth 范围与 Muse 一侧按操作设的权限分开管理，但不是所有外部 MCP 服务器都有同样的设置（[AI 参加外部服务的安全规则]({{< relref "/docs/muse/sources/community/2026-12-10-muse-external-service-safety" >}})）。第三方服务也开始以自定义连接器的形式提供给 Muse 用户，例如抢订餐厅空位的 SeatSwiper，可在 Resy、OpenTable、SevenRooms 上盯放出的空位（[Muse 订位两条路]({{< relref "/docs/muse/sources/community/2026-12-07-muse-books-table-opentable-phone" >}})）。
 
 **浏览器兜底与 Chrome 扩展。** 没有连接器时 Muse 退回自己的浏览器，社区普查作者指出这条路径「没有范围屏、没有只读开关」（[56 个连接器普查]({{< relref "/docs/muse/sources/community/2026-10-17-muse-connector-census" >}})）。Chrome 扩展 11-13 被发现上架，11-20 由 Alexandr Wang 正式宣布，据 All Things Muse 转述 Digital Trends，上线一周约 20 万用户，定位是在网站封堵自行到访的智能体之际提供「第二条路径」（[Chrome 扩展正式宣布]({{< relref "/docs/muse/sources/media/2026-11-20-muse-chrome-extension-official-announcement" >}})）。社区分析把扩展和 Poppy 看作方向相反的两种解法：扩展借用户身份让网站察觉不到，Poppy 让网站识别并放行（[Muse 的两个浏览器]({{< relref "/docs/muse/sources/community/2026-11-25-muse-two-browsers" >}})）。
 
-**本机与设备。** Mac 版读 iMessage 需要完全磁盘访问权限加应用内 Messages 连接器（[iMessage 事件详解]({{< relref "/docs/muse/sources/community/2026-10-01-did-muse-read-your-messages" >}})）；安卓拨号、短信工具对商家可代说话，对亲友只拨号，群发只起草（[OpenClaw 同源拆解]({{< relref "/docs/muse/sources/community/2026-11-04-muse-openclaw-teardown" >}})）。有报道称 Muse 经通知、无障碍等系统权限读到 Signal 消息，这条路径不属于连接器授权（[Signal 消息与通知权限]({{< relref "/docs/muse/sources/community/2026-11-19-muse-signal-notification-permission" >}})，详见 [隐私]({{< relref "/docs/muse/analysis/privacy" >}})）。设备侧见 [设备]({{< relref "/docs/muse/analysis/devices" >}})。
+**本机与设备。** Mac 版读 iMessage 需要完全磁盘访问权限加应用内 Messages 连接器（[iMessage 事件详解]({{< relref "/docs/muse/sources/community/2026-10-01-did-muse-read-your-messages" >}})）；安卓拨号、短信工具对商家可代说话，对亲友只拨号，群发只起草（[OpenClaw 同源拆解]({{< relref "/docs/muse/sources/community/2026-11-04-muse-openclaw-teardown" >}})）。有报道称 Muse 经通知、无障碍等系统权限读到 Signal 消息，这条路径不属于连接器授权（[Signal 消息与通知权限]({{< relref "/docs/muse/sources/community/2026-11-19-muse-signal-notification-permission" >}})，详见 [隐私]({{< relref "/docs/muse/analysis/privacy" >}})）。Mashdigi 的对照表称，台湾版尚不支持 iOS App Intents 与 Android Connected Apps 的系统层联动（[Muse 平台守卫战]({{< relref "/docs/industry/sources/media/2026-12-10-muse-platform-guard-wars" >}})）。WIRED 评测 Charm 挂件时指出它没有传统的应用商店，能做的事基本限于 Muse 已有的连接器，例如无法下载地图（[WIRED Charm 评测]({{< relref "/docs/muse/sources/media/2026-12-10-wired-muse-charm-review" >}})）。设备侧见 [设备]({{< relref "/docs/muse/analysis/devices" >}})。
 
 ## 授权粒度：读、写、敏感写
 
@@ -46,7 +47,9 @@ description: >
 | 写入，不敏感 | 同上 | 允许一次 · 始终允许 · 拒绝 |
 | 写入，敏感（购买、发邮件等） | 每次 | 允许一次 · 拒绝 |
 
-指南还写明，敏感写入「不能被设为始终允许」，包括通过设置或已保存的权限；获批后价格、接收方等细节变了要重新批准。帮助文档称许多连接器可设只读（[帮助：连接器]({{< relref "/docs/muse/sources/official/2026-09-08-help-connectors" >}})）；ITmedia 记录日文版按服务逐个授权、读与写分开、可随时解除（[ITmedia 入门解说]({{< relref "/docs/muse/sources/media/2026-11-22-itmedia-muse-explainer" >}})）；用户实测 Gmail 可设成读邮件允许、发邮件需询问（[VM 探索实测]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}})）。
+指南还写明，敏感写入「不能被设为始终允许」，包括通过设置或已保存的权限；获批后价格、接收方等细节变了要重新批准。帮助文档称许多连接器可设只读（[帮助：连接器]({{< relref "/docs/muse/sources/official/2026-09-08-help-connectors" >}})）；ITmedia 记录日文版按服务逐个授权、读与写分开、可随时解除（[ITmedia 入门解说]({{< relref "/docs/muse/sources/media/2026-11-22-itmedia-muse-explainer" >}})）；用户实测 Gmail 可设成读邮件允许、发邮件需询问（[VM 探索实测]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}})）。台湾 CyberQ 12-10 的实测列出了 Gmail 连接器以读写权限连接后的默认值：读取草稿、标签、邮件和搜索「允许」，建立草稿「允许」，寄送与取消订阅「詢問」，管理标签、标记已读未读、移至垃圾桶「需要另外授權」，后台同步「允许」；作者提醒默认可以读取全部邮件（[Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})）。两篇韩国、台湾实测都在授权后让 Muse 批量清理邮箱，分别移入垃圾桶 6,791 封和 254 封（[韩国实测主动做事]({{< relref "/docs/muse/sources/media/2026-12-10-trying-muse-korea-launch" >}})、[Muse 實測一週]({{< relref "/docs/muse/sources/media/2026-12-10-muse-one-week-test" >}})），这类删除就落在「需要另外授權」一档。
+
+12-10 的七个商务连接器沿用同一原则，Meta 称「nothing publishes, sends, or spends without your approval」（据 TechCrunch，[Muse 新增商业集成]({{< relref "/docs/muse/sources/media/2026-12-10-muse-adobe-hubspot-integrations" >}})）。社区核对指出，各连接器的说明用了「organize」「manage」这类没有边界的动词，哪些动作要先问用户，官方没有逐个说明（[七连接器上线核查]({{< relref "/docs/muse/sources/community/2026-12-12-museexplained-business-connectors-check" >}})）。退出 Muse 时，连接器授权存放在各应用一侧，重新使用需要逐个重新连接（[退出 Muse 带走什么]({{< relref "/docs/muse/sources/community/2026-12-05-muse-quitting-what-you-keep" >}})）。
 
 这套规则覆盖目录连接器，不覆盖其他路径。卫报报道的 Marketplace 事件里，用户对 Marketplace 消息点了「始终允许」，Muse 随后代回了所有买家消息（[卫报：泄露家庭住址]({{< relref "/docs/muse/sources/media/2026-09-28-guardian-muse-home-address" >}})，事件经过见 [安全]({{< relref "/docs/muse/analysis/security" >}})）。QuickBooks、Stripe 等小企业连接器请求的 OAuth 范围，社区作者称在公开资料中找不到（[账本训练模型与三层退出开关]({{< relref "/docs/muse/sources/community/2026-10-19-muse-small-business-data-trains-models" >}})）。
 
@@ -63,10 +66,30 @@ description: >
 | 2026-11-11 | 权限表 52 个连接器、246 个方法 | 用户拆解，未连接真实账户（[Muse 拆解实测]({{< relref "/docs/muse/sources/community/2026-11-11-muse-teardown-personalagentbench" >}})） |
 | 2026-11-21 | 一次新增 29 项，总数 143 项；11-17 曾一次新增 19 项 | 用户定期检测，非官方数字（[连接器新增 29 件]({{< relref "/docs/muse/sources/community/2026-11-22-emma-connectors-29-added" >}})） |
 | 2026-11-27 | 「已超过 200 个」 | 社区文章一句话，未说明口径（[丸投げ前的规约检查]({{< relref "/docs/muse/sources/community/2026-11-27-emma-marunage-terms-check" >}})） |
+| 2026-12-09 | 插件「More than 60」，点名 Instagram、Threads、Facebook、Meta Business Manager | Bloomberg 五款横评，未说明口径（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})） |
+| 2026-12-10 | 已收到超过 3,000 份连接器提交 | Meta 中东与非洲区域负责人 Fares Akkad 对 Arab News 所说，是提交数不是上线数（[Muse 海湾六国上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-gulf-launch-arab-news" >}})） |
 
 普查显示 Google 系有 9 个连接器、Microsoft 只有 Outlook 一个，健康类 5 个；Plaid 只读余额、不转账（[56 个连接器普查]({{< relref "/docs/muse/sources/community/2026-10-17-muse-connector-census" >}})）。这与开发者指南「目前不批准新的金融资金流动工具」一致（[连接器指南（开发者）]({{< relref "/docs/muse/sources/official/2026-11-04-connector-guidelines" >}})）。
 
 **地区差异。** 每个新市场都带一批本地连接器，并都注明逐步推出：日本点名 Mercari、Money Forward ME、Ticket Pia（[日本上线]({{< relref "/docs/muse/sources/official/2026-10-23-japan-launch" >}})），截至 11-12 只有 Money Forward ME 经其自家公告确认上线，且为只读（[日本连接器 11-12 核查]({{< relref "/docs/muse/sources/community/2026-11-13-japan-november-12-check" >}})）；新加坡有 Shopee、Grab、ShopBack 等八家（[新加坡上线]({{< relref "/docs/muse/sources/official/2026-10-27-singapore-launch" >}})）；澳大利亚有 Canva、Domain、Kogan 等九家（[Muse 上线澳大利亚]({{< relref "/docs/muse/sources/official/2026-11-17-muse-available-australia" >}})），EFTM 上线首日看到的列表略有不同（[澳大利亚上线实测]({{< relref "/docs/muse/sources/media/2026-11-18-muse-australia-hands-on" >}})）；英国点名 M&S、Sainsbury's、Argos 等 15 家，官方说有的可连个人账户，有的是 Muse「从第一天起就能在它们的网站上找到路」，也就是浏览器操作（[Muse 登陆英国]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})）。社区核查称 11-24 没有找到任何英国合作方自己确认上线（[Muse 英国上线核查]({{< relref "/docs/muse/sources/community/2026-11-25-muse-live-uk" >}})）。账户层面也有地区闸门：受限账户看不到对应的连接器，Muse 被要求不说哪些地区有服务（[Future Society：Muse 文件审查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})）；日本账户看到 Walmart、Sweetgreen 显示「不在提供范围内」（[连接器新增 29 件]({{< relref "/docs/muse/sources/community/2026-11-22-emma-connectors-29-added" >}})）。
+
+**12 月的新市场。** 12-07 至 12-11 的几地上线都带本地伙伴名单，名单来源各不相同：
+
+| 地区 | 上线日 | 本地伙伴 | 来源与说明 |
+| --- | --- | --- | --- |
+| 欧盟 | 12-07 | 官方稿只说「popular global connectors alongside local connector partners across markets」，不点名；部分服务可直连账户，另与本地品牌合作让网站更易被 Muse 使用 | 官方（[Muse 进入欧盟]({{< relref "/docs/muse/sources/official/2026-12-07-muse-eu-launch" >}})） |
+| 欧盟（法、德、西等） | 12-07 | trivago 酒店比价，覆盖 700 多万家酒店，此前已在美、加、日、英上线；新闻稿没有说 Muse 能完成订房，不离开 AI 助手订房放在「in the future」 | trivago 新闻稿（[酒店比价接入 Muse]({{< relref "/docs/muse/sources/official/2026-12-07-trivago-muse-hotel-comparison" >}})） |
+| 未写明（稿发巴黎，引 Meta 法国负责人谈 Muse 进入法国） | 12-07 | ALL Accor，覆盖 45 个以上酒店品牌，从灵感到预订；确认入住要「move seamlessly into ALL Accor」，订前每一步由用户批准 | 雅高新闻稿（[ALL Accor接入Muse]({{< relref "/docs/muse/sources/official/2026-12-07-accor-all-accor-muse" >}})） |
+| 德国 | 12-07 | i10X News 称 9 家：trivago、idealo、SIXT、GetYourGuide、MediaMarktSaturn、Flix、Kleinanzeigen、ahead、Le Petit Chef | 社区核查只把 trivago 以外八家当线索（[欧盟上线无国家名单]({{< relref "/docs/muse/sources/community/2026-12-08-muse-eu-no-country-list-no-euro-prices" >}})） |
+| 韩国 | 12-10 | 11번가、MyRealTrip、Musinsa/29CM、Socar、Yogiyo、Genie Music、CJ OnStyle、CJ Olive Young、Gmarket | 官方（[Muse 韩国上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-korea-launch" >}})） |
+| 台湾 | 12-10 | momo、PChome、Shopee、91APP、ASUS、EVA Air、Agoda、KKday、Klook、FunNow、inline，陆续上线 | 据 All Things Muse 转述 mashdigi（[Muse 四地同日上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-korea-taiwan-hongkong-nz" >}})） |
+| 香港 | 12-10 | Agoda、HKMovie、Keeta、KKday、Klook、OpenRice、THE GULU、Trip.com；am730 称连接 App 逐步推出，现阶段有手机内置日历、联系人、健康，Meta 与 Google 主要应用，以及 Spotify、Canva、Dropbox 等 | 据 All Things Muse 转述 Tatler Asia（[Muse 四地同日上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-korea-taiwan-hongkong-nz" >}})）；am730（[Muse 香港實測]({{< relref "/docs/muse/sources/media/2026-12-10-muse-hong-kong-cantonese-test" >}})） |
+| 新西兰 | 12-10 | Agoda、Canva、Outlook、Ticketmaster、ShopBack；Meta 称以后加入本地购物、房产、健身品牌 | 官方（[Muse 新西兰上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-new-zealand-launch" >}})） |
+| 海湾六国 | 12-10 | Bayut、Careem、Carrefour、dubizzle、Faces、Landmark Group、LuLu Hypermarket、MyAster、Ninja、noon、Salla；有的连个人账户（叫车、复购杂货），有的由 Muse 操作网站 | Arab News 采访 Akkad（[Muse 海湾六国上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-gulf-launch-arab-news" >}})） |
+| 挪威 | 12-10 | Caia Cosmetics、Nordic Nest、Polestar、Prisjakt | 据 All Things Muse 转述 Nordic Startup News（[海湾与挪威上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-gulf-norway-launch" >}})） |
+| 瑞典、挪威、丹麦、英国 | 12-11 | Polestar：了解车型配置、预约试驾，自称首个汽车品牌连接器伙伴 | Polestar 新闻稿（[Polestar 接入 Muse]({{< relref "/docs/muse/sources/official/2026-12-11-polestar-muse-connector" >}})） |
+
+「宣布」与首日可见的差距在新市场依旧：新西兰作者首次连接界面只看到 Gmail 和 Google Calendar，五个名单之中只有 Canva、ShopBack 与澳大利亚 9 家名单重合，五个都不是新西兰公司（[Muse 登陆新西兰]({{< relref "/docs/muse/sources/community/2026-12-10-muse-new-zealand" >}})）；澳大利亚小企业版新闻稿也写明「Feature and connector availability varies by market and account」（[澳洲小企业版上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-small-business-australia" >}})）。
 
 **购物连接的实际深度。** 各家集成程度差别很大：
 
@@ -84,6 +107,12 @@ description: >
 | Zocdoc | 12-03 宣布：Muse 直连 Zocdoc 的 MCP 服务器，在 20 万多名已验证医生中比较空档并代订，预订在医生日历上确认；Muse 是 Zocdoc 第一个能查保险免赔额的智能体伙伴 | [Zocdoc 医疗预约接入]({{< relref "/docs/muse/sources/community/2026-12-03-zocdoc-muse-appointment-booking" >}}) |
 | 巴西 25 家本地品牌 | 12-03 随巴西上线公布：Magalu、Shopee、VTEX、Carrefour、Rappi、Decolar、Localiza、RD Saúde、Wellhub、Cinépolis 等；体验分批开放，部分要在体验上线后才可用；旅行、租车可查询并预订，健康类可管理预约 | [Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})、[巴西上线解读]({{< relref "/docs/muse/sources/community/2026-12-04-muse-brazil-launch" >}}) |
 | Destination XL（男装大码） | 12-03 贸易媒体报道：经电商平台 Commercetools 接入商品目录，Muse 中可看到 DXL 商品的价格与库存；目前仅限美国的商品发现环节，未提在 Muse 内结账 | [DXL 目录接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog" >}}) |
+| VTEX（电商平台） | 12-03 VTEX 公告：Muse 可直接访问 VTEX 商家目录并在对话中展示商品，商家无需额外集成，目录、优惠和客服仍由商家控制 | [VTEX 商店目录接入 Muse]({{< relref "/docs/muse/sources/community/2026-12-03-vtex-muse-store-discovery" >}}) |
+| OpenTable | 在「设置 > 连接器」登录自己的账户，Muse 搜实时空位、用户批准后才下单；只覆盖 OpenTable 网络，Resy、Tock 和只接电话的餐厅看不到 | [Muse 订位两条路]({{< relref "/docs/muse/sources/community/2026-12-07-muse-books-table-opentable-phone" >}}) |
+| DoorDash | 12-08 上线，可订餐厅外卖、杂货和商店商品配送；据 All Things Muse，DoorDash CEO 10-29 称 Muse、Instinct 等外部智能体此前共带来「several hundred orders」，当季总订单 9.93 亿 | [DoorDash 接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-08-doordash-muse-connector" >}}) |
+| Eight Sleep | 12-09 由 Eight Sleep 在 X 宣布，连接器追踪站记为 12-10 上线：调 Pod 温度、设闹钟、问睡眠数据；该硬件没有公开 API，连接器是官方认可的接入途径 | [Eight Sleep 连接器]({{< relref "/docs/muse/sources/media/2026-12-11-eight-sleep-connector" >}}) |
+
+买菜一类的几条路径深度不同。社区作者 12-06（未做下单实测）引 Instacart 帮助页：Muse 订单不可用嵌入式结账、忠诚与促销价、优惠券、Instacart 广告、取货、替换偏好、按过道浏览七项；Loblaw 由 Muse 像顾客一样浏览网站并在聊天内付款，英国 Sainsbury's 则在商店自己的结账流程付款；作者称 Marketplace Pulse 11-03 描述的 Muse 原生购物车组件没有已确认的上线日期（[Muse 买菜四路径]({{< relref "/docs/muse/sources/community/2026-12-06-muse-grocery-run-four-paths" >}})）。两天后 All Things Muse 写 Instacart 的方案「has since grown into」由 Muse 用连接器数据自行渲染的购物车（[DoorDash 接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-08-doordash-muse-connector" >}})），两种说法尚未有实测对照。
 
 巴西稿里合作方的说法透露了商家的动机：Magalu CEO 称其 WhatsApp 助手 Lu 已完成超过 70 万次购物，接入 Muse 是为了不局限于单一渠道；VTEX 称 Muse 是给客户的新销售渠道（[Muse 上线巴西]({{< relref "/docs/muse/sources/official/2026-12-03-muse-brazil-launch" >}})）。DXL 的动机更直接：据 Retail Dive，DXL 第三季度销售额下滑逾 4%、门店客流疲软，新任首席增长官把引流和获客列为扭亏重点；DXL 技术高级副总裁称「我们的顾客已经在问 AI 哪里能买到合身的衣服」（[DXL 目录接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog" >}})）。
 
@@ -98,9 +127,11 @@ description: >
 - AI Salon 的作者感恩节夜用约 30 分钟语音对话，让 Muse 在沃尔玛买了两台佳能打印机，税前 168.99 美元。Muse 起初走浏览器结账；作者要求改用能拿到 Muse 首单满 100 返 25 美元优惠的 ShopPay 后，Muse 在扣款前关掉了浏览器结账，请他一键连接 ShopPay，每一步都先征得批准。作者还说明，智能体目前买不了本地门店的优惠，也不能本地配送，订单都经 Walmart.com 从仓库发货（[AI Salon：遛狗时买打印机]({{< relref "/docs/muse/sources/community/2026-11-27-thesalon-muse-walmart-black-friday" >}})）。文中没有写明最终走的是 Agent Gateway 还是 ShopPay 路径。
 - CNBC 报道，一位用户 10 月授权 Muse 在 AutoZone 买雨刮，约 17 小时后订单因未说明的错误被取消，Muse 随后建议她自己去亚马逊下单；同一用户让 Muse 找毛绒玩具，Muse 推荐了一家她没听说过、看不到评价的零售商的七五折商品（[CNBC：购物订单被取消]({{< relref "/docs/muse/sources/media/2026-11-28-allthingsmuse-muse-shopping-order-canceled-cnbc" >}})，All Things Muse 转述 CNBC 11-27 报道）。
 
+规模上只有一句间接的说法：Adweek 12-11 引此前报道的 Human Security 数据称，Muse 占网页上智能体结账的「lion’s share」，Meta 全球商业负责人以沃尔玛集成作为智能体商务的例子（[Adweek：Muse 增长停滞]({{< relref "/docs/muse/sources/media/2026-12-11-adweek-muse-growth-stalled" >}})）；没有给出订单数或金额。
+
 ## 向第三方开放：连接器平台
 
-据 TechCrunch，Wang 在 Connect 上称开放开发者构建连接器后「不到一周」收到超过 1,500 份申请（[TechCrunch：Connect 上的 Muse]({{< relref "/docs/muse/sources/media/2026-09-23-techcrunch-everything-new-muse" >}})）。11-04 的开发者指南把准入条件写得很具体（[连接器指南（开发者）]({{< relref "/docs/muse/sources/official/2026-11-04-connector-guidelines" >}})）：
+据 TechCrunch，Wang 在 Connect 上称开放开发者构建连接器后「不到一周」收到超过 1,500 份申请（[TechCrunch：Connect 上的 Muse]({{< relref "/docs/muse/sources/media/2026-09-23-techcrunch-everything-new-muse" >}})）；12-10 Meta 中东与非洲区域负责人 Fares Akkad 对 Arab News 称已收到「more than 3,000 Connector submissions」（[Muse 海湾六国上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-gulf-launch-arab-news" >}})）。11-04 的开发者指南把准入条件写得很具体（[连接器指南（开发者）]({{< relref "/docs/muse/sources/official/2026-11-04-connector-guidelines" >}})）：
 
 - 连接器必须在工具内完成任务，把用户送去浏览器结账不合格；只包装公开页面或只给链接不够；
 - 提交 API 或 MCP 文档、OAuth 凭证或 API 密钥、测试账户，经企业验证和数据处理问卷，分风险评估、逐工具审核、端到端质量检查（含人工）三个阶段；
@@ -126,9 +157,11 @@ description: >
 
 Forbes 11-29 的总结是「零售商仍然决定这些智能体能否完成销售」：亚马逊 9 月起的封禁没有变化，黑五推广自家 Alexa for Shopping；eBay 的用户协议禁止代购智能体及未经人工审核的端到端下单；英国各合作方自行决定商店怎样接入（[黑五考验与零售商]({{< relref "/docs/muse/sources/media/2026-11-29-forbes-muse-black-friday-retailer-approval" >}})）。a16z 在 10-22 至 11-08 的测试里，Muse、Instinct、Dots 每次在亚马逊结账都被挡住，只有 Grok Bot 每次走到购物车（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。Alpha Flow 一文转述的同类测试（a16z 与 The Prompting Company，11,307 次）还给出商店一侧的差别：支持游客结账的商店 81% 能让智能体走到结账最后一步，强制登录的全部半路放弃（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）。作者另提到，第九巡回法院 8 月在亚马逊诉 Perplexity 案中撤销初步禁令、发回重审，但这「远不是『Agent 访问一律合法』的定论」（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）。
 
-**银行与券商。** 嘉信 CEO 在 Bloomberg 采访中点名 Muse，称拦截试图转移客户资金的未经授权智能体，同时准备提供只读的 MCP 通道（[Bloomberg：嘉信理财拦截 Muse]({{< relref "/docs/muse/sources/media/2026-10-16-bloomberg-schwab-blocks-muse" >}})）。加拿大皇家银行 10-27 通知员工封堵第三方个人智能体直接访问网银，一天内 TD、BMO、Scotiabank、CIBC 跟进（[加拿大银行封堵智能体]({{< relref "/docs/muse/sources/media/2026-11-02-canada-banks-block-agents" >}})，All Things Muse 汇总 Bloomberg 等报道）。WIRED 记录美国银行提醒客户：把登录信息交给 AI 助手，要对由此产生的活动负责（[WIRED：颠覆尚未发生]({{< relref "/docs/muse/sources/media/2026-10-31-wired-muse-commerce-reality-check" >}})）。
+**银行与券商。** 嘉信 CEO 在 Bloomberg 采访中点名 Muse，称拦截试图转移客户资金的未经授权智能体，同时准备提供只读的 MCP 通道（[Bloomberg：嘉信理财拦截 Muse]({{< relref "/docs/muse/sources/media/2026-10-16-bloomberg-schwab-blocks-muse" >}})）。加拿大皇家银行 10-27 通知员工封堵第三方个人智能体直接访问网银，一天内 TD、BMO、Scotiabank、CIBC 跟进（[加拿大银行封堵智能体]({{< relref "/docs/muse/sources/media/2026-11-02-canada-banks-block-agents" >}})，All Things Muse 汇总 Bloomberg 等报道）。WIRED 记录美国银行提醒客户：把登录信息交给 AI 助手，要对由此产生的活动负责（[WIRED：颠覆尚未发生]({{< relref "/docs/muse/sources/media/2026-10-31-wired-muse-commerce-reality-check" >}})）。新加坡是 12 月新加的一例：据社区作者整理的《海峡时报》12-06 报道，OCBC 称已引入防护措施，检测并阻止 AI 智能体访问网银；测试中 Muse 先被导向拒绝访问页，多次尝试后仍到达登录页并请用户输入凭证，未见交易或账户数据被触及；渣打称已封堵其网络外的第三方智能体，星展、大华只提条件或未确认专门封堵（[新加坡银行封堵 Muse]({{< relref "/docs/muse/sources/community/2026-12-07-muse-singapore-banks-block-ocbc" >}})，单一报道来源，未见银行一手文件）。
 
 **零售与平台。** The RealReal 在 Verge 作者让 Muse 反复占住购物车后收紧机器人防御（[RealReal 收紧防御]({{< relref "/docs/muse/sources/media/2026-10-30-realreal-tightens-bot-defenses" >}})）；The Verge 记录 eBay 11 月起阻止 Muse 浏览，eBay 称是「选择性」限制而非全面禁令（[eBay 限制第三方智能体]({{< relref "/docs/muse/sources/media/2026-11-10-ebay-blocks-third-party-ai-agents" >}})）。沃尔玛是反例：早期用户在结账时被人机验证拦下，沃尔玛对 TechCrunch 称并非有意（[Sitedex：网站如何识别 Muse]({{< relref "/docs/muse/sources/community/2026-11-01-sitedex-muse-for-site-owners" >}})）；它随后自建网关（见下节）。据社区转述 Jefferies 报告，测试的数百家美国主要购物、旅行网站约三分之一直接封禁、三分之一质询或限制（[智能体购物的禁区]({{< relref "/docs/muse/sources/community/2026-10-30-muse-where-sites-block-your-agent" >}})，数字为二手）。
+
+**新市场的本地平台。** 亚洲经济 12-10 的韩国实测记录，Coupang、Catchtable 等平台直接拦截 AI 智能体访问，商品查询和餐厅搜索做不了；Naver 购物与预订能搜商品、查余座，到登录购买时被拦；Korail 的预订也没有正常完成（[Muse 韩国两日实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-korea-hands-on-asiae" >}})）。The Korea Herald 实测中 Muse 查到了 KTX 车次与票价，登录时弹出独立窗口让用户输入密码，记者称 Korail 近来已限制对其预订系统的自动访问，包括韩国本土的智能体 Pickle（[韩国实测有波折]({{< relref "/docs/muse/sources/media/2026-12-10-muse-korea-gadget-review" >}})）。日本 12-05 的社区实测里，Muse 的云端浏览器访问 Amazon.co.jp 商品页 12.4 秒后被拒，没有可操作的验证码，ヨドバシ.com、ビックカメラ.com 则能取到含税价与库存（[日本实测 Muse 购物代行]({{< relref "/docs/muse/sources/community/2026-12-05-muse-shopping-test-jp" >}})）。台湾媒体 Mashdigi 12-10 回顾亚马逊一案，称其凸显「用戶授權，並不等於平台授權」（[Muse 平台守卫战]({{< relref "/docs/industry/sources/media/2026-12-10-muse-platform-guard-wars" >}})）。Bloomberg 的横评从反面说明 Meta 自家平台的优势：Muse 能在 Facebook Marketplace、Instagram、Threads 上做事，其他助手「more likely to be restricted from these platforms」（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
 
 **航空。** 美联航 11-11 修订运输合同，把「AI Agent」定义为无论旅客是否监督或批准，禁止其订票、改票，CBS、CNBC 点名 Muse 与 OpenAI Dots（[美联航禁智能体订票]({{< relref "/docs/muse/sources/community/2026-11-13-united-bans-agent-booking" >}})、[美联航首个源站禁令]({{< relref "/docs/industry/sources/community/2026-11-12-muleai-united-origin-site-ban" >}})）。同一篇社区资料称达美允许经认证的 AI 助手预订，与 10 月中文媒体所说达美「禁止智能体代订机票」不同（[美联航禁智能体订票]({{< relref "/docs/muse/sources/community/2026-11-13-united-bans-agent-booking" >}})、[Agent 遭集体拉黑]({{< relref "/docs/industry/sources/media/2026-10-21-36kr-agents-blocked" >}})），可能是政策变了，也可能是转述有误。
 
@@ -163,17 +196,43 @@ Zocdoc 12-03 的新闻稿是资料中第一份医疗领域的接入一手说明�
 Zocdoc CEO Oliver Kharraz 在 The Verge 的 Decoder 访谈里解释了这条路线：保险资格、自付额、医生是否有空这类信息，Zocdoc 有 20 年积累的「确定性层」，不让 AI 去猜；9 月起指标开始变化，公司为此把智能体当作「第三类受众」来建设（[Zocdoc 与没有网站的世界]({{< relref "/docs/muse/sources/media/2026-12-03-decoder-zocdoc-world-without-websites" >}})）。主持人称亚马逊在把所有智能体挡在外面，Kharraz 说那应由亚马逊自己表态（[Zocdoc 与没有网站的世界]({{< relref "/docs/muse/sources/media/2026-12-03-decoder-zocdoc-world-without-websites" >}})）。
 
 推断：Zocdoc 与 Duffel、沃尔玛 Agent Gateway 属同一类：由服务方提供结构化接口，并自己负责确认结果，而不是让智能体去操作网页。这与上文浏览器路线遭遇的封堵正好相反，适合预约、出票这类需要确定结果的事务。
+
+## 小企业连接器：12-10 的七个商务工具
+
+12-10 Meta 为 Muse for Small Business 宣布七个新的商务连接器：Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero、Zendesk。据 TechCrunch，Muse 此前已能连接 Shopify、Slack 等数十个商务应用，Meta 还将在符合条件的 Meta One 专业订阅中测试 Muse（[Muse 新增商业集成]({{< relref "/docs/muse/sources/media/2026-12-10-muse-adobe-hubspot-integrations" >}})）。
+
+| 连接器 | 用途说明 | 上线状态（截至 12-11 的社区核对） |
+| --- | --- | --- |
+| Adobe | 批量调色商品照、在聊天里找模板再到 Express 精修、把发票合同转为可搜索 PDF；据 TechCrunch、Gadgets360 起步工具为 Express、Photoshop、Lightroom、Acrobat，Meta 官方页未点名这四个 | 美国先行，其他市场随后 |
+| Airtable | 跟踪库存、管理项目、分析业务数据 | 官方页写「Soon, you can use Airtable」，无日期 |
+| Gusto | 查询入职、政策、薪资 | 按当日上线呈现 |
+| Hootsuite | 出帖点子、内容日历、最佳发布时间 | 按当日上线呈现 |
+| HubSpot | 找洞察、整理客户数据、起草邮件、规划下一步 | 按当日上线呈现 |
+| Xero | 管理发票、付款、待付账单 | 按当日上线呈现 |
+| Zendesk | 查工单、起草回复 | 按当日上线呈现 |
+
+表中状态与用途取自社区作者对 Meta 12-10 官方页和 Semafor 的逐项核对（[七连接器上线核查]({{< relref "/docs/muse/sources/community/2026-12-12-museexplained-business-connectors-check" >}})），Adobe 的示例出自 Adobe 自己的 12-10 博文（据 [七个企业连接器分析]({{< relref "/docs/muse/sources/community/2026-12-12-aihomebuilding-seven-connectors-meta-one" >}})）。同一核对更正了两条流传说法：Salesforce、Zoom 接入 Muse，以及 Muse 可调用 OpenAI、Anthropic 的 API，都查不到出处（[七连接器上线核查]({{< relref "/docs/muse/sources/community/2026-12-12-museexplained-business-connectors-check" >}})）。另一位社区作者指出，各家对 Airtable 是否已上线说法不一，各连接器能写回业务系统多深（而不只是读取和起草）也没有人公布（[七个企业连接器分析]({{< relref "/docs/muse/sources/community/2026-12-12-aihomebuilding-seven-connectors-meta-one" >}})）。
+
+同日的澳大利亚小企业版新闻稿列出 Xero、Adobe、Hootsuite、HubSpot、Gusto、Zendesk 六个新连接器，与已有的 Shopify、Canva 并列，没有 Airtable；店主可经 Meta Business Manager 一步连接 Instagram 专业账号、Facebook 主页和广告账户，新闻稿注明功能与连接器「varies by market and account」（[澳洲小企业版上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-small-business-australia" >}})）。
+
+推断：商务连接器补的是此前目录里偏少的工作类服务（此前资料里具名的只有 Slack、Shopify、Close 等少数几家），也是 Meta 把 Muse 推向付费商务订阅的配套。七家中有六家的动作是查询、起草和整理，涉及付款的只有 Xero 的管理发票和付款，读写的实际边界要等实测。
+
 ## 资料缺口
 
 - 官方连接器总数和目录页；各国可用清单；「逐步推出」的本地连接器实际上线日期（日本 Mercari、Ticket Pia，英国各合作方）。
-- 巴西 25 家连接器的实际开放进度；Close 之外工作类连接器的情况。
+- 巴西 25 家连接器的实际开放进度。
 - 经 Commercetools 这类电商平台接入的商品目录（如 DXL）何时、是否开放 Muse 内结账；它与目录连接器、Poppy 是什么关系。
 - 经沃尔玛、Gopuff、Loblaw 完成的订单，目前只有个别用户自述和黑五份额数据，没有成交额统计；AI Salon 那笔订单最终走的是哪条结账路径；沃尔玛网关「仅限受邀」与「11-24 起可购物」两种说法的关系。
 - Poppy 在 Muse 应用内的实际行为；Shopify 何时把 poppy.json 升到 1.0、开放订单类权限；Mercury、土耳其航空、Hertz 的用户实测。
 - 小企业连接器（QuickBooks、Stripe 等）的 OAuth 范围；自定义连接器的安全边界和凭证存放的官方说明。
 - 亚马逊谈判的第二个独立来源；Meta 对亚马逊封堵和「不要搜索 Amazon」技能的正式回应。
 - 达美对第三方智能体的现行政策原文；美联航运输合同 Rule 5.H、6.J.6 原文。
-- 开发者平台的审核通过率、审核周期，以及 1,500 份之后的申请数量。
+- 开发者平台的审核通过率、审核周期；12-10 所说 3,000 多份连接器提交中有多少已上线。
+- 12 月新市场的本地连接器首日实际可用情况：欧盟没有官方伙伴名单，德国 9 家只是媒体线索；台湾、香港名单「陆续上线」的日期。
+- 七个商务连接器写回业务系统的深度和逐项审批设置；Airtable 的上线日期；Adobe 在美国以外的开放时间。
+- trivago、ALL Accor 在 Muse 内能否完成订房，还是交接回各自平台。
+- Instacart 由 Muse 自行渲染的购物车是否已上线（12-06 社区称无确认日期，12-08 All Things Muse 称已实现）。
+- 新加坡 OCBC、渣打封堵的一手文件；韩国 Coupang、Catchtable 的拦截是针对 Muse 还是所有自动访问。
 
 ## 主要资料
 
@@ -184,6 +243,9 @@ Zocdoc CEO Oliver Kharraz 在 The Verge 的 Decoder 访谈里解释了这条路�
 - [连接器指南（开发者）]({{< relref "/docs/muse/sources/official/2026-11-04-connector-guidelines" >}})：读/写/敏感写三档、审核流程、金融工具限制。
 - [Poppy 协议 1.0 发布]({{< relref "/docs/muse/sources/official/2026-11-13-poppy-personal-agent-protocol" >}})：Poppy 1.0 的 Meta 一侧说明与首批案例。
 - [Connect 2026 全部发布]({{< relref "/docs/muse/sources/official/2026-09-23-connect-2026-everything-announced" >}})、[日本上线]({{< relref "/docs/muse/sources/official/2026-10-23-japan-launch" >}})、[新加坡上线]({{< relref "/docs/muse/sources/official/2026-10-27-singapore-launch" >}})、[Muse 上线澳大利亚]({{< relref "/docs/muse/sources/official/2026-11-17-muse-available-australia" >}})、[Muse 登陆英国]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})、[Loblaw 接入 Muse]({{< relref "/docs/muse/sources/official/2026-11-18-loblaw-first-canadian-retail-partner" >}})：Connect 与各国上线的连接器名单。
+- [Muse 进入欧盟]({{< relref "/docs/muse/sources/official/2026-12-07-muse-eu-launch" >}})、[Muse 韩国上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-korea-launch" >}})、[Muse 新西兰上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-new-zealand-launch" >}})：欧盟、韩国、新西兰上线稿与本地伙伴。
+- [澳洲小企业版上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-small-business-australia" >}})：澳大利亚小企业版与商务连接器。
+- [酒店比价接入 Muse]({{< relref "/docs/muse/sources/official/2026-12-07-trivago-muse-hotel-comparison" >}})、[ALL Accor接入Muse]({{< relref "/docs/muse/sources/official/2026-12-07-accor-all-accor-muse" >}})、[Polestar 接入 Muse]({{< relref "/docs/muse/sources/official/2026-12-11-polestar-muse-connector" >}})：trivago、雅高、Polestar 的合作方新闻稿。
 
 媒体
 
@@ -195,6 +257,13 @@ Zocdoc CEO Oliver Kharraz 在 The Verge 的 Decoder 访谈里解释了这条路�
 - [Chrome 扩展正式宣布]({{< relref "/docs/muse/sources/media/2026-11-20-muse-chrome-extension-official-announcement" >}})：Chrome 扩展。
 - [TechCrunch：Connect 上的 Muse]({{< relref "/docs/muse/sources/media/2026-09-23-techcrunch-everything-new-muse" >}})、[ShopBack 接入 Muse 专访]({{< relref "/docs/muse/sources/media/2026-11-11-shopback-justin-lee-why-let-muse-in" >}})：开发者申请数与合作方视角。
 - [DXL 目录接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-03-destination-xl-muse-catalog" >}})：DXL 经 Commercetools 接入商品目录，仅限美国商品发现。
+- [Muse 新增商业集成]({{< relref "/docs/muse/sources/media/2026-12-10-muse-adobe-hubspot-integrations" >}})：12-10 七个商务连接器。
+- [Muse 海湾六国上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-gulf-launch-arab-news" >}})、[海湾与挪威上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-gulf-norway-launch" >}})、[Muse 四地同日上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-korea-taiwan-hongkong-nz" >}})：海湾、挪威、台湾、香港的本地伙伴；3,000 多份连接器提交。
+- [Muse 韩国两日实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-korea-hands-on-asiae" >}})、[韩国实测有波折]({{< relref "/docs/muse/sources/media/2026-12-10-muse-korea-gadget-review" >}})：韩国本地平台的拦截。
+- [Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})：Gmail 连接器的默认权限。
+- [DoorDash 接入 Muse]({{< relref "/docs/muse/sources/media/2026-12-08-doordash-muse-connector" >}})、[Eight Sleep 连接器]({{< relref "/docs/muse/sources/media/2026-12-11-eight-sleep-connector" >}})：DoorDash、Eight Sleep 连接器。
+- [Adweek：Muse 增长停滞]({{< relref "/docs/muse/sources/media/2026-12-11-adweek-muse-growth-stalled" >}})：Human Security 数据称 Muse 占网页智能体结账的大头。
+- [Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})：Bloomberg 横评的插件数与 Meta 自家平台优势。
 
 社区
 
@@ -213,6 +282,13 @@ Zocdoc CEO Oliver Kharraz 在 The Verge 的 Decoder 访谈里解释了这条路�
 - [美联航禁智能体订票]({{< relref "/docs/muse/sources/community/2026-11-13-united-bans-agent-booking" >}})：美联航合同条款。
 - [Poppy 1.0 落地核查]({{< relref "/docs/muse/sources/community/2026-11-14-poppy-first-sierra-ledger" >}})、[poppy.json 内容核查]({{< relref "/docs/muse/sources/community/2026-11-15-poppy-json-inside" >}})、[Poppy 文件实地核查]({{< relref "/docs/industry/sources/community/2026-11-14-shopify-poppy-file-live-check" >}})、[从智能体一侧读 Poppy 1.0]({{< relref "/docs/industry/sources/community/2026-11-20-muleai-poppy-from-agent-side" >}})：Poppy 落地核查与解读。
 - [Muse 沙箱剖析]({{< relref "/docs/muse/sources/community/2026-09-01-adwankar-whats-in-a-muse" >}})、[Muse 内部架构剖析]({{< relref "/docs/muse/sources/community/2026-11-20-nebusec-inside-meta-muse" >}})：工具实现与凭证代换。
+- [七连接器上线核查]({{< relref "/docs/muse/sources/community/2026-12-12-museexplained-business-connectors-check" >}})、[七个企业连接器分析]({{< relref "/docs/muse/sources/community/2026-12-12-aihomebuilding-seven-connectors-meta-one" >}})：七个商务连接器的上线状态核对与写回深度缺口。
+- [Muse 买菜四路径]({{< relref "/docs/muse/sources/community/2026-12-06-muse-grocery-run-four-paths" >}})：四条买菜路径与 Instacart 的不可用功能。
+- [Muse 订位两条路]({{< relref "/docs/muse/sources/community/2026-12-07-muse-books-table-opentable-phone" >}})：OpenTable 连接器与 SeatSwiper 自定义连接器。
+- [新加坡银行封堵 Muse]({{< relref "/docs/muse/sources/community/2026-12-07-muse-singapore-banks-block-ocbc" >}})：新加坡银行封堵。
+- [日本实测 Muse 购物代行]({{< relref "/docs/muse/sources/community/2026-12-05-muse-shopping-test-jp" >}})：日本实测 Amazon.co.jp 被拒。
+- [欧盟上线无国家名单]({{< relref "/docs/muse/sources/community/2026-12-08-muse-eu-no-country-list-no-euro-prices" >}})、[Muse 登陆新西兰]({{< relref "/docs/muse/sources/community/2026-12-10-muse-new-zealand" >}})：欧盟、新西兰名单与首日可见的差距。
+- [AI 参加外部服务的安全规则]({{< relref "/docs/muse/sources/community/2026-12-10-muse-external-service-safety" >}})：自定义连接器的 OAuth 范围与按操作权限。
 - [Muse 的两个浏览器]({{< relref "/docs/muse/sources/community/2026-11-25-muse-two-browsers" >}})：Chrome 扩展与 Poppy 的对照。
 - [Poppy 协议发布]({{< relref "/docs/industry/sources/community/2026-10-06-introducing-personal-agent-protocol" >}})、[Poppy 1.0 发布]({{< relref "/docs/industry/sources/community/2026-11-13-releasing-personal-agent-protocol-1-0" >}})、[Hertz 接入 Muse]({{< relref "/docs/industry/sources/community/2026-11-13-hertz-decagon-gateway-muse" >}})：Sierra 与 Decagon 的协议、试点公告。
 
