@@ -2,8 +2,8 @@
 title: "Manus Cue：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-09
 description: >
   Cue 仍没有公开的用户或收入数据，能看到的只有商店侧的间接指标：Google Play 下载量 11-20 超过 5 万、11-27 超过 10 万，美国 App Store 评分 4.8。资料中的其他数字都是 Manus 公司层面的。肖弘把 Manus 比作「卖电脑的生意」，Cue 的单项收费（号码、Cloud Computer）与此一致；它是 Manus 脱离 Meta 后推出的产品，被普遍看作 Muse 的直接对手。
 ---
@@ -45,7 +45,7 @@ description: >
 | 2026-09-28 | 发布 Manus 2.0 与 Cue | [Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}}) |
 | 2026-10-08 | 完成超 5 亿美元融资，估值约 40 亿美元（潮涌称比 Meta 出价翻一倍）；奇点研究社据媒体报道称博裕、IDG 领投，腾讯、红杉中国、真格跟投，融资当天发布 17 个北京岗位 | [潮涌]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}}) |
 
-AIX财经的口径是 Manus 年化收入 4 亿到 5 亿美元、估值约 40 亿美元，并指出 Instinct 估值是它的两倍半，但两家披露的口径不同：Manus 是年化收入运行率，Instinct 是平台交易额（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。潮涌的数字称引自 Sacra、TechCrunch 等，Manus 条目内没有逐条注明（[潮涌]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
+AIX财经的口径是 Manus 年化收入 4 亿到 5 亿美元、估值约 40 亿美元，并指出 Instinct 估值是它的两倍半，但两家披露的口径不同：Manus 是年化收入运行率，Instinct 是平台交易额（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。Bingqiang Zhou 的个人博客（12-02）沿用「4–5 亿美元 ARR、40 亿美元估值」，认为 Manus 能拿到这个数字是因为把「任务交付」做成了可验收的海外生意，没有注明出处（[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})）；36氪 10-14 的文章称 Manus「刚融了33亿元」（人民币口径，[Muse 入口与伪命题]({{< relref "/docs/industry/sources/media/2026-10-14-muse-china-false-proposition" >}})）。潮涌的数字称引自 Sacra、TechCrunch 等，Manus 条目内没有逐条注明（[潮涌]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
 
 恢复独立的日期有三种说法：Muse 替代品对照和 Rank Agents 引路透社、CNBC，称 Manus 在 8-11 表示回归独立（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）；奇点研究社称 8 月底中资老股东回购股份（[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）；硅星人写 9-01 宣布恢复独立运营（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})），极果称 9 月初完成数据隔离与运营拆分（[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})）。推断：8-11 可能是宣布的日期，9 月初是拆分完成的日期，但资料没有把两者对应起来。奇点研究社称是否筹备赴港上市只是业内判断，未得到官方确认（[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）。
 
@@ -80,6 +80,7 @@ AIX财经的口径是 Manus 年化收入 4 亿到 5 亿美元、估值约 40 亿
 - [极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})：9 月初完成数据隔离与运营拆分
 - [智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})：国内视角、行业成本测算
 - [Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})：8-11 回归独立（据路透社）
+- [Muse 入口与伪命题]({{< relref "/docs/industry/sources/media/2026-10-14-muse-china-false-proposition" >}})：融资 33 亿元
 
 社区
 - [潮涌]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})：收购、独立、融资时间线与数字
@@ -91,3 +92,4 @@ AIX财经的口径是 Manus 年化收入 4 亿到 5 亿美元、估值约 40 亿
 - [奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})：融资细节、Token 成本观点
 - [小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})：独立身份的运营成本、「离交易抽成更近」、商家覆盖要逐家谈
 - [亨利笔记：AI 的云端身体]({{< relref "/docs/industry/sources/community/2026-10-08-henry-chatgpt-to-muse-cloud-body" >}})：执行层与「身份层」的划分
+- [Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})：ARR 与估值的沿用、「可验收的海外生意」

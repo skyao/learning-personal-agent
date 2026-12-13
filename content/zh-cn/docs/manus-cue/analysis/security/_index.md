@@ -2,8 +2,8 @@
 title: "Manus Cue：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-09
 description: >
   Cue 的安全设计依赖「独立身份」：智能体用自己的邮箱、电话、钱包，不需要用户交出账号密码；付款每笔需批准，Cue 不保存支付信息。其他动作没有系统层的审批开关，边界写在指令里，实测中智能体在付款、验证码、条款同意处会停下交还用户。条款规定用户为智能体的行为负责。Manus 平台曾有一个经邮件触发的提示注入漏洞，已修复；没有针对 Cue 本身的漏洞报道。
 ---
@@ -42,6 +42,8 @@ xiangxiang103 转述官网常见问题：智能体何时需要批准「是你自
 
 xiangxiang103 认为，只有给智能体独立身份才能避免交出用户自己的账号密码；他把 Cue 与 Muse 对比：Muse 用用户的账号、看不到密码，发邮件付款前要用户点头，Cue 用智能体自己的身份（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。Datawhale 认为独立邮箱、电话或支付让外部系统能区分行动身份，已发出的信和付出的钱应可审计，但独立身份「并不等于办事一定可靠」（[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。阿言er 强调拥有钱包「也不能被写成可以不经授权任意花钱」（[阿言er]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。鸿煊把「平台会不会封、出错能否撤销」列为这条路线需要核查的问题（[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。
 
+12 月的两篇横向调研给了同样的判断：Bingqiang Zhou 把 Cue 列为「身份优先」路线最激进的代表，智能体要自己注册、自己收验证码、自己承担风控，「代价是生态不认这个“新身份”」（[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})）；Daisuke Masuda 的十款对照认为独立的消息身份与支付能力「会放大冒充、误支付与钓鱼的影响」，并注明 Cue 专属的隔离与留存机制未公开（[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})）。PersonalAgentEval 给 Cue 的「安全与信任」分项 73.0，与 40 个智能体的平均 72.9 持平（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})，见[实际效果与可靠性](../reliability/)）。
+
 实测中的两面：邮件页脚写明「Sent on behalf of 用户名」，对方知道是 AI 代发（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})，见[交互渠道](../channels/)）；用 @bot.cue.im 邮箱和云电脑注册的 Claude 账号约 22 分钟后因「可疑信号」被暂停（同上，见[实际效果与可靠性](../reliability/)）。
 
 ## 条款：用户为智能体的行为负责
@@ -79,6 +81,7 @@ Muse 替代品对照还指出，Manus 的 API 密钥拥有账户的完整访问�
 - [Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})：「指令里的要求不能代替权限设置」
 - [念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})：接管浏览器、授权不够透明
 - [小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})：每笔批准
+- [Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})：「身份优先」路线的代价、独立身份放大冒充与误支付；[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})：安全与信任分项
 
 媒体
 - [AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})：预算内付款

@@ -2,8 +2,8 @@
 title: "Poke：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-11
 description: >
   Poke 没有独立 App，只住在消息应用里：截至 2026-11 的官方文档列出 Apple Messages、Telegram、WhatsApp 和 RCS；2026-06-04 起成为 Apple Messages for Business 上首个获批的 AI 智能体，WhatsApp 则受 Meta 条款和监管限制时断时续。
 ---
@@ -59,6 +59,12 @@ TechCrunch 2026-10-24 的短信智能体合集列出 24 款经 iMessage、WhatsA
 
 推断：短信路线的门槛在渠道方，而不在技术。Poke 的两个关键节点（WhatsApp 受限、Apple 获批）都是平台方的决定，渠道的开放程度和收费直接决定了 Poke 能覆盖哪些地区的用户。
 
+## 12 月的两份补充：台湾视角与一周使用
+
+台湾作者 swanky 12-10 按工作在谁的电脑上做把九款个人智能体分成四种，Poke 单独成为第四种「住在訊息 App 裡」，入口列为 iPhone 的「訊息」、WhatsApp、Telegram；作者认为这一类的重点不在给用户一台电脑，而在「你不用學新介面」，但台湾人最常用的通讯软件不是 WhatsApp，这个优势在台湾会打折扣（[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})）。这是按官方页面做的对照，不是实测（同上）。
+
+Product Hunt 2025-09 的一周评测从用户一侧描述了 iMessage 渠道：Poke 能看到 iMessage 表情回应、理解语音留言、与大多数 iOS 功能配合；作者认为短信天然异步，让他对等回复更有耐心（[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})）。
+
 ## 资料缺口
 
 - 各渠道的地区可用性对照（WhatsApp 在欧盟以外哪些地区可用、RCS 与 SMS 的关系）。
@@ -70,5 +76,5 @@ TechCrunch 2026-10-24 的短信智能体合集列出 24 款经 iMessage、WhatsA
 
 - 官方：[发布新闻稿]({{< relref "/docs/poke/sources/official/2025-09-08-introducing-poke-press-release" >}})（最初的渠道与产品主张）、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})（渠道变化时间线）、[文档：Welcome]({{< relref "/docs/poke/sources/official/2026-11-09-docs-welcome" >}})、[官网首页]({{< relref "/docs/poke/sources/official/2026-11-09-poke-homepage" >}})（当前渠道清单）、[FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})、[文档：Merging Accounts]({{< relref "/docs/poke/sources/official/2026-11-09-docs-merging-accounts" >}})（手机号与账户）、[文档：API]({{< relref "/docs/poke/sources/official/2026-11-09-docs-api" >}})（桌面入口）、[Cognition 公告]({{< relref "/docs/poke/sources/official/2026-07-23-cognition-welcoming-interaction" >}})
 - 媒体：[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})（Linq、WhatsApp 限制）、[TechCrunch：Apple Messages for Business]({{< relref "/docs/poke/sources/media/2026-06-04-techcrunch-apple-messages-for-business" >}})（Apple 审批条件与费用）、[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})（设置体验）、[TechCrunch 短信智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})（同类产品）
-- 社区：[General Catalyst]({{< relref "/docs/poke/sources/community/2025-09-08-general-catalyst-seeding-interaction" >}})（产品转向自述）、[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[主动发消息的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-that-texts-you-first" >}})、[能发短信的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-you-can-text-messages-land" >}})、[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})（2026-11 的同类对照）、[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})（Devin Bots 活动的渠道条件）
+- 社区：[General Catalyst]({{< relref "/docs/poke/sources/community/2025-09-08-general-catalyst-seeding-interaction" >}})（产品转向自述）、[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[主动发消息的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-that-texts-you-first" >}})、[能发短信的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-you-can-text-messages-land" >}})、[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})（2026-11 的同类对照）、[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})（Devin Bots 活动的渠道条件）；[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})（台湾视角的四分法）、[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})（iMessage 一侧的使用体验）。
 - 媒体（行业）：[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})

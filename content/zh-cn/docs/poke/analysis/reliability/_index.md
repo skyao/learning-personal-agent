@@ -2,25 +2,28 @@
 title: "Poke：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-10
 description: >
-  资料库中只有 Unite.AI 一份独立评测：设置快、无需 App、能主动提醒，适合轻量任务；但邮件分拣不够敏锐，产品「仍偶尔不可靠」。官方发布说明记录了时区错误、收不到回复、集成断开等问题的修复，没有任何完成率数据。
+  资料库中有两份独立评测，Product Hunt 上的一周评测（2025-09-17）和 Unite.AI（2026-09-09）；MatrAIx 的 PersonalAgentEval 排行榜（12-03）给 Poke 的任务完全解决率为 33.3%。Unite.AI 的结论是：设置快、无需 App、能主动提醒，适合轻量任务；但邮件分拣不够敏锐，产品「仍偶尔不可靠」。官方发布说明记录了时区错误、收不到回复、集成断开等问题的修复，没有任何完成率数据。
 ---
 
 ## 概要
 
-- 唯一的独立评测（Unite.AI，2026-09-09）认为 Poke 适合轻量的任务自动化，通用推理、编程和研究深度不及 ChatGPT。
+- 独立评测有两份。发布一周后的 Product Hunt 评测（2025-09-17）称它是 ChatGPT 之后「最有前景的 AI 助手」，记忆和主动自动化最受称赞，缺点是部分集成慢、早期有 bug、入场价格各人不同（[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})）。Unite.AI（2026-09-09）认为 Poke 适合轻量的任务自动化，通用推理、编程和研究深度不及 ChatGPT。
 - 能做的：总结未读邮件、生成每周摘要、设置自动化、接受语音备忘、主动呈现账单与日程冲突。问题：邮件分拣可能埋没紧急邮件；只支持 Gmail、Outlook；「仍偶尔不可靠」。
 - 官方发布说明列出的已修复问题集中在日历时区、邮件（抄送丢失、搜索超时）、集成断开和回复送达。2026-03-19 起发布说明只记重大更新，之后的小修复不再可见。
 - 没有任务完成率、出错率或可用性数据；官方提供 status.poke.com 状态页，资料未收其内容。
 - 社区讨论体量小：Enterpret Feedback Bench 中 Poke 排第 11（得分 38.8，声量份额 0.2%）；官网首页的好评推文是官方精选，不作为独立证据。
 - AgentMsgr 统计的 59 条 X 帖子里，可靠性不是离开的主要理由：8 名离开者中 1 人因一次旅行计划不满意，留下者中 1 人称「尽管有错误仍然喜欢」。
 - 2026-11 的 Devin Bots 赠送活动中，有人谈成、有人反复被告知「后端拒绝」；这是活动发放的问题，不是 Poke 日常任务的表现。
+- MatrAIx 的 PersonalAgentEval 排行榜（12-03）给 Poke 的个人智能指数（任务完全解决率）为 33.3%，高于 Meta Muse 28.9%、Gemini Spark 25.7%，低于 Grok Bot 50.0%；报告正文没有 Poke 的案例与分项，只在引言里把它列为把助手带进消息应用的初创产品之一（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。
 
-## 唯一的独立评测
+## 两份独立评测
 
-Unite.AI 2026-09-09 的评测完成了总结未读邮件、生成每周摘要、设置每周日晚间汇总下一周的自动化、发送语音备忘、浏览 Recipe 等任务；优点是设置不到两分钟、无需安装 App、能不等提示主动呈现到期账单和日程冲突（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）。
+**Product Hunt 一周评测（2025-09-17）。** Gabe Perez 在 Poke 发布后用了一周，主界面选 iMessage（[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})）。他设置的主动自动化有：每天早上 8 点的当日概览（日历、需关注的邮件、相关更新）、重要邮件或真人来信时通知的邮件过滤、按健康目标做的每日膳食计划、汇总 X、YouTube、Product Hunt 的每日简报，以及自建的「要迟到了」自动化（见[持续执行](../continuous-execution/)）。他称「AI 的记忆令人印象深刻，能在对话之间保持上下文」，通过 iMessage 用让他对等回复更有耐心（同上）。列出的缺点：入场时「门卫」议价，价格不一致；部分第三方集成和 MCP 较慢；「所以你可能会遇到偶尔的 bug 和粗糙之处」；有时像真助手，有时看得出是 AI（同上）。结论是愿意忍受门卫、花时间调自动化的人值得一试，称它是自 ChatGPT 成为消费产品以来「最有前景的 AI 助手」（同上）。这是发布初期的单人使用记录，页面 2026-12-06 有更新标注。
+
+**Unite.AI 评测（2026-09-09）。** 评测完成了总结未读邮件、生成每周摘要、设置每周日晚间汇总下一周的自动化、发送语音备忘、浏览 Recipe 等任务；优点是设置不到两分钟、无需安装 App、能不等提示主动呈现到期账单和日程冲突（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）。
 
 列出的缺点（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）：
 
@@ -32,6 +35,10 @@ Unite.AI 2026-09-09 的评测完成了总结未读邮件、生成每周摘要、
 与其他助手的比较：Poke 安静住在短信里、会主动提醒，ChatGPT、Claude 是需要主动打开的工作区；Poke 为「轻量任务自动化而非重度知识工作」而打造；Gemini 深度绑定 Google 生态，工具分散在 Google 之外时选 Poke（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）。
 
 评测称过去的时区和日期错误、提醒偶尔迟发「已经解决」，依据是官方发布说明（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）。这一结论引自厂商，不是评测自己的长期观察。评测页面有联盟链接披露。
+
+## 同题基准：PersonalAgentEval 33.3%
+
+MatrAIx 的 PersonalAgentEval 让 40 个智能体在各自的产品界面里完成同一个模拟人物的日常任务，全部关键要求都满足才算解决（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。排行榜上 Poke 为 33.3%；同表的 Instinct 60.5%、Claude Duet 与 OpenAI Dots 55.9%、Grok Bot 50.0%、Meta Muse 28.9%、Gemini Spark 25.7%、Today 19.2%、Manus Cue 19.1%（同上）。这个数字只见于资料页的内容摘要（来自排行榜页），报告第 3 章的案例研究不含 Poke，也没有说明测试时的套餐与渠道，只能作为单次的横向参考。
 
 ## 发布说明中的已修复问题
 
@@ -63,10 +70,10 @@ Devin Bots 赠送活动留下了三份对话记录。Sulat 作者和 dev.to 作�
 - 第二份独立实测；用户自己的实测（`exploration/` 为空）；数周以上的长期使用记录。
 - 任何口径的任务完成率、出错率；状态页的历史可用性。
 - 2026-03-19 以后的问题记录；Poke Human 真人任务的完成情况。
-- Product Hunt 上的一周评测（收集时原站与 Wayback 都取不到）。
+- PersonalAgentEval 中 Poke 的分项与案例（排行榜只有总分）。
 
 ## 主要资料
 
 - 媒体：[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})（唯一的独立评测）
 - 官方：[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})（已修复问题、免责声明）、[Cognition 公告]({{< relref "/docs/poke/sources/official/2026-07-23-cognition-welcoming-interaction" >}})、[官网首页]({{< relref "/docs/poke/sources/official/2026-11-09-poke-homepage" >}})（精选推文）
-- 社区：[Enterpret Feedback Bench]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})（社区声量与好感）、[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})（X 帖子样本）、[Sulat：谈判换额度]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-giveaway" >}})、[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})、[LINUX DO：砍价失败]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-negotiation-failed-linuxdo" >}})（Devin Bots 谈判记录）
+- 社区：[Enterpret Feedback Bench]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})（社区声量与好感）、[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})（X 帖子样本）、[Sulat：谈判换额度]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-giveaway" >}})、[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})、[LINUX DO：砍价失败]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-negotiation-failed-linuxdo" >}})（Devin Bots 谈判记录）；[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})（Product Hunt 一周评测）、[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（PersonalAgentEval 33.3%）。

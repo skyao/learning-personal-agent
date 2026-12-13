@@ -2,16 +2,16 @@
 title: "Microsoft Autopilot：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-12
 description: >
-  截至 2026-12-04 的资料，Autopilot 云端预览仍没有独立实测、用户反馈或完成率数据；新增的证据都来自微软：12-03 的官方已知问题文档列出 6 条设置与运行问题（多为激活、可见性、静默停止）和 7 项当前限制，Ignite 专场披露逐项审批时约四分之一的请求过期无人回答、Autopilot 之间对话失控、实习生说服 Autopilot 订错会等内部经历，一位微软 IT 经理称省时只是估算。应用卡不公布通过率；额度用完时静默停止仍是文档明说的失败方式。
+  截至 2026-12-04 的资料，Autopilot 云端预览仍没有独立实测、用户反馈或完成率数据；新增的证据都来自微软：12-03 的官方已知问题文档列出 6 条设置与运行问题（多为激活、可见性、静默停止）和 7 项当前限制，Ignite 专场披露逐项审批时约四分之一的请求过期无人回答、Autopilot 之间对话失控、实习生说服 Autopilot 订错会等内部经历，一位微软 IT 经理称省时只是估算。应用卡不公布通过率；额度用完时静默停止仍是文档明说的失败方式。12-08 至 12-11 出现第一份微软以外的实测（新西兰一位 MVP 的租户）：浏览器连不上、同一问题在两个对话里答案不同。
 ---
 
 ## 概要
 
-- 资料库中仍没有 Autopilot 云端预览的独立实测、用户反馈或完成率；唯一的社区实测是 2026-06 对前身 Scout 桌面预览 0.22 版的试用。11 月后新增的使用证据全部是微软员工或官方渠道的自述。
-- 12-03 的官方已知问题文档列出 6 条问题：激活向导卡在支出策略一步、在插件或智能体页创建失败、激活后一两天仍看不到、额度用完时停止响应且无提示、全组织设置无法完成（需检查 SharePoint 的个人网站创建权限）、界面卡在「正在设置…」；另列 7 项当前限制。问题集中在开通与计费，没有涉及任务质量。
+- 第一份微软以外的云端预览实测出现在 12-08 至 12-11：新西兰的 Microsoft MVP Mark Smith 在自己的租户里用了三天，写了三篇（[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})、[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})、[Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}})）。最明显的问题是浏览器用不了：12-11 在同一个 Edge 窗口里，Cowork 六秒内答出页面内容，Autopilot 只回「Blocked」；另一个问题是同一个问题在两个对话里答案不同。仍没有完成率数据；在此之前的使用证据全部是微软员工或官方渠道的自述，加上 2026-06 对前身 Scout 桌面预览 0.22 版的试用。
+- 12-03 的官方已知问题文档列出 6 条问题：激活向导卡在支出策略一步、在插件或智能体页创建失败、激活后一两天仍看不到、额度用完时停止响应且无提示、全组织设置无法完成（需检查 SharePoint 的个人网站创建权限）、界面卡在「正在设置…」；另列 7 项当前限制。12-12 的更新又加了一条：管理员在支出策略里看不到 Autopilot 复选框，原因是管理员账号本身没有加入 Frontier（[文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})）。问题集中在开通与计费，没有涉及任务质量。
 - Ignite 专场披露的内部经历：逐项审批时用户 99% 选允许，但约四分之一的请求过期无人回答、工作因此停下，这是引入自动复核（CrossCheck）的原因；Autopilot 之间对话「没完没了」，多人协作因此暂不推出；一名实习生说服 Autopilot 在主讲人休假时订了早上 7:00 的会。
 - 应用卡列出评估领域，「不公布定量通过率」；评估中的次优结果包括收件人错误、缺乏依据的说法、工作未完成、遵循被注入的指令。
 - 文档把「做了」与「做成了」分开：审批不证明已执行，停止不证明已回滚，工作区里的文件不等于已保存的交付物。
@@ -83,15 +83,32 @@ Ignite 专场「跟进到底」（11-17）的讲者讲了几件内部经历（[I
 
 Ars Technica 11-18 的 Ignite 报道认为，微软要求企业转而信任它的护栏，「尽管这些护栏在防范错误、失控行为或数据泄露方面的有效性仍有待证明」；报道还提到上一周影响 Exchange Online 和 Teams 的全球服务中断，Nadella 只简短回应「我知道我们还有工作要做」（[Ars Technica 11-18]({{< relref "/docs/microsoft-autopilot/sources/media/2026-11-18-copilot-new-os-for-work" >}})）。Autopilot 的后台运行依赖这些服务的可用性（[应用卡]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-application-card" >}})）。
 
+## 第一份外部实测：新西兰租户的三天
+
+Mark Smith（nz365guy.com，Microsoft MVP）12-08 在自己的租户里拿到 Autopilot，给它起名 Ray，三天里写了三篇。这是资料库中第一份微软以外的云端预览实测，单人、单租户，测试内容以设置和探查为主，没有跑长期任务。
+
+| 日期 | 测了什么 | 结果 | 资料 |
+| --- | --- | --- | --- |
+| 12-08 | 创建与入职 | 设置 10 到 30 分钟，可以离开页面，完成后发邮件和 Teams 通知；随后 Ray 读日历、邮件和 Teams 消息，列出推断的人员、职责和周期性承诺，供用户确认或更正；自动建好邮箱、用户账号和 Entra 代理身份 | [认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}}) |
+| 12-08 | 浏览器 | 让 Ray 用 Edge 打开 example.com，回答没有 Edge 连接 | [Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}}) |
+| 12-09 | 问它有哪些文件 | 主聊天里 Ray 说无法确认内部文件名；在右侧面板新开对话，同一个问题列出 12 个文件。作者写「I do not know why the answers differ.」，建议遇到「做不到」时从面板新开对话再问一次 | [Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}}) |
+| 12-09 | 跨对话记忆 | 在一个对话里让 Ray 往 USER.md 写一行，新对话能读回；作者没有亲自打开文件核对 | [Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}}) |
+| 12-11 | 浏览器并排对比 | 管理中心的「Browser use in Microsoft Copilot」与 Edge 中允许 Copilot 使用浏览器的设置都已打开；同一个 Edge 窗口里 Cowork 六秒内答出页面标题和首句，还在另一个网站找到联系表单、正确列出字段与必填项（没有提交），Ray 返回「Blocked: no Edge connection is available to me in this chat.」 | [Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}}) |
+
+作者的评价分两面：Ray 回答浏览器不可用时「It did not guess what was on the page」，没有编造页面内容，也没有换别的办法抓取（[Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}})）；但他认为浏览器在 Anthropic、OpenAI 和微软自己的 Cowork 里都早已有了，Autopilot 依托的 OpenClaw 本身也有浏览器工具，「Microsoft is not a start-up.」，已经在其他产品里能用的能力应该随首个版本到来（同上）。12-10 微软通知管理员，Cowork 的浏览器使用将默认开启，Frontier 租户从 12-15 起，其他租户从 1 月下旬起；作者指出「That notice does not mention Autopilot.」（同上）。官方已知问题页对此的说法是：在组织启用时，Edge 浏览器使用在预览期间逐步推出（[文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})）。
+
+推断：这三篇与已知问题页指向同一类问题：能力按租户、按功能分批开放，用户界面不告诉用户某项能力是否已经到达，答案还会随对话不同而变。这与本页关于「做了」不等于「做成了」的那一节一致，只是这次的不一致发生在智能体描述自己的时候。
+
 ## 资料缺口
 
-- Autopilot 云端预览的独立实测、用户反馈；任何口径的完成率、出错率。
+- 除 Mark Smith 单租户三天实测外的独立实测与用户反馈；任何口径的完成率、出错率。
 - 数周以上的独立长期使用报告（现有只有微软员工的自述）。
 - 应用卡评估的定量结果；CrossCheck 上线后审批过期率的变化。
 - 已知问题清单之外的任务层面缺陷（误发、误删、注入）有无官方记录。
+- 浏览器使用到达 Autopilot 的时间；两个对话答案不一致的原因。
 
 ## 主要资料
 
 - 官方：[应用卡]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-application-card" >}})（评估与局限）；[文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})（已知问题与限制）；[Ignite 专场：跟进到底]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-automate-follow-through-autopilot" >}})（内部经历）；[五条智能体工作流建议]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-five-tips-building-ai-agent-workflows" >}})（员工经验）；[Autopilot 要求]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-requirements" >}})、[Autopilot 常见问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-faq" >}})、[使用 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-use" >}})、[Autopilot 场景]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-scenarios" >}})、[Edge 浏览器]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-edge" >}})、[Autopilot 审查操作]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-approval" >}})（结果核实）；[管理员配置]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-admin-configure" >}})（静默失败）；[Tech Community 博文]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-trusted-personal-teammate" >}})（作者自述）。
 - 媒体：[Ars Technica 11-18]({{< relref "/docs/microsoft-autopilot/sources/media/2026-11-18-copilot-new-os-for-work" >}})、[The Neuron 11-17]({{< relref "/docs/microsoft-autopilot/sources/media/2026-11-17-neuron-ignite-autopilot-today" >}})、[The Neuron 06-08]({{< relref "/docs/microsoft-autopilot/sources/media/2026-06-08-neuron-scout-openclaw-moment" >}})、[Computerworld]({{< relref "/docs/microsoft-autopilot/sources/media/2026-06-02-computerworld-scout-autonomous-agent" >}})。
-- 社区：[Copilot at Work]({{< relref "/docs/microsoft-autopilot/sources/community/2026-06-06-copilotatwork-scout-not-just-assistant" >}})（前身实测）；[向 Frontier 推出]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-17-autopilot-frontier-rollout-windowsforum" >}})（演示边界）；[Scout 企业部署治理]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-18-microsoft-scout-enterprise-deployment-governance" >}})（Scout 开通摩擦）。
+- 社区：[Copilot at Work]({{< relref "/docs/microsoft-autopilot/sources/community/2026-06-06-copilotatwork-scout-not-just-assistant" >}})（前身实测）；[向 Frontier 推出]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-17-autopilot-frontier-rollout-windowsforum" >}})（演示边界）；[Scout 企业部署治理]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-18-microsoft-scout-enterprise-deployment-governance" >}})（Scout 开通摩擦）；[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})、[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})、[Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}})（新西兰租户三天实测）。

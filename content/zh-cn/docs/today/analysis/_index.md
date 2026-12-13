@@ -2,10 +2,10 @@
 title: "Today AI 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-11
 description: >
-  Today 是齐俊元创立的独立 Personal Agent，以可编辑的长期记忆、早晚简报式的主动性和单一长对话为核心，全球版与国内版均于 2026 年 9 月上线；2026-11-27 起为配合生成式人工智能服务评估流程，陆续从主要应用商店暂时下架。分析覆盖截至 2026-12-05 收集的 34 篇资料。
+  Today 是齐俊元创立的独立 Personal Agent，以可编辑的长期记忆、早晚简报式的主动性和单一长对话为核心，全球版与国内版均于 2026 年 9 月上线；2026-11-27 起为配合生成式人工智能服务评估流程，陆续从主要应用商店暂时下架。分析覆盖截至 2026-12-11 收集的 38 篇资料。
 ---
 
 ## 概要
@@ -18,7 +18,8 @@ description: >
 - 2026-11-27 Today 发出通知，为配合「生成式人工智能服务相关评估流程的最新要求」，陆续从主要应用商店暂时下架；通知没有写明涉及哪些商店、何时恢复，美国区 App Store 12-03 仍发布了新版本。（[开放与价格]({{< relref "/docs/today/analysis/access-pricing" >}})）
 - 2026-10-21 宣布超 2 亿美元融资（多数资料称首轮，12 月有作者称是累计数、3 月已有天使轮），投资方含腾讯、蚂蚁、IDG、红杉中国；没有公开任何用户数或收入，商业模式团队自称「没有想清楚」。（[商业与规模]({{< relref "/docs/today/analysis/business" >}})）
 - 团队计划自研「交互模型」，理由是前沿模型 coding 变强、「说人话」变差，截至 10 月中旬有早期实验版本。（[模型]({{< relref "/docs/today/analysis/models" >}})）
-- 实测中信息整理和提醒较可靠，执行环节有误判。11 月光锥智能、霞光AI实验室把 Today 与灵光同题对比：Today 检索更全、遇到接口限制会变通，但定时要求常识别不到，比价、订票这类要进第三方平台的事做不了。12 月鲸选AI 的同题实测中，Today 的早晚报被作者称为开启即有的「结构」，但每天推送云包场的任务连视频网站网页端都没进去。官方与第三方都没有完成率数据。（[实际效果与可靠性]({{< relref "/docs/today/analysis/reliability" >}})）
+- 2026-12-06 极客公园创新大会上，齐俊元第一次系统讲了架构与路线：Interaction、Execution、Memory 三层 Harness，下面是云上 Infra 与模型层；Execution 一层新近上线了打电话；他认为现有模型「非常不适合」做个人 AI，团队在做 Post-training 与专用模型；商业化有广告分佣、计算变现、服务价值三种可能；2027 年要验证多模态交互、长程执行交付、与硬件连接（[运行环境](runtime/)、[模型](models/)、[商业与规模](business/)）。
+- 实测中信息整理和提醒较可靠，执行环节有误判。11 月光锥智能、霞光AI实验室把 Today 与灵光同题对比：Today 检索更全、遇到接口限制会变通，但定时要求常识别不到，比价、订票这类要进第三方平台的事做不了。12 月鲸选AI 的同题实测中，Today 的早晚报被作者称为开启即有的「结构」，但每天推送云包场的任务连视频网站网页端都没进去。官方与第三方都没有完成率数据。（[实际效果与可靠性]({{< relref "/docs/today/analysis/reliability" >}})）MatrAIx 的 PersonalAgentEval 排行榜给 Today 的任务完全解决率为 19.2%，只有总分，没有案例（[实际效果与可靠性](reliability/)）。
 
 ## 定位
 
@@ -55,6 +56,8 @@ Today AI 由齐俊元创立。他曾创办 Teambition（2019 年被阿里收购�
 | 2026-11-26 | iOS 1.28.0：Tasks 移到个人页，新增深色模式，可把聊天消息分享为链接或图片 | [App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}}) |
 | 2026-11-27 | 通知：配合生成式人工智能服务评估流程，陆续从主要应用商店暂时下架 | [凤凰网：下架通知]({{< relref "/docs/today/sources/media/2026-11-29-ifeng-today-app-store-removal" >}}) |
 | 2026-12-03 | iOS 1.29.0（美国区）：分享表单加入「Ask Today」，按住说话更快；内购为 Pro 20、Pro+ 60、Ultra 200 美元 | [App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}}) |
+| 2026-12-06 | 齐俊元在极客公园创新大会 2027 主舞台对话：三层 Harness、打电话能力、三种商业化、2027 年三项目标 | [极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}}) |
+| 2026-12-11 | iOS 1.30.0：聊天壁纸与主题、消息朗读；张小珺商业访谈录 160 期（含 8 月、10 月两次访谈）收录 | [App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})、[齐俊元4小时访谈]({{< relref "/docs/today/sources/community/2026-12-11-zhangxiaojun-qi-junyuan-interview" >}}) |
 
 上线日期各资料不一致：官方 8 月初已称「正式上线」，iOS 版 08-27 首次上架，晚点称全球版 9 月 8 日上线，智能涌现称 9 月 9 日起陆续上线，AIX财经称全球版与 Muse 同日上线（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。本页以晚点的说法为主，并列其他说法。
 

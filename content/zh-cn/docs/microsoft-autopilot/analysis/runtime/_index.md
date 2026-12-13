@@ -2,8 +2,8 @@
 title: "Microsoft Autopilot：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-10
 description: >
   截至 2026-12-04 的资料，Autopilot 运行在微软托管的云环境中，每个用户一个。Ignite 专场披露了两层架构：智能体核心以 OpenClaw 运行时跑在每人一个、不存凭据的「不可信沙箱」容器里，微软运营的可信多租户服务居中管理能力、审批动作、代理数据请求。它目前不访问本地文件夹或应用，唯一的本机触点是借用户的 Edge 操作已登录站点；Windows PC 上的「电脑使用」、利用用户电脑算力的「混合智能」都还是即将推出或私有预览。云端计算机的规格仍没有文档。
 ---
@@ -16,6 +16,7 @@ description: >
 - 本地执行在路线图上：Windows PC 上的「电脑使用」让 Autopilot 用自己的浏览器和身份、作为受管设备运行；「混合智能」利用用户电脑的算力；Mechanics 演示的管理设置可选「仅云端」或「也在受管设备上运行」。这些与当前用户文档的关系没有说明。
 - 部署前提新增一条（11-17 入门页 12-03 更新）：租户须允许创建 OneDrive，Autopilot 的代理身份需要自己的 OneDrive。隔离执行环境 MXC 的全称在 12 月的官方文档中统一为 Microsoft Execution Containers。
 - 规格、持久化、并发、超时都没有文档；「远程计算机」是否基于 Windows 365 for Agents，官方没有说明。
+- 12-09 的一份用户实测显示，OpenClaw 的痕迹在产品里直接可见：Autopilot 读取 USER.md 的活动记录写的是 `~/.openclaw/workspace/USER.md`，面板新对话列出的 12 个文件包括 SOUL.md、AGENTS.md、HEARTBEAT.md 等 OpenClaw 工作区的文件名（[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})）。同一位用户到 12-11 仍连不上 Edge（[Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}})）。
 
 ## 每人一台托管的云端计算机
 
@@ -87,6 +88,14 @@ Ignite 专场列出的「即将推出」包括「本地与云端电脑及浏览�
 
 存储文件名 `lobster.repo` 沿用了原型 Lobster 的名字（[Autopilot 记忆]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-memory" >}})）；Shahine 在专场中称 Lobster 最初是他业余时间用一台旧笔记本搭起来的，团队内部把 Autopilot 当作员工，给它身份、资源和「一台笔记本电脑」（[Ignite 专场：跟进到底]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-automate-follow-through-autopilot" >}})）。
 
+## 用户实测：工作区里是 OpenClaw 的文件
+
+Mark Smith 在新西兰租户的实测（12-09）给出了运行环境的直接痕迹：Autopilot 读取用户资料文件时，活动记录显示「Read ~/.openclaw/workspace/USER.md」，作者写「That is the OpenClaw folder, by name, inside Microsoft Copilot.」（[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})）。在右侧面板新开的对话里，Ray 列出可访问的 12 个文件：SOUL.md、AGENTS.md、USER.md、IDENTITY.md、MEMORY.md、TOOLS.md、HEARTBEAT.md、一份入职简报、人员索引、两份每日笔记，以及垃圾箱里一个旧的设置文件（同上）。作者也说明，他还不能断言微软加载这些文件的方式与 OpenClaw 相同（同上）。每日笔记的日期比创建日早一天，作者猜测 Ray 的日记按协调世界时记日期（同上）。
+
+浏览器一侧，同一位作者 12-08、12-11 两次让 Autopilot 用 Edge 打开网页，都回答没有 Edge 连接，而同一个 Edge 窗口里的 Cowork 能用；他还转述，按微软文档，浏览器只在为该对话打开的标签页里工作，读到的页面内容会送往云端模型，密码和 cookie 留在 Edge，例程不使用浏览器（[Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}})，详见[实际效果与可靠性](../reliability/)）。
+
+推断：官方文档在 Ignite 之后不再提 OpenClaw，但工作区路径与文件结构保留了 OpenClaw 的约定，与 Ignite 专场所说的核心智能体基于 OpenClaw 一致。
+
 ## 资料缺口
 
 - 云端计算机与沙箱容器的规格、持久化、休眠与回收、并发上限、超时；「远程计算机」是否基于 Windows 365 for Agents 或 Managed Runtime。
@@ -98,4 +107,4 @@ Ignite 专场列出的「即将推出」包括「本地与云端电脑及浏览�
 
 - 官方：[Ignite 专场：跟进到底]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-automate-follow-through-autopilot" >}})、[Ignite 专场：信任 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-18-trusting-autopilot-at-scale" >}})（两层架构、浏览器使用、本地执行路线）；[Autopilot 实机演示]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-20-autopilot-mechanics-demo-evo-atlas" >}})（专用算力、远程电脑演示、受管设备会话设置）；[消息中心 MC1557730]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-mc1557730-autopilot-frontier" >}})、[Autopilot 常见问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-faq" >}})、[Autopilot 概述]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-overview" >}})、[管理员配置]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-admin-configure" >}})、[应用卡]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-application-card" >}})（云端计算机与工作区）；[Autopilot 要求]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-requirements" >}})、[文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})（无需安装、不访问本地、当前限制）；[Autopilot 入门]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-get-started" >}})（创建、预配、OneDrive 前提）；[智能体资源]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-m365-resources-for-agents" >}})、[许可指南]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-28-copilot-credits-guide-autopilot-pricing" >}})（MXC 更名、运行时计费口径）；[Edge 浏览器]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-edge" >}})（浏览器模式）；[消息中心 MC1479273]({{< relref "/docs/microsoft-autopilot/sources/official/2026-09-25-scout-desktop-maintenance-mode" >}})（Scout 桌面维护模式）；[内部推广 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-19-autopilot-personal-agent-era-inside-track" >}})；[Copilot 十月新功能]({{< relref "/docs/microsoft-autopilot/sources/official/2026-10-30-whats-new-copilot-october-2026" >}})；[Ignite 新闻手册]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-ignite-2026-book-of-news" >}})、[Copilot 博客 Ignite 2026]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-copilot-at-ignite-2026" >}})；[Autopilot 记忆]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-memory" >}})。
 - 媒体：[Redmondmag]({{< relref "/docs/microsoft-autopilot/sources/media/2026-11-20-redmondmag-autopilot-rollout" >}})。
-- 社区：[OpenClaw 贡献说明]({{< relref "/docs/microsoft-autopilot/sources/community/2026-09-25-openclaw-autopilot-contributions" >}})、[新 Copilot 详解]({{< relref "/docs/microsoft-autopilot/sources/community/2026-09-27-new-copilot-explained-empowering-cloud" >}})、[dSebastien]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-04-dsebastien-microsoft-autopilot" >}})（OpenClaw 基础）；[向 Frontier 推出]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-17-autopilot-frontier-rollout-windowsforum" >}})（远程计算机与 Windows 365 for Agents）；[Scout 企业部署治理]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-18-microsoft-scout-enterprise-deployment-governance" >}})（桌面版现状）。
+- 社区：[OpenClaw 贡献说明]({{< relref "/docs/microsoft-autopilot/sources/community/2026-09-25-openclaw-autopilot-contributions" >}})、[新 Copilot 详解]({{< relref "/docs/microsoft-autopilot/sources/community/2026-09-27-new-copilot-explained-empowering-cloud" >}})、[dSebastien]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-04-dsebastien-microsoft-autopilot" >}})（OpenClaw 基础）；[向 Frontier 推出]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-17-autopilot-frontier-rollout-windowsforum" >}})（远程计算机与 Windows 365 for Agents）；[Scout 企业部署治理]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-18-microsoft-scout-enterprise-deployment-governance" >}})（桌面版现状）；[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})（OpenClaw 工作区路径与 12 个文件）、[Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}})（Edge 连不上）。

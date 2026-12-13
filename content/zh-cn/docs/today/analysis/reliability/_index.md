@@ -2,8 +2,8 @@
 title: "Today AI：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-07
 description: >
   媒体实测对 Today 的信息整理与主动提醒评价较好，对执行环节褒贬不一：翻译、汇总、发邮件能完成，安装步骤误判、轻任务做重、交易类服务进不去。官方和第三方都没有完成率、出错率数字；官方评测框架发布时尚未打分。
 ---
@@ -16,6 +16,7 @@ description: >
 - 11 月光锥智能、霞光AI实验室把 Today 与灵光同题对比：Today 信息检索更全、遇到闹钟接口限制会改用日历提醒，但定时要求常识别不到，会议总结没抓到相关信息，比价只能搜到过时网页价格。
 - 用户反馈两极分化：团队称有人下载两分钟就卸载，也有人离不开；资深用户尚晋认为 Today 的交互「不够自然」。
 - 官方自称「Today 还没做完」，「并非冻结的企业 SLA」。
+- MatrAIx 的 PersonalAgentEval 排行榜（12-03 更新）给 Today 的个人智能指数（任务完全解决率）为 19.2%，与 Manus Cue 的 19.1% 几乎相同，在已跟踪产品中靠后；这个数字只见于排行榜，报告正文没有 Today 的案例和分项（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。
 
 ## 官方的量化信息
 
@@ -69,6 +70,12 @@ K姐研究社 09-30 的上手文整体正面，称 Today 是「眼里有活」�
 
 资料页收录说明记载，美国区 App Store 页有 17 个评分、平均约 3.6，评论没有收录（[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})）。
 
+## 同题基准：PersonalAgentEval 19.2%
+
+MatrAIx 的 PersonalAgentEval 让 40 个智能体在各自的产品界面里完成同一个模拟人物的日常任务，全部关键要求都满足才算解决，个人智能指数（PII）是完全解决的任务所占百分比；多数受评智能体落在 L1（情境智能），最高的到 L3（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。排行榜上 Today 为 19.2%，同表的 Instinct 60.5%、Claude Duet 与 OpenAI Dots 55.9%、Grok Bot 50.0%、Poke 33.3%、Meta Muse 28.9%、Gemini Spark 25.7%、Manus Cue 19.1%（同上）。
+
+这个数字只在资料页的内容摘要里出现（来自排行榜页），报告第 3 章的 10 个案例研究不含 Today，没有分项、领域分数或失败案例，也没有说明测的是国际版还是国内版、什么套餐。只能当作一个单次的横向参考。
+
 ## 资料缺口
 
 - 任何口径的任务完成率、出错率；评测框架之后公布的分数。
@@ -83,4 +90,4 @@ K姐研究社 09-30 的上手文整体正面，称 Today 是「眼里有活」�
 - 媒体（11 月）：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})（六组同题实测）；[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（闹钟实测）。
 - 官方：[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（评分数据见收录说明）。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（上手实测，有推广性质）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})；[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})。
-- 社区（12 月）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（云包场同题实测）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（推送与额度的用户反馈，转述）。
+- 社区（12 月）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（云包场同题实测）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（推送与额度的用户反馈，转述）；[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（PersonalAgentEval 排行榜 19.2%）。

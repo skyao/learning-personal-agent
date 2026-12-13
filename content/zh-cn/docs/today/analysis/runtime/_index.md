@@ -2,8 +2,8 @@
 title: "Today AI：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-08
 description: >
   Today 是「云端执行 + 用户设备网关」的混合结构：官方称有始终在线的云计算机承担后台任务，同时通过桌面客户端和 Chrome 插件直接操作用户本机与已登录的浏览器。云端环境的形态、规格与持久化官方没有公开，第三方「只是沙箱」的说法没有出处。
 ---
@@ -15,6 +15,7 @@ description: >
 - 团队自述「技术原理上是 OS Agent」，设备网关从一开始按可扩展到更多设备设计；放弃纯 IM 形态的原因之一是没有客户端拿不到设备权限。
 - 任务以「单一主对话 + 后台独立任务」运行：实测中多个任务并排显示「运行中」，对话不被阻塞；团队认为 Agent Team 在日常琐事上耗 token、增时延，不采用。
 - 云端环境的规格、是否每用户一台、持久化与休眠策略，截至 2026-12-04 的资料均无官方说明；11 月改版的首页只写「常驻的云端电脑」（国内版「可靠的云端电脑」），可打开浏览器、处理文件、运行代码。
+- 12-06 极客公园创新大会上，齐俊元第一次系统讲了架构：上层是 Interaction、Execution、Memory 三层 Harness，下面是云上 Infra 与模型层；整套放在云上，因为个人助理主要在手机上用，不能让用户自己准备云端环境（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 云端执行：官方只说「始终在线的云计算机」
 
@@ -54,6 +55,22 @@ K姐研究社 09-30 的上手文记录，把「分析红果短剧流量逻辑」
 
 Today 自身的成本数据资料中没有。Z Finance 引摩根士丹利对 Muse 的测算（2 vCPU、8GB 沙箱约每小时 0.1217 美元等），并据此假设 Today 达到 100 万日活时的月账单，这是作者的推算，不是 Today 的数据（[Z Finance]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。
 
+## 三层 Harness 与云上 Infra（2026-12-06 创始人自述）
+
+极客公园创新大会 2027 上，齐俊元按层讲了 Today 的结构（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）：
+
+| 层 | 做什么 | 创始人的说法 |
+| --- | --- | --- |
+| Interaction Harness | 交互方式 | 做成 Chatbot 会被当搜索用，做成工作台会变成一个任务接一个任务地派活；Today 选择像一个人，用户不用关心对话线程和任务结构 |
+| Execution Harness | 组合能力完成任务 | 操作浏览器，调度「十几个、二十几个甚至上百个连接器」，连着应用、设备、CLI，使用 Computer Use，最近还上线了打电话 |
+| Memory Harness | 对用户的了解 | 单独拆出一层，做用户建模与信息分层，见[记忆与上下文](../memory/) |
+| Infra | 云端运行环境 | 任务能重试、出问题能自己恢复、成本还要低；Today 为每个用户提供电脑、浏览器、运行环境和电话管线 |
+| 模型 | 后训练与专用模型 | 见[模型](../models/) |
+
+他把云端作为前提的理由是：个人助理主要在手机上交互，不能让用户自己准备环境；同类的本地方案要电脑 24 小时开着（同上）。他还自述做过一个自用的单机版「Baby Today」，用了一两个月，结论是基建差、成本结构要优化、泛化性常出问题、一个人做不了大规模评测（同上）。对现状，他称「我的不满意程度应该比大家还要高得多」（同上）。
+
+这些都是创始人在大会上的自述，没有给出规格或数字。
+
 ## 资料缺口
 
 - 云端执行环境的形态（虚拟机、容器还是沙箱）、规格、是否每用户独占、持久化与休眠策略。
@@ -67,3 +84,4 @@ Today 自身的成本数据资料中没有。Z Finance 引摩根士丹利对 Mus
 - 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（「常驻的云端电脑」）；[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（后台任务）。
 - 媒体：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（手机端实测）；[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})（OS Agent、设备网关、Agent Team 取舍）；[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})（multi-task）；[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})、[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})（后台任务实测）；[Z Finance]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})（行业成本测算）。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（后台任务）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})（插件实测）；[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})（「只是沙箱」，无出处）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（三层 Harness、云上 Infra、Baby Today）。

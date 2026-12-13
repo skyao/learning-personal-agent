@@ -2,8 +2,8 @@
 title: "Poke：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-11-14
-sourcesUntil: 2026-11-09
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-10
 description: >
   Poke 的连接器以 MCP 为底层：第一方集成、经批准的第三方 Recipe 和用户自填的 MCP 地址都走同一套机制；另有入站 API 让任何能发 webhook 的服务触发 Poke。开发者可在 Poke Kitchen 发布 Recipe 并获得分成。
 ---
@@ -49,6 +49,10 @@ API 文档的端点是 `POST https://poke.com/api/v1/inbound/api-message`，用 
 
 推断：入站 API 与 MCP 分工明确，MCP 让 Poke 主动读写外部服务，API 让外部服务把事件推给 Poke，两者合起来构成 Poke 的事件触发能力（见[持续执行]({{< relref "/docs/poke/analysis/continuous-execution" >}})）。
 
+## 发布初期的用户用法（2025-09）
+
+Product Hunt 一周评测的作者列出了他用到的集成：Gmail、Notion、Linear、GitHub、Vercel 和自定义 MCP，自动化可以经指令、Webhook、API 或 MCP 定制；他借助 Rube（Rube.app）、Cal.com 的 Webhook 和 iOS 快捷指令把更多服务接进来，并把部分第三方集成或 MCP 较慢列为缺点（[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})）。这与上表的集成清单一致，说明发布一周时 MCP 和 Webhook 已是用户扩展的主要方式。
+
 ## 与平台方的关系
 
 资料中没有平台拦截 Poke 的记录。潮涌AI称亚马逊封禁了 Muse 的购物行为，并称同类产品 Wajo 声称其架构符合亚马逊服务条款（[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），这些说的不是 Poke。Poke 处理订餐厅、打电话、下单、叫车这类需要现实操作的任务，交给真人操作员 Poke Human（[FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})），而不是由智能体自动操作网站。
@@ -64,4 +68,4 @@ API 文档的端点是 `POST https://poke.com/api/v1/inbound/api-message`，用 
 
 - 官方：[文档：Managing Integrations]({{< relref "/docs/poke/sources/official/2026-11-09-docs-managing-integrations" >}})、[文档：MCP Servers]({{< relref "/docs/poke/sources/official/2026-11-09-docs-mcp-servers" >}})、[文档：Creating Recipes]({{< relref "/docs/poke/sources/official/2026-11-09-docs-creating-recipes" >}})（集成机制与 Recipe）、[文档：API]({{< relref "/docs/poke/sources/official/2026-11-09-docs-api" >}})（入站 API）、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})（集成时间线与故障修复）、[FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})
 - 媒体：[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})（集成清单、Recipe 分成）、[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})（集成数量与邮件支持范围）
-- 社区：[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})（平台拦截的行业背景）
+- 社区：[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})（平台拦截的行业背景）；[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})（发布初期的集成与扩展方式）。

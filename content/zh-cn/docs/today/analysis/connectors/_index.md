@@ -2,8 +2,8 @@
 title: "Today AI：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-08
 description: >
   Today 国际站列出 55 项云集成，以办公协作、开发与健康设备为主；国内版接入飞书、钉钉、企业微信、腾讯文档和邮箱。它不碰外卖、打车、订票、购物等交易，淘宝、天猫明确不支持。团队称会一家家谈合作，并开放第三方提交集成。
 ---
@@ -16,6 +16,7 @@ description: >
 - 微信不是能完整接入的数据源，但可以绑定微信作为对话入口（见[交互渠道]({{< relref "/docs/today/analysis/channels" >}})）。团队认为用户想代劳的多是非熟人网络的事，缺微信数据影响有限。
 - 国内版的微信连接只是消息收发入口，不能读聊天记录、朋友圈、公众号、通讯录和文件（霞光AI实验室）。光锥智能称设置里能深度绑定的本土国民级应用都很少，灵光「只比 Today AI，多一个支付宝」；两者都无法调用淘宝、京东、拼多多查实时到手价。
 - 生态策略是开放与谈判并行：集成页开放「List Your Integration」提交；被问到亚马逊封禁 Muse，团队称会「一家家去谈合作」。
+- 齐俊元 12-06 把连接现实世界分三层：通用能力（Browser Use、Phone Use、打电话）、标准化接口（MCP、CLI）、人类通用接口（如打电话订餐厅）；他承认国内环境「不够 Agent-friendly」，有的平台「我就是不想让你操作」（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 国际站：55 项云集成
 
@@ -54,6 +55,20 @@ Today 产品经理 Suki 称微信不能垄断一个人工作和生活的全部�
 
 晚点访谈中，被问到亚马逊封禁 Muse，受访者称会尽最大努力一家家谈合作，生态不是一成不变的（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。产品笔记作者推断，腾讯、蚂蚁在投资人之列，可能为后续开放合作提供可能（[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})）。小易的拆解文则认为，超级 App 不开放时独立 Agent 在国内能做深的「只剩办公室里的那部分工作」（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）；王安江认为 Today 的执行能力很大程度上取决于平台的开放程度，因此在自己的评估中把它的「执行」一项标为「待验证」（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。
 
+## 三层连接方式与「不够 Agent-friendly」（2026-12-06）
+
+齐俊元在极客公园创新大会上讲了 Today 怎么连接国内的服务（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）：
+
+| 层 | 例子 | 特点 |
+| --- | --- | --- |
+| 通用能力 | Browser Use、Phone Use、打电话 | 效率不一定高，泛化性足够好 |
+| 标准化接口 | MCP、CLI | 性能更好，需要合理的商业结构 |
+| 人类通用接口 | 打电话订餐厅 | 移动互联网之前就存在的办事方式 |
+
+他认为国内很多公司已经数字化，但软件老旧，没有包装成智能体能用的接口，「这里有一个庞大的、社会级别的 FDE 式的工作」（同上）。阻力不只在技术：平台知道智能体操作软件能解决用户的问题，但「我就是不想让你操作」（同上）。Execution Harness 一侧，他称可调度「十几个、二十几个甚至上百个连接器」（同上）。
+
+推断：打电话被同时列为通用能力和人类通用接口，是 Today 绕开平台不开放的一条路，这与本页「交易类服务的空白」一节的处境对应。
+
 ## 资料缺口
 
 - 国内版完整的连接器清单与读写范围；国际站与国内版的差异对照。
@@ -69,3 +84,4 @@ Today 产品经理 Suki 称微信不能垄断一个人工作和生活的全部�
 - 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（社区技能）。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（Gmail 筛查）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})；[黑咖啡]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})（国内生态围墙）。
 - 社区（12 月）：[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（国内版 36 项清单与不支持的应用，转述）；[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（海外应用）；[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（执行「待验证」）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（三层连接方式、FDE 式工作、平台阻力）。

@@ -2,8 +2,8 @@
 title: "Microsoft Autopilot：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-12
 description: >
   截至 2026-12-04 的资料，Autopilot 的上下文来自用户已有权限内的 Microsoft 365 数据，首次设置时熟悉过去 30 天的邮件、会议、聊天和文件，并先给出「这是我对你的了解」供用户纠正；记忆分对话、个人、工作区三类，以文件形式存在用户 OneDrive 的 lobster.repo（Git 仓库）中，可查看、修正、删除、导出，但不能关闭（12-03 已知问题文档再次确认）。群组场景只用共享空间的上下文；管理员能导出不能删除，批量与离职删除要找微软支持。
 ---
@@ -17,6 +17,7 @@ description: >
 - 一对一对话可用所有者的上下文，群组场景只用该共享空间的上下文和较窄的工具，防止私人信息流入多人对话。
 - 训练方式以口头反馈为主：专场主讲人的 Autopilot 一次被纠正后记住「早上 8:00 前不订会」；微软 IT 经理把每次经核实的纠正固化为长期规则。
 - 官方反复声明记忆「不是完整回忆，也不是访问数据的权限」。
+- 用户实测（12-08、12-09）：入门时 Autopilot 先读日历、邮件和 Teams 消息，列出推断的人员、职责与周期性承诺请用户确认；一个对话写进 USER.md 的内容，新对话能读回；但它对自己有哪些记忆文件，在两个对话里答案不同（[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})、[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})）。
 
 ## 上下文：用户已有的 Microsoft 365 权限
 
@@ -71,6 +72,17 @@ Inside Track 写明，智能体初始权限为零，不自动继承发起人的�
 
 记忆也影响成本：Copilot Credits 许可指南写明 Autopilot 为理解工作参考的邮件、文件、会议与聊天越多，消耗的额度越多（[许可指南]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-28-copilot-credits-guide-autopilot-pricing" >}})）。
 
+## 用户实测：写得进、读得回，说不清自己有什么
+
+Mark Smith 的实测（新西兰租户，12-08、12-09）从用户一侧验证了文档的说法：
+
+- 入职：设置完成后，Ray 浏览日历、邮件和 Teams 消息，列出推断的人员、职责和周期性承诺，用户选「Looks good」或更正（[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})）。作者也确认记忆在这一版本不能关闭，可以问「What do you remember about me?」并要求更正或忘记（同上）；面板的 Settings > Memory > Review what Ray knows 可以更正或移除（[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})）。
+- 跨对话：在一个对话里让 Ray 往 USER.md 加一行出生日期，Ray 称只加了这一行，新开对话能读回，作者写「So one chat can save something and another can read it back.」（[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})）。作者没有亲自打开文件核对，只凭 Ray 的说法。
+- 自我描述：主聊天里问它有哪些文件，Ray 说无法确认内部文件名；面板里新开的对话列出 12 个文件，包括 MEMORY.md、USER.md、两份每日笔记、人员索引和入职简报（[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})，文件清单见[运行环境](../runtime/)）。Ray 也说无法验证 MEMORY.md 是否像文件里写的那样在每个主会话开始时加载（同上）。
+- 存储：作者转述文档，记忆与会话存在 OneDrive 的 Documents/Copilot/lobster.repo，Windows 里显示为 0 字节、看起来像垃圾文件，不能删除、移动或重命名（[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})）。
+
+12-12 更新的已知问题页仍把「记忆无法关闭。用户可以查看和移除记忆。」列为当前限制（[文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})）。
+
 ## 资料缺口
 
 - 记忆的数量上限；「梦想」「学习」等调整机制和消退机制是否实现。
@@ -82,4 +94,4 @@ Inside Track 写明，智能体初始权限为零，不自动继承发起人的�
 
 - 官方：[Autopilot 记忆]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-memory" >}})、[管理员配置]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-admin-configure" >}})（三类记忆、lobster.repo、删除与导出）；[应用卡]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-application-card" >}})、[Autopilot 常见问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-faq" >}})、[使用 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-use" >}})、[消息中心 MC1557730]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-mc1557730-autopilot-frontier" >}})、[文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})（不可关闭、记忆不是权限、已知限制）；[Autopilot 产品页]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-28-autopilot-product-page" >}})、[Autopilot 入门]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-get-started" >}})（30 天初始熟悉、就绪审阅）；[Ignite 专场：跟进到底]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-automate-follow-through-autopilot" >}})、[Autopilot 实机演示]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-20-autopilot-mechanics-demo-evo-atlas" >}})（入职与口头训练）；[内部推广 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-19-autopilot-personal-agent-era-inside-track" >}})（一对一与群组）；[Ignite 专场：信任 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-18-trusting-autopilot-at-scale" >}})、[智能体资源]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-m365-resources-for-agents" >}})（OneDrive 策略适用）；[五条智能体工作流建议]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-five-tips-building-ai-agent-workflows" >}})（纠正固化为规则）；[许可指南]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-28-copilot-credits-guide-autopilot-pricing" >}})（上下文与额度）；[Copilot 博客 Ignite 2026]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-copilot-at-ignite-2026" >}})、[Tech Community 博文]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-trusted-personal-teammate" >}})、[Copilot 十月新功能]({{< relref "/docs/microsoft-autopilot/sources/official/2026-10-30-whats-new-copilot-october-2026" >}})；[OpenClaw 进入企业]({{< relref "/docs/microsoft-autopilot/sources/official/2026-06-02-openclaw-goes-enterprise-scout" >}})（遗忘的设计理念）。
 - 媒体：[Redmondmag]({{< relref "/docs/microsoft-autopilot/sources/media/2026-11-20-redmondmag-autopilot-rollout" >}})、[TestingCatalog 11-17]({{< relref "/docs/microsoft-autopilot/sources/media/2026-11-17-testingcatalog-autopilot-launch" >}})、[GeekWire 05-04]({{< relref "/docs/microsoft-autopilot/sources/media/2026-05-04-geekwire-openclaw-team-personal-assistant" >}})。
-- 社区：[CIAOPS]({{< relref "/docs/microsoft-autopilot/sources/community/2026-10-27-ciaops-scout-now-autopilot" >}})；[CIAOPS：启用指南]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-24-how-to-enable-copilot-autopilot" >}})、[把 Autopilot 当新员工]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-26-autopilot-identity-manager-new-hire" >}})（管理员导出与删除、跨任务流动）。
+- 社区：[CIAOPS]({{< relref "/docs/microsoft-autopilot/sources/community/2026-10-27-ciaops-scout-now-autopilot" >}})；[CIAOPS：启用指南]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-24-how-to-enable-copilot-autopilot" >}})、[把 Autopilot 当新员工]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-26-autopilot-identity-manager-new-hire" >}})（管理员导出与删除、跨任务流动）；[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})、[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})（用户实测：入职、跨对话读写、文件清单）。

@@ -2,17 +2,17 @@
 title: "Manus Cue：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-10
 description: >
-  截至 2026-12-04 收集的资料，Cue 仍是凭邀请码的抢先体验，获得资格后 Plus 免费附带；客户端标价 Plus 20、Pro 100、Max 200 美元/月，专用电话号码和 Cloud Computer 另行收费。官方没有定价页，抢先体验结束后的价格未公布；App Store 内购列表在 11-27 和 12-03 两次变动，Max 一档已不再列出。
+  截至 2026-12-10 收集的资料，Cue 仍是凭邀请码的抢先体验，获得资格后 Plus 免费附带；客户端标价 Plus 20、Pro 100、Max 200 美元/月，专用电话号码另行收费。官方没有定价页，抢先体验结束后的价格未公布；App Store 内购列表 11-27 至 12-10 变了七次，Max 200 美元下架又重新列出，Cloud Computer 的两档到 12-10 都不再列出。
 ---
 
 ## 概要
 
 - 开放方式没有变：截至 2026-11-27 的资料仍是邀请制抢先体验，凭邀请码免费使用，获得资格后 Plus 免费附带。抢先体验结束后的价格官方没有公布（[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})、[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。
 - 档位在客户端里一直有标价：Plus 标「限时」免费（原价 20 美元/月），Pro 100 美元/月，Max 200 美元/月。从 2026-09-29 的截图到 11-27 的 Windows 版，这几个数字没有变（[小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})、[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})、[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。
-- App Store 内购列表变得很频繁，也不写计费周期。截至 12-03 的版本列出 Cue Plus 20、Cue Pro 100、Cloud Computer 39 和 65 美元两项，以及美国、英国、新加坡、香港、泰国号码各 9.99 美元；Cue Max 的 200、2000 美元两档和加拿大、以色列号码已不再列出（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）。
+- App Store 内购列表变得很频繁，也不写计费周期。12-10 的 26.19.13 版列出 Cue Plus 20、Cue Pro 100、Cue Max 200 美元，以及美国、香港、加拿大、新加坡、日本号码各 9.99 美元；12-03 版出现过的 Cloud Computer 39、65 美元两项都已不再列出，Max 200 在 12-03 消失后于 12-05 重新列出。12-09 起应用名由 Cue by Manus 改为「Cue: Your Personal AI Agent」（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）。
 - 电话分两种：所有智能体共用的外呼线路不另收费，每周额度内最多 125 分钟（innovaTopia 11-27 截图）；要接听、回拨、收发短信，得按月租专用号码，标价 9.99 美元/月。美国号码早先标 0.99 美元，9-29 已是 9.99 美元（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})、[小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})）。
 - 额度按周计算、每周重置。各档的额度倍数没有公布，实测中日常使用只用掉百分之几。Cue 会员与 Manus 会员不通用（[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})、[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})、[帮助：会员定价]({{< relref "/docs/manus-cue/sources/official/2026-10-23-help-membership-pricing" >}})）。
 - 地区：官方面向海外市场。钱包只在美国可用，电话号码只在部分地区出售，国内账号的电话和钱包流程会中断。11 月出现了日本本地化界面，新增香港、泰国号码（[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})、[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})、[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})、[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）。
@@ -45,10 +45,17 @@ App Store 美国区内购列表不写计费周期和各档内容，变动如下�
 | 2026-11-23 Rank Agents 更新 | 新增 Plus 20 | — | — | [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}}) |
 | 2026-11-27（26.19.5） | 新增 Plus 20；Max 2000 不再列出 | 39 | 未变 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) 收录说明 |
 | 2026-12-03（26.19.9） | Plus 20、Pro 100；Max 200 不再列出 | 39、65 两项 | 美国、英国、新加坡、香港、泰国；加拿大、以色列不再列出 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) |
+| 2026-12-04（26.19.9） | 未变 | 未变 | 英国、泰国不再列出，以色列重新列出 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) 收录说明 |
+| 2026-12-05（26.19.10） | Max 200 重新列出 | 65 不再列出，剩 39 | 新增英国 | 同上 |
+| 2026-12-06 | 未变 | 未变 | 新加坡不再列出，新增日本 | 同上 |
+| 2026-12-08（26.19.11） | 未变 | 未变 | 以色列、英国不再列出，新加坡重新列出 | 同上 |
+| 2026-12-10（26.19.13） | Plus 20、Pro 100、Max 200 | 39 不再列出，两项都没有 | 美国、香港、加拿大、新加坡、日本 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) |
 
 Rank Agents 指出，商店描述仍称获得资格后 Plus 免费，内购列表又列 20 美元的 Plus，「列表没有解释两者之间的关系」；价格可能因国家而异；经 Apple、Google 购买的订阅要在平台上取消，删掉应用不等于取消（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。Cue 与 Muse 对照的作者因此不把商店上的价格当作正式价格（[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）。
 
-推断：Max 200 美元从 12-03 的 App Store 列表里消失，但 11-27 的客户端截图上还有这一档（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。资料不足以判断这是下架、改价，还是只是商店内购与应用内套餐页不一致。Cloud Computer 多出一个 65 美元的条目，可能是另一种规格或计费周期，资料中没有说明。
+12-05 的版本还把应用介绍末尾的隐私政策与使用条款链接由 manus.im 改为 cue.im，12-09 的版本把应用名改为「Cue: Your Personal AI Agent」，应用介绍正文和「获得资格后 Plus 免费附带」的说法没有变（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）。
+
+推断：Max 200 美元在 12-03 的列表里消失、12-05 又重新列出，说明当时的消失更像是内购列表的临时调整，而不是下架；11-27 的客户端截图上也一直有这一档（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。Cloud Computer 在 12-03 多出一个 65 美元的条目，12-05 撤下，12-10 连 39 美元一档也不再列出；资料没有说明这是改为随会员附带、改到别处购买，还是暂时下架。电话号码的地区目录几乎每个版本都在变（英国、以色列、新加坡、泰国反复进出），号码的可售地区看来还在调整。
 
 ## 电话：共用外呼线路与专用号码
 
@@ -102,12 +109,13 @@ Cue 的会员与 Manus 的会员分开。奇点研究社起初测 Manus 2.0，�
 | 2026-11-25 | 推出 Explore，按位置展示本地可代办事项 | [Cue 推出 Explore]({{< relref "/docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch" >}}) |
 | 2026-11-27 | App Store 26.19.5：新增 Plus 20，Max 2000 不再列出；Windows 版界面仍标 Plus 限时免费，共用外呼线路每周 125 分钟 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})、[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}}) |
 | 2026-12-03 | App Store 26.19.9：Max 200 不再列出，Cloud Computer 新增 65，新增香港、泰国号码，加拿大、以色列号码不再列出 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) |
+| 2026-12-05 至 12-10 | App Store：Max 200 重新列出，Cloud Computer 两档先后不再列出，号码地区多次变动；12-05 条款链接改到 cue.im，12-09 应用改名「Cue: Your Personal AI Agent」 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) |
 
 ## 资料缺口
 
 - 官方定价页；抢先体验结束的时间和之后的价格。
-- Plus、Pro、Max 的额度倍数与计费周期；Max 是否下架。
-- Cloud Computer 39 与 65 美元两项的区别，与免费附带的电脑有什么关系。
+- Plus、Pro、Max 的额度倍数与计费周期。
+- Cloud Computer 39 与 65 美元两项的区别，12-10 两项都不再列出的原因，与免费附带的电脑有什么关系。
 - 号码可用的国家清单；共用外呼线路 125 分钟是否各档相同。
 - 国内版的时间表。
 
@@ -119,6 +127,7 @@ Cue 的会员与 Manus 的会员分开。奇点研究社起初测 Manus 2.0，�
 - [帮助：会员定价]({{< relref "/docs/manus-cue/sources/official/2026-10-23-help-membership-pricing" >}})：电话单独订阅、每周额度
 - [帮助：Manus 2.0 新功能]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-what-is-new-in-manus-2-0" >}})、[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})：邀请入口、免费附带 Plus
 - [Cue 推出 Explore]({{< relref "/docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch" >}})：按位置展示本地事项
+- [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})：12-05 至 12-10 的内购变动、条款链接改到 cue.im、12-09 改名
 
 媒体
 - [innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})：11-27 的套餐、电话分两种、钱包支付方式、日本本地化

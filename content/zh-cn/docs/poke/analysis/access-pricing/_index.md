@@ -2,8 +2,8 @@
 title: "Poke：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-10
 description: >
   Poke 从 beta 期「跟 AI 砍价」的协商定价，走到 2026-11 的 Free、Pro 19 美元、Ultra 199 美元三档；2026-03-19 取消邀请准入全面开放，官方称全球所有地区可用，但 WhatsApp 等渠道仍有地区限制。
 ---
@@ -22,6 +22,7 @@ description: >
 | --- | --- | --- |
 | 2025-09-08 | 「定价根据个人用户需求而定」 | [发布新闻稿]({{< relref "/docs/poke/sources/official/2025-09-08-introducing-poke-press-release" >}}) |
 | 2025-09-08 | General Catalyst：定价「根据你是谁来调整」，把「学生折扣」做到极致；beta 用户与 AI 协商月费 | [General Catalyst]({{< relref "/docs/poke/sources/community/2025-09-08-general-catalyst-seeding-interaction" >}}) |
+| 2025-09-17 | 用户一周评测：入场时「门卫」议价，作者付了 30 美元，称有人 3 美元、有人免费进入；作者把价格不一致列为缺点 | [与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}}) |
 | 2026-04-08 | beta 期用户与智能体协商每月付多少钱，Poke 称在 10 到 30 美元之间；现在按使用方式定价，开始免费 | [TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}}) |
 | 2026-06-18 | Poke Ultra 上线 | [发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}}) |
 | 2026-06-25 | Poke Human 并入 Ultra，代付的现实开销按成本价、不加价 | [发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}}) |
@@ -85,5 +86,5 @@ LINUX DO 的帖子记录了失败的一侧：楼主称把额度谈到 45 美元�
 
 - 官方：[价格页]({{< relref "/docs/poke/sources/official/2026-11-09-pricing" >}})、[文档：Usage & Resets]({{< relref "/docs/poke/sources/official/2026-11-09-docs-usage-and-resets" >}})、[FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})（当前三档与用量）、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})（Ultra、Poke Human、全面开放的日期）、[发布新闻稿]({{< relref "/docs/poke/sources/official/2025-09-08-introducing-poke-press-release" >}})、[文档：Welcome]({{< relref "/docs/poke/sources/official/2026-11-09-docs-welcome" >}})、[官网首页]({{< relref "/docs/poke/sources/official/2026-11-09-poke-homepage" >}})
 - 媒体：[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})（协商定价与按用量定价）、[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})（对 Ultra 价格的评价）、[TechCrunch 短信智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})
-- 社区：[General Catalyst]({{< relref "/docs/poke/sources/community/2025-09-08-general-catalyst-seeding-interaction" >}})（早期定价思路）、[Sulat：谈判换额度]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-giveaway" >}})、[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})（Devin Bots 谈判成功的记录）、[LINUX DO：砍价失败]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-negotiation-failed-linuxdo" >}})（失败的记录）、[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})（价格对照）
+- 社区：[General Catalyst]({{< relref "/docs/poke/sources/community/2025-09-08-general-catalyst-seeding-interaction" >}})（早期定价思路）、[Sulat：谈判换额度]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-giveaway" >}})、[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})（Devin Bots 谈判成功的记录）、[LINUX DO：砍价失败]({{< relref "/docs/poke/sources/community/2026-11-19-devin-bots-negotiation-failed-linuxdo" >}})（失败的记录）、[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})（价格对照）；[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})（2025-09 的入场议价）。
 - 媒体（行业）：[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})（年付）

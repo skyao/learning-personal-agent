@@ -2,8 +2,8 @@
 title: "Poke：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-28
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-11
 description: >
   Poke 的安全资料以厂商自述为主：SOC 2 Type II、CASA Tier 2 认证和定期渗透测试；真人操作员 Poke Human 只看任务所需细节；入站 API key 等同于能代用户发指令的凭证。哪些动作需要用户批准、如何防提示注入，资料没有说明。
 ---
@@ -24,7 +24,7 @@ description: >
 
 ## 审批：只有零星线索
 
-资料没有说明哪些动作（发送邮件、付款、删除、对外沟通）需要用户批准，也没有审批设置页。可见的线索有：
+资料没有说明哪些动作（发送邮件、付款、删除、对外沟通）需要用户批准，也没有审批设置页。台湾作者 swanky 12-10 逐款对照「動手前問不問你」时，同样写明在 Poke 的官方页面没有读到可以直接引用的核准说明（[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})）。可见的线索有：
 
 - 2025-11-03 发布说明修复了「部分用户在让 Poke 起草邮件时陷入反复批准循环」的 bug（[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})），可见发邮件有批准环节。
 - 入站 API 的消息「像你亲自发短信一样被处理」，可以完全访问邮件、日历、提醒和已连接的集成（[文档：API]({{< relref "/docs/poke/sources/official/2026-11-09-docs-api" >}})），API 触发的任务与用户本人下的指令权限相同。
@@ -60,4 +60,4 @@ Rework 2026-11-03 的横评建议在连接敏感账户前先读 Poke 的隐私�
 
 - 官方：[发布新闻稿]({{< relref "/docs/poke/sources/official/2025-09-08-introducing-poke-press-release" >}})（认证与渗透测试）、[FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})（Poke Human 权限）、[文档：API]({{< relref "/docs/poke/sources/official/2026-11-09-docs-api" >}})、[文档：Creating Recipes]({{< relref "/docs/poke/sources/official/2026-11-09-docs-creating-recipes" >}})、[文档：MCP Servers]({{< relref "/docs/poke/sources/official/2026-11-09-docs-mcp-servers" >}})（凭证）、[文档：Merging Accounts]({{< relref "/docs/poke/sources/official/2026-11-09-docs-merging-accounts" >}})（手机号与账户）、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})（批准循环 bug、免责声明）
 - 媒体：[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})（创始人对安全模型的说法、未审计声明）、[TechCrunch：Apple Messages for Business]({{< relref "/docs/poke/sources/media/2026-06-04-techcrunch-apple-messages-for-business" >}})、[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})、[九款个人智能体横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})（横评的建议）
-- 社区：[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})（活动中的验证要求）
+- 社区：[dev.to：谈判换 Max]({{< relref "/docs/poke/sources/community/2026-11-22-devin-bots-negotiation-shinka-spool" >}})（活动中的验证要求）；[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})（官方页没有核准说明）。

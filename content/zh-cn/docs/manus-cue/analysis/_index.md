@@ -2,10 +2,10 @@
 title: "Manus Cue 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-10
 description: >
-  Cue 是 Manus（Butterfly Effect）2026-09-28 随 Manus 2.0 推出的独立应用，给每个个人智能体一套自己的邮箱、电话、钱包和云电脑，以智能体自己的身份替用户办事。分析覆盖截至 2026-12-05 收集的 18 篇 Cue 资料和 20 篇涉及 Cue 的行业资料。
+  Cue 是 Manus（Butterfly Effect）2026-09-28 随 Manus 2.0 推出的独立应用，给每个个人智能体一套自己的邮箱、电话、钱包和云电脑，以智能体自己的身份替用户办事。分析覆盖截至 2026-12-10 收集的 18 篇 Cue 资料和 24 篇涉及 Cue 的行业资料。
 ---
 
 ## 概要
@@ -15,8 +15,8 @@ description: >
 - 持续执行靠自动化和智能体自己的邮箱：给它的邮箱发信就能派活，邮件是实测中最顺的一环；实测的客户端只有按时间触发。问题集中在建任务环节，11-25 新增的 Explore 按位置主动提出可以代办的事。（[持续执行](continuous-execution/)）
 - 付款每笔批准、不保存支付信息；其他动作的边界靠指令写，没有系统开关。条款规定用户为智能体的行为负责。Manus 平台曾有经恶意邮件触发的提示注入漏洞，已修复。（[安全](security/)）
 - 数据规则沿用 Manus 的通用政策：与 Manus 共用账号、不能只删 Cue，个人账号没有书面的训练退出方式，广告共享默认开启。Rank Agents 的编辑因此在 10-24 撤回推荐。（[隐私](privacy/)）
-- 截至 12-04 仍是邀请制抢先体验，Plus 免费附带。客户端标价 Plus 20、Pro 100、Max 200 美元/月；App Store 内购列表多次变动，12-03 已不再列 Max。抢先体验结束后的价格没有公布。（[开放与价格](access-pricing/)）
-- 实测从两份增至八份，但多在发布首日，只有一份一周实测和一份两个月后的实测。结论一致：邮件、后台任务、蹲守能用，网页操作、群聊、外部平台风控是短板；国内账号下电话和钱包走不通。仍没有用户规模数据，只有下载量和商店评分。（[实际效果与可靠性](reliability/)、[商业与规模](business/)）
+- 截至 12-10 仍是邀请制抢先体验，Plus 免费附带。客户端标价 Plus 20、Pro 100、Max 200 美元/月；App Store 内购列表几乎每个版本都变，Max 在 12-03 消失、12-05 重新列出，Cloud Computer 两档到 12-10 都不再列出；12-09 应用改名「Cue: Your Personal AI Agent」。抢先体验结束后的价格没有公布。（[开放与价格](access-pricing/)）
+- 实测从两份增至八份，但多在发布首日，只有一份一周实测和一份两个月后的实测。结论一致：邮件、后台任务、蹲守能用，网页操作、群聊、外部平台风控是短板；国内账号下电话和钱包走不通。第一个同题基准 PersonalAgentEval（12-03）给 Cue 的任务完全解决率 19.1%，在 10 个案例产品中最低，主动性分项远低于平均。仍没有用户规模数据，只有下载量和商店评分。（[实际效果与可靠性](reliability/)、[商业与规模](business/)）
 
 ## 定位
 
@@ -57,7 +57,8 @@ AIX财经称各家对 Personal Agent 定义不一，「Cue 给出的定义最激
 | 2026-11-20 | Rank Agents 文档核查：Google Play 下载超 5 万，App Store 评分 4.8 | [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}}) |
 | 2026-11-25 | 推出 Explore，按位置展示可以代办的本地事项 | [Cue 推出 Explore]({{< relref "/docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch" >}}) |
 | 2026-11-27 | App Store 内购新增 Plus 20 美元；Windows 版已上线，有日本本地化界面；Google Play 下载超 10 万 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})、[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}}) |
-| 2026-12-03 | App Store 内购不再列 Max，Cloud Computer 新增 65 美元，新增香港、泰国号码 | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) |
+| 2026-12-03 | App Store 内购不再列 Max，Cloud Computer 新增 65 美元，新增香港、泰国号码；MatrAIx PersonalAgentEval 发布，Cue 的 PII 为 19.1% | [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})、[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) |
+| 2026-12-09 | App Store 应用名由 Cue by Manus 改为「Cue: Your Personal AI Agent」；12-10 版内购不再列 Cloud Computer | [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}}) |
 
 ## 整体架构
 
@@ -78,15 +79,15 @@ AIX财经称各家对 Personal Agent 定义不一，「Cue 给出的定义最激
 | 模型 | —。资料不足：Cue 使用的模型未公开，用户也不能自选，输入会发给第三方 AI 提供商（据 [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）；Cue 与 Muse 对照称「官方没有公布」（[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）。Manus 2.0 的 Cascade 是自研的智能体执行框架，未说明底层模型（据 [Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）；Manus 免费档用较轻量的 Manus 2.0 Lite（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})），两者是否用于 Cue，资料没有说明 |
 | [安全](security/) | 付款每笔批准、不存支付信息；其他边界写在指令里；实测会在确认点停下；条款让用户为智能体的行为负责；Manus 平台提示注入漏洞已修复 |
 | [隐私](privacy/) | 沿用 Manus 通用政策；共用账号、不能只删 Cue；个人账号没有训练退出；广告共享默认开启；沙箱保留 7 或 21 天 |
-| [开放与价格](access-pricing/) | 邀请制抢先体验、Plus 免费附带；客户端标价 Plus 20、Pro 100、Max 200；内购列表多次变动；正式价格未公布 |
+| [开放与价格](access-pricing/) | 邀请制抢先体验、Plus 免费附带；客户端标价 Plus 20、Pro 100、Max 200；内购列表几乎每版都变，Cloud Computer 12-10 不再列出；正式价格未公布 |
 | [商业与规模](business/) | 无用户与收入数据，Google Play 下载超 10 万；「卖电脑的生意」；恢复独立日期三种说法；对标 Muse |
-| [实际效果与可靠性](reliability/) | 八份实测多在首日；邮件、后台任务、蹲守能用；「说完成不等于完成」；国内账号对照无明显优势 |
+| [实际效果与可靠性](reliability/) | 八份实测多在首日；邮件、后台任务、蹲守能用；「说完成不等于完成」；国内账号对照无明显优势；PersonalAgentEval PII 19.1%，10 个案例中最低 |
 
 ## 资料缺口
 
 - **实测**：同一测试者的复测、数周以上的长期使用；美国本地环境下的电话代接、扫码点单、付款、消息平台实测；用户自己的实测（`exploration/` 为空）。
 - **官网与条款原文**：cue.im 首页与常见问题（目前经 xiangxiang103、Rank Agents、Cue 与 Muse 对照转述）；Manus 隐私政策、服务条款原文。
-- **定价**：官方定价页；抢先体验结束时间与正式价格；各档额度；Max 是否下架；Cloud Computer 两项的区别。
+- **定价**：官方定价页；抢先体验结束时间与正式价格；各档额度；Cloud Computer 两项的区别与 12-10 不再列出的原因。
 - **技术**：云电脑规格与持久化、是否每个智能体一台、出口 IP 规则；「本地电脑」功能；使用的模型；连接机制、Manus API 与 MCP。
 - **安全与隐私**：官方安全说明；通话对象的知情与同意；记忆的查看与删除；个人账号的训练退出。
 - **规模**：用户数、邀请发放进度、收入；Manus 公司数字的一手出处。

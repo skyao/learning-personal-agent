@@ -2,8 +2,8 @@
 title: "Today AI：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-11
 description: >
   Today 以自有 App 为主入口，所有交互在一个长对话里；国内版可绑定微信作为对话入口，WhatsApp 标为 Soon。团队 3 月试过只住在 IM 里的形态后放弃。Today 没有自己的邮箱、号码等对外身份，对外发送都以用户名义、经用户确认。
 ---
@@ -15,6 +15,7 @@ description: >
 - 国内版可以绑定微信，直接在微信里发语音、图片、文件，极客公园作者后来不再打开 App；霞光AI实验室称微信连接只做消息入口，不能读聊天记录、朋友圈和通讯录。国际站集成页把 WhatsApp 对话标为 Soon；macOS 可读写 iMessage（作为数据源）。
 - Today 不给智能体分配独立的邮箱、号码或钱包；邮件等对外发送以用户名义进行，先经用户确认。
 - 用户须给助手起名，可设形象与对话风格；官方称语音会作为「一等输入」投入。
+- iOS 1.30.0（2026-12-11）给聊天加了壁纸、主题与气泡样式、消息朗读（Read Aloud）和头像大小选择（[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})）。齐俊元 12-06 称 Today 现在「还是一个只能打字、发语音消息的个人助手」，2027 年希望能看见、听见、自然对话（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 自有 App 为主，IM 为辅
 
@@ -36,6 +37,12 @@ iOS 1.29.0（2026-12-03）在系统分享表单中加入「Ask Today」，可把
 
 Today 注册时必须给助手起名（[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})），国内版还可设置形象和对话风格（[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})）。官方称会把语音当作一等输入投入，Today Recording 的 Summary 和追问在各平台都可用（[官方：What is Today]({{< relref "/docs/today/sources/official/2026-08-03-what-is-today" >}})、[官方：Today Recording]({{< relref "/docs/today/sources/official/2026-09-18-introducing-today-recording" >}})）。
 
+## 2026-12 的变化：聊天外观与朗读，创始人想要多模态
+
+iOS 1.30.0 于 2026-12-11 先在台湾、香港、日本、英国区上架，美区当晚跟进；更新说明是用壁纸、配套主题和气泡样式自定义聊天，用消息朗读（Read Aloud）收听消息，选择聊天头像大小，以及更流畅的聊天动画（[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})）。这一版都是聊天界面本身的改进，与「像一个人」的交互取向一致。
+
+齐俊元在 12-06 的极客公园创新大会上说，Today 现在「还是一个只能打字、发语音消息的个人助手」，2027 年想验证的第一件事是交互模态的大变化：能看见、能听见、能自然对话（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。他解释为什么不做成工作台：Chatbot 像一段段聊天，工作台会变成派一个个任务，Today 选择像一个人，用户不用关心对话线程和任务结构（同上，见[运行环境](../runtime/)）。
+
 ## 资料缺口
 
 - 微信绑定的实现方式（公众号、企业微信还是个人号）、限制与稳定性。
@@ -47,6 +54,7 @@ Today 注册时必须给助手起名（[智能涌现]({{< relref "/docs/today/so
 
 - 官方：[集成页]({{< relref "/docs/today/sources/official/2026-11-05-integrations" >}})（WhatsApp、Messages）；[官方定义文]({{< relref "/docs/today/sources/official/2026-08-04-what-is-ai-personal-agent" >}})；[What is Today]({{< relref "/docs/today/sources/official/2026-08-03-what-is-today" >}})；[Today Recording]({{< relref "/docs/today/sources/official/2026-09-18-introducing-today-recording" >}})。
 - 媒体：[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})（放弃纯 IM 形态）；[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})、[品玩]({{< relref "/docs/today/sources/media/2026-09-09-pingwest-today-demo" >}})（微信入口实测）；[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})；[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})。
-- 官方（12 月）：[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（消息渠道、Ask Today）。
+- 官方（12 月）：[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（消息渠道、Ask Today）；[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（1.30.0 聊天外观与朗读）。
 - 媒体（11 月）：[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（微信只做入口）。
 - 社区：[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})、[53AI：8 款助理对照]({{< relref "/docs/industry/sources/community/2026-12-01-personal-agent-eight-assistants" >}})（渠道路线对照）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（只能打字和语音、2027 年多模态）。

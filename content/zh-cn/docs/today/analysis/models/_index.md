@@ -2,8 +2,8 @@
 title: "Today AI：模型"
 linkTitle: "模型"
 weight: 70
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-08
 description: >
   官方只说底层是「前沿模型」并有模型编排，没有点名；极客公园在实测截图中看到 Today 调用 Claude Opus 5 处理编程任务。团队认为前沿模型的「说人话」能力在变差，从第一天起计划自己做「交互模型」，截至 2026-10-16 已有早期实验版本。
 ---
@@ -15,6 +15,7 @@ description: >
 - 团队称单一长对话要求低延迟，因此「用尽可能小的模型」，并提高上下文信息密度。
 - 晚点访谈中团队称从第一天起计划自己做模型，已提前开始训练，有早期实验版本；理由是内部个人助理评测集上部分新模型分数越来越低：coding 变强，「说人话」变差。
 - 官方发布了一套助理评测框架 v0.1（12 个维度），发布时尚未对任何产品打分。
+- 齐俊元 12-06 称「今天的模型其实非常不适合用来做 Personal AI」，因为它们多为编码和长程复杂工作设计；Today 有多条模型分支，有的在现有模型上做 Post-training，有的做特定领域的专用模型（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 前沿模型 + 编排
 
@@ -42,6 +43,15 @@ description: >
 
 Today Recording 公布了一项转写评测：用公开基准中 5.5 小时的多人重叠长会议，与三家语音供应商的原始输出对比，说话人归属错误率下降超过四个百分点，文字误差保持稳定（[官方：Today Recording]({{< relref "/docs/today/sources/official/2026-09-18-introducing-today-recording" >}})）。供应商名称与基准名称未公开。
 
+## 创始人：现有模型不适合个人 AI（2026-12-06）
+
+齐俊元在极客公园创新大会上讲了模型路线（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）：
+
+- 判断：「今天的模型其实非常不适合用来做 Personal AI」，它们多为编码和长程复杂工作任务设计；对个人偏好和持续数月的事情没有感知（见[记忆与上下文](../memory/)）。同时他认为最好的前沿模型在不计成本时已经可能涌现泛化，「问题在于，今天你能给模型什么」。
+- 做法：多条分支并行，有的基于现有模型做 Post-training，有的做特定领域的专用模型；流程是先定义任务要求，抽象成模型能力，再标注数据。他把这种做法称为 AI 创业又变得很「古法」：数据认真标、评测认真做（同上）。
+
+这与晚点访谈中从第一天起就计划自己做模型的说法一致，仍没有公布具体模型名、规模或评测分数。
+
 ## 资料缺口
 
 - 主对话、后台任务、转写各用什么模型；模型路由规则。
@@ -55,3 +65,4 @@ Today Recording 公布了一项转写评测：用公开基准中 5.5 小时的�
 - 媒体：[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})（自研模型）；[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})（交互模型、小模型）；[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})（调用 Claude Opus 5）。
 - 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（模型层标签）。
 - 社区：[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（现有模型不适合、Post-training 与专用模型）。

@@ -2,8 +2,8 @@
 title: "Poke：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-11-29
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-10
 description: >
   「先发消息、会跟进」是 Poke 的核心卖点：它留意已连接账户中的信号主动提醒，用户用纯文本建自动化，外部服务经 API 推事件触发；后台实时自动化和主动更新只在 Pro 及以上提供，频繁运行的自动化是用量的主要来源。
 ---
@@ -42,6 +42,20 @@ description: >
 
 官方资料没有说明 Poke 如何控制主动发消息的频率，用户能否调低或关闭主动更新。Hallie 2026-11-26 按各厂商页面整理的对照称，Poke 只让用户选择渠道，「未公布频率设置或静默时段」，条款称频率「随你的账户活动和偏好而异」；8 款产品中只有 Kindroid、Nomi 同时公布了频率设置和静默时段（[主动发消息的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-that-texts-you-first" >}})，Hallie 为对照中的自家产品）。Unite.AI 的实测结论是邮件分拣「还不够敏锐」，可能把紧急邮件埋没却转发琐碎内容（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）。潮涌AI把「主动化」列为其筛选的 15 家创业公司的共识，称 Poke「会主动发消息追问进度」（[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
 
+## 一位用户的自动化清单（2025-09）
+
+Product Hunt 一周评测的作者 Gabe Perez 列出了自己设置的主动自动化（[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})）：
+
+| 自动化 | 内容 |
+| --- | --- |
+| 当日概览 | 「每天早上 8 点，Poke 给我发送一份当日概览」：日历事件、需要关注的重要邮件、与当天相关的更新（如通话笔记） |
+| 邮件过滤 | 重要邮件到达或来信者是真人时通知 |
+| 膳食计划 | 按健康目标做每日膳食计划，午餐前提醒备料 |
+| 每日简报 | 汇总 X、YouTube、Product Hunt 等来源 |
+| 要迟到了 | 会议前检查位置，可能迟到就起草并发送改期邮件；「这需要一些折腾，用到了 Cloudflare Workers、iOS 快捷指令和 Webhook」 |
+
+他的评价是「Poke 不等你「打开它」或「提示它」」，还会建议相关行动（同上）。前四项靠指令就能建，最后一项要用户自己搭外部触发，对应本页「三种触发方式」中的外部事件一类。这是发布初期单个用户的记录，没有说明各项运行了多久、出错几次。
+
 ## 资料缺口
 
 - 自动化的数量上限、最短间隔、单次运行时长；Free、Pro 各自的额度数值。
@@ -53,4 +67,4 @@ description: >
 
 - 官方：[发布新闻稿]({{< relref "/docs/poke/sources/official/2025-09-08-introducing-poke-press-release" >}})、[官网首页]({{< relref "/docs/poke/sources/official/2026-11-09-poke-homepage" >}})（主动提醒的主张）、[价格页]({{< relref "/docs/poke/sources/official/2026-11-09-pricing" >}})、[文档：Usage & Resets]({{< relref "/docs/poke/sources/official/2026-11-09-docs-usage-and-resets" >}})（档位与用量）、[文档：API]({{< relref "/docs/poke/sources/official/2026-11-09-docs-api" >}})（事件触发）、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})（自动化相关更新）、[Cognition 公告]({{< relref "/docs/poke/sources/official/2026-07-23-cognition-welcoming-interaction" >}})
 - 媒体：[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})（纯文本自动化、成本来源）、[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})（实测）
-- 社区：[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[主动发消息的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-that-texts-you-first" >}})（主动消息控制方式的对照）
+- 社区：[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[主动发消息的 AI 对照]({{< relref "/docs/industry/sources/community/2026-11-26-ai-that-texts-you-first" >}})（主动消息控制方式的对照）；[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})（一位用户的五项自动化）。

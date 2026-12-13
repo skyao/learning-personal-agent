@@ -2,10 +2,10 @@
 title: "Poke 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-04
-sourcesUntil: 2026-12-02
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-11
 description: >
-  Poke 是帕洛阿尔托创业公司 The Interaction Company of California 的个人助手，没有独立 App，只住在 iMessage、Telegram、WhatsApp 等消息应用里，会主动发消息；2026-07 加入 Cognition。2026-11 起官网和发布说明被用来推广 Cognition 的 Devin Bots。分析覆盖截至 2026-12-02 收集的 21 篇 Poke 资料和 8 篇涉及 Poke 的行业资料。
+  Poke 是帕洛阿尔托创业公司 The Interaction Company of California 的个人助手，没有独立 App，只住在 iMessage、Telegram、WhatsApp 等消息应用里，会主动发消息；2026-07 加入 Cognition。2026-11 起官网和发布说明被用来推广 Cognition 的 Devin Bots。分析覆盖截至 2026-12-11 收集的 22 篇 Poke 资料和 10 篇涉及 Poke 的行业资料。
 ---
 
 ## 概要
@@ -17,7 +17,7 @@ description: >
 - 公司约 10 人，2026-04 估值 3 亿美元，2026-07 以「low nine figures」的估值并入 Cognition。规模只有消息量（「最近三个月超过 1 亿条」）和「数十万人」，创始人称运行成本高、难以盈利。（[商业与规模]({{< relref "/docs/poke/analysis/business" >}})）
 - 安全资料以厂商自述为主（SOC 2 Type II、CASA Tier 2、渗透测试）；审批模型、提示注入防护没有公开说明。（[安全]({{< relref "/docs/poke/analysis/security" >}})）
 - 加入 Cognition 后可见的变化是营销上的：2026-11-17 起发布说明、官网首页和 Poke 的短信对话被用来推广 Cognition 的 Devin Bots，由 Poke 和用户谈赠送额度。截至 2026-11-28 的资料，Poke 的渠道、价格和面向个人用户的定位没有变化。（[商业与规模]({{< relref "/docs/poke/analysis/business" >}})、[开放与价格]({{< relref "/docs/poke/analysis/access-pricing" >}})）
-- 只有一份独立评测：适合轻量任务、能主动提醒，但邮件分拣不够敏锐、「仍偶尔不可靠」。运行环境、记忆、模型、隐私的资料都很少。（[实际效果与可靠性]({{< relref "/docs/poke/analysis/reliability" >}})）
+- 独立评测有两份：Product Hunt 2025-09 的一周评测称记忆和主动自动化最好，缺点是集成慢、早期 bug、入场价格各人不同；Unite.AI 2026-09 认为适合轻量任务、能主动提醒，但邮件分拣不够敏锐、「仍偶尔不可靠」。MatrAIx 的 PersonalAgentEval 排行榜（12-03）给 Poke 的任务完全解决率为 33.3%，只有总分。运行环境、记忆、模型、隐私的资料都很少。（[实际效果与可靠性]({{< relref "/docs/poke/analysis/reliability" >}})）
 
 ## 定位
 
@@ -71,7 +71,7 @@ TechCrunch 称它是「我们普通人的 OpenClaw」：不需要终端和依赖
 | 主题 | 要点 |
 | --- | --- |
 | 运行环境 | —。资料不足：资料没有说明 Poke 在什么环境中运行。Cognition 称两个团队都押注「always-on cloud agents」（[Cognition 公告]({{< relref "/docs/poke/sources/official/2026-07-23-cognition-welcoming-interaction" >}})）。可见的能力有生成表格、图表和带 LaTeX 格式的 PDF（[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})），以及为用户搭建并发布网站（FAQ 写 `yourname.poke.site`，发布说明写 `yourname.poke.com`，见 [FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})）。本地 MCP 服务器经隧道接入（[文档：Creating Recipes]({{< relref "/docs/poke/sources/official/2026-11-09-docs-creating-recipes" >}})）。创始人称真正花钱的是实时推理（[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})） |
-| 记忆与上下文 | —。资料不足：官网称 Poke 会使用已集成的服务「及其 memory」（[官网首页]({{< relref "/docs/poke/sources/official/2026-11-09-poke-homepage" >}})）；Unite.AI 称它跨对话保留上下文和偏好（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）。记忆、Recipe、集成绑定在账户上，合并账户时只保留所选账户的，另一个账户的数据 30 天后删除（[文档：Merging Accounts]({{< relref "/docs/poke/sources/official/2026-11-09-docs-merging-accounts" >}})）。AgentMsgr 指出这份上下文只在 Poke 内部，同时用 Poke 与 Muse 时两者互不知情（[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})）。记忆如何形成、能否查看和删除，资料没有说明 |
+| 记忆与上下文 | —。资料不足：官网称 Poke 会使用已集成的服务「及其 memory」（[官网首页]({{< relref "/docs/poke/sources/official/2026-11-09-poke-homepage" >}})）；Product Hunt 一周评测称「AI 的记忆令人印象深刻，能在对话之间保持上下文」（[与 Poke 相处一周评测]({{< relref "/docs/poke/sources/community/2025-09-17-producthunt-week-with-poke" >}})）；Unite.AI 称它跨对话保留上下文和偏好（[Unite.AI 评测]({{< relref "/docs/poke/sources/media/2026-09-09-unite-ai-poke-review" >}})）。记忆、Recipe、集成绑定在账户上，合并账户时只保留所选账户的，另一个账户的数据 30 天后删除（[文档：Merging Accounts]({{< relref "/docs/poke/sources/official/2026-11-09-docs-merging-accounts" >}})）。AgentMsgr 指出这份上下文只在 Poke 内部，同时用 Poke 与 Muse 时两者互不知情（[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})）。记忆如何形成、能否查看和删除，资料没有说明 |
 | [持续执行]({{< relref "/docs/poke/analysis/continuous-execution" >}}) | 账户信号、纯文本自动化、入站 API 三种触发；后台实时自动化与主动更新为 Pro 起；邮件分拣不够敏锐 |
 | [连接器]({{< relref "/docs/poke/analysis/connectors" >}}) | MCP 为底层，第一方、Recipe、自填 MCP 三种来源；入站 API；Recipe 创作者拉新分成；邮件只支持 Gmail、Outlook |
 | [交互渠道]({{< relref "/docs/poke/analysis/channels" >}}) | 无 App，住在消息应用里；首个获批的 Apple Messages for Business AI 智能体；WhatsApp 受 Meta 条款与监管左右 |
@@ -81,7 +81,7 @@ TechCrunch 称它是「我们普通人的 OpenClaw」：不需要终端和依赖
 | 隐私 | —。资料不足：新闻稿称「以隐私为基础」（[发布新闻稿]({{< relref "/docs/poke/sources/official/2025-09-08-introducing-poke-press-release" >}})）；据 TechCrunch 转述公司说法，默认团队看不到 token 内容，除非用户在设置中打开开关提供日志（[TechCrunch 04-08]({{< relref "/docs/poke/sources/media/2026-04-08-techcrunch-agents-easy-as-text" >}})）；删除账户最多需 24 小时，备份归档清除不一定立即（[FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})）。据 AgentMsgr 转述隐私政策，Poke 会用客户数据训练 AI，选择最高隐私（Maximum Privacy）的用户除外（[AgentMsgr：Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}})，二手，未与原文核对）。保存期限、隐私政策原文都没有（法律文档按收录规则未收） |
 | [开放与价格]({{< relref "/docs/poke/analysis/access-pricing" >}}) | Free、Pro 19 美元、Ultra 199 美元；从协商定价到固定档位；2026-03-19 全面开放，官方称全球可用；2026-11 Devin Bots 赠送由 Poke 谈额度 |
 | [商业与规模]({{< relref "/docs/poke/analysis/business" >}}) | 种子轮 1500 万美元、估值 3 亿美元后以「low nine figures」并入 Cognition；规模只有消息量，创始人称难以盈利；2026-11 为 Devin Bots 引流；一份 59 条 X 帖子的去留样本 |
-| [实际效果与可靠性]({{< relref "/docs/poke/analysis/reliability" >}}) | 只有 Unite.AI 一份独立评测；发布说明记录时区、邮件、集成问题的修复；无完成率数据；Devin Bots 谈判中有「后端拒绝」的社区报告 |
+| [实际效果与可靠性]({{< relref "/docs/poke/analysis/reliability" >}}) | 两份独立评测（Product Hunt 2025-09 一周评测、Unite.AI 2026-09）；PersonalAgentEval 排行榜 33.3%；发布说明记录时区、邮件、集成问题的修复；无完成率数据；Devin Bots 谈判中有「后端拒绝」的社区报告 |
 
 ## 资料缺口
 

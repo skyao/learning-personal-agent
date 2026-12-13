@@ -2,8 +2,8 @@
 title: "Microsoft Autopilot：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-09
 description: >
   截至 2026-12-04 收集的资料，Autopilot 的智能体运行在不存放凭据的隔离沙箱中，由微软的可信服务代理每一次数据请求和能力调用；审批靠名为 CrossCheck 的自动审查：沙箱外的第二个模型把每个操作与用户请求比对，相符就直接运行，付款和敏感浏览器步骤始终要批准，没有「始终允许」。每个 Autopilot 有自己的 Entra Agent ID 和负责人，以自身身份行事时从零权限起步。官方坦承 eDiscovery、保留、法律保留不覆盖其对话（12-03 已知问题页再次列出）；Learn 文档称本版本没有审查设置，Mechanics 演示却展示了管理员的「自动批准」开关。没有独立安全审计或漏洞报道。
 ---
@@ -17,6 +17,7 @@ description: >
 - 身份：每个 Autopilot 有自己的 Entra Agent ID 和一位负责人（官方称发起人、具名经理、招聘经理），以自身身份行事时零权限起步、由人逐项授予；代表所有者读取时用所有者的权限，审计记在所有者名下。
 - 合规缺口：eDiscovery、保留、法律保留不覆盖 Autopilot 对话，DSPM for AI 看不到它，提示词 DLP 受限；Frontier 预览不在 HIPAA BAA 范围内、不符合 ISO 27001/27002/27018（据社区文章转引微软文章）。
 - 官方的治理口径是把 Autopilot 当作「由员工聘请、有自己 Microsoft 365 账号的供应商」，称现有员工与供应商的安全基线能覆盖八到九成；微软内部也承认部分管控仍在成型，部署指南 2027 年初才发布。
+- 管理员一侧的用户实测（12-09）：Entra 里代理身份显示 0 权限、0 角色，作者提醒「Do not read that as no access.」；管理中心的 All agents 搜不到它，要到 Autopilot (Frontier) > Instances 才能看到；Purview 新版 AI 可观测性统计到租户里 517 个云端智能体，搜不到这个 Autopilot（[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})）。
 
 ## 不可信的沙箱，可信的服务居中
 
@@ -110,6 +111,22 @@ BRK212 的 Sachs 认为现有员工与供应商的安全基线能让客户走完
 
 资料库中没有针对 Autopilot 的漏洞报道、安全事件、独立审计或漏洞赏金信息。
 
+## 用户实测：管理员能在哪里看到它
+
+Mark Smith 是自己租户的管理员，12-09 从管理员一侧逐处查找自己的 Autopilot（[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})）：
+
+| 位置 | 看到了什么 |
+| --- | --- |
+| Entra 用户账号 | 有一个用户账号，重置密码按钮灰显，代理账号没有密码 |
+| Entra 代理身份 | 状态为活动，作者是所有者和发起人，由「Project Lobster Blueprint」创建；显示 0 权限、0 个 Entra 角色。作者提醒这不代表没有访问权，它代表所有者工作时用的是所有者对邮件、日历、文件的访问 |
+| 条件访问 | 作者转述文档：面向「All users」的策略不包括代理账号，须明确覆盖，建议开启前先检查 |
+| 管理中心 Agents > All agents | 搜不到；要打开 Autopilot (Frontier) > Instances 才看到，显示所有者、4 个会话、0 风险；Data & tools 页为空，提示「This product's information isn't available in the registry yet.」 |
+| Purview | 经典 DSPM for AI 页面提示 11-30 退役，12-08 仍能打开；新版 AI 可观测性统计到 517 个云端智能体，搜不到 Ray |
+
+作者据此转述文档的预览期限制：Autopilot 不出现在 DSPM for AI 与活动资源管理器中，eDiscovery、保留与法律保留不覆盖其对话，它代表所有者读取文件或邮件的记录在统一审计日志里记在所有者名下、「with no agent identifier」；他建议对处于法律保留中的人「think hard before you give them an Autopilot」，第一个任务选不发送、不改共享内容的（[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})）。这些与上文「审计、阻止与合规缺口」一节的官方说法一致，实测补上的是：在预览期，管理员在常用的智能体清单和 Purview 视图里都找不到它。
+
+权限的用户侧说法：与用户请求相符的动作可以直接做，「Anything else waits for me, and so does every payment.」（[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})）。
+
 ## 资料缺口
 
 - CrossCheck 的模型型号与误判率；抗提示注入评估的结果。
@@ -123,5 +140,5 @@ BRK212 的 Sachs 认为现有员工与供应商的安全基线能让客户走完
 
 - 官方：[Ignite 专场：跟进到底]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-automate-follow-through-autopilot" >}})（沙箱与可信服务、CrossCheck、99% 与四分之一）；[Ignite 专场：信任 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-18-trusting-autopilot-at-scale" >}})（供应商类比、Entra 演示、Purview 与 Defender、审计面）；[内部推广 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-19-autopilot-personal-agent-era-inside-track" >}})（零权限起步、模板与实例治理）；[Autopilot 审查操作]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-approval" >}})（自动审查与审批卡）；[管理员配置]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-admin-configure" >}})、[应用卡]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-application-card" >}})（身份、审计、合规缺口、评估）；[Autopilot 要求]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-requirements" >}})、[智能体资源]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-m365-resources-for-agents" >}})、[许可指南]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-28-copilot-credits-guide-autopilot-pricing" >}})（安全能力、MXC 改称、招聘经理）；[Autopilot 实机演示]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-20-autopilot-mechanics-demo-evo-atlas" >}})（自动批准设置）；[文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})（已知问题）；[Autopilot 入门]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-get-started" >}})、[Edge 浏览器]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-edge" >}})、[Autopilot 常见问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-faq" >}})、[消息中心 MC1557730]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-mc1557730-autopilot-frontier" >}})、[Copilot 博客 Ignite 2026]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-copilot-at-ignite-2026" >}})。
 - 媒体：[Ars Technica 11-18]({{< relref "/docs/microsoft-autopilot/sources/media/2026-11-18-copilot-new-os-for-work" >}})、[The Register]({{< relref "/docs/microsoft-autopilot/sources/media/2026-06-03-register-copilot-take-the-wheel" >}})、[Redmondmag]({{< relref "/docs/microsoft-autopilot/sources/media/2026-11-20-redmondmag-autopilot-rollout" >}})、[GeekWire 05-04]({{< relref "/docs/microsoft-autopilot/sources/media/2026-05-04-geekwire-openclaw-team-personal-assistant" >}})、[Computerworld]({{< relref "/docs/microsoft-autopilot/sources/media/2026-06-02-computerworld-scout-autonomous-agent" >}})。
-- 社区：[Autopilot 审批三档]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-21-copilot-autopilot-approval-model" >}})（审批三档与试点测量）；[把 Autopilot 当新员工]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-26-autopilot-identity-manager-new-hire" >}})（新员工框架、审计拆分、离职交接）；[CIAOPS：启用指南]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-24-how-to-enable-copilot-autopilot" >}})、[启用前核查]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-18-autopilot-what-to-check-first" >}})、[向 Frontier 推出]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-17-autopilot-frontier-rollout-windowsforum" >}})、[Scout 企业部署治理]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-18-microsoft-scout-enterprise-deployment-governance" >}})、[dSebastien]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-04-dsebastien-microsoft-autopilot" >}})。
+- 社区：[Autopilot 审批三档]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-21-copilot-autopilot-approval-model" >}})（审批三档与试点测量）；[把 Autopilot 当新员工]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-26-autopilot-identity-manager-new-hire" >}})（新员工框架、审计拆分、离职交接）；[CIAOPS：启用指南]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-24-how-to-enable-copilot-autopilot" >}})、[启用前核查]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-18-autopilot-what-to-check-first" >}})、[向 Frontier 推出]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-17-autopilot-frontier-rollout-windowsforum" >}})、[Scout 企业部署治理]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-18-microsoft-scout-enterprise-deployment-governance" >}})、[dSebastien]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-04-dsebastien-microsoft-autopilot" >}})；[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})（权限的用户侧说法）、[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})（管理员侧逐处查找）。
 - industry：[UC Today]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})。

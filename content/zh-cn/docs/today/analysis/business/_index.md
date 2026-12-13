@@ -2,8 +2,8 @@
 title: "Today AI：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-11
 description: >
   Today AI 由前飞书产品副总裁、豆包 PC 端负责人齐俊元 2025 年底创立，2026-10-21 宣布超 2 亿美元融资（有资料称首轮，有资料称累计，另有作者称 3 月已有天使轮），投资方含腾讯、蚂蚁、IDG、红杉中国。没有公开用户数与收入；团队只称留存是创始人做过的产品中最好的，商业模式「没有想清楚」，认为订阅、导购、广告都不理想。
 ---
@@ -16,6 +16,7 @@ description: >
 - 2026-11-27 起陆续从主要应用商店暂时下架，国内新用户的获取渠道受影响，恢复时间未知（见[开放与价格]({{< relref "/docs/today/analysis/access-pricing" >}})）。
 - 商业模式未定：团队认为订阅「可能不是最合适」，按 token 收费与用户目标不一致，导购和广告伤害体验；主动提醒的价值也许会变成基础服务费。
 - 战略上做通用、不做垂类，认为壁垒在长期积累的上下文和切换成本；团队称终局会像运营商和银行一样集中到少数几家。
+- 齐俊元 12-06 列了三种可能的商业化：广告分佣（前提是始终给用户最优选择）、计算变现（为用户提供云上电脑、浏览器、运行环境、电话管线）、服务价值的涌现，都还在早期探索；创业公司的「两线生机」是产品形态远未定型，以及作为中立公司成为大厂生态的共同伙伴（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 团队与融资
 
@@ -66,6 +67,22 @@ Founder Park 介绍：齐俊元 2011 年大三时创办 Teambition，2019 年被
 
 投资方中有腾讯和蚂蚁。产品笔记作者推断这可能为后续开放合作提供可能（[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})），资料中没有合作的事实。小易的拆解文指出微信和淘宝目前都没有向 Today 开放（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）。王安江认为两家都在做自己的 Personal Agent，同时投资一个独立玩家，是在为「用户最终选择不属于任何平台的 Agent」买一份期权（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。
 
+## 创始人的商业化与竞争判断（2026-12-06）
+
+齐俊元在极客公园创新大会上的说法（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）：
+
+| 话题 | 说法 |
+| --- | --- |
+| 商业化 | 三种可能：广告分佣，前提是优化目标始终是用户的最优选择；计算变现，Today 为用户提供云上电脑、浏览器、运行环境和电话管线，类比流量付费；「服务价值的涌现」，例如人人有全科医生、健康顾问，以原来十分之一的价格供应。三种都在早期探索 |
+| 付费意愿 | 「大家的付费意愿比之前高得多」，计算带来的结果更直接，单用户付费规模比他做 SaaS 时大 |
+| 两线生机 | 一是个人 AI 离最终形态还很远，别人能抄现状，但下一次变化做得更早更好就能积累势能，「这是一线生机」；二是个人 AI 会成为超级入口，大厂不会轻易接受被一家通吃，中立的创业公司可以成为共同伙伴 |
+| 对「大厂干这个事，你凭啥有机会？」 | 中立（尤其是硬件，没有一家能做全家桶，「所以中立公司很有意义」）和小（可以先在一小部分用户上试，不影响大盘）；Today 不只做应用、Infra、工程或模型，而是合在一起端到端优化 |
+| 动机 | 做软件产品时，移动端底部标签栏从第二个起渗透率可能只有 20%、10%，「绝大多数功能的渗透率可能不到 1%」 |
+
+与此前的自述相比：智能涌现、晚点访谈里团队说订阅「可能不是最合适」、主动提醒的价值如何变现「没有想清楚」（见上文「商业模式：尚未确定」）；这次的三条路线仍是方向，没有时间表或数字。广告分佣与研发负责人高策的担忧（交易分成「一定会让产品设计更倾向于提高成交率」）（[持续执行](../continuous-execution/)）方向相反，齐俊元给出的条件是始终以用户最优为目标。
+
+张小珺商业访谈录 160 期（12-11 收录）的节目页称，齐俊元 2025 年底从字节离职创建 Today，节目含 2026 年 8 月与 10 月两次访谈，大纲包括「再次创业，想把Agentic和操作系统做结合」；节目没有文字稿，融资、团队规模等无法据此核对（[齐俊元4小时访谈]({{< relref "/docs/today/sources/community/2026-12-11-zhangxiaojun-qi-junyuan-interview" >}})）。
+
 ## 资料缺口
 
 - 用户数、日活、留存、付费人数、收入的任何数字。
@@ -80,4 +97,5 @@ Founder Park 介绍：齐俊元 2011 年大三时创办 Teambition，2019 年被
 - 媒体（11 月）：[智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})（交易分成、大厂窗口）；[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（融资转述）；[凤凰网：下架通知]({{< relref "/docs/today/sources/media/2026-11-29-ifeng-today-app-store-removal" >}})（下架）。
 - 官方：[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（评分、下载量、内购）。
 - 社区：[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})（融资、合作推断）；[53AI：8 款助理对照]({{< relref "/docs/industry/sources/community/2026-12-01-personal-agent-eight-assistants" >}})。
-- 社区（12 月）：[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（天使轮、累计融资排序、投资方期权观点）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（创始人自评、订阅推断）。
+- 社区（12 月）：[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（天使轮、累计融资排序、投资方期权观点）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（创始人自评、订阅推断）；[齐俊元4小时访谈]({{< relref "/docs/today/sources/community/2026-12-11-zhangxiaojun-qi-junyuan-interview" >}})（节目页：两次访谈、创业经历）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（三种商业化、两线生机、中立与小）。

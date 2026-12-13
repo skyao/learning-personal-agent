@@ -2,8 +2,8 @@
 title: "Microsoft Autopilot：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-12
 description: >
   截至 2026-12-04 的资料，Autopilot 的后台工作以「例程」（routine）为单位，按时间表或事件触发，运行在云端、设备关机也继续；例程只在运行时检查来源，「不是实时监控」，不继承创建对话的全部权限。Ignite 专场把持续数天到数月的「目标」（Goals）列为即将推出的功能；每次检查或行动都消耗 Copilot Credits，额度用完时静默停止，12-03 的已知问题文档仍确认应用内没有提示。官方演示与微软员工的内部经验展示了晨间简报、跟进催办、报销记账等用法，但仍没有独立的长期运行报告。
 ---
@@ -17,6 +17,7 @@ description: >
 - 额度用完或不在支出策略内时，例程静默停止；12-03 的官方已知问题文档仍写「Autopilot 目前不会为此显示消息」。
 - 定时工作不继承创建对话的全部权限，每一步与保存的指令比对；停止请求不证明已取消或回滚，IT 阻止约需一小时生效。
 - 新增的使用证据都来自微软内部：专场主讲人的 Autopilot 已用六个月，一位 IT 经理自述用它跟踪工单与供应商承诺、所有对外消息先草稿待批；都不是独立实测。
+- 用户实测（12-08）看到的默认例程有三个：工作日早晨的「Start my day prepared」、工作时段每小时的「Flag changes that matter」、工作日下午的「Help me reply」，最后一个只给建议，不发送也不存草稿；例程不使用浏览器，查网页的事不能排成例程（[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})、[Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}})）。
 
 ## 例程
 
@@ -85,6 +86,22 @@ Lam 把每一次经核实的纠正固化为长期运行规则；与智能体共�
 
 Copilot Credits 许可指南列出 Autopilot 消耗的几个因素，其中运行频率一项写明，持续的收件箱管理、定期承诺跟进这类经常性工作「每次在 Autopilot 检查或采取行动时都会消耗 Copilot Credits」，参考的邮件、文件、会议越多消耗越多（[许可指南]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-28-copilot-credits-guide-autopilot-pricing" >}})）。PlatformForge 的作者据此指出，每天早上检查频道的例程「不管有没有发生有用的事，每天都会消耗额度」（[Autopilot 审批三档]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-21-copilot-autopilot-approval-model" >}})）。Holger Imbery 12 月修订的文章认为沉默是真实风险：额度耗尽后供应商评审可能就此停掉，直到供应商问起才被发现；多个 Autopilot 共用一个带月度上限的策略时，「一个繁忙的智能体可能把大家的预算都用光」（[把 Autopilot 当新员工]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-26-autopilot-identity-manager-new-hire" >}})）。专场问答中，讲者提到内部 Autopilot 在 Teams 频道里互相调侃「会有点费 token」（[Ignite 专场：跟进到底]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-automate-follow-through-autopilot" >}})）。单价与额度见[开放与价格]({{< relref "/docs/microsoft-autopilot/analysis/access-pricing" >}})。
 
+## 用户实测：三个默认例程，例程不用浏览器
+
+Mark Smith 在新西兰租户（12-08）创建 Autopilot 后，看到预设的三个例程（[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})）：
+
+| 例程 | 内容 | 运行时间 |
+| --- | --- | --- |
+| Start my day prepared | 优先事项、会议准备、日历容量简报 | 工作日早晨 |
+| Flag changes that matter | 承诺与会议的重要变化 | 工作日工作时段每小时 |
+| Help me reply | 对需要回复的消息给出建议回复 | 工作日下午 |
+
+作者特别写明「Help me reply only suggests. Nothing is sent or saved as a draft.」（[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})）。他把 Autopilot 与 Copilot 的另外三种模式对比：Chat、Cowork、Code 只处理被要求的事，「Autopilot keeps going between conversations.」（同上）。
+
+例程的边界：作者转述，浏览器只能在 Copilot 或 Teams 的私聊里由用户主动要求，「Routines do not use your browser.」，所以不能让它每天早上定时去查某个网站（[Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}})）。已知问题页 12-12 版仍写，Autopilot 停止响应或停止运行例程时，可能是支出策略额度用完，目前不会显示消息（[文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})）。
+
+每小时检查一次变化的例程按次消耗额度，与上文「每次检查都花额度」一节相关；作者没有给出三天里的用量。
+
 ## 资料缺口
 
 - Goals 的开放时间、目标数量与运行规则；例程的数量、频率、运行时长上限；事件触发支持哪些事件。
@@ -97,4 +114,4 @@ Copilot Credits 许可指南列出 Autopilot 消耗的几个因素，其中运�
 
 - 官方：[使用 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-use" >}})、[Autopilot 常见问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-faq" >}})、[Autopilot 场景]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-scenarios" >}})、[Autopilot 入门]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-get-started" >}})（例程与示例）；[应用卡]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-application-card" >}})、[Autopilot 审查操作]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-24-autopilot-approval" >}})、[管理员配置]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-admin-configure" >}})、[Autopilot 要求]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-requirements" >}})、[文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})（权限、停止、额度与已知问题）；[Ignite 专场：跟进到底]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-automate-follow-through-autopilot" >}})、[Autopilot 实机演示]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-20-autopilot-mechanics-demo-evo-atlas" >}})（Goals 与演示）；[内部推广 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-19-autopilot-personal-agent-era-inside-track" >}})、[五条智能体工作流建议]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-five-tips-building-ai-agent-workflows" >}})、[Ignite 专场：信任 Autopilot]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-18-trusting-autopilot-at-scale" >}})（内部用法）；[许可指南]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-28-copilot-credits-guide-autopilot-pricing" >}})（额度随频率消耗）；[Autopilot 产品页]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-28-autopilot-product-page" >}})、[Copilot 博客 Ignite 2026]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-copilot-at-ignite-2026" >}})、[Ignite 新闻手册]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-ignite-2026-book-of-news" >}})、[新版 Copilot 与 Autopilot 发布]({{< relref "/docs/microsoft-autopilot/sources/official/2026-09-25-new-copilot-home-code-autopilot" >}})（长期角色的说法）；[Copilot 十月新功能]({{< relref "/docs/microsoft-autopilot/sources/official/2026-10-30-whats-new-copilot-october-2026" >}})、[Tech Community 博文]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-trusted-personal-teammate" >}})。
 - 媒体：[TestingCatalog 11-17]({{< relref "/docs/microsoft-autopilot/sources/media/2026-11-17-testingcatalog-autopilot-launch" >}})、[Redmondmag]({{< relref "/docs/microsoft-autopilot/sources/media/2026-11-20-redmondmag-autopilot-rollout" >}})、[Fortune]({{< relref "/docs/microsoft-autopilot/sources/media/2026-09-25-fortune-copilot-super-app" >}})。
-- 社区：[向 Frontier 推出]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-17-autopilot-frontier-rollout-windowsforum" >}})（演示边界）、[Autopilot 审批三档]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-21-copilot-autopilot-approval-model" >}})、[把 Autopilot 当新员工]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-26-autopilot-identity-manager-new-hire" >}})（额度与沉默）、[CIAOPS：启用指南]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-24-how-to-enable-copilot-autopilot" >}})（首个任务建议）。
+- 社区：[向 Frontier 推出]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-17-autopilot-frontier-rollout-windowsforum" >}})（演示边界）、[Autopilot 审批三档]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-21-copilot-autopilot-approval-model" >}})、[把 Autopilot 当新员工]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-26-autopilot-identity-manager-new-hire" >}})（额度与沉默）、[CIAOPS：启用指南]({{< relref "/docs/microsoft-autopilot/sources/community/2026-11-24-how-to-enable-copilot-autopilot" >}})（首个任务建议）；[认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})（三个默认例程）、[Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}})（例程不用浏览器）。

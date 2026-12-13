@@ -2,8 +2,8 @@
 title: "Today AI：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-11
 description: >
   记忆是 Today 的核心卖点：官方称「活记忆」存为可读、可改、可删的结构化条目，所有交互放在单一长对话里。实测中跨周记忆有效，但也出现归纳不准；团队把长期积累的上下文视为主要壁垒，同时承认它「不是绝对的壁垒」。
 ---
@@ -15,6 +15,7 @@ description: >
 - 产品只有一个长对话，没有会话列表；团队认为按任务分对话框是上下文能力有限时的妥协，「未来 Agent 就应该是单 session 的形态」。
 - 实测有正反两面：二阶变量称数周前提到的考试仍被记得并按时提醒；Founder Park 发现对个人情况的部分归纳不准确，纠错后建议是否跟着变尚未验证。
 - Today 产品经理 Suki 称团队「可能是最早尝试在 Agent 里做记忆的团队之一」（[智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})）。团队把使用中沉淀的上下文（Context lock-in）视为主要壁垒，但承认记忆技术上可导出，「不是绝对的壁垒」。
+- 齐俊元 12-06 把记忆放在主动性之前：「个性化是主动性的前提」，不够了解用户时「10 条建议里只有 2 条有用」；为此单独拆出 Memory Harness，做用户建模和信息分层（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 结构化、可编辑的「活记忆」
 
@@ -61,6 +62,16 @@ Founder Park 实测国内版：左侧只有一个对话页，看不到会话列�
 
 团队自述称壁垒可能来自使用中沉淀的 Context，记忆技术上可以导出换产品，但摩擦成本高，这种 Context lock-in「不是绝对的壁垒」（[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})）。晚点访谈中受访者称长期使用积累的数据带来的切换成本是主要壁垒，并称个性化是主动化的前提，不是模型天然具备的，需要专门设计和训练（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。有作者认为，记忆越多不一定越好，错误和过时的记忆反而会拖累服务，Today 的壁垒「不在存储，而在记忆的选择、更新和治理」（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。
 
+## Memory Harness：个性化是主动性的前提（2026-12-06）
+
+齐俊元在极客公园创新大会上把 Memory Harness 列为三层 Harness 之一，称团队在这里花的力气较多（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})，架构见[运行环境](../runtime/)）：
+
+- 职责：「单独拆了一个 Memory Harness」，解决怎么建立对这个用户的了解；做法是用户建模和信息分层，让输入模型的信息带上先验。他举的例子是钉钉、飞书、Slack 一天几百条消息，哪些该及时处理，取决于对这个人的先验（同上）。
+- 与主动性的关系：「个性化是主动性的前提」，不够了解用户，主动提醒就成了打扰，「10 条建议里只有 2 条有用，剩下 8 条都在打扰我」（同上）。
+- 模型的限制：他认为现有模型对个人偏好和持续一两个月的长程事情都没有感知，判断太同质化，原因是训练时没有用个性化和跨长程的数据（同上），这也是 Today 自己做模型的理由之一，见[模型](../models/)。
+
+张小珺商业访谈录 160 期（12-11 收录，约 4 个半小时）是另一次长访谈，节目页只有大纲，没有文字稿，记忆的具体做法无从核对（[齐俊元4小时访谈]({{< relref "/docs/today/sources/community/2026-12-11-zhangxiaojun-qi-junyuan-interview" >}})）。
+
 ## 资料缺口
 
 - 记忆的存储与检索实现；三类生命周期、主动遗忘规则的官方说明。
@@ -75,4 +86,5 @@ Founder Park 实测国内版：左侧只有一个对话页，看不到会话列�
 - 媒体（11 月）：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})（画像、矛盾推断、删除记忆）；[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（首次使用问卷、AI 日记）；[智能涌现：中国版 Muse 有多远]({{< relref "/docs/industry/sources/media/2026-11-01-china-muse-how-far-163" >}})（Suki）。
 - 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（「鲜活的记忆系统」）。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（记忆写入实测）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})；[生活有变量]({{< relref "/docs/industry/sources/community/2026-10-30-shenghuoyoubianliang-big-tech-defense" >}})。
-- 社区（12 月）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（提问偏工作的同题实测）；[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（壁垒观点）。
+- 社区（12 月）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（提问偏工作的同题实测）；[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（壁垒观点）；[齐俊元4小时访谈]({{< relref "/docs/today/sources/community/2026-12-11-zhangxiaojun-qi-junyuan-interview" >}})（节目页大纲，无文字稿）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（Memory Harness、个性化与主动性）。

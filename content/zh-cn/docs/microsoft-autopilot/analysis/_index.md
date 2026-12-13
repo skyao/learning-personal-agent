@@ -2,10 +2,10 @@
 title: "Microsoft Autopilot 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-12
 description: >
-  Microsoft Autopilot 是微软 Microsoft Copilot 中的常驻云端个人智能体，前身是 2026-06-02 发布的 Microsoft Scout，2026-09-25 更名，2026-11-17 起在 Frontier 向美国部分客户分阶段推出（公开预览日期 11-30），仍限美国、没有 GA 日期；每个 Autopilot 每月固定 100 Copilot Credits、其余按量计费（0.01 美元/credit）。分析覆盖到 2026-12-04 收集的资料。
+  Microsoft Autopilot 是微软 Microsoft Copilot 中的常驻云端个人智能体，前身是 2026-06-02 发布的 Microsoft Scout，2026-09-25 更名，2026-11-17 起在 Frontier 向美国部分客户分阶段推出（公开预览日期 11-30），仍限美国、没有 GA 日期；每个 Autopilot 每月固定 100 Copilot Credits、其余按量计费（0.01 美元/credit）。分析覆盖到 2026-12-12 收集的资料，其中包括 12-08 至 12-11 第一份微软以外的用户实测。
 ---
 
 ## 概要
@@ -17,6 +17,7 @@ description: >
 - 后台工作在文档里仍是例程；Ignite 演示了持续数天到数月的「目标」（Goals），专场称即将推出。每次检查都消耗额度，额度用完静默停止，已知问题文档确认「目前不会为此显示消息」（[持续执行]({{< relref "/docs/microsoft-autopilot/analysis/continuous-execution" >}})）。
 - 价格已部分公布：Copilot Credits 许可指南与智能体资源服务说明写明每个 Autopilot 每月固定 100 Copilot Credits、全部活动另按量计费，按量单价 0.01 美元/credit；11 月版的月用量估算（轻度 5,000–10,000 到重度 40,000+）在 12 月版中删去，最终打包仍称 GA 前公布（[开放与价格]({{< relref "/docs/microsoft-autopilot/analysis/access-pricing" >}})）。
 - 规模只有 Ignite 口头给出的内部数字：Scout 桌面版曾约 5 万周活，数千名微软员工在用 Autopilot；独立实测仍没有，新资料的使用经验都来自微软内部（[商业与规模]({{< relref "/docs/microsoft-autopilot/analysis/business" >}})、[实际效果与可靠性]({{< relref "/docs/microsoft-autopilot/analysis/reliability" >}})）。
+- 第一份微软以外的实测（Mark Smith，新西兰租户，12-08 至 12-11）：设置与入职顺利，记忆能跨对话读写，工作区里能看到 OpenClaw 的路径和文件；浏览器到 12-11 仍连不上，同一个问题在两个对话里答案不同；管理员在 All agents 与 Purview 里都找不到它（[实际效果与可靠性](reliability/)、[运行环境](runtime/)、[安全](security/)）。
 ## 定位
 
 官方称 Autopilot 是「常驻的、基于云的个人智能体」，替用户分担工作、让工作持续推进而无需指挥每一步（[消息中心 MC1557730]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-mc1557730-autopilot-frontier" >}})、[Copilot 十月新功能]({{< relref "/docs/microsoft-autopilot/sources/official/2026-10-30-whats-new-copilot-october-2026" >}})）。新闻手册称它是「微软首个面向个人生产力的企业级长时运行智能体」，与 Home、Code、Managed Runtime 等并列为「新的 Copilot」（[Ignite 新闻手册]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-ignite-2026-book-of-news" >}})）。产品页称它处理跨数天、数周的目标、决策和承诺，「带给你决策，而不是通知」（[Autopilot 产品页]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-28-autopilot-product-page" >}})）。
@@ -53,6 +54,8 @@ Ignite 前后的定位说法：纳德拉在主题演讲中称 Copilot 是「工�
 | 2026-11-30 | 智能体资源服务说明（12-01 更新）所列 Autopilot 公开预览日期，原为 11-24 | [智能体资源]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-m365-resources-for-agents" >}}) |
 | 2026-12-01 | 许可指南 12 月版：删去月用量估算，MXC 改称 Microsoft Execution Containers | [许可指南]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-28-copilot-credits-guide-autopilot-pricing" >}}) |
 | 2026-12-03 | 已知问题与限制文档发布；入门页新增 OneDrive 前提 | [文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})、[Autopilot 入门]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-get-started" >}}) |
+| 2026-12-08 | 新西兰一位 MVP 的租户用上 Autopilot，12-08 至 12-11 写了三篇实测 | [认识 Ray：上手记]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-08-set-up-copilot-autopilot-meet-ray" >}})、[Autopilot 背后有什么]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-09-what-is-behind-copilot-autopilot" >}})、[Autopilot 浏览器打不开]({{< relref "/docs/microsoft-autopilot/sources/community/2026-12-11-copilot-autopilot-browser-access" >}}) |
+| 2026-12-12 | 已知问题页更新：管理员账号须加入 Frontier 才能在支出策略里看到 Autopilot | [文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}}) |
 
 ## 整体架构
 
@@ -62,7 +65,7 @@ Autopilot 是 Microsoft Copilot 里的云端智能体，每个启用的用户一
 
 | 主题 | 要点 |
 | --- | --- |
-| [运行环境](runtime/) | 不可信沙箱（OpenClaw 运行时）加可信服务；不能访问本地，只借 Edge；本机电脑使用尚在路线图；规格无文档 |
+| [运行环境](runtime/) | 不可信沙箱（OpenClaw 运行时）加可信服务，用户实测看到 `~/.openclaw/workspace` 路径与 SOUL.md 等文件；不能访问本地，只借 Edge；本机电脑使用尚在路线图；规格无文档 |
 | [记忆与上下文](memory/) | 三类记忆存在 OneDrive 的 lobster.repo，不能关闭；群聊只用共享空间上下文；管理员可导出不能删除 |
 | [持续执行](continuous-execution/) | 文档里是例程，演示中有 Goals（即将推出）；每次检查耗额度，额度用完静默停止 |
 | [连接器](connectors/) | Work IQ、Web IQ 与 Cowork、Office 目录中的插件；专场称可接自定义 MCP；无第三方插件清单 |
@@ -73,11 +76,11 @@ Autopilot 是 Microsoft Copilot 里的云端智能体，每个启用的用户一
 | [隐私](privacy/) | 默认经 OpenAI 子处理，驻留自行确认；记忆不能关、eDiscovery 不覆盖；称不用于训练 |
 | [开放与价格](access-pricing/) | Frontier 公开预览（11-30）、仅美国、无 GA；每月固定 100 credits 加按量，0.01 美元/credit |
 | [商业与规模](business/) | 只有内部数字：Scout 约 5 万周活、数千员工用 Autopilot；无外部用户数 |
-| [实际效果与可靠性](reliability/) | 无独立实测；12-03 已知问题只涉及设置、可见性与计费；内部经验含审批过期与智能体互聊失控 |
+| [实际效果与可靠性](reliability/) | 第一份外部实测（新西兰租户三天）：浏览器连不上、同一问题两个对话答案不同；已知问题只涉及设置、可见性与计费；内部经验含审批过期与智能体互聊失控 |
 
 ## 资料缺口
 
-- **独立实测与用户反馈。** 截至 12-04 只有官方文档、Ignite 专场与微软内部经验，没有外部用户对云端 Autopilot 的实测。
+- **独立实测与用户反馈。** 截至 12-12 只有一位外部用户（新西兰租户，三天）的实测，以设置和探查为主；没有长期使用、任务完成率或美国客户的实测。
 - 最终打包方案与 GA 时间；12 月版许可指南删去月用量估算的原因；Shahine「不必另付月费」与每月固定 100 credits 的关系；美国以外的开放计划。
 - 云端沙箱容器的规格与生命周期；MXC 与该容器的关系；「电脑使用」、混合智能、受管设备会话的推出时间。
 - CrossCheck 的型号与误判率；抗提示注入评估的定量结果；管理员自动批准开关是否存在。
