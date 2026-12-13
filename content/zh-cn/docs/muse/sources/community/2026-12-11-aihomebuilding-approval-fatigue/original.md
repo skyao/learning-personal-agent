@@ -1,0 +1,49 @@
+来源：https://aihomebuilding.com/stories/muse-approval-fatigue-allow-always-2026.html
+取文：2026-12-12，直接下载后用 extract.py 抽取
+
+Picture the moment Meta keeps describing. Your agent has drafted the email, found the flight, filled the cart, and then it stops. A card appears showing exactly what it is about to do, and nothing happens until your thumb says so. Meta's November rollout post, updated December 7, puts that pause at the center of the pitch: before Muse sends an email or buys something, it shows you what it is about to do and waits for your go-ahead, while a separate security agent checks each action against the permissions you granted. It is a humane piece of interface design, a small room where you stand between your agent and the world.
+
+Rooms change meaning with repetition, though. Stand in one five times a day and you stop looking at the walls.
+
+## Ninety-three percent yes
+
+Anthropic measured its own version of that room. In its containment research on Claude Code, its coding agent, Anthropic reports that telemetry showed users approved roughly 93 percent of permission prompts, and it names the mechanism plainly: the more approvals a user sees, the less attention they pay to each one, becoming much less diligent in supervision over time. Its sandboxing post gives the phenomenon its working name, approval fatigue, where users might not pay close attention to what they are approving, making the whole arrangement less safe than the prompt was supposed to make it. Anthropic's fix was not better prompts. It built a sandbox that cut permission prompts by 84 percent in internal use, and an auto mode classifier that catches roughly 83 percent of overeager behaviors before they execute, because a boundary you set once holds up better than a question you answer a hundred times.
+
+Run the arithmetic on a household agent, as an illustration rather than a measurement. Five approval cards a day is 1,825 taps a year. At a 93 percent approval rate, about 128 of those taps are no, and the other 1,697 are yes. A control that refuses 7 percent of what reaches it is not a gate. It is a filter with a thumbprint on it, and its real value depends entirely on whether the refusals land on the dangerous 7 percent or merely on the inconvenient ones. Nobody outside Meta knows Muse's approval rate, because Meta has not published one, and that missing number is the most important statistic in its safety story.
+
+None of this should surprise anyone who reads human factors research. Raja Parasuraman and Dietrich Manzey reviewed decades of automation studies in Human Factors in 2010 and found that complacency appears under multiple-task load, when manual work competes with monitoring for attention, that it shows up in naive and expert participants alike, and that simple practice does not overcome it. Automation bias, its sibling, produces both omission errors and commission errors, cannot be prevented by training or instructions, and affects teams as well as individuals. Your kitchen at 7 a.m., with a school run loading in the background and a card asking whether Muse may email the plumber, is multiple-task load in its natural habitat. Telling yourself to read every card carefully is an instruction, and instructions are precisely what the literature says will not save you.
+
+## Where Muse's design is genuinely good
+
+Credit where due: Meta seems to understand the shape of the problem better than the pitch suggests. Purchases need your approval every time, with no always-allow escape hatch, which is an admission that some actions should never become routine. Email can be connected read-only, so Muse can review your inbox without holding the power to send anything. Each yes covers only what you approved, access can be changed or removed whenever you want, and Muse keeps a full record of what it has done, what it plans next, and every permission you have granted. Guides that re-read Meta's help pages describe the grant menu itself as scoped choices, allow once, allow for this task, allow for this site, always allow, or deny, with Settings controlling how often Muse checks in at all.
+
+Scoped grants are the right idea, because they move your judgment from the moment to the policy. Deciding once, calmly, that Muse may read your calendar but must ask before messaging anyone is a decision you make with your full attention in the room. Approving the forty-first message card while unloading groceries is not. Designers call this the difference between consent as an event and consent as an architecture, and Muse, to its credit, is built closer to architecture than most agents you can buy today.
+
+| Action | Can you undo it? | Sensible grant |
+| --- | --- | --- |
+| Read email, calendar, files | Nothing to undo | Allow, read-only |
+| Draft, plan, summarize | Delete the draft | Allow for the task |
+| Book, schedule, reserve | Usually, with friction | Allow for the task, review the record |
+| Send email or messages as you | No | Allow once, or one named site |
+| Share your data with a new service | No | Allow once, every time |
+| Buy something | Sometimes, at a cost | Ask every time. Meta already insists |
+
+Read the table as a reversibility ladder. Always allow belongs only on rungs where a mistake can be walked back, because fatigue guarantees that some yeses will be mistakes, and the only question design can answer is what those mistakes cost. A wrongly approved calendar hold costs a deletion. A wrongly approved message to your landlord, your boss, or a marketplace stranger costs whatever it says, forever, in your name.
+
+## The case for the tap, at full strength
+
+Skeptics of this argument have real evidence, and it deserves its strongest form. A 93 percent approval rate may mean the proposals were mostly correct, not that users were asleep; a good agent should usually be proposing the right action, and a high yes rate is what competence looks like from outside. Claude Code prompts are also a harder test than Muse cards: an opaque shell command at midnight asks a programmer to judge syntax, while a consumer card showing a recipient, an amount, and the exact email text asks a person to judge intent, which humans do far better. Frequency differs too. A coding session can fire dozens of prompts an hour, while a household agent might ask a handful of times a day, well under the load where fatigue bites hardest. And approval in Muse is one layer among several, with a separate security agent checking actions and a full activity record behind it, so a tired tap is not the only thing standing between you and a bad outcome.
+
+All of that is true, and none of it dissolves the problem. It relocates it. If Muse cards are clearer and rarer, then Meta should publish the numbers that prove the tap still works: prompts per user per day, approval rate by action type, and how often users open the record. Anthropic published its uncomfortable 93 percent and redesigned around it. Meta has published the reassuring architecture and kept the behavioral data, if it collects it, to itself.
+
+## Set your grants like you mean them
+
+Until those numbers exist, configure as if fatigue is coming for you, because the literature says it is. Connect email and calendar read-only first and live there for a few weeks. Choose allow once as your default reflex, allow for this task when a job genuinely spans an afternoon, and reserve always allow for actions you could undo half-asleep: reading, drafting, organizing, reminding. Never grant it for sending, sharing, or anything that leaves the house wearing your name. Once a month, ask Muse what it has access to and read the record of what it did, not because you expect betrayal but because a permission you never review is a permission you no longer remember granting. Meta's own check-up list suggests exactly this, and it is the most honest paragraph in the rollout post.
+
+An approval card is a promise that a human was present. Design it, and use it, so the promise stays true.
+
+## What we did not prove
+
+This article did not measure Muse users, because no public data on Muse approval rates, prompt frequency, or card comprehension exists as of December 10, 2026. Anthropic's 93 percent and 84 percent figures are vendor telemetry and internal usage from a coding tool used by programmers, published without a full method, and the five-cards-a-day arithmetic is our illustration built on those numbers, not a Muse statistic. Parasuraman and Manzey's review predates LLM agents by sixteen years; applying its attention mechanism to approval cards is inference, however well the shape fits. The grant-scope menu is sourced from guides re-reading Meta's help pages rather than from Meta's rollout post itself. What stands without those caveats is narrower: Meta's design asks for your tap, the best published evidence says taps degrade with repetition, and scoped, reversible grants are the part of the design that survives that degradation.
+
+*Sources: Meta, "Muse Is Rolling Out to More People Around the World: Muse Does the Work. You Stay in Control," November 24, 2026, updated December 7, 2026, [about.fb.com](https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/); Anthropic, "How we contain Claude across products," [anthropic.com](https://www.anthropic.com/research/how-we-contain-claude); Anthropic, "Making Claude Code safer with sandboxing," [anthropic.com](https://www.anthropic.com/research/claude-code-sandboxing); Parasuraman and Manzey, "Complacency and Bias in Human Use of Automation: An Attentional Integration," Human Factors 52(3), 2010, [pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/21077562/); grant-scope menu via guides re-reading Meta help pages, [agentcomparison.net](https://agentcomparison.net/guides/muse-permissions-and-safety/) and [toolkitbox.net](https://toolkitbox.net/en/articles/meta-muse-agent).*
