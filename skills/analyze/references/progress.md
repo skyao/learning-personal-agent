@@ -10,13 +10,15 @@
 
 **2026-12-06 截止**（用户决定）：产品维度和主题维度都按已做完的状态收尾，不再补资料。还有 19 篇资料没写进产品页，collectedAt 都是 2026-12-05，来自当天后面几轮收集。它们影响 10 个产品：muse 10 篇、claude-duet 6 篇、dots 3 篇、lingguang 2 篇，grok-bot、manus-cue、today、gemini-spark、instinct、workbuddy 各 1 篇。其中 Qiita 三产品对比、ShellBench 12 月版、CNET 买菜实测等几篇已在主题页用过。这些资料留到以后统一处理，在此之前 `--new` 不为 0 属正常，不要据此开会话更新。
 
+**2026-12-13 Muse 增量**（用户要求「分析 Muse 的新资料」，在 12-06 截止之后单独恢复）：114 篇（muse 89、industry 25，collectedAt 12-05 至 12-12）加 4 篇重收（Charm 页 meta.com 版、Forter 活页、MadRobot 四款对照、Toolcolumn），7 组 Sonnet 提取、7 个 general-purpose 子 agent 改折叠稿，主对话改总览，13 页全改。产品形态未变，按增量处理。主要新内容：12-07 欧盟、12-10 韩国台湾香港新西兰海湾挪威等多地同日开放；Messenger、Facebook、CarPlay 入口；12-10 七个商务连接器与 Meta One 专业订阅测试；PSIVal 长周期评测；Sensor Tower 增长停滞与摩根士丹利下载加速两组相反数字；Charm 媒体评测。15 篇读过未引用，记入 uncited。其余产品仍按 12-06 截止的状态，`--new` 不为 0 属正常。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
 
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| muse | 12-05 | 12-03 | 12-04 | 12-05 | 12-05 | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-05 | 12-05 | 12-05 |
+| muse | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 |
 | dots | 12-05 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-03 | 12-03 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
 | claude-duet | 12-05 | 12-03 | 12-03 | 12-05 | 12-03 | 12-03 | — | — | 12-03 | — | 12-05 | — | 12-05 |
 | grok-bot | 12-05 | 12-04 | 12-04 | 12-05 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
@@ -269,6 +271,25 @@
 | 2026-12-06 | landscape | 国内大厂个人智能体（千问Go!、小豆、小微、小元）的官方发布稿与用户实测 | 现有说法都来自 industry 文章转述，如 /docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina、/docs/industry/sources/media/2026-10-21-36kr-agents-blocked；2026-12-06 用户决定暂不纳入跟踪、继续观察（记在 skills/collect-sources/references/tracking.md） |
 | 2026-12-06 | landscape | 平台拦截的一手说明：亚马逊封堵 Muse 的声明与日期（9-20 与 9 月底两种写法）、达美与摩根大通的限制、淘宝拦截 Dots | 现多经智东西、中国新闻周刊、甲子光年转述 |
 | 2026-12-06 | landscape | Poppy 成员名单的一手核对（OpenAI、Anthropic 是否加入），工信部 42 号文原文 | /docs/industry/sources/community/2026-10-06-introducing-personal-agent-protocol 称 OpenAI 为设计伙伴，/docs/industry/sources/media/2026-10-21-36kr-agents-blocked 称「暂未入局」；42 号文只有具体深刻转述 |
+| 2026-12-13 | muse business | 留存判断矛盾：摩根士丹利称与 Facebook 持平，Sensor Tower（经 Adweek）称日活周增速不足 1%；Sensor Tower、摩根士丹利报告的一手文本 | /docs/muse/sources/media/2026-12-07-allthingsmuse-morgan-stanley-downloads、/docs/muse/sources/media/2026-12-11-adweek-muse-growth-stalled |
+| 2026-12-13 | muse business | Meta One 专业方案的档位价格、用量上限与开放市场；「交易费 10 倍以上」只有 TechCrunch 英文转述、无电话会原文 | /docs/muse/sources/media/2026-12-10-muse-adobe-hubspot-integrations、/docs/muse/sources/media/2026-12-09-muse-messenger-facebook |
+| 2026-12-13 | muse connectors | 目录规模无共同口径（Bloomberg「60 多个」、社区统计 143 个、Akkad 称 3,000 多个提交）；3,000 多个提交中上线多少；欧盟无官方伙伴名单 | /docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick、/docs/muse/sources/media/2026-12-10-muse-gulf-launch-arab-news、/docs/muse/sources/community/2026-12-08-muse-eu-no-country-list-no-euro-prices |
+| 2026-12-13 | muse connectors | 12-10 七个商务连接器的写回范围与逐项审批设置；Airtable 上线时间；trivago、ALL Accor 能否在 Muse 内完成预订 | /docs/muse/sources/community/2026-12-12-aihomebuilding-seven-connectors-meta-one、/docs/muse/sources/community/2026-12-12-museexplained-business-connectors-check、/docs/muse/sources/official/2026-12-07-accor-all-accor-muse |
+| 2026-12-13 | muse connectors | 新加坡 OCBC、渣打封堵的一手文件；韩国平台拦截是否专门针对 Muse | /docs/muse/sources/community/2026-12-07-muse-singapore-banks-block-ocbc、/docs/muse/sources/media/2026-12-10-muse-korea-hands-on-asiae |
+| 2026-12-13 | muse reliability | PSIVal 的模型通过率对应不到产品实际使用的模型与算力档，题库与运行日志不公开；MatrAIx 用模拟数据，Muse 受测时的套餐与模型未说明 | /docs/muse/sources/official/2026-12-11-psival-personal-superintelligence-benchmark、/docs/industry/sources/community/2026-12-03-personal-agent-eval-report |
+| 2026-12-13 | muse reliability | 欧盟 12-07 开放后无实测，韩国只有 Korea Times 一篇；Charm 连接与语音稳定性无系统数据；定时任务准时性只有 PC Watch 一次测量 | /docs/muse/sources/media/2026-12-10-korea-times-muse-korea-launch、/docs/muse/sources/media/2026-12-11-verge-muse-charm-review、/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test |
+| 2026-12-13 | muse access-pricing | 欧盟覆盖国家、语言与欧元价无官方说法；香港上线无 Meta 一手稿；市场总数口径不一（30 多国、21 国加欧盟与香港），Meta 无完整名单 | /docs/muse/sources/official/2026-12-07-muse-eu-launch、/docs/muse/sources/community/2026-12-08-muse-eu-no-country-list-no-euro-prices、/docs/muse/sources/community/2026-12-10-muse-korea-nz-hk-gulf-europe |
+| 2026-12-13 | muse access-pricing | 台湾价格三种说法（网页 NT$530/2,700 与 App NT$650/3,300、只列 650/3,300、669/3,299）；加购令牌无官方价目；新西兰升级界面未写币种 | /docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide、/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test、/docs/muse/sources/community/2026-12-10-muse-new-zealand |
+| 2026-12-13 | muse access-pricing | Meta One 专业方案中 Muse 的价格与地区、小企业版是否另收费；Bloomberg 称可「购买更多电话」与帮助页每日固定次数不完全一致 | /docs/muse/sources/community/2026-12-12-museexplained-business-connectors-check、/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick |
+| 2026-12-13 | muse security | Gmail 发信审批卡出现「一律允許此接收者」，与连接器指南「发邮件属敏感写、不能设为始终允许」不一致；日历改写、移动删除邮件是否需审批、如何判定收件箱文字为指令均无规定；审批卡过期规则只有用户报告的约 30 分钟；审批率与每日审批次数 | /docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test、/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test、/docs/muse/sources/community/2026-12-11-aihomebuilding-approval-fatigue |
+| 2026-12-13 | muse security | 小企业版与 Meta One 团队工作区的审批角色与逐项规则；Meta 对新加坡银行封堵的回应 | /docs/muse/sources/community/2026-12-12-aihomebuilding-seven-connectors-meta-one、/docs/muse/sources/community/2026-12-07-muse-singapore-banks-block-ocbc |
+| 2026-12-13 | muse privacy | 「不用私信训练」与 11-16 邮箱帮助页不一致，12-07 全球版控制说明稿未收；欧盟稿只说用户「将能」决定训练、未写默认值；欧盟版数据处理是否不同、挪威以外的欧盟数据保护机构表态；导出文件的实际内容 | /docs/muse/sources/official/2026-12-07-muse-eu-launch、/docs/muse/sources/official/2026-11-16-help-email-addresses、/docs/muse/sources/community/2026-12-05-muse-quitting-what-you-keep |
+| 2026-12-13 | muse channels | Messenger、Facebook 入口无 Meta 一手稿（入口位置、国家、与 Muse 应用的对话与记忆同步）；MC164 称 TechCrunch 写「WhatsApp 明年推出」，库存 TechCrunch 原文无此句；12 月新市场能否用 WhatsApp、Muse Mail、Chrome 扩展无统一官方对照；WhatsApp 新工具上线时间与代发身份标示 | /docs/muse/sources/community/2026-12-10-muse-messenger-facebook-claim-check、/docs/muse/sources/media/2026-12-09-muse-messenger-facebook、/docs/muse/sources/media/2026-12-11-gsmarena-whatsapp-tools-leak |
+| 2026-12-13 | muse continuous-execution | 巡检间隔说法不一（Muse 自述 15 分钟、第三方解析 30 分钟）；批准卡有效期与过期处理；MatrAIx 主动性低于均值与多篇实测「最主动」相反 | /docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test、/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison、/docs/industry/sources/community/2026-12-03-personal-agent-eval-report |
+| 2026-12-13 | muse memory | 「下载你的 Muse 数据」的实际内容（目标、定时任务能否导出）；记忆与新证据冲突时是否先核对；草稿与他人邮件中的文字何时被记成指令 | /docs/muse/sources/community/2026-12-05-muse-quitting-what-you-keep、/docs/industry/sources/community/2026-12-03-personal-agent-eval-report |
+| 2026-12-13 | muse runtime | 虚拟机规格与回收 10 月与 12 月实测不一（2 vCPU、100 GB、空闲几分钟回收 对 4 vCPU、150 GiB、每几小时替换），不明是规格变化还是测量条件不同 | /docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison、/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide |
+| 2026-12-13 | muse models | Charm 语音模型的名称、规模与和 Wonder、Spark 的分工；PSIVal 只公布 Meta 自家模型；台湾社区稿称订阅帮助页写两档都跑 Wonder，库存 11-04 版帮助页无此说法，宜重收 | /docs/muse/sources/community/2026-12-07-muse-charm-model-gap、/docs/muse/sources/official/2026-12-11-psival-personal-superintelligence-benchmark、/docs/muse/sources/official/2026-09-08-help-about-subscriptions |
+| 2026-12-13 | muse devices | CarPlay 无官方公告与国家名单；Mac 应用各市场可用性；美国以外 Charm 高级语音、笔记、电话、短信不可用且无日期；商店规格无拆解核实，无经 Muse 下单 Charm 的买家记录 | /docs/muse/sources/media/2026-12-07-macrumors-muse-carplay、/docs/muse/sources/official/2026-12-07-muse-eu-launch、/docs/muse/sources/media/2026-12-08-muse-charm-review-impress-watch |
 
 ## 分析中发现的资料页问题
 
@@ -470,3 +491,8 @@
 | 2026-12-06 | /docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls | 摘要称 Sensor Tower 数据显示 Muse「在美国首日下载超 73 万」，正文与原文都是上线「头几天」（in the first few days）超过 73 万次，摘要多出「首日」 | 待收集一侧改摘要 |
 | 2026-12-06 | /docs/industry/sources/community/2026-11-18-woyinai-workbuddy-vs-doubao | 内容摘要称「同一提示词和同一模型」横评，正文小说一题两边模型不同（豆包 2.1 Pro 对 Hy4 正式版）、海报一题各用自家最强模型，只有后四题统一模型；摘要宜改为「四项同模型」（主题 reliability 分析中发现） |
 | 2026-12-06 | /docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked | title、linkTitle 与保留理由称「六款」购物智能体，正文与原文排名表只有五行（Muse、Grok、ChatGPT、Instinct、Google），原文无「six」字样 | |
+| 2026-12-13 | /docs/muse/sources/media/2026-12-11-gsmarena-whatsapp-tools-leak | date 为 2026-12-11，但 original.md 页面署的发表日期是「10 December 2026」，页面无 dateNote 说明（12-11 是取文日 collectedAt） | |
+| 2026-12-13 | /docs/muse/sources/media/2026-12-09-muse-messenger-facebook | 摘要与 date 为 12 月 9 日上线并由 Wang 当天宣布，但 TechCrunch 原文写「announced on Monday」（12-09 是周三，周一为 12-07），原文自身日期矛盾，页面无 dateNote 说明 | |
+| 2026-12-13 | /docs/industry/sources/community/2026-12-03-shellbench-december-update | products 列 muse 依据弱：original.md 中 Muse 只出现 2 次，都是榜单里 Muse Wonder Full / 1.0 两个模型名，测的是模型而非 Muse 产品（与 11-24 版同类问题） | |
+| 2026-12-13 | /docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test | products 列 muse 依据弱：original.md 中 Muse 只出现 1 次（一句「与 ChatGPT dots、Meta Muse、Viktor 同题」），无 Muse 内容 | |
+| 2026-12-13 | /docs/muse/sources/official/2026-09-08-help-about-subscriptions | 库存为 11-04 版，未提模型；台湾社区稿（/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide）引同一帮助页称两档都在 Muse Wonder 上运行，帮助页可能已更新，宜重收 | |
