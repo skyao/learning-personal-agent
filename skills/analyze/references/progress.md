@@ -8,6 +8,12 @@
 
 **2026-12-05 第二次更新**：12-05 收进的 7 篇中文 industry 社区文章（亨利笔记、小易拆解、具体深刻、鲸选AI、山泥菌、Alpha Flow、王安江）在一个会话里补进 9 个产品的分析页（改 42 页）；gemini-spark、microsoft-autopilot 没有新事实，记入 uncited。12 个产品 `--new` 均为 0。这批多为转述，一手内容只有鲸选AI 对灵光与 Today 的同题实测和山泥菌的 Instinct、Muse 使用自述；新增的 Enterpret 11-29 样本、WorkBuddy 日活与收入、Grok Bot 周用户数等都只有转引，原文缺口已记入下表。Anthropic「Building always-on agents」（12-05 收、已翻译，products 为空）留给主题维度。遗留：dots 的 channels 页正文、总览「整体架构」段与 Mermaid 图仍按 11-28 前的官方文档写 Teams（多篇官方文档的收录说明记载 11-28 起已删去 Teams），这次只在「不一致的说法」里加了一条，下次改 dots 时整理。
 
+**当前计划（用户 2026-12-13 决定，取代下面 12-06 的「截止」）**：写作停了一周多，先把分析补到最新，再继续写作。顺序：
+
+1. **产品维度**：其余 11 个产品逐个增量更新，一个产品一个会话，做到 `--new` 为 0。本轮以开工当天的 `--new` 为准；分析途中并行收集新收进的资料（collectedAt 晚于开工日）留给下一轮，在报告里说明。2026-12-13 各产品 `--new` 篇数：claude-duet 41、dots 38、grok-bot 27、workbuddy 23、instinct 13、gemini-spark 13、lingguang 8、today 4、microsoft-autopilot 4、manus-cue 4、poke 3（muse 已于 12-13 做完，为 0）。建议从篇数多的做起。每个产品开工前照例 `git pull`，并检查已引用资料的重收（见 SKILL「增量更新」第 1 步）。
+2. **主题维度**：12 个产品都更新完后，13 个主题页（含 landscape）逐个更新，一个主题一个会话。做法：用 `git diff <主题页 analyzedAt 当天的提交>..HEAD -- content/zh-cn/docs/*/analysis/<topic>/ content/zh-cn/docs/*/analysis/_index.md` 看各产品同主题页改了什么，再补读该主题标签下 collectedAt 晚于主题页 analyzedAt 的 industry 资料；只改受影响的对照表、小节和概要，不整页重写。前置任务「概念与演进」主题页（`analysis/concepts/`）也在这一阶段做。
+3. **继续写作**：分析补完后回到 `skills/write-blog/references/series.md`；文章的截止日期写法随之改为本轮的截止日期。
+
 **2026-12-06 截止**（用户决定）：产品维度和主题维度都按已做完的状态收尾，不再补资料。还有 19 篇资料没写进产品页，collectedAt 都是 2026-12-05，来自当天后面几轮收集。它们影响 10 个产品：muse 10 篇、claude-duet 6 篇、dots 3 篇、lingguang 2 篇，grok-bot、manus-cue、today、gemini-spark、instinct、workbuddy 各 1 篇。其中 Qiita 三产品对比、ShellBench 12 月版、CNET 买菜实测等几篇已在主题页用过。这些资料留到以后统一处理，在此之前 `--new` 不为 0 属正常，不要据此开会话更新。
 
 **2026-12-13 Muse 增量**（用户要求「分析 Muse 的新资料」，在 12-06 截止之后单独恢复）：114 篇（muse 89、industry 25，collectedAt 12-05 至 12-12）加 4 篇重收（Charm 页 meta.com 版、Forter 活页、MadRobot 四款对照、Toolcolumn），7 组 Sonnet 提取、7 个 general-purpose 子 agent 改折叠稿，主对话改总览，13 页全改。产品形态未变，按增量处理。主要新内容：12-07 欧盟、12-10 韩国台湾香港新西兰海湾挪威等多地同日开放；Messenger、Facebook、CarPlay 入口；12-10 七个商务连接器与 Meta One 专业订阅测试；PSIVal 长周期评测；Sensor Tower 增长停滞与摩根士丹利下载加速两组相反数字；Charm 媒体评测。15 篇读过未引用，记入 uncited。其余产品仍按 12-06 截止的状态，`--new` 不为 0 属正常。
