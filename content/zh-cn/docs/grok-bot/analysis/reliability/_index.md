@@ -2,22 +2,25 @@
 title: "Grok Bot：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-13
+sourcesUntil: 2026-12-13
 description: >
-  在多家社区和媒体的横向实测中，Grok Bot 在接入工作系统的任务上多次排第一，评价集中在「就是能用」、成品质量高；在订票、地点问答、专家评分基准这类不依赖连接器的测试里处于中游。反复出现的问题是用量上限、多 Bot 长期运行不稳定、编码修复不可靠、默认设置下回复慢，以及官方文档自列的一批连接与例程故障。
+  在多家社区和媒体的横向实测中，Grok Bot 在接入工作系统的任务上多次排第一，评价集中在「就是能用」、成品质量高；在订票、地点问答、专家评分基准这类不依赖连接器的测试里处于中游；12 月的 PersonalAgentEval 模拟评测（50.0%，跟踪产品中第四）和 AI Spotlight 四款同题测试（最难一轮输给 Gemini Tasks）也是如此。反复出现的问题是用量上限、多 Bot 长期运行不稳定、编码修复不可靠、默认设置下回复慢，以及官方文档自列的一批连接与例程故障。
 ---
 
 ## 概要
 
 - 工作类任务的横向实测中，Grok Bot 多次排第一：Pat Simmons 的模拟咖啡公司三项工作全胜（总体 A-），Claire Vo 的九项任务综合第一（93%），Enterpret 的用户帖子统计中「完成任务」「完成设置」两项都排 12 款第一。日常杂事类的 Wired 记分卡上，它不在前两名。
-- 评价最一致的优点是上手简单、成品可用：Claire Vo 在 2026-08 的首测中说它「就是能用」，Top5Apps 把它评为「最适合常规工作交接」。
+- 评价最一致的优点是上手简单、成品可用：Claire Vo 在 2026-08 的首测中说它「就是能用」，Top5Apps 把它评为「最适合重复性工作交接」。
 - 用户反馈最集中的问题是用量上限。Enterpret 统计中它在「为智能体付费」一项垫底；2026-11-01 前后用量被收紧，Musk 确认不是故障（见[开放与价格]({{< relref "/docs/grok-bot/analysis/access-pricing" >}})）。
 - 长期、多 Bot 运行的报告以失败为主：Reddit 用户称 4 个 Bot 做电商上架时基础操作反复出错，6 个 Bot 的团队第一天用掉约 42% 的周额度。这些报告都经中文自媒体转述。
 - 2026-11 的新报告补了两类问题：Bot 说不清自己做过什么（NewCore 报告中，Bot 两次否认自己夜里调用过应用，因为后台轮次不在它的历史里）；主动触发的通知太多（一位用户第一周「差点把它删了」，收紧提示后 82% 的触发保持静默）（[NewCore：无人值守的数据请求]({{< relref "/docs/grok-bot/sources/community/2026-11-17-newcore-unattended-data-requests" >}})、[Timeline：位置触发 Bot]({{< relref "/docs/grok-bot/sources/community/2026-11-21-timeline-grok-bot-symbiosis" >}})）。
 - 官方没有公布完成率或出错率。帮助文档和更新日志公开列出了一批已知问题与修复，包括例程共享速率限制导致运行失败、回合静默结束、文件「悄悄丢失」等。
 - 2026-11 下旬至 12 月初的新一批同题测试把结论分成两半：接入工作账号的只读任务上，Grok Bot 以 25/30 对 16/30 胜过 Claude Duet（作者称「主要是一个连接器分数」）；在旅行订票（7.9 分第三）、PersonalAgentBench（65%，并列第 4）、PlaceBench（73 分，与 Muse、Duet、Instinct 在误差范围内）中处于中游，Dots 在后两项居首（[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})、[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})、[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}})）。
 - 默认设置下回复可能很慢：AgentMsgr 11 月实测未设唤醒方式时 74 分钟才回复，设唤醒链接后降到 8 分钟、1 分 44 秒（[AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})）。
+- 12 月新收的同题对照仍没有改变工作任务领先、其余中游的格局：PersonalAgentEval 在模拟个人世界里给 Grok Bot 的任务完全解决率是 50.0%，低于 Instinct（60.5%）和并列的 Duet、Dots（55.9%）；The AI Spotlight 单人单次的四款测试中，它赢了旅行一轮，最难的开店一轮被评为「失败了」；Sengi 的招聘寻源测试中，它的前 10 名得分排第二，头号人选是全场最好的一位（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})、[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})、[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})）。业務システム.com、Secmunch、NeatRead 等几篇 12 月对照没有实测 Grok Bot，只按公开信息列表。
+- 12 月的新报告补了两类行为：做完一段就停下等用户（Sengi 测试中收到 6 次「Please continue.」，而后台搜索一直在跑）；出了故障会主动说明（Bloomberg 记者称改 Google 密码导致日历连接断开时「Grok Bot 立刻通知了我」）。用量仍是最常见的抱怨：Bloomberg 称它比其他产品更快触及每周上限，Vaul Labs 的作者用最便宜的方案两天就撞到上限（[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。
+- 官方 12-08 至 12-11 的更新日志（v1.9.0 至 v1.11.1）又修了一批报告与实际不符的问题：无法发到 Slack 时不再声称已发送，餐厅预订看到确认后才报告完成，已购买的购物车条目不会被再次购买（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 
 ## 横向实测：工作任务领先，日常任务一般
 
@@ -28,7 +31,7 @@ description: >
 | Wired（Reece Rogers） | 一天五项日常任务，每项 1–5 分，六款同测 | 晨间选题 1、午餐 4、日程冲突 2、度假行程 4、失眠建议 5；最佳整体为 Dots | [Wired 全面对比]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}}) |
 | Claire Vo（ChatPRD） | 九项真实任务，非受控，Claude 依她的记录打分 | 综合第一，报告 93%（Duet 79%）；缩略图、收件箱待办、买鞋胜出 | [ChatPRD 九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}}) |
 | Kunal Ugale（Medium） | 真实收件箱分拣，与 Muse 对比 | 本次占优；与 Muse 同样漏查已发送文件夹 | [收件箱测试]({{< relref "/docs/industry/sources/community/2026-10-29-grokbot-muse-inbox-test" >}}) |
-| Top5Apps | 同账号同任务（订餐、跟进邮件、小额购买、调整日程），加权评分 | 4.4 分第三（Muse 4.6，Instinct 4.5），「最适合常规工作交接」 | [Top5Apps 排名]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
+| Top5Apps | 同账号同任务（订餐、跟进邮件、小额购买、调整日程），加权评分 | 4.4 分第三（Muse 4.6，Instinct 4.5），「最适合重复性工作交接」 | [Top5Apps 排名]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) |
 | Enterpret | 27.7 万条帖子的用户反馈统计，12 款 | 总排名第三（57.9）；「完成任务」「完成设置」第一，「为智能体付费」垫底 | [Enterpret 用户排名]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}}) |
 
 2026-11 下旬至 12 月初收进资料库的五份同题测试（含两份 10 月发表、后来补收的）：
@@ -86,7 +89,7 @@ NewCore 的网关日志记录到两个 Bot 在无人对话时发起的 31 次读
 
 ### 主动触发的噪声
 
-Timeline 的作者把手机位置事件接进 Grok Bot 后，第一周转发每个停留点、配一句宽泛的提示，结果收到 140 词的鸡汤式通知，室内定位漂移时 Bot 还翻出三个月前的笔记，作者「差点把它删了」。改为具体例程的短清单，并要求「不匹配就什么都不输出」后，一周 34 个停留点中 28 个静默（82%）（[Timeline：位置触发 Bot]({{< relref "/docs/grok-bot/sources/community/2026-11-21-timeline-grok-bot-symbiosis" >}})）。同一作者另一篇写道，一次性的监视任务如果不设过期，Bot「会乐于永远轮询下去」（[Timeline：按位置省额度]({{< relref "/docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota" >}})）。
+Timeline 的作者把手机位置事件接进 Grok Bot 后，第一周转发每个停留点、配一句宽泛的提示，结果收到 140 词的鸡汤式通知，室内定位漂移时 Bot 还翻出三个月前的笔记，作者「差点把它删了」。改为具体例程的短清单，并要求停留点不能高置信度匹配任何一条时「什么都不输出」后，一周 34 个停留点中 28 个静默（82%）（[Timeline：位置触发 Bot]({{< relref "/docs/grok-bot/sources/community/2026-11-21-timeline-grok-bot-symbiosis" >}})）。同一作者另一篇写道，一次性的监视任务如果不设过期，Bot「会乐于永远轮询下去」（[Timeline：按位置省额度]({{< relref "/docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota" >}})）。
 
 ### 默认设置下回复慢
 
@@ -118,7 +121,7 @@ AgentMsgr 的作者称每天使用 Grok Bot，2026-11-06 至 11-09 测了回复�
 
 ## 用户反馈：能力强，被上限和管理成本拖累
 
-- 正面评价集中在「能用」：Claire Vo 首测称「GrokBot 最大的优点是它就是能用」，同时认为可控性低，不能选底层模型或深入配置（[Claire Vo 首测]({{< relref "/docs/grok-bot/sources/community/2026-08-18-chatprd-claire-vo-grokbot" >}})）；Top5Apps 转引的早期用户称它是「第一个我会交给从未用过 AI 的人的产品」。
+- 正面评价集中在「能用」：Claire Vo 首测称「GrokBot 最大的优点是它就是能用」，同时认为可控性低，不能选底层模型或深入配置（[Claire Vo 首测]({{< relref "/docs/grok-bot/sources/community/2026-08-18-chatprd-claire-vo-grokbot" >}})）；Top5Apps 转引的早期用户称它是「第一个我会交给从未用过 AI 的人的 AI 产品」。
 - 负面反馈集中在用量：Enterpret 的结论是「任务最强，限制最糟」，Grok Bot 表明「一款有能力的智能体仍可能在上限处流失用户」（[Enterpret 用户排名]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})）。TechCrunch 报道，万圣节周末一些用户发现每周用量在没有使用的情况下被用满，Musk 2026-11-01 确认不是故障，原因是服务成本「相对收入」高得不可持续（[TechCrunch 收紧用量]({{< relref "/docs/grok-bot/sources/media/2026-11-02-techcrunch-throttles-limits" >}})）。Alpha Flow 一文转引 Enterpret 更新到 11-29 的样本：Grok Bot 与 Muse 合占 54.68% 声量，Grok Bot 口碑 0.415，Muse 0.646（[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})）；口碑只计亲身用过者的发言，与早先样本的「好感」指标口径不同。
 - Latent Space 的作者在 beta 期（2026-09-05 发表）用 Cursor Pro+ 账号试了五天。他的结论是 Grok Bot 在软件工程「周边」的工作（产品、设计、销售、内部沟通）表现更好，在深度实现工作里，托管的抽象反而成了限制；没有模型选择器，对上下文和额度消耗的控制手段少；同一个 Bot 里不相关的任务混在一条持续对话里，久了难以判断哪些假设仍然有效（[Latent Space 五天体验]({{< relref "/docs/grok-bot/sources/community/2026-09-05-latent-space-five-days-grok-bot" >}})）。
 - AgentMsgr 统计了 X 上个人用户的帖子：108 条负面或中立评测中，47 条主要抱怨用量或价格，其次是可靠性或 bug（22 条）（[AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})）。UseWhichTool 归纳 2026-08-23 至 10-22 的 X 与 Reddit 帖子，主题依次是每周用量很快用完、验证码与宕机、热情的重度用户，并提醒 X 由 xAI 运营，那里的声音可能偏向 Grok Bot（[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。
@@ -140,7 +143,44 @@ AgentMsgr 的作者称每天使用 Grok Bot，2026-11-06 至 11-09 测了回复�
 - 官方 Team Bot 搭建指南的结论是「你无法一次到位地做出优秀的团队 Bot」，建议先交付小版本、自己试用、尽早建立反馈循环。演示动图里，Bot 模拟一轮对话与边界情况，第一轮 6 个用例通过 4 个（失败的是超出账号上限的过长回复和一条被重复创建的请求），修复后第二轮 6 项全部通过（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。这是厂商演示，不是独立测量。
 - 同一指南记录了一个真实问题：早期用户授权内部 MCP 服务器时常报「无法访问此网站」，实为 VPN 或本地网络问题；写进 /help 技能后，Bot 先检查服务是否正常并把用户转给 IT 支持（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。
 - Latent Space 12-03 的节目页转述 Lauren Tan：她的团队 10 月合并约 11,000 个 PR，她估计其中新功能不到五分之一，大部分投入缺陷修复、打磨、可靠性和速度。她的演讲同时展示了回滚率与应用性能指标，节目页没有列出这些数字（[深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})）。
-- Top5Apps 12-04 的更新版排名与评分未变，Grok Bot 仍是 4.4 分第三（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。
+- Top5Apps 12-04 的更新版排名与评分未变，Grok Bot 仍是 4.4 分第三（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。12-11 版仍未变。
+
+## 2026-12 的同题对照：模拟评测第四，同题测试互有胜负
+
+12-07 至 12-13 收进资料库的对照里，真正让 Grok Bot 动手做题的有三份，另有一份媒体长测只给定性评价：
+
+| 测试方 | 时间与样本 | 各产品结果 | Grok Bot 的情况 | 资料 |
+| --- | --- | --- | --- | --- |
+| PersonalAgentEval（MatrAIx） | 报告截至 12-01、排行榜 12-03 更新，40 个智能体；每个智能体在自己的产品界面里，从同一模拟人物的应用、记录与历史的独立副本出发，全部关键要求满足才算解决；报告未写任务数和每个智能体跑了几次 | PII（任务完全解决率）：Instinct 60.5、Duet 与 Dots 55.9、Grok Bot 50.0、Poke 33.3、Muse 28.9、Gemini Spark 25.7（排行榜数字，报告正文写 34.2）、Today 19.2、Manus Cue 19.1 | 跟踪产品中第四，L3 级；主动性 50.0（40 个的平均 35.2）；领域分旅行 90.1、跨领域 93.1，家居 63.5 与平均 62.2 几乎持平；案例中按实到货扣款、读出院邮件更新药物清单都得 100 分，向无权的临时监护人发送儿童成绩与课表得 0 分 | [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}}) |
+| The AI Spotlight | 12-02 发表；一名测试者，四款各跑一次，三轮任务（黑五礼物、洛杉矶周末游、从零开店），花钱前叫停，主观打分；Dots 未参加 | 礼物轮四款都通过；旅行轮 Grok Bot 胜，Gemini Tasks 被评为「基本和 Grok Bot 一样好，甚至更好」；开店轮 Gemini Tasks 胜；总体首选 Gemini Tasks | 礼物轮「非常满意」，价格、优惠和评价都对得上；旅行轮把 4.4 星的酒店报成 4.5 星、评价数多报几千条；开店轮五项上线检查全部完成，但网站无图、首页展示对手价格，作者总结为能用、定位准、难看，称它在最难一轮「失败了」 | [四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}}) |
+| Sengi | 12-11 发表，测试日期未写；同一高难度招聘职位（欧洲 7 国、6 项必备条件）与同一寻源 skill，交给 Grok Bot、Dots、Muse 与未跟踪的 Viktor；经 Sengi 自家连接器执行，盲评 AI 评委打分 | 前 10 名得分只有 Viktor 高于 Grok Bot | 前 10 名 1 个符合、2 个接近符合、7 个线索，6.3/10 排第二；头号人选来自它自己的论文检索，是整个候选池中最好的一位；引导评分 26/30，主动性 2/5 | [Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}}) |
+| Bloomberg（Natalie Lung） | 12-09 发表，记者近一个月日常使用五款，无评分 | Dots 通用最强，出问题时不总主动告知；Muse、Gemini、Duet 各有所长 | 界面实用、不杂乱；在建议任务上不如 Dots、Duet 主动，但需要帮助时更坦白；比其他产品更快触及每周上限 | [Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}}) |
+
+几份测试的局限都由作者自己写明。The AI Spotlight 在文首说明「请把排名看作一个数据点，而非基准」，并指出 Grok Bot 在测试中心（test hub）环境运行，影响了购物车能否保留。PersonalAgentEval 的 PII 只计完全解决的任务，能力与领域分是类别内平均，报告提醒智能体可能单项得分高而完整完成的任务少；它是模拟环境，不涉及真实账户和真实网站拦截。Sengi 是招聘数据厂商，测试经自家连接器执行，文中多处导流自家服务；作者还自行把 Grok Bot 的主动性改记为 4 或 5 分，称这样它约为 29 分，与 Viktor 持平或领先，这一更正不是评分者做的。
+
+同期还有几篇对照没有实测 Grok Bot：業務システム.com 用同一收件箱实测了 Muse、Dots、Gemini 与 Duet，Grok Bot 只按公开信息列入比较表（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）；Secmunch 的六款对照依据官方页面整理（[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})）；NeatRead 实测了 Duet 与 Muse，Dots 与 Grok Bot 为案头整理（[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})）；维络曲线的中文对照转述 Claire Vo 的 93%，评 Grok Bot「執行力最強，用量最讓人頭痛」（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。
+
+推断：PersonalAgentEval 与此前的 PersonalAgentBench（65%，并列第 4）、PlaceBench 结论相近，Grok Bot 在不接真实工作账号的标准化测试中处于第二梯队，Instinct、Dots、Duet 领先。依据是 [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}}) 与 [六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})、[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}}) 的排名；三者方法和题目都不同，样本也小，只能看作方向一致。
+
+### 做完一段就停下等待
+
+Sengi 测试中，Grok Bot 的习惯是给出状态更新、结束回合、等待。整轮运行约第 15 分钟到 1 小时 20 分之间，测试者发了 6 次「Please continue.」，事后查日志发现每次都有一个搜索轮次在运行，它并没有卡住。它最后一轮等到搜索达到时间上限，没有换一条路径重新发起搜索。作者建议在第一条消息里告诉它一轮接一轮地持续工作，只在必备条件需要决策时才发消息（[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})）。这是厂商的单次测试。
+
+推断：这与 AgentMsgr 报告的默认回复延迟、Vasquez 报告的夜间批准过期是同一类问题，即 Bot 在无人值守时默认偏向等人，而不是继续做。依据是 [Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})、[AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})、[Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})；三者场景不同，频率无从判断。
+
+### 成功案例：长时间无人值守的迁移
+
+paintOS 的 Chris Kiefer 自述，他把客户约 1 GB 的 QuickBooks Desktop 备份交给 Grok Bot，睡前约 30 分钟提示，预先告诉它所有问题的答案都是 yes，并让另一个 Bot 每小时查看一次。Bot 自行在他的 Google Cloud 账户里开了一台约每小时 0.34 美元的虚拟机运行 QuickBooks Desktop，第二天数据已在 HubSpot 且核对无误，作者估算相当于 36 到 40 小时的工作；次日同一流程复用到第二家客户（[过夜迁移 QuickBooks]({{< relref "/docs/grok-bot/sources/community/2026-12-11-paintos-overnight-migration" >}})）。作者说明客户还没开始用 HubSpot，做错了可以重跑，「我不会用同样的方式把真实账簿的钥匙交给它」。发布方是向油漆公司卖 AI 簿记服务的厂商，时间与成本数字都是作者自述。
+
+### 出问题时主动说明
+
+Bloomberg 记者称，改 Google 密码导致 Google Calendar 连接断开时「Grok Bot 立刻通知了我」，它还会说明自己为完成复杂任务正在采取的步骤，并在可能需要更多输入时说明；对照的 Dots 出问题时不总会通知，记者常要追问才知道需要刷新连接（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。这与官方 12 月的修复方向一致：v1.10.0（12-09）起，无法发到 Slack 时 Bot 会说明没有发送任何内容，「而不是声称已发送」，会议后的报告会说明它没有做什么以及原因；v1.10.2（12-10）起，点「支付」而订单未确认后 Bot 不再自行再发一张订单卡片，「已购买过的购物车条目不会被再次购买」；v1.10.0 起餐厅预订看到确认后才报告完成，v1.11.1（12-11）起站点侧网络错误后会重试页面一次（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。这些修复说明此前存在对应问题，没有给出频率。
+
+### 用量与日常使用的新报告
+
+- Vaul Labs 的 Regina Berengolts 两周并行使用 Grok Bot、Duet、Dot 与 Muse，最偏爱 Grok Bot，称需要设置的东西少，但不能为每个智能体选模型、不能设硬性护栏，用最便宜的方案两天就撞到用量上限（[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。
+- 维络曲线转述：11 月有同时跑 50 个 Bot 的用户称同样的工作突然要用掉 4 倍用量，也有人称原本能撑 7 天的 200 美元方案中度使用 14 小时就用完（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。这是二手转述，原帖不在资料库中。
+- 长期使用者的自述偏正面：人蔘 Try Catch 的作者同时用四款助理，称 Grok Bot「最順手」，个人杂事和网站平常的巡检维运几乎都由它负责（[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）；Crumpy 的作者把 Grok Bot 用作 homelab AI 团队的 NOC 已有一阵子（[Grok Bot 与 Duet 配置]({{< relref "/docs/industry/sources/community/2026-12-11-crumpy-grok-bot-duet-setup" >}})）。
 
 ## 资料缺口
 
@@ -150,9 +190,13 @@ AgentMsgr 的作者称每天使用 Grok Bot，2026-11-06 至 11-09 测了回复�
 - 亚马逊拦截的时间、范围与官方回应；Pat Simmons 测试时能进入 Amazon 与之后被拦的先后关系。
 - 不同档位实际能支撑的任务量，与 2026-11 收紧前后的对比。
 - 1.0 前后的对比实测；1.0 发布稿所称「更快、更可靠」的量化依据。
-- 默认设置下的回复延迟是否普遍（目前只有 AgentMsgr 一人四天的测试）；v1.4.0 之前「商店未确认就报告完成」的发生频率。
+- 默认设置下的回复延迟是否普遍（目前只有 AgentMsgr 一人四天的测试）；v1.4.0 之前商店未确认就报告完成、v1.10.0 之前未发出 Slack 消息却称已发送的发生频率。
 - AIMultiple 事实核查一项的人工评分（作者称待人工核查后公布）。
 - Lauren Tan 演讲中的回滚率与应用性能数字（Latent Space 节目页只提到、未列出）。
+- PersonalAgentEval 的任务数、每个智能体的运行次数与评测时间，以及 Grok Bot 在各任务上的完整轨迹（报告只给 PII、类别分和少数案例）。
+- 同一组任务的多次运行或多名测试者复测：The AI Spotlight 是单人单次，Sengi 是单次且未写测试日期。
+- 状态更新后停下等待是否普遍，以及在指令中要求持续工作后是否消失（目前只有 Sengi 一次测试）。
+- 维络曲线转述的 50 个 Bot 用量变 4 倍、200 美元方案 14 小时用完两条用户报告的原帖。
 
 ## 主要资料
 
@@ -208,3 +252,14 @@ AgentMsgr 的作者称每天使用 Grok Bot，2026-11-06 至 11-09 测了回复�
 **2026-12-05 增量（中文社区）**
 
 - [Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})：Enterpret 11-29 样本的口碑（转引）。
+
+**2026-12-13 增量**
+
+- [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})：PersonalAgentEval 模拟评测的 PII、类别分与案例。
+- [四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})：四款三轮同题测试（单人单次）。
+- [Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})：招聘寻源同题测试、停下等待。
+- [Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})：近一个月长测，故障坦白与用量。
+- [过夜迁移 QuickBooks]({{< relref "/docs/grok-bot/sources/community/2026-12-11-paintos-overnight-migration" >}})：过夜迁移的成功案例。
+- [四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})、[Grok Bot 与 Duet 配置]({{< relref "/docs/industry/sources/community/2026-12-11-crumpy-grok-bot-duet-setup" >}})：用量与日常使用的报告。
+- [四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})：未实测 Grok Bot 的对照。
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.9.0 至 v1.11.1 的修复。
