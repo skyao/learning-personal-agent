@@ -1,9 +1,9 @@
 来源：https://help.openai.com/en/articles/20001530-getting-started-with-your-dot
-取文：2026-12-10，直接下载
+取文：2026-12-13，直接下载
 
 Learn how to set up your dot in ChatGPT, connect apps, and manage tasks and controls.
 
-Updated: 11 hours ago
+Updated: 10 hours ago
 
 *Dots are available on ChatGPT Business Standard and Premium seats in supported ChatGPT regions, subject to workspace eligibility requirements.*
 
@@ -113,7 +113,13 @@ For account requirements, help with sign-in, and steps to disconnect, see: [Usin
 
 ### Can I connect my dot to Slack or email?
 
-You can connect your dot to Slack from ChatGPT on desktop. You can also connect your personal email account so your dot can use it for your tasks. At launch, you cannot give your dot its own standalone email address.
+You can connect your dot to Slack from ChatGPT on desktop. You can also connect your personal email account if you want your dot to work with messages in your inbox.  
+  
+On ChatGPT Pro and Business, you can [set up your dot’s own email address](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email) without connecting Gmail or Outlook. Only you can give your dot tasks by email. Your dot can reply to you and anyone you include in **To** or **Cc** without asking you to confirm. Before that reply goes out, Auto-review checks the message and who will receive it.  
+  
+For example, if you copy a customer outside your workspace, your dot can reply to both of you. If the customer replies and copies a colleague, your dot won’t respond to the customer’s message or add the colleague to its replies. For a private reply, forward the thread with only your dot’s address in **To** and leave **Cc** empty. Only you get the reply.  
+  
+Email addresses for dots are rolling out first to ChatGPT Pro and Business, then to Plus. On Enterprise, access depends on your workspace settings. To give your dot its own email address, ask it in chat and follow the prompts. On web or desktop, you can also open **Customize** in your dot’s profile and select **Set up** next to **Email** under **Contact info**. Send tasks to your dot from the email address you use to sign in to the ChatGPT account that owns your dot.
 
 ### Can my dot call me?
 
@@ -174,6 +180,8 @@ To call your dot, open its conversation in the ChatGPT mobile app and select the
 ### Are texts to my dot end-to-end encrypted?
 
 We use [Linq](https://linqapp.com/), a third-party messaging provider, to send and receive texts for your dot. As part of our partnership with Linq, we’ve done extensive security vetting with our frontier models and third-party security firms. Because Linq processes these messages on the way to OpenAI, the conversation is not end-to-end encrypted between you and your dot, even when you use iMessage or RCS.
+
+With RCS, messages between your phone and Linq may also lack end-to-end encryption if a carrier doesn’t support it or encryption hasn’t been established yet.
 
 ### How are my messages protected and stored?
 
