@@ -25,6 +25,8 @@
 **2026-12-13 Claude Duet 增量**：41 篇（开工时 `--new`，pull 后又收进 4 篇 12-13 资料，共 45 篇：duet 23、industry 22，collectedAt 12-05 至 12-13）加 10 篇重收（安全文章、入门帮助、Link 与 Shop Pay 帮助、产品页、推广额度页 12-10 版，Toolcolumn、Top5Apps、MadRobot 四款对照、UseWhichTool）。7 组 Sonnet 提取，6 个 general-purpose 子 agent 改 9 页折叠稿并新写 models、privacy 两页（此前资料不足，12-10 后够了），主对话改总览，11 页全改。主要新内容：12-10 结束研究预览（取消候补、153 国随 Pro/Max/Ultra/Team，EEA、英国、瑞士除外，Team 12-17 默认开启，Enterprise 私有测试）；Mac 应用、浏览器观看与接管、从 Duet 启动 Claude Code 会话；12 月推广额度扩到所有支持国家；Max/Ultra/Team Premium 可切 Fable 5.2；Team 所有者可读 Duet 笔记、删除流程、Compliance API 未纳入；约十份新同题测试与 PersonalAgentEval。形态未变，按增量处理（开放与价格页整页重写）。3 篇记入 uncited。
 **2026-12-13 Gemini Spark 增量**：13 篇新资料（gemini-spark 3 篇、industry 10 篇，collectedAt 12-05 至 12-11）加 3 篇已引用资料的重收（「查找与管理任务」帮助页 12-10 改称 History、UseWhichTool 12-08 版、Toolcolumn 12-11 版）。3 个 Sonnet 子 agent 提取（约 265 条），4 个 general-purpose 子 agent 改 11 页折叠稿，主对话改总览，12 页全改。产品形态未变，按增量处理。主要新内容：12-02 扩大免费是帮助页在 11-30 至 12-02 之间悄悄改写，没有全球公告（Plain AI Daily 逐日存档）；12-03 官方中东北非博客；12 月第三方对开放范围分成「190 国免费」与「六国 / 只随 AI Pro」两派，按日期并列；The AI Spotlight 四款同题实测 Gemini 总体第一（单人单次）；PersonalAgentEval 排行榜 25.7%、正文 34.2，召回零食案例 0/100；Bloomberg 称它第三方连接器最少、只能绑一个账号；任务记忆只给 Pro / Ultra，免费档上下文 32K 对 Pro 100 万 token；12-09 Gemini Minis 是另一个 Workspace 产品。Medium 一文（「Gemini agent」指 Gemini at Work 面向工作的产品）记入 uncited。`--new` 为 0。重收的 UseWhichTool、Toolcolumn 重译后，页面里旧版的三处引语在新正文中已查不到，A 组子 agent 改成了现文措辞；「」检查对引用重收资料的整行（不只 diff）做了一遍。另有 4 处上一轮留下的引语（「航班延误时提议新行程」「Task 不沉淀自己的记忆」「付费也不可用」「光这一点就值了」）在资料中查不到原文，这次没动，下次改相关页时核对。
 
+**2026-12-13 Dots 增量**：43 篇新资料（dots 16 篇、industry 27 篇，collectedAt 12-05 至 12-13，其中 3 篇日文待翻译、读 original.md）加 6 篇已引用资料的重收（帮助中心「开始使用」12-10 与 12-13 版、工作区管理 12-10 版、Wallet 帮助 12-10 版、安全文档与「给你的 dot 发消息」12-08 版、七款套餐对照 12-11 版）。4 组 Sonnet 提取（约 650 条），6 个 general-purpose 子 agent 各改 2 页折叠稿，主对话改总览，13 页全改。产品形态未变，按增量处理：12-08 dot 自有 @dotmail.com 邮箱（先 Pro、Business），12-09 前后外呼商家测试与商家退出，Codex CLI 开发中代码出现 Dot，12-05 手机应用改版给 Dot 独立标签页，Plus 用户实测（用量页显示与 Codex 共用 5 小时与每周额度，与官方「dot 每日上限」说法不同），PersonalAgentEval、PC Watch、日韩中小企业实测等。12-05 遗留的 Teams 问题已整理：channels 页正文、总览架构与 Mermaid 图只写现在的说法，Teams 的变化注明 11-28。写回后对全部 13 页做「」检查，30 条找不到原文，多为旧页留下的概括或重收后措辞变化，改为现文或去掉引号；3 条保留（带省略号、嵌套引号、页面写明的旧译文）。`--new` 剩 3 篇记入 uncited。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
@@ -32,7 +34,7 @@
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | muse | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 |
-| dots | 12-05 | 12-03 | 12-04 | 12-04 | 12-04 | 12-04 | 12-03 | 12-03 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
+| dots | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | claude-duet | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 |
 | grok-bot | 12-05 | 12-04 | 12-04 | 12-05 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
 | manus-cue | 12-10 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-09 | 12-04 | 12-10 | 12-09 | 12-07 |
@@ -321,6 +323,12 @@
 | 2026-12-13 | claude-duet | 12-10 后的多日实测：浏览器接管、Mac computer use、Fable 5.2 对比 Opus 5.5；经邮件和消息联系 Duet、内置密码管理器的上线；Microsoft 365 连接器是否可用 | — |
 | 2026-12-13 | gemini-spark | 12-03 中东北非博客「符合条件的用户」星号脚注的内容；Google 订阅页、帮助页、公告对开放范围的口径何时统一（12 月第三方分成 190 国免费与六国 / 只随 AI Pro 两派） | /docs/gemini-spark/sources/official/2026-12-03-tasks-gemini-mena-free、/docs/gemini-spark/sources/community/2026-12-02-plainaidaily-tasks-free-no-plan、/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan |
 | 2026-12-13 | gemini-spark | 免费档用量上限（32K 上下文、每五小时刷新只见第三方转述）的官方页；Daily Brief 与任务计划的关系；Gemini Minis 与 Task 的关系；PersonalAgentEval 两个总分（25.7 与 34.2）哪个是最终口径 | /docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse、/docs/industry/sources/community/2026-12-03-personal-agent-eval-report |
+| 2026-12-13 | dots | 官方「dot 每日上限」与 Plus 用户用量页所见与 Codex 共用的 5 小时、每周额度的关系；Plus、Pro 每日上限的数字；Enterprise 固定费率的档位与价格 | /docs/dots/sources/community/2026-12-12-dots-plus-small-business-test（待翻译）、/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot |
+| 2026-12-13 | dots | dot 邮箱何时向 Plus 开放、发送上限数字、Enterprise 预览何时结束（MacRumors 称已向 Enterprise 提供，官方称预览期默认关闭） | /docs/dots/sources/official/2026-12-08-relnotes-email-your-dot、/docs/dots/sources/media/2026-12-08-macrumors-dots-email-addresses |
+| 2026-12-13 | dots | 外呼测试的范围、地区、费用，被叫方同意与录音，商家退出如何执行；外呼的一手实测 | /docs/dots/sources/official/2026-12-09-dot-call-business-opt-out、/docs/dots/sources/media/2026-12-09-dots-outbound-calls-test |
+| 2026-12-13 | dots | 云端 VM 规格的官方说明（目前只有 Qiita 用户实测 Kata、9 CPU、9.7 GiB、20 GB /workspace）；快照周期改动的原因与现行天数；闲置停机时间 | /docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison、/docs/dots/sources/official/2026-11-05-docs-dots-security |
+| 2026-12-13 | dots | Astra 6.3 之后 dots 是否更换模型；PersonalAgentEval 测 dots 时的套餐与模型；Sengi 同题盲评中 dots 的分数 | /docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe、/docs/industry/sources/community/2026-12-03-personal-agent-eval-report、/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test |
+| 2026-12-13 | dots | 朝鲜 Biz 称 Dots 与韩国 8 家平台合作的 OpenAI 一侧说明（其中 4 家同在 Muse 韩国合作名单，可能混淆）；Codex CLI 中 Dot 是否正式推出；推送通知送达不稳定的原因 | /docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test、/docs/dots/sources/media/2026-12-09-dots-support-codex-cli、/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications |
 
 ## 分析中发现的资料页问题
 
@@ -551,3 +559,8 @@
 | 2026-12-13 | /docs/industry/sources/community/2026-12-07-medium-ai-agents-run-for-days | products 含 gemini-spark 依据弱：original.md 中 Spark / Tasks 出现 0 次，Gemini 5 次都指 10-08 Gemini at Work 面向工作的「Gemini agent」 | 待收集一侧处理：去掉 gemini-spark |
 | 2026-12-13 | /docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool | 收录说明写「12 月 4 日扩至 190 个国家与地区」，其他资料（9to5Google、FreshSynapse、Plain AI Daily）都是 12-02 | 待收集一侧核对日期 |
 | 2026-12-13 | /docs/gemini-spark/sources/official/2026-12-03-tasks-gemini-mena-free | 原文「Gemini\*」带星号，但存档里没有对应的脚注内容 | 待收集一侧核对原页面是否有脚注并补收 |
+| 2026-12-13 | /docs/dots/sources/community/2026-12-08-dotmail-permission-model | 正文版式损坏：「地址本身」「逐个套餐」等小节标题下无内容，「发送是默认，审查是例外」一段并入引用块并混入表格行与 `:::compare` 标记；original.md 同样缺损，收录说明未提 | 待收集一侧重新抽取或手工还原，或在收录说明写明抽取缺损 |
+| 2026-12-13 | /docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas | 收录说明称已去掉模板残留，index.md 与 original.md 仍有 ` endif; ?` 一行 | 待收集一侧删去 |
+| 2026-12-13 | /docs/dots/sources/official/2026-11-13-help-chatgpt-wallet | dateNote 中 12-01 条结尾「…的快照」与 12-02 条之间缺分隔，粘成「快照2026-12-02 发现…」 | 待收集一侧补句号 |
+| 2026-12-13 | /docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces | 内容摘要仍写「说明 dots 在测试期间及之后的管理设置。dots 访问默认关闭」，12-10 版正文已删去管理员预览期，默认关闭只剩本地计算机访问、自定义规则两项 | 待收集一侧按 12-10 版改写摘要 |
+| 2026-12-13 | /docs/dots/sources/official/2026-11-05-docs-dots-security | dateNote 的 11-28 更新漏记：快照「以五天为周期清除、最长不超过七天」已删去，现文只说快照是短期的（git a9b51920 的 diff 可见） | 待收集一侧补记 |
