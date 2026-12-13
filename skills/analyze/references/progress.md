@@ -23,6 +23,7 @@
 **2026-12-13 Today、Autopilot、Manus Cue、Poke 合并增量**（用户要求：四个产品新资料少，合在一个会话里做）：开工时 `--new` 为 today 4、microsoft-autopilot 4、manus-cue 4、poke 3，去重后 12 篇（6 篇多产品 industry 资料、6 篇单产品资料），另有 3 篇已引用资料重收（Cue App Store 页 12-05 至 12-10 七次变动与 12-09 改名、Autopilot 已知问题页 12-12 新增管理员须加入 Frontier、Today App Store 页 1.30.0）。2 个 Sonnet 子 agent 提取（industry 6 篇一组，单产品 6 篇加重收 3 篇一组，笔记约 53、112 条），主对话直接改页，改了 30 页（today 11、microsoft-autopilot 7、manus-cue 5、poke 7）。主要新内容：Autopilot 第一份微软以外的实测（新西兰 MVP Mark Smith 三篇：OpenClaw 工作区路径与 12 个文件、浏览器到 12-11 仍连不上、两个对话答案不同、管理员在 All agents 与 Purview 都找不到它）；Today 齐俊元 12-06 极客公园对话（三层 Harness、新上线打电话、Post-training 与专用模型、三种商业化、2027 年三项目标）；MatrAIx PersonalAgentEval（Cue 19.1% 为 10 个案例中最低，Today 19.2%、Poke 33.3% 只有排行榜总分）；Poke 补上了此前缺的 Product Hunt 一周评测（2025-09）。四个产品 `--new` 均为 0，没有需要记入 uncited 的资料。做法：小改动直接用「旧文本恰好出现一次」的编辑脚本和一个按小节插入的脚本（概要末尾加条、某小节前插入新节、资料缺口加条、主要资料按「- 社区：」行追加），写 `[[N1]]` 短宏，最后统一原地展开、按页内新引用资料的最晚 collectedAt 改 sourcesUntil；「」检查 105 条里 16 条不在资料中，8 条是引本页小节名，其余为自己加的引号或简体改写，已改。
 
 **2026-12-13 Claude Duet 增量**：41 篇（开工时 `--new`，pull 后又收进 4 篇 12-13 资料，共 45 篇：duet 23、industry 22，collectedAt 12-05 至 12-13）加 10 篇重收（安全文章、入门帮助、Link 与 Shop Pay 帮助、产品页、推广额度页 12-10 版，Toolcolumn、Top5Apps、MadRobot 四款对照、UseWhichTool）。7 组 Sonnet 提取，6 个 general-purpose 子 agent 改 9 页折叠稿并新写 models、privacy 两页（此前资料不足，12-10 后够了），主对话改总览，11 页全改。主要新内容：12-10 结束研究预览（取消候补、153 国随 Pro/Max/Ultra/Team，EEA、英国、瑞士除外，Team 12-17 默认开启，Enterprise 私有测试）；Mac 应用、浏览器观看与接管、从 Duet 启动 Claude Code 会话；12 月推广额度扩到所有支持国家；Max/Ultra/Team Premium 可切 Fable 5.2；Team 所有者可读 Duet 笔记、删除流程、Compliance API 未纳入；约十份新同题测试与 PersonalAgentEval。形态未变，按增量处理（开放与价格页整页重写）。3 篇记入 uncited。
+**2026-12-13 Gemini Spark 增量**：13 篇新资料（gemini-spark 3 篇、industry 10 篇，collectedAt 12-05 至 12-11）加 3 篇已引用资料的重收（「查找与管理任务」帮助页 12-10 改称 History、UseWhichTool 12-08 版、Toolcolumn 12-11 版）。3 个 Sonnet 子 agent 提取（约 265 条），4 个 general-purpose 子 agent 改 11 页折叠稿，主对话改总览，12 页全改。产品形态未变，按增量处理。主要新内容：12-02 扩大免费是帮助页在 11-30 至 12-02 之间悄悄改写，没有全球公告（Plain AI Daily 逐日存档）；12-03 官方中东北非博客；12 月第三方对开放范围分成「190 国免费」与「六国 / 只随 AI Pro」两派，按日期并列；The AI Spotlight 四款同题实测 Gemini 总体第一（单人单次）；PersonalAgentEval 排行榜 25.7%、正文 34.2，召回零食案例 0/100；Bloomberg 称它第三方连接器最少、只能绑一个账号；任务记忆只给 Pro / Ultra，免费档上下文 32K 对 Pro 100 万 token；12-09 Gemini Minis 是另一个 Workspace 产品。Medium 一文（「Gemini agent」指 Gemini at Work 面向工作的产品）记入 uncited。`--new` 为 0。重收的 UseWhichTool、Toolcolumn 重译后，页面里旧版的三处引语在新正文中已查不到，A 组子 agent 改成了现文措辞；「」检查对引用重收资料的整行（不只 diff）做了一遍。另有 4 处上一轮留下的引语（「航班延误时提议新行程」「Task 不沉淀自己的记忆」「付费也不可用」「光这一点就值了」）在资料中查不到原文，这次没动，下次改相关页时核对。
 
 ## 产品维度
 
@@ -37,7 +38,7 @@
 | manus-cue | 12-10 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-09 | 12-04 | 12-10 | 12-09 | 12-07 |
 | lingguang | 12-05 | 12-03 | 12-05 | 12-05 | 12-05 | 12-03 | — | 12-03 | 12-05 | — | 12-03 | 12-03 | 12-05 |
 | today | 12-11 | 12-08 | 12-11 | 12-08 | 12-08 | 12-11 | 12-08 | 12-08 | 12-04 | 12-04 | 12-11 | 12-11 | 12-07 |
-| gemini-spark | 12-04 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-03 | 12-04 | 12-04 | — | 12-04 |
+| gemini-spark | 12-12 | 12-11 | 12-11 | 12-11 | 12-11 | 12-11 | 12-11 | 12-10 | 12-12 | 12-12 | 12-12 | — | 12-12 |
 | instinct | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-05 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
 | workbuddy | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 |
 | microsoft-autopilot | 12-12 | 12-10 | 12-12 | 12-12 | 12-04 | 12-04 | — | 12-04 | 12-09 | 12-04 | 12-12 | 12-04 | 12-12 |
@@ -318,6 +319,8 @@
 | 2026-12-13 | claude-duet | Duet 给 Claude Code 会话发消息是否每次出批准卡（DO16 与帮助页说法不一，实测首次都出卡）；询问减少约三分之一的口径；12-10 官方预告「未来几天分享」的保护设计说明 | /docs/claude-duet/sources/official/2026-12-10-work-new-rhythm-claude-duet |
 | 2026-12-13 | claude-duet | 云端计算机与浏览器虚拟机的官方规格、休眠与回收（只有 Qiita、ComputingForGeeks 的用户观测）；「切换到你的 Chrome」的方式与平台；Windows 入口是否正式支持 | /docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison |
 | 2026-12-13 | claude-duet | 12-10 后的多日实测：浏览器接管、Mac computer use、Fable 5.2 对比 Opus 5.5；经邮件和消息联系 Duet、内置密码管理器的上线；Microsoft 365 连接器是否可用 | — |
+| 2026-12-13 | gemini-spark | 12-03 中东北非博客「符合条件的用户」星号脚注的内容；Google 订阅页、帮助页、公告对开放范围的口径何时统一（12 月第三方分成 190 国免费与六国 / 只随 AI Pro 两派） | /docs/gemini-spark/sources/official/2026-12-03-tasks-gemini-mena-free、/docs/gemini-spark/sources/community/2026-12-02-plainaidaily-tasks-free-no-plan、/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan |
+| 2026-12-13 | gemini-spark | 免费档用量上限（32K 上下文、每五小时刷新只见第三方转述）的官方页；Daily Brief 与任务计划的关系；Gemini Minis 与 Task 的关系；PersonalAgentEval 两个总分（25.7 与 34.2）哪个是最终口径 | /docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse、/docs/industry/sources/community/2026-12-03-personal-agent-eval-report |
 
 ## 分析中发现的资料页问题
 
@@ -544,3 +547,7 @@
 | 2026-12-13 | /docs/today/sources/official/2026-11-26-app-store-listing | 内容摘要的应用大小仍写 117.6 MB（1.29.1），dateNote 记 1.30.0 约 115.3 MB | 待收集一侧处理：摘要的大小随版本更新或去掉 |
 | 2026-12-13 | /docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool | 12-08 修订版内部时点不一致：dateNote 称官方页面核查于 2026-11-21 起、Duet 页核查于 11-26，社区一节仍写「Claude Duet 于 2026 年 10 月 21 日发布，距我们核查仅一天，因此社区讨论还很少」（沿用 10-22 初版说法，未随修订更新） | |
 | 2026-12-13 | /docs/claude-duet/sources/media/2026-10-30-inc-duet-knowing-when-to-stop | 内容摘要写 Muse「在一天内发了 7 次通知、4 次误报，还把门票信息与他妻子的名字混淆」；正文与 original.md 只有「notified me exactly seven times since yesterday that tickets have not gone on sale」，无 4 次误报，也无妻子名字混淆的描述 | |
+| 2026-12-13 | /docs/industry/sources/community/2026-12-03-chatgpt-dots-vs-gemini-tasks-freshsynapse | 与 /docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse 是同一篇原文（sourceUrl 相同），12-06、12-09 各收一次，tags、摘要、译文略有不同 | 待收集一侧处理：保留一篇，另一篇删除或合并 |
+| 2026-12-13 | /docs/industry/sources/community/2026-12-07-medium-ai-agents-run-for-days | products 含 gemini-spark 依据弱：original.md 中 Spark / Tasks 出现 0 次，Gemini 5 次都指 10-08 Gemini at Work 面向工作的「Gemini agent」 | 待收集一侧处理：去掉 gemini-spark |
+| 2026-12-13 | /docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool | 收录说明写「12 月 4 日扩至 190 个国家与地区」，其他资料（9to5Google、FreshSynapse、Plain AI Daily）都是 12-02 | 待收集一侧核对日期 |
+| 2026-12-13 | /docs/gemini-spark/sources/official/2026-12-03-tasks-gemini-mena-free | 原文「Gemini\*」带星号，但存档里没有对应的脚注内容 | 待收集一侧核对原页面是否有脚注并补收 |
