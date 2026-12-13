@@ -19,7 +19,7 @@ PATH = re.compile(r'/docs/[a-z0-9-]+/sources/[a-z]+/[A-Za-z0-9._-]+')
 if mode == 'check':
     for g in sorted(glob.glob(f'{S}/groups/g*.tsv')):
         n = os.path.basename(g)[:-4]; nf = f'{S}/notes/{n}.md'
-        want = [l.split('\t')[0] for l in open(g) if l.startswith('/docs')]
+        want = [l.split('\t')[0].strip() for l in open(g) if l.startswith('/docs')]
         if not os.path.exists(nf): print(n, 'NO NOTES', len(want)); continue
         have = set(m.rstrip('.') for m in PATH.findall(open(nf).read()))
         miss = [w for w in want if w not in have]
