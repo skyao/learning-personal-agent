@@ -3,7 +3,7 @@ title: "Meta Muse：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
 analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+sourcesUntil: 2026-12-14
 description: >
   所有入口都通向同一个「主对话」，用户和 Muse 说话的方式模仿给人发消息。入口从发布时的 App、网页、WhatsApp 三个，到 11 月底扩展到 Mac、Chrome 扩展、实时语音与化身、自有邮箱、商家电话和 Instagram 私信，12 月又进入 CarPlay、Messenger 和 Facebook。Muse 对外沟通有两种身份：用自己的邮箱和电话时是智能体，代发短信、WhatsApp、Messenger 时是用户本人。后一种怎么向对方披露 AI 身份，是本主题最大的问题。
 ---
@@ -12,7 +12,7 @@ description: >
 
 - **一个智能体，多个入口。** 发布时（2026-09-08）的入口是 Muse App、muse.ai 网页和 WhatsApp，三处共用同一个主对话。到 11 月底，又陆续加上 Mac 应用、Chrome 扩展、实时语音与化身、Muse Mail，以及仅限美国付费用户的商家电话。11-24 起，美、加、墨、日、新五国还可以在 Instagram 私信里使用 Muse。设计上的参照是「给另一个人发消息」。12-07 起 iPhone 上的 Muse 可以在 CarPlay 里语音对话，12-09 起进入 Messenger 和 Facebook 的聊天（Wang 在 X 上宣布，Meta Newsroom 没有新闻稿）。
 - **各市场能用的渠道不一样。** 英国稿把 WhatsApp 列为上线渠道，澳大利亚官方稿没有列。日本一开始没有语音、化身和邮箱，邮箱到 11 月中旬才开放。Instagram 私信的五国名单不含英国和澳大利亚。实时语音截至 11-28 只公布了美国的推送。12 月新开放的市场同样各不相同：欧盟上线稿和海湾、挪威的上线报道写了 WhatsApp，韩国官方稿和新西兰、台湾、香港的资料没有写；PC Watch 12-05 在日本按通话按钮只得到连接错误；台湾首波没有实时语音和代拨电话。12-10 至 12-13 的个人实测补上了几处：台湾网页版设置里的「訊息管道」可以接 WhatsApp（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})），另一篇台湾实测也把 WhatsApp 列为可用入口（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）；日本一位作者 12-13 夜在自己的账号上完成了日语语音通话，官方仍没有日本开放公告（[note：Muse Voice 日语实测]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-voice-japanese" >}})）；比利时的 Mac 应用登录报错，更新后提示 Mac 功能在比利时被地区锁定（[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})）。
-- **WhatsApp 入口引来竞争调查。** 英国 CMA 12-09 依《1998 年竞争法》第二章对 Meta 立案，调查它是否一边让 Muse 在 WhatsApp 上突出可得，一边阻止第三方智能体经 WhatsApp 触达用户；CMA 倾向采取临时措施，欧盟委员会已就类似问题采取临时措施。12-14 起 Instinct 等第三方助手在美国、印度和多数国家被移出 WhatsApp，欧洲、巴西、土耳其例外；Muse 是否也受影响，12-11 至 12-13 的报道说法相反，Meta 没有一手说明（[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})、[WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}})）。
+- **WhatsApp 入口引来竞争调查。** 英国 CMA 12-09 依《1998 年竞争法》第二章对 Meta 立案，调查它是否一边让 Muse 在 WhatsApp 上突出可得，一边阻止第三方智能体经 WhatsApp 触达用户；CMA 倾向采取临时措施，欧盟委员会已就类似问题采取临时措施。12-14 起 Instinct 等第三方助手在美国、印度和多数国家被移出 WhatsApp，欧洲、巴西、土耳其例外；Muse 是否也受影响，报道说法相反：CNET 12-11 写封堵「包括 Meta 自家的 Muse」，但没有给出依据；Meta 12-09 经 Bloomberg 称此事「与 Muse 无关，Muse 不使用 WhatsApp 的 Business API」，Notebookcheck 也写 Muse 保留。从现有资料看，CNET 的说法可能有误，但 12-14 当天的实际情况仍没有资料确认（[CNET：WhatsApp 封堵智能体]({{< relref "/docs/industry/sources/media/2026-12-11-cnet-meta-blocking-agents-whatsapp" >}})、[Bloomberg：Muse 不用 Business API]({{< relref "/docs/muse/sources/media/2026-12-09-bloomberg-cma-muse-business-api" >}})、[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})）。
 - **Muse 有了自己对外的身份。** Muse Mail 的 @muse.ai 地址是智能体自己的地址，不连接用户的收件箱，发信前要用户批准。11-10 先向美国、加拿大的付费用户开放，11-20 扩展到所有支持市场，免费档也能用。商家电话的来电显示为 META，社区报告称 Muse 会自报是 AI。
 - **代发消息时，Muse 的身份就是用户本人。** 短信、WhatsApp、Messenger、Marketplace 回复以及社交平台发帖，都以用户的号码或账号发出，对方无从分辨。资料里有过 Marketplace 透露住址、群聊代发内容错误等事件。Meta 没有公布群聊消息是否会标明由智能体发送。
 - **电话功能的透明度最低。** 单价、次数上限、来电号码、开场白是否每次都说明是 AI、商家能否退出，截至 11-14 都没有官方说明。用户报告的开场白前后不一。早期内部测试曾用真人承包商代打，路透社报道后 Meta 撤下了这种做法。
@@ -70,17 +70,20 @@ Muse 与 Meta AI 是两个产品。Meta AI 是已经内置在 WhatsApp、Instagr
 
 **WhatsApp 的突出位置引来竞争调查。** 英国 CMA 12-09 依《1998 年竞争法》第二章立案，调查 Meta 是否在让 Muse「readily accessible and prominently placed on WhatsApp」的同时，阻止第三方 AI 智能体经 WhatsApp 触达用户，包括收回部分智能体原有的接入。CMA 称倾向紧急采取临时措施，要求 Meta 在调查期间恢复此前条款；Meta 发言人经路透社回应，称这一逻辑错误地假定 WhatsApp Business API 是这类聊天机器人的关键分发渠道。欧盟委员会也在调查类似问题，并已采取临时措施。是否违法尚无结论（[英国 CMA 立案调查]({{< relref "/docs/muse/sources/media/2026-12-09-uk-cma-whatsapp-rival-agents" >}})）。
 
-**12-14 第三方助手移出 WhatsApp，Muse 是否受影响说法相反。** 截至 12-13 的资料：
+**12-14 第三方助手移出 WhatsApp，Muse 是否受影响说法相反。** 截至 12-14 收集的资料：
 
 | 资料 | 说法 | 依据 |
 | --- | --- | --- |
 | Notebookcheck（12-13） | 自 12-14 起，Instinct 等第三方 AI 助手在美国、印度和多数国家被移出 WhatsApp，欧洲、巴西、土耳其例外；Meta 对 Engadget 表示「通用型 AI 助手不得使用 WhatsApp Business API」。Meta 自家的 Muse 则保留，并引欧盟上线稿称 Muse「可直接在 WhatsApp 里使用」 | Engadget、Meta Newsroom、CMA（[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})） |
-| CNET（12-11 美东下午 5:27，经 museexplained 转述） | Meta 自 12-14 起阻止 AI 智能体访问 WhatsApp，按该报道的说法包括 Meta 自家的 Muse；Meta 发言人的邮件内容是转述，不是直接引语 | [WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}}) |
+| CNET（12-11 美东下午 5:27，Dashia Milden） | 届时 Meta 将阻止 AI 智能体访问 WhatsApp，「包括 Meta 自家的 Muse」；文中 Meta 发言人的邮件只有一句「通用型 AI 助手不得使用 WhatsApp Business API。」，没有提到 Muse。「包括 Muse」是记者的叙述，文中没有给出依据 | [CNET：WhatsApp 封堵智能体]({{< relref "/docs/industry/sources/media/2026-12-11-cnet-meta-blocking-agents-whatsapp" >}})；此前经 [WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}}) 转引 |
+| Meta 发言人（12-09，Bloomberg 报道，依据 Deccan Chronicle 全文转载） | 回应 CMA 立案：「CMA 没有理由干预 WhatsApp Business API」；「此事与 Muse 无关，Muse 不使用 WhatsApp 的 Business API。」 | [Bloomberg：Muse 不用 Business API]({{< relref "/docs/muse/sources/media/2026-12-09-bloomberg-cma-muse-business-api" >}}) |
 | CMA 12-09 新闻稿（经 museexplained 转述） | Meta 11-23 在英国推出 Muse，对数百万 WhatsApp 用户提供突出而直接的访问，同时撤销并禁止若干竞争智能体的访问 | [WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}})、[英国 CMA 立案调查]({{< relref "/docs/muse/sources/media/2026-12-09-uk-cma-whatsapp-rival-agents" >}}) |
 
 museexplained 12-12 没有找到 Meta 关于 12-14 封堵的一手资料；最接近的是 WhatsApp《使用第三方智能体的服务条款》，最后更新于 2026-08-25，文本不含 12 月的公告，并把 Meta AI 与第三方智能体区别对待。作者提出一种「能同时贴合两份文本的假设」：CNET 讲的是使用 WhatsApp Business API 的通用助手，CMA 讲的是 Muse 的突出位置，而 Muse 可能根本不经过这个 API；作者明确标为可能的读法，不是来源所说，并设了 12-14 的核查（[WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}})）。同一篇核查还记录了 Inside AI 12-12 关于 WhatsApp for Android 2.26.48.74 未发布代码的报道，与上文 GSMArena 的爆料指向同一版本号，未获 Meta 确认（[WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}})、[WhatsApp内Muse工具曝光]({{< relref "/docs/muse/sources/media/2026-12-11-gsmarena-whatsapp-tools-leak" >}})）。
 
-推断：Notebookcheck 与 CMA 都把 Muse 写成留在 WhatsApp 里的一方，CNET 的说法目前是孤证；但 12-14 当天实际发生了什么，截至 12-13 的资料不能回答。
+12-14 补收的 Bloomberg 报道里，Meta 自己的说法与 museexplained 的假设一致：12-14 的限制针对使用 WhatsApp Business API 的通用助手，而 Muse 不经过这个 API。
+
+推断：Meta 的表态、Notebookcheck 与 CMA 都把 Muse 写成留在 WhatsApp 里的一方；CNET「包括 Muse」的说法既没有引语支撑，又与 Meta 的表态相反，可能是记者把限制范围写宽了。这只是根据现有文本作出的判断：Meta 的表态是在 12-09 回应 CMA 时作出的，不是针对 12-14 的公告；12-14 当天 Muse 在 WhatsApp 上是否照常可用，资料仍不能回答。
 
 ## 实时语音与化身
 
@@ -164,7 +167,7 @@ Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能�
 - 巴西等新市场能否用 WhatsApp；英国商家退出 AI 来电的途径；Confidential VM 下语音、电话、邮件的恢复时间。
 - 12 月新市场的渠道没有统一的官方对照：韩国、新西兰、香港能否用 WhatsApp（台湾已有个人实测称设置里可接 WhatsApp，仍无官方说明），Muse Mail 和 Chrome 扩展在这些地区是否开放；台湾实时语音何时推出；日本 12-13 起的日语语音是否全面开放，官方有无公告。
 - Mac 应用在比利时等欧盟国家被地区锁定的范围与原因。
-- 12-14 当天 Muse 在 WhatsApp 上是否受影响；Meta 关于第三方助手移出的一手公告。
+- 12-14 当天及之后 Muse 在 WhatsApp 上是否照常可用（实测或 Meta 确认）；Meta 关于第三方助手移出的一手公告（目前只有发言人经 CNET、Engadget、Bloomberg 的引语）。
 - Messenger、Facebook 入口的 Meta 一手说明：入口位置、国家名单、与 Muse 应用的对话和记忆如何同步。
 - WhatsApp 新工具（代发消息、建群、批量删媒体等）是否上线，代发时如何向对方标明是智能体；CMA 是否采取临时措施，以及对 Muse 在 WhatsApp 上的位置有何影响。
 
@@ -200,6 +203,8 @@ Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能�
 - [Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})、[Muse 平台守卫战]({{< relref "/docs/industry/sources/media/2026-12-10-muse-platform-guard-wars" >}})：韩国、台湾不能代拨电话
 - [WIRED Charm 评测]({{< relref "/docs/muse/sources/media/2026-12-10-wired-muse-charm-review" >}})：Charm 没有 iMessage 集成
 - [WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})：WhatsApp 12-14 移出第三方助手，Muse 保留
+- [CNET：WhatsApp 封堵智能体]({{< relref "/docs/industry/sources/media/2026-12-11-cnet-meta-blocking-agents-whatsapp" >}})：12-14 封堵「包括 Muse」的原始出处
+- [Bloomberg：Muse 不用 Business API]({{< relref "/docs/muse/sources/media/2026-12-09-bloomberg-cma-muse-business-api" >}})：Meta 称 Muse 不使用 WhatsApp Business API
 - [IAB NZ：Muse 新西兰登顶]({{< relref "/docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store" >}})：新西兰行业协会文章中的 WhatsApp、语音与 Spaces
 
 **社区**
