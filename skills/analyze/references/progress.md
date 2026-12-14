@@ -28,6 +28,8 @@
 
 **2026-12-13 Dots 增量**：43 篇新资料（dots 16 篇、industry 27 篇，collectedAt 12-05 至 12-13，其中 3 篇日文待翻译、读 original.md）加 6 篇已引用资料的重收（帮助中心「开始使用」12-10 与 12-13 版、工作区管理 12-10 版、Wallet 帮助 12-10 版、安全文档与「给你的 dot 发消息」12-08 版、七款套餐对照 12-11 版）。4 组 Sonnet 提取（约 650 条），6 个 general-purpose 子 agent 各改 2 页折叠稿，主对话改总览，13 页全改。产品形态未变，按增量处理：12-08 dot 自有 @dotmail.com 邮箱（先 Pro、Business），12-09 前后外呼商家测试与商家退出，Codex CLI 开发中代码出现 Dot，12-05 手机应用改版给 Dot 独立标签页，Plus 用户实测（用量页显示与 Codex 共用 5 小时与每周额度，与官方「dot 每日上限」说法不同），PersonalAgentEval、PC Watch、日韩中小企业实测等。12-05 遗留的 Teams 问题已整理：channels 页正文、总览架构与 Mermaid 图只写现在的说法，Teams 的变化注明 11-28。写回后对全部 13 页做「」检查，30 条找不到原文，多为旧页留下的概括或重收后措辞变化，改为现文或去掉引号；3 条保留（带省略号、嵌套引号、页面写明的旧译文）。`--new` 剩 3 篇记入 uncited。
 
+**2026-12-14 Dots 补核**：`--new` 为 0，已引用资料无重收。12-13 增量时三篇日文实测（/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test、/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test、/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands）尚待翻译，页面只据子 agent 自译的笔记转述；译文入库后由 1 个 general-purpose 子 agent 对照 42 处引用逐条核对，改 11 页 28 处：9 处转述有误（交货期、Dotmail 开始日并非专指日本、台账、Gmail 与日历权限设置、记忆「有时也会反映到」、审批界面英文的出处等），去掉 12 处「未翻译」说明，新增 12 条逐字引语；runtime 页把四款实测误称「案头整理」一句改写。教训：待翻译资料据自译笔记写的转述错误率不低（42 处中 9 处），译文入库后值得补核一次。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
