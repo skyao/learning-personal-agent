@@ -2,23 +2,23 @@
 title: "Instinct：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
-  Instinct 不做独立 App，入口是 iMessage、WhatsApp、短信、电话和邮件，另有网页工作区；它有自己的 iPhone、WhatsApp 账号和邮箱，以自己的身份对外联系；10 月起可进群聊、与他人的 Instinct 协作。纯消息形态在评测中两极分化，WhatsApp 渠道还握在竞争对手 Meta 手里。
+  Instinct 起初不做独立 App，入口是 iMessage、WhatsApp、短信、电话和邮件，另有网页工作区；2026-12-09 起经 RCS 进入美国的 Google Messages，12-10 发布 Android 应用（iOS 早期访问）并扩展到 Signal、Telegram，官网 12-11 改版随之列出多渠道与应用。它有自己的 iPhone、WhatsApp 账号和邮箱，以自己的身份对外联系；10 月起可进群聊、与他人的 Instinct 协作。纯消息形态在评测中两极分化；12-14 起 Meta 在欧洲、巴西、土耳其以外停掉它的 WhatsApp 渠道，以色列竞争管理局拟申请临时禁令。
 ---
 
 ## 概要
 
-- **消息应用就是界面。** 官网称「没有新的界面」，用户通过 iMessage、WhatsApp、短信、电话和邮件联系它；另有网页工作区（app.instinct.com）管理连接与设置。各资料对渠道的列法不一，有的提到 Mac 应用或「自己的应用」，有的称「完全没有应用」。
+- **消息应用仍是主界面，12 月起加上自有应用。** 改版前的官网主打没有新界面，用户通过 iMessage、WhatsApp、短信、电话和邮件联系它，另有网页工作区（app.instinct.com）管理连接与设置。12-09 起经 RCS for Business 进入美国的 Google Messages；12-10 发布首个 Android 独立应用，iOS 版为早期访问，并宣布与 Google、Telegram、Signal 的分发合作；12-11 改版的官网列出短信、电话、Signal、Telegram、RCS 与 iOS、Android 应用。Telegram 在 12 月以前只有一篇社区文章提到，Engadget 12-10 称此前已可用；Mac 应用仍只有一篇资料提到。
 - **智能体有自己的身份。** 创始人称 Instinct 背后是一台 iPhone，它有 WhatsApp 账号和邮箱地址；2026-09 起发放专属邮箱，用于注册账号、联系商家；Concierge 电话代办 09-16 起分批开放。
 - **从一对一走向多人。** 「可信网络」让用户的 Instinct 与家人、同事的 Instinct 协作；群聊 10-05 进入早期访问，据官方帖 10-27 起 iMessage 群聊向全部用户开放，群组有自己的 Instinct，不接触成员的个人数据。
 - **对话即审批。** 没有弹窗式的审批界面，用户在消息里回复什么，它就据此行动；这让界面极简，也让用户看不清它在做什么。
-- **评价两极，渠道受制于人。** The Verge、Android Authority 称赞它像真人一样回消息；WIRED 称纯短信是「无法接受的缺陷」，Business Insider 嫌订一份沙拉要 9 条短信。WhatsApp 属于 Meta，11-01 它曾在 WhatsApp 上停止回复，创始人称是付款配置错误。ANTI/HYPE 12-04 用巴西号码确认它已能在 WhatsApp 上用葡萄牙语对话，Instinct 没有说明接入 WhatsApp 用的是哪种技术渠道。
+- **评价两极，渠道受制于人。** The Verge、Android Authority 称赞它像真人一样回消息；WIRED 称纯短信是「无法接受的缺陷」，Business Insider 嫌订一份沙拉要 9 条短信。WhatsApp 属于 Meta，11-01 它曾在 WhatsApp 上停止回复，创始人称是付款配置错误。12-10 Shinn 宣布 12-14 起 Meta 限制个人助手使用 WhatsApp，Instinct 只在欧洲、巴西和土耳其保留这一渠道；Meta 称通用 AI 助手不得使用 WhatsApp Business API。以色列竞争管理局 12-13 确认拟申请临时禁令，英国 CMA 12-09 已对 Meta 立案调查；截至 12-13 的资料，两者都没有结果。Shinn 称换渠道时记忆、已连接账号和进行中的任务随用户迁移，资料中没有迁移的实测。
 
-## 没有独立 App：用户从哪里找到它
+## 从「没有新界面」到多渠道加自有应用
 
-官网的说法是「没有新的界面。你可以给它发短信或打电话」；2026-11-28 首页底部的三个入口换成一个「Text Instinct」，指向网页工作区的登录页（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。创始人在 12-02 的访谈中描述得更具体：它有一部手机，因为是 iPhone，所以能用 iMessage 给用户发短信；它有一个 WhatsApp 账号；想发邮件也可以，因为它有邮箱地址；「它不是一个超级 App」（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
+改版前的官网以没有新界面为主打说法：Top5Apps 称 Instinct 的推介浓缩在主页的这一句话里（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），Assistant Analysis 9 月也转述公司称没有新的界面（[Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})）。2026-11-28 首页底部的三个入口换成一个「Text Instinct」，指向网页工作区的登录页。2026-12-11 发现首页整体改版：「无论你在哪里都可以使用它」一节写「给它发短信或打电话，就像对朋友一样。Instinct 还可以在 Signal、Telegram 和 RCS 上使用，或者你可以下载 iOS 和 Android 应用」，这是官网首次提到应用，但没有区分 Android 已发布、iOS 仍是早期访问；入口仍是指向登录页的「Text Instinct」（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。改版前，创始人在 12-02 的访谈中这样描述：它有一部手机，因为是 iPhone，所以能用 iMessage 给用户发短信；它有一个 WhatsApp 账号；想发邮件也可以，因为它有邮箱地址；「它不是一个超级 App」（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
 各资料列出的渠道：
 
@@ -30,12 +30,35 @@ description: >
 | [Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}}) | 2026-10-17 | WhatsApp、iMessage 以及「自己的应用」 |
 | [Poke 替代品对照]({{< relref "/docs/industry/sources/community/2026-11-25-poke-alternatives-ai-assistants-text" >}}) | 2026-11-25 | 短信和电话 |
 | [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) | 2026-11-24 | WhatsApp、iMessage 或 Telegram |
-| [5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) | 2026-12-04 更新 | 「完全没有应用」，通过 iMessage、WhatsApp 与电话工作 |
+| [5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}}) | 2026-12-11 更新 | 「根本没有应用」，通过 iMessage、WhatsApp 和电话运作 |
 | [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}}) | 2026-12-04 | 据官网：WhatsApp、iMessage、SMS 或电话，无需安装；编辑部实测 WhatsApp |
+| [Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}}) | 2026-10-27 | WhatsApp、短信、iMessage，或产品给的邮件地址；网页应用是管理面板 |
+| [Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}}) | 2026-12-02 | 「无界面，iMessage / WhatsApp / 电话」，无 App |
+| [Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}}) | 2026-12-08 | 通过 WhatsApp 和 iMessage，不需另外下载应用 |
+| [Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}}) | 2026-12-10 | 此前经 iMessage、Telegram、WhatsApp；新发布 Android 应用，iOS 早期访问，经 RCS 接入 Google Messages |
+| [官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}}) | 2026-12-11 版 | 短信、电话、Signal、Telegram、RCS，iOS 与 Android 应用 |
 
-iMessage、WhatsApp、电话三项是各资料的共同部分，邮件与网页工作区有官方或实测出处（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})、[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})、[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。Mac 应用、「自己的应用」、Telegram 各只有一篇资料提到，其中 Telegram 仅 [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 一文这样写，库中其他资料都没有这一说法；这些说法与官网「没有新的界面」的表述如何对应，资料无法判断。所谓「自己的应用」可能指网页工作区，这是推断。
+12 月以前，iMessage、WhatsApp、电话三项是各资料的共同部分，邮件与网页工作区有官方或实测出处（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})、[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})、[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。网页工作区在 9 月的登录方式是在 app.instinct.co 输入短信验证码（[Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})）；Personal Agent Bench 检查的账户上，网页应用是管理面板，其中的聊天路由在功能标志层面被关闭（[Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})）。
 
-手机应用的线索：ANTI/HYPE 称 12-01 修订的隐私政策描述了一个带 Face ID 的手机应用、Vault 与设置菜单，但 12-04 美国与巴西的 App Store 上都没有 Spear Street 的应用，名为 Instinct 的应用都属于其他公司，公司没有说明发布时间（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
+Telegram 的说法前后不一。11 月以前只有 [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}}) 一文写 Telegram；12-10 Engadget 称 Instinct「直到不久前还只能通过 iMessage、Telegram 和 WhatsApp 这类聊天应用使用」，所附截图显示 Instinct 界面把 WhatsApp、Telegram、Signal 列为消息渠道选项（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})），Android Authority 也称网页工作区的 Contact Instinct 区域列出这三者（[Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})）；Bloomberg 与 Sources 同日则把 Signal、Telegram 写成正在扩展或新宣布的分发合作（[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})、[Noah Shinn 谈应用与 Google 合作]({{< relref "/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google" >}})），Ctech 写公司「已将可用范围扩展到 Signal 和 Telegram」（[以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})）。资料无法确定 Telegram 何时开通。Mac 应用仍只有 [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}}) 一篇提到。[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}}) 10 月所说「自己的应用」可能指网页工作区，这是推断；[Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}}) 记录的网页应用不能直接聊天，与这一推断不完全相符。
+
+Top5Apps 12-11 更新的版本仍写 Instinct「根本没有应用」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），这一版晚于 12-10 的应用发布，Instinct 一节没有随之更新。
+
+## 12 月的渠道扩张：Google Messages、Android 应用、Signal 与 Telegram
+
+| 日期 | 事件 | 资料 |
+| --- | --- | --- |
+| 2026-12-01 | 修订后的隐私政策描述带 Face ID 的手机应用、Vault 与设置菜单；12-04 美国与巴西 App Store 均无 Spear Street 的应用 | [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}}) |
+| 2026-12-09 | Shinn 在 X 上宣布与 Google 合作，经 RCS for Business 进入 Google Messages：美国已上线，全球「即将到来」，无需下载 | [Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}}) |
+| 2026-12-10 | 发布首个 Android 独立应用，iOS 版为「早期访问」 | [Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}}) |
+| 2026-12-10 | 宣布与 Google、Telegram、Signal 的分发合作，发布面向 iOS 与 Android 的移动应用 | [Noah Shinn 谈应用与 Google 合作]({{< relref "/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google" >}}) |
+| 2026-12-11 | 官网改版，列出 Signal、Telegram、RCS 与 iOS、Android 应用 | [官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}}) |
+
+Shinn 宣布 Google 合作时称「你应该能在你已经在沟通的地方使用你的个人 AI」，Instinct 现在可在 iPhone 和 Android 的默认短信应用里使用，美国用户每天在 Google Messages 发送 10 亿条以上消息（[Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})，引其 X 帖子）。据 Android Authority 的说明，在 Google Messages 里开始使用要先从网页工作区的 Contact Instinct 区域发起对话，很可能须先有 Instinct 账号；目前不清楚 Instinct 能否访问它自己对话之外的其他 Google Messages 会话。同文指出 OpenAI 10 月已把 ChatGPT Dots 带到 Google Messages，Google 的 Gemini Channels 同样依靠 RCS Business Messaging（[Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})）。Bloomberg 的节选把这次扩张概括为 Instinct「首次扩张到自己的独立应用」，同时可在 Google 的 Android 短信程序内运行（[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})）。
+
+跨渠道的连续性是官方的说法：Shinn 称「无论你在哪里用它，都是同一个 Instinct——你的记忆、已连接账号和任务都随你而来」（[Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})）。印度用户 Haroon 记录 Instinct 告诉他记忆、已关联账号和进行中的任务会随他转到 RCS、Signal、Telegram 或新应用，但「我还没有实测过这次迁移」（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。
+
+推断：12-01 隐私政策描述的手机应用（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）可能就是 12-10 发布的 Android 应用与 iOS 早期访问版，资料没有直接说明两者的关系。
 
 创始人称超过 50% 的核心流量不在 iMessage 上，渠道「只是水管」，护城河是端到端执行能力与用户信任；他还说相当比例的极客用户纯用语音交互，他自己把 Instinct 绑在 iPhone 的 Action Button 上，并设想用 AirPods 做常开的近场音频（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。这些是创始人自述。數位時代在台湾的实测记录了语音转文字的错误，「10月」被听成「4月」，「箱根」被听成「申根」，它在日期处会先停下确认（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。
 
@@ -80,33 +103,42 @@ iMessage、WhatsApp、电话三项是各资料的共同部分，邮件与网页�
 | [特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}}) | 投资人 Puranik 称只有消息入口限制了自己的使用，四款里用得最少；但在只能发消息的航班上 WhatsApp 派上了用场 |
 | [明义价值观：穿透 AI 产业链]({{< relref "/docs/industry/sources/community/2026-10-31-mingyi-personal-agent-industry-chain" >}}) | 不做 App 说得通，也可能是资源有限的取舍；Muse 常用的富媒体卡片它做不了 |
 
-国内的综述多把这一形态当作 Instinct 的核心差异：潮涌AI 称「没有 App，短信、iMessage、WhatsApp、电话就是全部界面」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），飞雪谈AI 称它不需要下载 App、像联系真人一样沟通（[飞雪谈AI：对比分析与趋势]({{< relref "/docs/industry/sources/community/2026-10-16-feixue-personal-agent-comparison" >}})），生活有变量称它试图在用户决定打开哪个服务之前「先接到那一句要求」（[生活有变量：大厂的防守战]({{< relref "/docs/industry/sources/community/2026-10-30-shenghuoyoubianliang-big-tech-defense" >}})）。
+国内的综述多把这一形态当作 Instinct 的核心差异：潮涌AI 称「没有App，短信、iMessage、WhatsApp、电话就是全部界面」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），飞雪谈AI 称它不需要下载 App、像联系真人一样沟通（[飞雪谈AI：对比分析与趋势]({{< relref "/docs/industry/sources/community/2026-10-16-feixue-personal-agent-comparison" >}})），生活有变量称它试图在用户决定打开哪个服务之前「先接到那一句要求」（[生活有变量：大厂的防守战]({{< relref "/docs/industry/sources/community/2026-10-30-shenghuoyoubianliang-big-tech-defense" >}})）。
 
-## WhatsApp 渠道的依赖
+## WhatsApp 渠道：依赖与 12-14 下线
 
 WhatsApp 属于 Meta，而 Meta 的 Muse 是 Instinct 的直接竞争者。一篇社区文章整理了相关背景：Meta 禁止通用聊天机器人使用 WhatsApp Business API 的规定于 2026-01-15 生效，3 月在意大利、巴西等地的监管压力下改为按消息收费，2026-06-09 欧盟委员会以临时措施要求 Meta 在欧洲经济区为竞争对手的 AI 助手恢复免费接入，Meta 已上诉（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-同文记录：2026-11-01 Instinct 在 WhatsApp 上停止回复，智能体告诉用户是 WhatsApp Business 账号的账单问题，创始人称是一处配置错误中断了向一家服务提供商的付款；同期有用户报告注册 Instinct 后 WhatsApp 账号被封，两件事的关联未确认，Meta 未置评（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。ANTI/HYPE 的时间线写法是：11-01 至 02 Instinct 停止在 WhatsApp 上发消息、只用表情回应，Shinn 11-02 称一个配置错误中断了向供应商的付款，服务已恢复（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
+同文记录：2026-11-01 Instinct 在 WhatsApp 上停止回复，智能体告诉用户是 WhatsApp Business 账号的账单问题，创始人称是一处配置错误中断了向一家服务提供商的付款；同期有用户报告注册 Instinct 后 WhatsApp 账号被封，两件事的关联未确认，Meta 未置评（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。ANTI/HYPE 的时间线写法是：11-01 至 02 Instinct 停止在 WhatsApp 上发消息、只用表情回应，Shinn 11-02 称一个配置错误中断了向供应商的付款，服务已恢复（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。Haroon 转述 OfficeChai，故障期间 Instinct 能收不能发，有用户只收到表情回应，其他人改从邮件或 iMessage 得到回答；他用 WhatsApp Business Platform 的两条规则解释这类故障与限制：自 2025-07-01 起 Meta 只对商家发给用户的消息按条收费，商家只能在用户最后一条消息后 24 小时内发自由格式消息，之后只能用预先批准的模板，主动提醒会撞上这条规则；Meta 错误列表中的 131042 对应付款方式出错，但他不知道 Instinct 实际看到的是哪个错误（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。
 
 巴西的情况说明了这层依赖。ANTI/HYPE 12-04 用巴西号码注册，Instinct 在 WhatsApp 上以一个人的口吻用葡萄牙语对话；同文梳理的背景是：Meta 2026-01-15 禁止通用助手进入面向企业的 WhatsApp 平台，ChatGPT 随之退出；巴西反垄断机构 Cade 采取预防性措施后，Meta 文档自 3-11 起把巴西列为已开放市场并按消息收费，Cade 4 月认定这违反了该措施；Instinct 没有说明自己用哪个技术渠道接入 WhatsApp（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
 
-推断：iMessage 一侧依赖的是一台 iPhone 账号（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})），WhatsApp 一侧依赖 Business 账号与 Meta 的政策，两条主渠道都不在 Instinct 自己手里。创始人「渠道只是水管」的说法（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）可以理解为对这一风险的回应，但资料里没有 Instinct 关于渠道备份或迁移的具体说明。
+**12-14 起只在欧洲、巴西、土耳其保留。** Shinn 12-10 在 X 上写「12 月 14 日，Meta 将限制个人助手使用 WhatsApp 的方式」，Instinct 将在欧洲、巴西和土耳其继续在 WhatsApp 上可用；Meta 发言人对 Engadget 称「通用 AI 助手不允许使用 WhatsApp Business API」，没有解释为何部分国家不受限（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})）。Notebookcheck 的综述写明美国、印度和多数其他国家停用，三地例外是因为当地监管机构已经介入；规则本身 2026-01-15 已生效，欧盟委员会 6 月命令 Meta 在反垄断调查结束前恢复竞争对手通用助手的免费接入，Meta 8-07 在欧盟普通法院提出异议（案件 T-521/26），裁决前欧洲经济区的接入保持开放；Meta 自家的 Muse 保留在 WhatsApp 上，12-07 起在欧盟开放；巴黎初创 Twin 称 12-05 收到 Meta 30 天内退出多数地区的通知（[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})）。Haroon 在印度经 WhatsApp 用了六周，记录 Meta 将于 12-14 在印度把 Instinct 从 WhatsApp 上切断（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。
+
+Shinn 在同一帖子里称用户可在其他任一渠道继续使用，记忆、已连接账号和进行中的任务随之迁移，并为中断道歉（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})）。据 Notebookcheck 转述 TechCrunch，欧洲以外的用户转往 Signal、Telegram、Android 应用，美国另有 RCS，iPhone 应用仍是早期访问；欧盟的命令只是临时的，文章建议欧洲用户在第二个应用里也设置一份作备份（[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})）。
+
+**监管的反应。** 以色列竞争管理局 12-13 确认拟向法院申请临时禁令，阻止 Meta 在 WhatsApp 上关掉 Instinct，申请预计在 12-14 限制生效前提交；Ctech 称这一限制将把 Instinct 从以色列和多数其他市场的 WhatsApp 上移除，法院若批准，以色列将与欧盟、巴西、土耳其一样保住竞品智能体的接入。管理局的担忧是 Meta 一边限制竞品，一边让 Muse 在平台上随时可用。英国 CMA 12-09 立案调查 Meta 是否滥用支配地位，正考虑临时措施，要求 Meta 在调查期间维持此前对竞品智能体适用的条款，尚未认定违法；CMA 称 Muse 11-23 在英国上线（[以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})）。Meta 的立场是 WhatsApp 不是消费者触达竞品 AI 服务的必经之路（[以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})），并称英国监管机构「错误地假定 WhatsApp Business API 是这些聊天机器人的关键分发渠道」（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})）。截至 12-13 的资料，以色列法院尚未裁定，CMA 尚未作出临时措施决定。
+
+推断：iMessage 一侧依赖的是一台 iPhone 账号（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})），WhatsApp 一侧依赖 Business 账号与 Meta 的政策，两条主渠道都不在 Instinct 自己手里。12-09 的 Google Messages 合作与 12-10 的 Android 应用、Signal、Telegram 扩张，与 WhatsApp 下线的公告在同一周，可以看作对这层依赖的应对；创始人 9 月「渠道永远只是水管」的说法（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）与 12 月记忆、账号、任务跨渠道迁移的表述一致。Haroon 从开发者角度提出同样的主张：用户身份存在智能体自己的系统里，「新渠道是一个新适配器，不是一个新智能体」（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。资料中仍没有迁移的实测。
 
 ## 资料缺口
 
-- 官方的渠道清单：Mac 应用、Telegram、网页工作区各自的功能与开放状态。
+- Mac 应用是否存在（仅 [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}}) 提到，12-11 版官网只列 iOS 与 Android 应用）；网页工作区能否直接对话；Telegram 的开通时间。
 - 智能体电话号码的形态（专属号码、能否接听来电），Concierge 是否已向全部用户开放。
-- 各渠道的地区限制与费用，WhatsApp 与 iMessage 用户的比例；WhatsApp 接入走的是哪种技术渠道。
-- 12-01 隐私政策描述的手机应用（Face ID、Vault、设置菜单）何时发布，与网页工作区、Mac 应用的关系。
+- 各渠道的用户比例，12-14 后受影响的 WhatsApp 用户有多少、迁往哪里；Signal、Telegram、Android 应用有无地区限制。Meta 的声明表明 WhatsApp 接入走 Business API，巴西等地的具体接入方式没有官方说明。
+- 换渠道后记忆、已连接账号与进行中任务是否真的随用户迁移（只有官方说法，无实测）。
+- Google Messages 在美国以外的上线时间，Instinct 能否读取其他 Google Messages 会话。
+- iOS 应用何时结束早期访问；Android 应用是否也需邀请、在哪些地区可下载；两者与 12-01 隐私政策描述的手机应用（Face ID、Vault、设置菜单）及网页工作区的关系。
+- 以色列临时禁令申请的裁定、英国 CMA 是否采取临时措施、欧盟普通法院 T-521/26 案的结果。
 - 11-01 WhatsApp 中断的官方说明，以及注册后 WhatsApp 账号被封的报告是否属实。
-- 群聊在 WhatsApp 上是否可用（官方帖只写 iMessage 群聊）。
+- 群聊在 WhatsApp、Signal、Telegram、RCS 上是否可用（官方帖只写 iMessage 群聊）。
 - 代发邮件落款是否可关闭。
 
 ## 主要资料
 
 **官方**
 
-- [官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})：「没有新的界面」与网页工作区入口。
+- [官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})：11-28 的「Text Instinct」入口，12-11 改版列出 Signal、Telegram、RCS 与 iOS、Android 应用。
 - [群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})：iMessage 群聊全面开放与群组 Instinct 的数据边界。
 
 **媒体**
@@ -119,6 +151,12 @@ WhatsApp 属于 Meta，而 Meta 的 Muse 是 Instinct 的直接竞争者。一�
 - [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})、[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})、[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})、[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})：纯消息形态的不同评价。
 - [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})：渠道列法（含 Mac 应用）与确认习惯。
 - [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})：巴西 WhatsApp 葡语实测、WhatsApp 接入的监管背景、11-01 中断的时间线、隐私政策提到的手机应用尚未上架。
+- [Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})：经 RCS 进入美国 Google Messages，跨渠道连续性的说法，Contact Instinct 区域列出的渠道。
+- [Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})：12-14 起 WhatsApp 只保留欧洲、巴西、土耳其，Meta 声明，Android 应用与 iOS 早期访问。
+- [以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})：以色列竞争管理局拟申请临时禁令，英国 CMA 调查，Meta 立场。
+- [Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})、[Noah Shinn 谈应用与 Google 合作]({{< relref "/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google" >}})：Bloomberg、Sources 节选，自有应用与 Google、Telegram、Signal 分发合作。
+- [WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})：WhatsApp 下线竞品智能体的综述：欧盟命令与上诉、Muse 保留、Twin 收到通知、迁移去向。
+- [Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}})：Jefferies 在印度经 WhatsApp 实测时的渠道描述。
 
 **社区**
 
@@ -129,3 +167,7 @@ WhatsApp 属于 Meta，而 Meta 的 Muse 是 Instinct 的直接竞争者。一�
 - [AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})：自有邮箱与电话的实测。
 - [特工宇宙：投资人用四款 Agent]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})：投资人使用体验。
 - [山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})：中文用户借两人互联的 Instinct 打听同事近况。
+- [Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})：印度 WhatsApp 用户六周长测，WhatsApp Business 平台规则与 11-01 故障，「渠道是一根管道」的主张。
+- [Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})、[Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})：网页应用是管理面板、9 月的登录方式与改版前官网的说法。
+- [5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})：改版前官网的主打说法，12-11 版仍称没有应用。
+- [Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})：12-02 对照表中的渠道列法。
