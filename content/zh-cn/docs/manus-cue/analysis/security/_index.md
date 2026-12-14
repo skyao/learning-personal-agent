@@ -21,7 +21,7 @@ description: >
 
 发布文称智能体「在你设定的预算内付款」（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。应用商店介绍称经用户批准后购买付款，扫码点单时付款由用户确认（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})）。xiangxiang103 截到的钱包弹窗列了三条：每一笔开销都需要用户批准；Cue 绝不存储支付凭证；Cue 仅负责支付，订单、交付、退款由商家管理（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。钱包通过 Stripe Link 授权，见[连接器](../connectors/)。innovaTopia 11-27 截到的钱包页写着同样的承诺：全部支出需本人批准，「Cue 不会保存你真实的支付信息」，Cue 只处理支付（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。极果、小墨同学、Simon聊AI 都写到在设定的预算和权限内付款、每笔需批准（[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})、[小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})、[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})）。
 
-Cue 帮助中心的钱包页（12-01 修改，待翻译，据英文原文转述）把流程写得更细（[帮助：钱包与购买]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-wallet-purchases" >}})）：
+Cue 帮助中心的钱包页（12-01 修改）把流程写得更细（[帮助：钱包与购买]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-wallet-purchases" >}})）：
 
 - 在桌面版 Wallet 添加银行卡或连接 Link，设默认支付方式；给某个智能体开启付款时，要授权它使用钱包里已有的某个支付方式。Link 自桌面版 1.1.9 起跨地区可用，个别银行、卡和商家仍可能拒绝交易。
 - 付款前告诉智能体买什么、最高金额、币种和条件；付款请求出现时，核对商家、商品、总额和支付方式再批准。消息里说的预算指令不能代替核对付款请求，只依靠能在付款控制里核实的权限和限额。

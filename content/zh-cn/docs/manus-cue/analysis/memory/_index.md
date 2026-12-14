@@ -17,7 +17,7 @@ description: >
 
 ## 三层：Memory、Dream、Instructions
 
-Memory、Dream & Instructions 帮助页（[帮助：记忆三层机制]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-memory-dream-instructions" >}})，12-01 修改，待翻译，以下据英文原文转述）：
+Memory、Dream & Instructions 帮助页（[帮助：记忆三层机制]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-memory-dream-instructions" >}})，12-01 修改）：
 
 | 层 | 作用范围 | 如何更新 |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ Memory、Dream & Instructions 帮助页（[帮助：记忆三层机制]({{< relr
 
 ## 查看、更正与删除
 
-据数据与隐私帮助页（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})，待翻译，据英文原文转述）：
+据数据与隐私帮助页（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})）：
 
 - 删除选定内容与删除整个账号是两回事。删除某个文件、对话或智能体的数据时，要自己判断请求是否包括已存的 Memory，确认前问清只影响所选项目，还是也影响相关 Memory、已连接服务里的副本或电脑环境里的文件。
 - 限制模型训练与更改 Memory 是不同的请求，要分别提出（见[隐私]({{< relref "/docs/manus-cue/analysis/privacy" >}})）。
