@@ -3,8 +3,6 @@
 
 ## There are good reasons to think twice before adding your ChatGPT dot to an email thread.
 
- endif; ?
-
 ![ChatGPT email](images/img-01-31103b.jpg)
 
 Credit: Ben Patterson/Foundry

@@ -18,7 +18,7 @@ products: [dots]
 
 {{< source-info >}}
 
-**收录说明**：直接下载 Kartalio 原文后用仓库脚本 extract.py 抽取；文内两张配图已下载到 images/；dev.to 同文转载的标题不同，记入 altUrls；原文全文存于本目录的 original.md，网站上不显示。作者为智能体工具开发者，文末附有来源清单。
+**收录说明**：直接下载 Kartalio 原文后用仓库脚本 extract.py 抽取；文内两张配图已下载到 images/；dev.to 同文转载的标题不同，记入 altUrls；原文全文存于本目录的 original.md，网站上不显示。作者为智能体工具开发者，文末附有来源清单。2026-12-14 补抽：「The Address Itself」一节正文含 Cloudflare 邮箱混淆链接，初次清理时被一并删去，按 2026-12-14 重新下载的页面还原邮箱地址后补回原文与译文；「Sending is the default, review is the exception」引用块中混入第 2 节「Why Email, and Why Now」的正文和截断的「:::compare」标记，原页面 HTML 即如此（页面发布缺陷），照录。
 
 **内容摘要**：12 月 8 日起，OpenAI 开始给 ChatGPT 的 dots 配发 @dotmail.com 地址：个人账号为 name@dotmail.com，工作区账号为 name@acme.dotmail.com，名称 1–30 个字符、每个 dot 只有一个且事后不可更改，关闭邮箱后地址仍为该 dot 保留。作者认为这次上线的关键不是能力变化，而是权限模型：只有拥有该 dot 的账号才能通过邮件下达指令，他人的回复不会被 dot 读取；dot 的回复则发给 To 与 Cc 中的所有人，发出前经过内容与收件人的自动检查。团队 dot 与仅在本地电脑运行的 dot 没有邮箱；Enterprise 默认关闭、处于无明确结束日期的预览中，欧盟境内每封邮件都带有不可去掉的 AI 说明行。作者指出，地址一旦公开，供应商或客户随时可以写信，而转发的邮件可能夹带陌生人写的文字，这正是间接提示词注入的形态；OpenAI 的应对是结构性的，即仅账号主人可下指令、不接入用户收件箱、收件人匹配与 AI 说明行。
 
@@ -47,6 +47,7 @@ OpenAI 于 12 月 8 日给 ChatGPT 的 dots 配上了自己的 dotmail.com 地�
 
 ### 地址本身
 
+个人账号拿到的是 name@dotmail.com；工作区账号拿到的是 name@acme.dotmail.com。在 Enterprise 上，名称由你的工作邮箱分配，而不是由你自己选。名称为 1–30 个字符，可用小写字母、数字、连字符和句点。每个 dot 只有一个地址，事后不能更改，这让最初敲下的那几个字比 ChatGPT 里的大多数东西都更不可逆。关闭邮箱并不会交还地址：它仍为那个 dot 保留着，等着它。
 
 ### 用大白话说权限模型
 

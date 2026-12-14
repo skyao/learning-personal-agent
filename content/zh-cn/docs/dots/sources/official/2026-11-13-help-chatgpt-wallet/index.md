@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-12-10
 updatedAt: 2026-12-10
-dateNote: "2026-12-01 直接下载原文（help.openai.com 现可直接访问，此前对自动访问返回 403）；页面显示「Updated: 9 hours ago」，据此推算更新日期约为 2026-12-01。2026-12-01 发现原文更新：借记卡 FAQ 改写——部分美国发行的借记卡可用，但 Chase 借记卡除外（旧版称不支持借记卡，须用符合条件的美国发行信用卡）。旧版依据 Internet Archive 2026-11-14 14:38:52（UTC）的快照2026-12-02 发现原文更新：Wallet 扩展至美国 Plus 与 Pro 用户（旧版仅 Pro），开头提示改为「Dots are rolling out gradually on ChatGPT Plus」；银行验证 FAQ 新增：调查 Wallet 报错可联系 OpenAI 支持，不要在对话或支持消息中发送密码、完整卡号或验证码。页面显示「Updated: 24 minutes ago」，据此推算更新日期约为 2026-12-02。2026-12-10 发现原文更新：「Get help」一节改写——删除联系支持时附带商家、金额、币种、订单号、应用版本、时区、确切报错与截图脱敏等一整段说明，改为结果不明时先向商家确认订单是否成立、不要在确认前重试购买，购买与已批准内容不符或商家无法确认已批准付款结果时联系 OpenAI 支持；新增「If you need to remove a card or secure your Wallet」一节：无法自行移除已存卡片或需冻结 Wallet 时联系支持，移除卡片或冻结 Wallet 不会取消已有订单。页面显示「Updated: 14 hours ago」，据此推算更新日期约为 2026-12-10。旧译文已删除，已重新翻译"
+dateNote: "2026-12-01 直接下载原文（help.openai.com 现可直接访问，此前对自动访问返回 403）；页面显示「Updated: 9 hours ago」，据此推算更新日期约为 2026-12-01。2026-12-01 发现原文更新：借记卡 FAQ 改写——部分美国发行的借记卡可用，但 Chase 借记卡除外（旧版称不支持借记卡，须用符合条件的美国发行信用卡）。旧版依据 Internet Archive 2026-11-14 14:38:52（UTC）的快照。2026-12-02 发现原文更新：Wallet 扩展至美国 Plus 与 Pro 用户（旧版仅 Pro），开头提示改为「Dots are rolling out gradually on ChatGPT Plus」；银行验证 FAQ 新增：调查 Wallet 报错可联系 OpenAI 支持，不要在对话或支持消息中发送密码、完整卡号或验证码。页面显示「Updated: 24 minutes ago」，据此推算更新日期约为 2026-12-02。2026-12-10 发现原文更新：「Get help」一节改写——删除联系支持时附带商家、金额、币种、订单号、应用版本、时区、确切报错与截图脱敏等一整段说明，改为结果不明时先向商家确认订单是否成立、不要在确认前重试购买，购买与已批准内容不符或商家无法确认已批准付款结果时联系 OpenAI 支持；新增「If you need to remove a card or secure your Wallet」一节：无法自行移除已存卡片或需冻结 Wallet 时联系支持，移除卡片或冻结 Wallet 不会取消已有订单。页面显示「Updated: 14 hours ago」，据此推算更新日期约为 2026-12-10。旧译文已删除，已重新翻译"
 tags: [功能更新, 安全, 开放与价格]
 products: [dots]
 ---

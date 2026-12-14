@@ -27,8 +27,6 @@ dateNote: "页面显示 2026-12-11，结构化发布时间为 2026-12-10T17:22:3
 
 ## 在把你的 ChatGPT dot 加入邮件线程之前，有充分的理由再想想。
 
- endif; ?
-
 ![ChatGPT 邮箱](images/img-01-31103b.jpg)
 
 图片来源：Ben Patterson/Foundry

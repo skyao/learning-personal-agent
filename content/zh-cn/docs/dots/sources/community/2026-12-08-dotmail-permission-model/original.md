@@ -22,6 +22,7 @@ Strip away the launch copy and three decisions define the product: the shape of 
 
 ### The Address Itself
 
+Personal accounts get name@dotmail.com; workspace accounts get name@acme.dotmail.com. On Enterprise the handle is assigned from your work email rather than chosen by you. Handles run 1-30 characters of lowercase letters, numbers, hyphens and periods. You get exactly one address per dot and you cannot change it later, which makes that first keystroke more permanent than most things in ChatGPT. Turning email off does not hand the address back: it stays reserved for that dot, waiting.
 
 ### The Permission Model, In Plain Terms
 

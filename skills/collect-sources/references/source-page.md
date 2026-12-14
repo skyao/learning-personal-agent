@@ -144,6 +144,7 @@ basedOnUrl: ""                           # 二手报道：原始报道的地址
   - 图片延迟加载的站点（如 WordPress 的 `data-lazy-src`），`src` 只是 `data:image/svg` 占位，抽取前先把真实地址换回 `src`。
   - Substack 文章可用 `<站点>/api/v1/posts/<slug>` 取得 JSON，正文在 `body_html`；播客文字稿由页面脚本加载，静态页面和该接口都拿不到。
   - 转载页（如 DNYUZ）背后的原文地址，可以在引用该文的其他文章里用 `grep` 找 `wired.com/story/` 之类的链接。
+  - Cloudflare 邮箱混淆：正文里的邮箱地址被换成 `<a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="…">[email protected]</a>`，清理残留时容易把整段一起删掉。抽取前先解码还原：`data-cfemail` 首字节是密钥，其余每字节与它异或即得原字符。删「[email protected]」一类残留前，确认删的是整段还是只是这几个字（2026-12-14 Kartalio Dotmail 一文「The Address Itself」整段因此丢失，分析时发现后补抽）。
   - Wayback 的 `available` 接口偶尔返回空结果；没有快照时可以再用 CDX 接口（`/cdx/search/cdx?url=<地址>`）确认。
 - 各产品渠道的具体抓取方法与已知问题，写在该产品的 skill 中。
 
