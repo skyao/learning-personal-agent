@@ -56,7 +56,7 @@ Meta 官方口径出自 2026-10-21 的 Q3 财报电话会。准备稿的说法�
 | 六周 1200 万下载；全球约 3500 万下载，北美约 2400 万（约 70%） | Sensor Tower，经 Adweek 12-11，[Adweek：Muse 增长停滞]({{< relref "/docs/muse/sources/media/2026-12-11-adweek-muse-growth-stalled" >}}) | 第三方下载估算 |
 | 韩国上线首日（12-10）日活约 27 万、安装约 40 万；同日本土产品 Pickle 日活约 98 万、安装约 202 万 | WiseApp·Retail，经韩联社，[韩国首日日活27万]({{< relref "/docs/muse/sources/media/2026-12-11-yonhap-korea-first-day-users" >}}) | 面板抽样估计 |
 | 美国头 40 天下载过 1000 万，此前只有 11 款应用这么快；ChatGPT 头 40 天 370 万 | Sensor Tower，经商家工具厂商 Nile 12-08 转述，[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}}) | 第三方下载估算，Nile 文末出处列的是 TechCrunch 10-20 的报道 |
-| 新西兰上线后登 NZ App Store 免费榜第一 | IAB New Zealand 12-14，[IAB NZ：Muse 新西兰登顶]({{< relref "/docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store" >}}) | 行业协会自述，未给榜单口径与下载量 |
+| 新西兰上线后登上新西兰 App Store 第一 | IAB New Zealand 12-14，[IAB NZ：Muse 新西兰登顶]({{< relref "/docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store" >}}) | 行业协会自述，未给榜单口径与下载量 |
 
 Evercore 同一份笔记还称：到第 8 周留存仍在下滑，而 ChatGPT 大致稳定；两个月后仍回来的用户约十分之四；日下载回到约 60 万次，约为 10 月多数时间的两倍（[日活 520 万人]({{< relref "/docs/muse/sources/community/2026-12-01-muse-dau-52m" >}})）。社区核查提醒，Evercore 的 520 万日活与 Meta 的 1000 万月活、Q3 的「1000 万设置、约 25% 日常使用」是三种口径，不能互相换算（[日活 520 万人]({{< relref "/docs/muse/sources/community/2026-12-01-muse-dau-52m" >}})、[Charm 开售与规格核查]({{< relref "/docs/muse/sources/community/2026-12-02-muse-charm-sale-no-camera-microphone" >}})）。
 
@@ -187,7 +187,7 @@ Forter 把 Muse 归为「抓取型」智能体，即通过商店自有页面结�
 
 12 月有两篇日本用户的副业记录，都是单人实测，只说明这两个账号的情况：
 
-- 一位用 Muse 日常运营 note 与 Threads 的作者公布了 12-13 07:39 的账号数字：主文 14 篇、展示 20,892 次、PV 773、销售额 0 日元，流入以 note 站内和无来源为主，来自 Google 的只有 2 PV。作者的结论是效率提升是真的，变现是另一回事；登录交接、发布前审批、Threads 的 429 限流仍要人来处理，购物和预约作者没有验证。作者还提醒，Meta Q3 的「1000 万」是设置数，不是月活或付费人数（[note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}})，待翻译资料，作者自己也称不能代表 Muse 整体）。
+- 一位用 Muse 日常运营 note 与 Threads 的作者公布了 12-13 07:39 的账号数字：主号 14 篇文章、展示 20,892 次、PV 773、销售额 0 日元，流入以 note 站内和无来源为主，来自 Google 的只有 2 PV。作者的结论是效率提升是真的，变现是另一回事；登录交接、发布前审批、Threads 的 429 限流仍要人来处理，购物和预约作者没有验证。作者还提醒，Meta Q3 的「1000 万」是设置数，不是月活或付费人数（[note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}})，作者自己也称不能代表 Muse 整体）。
 - 另一位作者 12-11 让一台 Muse 在 24 小时内以真实成交为目标自行谋划，条件是不用现有读者与销路、不开新账号、不收款。结果没有成交，也没有做出可售的成品；Muse 给出的结论是「壁垒不是做，而是没有销路、信任与结算的承接方」。解除约束后它改提向现有读者小量推出付费报告，估计成功率约 25%、有熟悉的买家约 40%，作者注明这是当时的判断，不是实测（[副业全交24小时实验]({{< relref "/docs/muse/sources/community/2026-12-12-emma-side-hustle-24h-experiment" >}})）。
 
 推断：两篇都说明，Muse 能替用户做内容和调研，但成交依赖的销路、信任和收款不在它的能力范围内。这与上文商家一侧智能体订单仍小的观察方向一致，不过两者衡量的是不同的事，只能并列参考。

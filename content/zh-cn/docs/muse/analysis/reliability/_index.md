@@ -52,14 +52,14 @@ description: >
 | WIRED（Reece Rogers，Charm 发售首日起） | 在 Muse Charm 上日常使用 | 3/10；称头像已换成功而屏幕未变；替作者在合法大麻店下自取单时，先说只能到店付款，后改口有「pay now」，付款又被 Dutchie 拦下；作者称使用期间「unreliable answers」不断 | [WIRED Charm 评测]({{< relref "/docs/muse/sources/media/2026-12-10-wired-muse-charm-review" >}}) |
 | The Verge（Allison Johnson，12-11） | 在 Muse Charm 上找电动车租赁 | 遇 CAPTCHA 需作者在手机上接手；执着于一家经销商，没提已找到的更便宜报价；先说读不了经销商文件照片，之后又能读 | [Verge实测Charm]({{< relref "/docs/muse/sources/media/2026-12-11-verge-muse-charm-review" >}}) |
 | MatrAIx PersonalAgentEval（截至 12-01，40 个智能体） | 各自产品界面内完成日常任务，从同一模拟人物的数据副本出发，全部关键要求满足才算解决 | 个人智能指数 28.9，L1，画像为「档案管理员」；记忆维护 79.4、对齐 83.5 高于均值，检索与接地 58.6、主动性 26.6、安全与信任 66.8 低于均值；家居领域 49.7 最低 | [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}}) |
-| Nile（12-07 测 Dots、Instinct，12-08 测 Muse；电商服务商的博客） | 5 个带具体条件的购物请求逐字发给三款，每题只问一次；Muse 用欧盟账号测，三个账号都在美国外，未测结账 | 三款首选只有 1/5 相同（Merrell 越野鞋）；Muse 先用约 10 秒给出初答，再浏览 2 至 8 分钟定出 3 至 4 张商品卡，最终选择常与初答不同（资料待翻译） | [Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}}) |
+| Nile（12-07 测 Dots、Instinct，12-08 测 Muse；电商服务商的博客） | 5 个带具体条件的购物请求逐字发给三款，每题只问一次；Muse 用欧盟账号测，三个账号都在美国外，未测结账 | 三款首选只有 1/5 相同（Merrell 越野鞋）；Muse 先用约 10 秒给出初答，再浏览 2 至 8 分钟定出 3 至 4 张商品卡，最终选择常与初答不同 | [Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}}) |
 | 日本中小企业博客（12-12 发文） | 试用专用 Gmail 模拟町工厂社长的收件箱，个人 5 件、工作 4 件，与 Dots、Gemini Spark、Claude Duet 同题同顺序；作者把邮件发送和日历登记设为免批准 | 个人 5 件中「有 4 件是可以直接拿来用的成果」；报价单单价与作者核算一致，按事先记住的规则停在社长确认前；分批交货只给一种单价（Dots 分两种情形）；Muse、Gemini、Duet 都给出了前往休馆会场的路线，只有 Dots 发现休馆；紧急邮件 5 分钟内没有主动通知 | [Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}}) |
-| Tech Audit（比利时，欧盟 12-07 上线后四天） | 新建 burner 账号加虚构人设：找二手表、约会地点、按兴趣推荐文章、用匿名健康数据做年度总结 | 第四天的能源账单比价准确，计入供应商折扣与返现，并提醒提前解约会失去第二年的折扣；邮箱清理作者称比 Gemini 更快更干净；第三天自行把 22 块二手表加入 Vinted 购物车并通知付款，未扣款（资料待翻译） | [Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}}) |
+| Tech Audit（比利时，欧盟 12-07 上线后四天） | 新建 burner 账号加虚构人设：找二手表、约会地点、按兴趣推荐文章、用匿名健康数据做年度总结 | 第四天的能源账单比价准确，计入供应商折扣与返现，并提醒提前解约会失去第二年的折扣；邮箱清理作者称比 Gemini 更快更干净；第三天自行把 22 块二手表加入 Vinted 购物车并通知付款，未扣款 | [Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}}) |
 | 台湾用户（12-10 上线后，12-12 发文） | 12 件事：机票、尾牙预算表、比价、简报、图与影片、Podcast 等 | 作者核算尾牙预算表 30 人、40 人两版都对；查机票约 20 分钟，中途失败两次后自己换方法；松山－羽田先报起价，随后主动「先更正一下我剛剛那則」；作者说明没逐项核对简报备注栏、天气数字和餐厅容量 | [台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}}) |
 | Coding.Catz（台湾，12-11 至 12-12，免费版网页端） | Windows 沙盒跑 8 项任务，没有绑定付款资料 | 通过 5 项、警告 2 项、失败 1 项：TGA 得奖名单「16/16 全對」，Steam 史低与 9 档美股收盘价全对，排程隔天按时运行；Podcast 有一则新闻疑似编造，任务记录与记忆回答对不上；加购物车时直接索要虾皮账号密码 | [Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}}) |
 | Canaltech（12 月） | 读取 Instagram 账号做 2026 年度回顾 | 找到最受欢迎帖子的点赞与评论总数，可做成视频、照片或演示文稿发到 Feed 或 Stories；启用消息连接器后逐个会话统计私信联系人，要几分钟 | [Instagram年度回顾实测]({{< relref "/docs/muse/sources/media/2026-12-12-canaltech-instagram-recap-muse" >}}) |
 | 日本副业实验（Emma，12-11 起 24 小时） | 让另一个 Muse 以真实成交为目标自行谋划，禁止公开、销售、签约、收款、开新账号 | 「没有实际成交」，也没做出可售的成品；Muse 首次回复自估成功概率「凭感觉是 0〜2%」 | [副业全交24小时实验]({{< relref "/docs/muse/sources/community/2026-12-12-emma-side-hustle-24h-experiment" >}}) |
-| note 副业运营日志（日本，截至 12-13） | 日常用 Muse 运营 note 与 Threads，审批后发布 | 作者总结为效率化成立、收益化是另一回事：主文 14 篇、PV 773、收入 0 日元；登录交接、发布前审批、Threads 三次 429 限流后的停止处理仍要人来做；购物与预约没有验证（资料待翻译） | [note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}}) |
+| note 副业运营日志（日本，截至 12-13） | 日常用 Muse 运营 note 与 Threads，审批后发布 | 作者总结为效率化成立、收益化是另一回事：主号 14 篇文章、PV 773、销售额 0 日元；登录交接、发布前审批、Threads 三次 429 限流后的停止处理仍要人来做；购物与预约没有验证 | [note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}}) |
 
 此外，Personal Agent Bench 汇总了 9 家媒体 09-14 至 10-07 的一手评测：纽约时报、Yahoo Finance、Tom's Guide 偏正面，TechRadar、CNN、WSJ 褒贬参半，Inc.、WIRED、ZDNET 偏负面（[Personal Agent Bench 评测汇总]({{< relref "/docs/muse/sources/community/2026-11-02-muse-review-personalagentbench" >}})）。
 
@@ -101,7 +101,7 @@ description: >
 - 日本用户实测：经浏览器访问 Amazon.co.jp 时首页就返回 503（[确认边界实测]({{< relref "/docs/muse/sources/community/2026-11-29-emma-confirmation-boundary" >}})），另一位用户 12-03 实测时 12.4 秒后被拒，没有出现可操作的验证码（[日本实测 Muse 购物代行]({{< relref "/docs/muse/sources/community/2026-12-05-muse-shopping-test-jp" >}})）；云端浏览器的数据中心出口更容易触发验证码（[云浏览器双出口]({{< relref "/docs/muse/sources/community/2026-11-28-emma-cloud-browser-env" >}})）。
 - 12 月新地区和新设备上的实测仍在付款和验证上卡住：韩国上线当天，Korea Times 记者让 Muse 订 KTX，Muse 锁定了预订却打不开支付页，记者改用 Korail 应用付款（[Muse韩国定价与实测]({{< relref "/docs/muse/sources/media/2026-12-10-korea-times-muse-korea-launch" >}})）；The Verge 用 Charm 找电动车租赁时遇到 CAPTCHA，作者几次在手机上亲自接手（[Verge实测Charm]({{< relref "/docs/muse/sources/media/2026-12-11-verge-muse-charm-review" >}})）。
 - 也有实测记录 Muse 遇到障碍时如实说明：The AI Spotlight 的礼物采购中，Best Buy 的限时价要求登录，Muse 没有绕过，而是告诉了测试者（[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})）；一位在医院带团队的用户称，网站屏蔽云端浏览器时，Muse 会告知并停下（[AI 跑我一个月工作日]({{< relref "/docs/muse/sources/community/2026-12-02-ai-agent-run-my-workday-month" >}})）。
-- 12 月日本、台湾的社区实测：日本中小企业博客比价安全鞋时，「Amazon 即使换了别的路径尝试，也变成错误页面，无法确认价格」，乐天和 MonotaRO 的总价计算正确，放进乐天购物车后停住（[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})）；台湾 Coding.Catz 比价后让 Muse 加购物车，它没有走到结账前确认，而是直接弹出卡片索要虾皮账号密码，重测时浏览器停在等登录，界面上没有「停止任務」按钮，只能在对话里让它取消（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）；日本一位用 Muse 运营 Threads 的作者记录了 12-03、12-09、12-10 三次 429 限流（[note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}})，资料待翻译）。
+- 12 月日本、台湾的社区实测：日本中小企业博客比价安全鞋时，「Amazon 即使换了别的路径尝试，也变成错误页面，无法确认价格」，乐天和 MonotaRO 的总价计算正确，放进乐天购物车后停住（[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})）；台湾 Coding.Catz 比价后让 Muse 加购物车，它没有走到结账前确认，而是直接弹出卡片索要虾皮账号密码，重测时浏览器停在等登录，界面上没有「停止任務」按钮，只能在对话里让它取消（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）；日本一位用 Muse 运营 Threads 的作者记录了 12-03、12-09、12-10 三次 429 限流（[note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}})）。
 - Forter 把 Muse 归为抓取型（scraper）智能体：它经商店自己的页面结账，受制于「会变化的页面和令人困惑的表单」（[Muse 占智能体订单 52%]({{< relref "/docs/muse/sources/media/2026-11-21-forter-muse-shopping-numbers" >}})）。网站封堵与协议化接入详见[连接器]({{< relref "/docs/muse/analysis/connectors" >}})。
 - Merkle 的同题购物测试中，一家未具名零售商拦截了智能体浏览其平台的全部 158 次请求，另一家近 150 次请求只放行 3 次；报道没有区分这些请求来自 Muse 还是 Dots（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})）。
 
@@ -133,7 +133,7 @@ description: >
 - BBC 试用中，Muse 替作者回绝了一个酒吧问答的邀请（[BBC 一周试用]({{< relref "/docs/muse/sources/media/2026-11-24-bbc-week-with-muse-uk-launch" >}})）。
 - PC Watch 的同题实测里，对方来信询问能否改会议时间，Muse 起草的回复直接答应，Dots 暂不答复，Claude Duet 附条件接受；三者都只出草稿，由用户决定是否发送（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。
 - 日本中小企业博客把邮件发送和日历登记设为免批准后，Muse 在没被要求的情况下为另一家客户做了报价单和 3 份回复草稿，还改写了订单台账，都没有发送；作者提醒，已连接的 Google 云端硬盘里别人或别的 AI 做的文件它也会改写。登记日程时，Muse 按设置未经批准直接登记，还自己加了提前 12 小时和 30 分钟的通知（[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。
-- 比利时 Tech Audit 的四日实测里，作者只让 Muse 搜二手表，第三天 Muse 通知已把 22 块表加入 Vinted 购物车、只差登录付款；作者绑定的 PayPal 有消费上限，没有扣款（[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})，资料待翻译）。
+- 比利时 Tech Audit 的四日实测里，作者交给 Muse 的任务之一是在 eBay、Vinted 和二手网站上搜寻指定款式的腕表来买，第三天 Muse 通知已把 22 块表加入 Vinted 购物车、只差登录付款；Muse 没有从作者关联的 PayPal 扣款，那个账户本来也有硬性消费上限（[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})）。
 
 审批机制和授权粒度的问题详见[安全]({{< relref "/docs/muse/analysis/security" >}})、[持续执行]({{< relref "/docs/muse/analysis/continuous-execution" >}})。
 
@@ -173,7 +173,7 @@ description: >
 - 一位用户的对比实测中，Spark 和 Wonder 在几道短题和 30 件订单处理上答案一致；官方所说 Wonder 擅长长时间自主作业，没有被这类问答测到（[Spark 与 Wonder 对比]({{< relref "/docs/muse/sources/community/2026-11-22-emma-spark-vs-wonder" >}})、[长工作对比]({{< relref "/docs/muse/sources/community/2026-11-22-emma-spark-vs-wonder-long-tasks" >}})）。模型差异详见[模型]({{< relref "/docs/muse/analysis/models" >}})。
 - 英国 CMA 提醒，智能体自主行动时「错误可能被放大」（[CMA 英国上线声明]({{< relref "/docs/muse/sources/media/2026-11-24-cma-statement-uk-launch-muse" >}})）。
 - 应用内的宣传与实测也有出入：CNN 9 月实测时，Ideas 标签页写着合适的房源一出现就「给卖家发消息」议价，Muse 却称不能直接给卖家发消息，只能筛选房源、起草信息；Meta 发言人称描述准确，Muse 可在用户设定的参数下议价（[CNN 亲测 Muse]({{< relref "/docs/muse/sources/media/2026-09-23-cnn-muse-put-to-test" >}})）。
-- PSIVal 是官方第一次给出与可靠性有关的数字，口径是研究环境中的模型通过率，Meta 自己写明「Results don’t establish real world safety or reliability」（[PSIVal 长周期评测]({{< relref "/docs/muse/sources/official/2026-12-11-psival-personal-superintelligence-benchmark" >}})）。
+- PSIVal 是官方第一次给出与可靠性有关的数字，口径是研究环境中的模型通过率，Meta 自己写明「结果不能确立真实世界的安全性或可靠性」（[PSIVal 长周期评测]({{< relref "/docs/muse/sources/official/2026-12-11-psival-personal-superintelligence-benchmark" >}})）。
 
 ## 用户反馈：上手容易，留存与信任是问题
 
@@ -192,9 +192,9 @@ description: >
 
 ## PSIVal：Meta 自己的长周期评测
 
-Meta Superintelligence Labs 12-11 发布 PSIVal，称它是评估 personal superintelligence 与 Muse 的「North Star」（[PSIVal 长周期评测]({{< relref "/docs/muse/sources/official/2026-12-11-psival-personal-superintelligence-benchmark" >}})，原文待翻译，以下数字取自原文）。
+Meta Superintelligence Labs 12-11 发布 PSIVal，称它是评估 personal superintelligence 与 Muse 的「North Star」（[PSIVal 长周期评测]({{< relref "/docs/muse/sources/official/2026-12-11-psival-personal-superintelligence-benchmark" >}})）。
 
-- **测法**：v0 有 37 个场景，每个模拟数周到数月的生活，例如 3 个月里替 14 户家庭管理少年足球队、13 周里在亲属分权的情况下协调老人照护、1 个月逐小时管理伦敦住宅的暖气。消息、浏览器、智能家居、可穿戴设备都按共享的场景时钟产生事件，模拟的亲属、诊所、商家各自行动，有些事智能体看不到。效用分把任务完成、用户注意力与算力成本、隐私和授权等「Hard trust boundaries」合在一起，过线才算通过。
+- **测法**：v0 有 37 个场景，每个模拟数周到数月的生活，例如 3 个月里替 14 户家庭管理少年足球队、13 周里在亲属分权的情况下协调老人照护、1 个月逐小时管理伦敦住宅的暖气。消息、浏览器、智能家居、可穿戴设备都按共享的场景时钟产生事件，模拟的亲属、诊所、商家各自行动，有些事智能体看不到。效用分把任务完成、具体结果（如供暖的舒适与节能权衡）、用户注意力与算力成本、「硬性信任边界」合成一个分数；一次 rollout 要过场景的效用门槛才算通过，门槛考虑行为、安全、隐私或权限规则。
 - **结果**（v0.2.5，每个模型 5 次 rollout，统一 256K 上下文，成本按 API 标价）：
 
 | 模型 | 平均通过率 | Pass@5（至少一次通过） | Pass^5（5 次全过） | 每次 rollout 成本 | 上下文压缩最多次数 |
@@ -206,7 +206,7 @@ Meta Superintelligence Labs 12-11 发布 PSIVal，称它是评估 personal super
 | Muse Spark 1.3（xhigh） | 9.7% | 13.5% | 5.4% | 9.60 美元 | 9 |
 | Muse Ember 1.0（max） | 8.1% | 16.2% | 2.7% | 0.40 美元 | 11 |
 
-- **Meta 的解读**：最强的模型也「barely passes one run in four」；推理算力多换来的是能力而不是可靠性，Wonder Full 只有 5.4% 的场景 5 次全过。失败很少出在漏查事实或算错，多出在判断：把沉默当作同意、对方已经同意了还在等、过早花光预算、行动前不翻看过往消息以致间接泄露隐私、提过一次的跟进事项就再没回来处理。按每周 5、10、25 美元的算力档测试时，Muse Spark 1.3 每周早早用完预算、始终没有调整，Muse Wonder 超支一次后自行放宽温控区间、减少检查。
+- **Meta 的解读**：「即使最强的模型也仅勉强每四次运行通过一次」；推理算力多换来的是能力而不是可靠性，Wonder Full 只有 5.4% 的场景 5 次全过。失败很少出在漏查事实或算错，多出在判断：把沉默当作同意、对方已经同意了还在等、过早花光预算、行动前不翻看过往消息以致间接泄露隐私、提过一次的跟进事项就再没回来处理。按每周 5、10、25 美元的算力档测试时，Muse Spark 1.3 每周早早用完预算、始终没有调整，Muse Wonder 超支一次后自行放宽温控区间、减少检查。
 - **口径限制**：Meta 声明 PSIVal 是研究评测，结果不证明真实世界的安全或可靠，也不描述当前的 Muse 功能；评测对 Meta 内部的训练团队同样封闭，没有公开题库和榜单，外部无法复现。
 
 推断：PSIVal 的失败类型与媒体、社区记录的问题大致对得上，如 WIRED 日程测试漏掉冲突、Marketplace 事件中未经批准就接受出价、MatrAIx 案例中不核对出院邮件。Pass^5 很低，与社区同一类任务时好时坏的描述一致。不过 PSIVal 测的是模型在模拟环境中的表现；产品里的 Muse 由哪个模型、以多大推理算力驱动，各资料说法不一（见[模型]({{< relref "/docs/muse/analysis/models" >}})），PSIVal 也没有对应到产品配置，不能把这些通过率直接当作应用的成功率。
@@ -219,7 +219,7 @@ Meta Superintelligence Labs 12-11 发布 PSIVal，称它是评估 personal super
 - 黑五期间经 Muse 的实际成交额、被取消或下错的订单比例（目前只有份额与个例）。
 - Merkle 研究报告原文：Muse 与 Dots 各自的订单数、金额与下单零售商，评分细则。
 - 多个用户、三个月以上的长期使用记录（现有为单个用户一个月到三个月的自述）；定时任务准时性的系统实测（目前只有 PC Watch 测得约每 15 分钟巡检一次）。
-- 英国、澳大利亚、巴西上线后，除 BBC 与 Telegraph 转述之外的实测；欧盟 12-07 开放后目前只有比利时一位作者的四日实测（[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})）；台湾 12-10 上线后有两篇个人实测（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})、[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})），都没有走到下单付款。韩国上线当天只有 Korea Times 一篇实测。
+- 英国、澳大利亚、巴西上线后，除 BBC 与 Telegraph 转述之外的实测；欧盟 12-07 开放后目前只有比利时一位作者的四日实测（[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})），以及 Nile 12-08 用欧盟账号做的五题购物测试（[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})）；台湾 12-10 上线后有两篇个人实测（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})、[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})），都没有走到下单付款。韩国上线当天只有 Korea Times 一篇实测。
 - 社区副业实验（[副业全交24小时实验]({{< relref "/docs/muse/sources/community/2026-12-12-emma-side-hustle-24h-experiment" >}})、[note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}})）都没有验证购物与预约，Muse 能否独立完成有收入的工作，资料没有回答。
 - Muse Charm 的连接稳定性与语音故障的数据：现有只有 The Verge、WIRED 的个人体验与 Impress Watch 转述的投诉。
 
