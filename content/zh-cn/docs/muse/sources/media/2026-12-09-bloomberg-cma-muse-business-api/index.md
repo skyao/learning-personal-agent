@@ -44,6 +44,6 @@ CMA 拟议的临时命令将要求 Meta 在 CMA 调查继续期间允许其他 A
 
 「Meta 于 2026 年 11 月 23 日在英国推出了自己的 AI 智能体 Muse，为数百万 WhatsApp 用户提供了突出、直接的入口，同时采取措施撤销并禁止若干竞争智能体访问 WhatsApp，」CMA 表示。
 
-据 Meta 称：「此事与 Muse 无关，Muse 不使用 WhatsApp 的 Business API。」
+据 Meta 称：「此事与 Muse 无关，Muse 不使用 WhatsApp 的 Business API。」（译注：原文为 "This is unconnected to Muse and Muse does not utilize WhatsApp’s Business API"）
 
 （来源：Bloomberg）

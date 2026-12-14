@@ -31,9 +31,9 @@ dateNote: "页面元数据 article:published_time 为 2026-12-11T17:27:31-05:00�
 
 Kenneth Cheung/Getty
 
-如果你在 [WhatsApp](https://www.cnet.com/tech/mobile/whatsapp-scam-alert/) 上使用 [AI 智能体](https://www.cnet.com/paid-content/tried-an-ai-agent-once-heres-how-to-take-back-the-access-you-gave-it/)来帮忙处理订晚餐、订机票和支付每月账单这类任务，从 12 月 14 日周一起，你得另找办法了。届时 Meta 将阻止 AI 智能体访问 WhatsApp，包括 Meta 自家的 [Muse](https://www.cnet.com/tech/services-and-software/meta-muse-ai-hardware-facebook-phone/)。
+如果你在 [WhatsApp](https://www.cnet.com/tech/mobile/whatsapp-scam-alert/) 上使用 [AI 智能体](https://www.cnet.com/paid-content/tried-an-ai-agent-once-heres-how-to-take-back-the-access-you-gave-it/)来帮忙处理订晚餐、订机票和支付每月账单这类任务，从 12 月 14 日周一起，你得另找办法了。届时 Meta 将阻止 AI 智能体访问 WhatsApp，包括 Meta 自家的 [Muse](https://www.cnet.com/tech/services-and-software/meta-muse-ai-hardware-facebook-phone/)（译注：原文为 "including Meta’s own, Muse"）。
 
-Meta 发言人在给 CNET 的邮件中表示：「通用型 AI 助手不得使用 WhatsApp Business API。」
+Meta 发言人在给 CNET 的邮件中表示：「通用型 AI 助手不得使用 WhatsApp Business API。」（译注：原文为 "General purpose AI assistants are not permitted to use the WhatsApp Business API"）
 
 近几个月，随着 Muse、OpenAI 的 Dots 等产品发布，AI 智能体越来越受欢迎。这些工具把聊天机器人变成真正能替你执行任务的东西。（至于你是否该让它们做[访问你的银行账户](https://www.cnet.com/tech/services-and-software/please-dont-let-an-ai-bot-log-into-your-bank-account/)之类的事，那是另一个问题。）
 
@@ -43,7 +43,7 @@ Meta 发言人在给 CNET 的邮件中表示：「通用型 AI 助手不得使�
 
 Instinct 的一位发言人告诉 CNET，正在进行的 Instinct 任务将迁移到你选择的渠道。Instinct 在欧洲、巴西和土耳其仍可在 WhatsApp 上使用。Instinct 的 CEO Noah Shinn 也确认了推出独立应用的计划。
 
-> 做这个太好玩了！Instinct 首先是原生消息平台设计的，我相信大多数数字互动都会发生在那里。移动应用是补充界面——给我们一个实验空间，用来测试来自我们 alpha…… 的想法 <https://t.co/AMIwO1A10w>
+> 做这个太好玩了！Instinct 首先是为原生消息平台设计的，我相信大多数数字互动都会发生在那里。移动应用是补充界面——给我们一个实验空间，用来测试来自我们 alpha…… 的想法 <https://t.co/AMIwO1A10w>
 >
 > — Noah Shinn (@noahrshinn) [2026 年 12 月 11 日](https://x.com/noahrshinn/status/2131242567341584723)
 
