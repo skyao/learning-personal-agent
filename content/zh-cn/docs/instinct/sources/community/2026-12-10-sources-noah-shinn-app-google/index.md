@@ -10,7 +10,7 @@ language: en
 fidelity: 节选
 translation: 已翻译
 collectedAt: 2026-12-10
-tags: [发布, 交互渠道, 商业与规模, 概念与演进]
+tags: [发布, 交互渠道, 商业与规模]
 products: [instinct]
 dateNote: "Sources 播客单集，时长约 63 分钟；原文地址经 Techmeme 镜像跳转确认。"
 ---
