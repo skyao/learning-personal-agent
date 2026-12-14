@@ -2,8 +2,8 @@
 title: "Grok Bot：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-13
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-14
 description: >
   Grok Bot 的持续执行以「例程」（Routine）为核心：每个 Bot 可挂最多 50 个按时间表或按 Slack、GitHub、邮件、webhook 等事件触发的例程，在云端运行、不依赖用户设备；2026-11-30 起事件触发的例程只在事件发生时运行，不再为定时检查消耗用量；限制主要来自用量额度与每小时运行次数，写操作仍要用户批准，无人在场时发起的批准约 30 分钟后过期。
 ---
@@ -146,6 +146,7 @@ v1.4.0 的事件触发直接针对这笔开销：官方称事件触发的例程�
 
 - 定时准点：一位以色列用户设置的每周日 09:00 例程在 11-15 09:00 左右运行，每日 08:00 邮件摘要在 07:56 运行；例程默认周五、周六也运行，要以色列工作周须明确说「周日至周四」（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。AIMultiple 实测时 Bot 自己提示例行任务「可能延迟启动最多 15 分钟」（[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})）。
 - 邮件唤醒：AgentMsgr 11-06 至 11-09 实测，未设唤醒时发给 Bot 的消息 74 分钟后（应用下次打开时）才回复，设唤醒链接后首次 8 分钟、下一条 1 分 44 秒，11-09 新建的带唤醒链接的 Bot 不到 30 秒；Bot 看不到自己的唤醒链接，要用户从例程里复制（[AgentMsgr 深度评测]({{< relref "/docs/grok-bot/sources/community/2026-11-10-grok-bot-review-agentmsgr" >}})）。这与官方「新邮件不会自己唤醒 Bot」一致（[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})）。
+- 过程可见：袁晓辉在 12 月的直播对谈中称，Grok Bot 可以自建很多 Agent，由主 Agent 分派任务，「同时还能看到进度和反馈」，比 dots 在后台调用其他 Agent、看不到过程更顺手（[Linkloud Talk：硅谷 PA 见闻]({{< relref "/docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us" >}})）。
 
 以上多为个人使用报告，不能代表普遍水平；资料中没有例程的成功率、失败率等量化数据。
 
@@ -258,3 +259,4 @@ Timeline 应用的开发者称自己用 webhook 驱动的 Grok Bot 跑了一个�
 - [docs：页面]({{< relref "/docs/grok-bot/sources/official/2026-12-07-docs-pages" >}})、[docs：制作并分享页面]({{< relref "/docs/grok-bot/sources/official/2026-12-07-docs-make-and-share-a-page" >}})：例程刷新页面、页面按钮运行例程。
 - [过夜迁移 QuickBooks]({{< relref "/docs/grok-bot/sources/community/2026-12-11-paintos-overnight-migration" >}})、[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})：过夜迁移、「礼貌等待」。
 - [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})、[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})、[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})、[构建持久智能体]({{< relref "/docs/industry/sources/official/2026-12-08-building-persistent-agents" >}})：第三方对主动性与唤醒方式的评价。
+- [Linkloud Talk：硅谷 PA 见闻]({{< relref "/docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us" >}})：袁晓辉对比 Grok Bot 与 dots 的过程可见性

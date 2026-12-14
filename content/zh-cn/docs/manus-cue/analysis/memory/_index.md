@@ -3,7 +3,7 @@ title: "Manus Cue：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
 analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+sourcesUntil: 2026-12-14
 description: >
   截至 2026-12-13 收集的资料，Cue 的上下文分三层：账号级共享的 Memory、每 12 小时在后台整理一次 Memory 的 Dream、按智能体分别维护的 Instructions。官方写明新建智能体不会产生独立的记忆空间，这与早期实测中群聊与私聊记忆不互通的观察不一致。用户可以在对话里要求记住或更正；删除内容时是否连带 Memory 要自己问清，没有逐条查看记忆的官方说明。
 ---
@@ -52,7 +52,7 @@ Rank Agents 此前据隐私政策转述，移除连接器后已保存的内容�
 
 ## 上下文来源：用户的应用与智能体自己的收件箱
 
-张涛在 Founder Park 的对话中称，Cue 上线后对首日留存影响最大的，是和用户个人上下文的深度结合；他自己的 Gmail、Notion、Slack 和生活安排都交给了 Cue，「Context 给得越多，它就能帮你解决越多的问题」，它每天自己去这些上下文里浏览，「主动找出很多它能干的事」（[Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})）。他也把上下文管理列为 Cue 从 Manus 拆出来的原因之一：个人生活与 business 场景放在一起，「无论是上下文管理，还是产品的优化方向，都会很奇怪」（同上）。
+张涛在 Founder Park 的对话中称，Cue 上线后对首日留存影响最大的，是和用户个人上下文的深度结合；他自己的 Gmail、Notion、Slack 和生活安排都交给了 Cue，「Context 给得越多，它就能帮你解决越多的问题」，它每天自己去这些上下文里浏览，「主动找出很多它能干的事」（[Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})）。他也把上下文管理列为 Cue 从 Manus 拆出来的原因之一：个人生活与 business 场景放在一起，「无论是上下文管理，还是产品的优化方向，都会很奇怪」（同上）。到场听众对同一场对谈的整理稿记得更具体：他交给 Cue 的有自己的 Notion、Slack、新加坡医保和两个孩子学校的信息；拆分是因为个人生活场景「在上下文管理、优化方向、模型选择上完全不一样」（[平平平松：极客公园 PA 实录]({{< relref "/docs/industry/sources/community/2026-12-08-geekpark-2027-personal-ai-notes" >}})）。
 
 连接器（Gmail、日历等）读的是用户自己的账号，智能体的 @bot.cue.im 邮箱与电话收到的信息是另一条上下文来源，见[连接器]({{< relref "/docs/manus-cue/analysis/connectors" >}})、[持续执行]({{< relref "/docs/manus-cue/analysis/continuous-execution" >}})。
 
@@ -78,4 +78,5 @@ Rank Agents 此前据隐私政策转述，移除连接器后已保存的内容�
 社区
 - [xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})：群聊与私聊记忆不互通
 - [念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})：按智能体组织的资料页
+- [平平平松：极客公园 PA 实录]({{< relref "/docs/industry/sources/community/2026-12-08-geekpark-2027-personal-ai-notes" >}})：到场听众整理的张涛发言，交给 Cue 的个人信息
 - [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})：移除连接器后内容可能留在记忆里；长对话质量下降的评论

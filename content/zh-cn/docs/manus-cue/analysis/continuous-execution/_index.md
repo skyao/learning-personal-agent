@@ -3,7 +3,7 @@ title: "Manus Cue：持续执行"
 linkTitle: "持续执行"
 weight: 30
 analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+sourcesUntil: 2026-12-14
 description: >
   Cue 的持续执行靠三样东西：自动化、智能体自己的邮箱和电话（替用户盯通知、接派活邮件、接来电），以及关掉应用后仍在运行的云电脑。官方称自动化可以按事件触发，实测的 Mac 客户端只有按时间触发。蹲守和邮件派活在实测中有效，问题集中在建任务环节：口头答应却没建、日期算错一年。
 ---
@@ -37,6 +37,8 @@ xiangxiang103 统计官网六十多个示例，「一大半都在干”蹲守”
 3. 最终任务设为每天上午 9 点（上海时间）检查，持续到 12 月 10 日，并先查了一遍现价（最低一班 2103 元一个成人）；任务卡里是它写给自己的英文指令，含「Never book or pay」。
 
 作者的结论是任务「建好之后是真的每天在跑，还守着你立的规矩」，建议把指令一次说全（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。
+
+另一种盯法是盯信息流。Linkloud 联创高宁在 12 月的直播对谈中称，他主要用 Cue 监测社交媒体，以 Twitter 等海外平台为主，设了很多 bot，提取融资新闻、关注关键人物发帖、判断哪些帖子值得互动；他「只跟一个 bot 讲话，让它去管理很多个 bot」，群聊基本不看（[Linkloud Talk：硅谷 PA 见闻]({{< relref "/docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us" >}})）。文中没有说明主 bot 的做法是否只在 Cue 里，这是单个用户的自述，没有频率或准确率。
 
 推断：Cue 的持续执行与 Muse、Dots 的「主动简报」思路不同，更接近为单个目标设一个长期监视器；它的价值依赖智能体自己的邮箱和电话作为信息入口。实测问题集中在建任务时的确认环节，而不是任务运行本身，后来的实测又遇到日期错误、日程冲突识别不到（见下文），问题仍集中在建任务和理解上下文；蹲守任务本身跑几周以上的结果仍没有记录。
 
@@ -86,6 +88,7 @@ Memory 帮助页写明 Dream 是后台过程，每 12 小时回顾对话上下�
 - [Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})：只按时间触发、日期错误、邮件派活
 - [奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})：邮件最顺、日程冲突、国内信息流接不进
 - [念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})：关掉应用后任务完成
+- [Linkloud Talk：硅谷 PA 见闻]({{< relref "/docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us" >}})：用 Cue 监测社交媒体、一个主 bot 管多个 bot
 
 媒体
 - [Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})：Manus 2.0 的事件触发器

@@ -2,8 +2,8 @@
 title: "Today AI：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-08
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-14
 description: >
   Today 是「云端执行 + 用户设备网关」的混合结构：官方称有始终在线的云计算机承担后台任务，同时通过桌面客户端和 Chrome 插件直接操作用户本机与已登录的浏览器。云端环境的形态、规格与持久化官方没有公开，第三方「只是沙箱」的说法没有出处。
 ---
@@ -69,6 +69,8 @@ Today 自身的成本数据资料中没有。Z Finance 引摩根士丹利对 Mus
 
 他把云端作为前提的理由是：个人助理主要在手机上交互，不能让用户自己准备环境；同类的本地方案要电脑 24 小时开着（同上）。他还自述做过一个自用的单机版「Baby Today」，用了一两个月，结论是基建差、成本结构要优化、泛化性常出问题、一个人做不了大规模评测（同上）。对现状，他称「我的不满意程度应该比大家还要高得多」（同上）。
 
+到场听众的整理稿把这一段记为「五层」，内容与上表相同，多记了两句：他「坚持叫 Personal AI System 而不是 Agent，是怕团队误会我们只做上层套壳」；讲 Interaction Harness 时称「我的号从 4 月用到现在，不用管对话 session 和任务结构」（[平平平松：极客公园 PA 实录]({{< relref "/docs/industry/sources/community/2026-12-08-geekpark-2027-personal-ai-notes" >}})）。整理稿是听众的现场记录，不是逐字稿。
+
 这些都是创始人在大会上的自述，没有给出规格或数字。
 
 ## 资料缺口
@@ -84,4 +86,4 @@ Today 自身的成本数据资料中没有。Z Finance 引摩根士丹利对 Mus
 - 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（「常驻的云端电脑」）；[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（后台任务）。
 - 媒体：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（手机端实测）；[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})（OS Agent、设备网关、Agent Team 取舍）；[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})（multi-task）；[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})、[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})（后台任务实测）；[Z Finance]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})（行业成本测算）。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（后台任务）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})（插件实测）；[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})（「只是沙箱」，无出处）。
-- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})（三层 Harness、云上 Infra、Baby Today）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})（三层 Harness、云上 Infra、Baby Today）；[平平平松：极客公园 PA 实录]({{< relref "/docs/industry/sources/community/2026-12-08-geekpark-2027-personal-ai-notes" >}})（到场听众整理，Personal AI System 的叫法）。

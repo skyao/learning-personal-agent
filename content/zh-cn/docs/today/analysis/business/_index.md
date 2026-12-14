@@ -2,8 +2,8 @@
 title: "Today AI：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-11
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-14
 description: >
   Today AI 由前飞书产品副总裁、豆包 PC 端负责人齐俊元 2025 年底创立，2026-10-21 宣布超 2 亿美元融资（有资料称首轮，有资料称累计，另有作者称 3 月已有天使轮），投资方含腾讯、蚂蚁、IDG、红杉中国。没有公开用户数与收入；团队只称留存是创始人做过的产品中最好的，商业模式「没有想清楚」，认为订阅、导购、广告都不理想。
 ---
@@ -78,8 +78,9 @@ Founder Park 介绍：齐俊元 2011 年大三时创办 Teambition，2019 年被
 | 两线生机 | 一是个人 AI 离最终形态还很远，别人能抄现状，但下一次变化做得更早更好就能积累势能，「这是一线生机」；二是个人 AI 会成为超级入口，大厂不会轻易接受被一家通吃，中立的创业公司可以成为共同伙伴 |
 | 对「大厂干这个事，你凭啥有机会？」 | 中立（尤其是硬件，没有一家能做全家桶，「所以中立公司很有意义」）和小（可以先在一小部分用户上试，不影响大盘）；Today 不只做应用、Infra、工程或模型，而是合在一起端到端优化 |
 | 动机 | 做软件产品时，移动端底部标签栏从第二个起渗透率可能只有 20%、10%，「绝大多数功能的渗透率可能不到 1%」 |
+| 任务没做好算谁的 | 只见于到场听众的整理稿（[平平平松：极客公园 PA 实录]({{< relref "/docs/industry/sources/community/2026-12-08-geekpark-2027-personal-ai-notes" >}})）：内部在推免单机制，结果不达预期、消耗远超合理范围时，「这单不算，算我们的」；理由是「一旦在没干好的活上还能赚钱，公司文化就完蛋了」 |
 
-与此前的自述相比：智能涌现、晚点访谈里团队说订阅「可能不是最合适」、主动提醒的价值如何变现「没有想清楚」（见上文「商业模式：尚未确定」）；这次的三条路线仍是方向，没有时间表或数字。广告分佣与研发负责人高策的担忧（交易分成「一定会让产品设计更倾向于提高成交率」）（[持续执行](../continuous-execution/)）方向相反，齐俊元给出的条件是始终以用户最优为目标。
+与此前的自述相比：智能涌现、晚点访谈里团队说订阅「可能不是最合适」、主动提醒的价值如何变现「没有想清楚」（见上文「商业模式：尚未确定」）；这次的三条路线仍是方向，没有时间表或数字。免单机制回应的正是晚点访谈里的顾虑：按 token 收费时，平台希望用户多消耗、用户希望少消耗（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})），但适用范围、是否已上线，资料没有说明，极客公园的整理稿里也没有这一段。广告分佣与研发负责人高策的担忧（交易分成「一定会让产品设计更倾向于提高成交率」）（[持续执行](../continuous-execution/)）方向相反，齐俊元给出的条件是始终以用户最优为目标。
 
 张小珺商业访谈录 160 期（12-11 收录）的节目页称，齐俊元 2025 年底从字节离职创建 Today，节目含 2026 年 8 月与 10 月两次访谈，大纲包括「再次创业，想把Agentic和操作系统做结合」；节目没有文字稿，融资、团队规模等无法据此核对（[齐俊元4小时访谈]({{< relref "/docs/today/sources/community/2026-12-11-zhangxiaojun-qi-junyuan-interview" >}})）。
 
@@ -98,4 +99,4 @@ Founder Park 介绍：齐俊元 2011 年大三时创办 Teambition，2019 年被
 - 官方：[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（评分、下载量、内购）。
 - 社区：[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})（融资、合作推断）；[53AI：8 款助理对照]({{< relref "/docs/industry/sources/community/2026-12-01-personal-agent-eight-assistants" >}})。
 - 社区（12 月）：[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（天使轮、累计融资排序、投资方期权观点）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（创始人自评、订阅推断）；[齐俊元4小时访谈]({{< relref "/docs/today/sources/community/2026-12-11-zhangxiaojun-qi-junyuan-interview" >}})（节目页：两次访谈、创业经历）。
-- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})（三种商业化、两线生机、中立与小）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})（三种商业化、两线生机、中立与小）；[平平平松：极客公园 PA 实录]({{< relref "/docs/industry/sources/community/2026-12-08-geekpark-2027-personal-ai-notes" >}})（到场听众整理，免单机制）。

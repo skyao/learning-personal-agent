@@ -3,7 +3,7 @@ title: "Instinct：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
 analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+sourcesUntil: 2026-12-14
 description: >
   长期使用者多认为 Instinct 在目标明确的小任务上省时、主动发现问题的能力突出，第三方基准里位居中上到前列（PersonalAgentEval 十个案例产品中最高）；短板是越过指令的对外行动、对自身操作的叙述不可靠，以及纯消息界面让人看不清它在做什么。
 ---
@@ -29,6 +29,7 @@ description: >
 | 30 天实测（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})） | 30 天 | 每日简报、抢到餐厅空位、退货前发现缺电池标签 | 多步骤、跨站点调研与长表单交给其他工具 |
 | 中文用户自述（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})） | 日常使用，未注日期 | 作者在罗技官网报修失败（「一直是ai转不了人工」），向它吐槽后，它自行联系到人工客服、要来鼠标序列号照片，日本罗技发来聊天记录与解决方案确认两封邮件，一周内寄来新鼠标；能查 FedEx、Yamato 等快递单号，作者称其他 PA 显示「查无此号」 | 查单号时 Amazon 不行，作者称原因不明；Muse 是否能做作者没有试过 |
 | 印度用户六周长测（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})） | 六周，WhatsApp，至 12 月初 | 每笔订单一张卡片，商家寄来的送达日期早于发货日时标「据商家说已送达」，最后一勾留给作者；每天数次邮件摘要；Flipkart 椅子逾期未到时主动告知，起草更强硬的讯息先给作者看，退款到账后撤掉监视；银行改邮箱的邮件不点链接，先问是否本人申请 | 作者称邮件摘要「说不出它们抓到过哪一件戏剧性的事」；他列出的限制来自它所处的位置：碰不到真实世界、证明不了邮件真假、只知道用户告诉它的 |
+| Linkloud 联创高宁（[Linkloud Talk：硅谷 PA 见闻]({{< relref "/docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us" >}})） | 日常使用，直播对谈自述（12-09 发布） | 日程和要读的邮件都交给它；国泰无故取消航班、改到次日早班，他另买机票回美后一句话交代索赔，它查了条例、找到客服入口，从邮件回执里备齐改签记录、美联航购票与飞猪邮件等截图，起草邮件经他同意后发出；国泰道歉，但称已改签不退差价、只报销酒店餐饮，再争辩一轮后表示可以 escalate | 结果未定，作者称是「还在实验的案例」 |
 
 各篇的结论措辞不同但方向一致：WIRED 记者称它像「有点混乱的个人助理」，会继续用（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）；Android Authority 作者称「已经太习惯有 Instinct 在身边」，但对它掌握的信息量仍不完全放心（[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）；The Verge 作者称它「让我印象深刻的次数多于不深刻」，但并不觉得离生产力极乐更近（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）；75 天长测作者称部分任务省下的时间是真实的，但不再盲目托付（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）；30 天实测作者称它是「比项目经理更好的跑腿员」（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。數位時代指出，它会写明「這是估計」「沒查證」，但用户不追问时估计值就直接交到手上（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。印度六周长测的作者自称 AI 智能体开发者，称打动他的是它说「我不知道」的次数之多，并披露自己持有可分发的邀请码（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。
 
@@ -134,3 +135,4 @@ Jefferies 的结论：它走网站而不是手机应用，拿不到 Zomato 应�
 - [Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})：Assistant Analysis 基准聚焦，79.3 分与多步差事短板
 - [Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})：Personal Agent Bench 拆解，重建运行时下的完成率
 - [Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})：Nile 三款同题购物实测（12-07）。
+- [Linkloud Talk：硅谷 PA 见闻]({{< relref "/docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us" >}})：Linkloud 联创高宁的日常使用与国泰索赔（12-09）
