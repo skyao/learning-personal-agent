@@ -77,6 +77,7 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 
 | 资料 | 判断 |
 | --- | --- |
+| 2026-12-14 补收（分析中发现的缺口：12-14 WhatsApp 封堵是否包括 Muse）：CNET 原文、Meta 关于 Muse 与 Business API 的表态 | 收 2 篇。CNET 12-11 原文实际地址是 `cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/`，与标题「Meta Will Start Blocking…」不对应，按标题猜的地址 404；CNET 不在检索工具可用的域名内，地址从聚合站（wpnews.pro、pivotnews.ai）页面里 grep `cnet.com` 链接找到，收进 industry（muse、instinct）。Meta 一手表态只有发言人引语：「Muse does not utilize WhatsApp’s Business API」出自 Bloomberg 12-09，Bloomberg 403 且无 Wayback，依据 Deccan Chronicle 全文转载收进 muse/media；The Next Web、PPC Land 只转述，12-14 检索 Meta Newsroom、WhatsApp 博客未找到相关公告；Business Solution Terms 的 AI Providers 条款原文未收（与 Muse 无直接关系）。不收：24/7 Wall St.、OfficeChai、Tech Times、Irish News（PA）等同题转述 |
 | Forkast（forkast.news）的 Sentinel 架构文与 macOS 后门文 | 不收：署名为「Forkast mind」，疑似 AI 批量写作；macOS 漏洞改收 Wardle 的原始披露 |
 | Tech Jacks Solutions「What Is Meta Muse」 | 不收：聚合型 SEO 站点 |
 | aiweekly.co、letsdatascience.com、gadgetreview、threatintel、madrobot 等 | 不收：转述聚合站 |
