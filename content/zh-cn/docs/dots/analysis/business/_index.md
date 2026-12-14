@@ -2,7 +2,7 @@
 title: "OpenAI Dots：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   dots 不单独收费，12-02 起含在 20 美元的 Plus 及 Pro、Business 中，Enterprise 2027-01-14 起按工作类型的固定费率、按已启用的 dot 计费；同期 OpenAI 用 ChatGPT Wallet、Salesforce 合作和正在测试的外呼电话把 dots 推向购物、商家和企业 CRM。12-08 Brockman 称 20 美元换来「价值数千美元的东西」，Fortune 则指出 OpenAI 没有 Meta 那样的广告收入来补贴免费。截至 2026-12-13 官方仍没有 dots 的用户数，只有 ChatGPT 周活 12 亿的口径。
@@ -82,6 +82,8 @@ a16z 与 The Prompting Company 的购物测试显示，各智能体有各自的�
 
 Merkle（Dentsu 旗下代理公司）11 月底的黑五测试从品牌一侧看智能体购物，出发点是「2027 年的挑战：让产品不仅可被发现，还要便于智能体核实、购买和退货」。两智能体考虑的品牌都很窄：未指定品牌时 Dot 平均每任务考虑「不到两个」品牌；Knauf 建议品牌建设便于智能体浏览的基础设施，两智能体被问到给首席营销官的建议时都说网站上的政策信息要更好找、标价要就是最终价，测试中有两次不是（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})）。
 
+商品数据服务商 Nile 12-08 从商家一侧对照了三款购物智能体：Dots 读公开网页加商家提交给 OpenAI 的商品数据源，用 ChatGPT Wallet 由购物者逐笔批准付款或链接到商家网站，订单在商家后台是普通订单；OpenAI「未声明商家费用」，Muse 目前没有智能体费用但 Meta 计划收费，Instinct 按未公开的费率抽成。Nile 给商家的建议是提交商品数据源、让 OpenAI 用 Web Bot Auth 签名的智能体请求通过机器人防护；Dots 的流量以普通访问落在商品页，混在现有报表里，要从 CDN 或防火墙日志里找签名请求再对照订单（[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})）。Nile 的对照表写 Wallet「仅美国，Pro 套餐」，沿用的是 11-13 的说法，12-02 起美国 Plus 也可用（见[开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}})）；Nile 自身卖商品数据服务，建议部分带有推销目的。
+
 商家一侧出现了第一个退出机制。OpenAI 12-09 前后的帮助页称：「我们正在测试一项功能，让一小群人可以让他们的 dot」代为给商家打电话，例如查询节假日营业时间或订位；管理商家电话号码的人可在 chatgpt.com/stopcalls 退出接收这类电话（[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})）。帮助页没有提到收费，也没有说明测试范围。
 
 平台合作方面，朝鲜 Biz 12-10 写道，与外部平台的合作与否将决定 AI 智能体的竞争力，Dots 已与 Olive Young、Musinsa、Gmarket、Kurly、Yogiyo、Kyobo Book Centre、Hanatour、NOL 等「韩国 8 家平台展开正式合作」，同期韩国本土的 Pickle 则接连被 KORAIL、Naver 限制访问（[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})）。合作的形式和商业条款文中没有提及，本库也没有 OpenAI 关于这批韩国合作的资料。其中 Olive Young、Musinsa、Gmarket、Yogiyo 四家同时出现在 Meta 同日公布的 Muse 韩国首批合作名单里，朝鲜 Biz 的这句话暂作单一媒体的说法看待。
@@ -115,3 +117,4 @@ TechCrunch 转述 OpenAI 称 ChatGPT 每周有 12 亿用户、超过 1 亿付费
 - 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（Enterprise 计费、媒体利益关系）；[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（Merkle 黑五测试的品牌视角）。
 - 2026-12-05 补充：[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})（Enterpret 截至 11-29 的声量与口碑、用量未披露）；[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（母产品用户数不等于 dots 用户数）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（订阅捆绑的成本判断）。
 - 2026-12-13 补充：[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})（Enterprise 固定费率与计费日期）；[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})（按已启用 dot 计费、活跃用户口径）；[Brockman 谈 Dots 与 Muse]({{< relref "/docs/industry/sources/media/2026-12-08-brockman-dots-vs-free-muse" >}})（Brockman 谈 20 美元的价值、OpenAI 的广告与营收数字）；[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（收入动机、Gartner 支出预测）；[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})（只向付费用户提供、韩国平台合作）；[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})（外呼测试与商家退出）；[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})（价格与覆盖的定位）；[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})（Codex 与 Agent 的周活口径、Gartner 数字）。
+- 2026-12-14 补充：[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})（商家侧数据来源、结账与收费对照）。

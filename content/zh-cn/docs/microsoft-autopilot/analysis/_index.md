@@ -2,10 +2,10 @@
 title: "Microsoft Autopilot 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-12
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
-  Microsoft Autopilot 是微软 Microsoft Copilot 中的常驻云端个人智能体，前身是 2026-06-02 发布的 Microsoft Scout，2026-09-25 更名，2026-11-17 起在 Frontier 向美国部分客户分阶段推出（公开预览日期 11-30），仍限美国、没有 GA 日期；每个 Autopilot 每月固定 100 Copilot Credits、其余按量计费（0.01 美元/credit）。分析覆盖到 2026-12-12 收集的资料，其中包括 12-08 至 12-11 第一份微软以外的用户实测。
+  Microsoft Autopilot 是微软 Microsoft Copilot 中的常驻云端个人智能体，前身是 2026-06-02 发布的 Microsoft Scout，2026-09-25 更名，2026-11-17 起在 Frontier 向美国部分客户分阶段推出（公开预览日期 11-30），仍限美国、没有 GA 日期；每个 Autopilot 每月固定 100 Copilot Credits、其余按量计费（0.01 美元/credit）。分析覆盖到 2026-12-13 收集的资料，其中包括 12-08 至 12-11 第一份微软以外的用户实测。
 ---
 
 ## 概要

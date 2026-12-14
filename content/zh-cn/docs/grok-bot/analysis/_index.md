@@ -2,10 +2,10 @@
 title: "Grok Bot 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
-  Grok Bot 是 xAI（SpaceXAI）推出、运行在 SpaceXSI 托管云上（底层即 Cursor 的云端计算机，12-10 起文档把 Cursor 改称 Grok Build）的常驻 Bot 团队，主打工作场景，随 X、Cursor、SuperGrok 套餐提供，2026-11-11 的 1.0 转向团队协作；分析覆盖截至 2026-12-13 收集的 96 篇 Grok Bot 资料和 75 篇行业资料。
+  Grok Bot 是 xAI（SpaceXAI）推出、运行在 SpaceXSI 托管云上（底层即 Cursor 的云端计算机，12-10 起文档把 Cursor 改称 Grok Build）的常驻 Bot 团队，主打工作场景，随 X、Cursor、SuperGrok 套餐提供，2026-11-11 的 1.0 转向团队协作；分析覆盖截至 2026-12-13 收集的 97 篇 Grok Bot 资料和 75 篇行业资料。
 ---
 
 ## 概要

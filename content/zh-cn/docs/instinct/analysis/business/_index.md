@@ -3,7 +3,7 @@ title: "Instinct：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
 analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-12
+sourcesUntil: 2026-12-13
 description: >
   Instinct 由 14 人的 Spear Street Technology 运营，五个月四轮融资到 100 亿美元估值；对用户免费，12 月称已开始与商业伙伴签收入分成协议，设想成为「替用户花钱」的平台。规模数字多为公司自述（12 月称有数百万活跃用户），第三方能核对的是购物流量份额：约占智能体订单与请求的十分之一。
 ---
@@ -94,6 +94,8 @@ Forter 是每日刷新的活页，上表取自资料页 12-09 取文的 12-08 �
 
 **商家侧。** 温德姆 CEO 点名向 Muse、Dots、Instinct 开放库存，经中央预订系统直接提供房态和价格；摩根士丹利分析师认为智能体每单预订成本可能低于在线旅行社（[温德姆开放库存]({{< relref "/docs/industry/sources/media/2026-10-22-skift-wyndham-ai-booking-agents" >}})）。Zocdoc 把 Instinct 纳入 Care Access Network（[Zocdoc：预约挂号合作]({{< relref "/docs/instinct/sources/community/2026-10-29-zocdoc-instinct-booking" >}})），Shopify、OpenTable 是官方宣布的合作（[与 Shopify 合作]({{< relref "/docs/instinct/sources/official/2026-09-28-instinct-shopify-partnership" >}})、[与 OpenTable 合作]({{< relref "/docs/instinct/sources/official/2026-10-30-instinct-opentable-partnership" >}})），见 [连接器]({{< relref "/docs/instinct/analysis/connectors" >}})。资料中没有任何一家商家公开与 Instinct 的佣金条款。
 
+**商家怎么对接。** Nile 12-08 从商家一侧整理：Instinct 经 Shopify 合作用 Shop Pay 结账，同时也从品牌网站、大型零售商和评测网站取数；商家按每笔销售付分成，费率未公开（依据是 Shinn 9 月的播客）；来自 Instinct 的 Shop Pay 订单在商家店里完成，但 Shopify 没有单独的渠道标签，Nile 建议商家看订单来源字段或直接问 Instinct 的商家团队。对照的 Muse 目前没有智能体费用，Dots 未声明商家费用（[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})）。Nile 自身卖商品数据服务，建议部分带有推销目的。
+
 ## 成本
 
 创始人 9 月称算力需求每周翻倍，只能提前采购（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）；社区作者转述争取算力占去他约 40% 的时间（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。12 月他回应外界拿 Grok bot 烧钱作比的质疑：服务成本每三个月下降 10 倍，质量、参与度和信任指标（连信用卡、完成购买、每日使用）都没有退化，预计 12 到 18 个月后服务一个个人助理的成本近乎可以忽略（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。12-10 他对 Bloomberg 称，随着用量增长，服务交付成本已大幅下降（[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})），仍没有给出数字。降本的技术路线见 [模型]({{< relref "/docs/instinct/analysis/models" >}})。
@@ -171,3 +173,4 @@ Forter 是每日刷新的活页，上表取自资料页 12-09 取文的 12-08 �
 - [Noah Shinn 谈应用与 Google 合作]({{< relref "/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google" >}})：Sources 访谈节选，成立 10 个月、数月内数百万用户。
 - [Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})：B 轮 2.5 亿美元的另一处出处。
 - [Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})：早期用户称选品推荐「有点 pushy」。
+- [Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})：商家侧对接方式、分成与订单归因。

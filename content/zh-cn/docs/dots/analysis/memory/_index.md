@@ -16,6 +16,7 @@ description: >
 - 用户目前不能查看、编辑或删除单条 dot 记忆；断开插件只停止新的访问，不删除已获得的信息；唯一的清除办法是删除或重置 dot。关闭 ChatGPT 记忆只停止新记忆在两者间共享，dot 仍会使用已知信息。11 月的第三方横评普遍把这一点列为 dots 相对 Muse、Claude Duet 的短板。12-02 OpenAI 向 The New Stack 确认仍没有删除单条记忆的机制，要求 dot「停止引用」某些信息不等于删除。12-08 版企业安全文档写明删除 dot 后 30 天内删除其上下文与研究笔记，但云端计算机快照、缓存的 Space 文件副本另有例外。
 - 同一个 dot 跨设备、跨渠道共享记忆，但各渠道的可见对话分开；把私人信息带到团队频道需要所有者许可。委派出去的任务只拿到 dot 给它的上下文。
 - 依托 ChatGPT 是 dots 的记忆优势：实测用户提到 dot 会翻出 ChatGPT 历史里的待办，记者实测中 dot 自己从旧邮件里发现会计没有确认报税；12 月 Plus 全面开放后的几篇实测里，新建的 dot 第一条消息就引用了 ChatGPT 历史（月度财务快照、前一天的订单读取测试）。但国内用户的上下文主要在微信，dots 接不到；也有实测者把会带入平时 ChatGPT 的信息列为缺点，因为工作和私人信息混在同一账号里。
+- APPSO 的 Plus 多日实测显示，dot 能跨历史 Chat 与 Work 窗口读取对话原文，把几天里散落的语音对话捞回来整理后写进 Notion；对 Chat、Work、Codex 都只读，不能代发消息，也碰不到 Codex 对话。
 - 12-08 起 dot 有自己的邮箱，官方写明与 dot 往来的邮件视同 ChatGPT 对话，取决于记忆设置，可能记住转发线程里关于其他人的信息；PCWorld 担心 dot 回邮件时会用到此前所有对话里的细节。
 - 第三方评测中，PersonalAgentEval（MatrAIx，12-03）给 Dots 的「记忆维护」打 74.5 分，40 个智能体的平均为 53.7；一位日本作者让 dot 记住三条业务规矩，后续报价、台账中都遵守了。
 
@@ -119,8 +120,20 @@ PersonalAgentEval（MatrAIx，排行榜 12-03 更新）的分项中，Dots 的�
 
 micro1 的基准观察到的问题不限于 dots：撤回偏好不等于删除记忆，重置后早期上下文有时重新出现；dots 在需要隐式个人上下文来选择的题目上表现不稳定（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
 
+## 跨窗口读取对话原文：只读
+
+APPSO 在 Plus 开放后连续实测数日，最看重的一点是 dot 能跨进过往的 Chat 和 Work 窗口，把对话「原文」提取出来作为素材（[APPSO：Dot 跨窗口实测]({{< relref "/docs/dots/sources/media/2026-12-13-appso-dot-cross-window-test" >}})）。
+
+- **短链路。** 作者在一次见面后用手机语音在 Chat 里复盘，此后几天又陆续追加碎片对话；让 dot 整理时，它跨过几天的日期，收集了不同时间点围绕同一主题的语音对话原文，梳理后经 MCP 写进 Notion，「我完全不需要在中间做任何转交动作」。
+- **长链路。** 作者想让 dot 把 Chat 里生成的学习计划直接发进对应的 Codex 对话，结果是：「无论是面对 Chat、Work 还是 Codex，Dot 目前拥有的都是「只读权限」」，不能代替用户在这些窗口里发送消息，Codex 对话「目前更是无法直接触达」。dot 改为把两周里相关的对话连同学习计划原文提取成一份 Markdown，由作者手动交给 Codex 对话。作者认为不让智能体往进行中的对话里插话是合理的，否则容易把原有上下文搞乱。
+
+作者把「提取原文」与「摘要总结」分开：总结是一次二次生成，会抹掉措辞和推导过程，还可能添进原文没有的东西；提取直接用 Chat 里留下的文本。作者据此认为 dot 走的路线与小豆、Muse 不同：后两者从行为数据里提炼「偏好标签」，dot 面向把 Chat 当草稿本的知识工作者。
+
+这与官方「你的 dot 可以搜索你过去的 ChatGPT 对话以获取相关上下文」的说法一致（[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})），实测补上了边界：能读、能跨天检索，不能写回其他窗口。这是单人数日的体验，资料中没有其他实测核对 Codex 对话是否一律读不到。
+
 ## 资料缺口
 
+- dot 读取 Chat、Work、Codex 历史的范围：Codex 对话读不到是普遍限制还是个例，以后是否开放写入其他窗口。
 - 笔记的存放位置、容量、保留期限，以及如何整合、压缩和遗忘。
 - 是否会提供查看和编辑单条记忆的功能（截至 2026-12-13 的资料仍没有；12-02 OpenAI 向 The New Stack 确认没有删除单条记忆的机制，12-08 版安全文档仍写「单个 dot 记忆无法删除」）。
 - 「停止引用」的指示如何生效、是否长期有效，被要求不再引用的信息何时真正清除。
@@ -138,3 +151,4 @@ micro1 的基准观察到的问题不限于 dots：撤回偏好不等于删除�
 - 2026-12 补充：[What's new：自定义指令]({{< relref "/docs/dots/sources/official/2026-11-09-docs-whats-new-custom-instructions" >}})（自定义指令）；[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})（隐私中心对记忆的说明）；[发布说明：Health]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-health-android-desktop-dots-sites" >}})（Health 进入 dots）；[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（记忆可见性对照）。
 - 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（关闭记忆后的行为、「停止引用」不等于删除）。
 - 2026-12-13 补充：[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})（12-08 版保留与删除表）；[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})（切换渠道不重置记忆）；[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})（邮件按对话处理）；[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})、[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})、[三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})（新建 dot 带入 ChatGPT 历史）；[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（记忆评测与规矩实测）；[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})（记忆可见性对照）；[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})、[Dot 自主发现编码新纪录]({{< relref "/docs/dots/sources/community/2026-12-04-dot-made-discovery-without-asking" >}})（单条对话的两面）。
+- 2026-12-14 补充：[APPSO：Dot 跨窗口实测]({{< relref "/docs/dots/sources/media/2026-12-13-appso-dot-cross-window-test" >}})（跨 Chat、Work 窗口只读提取原文）。

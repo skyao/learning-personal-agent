@@ -2,7 +2,7 @@
 title: "Grok Bot：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   Grok Bot 用「应用」（OAuth 连接器）、与 Cursor 通用的 MCP 服务器、插件和技能接入第三方服务，没有应用时退回到云端电脑上的浏览器；令牌留在 Cursor 的连接器后端，Bot 拿不到。连接器面向工作场景，覆盖办公、开发、数据和 CRM，企业管理沿用 Cursor 的团队市场策略。
@@ -187,6 +187,8 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 - Bloomberg 记者近一个月实测五款智能体，写 Grok Bot 插件「超过 500 个」，对照 Dots 超过 10,000 个；作者改 Google 密码导致 Google Calendar 连接断开时，Grok Bot 立刻发出了通知（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。这与 11 月 Offhand 的约 400 个都不是官方数字。
 - 几份 12 月的横评只列常见连接（Gmail、Google Calendar、Slack、Notion、Google Drive、X 等），没有新的实测数据（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})）。
 
+- Feisworld 作者用 Grok Bot 做纪录片时，Bot 跨 Dropbox 和 Google Photos 取访谈素材与照片，连上 ElevenLabs 生成克隆声音旁白，最后直接在 Instagram 排期 Reels 并同步到 Facebook；同一批素材换到 Claude Duet 时，授权 Dropbox 文件夹后始终读不到文件（[Feisworld：纪录片长测]({{< relref "/docs/grok-bot/sources/community/2026-12-13-feisworld-grok-bot-documentary" >}})）。文中没有写这几项是经内置连接器还是 MCP、浏览器接入。
+
 ## 2026-12-03 官方指南：把防护做进 MCP
 
 官方 12-03 发布的 Team Bot 搭建指南（作者为团队成员 Eric Zakariasson）以 SpaceXSI 内部一个开通账号与订阅的 Team Bot 为例，第一步就是连接器（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）：
@@ -266,3 +268,4 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 - [接入 Apple Health]({{< relref "/docs/grok-bot/sources/media/2026-12-04-grok-bot-apple-health" >}})、[Grok Bot 手表与健康数据]({{< relref "/docs/grok-bot/sources/community/2026-12-10-the5krunner-apple-watch-health" >}})：Apple Health 连接器与数据去向。
 - [Grok Bot 详解]({{< relref "/docs/grok-bot/sources/community/2026-08-20-grok-bot-explained-stacktree" >}})、[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})：自定义 MCP 连接器实测、Grok Build 插件市场。
 - [Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})：插件数量、断线通知、X 整合。
+- [Feisworld：纪录片长测]({{< relref "/docs/grok-bot/sources/community/2026-12-13-feisworld-grok-bot-documentary" >}})：Dropbox、Google Photos、ElevenLabs、Instagram 的实际使用。

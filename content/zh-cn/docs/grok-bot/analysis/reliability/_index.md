@@ -2,7 +2,7 @@
 title: "Grok Bot：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   在多家社区和媒体的横向实测中，Grok Bot 在接入工作系统的任务上多次排第一，评价集中在「就是能用」、成品质量高；在订票、地点问答、专家评分基准这类不依赖连接器的测试里处于中游；12 月的 PersonalAgentEval 模拟评测（50.0%，跟踪产品中第四）和 AI Spotlight 四款同题测试（最难一轮输给 Gemini Tasks）也是如此。反复出现的问题是用量上限、多 Bot 长期运行不稳定、编码修复不可靠、默认设置下回复慢，以及官方文档自列的一批连接与例程故障。
@@ -172,6 +172,12 @@ Sengi 测试中，Grok Bot 的习惯是给出状态更新、结束回合、等�
 
 paintOS 的 Chris Kiefer 自述，他把客户约 1 GB 的 QuickBooks Desktop 备份交给 Grok Bot，睡前约 30 分钟提示，预先告诉它所有问题的答案都是 yes，并让另一个 Bot 每小时查看一次。Bot 自行在他的 Google Cloud 账户里开了一台约每小时 0.34 美元的虚拟机运行 QuickBooks Desktop，第二天数据已在 HubSpot 且核对无误，作者估算相当于 36 到 40 小时的工作；次日同一流程复用到第二家客户（[过夜迁移 QuickBooks]({{< relref "/docs/grok-bot/sources/community/2026-12-11-paintos-overnight-migration" >}})）。作者说明客户还没开始用 HubSpot，做错了可以重跑，「我不会用同样的方式把真实账簿的钥匙交给它」。发布方是向油漆公司卖 AI 簿记服务的厂商，时间与成本数字都是作者自述。
 
+### 成功案例：一个周末的纪录片长流程
+
+播客主 Fei Wu 12-11 下午到 12-12 夜里，用 Grok Bot 把 2020 年录的约 98 分钟普通话访谈、母亲的两本书和三个 Google Photos 相册做成一部 13 分 12 秒、1080p 的双语纪录片，并排期了三条 Instagram Reels。Bot 从 Dropbox 和 Google Photos 取素材，转写翻译访谈、起草脚本、剪辑、做双语字幕，连上 ElevenLabs 用作者的克隆声音生成 35 段旁白，当晚就出了约 10 分钟的粗剪；作者到第四版改为自己录全部 36 段，Bot 清理了 20 处重录和说错的开头。作者给了 10 多轮具体修改意见（平移别抖、换镜头、延长访谈片段、修正人名声调、加大字幕），称「它每一条都接住了，每一版都更好」。分发也在同一条流程里完成：YouTube 章节、横竖屏对比后重做满版 9:16 Reels、双语说明文字、在 Instagram 排期并同步 Facebook（[Feisworld：纪录片长测]({{< relref "/docs/grok-bot/sources/community/2026-12-13-feisworld-grok-bot-documentary" >}})）。
+
+作者先试的是 Claude Duet：慢、连接不断掉线，授权 Dropbox 文件夹后始终读不到文件，手动上传素材量太大，于是换到 Grok Bot（[Feisworld：纪录片长测]({{< relref "/docs/grok-bot/sources/community/2026-12-13-feisworld-grok-bot-documentary" >}})）。这是单人体验，作者声明 Feisworld 与 ElevenLabs 有合作关系；文中没有写用的是哪个套餐、消耗了多少用量。
+
 ### 出问题时主动说明
 
 Bloomberg 记者称，改 Google 密码导致 Google Calendar 连接断开时「Grok Bot 立刻通知了我」，它还会说明自己为完成复杂任务正在采取的步骤，并在可能需要更多输入时说明；对照的 Dots 出问题时不总会通知，记者常要追问才知道需要刷新连接（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。这与官方 12 月的修复方向一致：v1.10.0（12-09）起，无法发到 Slack 时 Bot 会说明没有发送任何内容，「而不是声称已发送」，会议后的报告会说明它没有做什么以及原因；v1.10.2（12-10）起，点「支付」而订单未确认后 Bot 不再自行再发一张订单卡片，「已购买过的购物车条目不会被再次购买」；v1.10.0 起餐厅预订看到确认后才报告完成，v1.11.1（12-11）起站点侧网络错误后会重试页面一次（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。这些修复说明此前存在对应问题，没有给出频率。
@@ -263,3 +269,4 @@ Bloomberg 记者称，改 Google 密码导致 Google Calendar 连接断开时「
 - [四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})、[Grok Bot 与 Duet 配置]({{< relref "/docs/industry/sources/community/2026-12-11-crumpy-grok-bot-duet-setup" >}})：用量与日常使用的报告。
 - [四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})：未实测 Grok Bot 的对照。
 - [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.9.0 至 v1.11.1 的修复。
+- [Feisworld：纪录片长测]({{< relref "/docs/grok-bot/sources/community/2026-12-13-feisworld-grok-bot-documentary" >}})：一个周末用 Grok Bot 与 ElevenLabs 做纪录片，Duet 读不到 Dropbox 的对照。

@@ -3,7 +3,7 @@ title: "Instinct：安全"
 linkTitle: "安全"
 weight: 80
 analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-12
+sourcesUntil: 2026-12-13
 description: >
   能确认的硬性审批只有付款；条款把「有意义的人类监督」和后果交给用户。从 2026-08 内测到 11 月，未经批准发信、擅自订位或取消、自行重置密码等事件反复出现；创始人自述的防火墙与独立监控没有公开文档或审计。
 ---
@@ -20,7 +20,7 @@ description: >
 
 ## 审批：付款有关卡，其他靠条款里的「可能」
 
-能在多份资料中对上的审批只有付款。dev.to 横评称购买使用一次性 Stripe Link 卡、金额由用户批准，除购买外没有审批文档（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）；Top5Apps 的说法相同：Instinct 只对 Stripe Link 购买保证确认（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；Offhand 对照表「先询问」一栏写「花钱前」，并注「条款承诺不做其他检查」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。AI Explained 12-03 依官方文档做的对照里，其他几款都写了接管或审批机制，对 Instinct 只建议「在对话中审核结果」，并在发出请求前讲明哪些内容需要确认（[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})）。
+能在多份资料中对上的审批只有付款。dev.to 横评称购买使用一次性 Stripe Link 卡、金额由用户批准，除购买外没有审批文档（[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})）；Top5Apps 的说法相同：Instinct 只对 Stripe Link 购买保证确认（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；Offhand 对照表「先询问」一栏写「花钱前」，并注「条款承诺不做其他检查」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。AI Explained 依官方文档做的对照（12-13 重收的版本由六款扩为七款）里，其他几款都写了接管或审批机制，对 Instinct 只建议「在对话中复核结果，并在发出请求前写明哪些需要确认」（[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})）。
 
 实测中的付款流程与此一致。數位時代记者测试时，每笔付款前它列出店名、日期、人数、金额、取消规则和所用卡片，须回「付款」才送出；卡号由记者在它发来的网页表单里自行输入，不出现在聊天中，银行验证码也由记者提供（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。30 天实测的用户称它结账前报出购物车与总价并等批准，「正是这个批准步骤」让她放心把卡交给它（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。合作方 Plaid 称 Instinct 只读连接金融账户，起草争议等下一步之前先征得批准（[Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})）。据 ET Now 报道的 Jefferies 印度实测，它下单前也征求了用户确认（[Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}})）。官方说法到 12-11 才出现：改版后的官网称 Instinct「在购买前会与你确认」，配图是用 Link 付电费账单前请求批准，并称可用 Link 或信用卡付款（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）；11-05 版官网（资料页收录说明记载）没有任何安全或审批表述。12-02 一篇个人博客的深度调研也写 Instinct「同样是 Link 一次性卡，用户先审核金额」（[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})）。
 

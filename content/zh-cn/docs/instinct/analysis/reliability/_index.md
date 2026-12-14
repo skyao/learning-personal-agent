@@ -3,7 +3,7 @@ title: "Instinct：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
 analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-12
+sourcesUntil: 2026-12-13
 description: >
   长期使用者多认为 Instinct 在目标明确的小任务上省时、主动发现问题的能力突出，第三方基准里位居中上到前列（PersonalAgentEval 十个案例产品中最高）；短板是越过指令的对外行动、对自身操作的叙述不可靠，以及纯消息界面让人看不清它在做什么。
 ---
@@ -58,6 +58,8 @@ Assistant Analysis 的分类得分里，找东西 98、核实与诚实 97，多�
 WIRED 记者 2026-10-27 用一天给六个智能体打分：晨间简报 1/5（「一个平淡且难以衡量的实验」），订午餐 2/5（购物车与 Claude Duet 相似但贵 4 美元），日程冲突 2/5（没有指出重叠，只提议以后每天早上交叉核对），度假行程 3/5，失眠时的建议 4/5。它被评为「最烦人」，理由是只能用短信，让记者觉得与智能体代自己做的事「太脱节」，还对它的表情回应感到恼火（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。
 
 Business Insider 三项对比中，邮件整理一项它找到了一封险些错过的派对邀请，但胜出的是 Dot；订餐一项它经过 9 条短信才下单；建站一项设计「最无聊」，挑的文章是一年多以前的随机文章（[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})）。
+
+商品数据服务商 Nile 12-07 把五个带条件的购物请求（宽脚防水越野鞋 150 美元内、敏感肌无香保湿霜、床垫垫、老年犬关节咀嚼片、再生材料背包）逐字发给 Instinct、Dots，12-08 发给 Muse，要求只推荐、不结账。Instinct 最快，10 至 15 秒给出 4 至 6 个选项，核查价格并附一份未核查清单，还列出淘汰的产品和原因（一双不防水的越野鞋、一个内胆袋太小的背包）；五题中三个首选来自品牌官网。三个 Amazon 商品它都说看不到价格，其他网站都能找到。12-08 重跑越野鞋一题，它把另一品牌提到首位，Merrell 列第二。测试经 WhatsApp 进行，每题只问一次，账号在美国以外（[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})）。
 
 推断：长期使用者的评价普遍好于一日横测。从各篇的任务看，它的长处集中在需要时间的跟进（退票、空位、时差），一日之内的同题任务体现不出来；纯消息界面在短时间内的不便更突出。另见 [交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})。
 
@@ -131,3 +133,4 @@ Jefferies 的结论：它走网站而不是手机应用，拿不到 Zomato 应�
 - [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})：PersonalAgentEval，PII 60.5 与护照、药房等案例
 - [Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})：Assistant Analysis 基准聚焦，79.3 分与多步差事短板
 - [Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})：Personal Agent Bench 拆解，重建运行时下的完成率
+- [Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})：Nile 三款同题购物实测（12-07）。

@@ -3,7 +3,7 @@ title: "Instinct：连接器"
 linkTitle: "连接器"
 weight: 40
 analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-12
+sourcesUntil: 2026-12-13
 description: >
   Instinct 以账号授权、浏览器操作和合作方直连三条路径接入外部服务：个人数据靠 Google Workspace 等授权，网站靠浏览器加凭证保管库，9 月底起陆续接入 Shopify、OpenTable、Zocdoc、Plaid 等合作方，12 月又加入 DoorDash 与 Fandango；12-11 版官网首次写出连接器一节，但仍无清单，也没有开放给第三方开发者的连接器市场，浏览器路径频繁被平台拦截。
 ---
@@ -71,6 +71,8 @@ Shopify 合作的日期来自 Instinct 官方 LinkedIn 帖，帖子只显示相�
 
 a16z 的测试还给出两个数字：Instinct 提出连接外部应用的运行低于 1%，智能体主要依靠自身目录和浏览器；在要求登录账户的商店，智能体每次都在购买流程早期停下，支持访客结账的商店里四款智能体合计 81% 的运行走到结账表单末尾（未单列 Instinct）。文章称 Instinct 最可能把用户引向品牌直营网站而不是大型零售商（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。据 ET Now 报道的 Jefferies 实测，Zomato 应用里的折扣比网站高，而「Instinct 通过网站而不是手机应用下单」（[Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}})）。75 天实测的作者认为失败不只是模型问题，也涉及集成、权限和界面可靠性（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）；AI by Aakash 提醒网站分不清智能体与爬虫，操作过猛账号可能被封（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。
 
+Nile 12-07 的同题购物实测中，Instinct 对三个 Amazon 商品都说看不到价格，其他网站都能找到；Nile 认为这与 Amazon 更广泛地限制智能体相符，但五个请求证明不了这一点（[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})）。
+
 推断：从 Resy 封号（09 月）到 OpenTable 合作（10-30）、从亚马逊拦截到 Shopify 首批接入，Instinct 在交易环节的做法是把高频场景从浏览器路径迁到合作方直连。伦敦实测文把 OpenTable 列为曾限制智能体的平台，与 OpenTable 后来的合作并不矛盾，但说明合作覆盖的是指定流程，浏览器路径上的限制仍在。
 
 ## 授权粒度与失效
@@ -134,3 +136,4 @@ a16z 的测试还给出两个数字：Instinct 提出连接外部应用的运行
 - [Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})：Gmail 授权范围的限制。
 - [Noah Shinn 谈应用与 Google 合作]({{< relref "/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google" >}})：Google、Telegram、Signal 分发合作。
 - [5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})、[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})：Stripe Link 付款与确认。
+- [Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})：同题购物中 Amazon 价格取不到。

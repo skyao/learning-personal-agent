@@ -3,9 +3,9 @@ title: "Instinct 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
 analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+sourcesUntil: 2026-12-14
 description: >
-  Instinct 是住在短信、iMessage、Signal、Telegram 和电话里的个人智能体，12 月起有自有 App，WhatsApp 只在欧洲、巴西、土耳其保留；由创业公司做、对用户免费、仍是邀请制；本页依据截至 2026-12-13 收集的 85 篇资料（产品资料 40 篇、行业资料 45 篇）。
+  Instinct 是住在短信、iMessage、Signal、Telegram 和电话里的个人智能体，12 月起有自有 App，WhatsApp 只在欧洲、巴西、土耳其保留；由创业公司做、对用户免费、仍是邀请制；本页依据截至 2026-12-14 收集的 88 篇资料（产品资料 41 篇、行业资料 47 篇）。
 ---
 
 ## 概要
@@ -61,7 +61,7 @@ description: >
 | 2026-12-09 | 经 RCS for Business 进入美国的 Google Messages | [Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}}) |
 | 2026-12-10 | Android 独立应用发布、iOS 早期访问；与 Google、Telegram、Signal 分发合作；创始人宣布 12-14 起退出多数国家的 WhatsApp | [Noah Shinn 谈应用与 Google 合作]({{< relref "/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google" >}})、[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})、[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}}) |
 | 2026-12-11 | 官网改版：新增多渠道与 App、隐私安全、连接器三节 | [官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}}) |
-| 2026-12-13 | 以色列竞争管理局确认将申请临时禁令，阻止 Meta 关闭 Instinct 的 WhatsApp 渠道 | [以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}}) |
+| 2026-12-13 | 以色列竞争管理局向竞争法庭提交临时禁令申请，阻止 Meta 关闭 Instinct 的 WhatsApp 渠道，并对 Meta 开启深入审查 | [以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})、[以色列禁令申请已提交]({{< relref "/docs/instinct/sources/media/2026-12-13-tv10-israel-injunction-filed" >}}) |
 | 2026-12-14 | WhatsApp 限制生效（欧洲、巴西、土耳其除外） | [Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})、[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}}) |
 
 ## 整体架构

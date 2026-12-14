@@ -3,7 +3,7 @@ title: "Instinct：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
 analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+sourcesUntil: 2026-12-14
 description: >
   截至 2026-12-13 的资料，Instinct 仍是邀请制、对用户免费、没有公布定价，条款保留以后收费的权利；邀请名额从每人 5 个改为 10 个。可用地区没有公开清单，实际已有印度、台湾、埃及等地用户；12 月起渠道按地区分化：WhatsApp 12-14 起只在欧洲、巴西、土耳其保留，Google Messages（RCS）只在美国，iOS 应用仍是早期访问。
 ---
@@ -77,7 +77,7 @@ ANTI/HYPE 12-04 的说明给出了 Text Instinct 的含义：有邀请的人先�
 | 巴西 | 编辑部 12-04 用巴西号码注册，经 WhatsApp 用葡萄牙语对话；公司从未宣布巴西上线；未测试用银行卡购物，没有消息源确认能在巴西商店完成购买 | [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}}) |
 | 印度 | Jefferies 12-07 报告记录经 WhatsApp 比价订杂货、点外卖，用 UPI 二维码付款；ET Now 称它通过 WhatsApp 和 iMessage 以邀请制提供 | [Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}}) |
 | 印度 | 用户经 WhatsApp 使用六周；12-14 起 WhatsApp 渠道在印度停用 | [Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}}) |
-| 以色列 | Ctech 称 12-14 的限制将把 Instinct 从以色列的 WhatsApp 上移除，竞争管理局拟申请临时禁令 | [以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}}) |
+| 以色列 | Ctech 称 12-14 的限制将把 Instinct 从以色列的 WhatsApp 上移除；竞争管理局 12-13 已向竞争法庭提交临时禁令申请，截至 12-14 未见裁定 | [以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})、[以色列禁令申请已提交]({{< relref "/docs/instinct/sources/media/2026-12-13-tv10-israel-injunction-filed" >}}) |
 
 社区作者称条款按地区分版本，新加坡有监管提示、印度有附录，埃及用户拿到默认版本（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})），详见 [隐私]({{< relref "/docs/instinct/analysis/privacy" >}})。
 
@@ -152,3 +152,4 @@ ANTI/HYPE 12-04 的说明给出了 Text Instinct 的含义：有邀请的人先�
 - [Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})：10-12 查阅条款第 4 节无价格，转引算力短缺报道。
 - [Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})：9 月的等候名单与登录方式。
 - [Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})：印度 WhatsApp 用户。
+- [以色列禁令申请已提交]({{< relref "/docs/instinct/sources/media/2026-12-13-tv10-israel-injunction-filed" >}})：以色列临时禁令申请已提交。
