@@ -3,14 +3,14 @@ title: "对话齐俊元：大厂都在做的 Personal AI，创业公司还有「
 linkTitle: "极客公园：对话齐俊元"
 date: 2026-12-08
 sourceUrl: "https://www.geekpark.net/news/375093"
-altUrls: ["https://www.skwnet.cn/sys-nd/9405.html", "https://m.x-techcon.com/article/216016.html", "https://www.dujian.net/content/fef89d647b?column=ai-daily-brief&issue=2026-12-09&entry=fef89d647b", "https://m.aitntnews.com/newDetail.html?newId=32019", "https://www.sohu.com/a/1111897465_122014422", "https://hub.baai.ac.cn/view/60469"]
+altUrls: ["https://mp.weixin.qq.com/s/bZP8rKBWMD8yIxPV77kC9Q", "https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA==&mid=2247517988&idx=1&sn=28c5e4bcdb7a745bfc063514fd9ebbaa", "https://www.skwnet.cn/sys-nd/9405.html", "https://m.x-techcon.com/article/216016.html", "https://www.dujian.net/content/fef89d647b?column=ai-daily-brief&issue=2026-12-09&entry=fef89d647b", "https://m.aitntnews.com/newDetail.html?newId=32019", "https://www.sohu.com/a/1111897465_122014422", "https://hub.baai.ac.cn/view/60469"]
 author: "未署名"
 publisher: "极客公园"
 language: zh
 fidelity: 全文
 translation: 不需要
 collectedAt: 2026-12-08
-dateNote: "极客公园网站页标注 2026/12/09（published_at 2026-12-09T10:22:40+08:00）；数科网、科技区角、搜狐、智源社区等转载已于 2026-12-08 出现，学习笔记与极客范引文亦标极客公园 2026-12-08 发布，故日期取 2026-12-08；对话本身于 2026-12-06 上午在极客公园创新大会 2027 主舞台举行（据学习笔记整理）"
+dateNote: "极客公园网站页标注 2026/12/09（published_at 2026-12-09T10:22:40+08:00）；数科网、科技区角、搜狐、智源社区等转载已于 2026-12-08 出现，学习笔记与极客范引文亦标极客公园 2026-12-08 发布，故日期取 2026-12-08；对话本身于 2026-12-06 上午在极客公园创新大会 2027 主舞台举行（据学习笔记整理）；2026-12-14 发现极客公园旗下公众号 Founder Park 已于 2026-12-07 20:39（北京时间）发布同一篇（正文与本页约 94% 相同），已补进 altUrls；目录日期未改，以免引用页失效"
 tags: [记忆与上下文, 持续执行, 模型, 商业与规模]
 products: [today]
 ---
