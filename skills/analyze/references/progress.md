@@ -34,6 +34,8 @@
 
 **2026-12-14 Gemini Spark 补一篇**（在 Dots 会话中顺带做，单篇多产品 industry 资料）：Medium 一文 products 去掉 gemini-spark 后，gemini-spark 的 `--new` 只剩 /docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test（業務システム.com 四款中小企业同题实测，12-13 收、已翻译，此前 Dots 已引用）。主对话直接读 Gemini 相关小节，改 reliability（实测表加一行）、continuous-execution（免费版急件 5 分钟内未通知）、security（混入转发指令未执行也未指出、改写前确认）、access-pricing（日本价格行）4 页，`--new` 为 0。
 
+**2026-12-14 Manus Cue 增量**：`--new` 12 篇（manus-cue 11 篇：help.cue.im 帮助页 9 篇〔数据与隐私、电话号码、Memory/Dream/Instructions、消息连接、钱包，5 篇待翻译；邀请码、套餐与价格、注册登录、用量额度〕、Founder Park 张涛对话、Parallel Places API；industry 1 篇：SFEIR 智能体身份），另有 App Store、Google Play 两页 12-13 重收（删去「Once you have access, Plus membership is included at no charge.」、Google Play 改名、内购 Cloud Computer 39 重新列出）。正文约 120 KB，1 个 Sonnet 子 agent 提取（141 条），主对话用折叠稿和「旧文本恰好出现一次」的编辑脚本改了 10 页，新写记忆页（此前资料不足只在总览写一两句）。主要新内容：12-11 帮助页写明新用户不凭邀请码也能注册、商店介绍随后删去免费附带 Plus（「需要邀请码」一句仍在），开放与价格页把「四个月未变」改为「从邀请制到不需要邀请码」；首份官方价格表（Pro 月付 100/年付 1000、Max 200/2000，视频月度上限，号码新购 9.99、云电脑单独计费，没有用量重置券）；Memory 账号级共享、Dream 每 12 小时整理、Instructions 按智能体，与早期「群聊与私聊记忆不互通」实测不一致，页面并列写出；训练退出由「个人账号没有书面方式」改为「按辖区发邮件申请」；消息渠道改为 Apple Messages、WhatsApp、Telegram、LINE，Slack 撤下；Link 1.1.9 起跨地区；张涛称 Cue 发布前两周才从 Manus 拆出、尚未发力。总览描述计数改为按页面实际引用数（29 与 23）。待翻译资料的引语照英文原文写或只转述。「」全页检查另查出 29 处旧页引语与现资料不符（多为旧稿自己加引号的概括或‘’与“”混用），本次未改，留待处理。产品总览的「发展方向」一节（模板 12-14 新增）本次未写，留到写产品篇前与用户确认。`--new` 为 0。资料页问题：子 agent 报 15 条，均不成立（SFEIR 对照表 12-11 仍写凭邀请是作者沿用 9 月发布文，原文如此；套餐页周额度倍数只见于配图，摘要已注明来自配图）。
+
 **2026-12-14 灵光增量**：`--new` 7 篇（灵光 5 篇：AIbase 63 项连接能力细节、中金在线小程序直连与 79 项、IT之家整合阿宝团队、IT之家接入 AI付、科技新知灵光与小豆同题实测；industry 3 篇：36氪「伪命题」、新京报灵光与千问 Go 实测、个人博客深度调研，collectedAt 12-05 至 12-12），已引用资料无重收。资料少（正文约 100 KB，三篇 industry 只读灵光段落），主对话直接读正文，用「旧文本恰好出现一次才替换」的脚本改了总览与 connectors、security、continuous-execution、reliability、business、memory 6 页，未派子 agent。主要新内容：12-08 小程序直连（首批 16 项）、累计 79 项连接；12-09 接入支付宝 AI付，官方称首批五家商家可在对话内下单支付、刷脸指纹或密码核验，推翻此前「付款只能跳转」的结论，但两篇都是官方消息，尚无独立实测，12-12 实测中订房购票仍不代付；12-08 蚂蚁整合灵光与阿宝产研团队，蔡伟负责；与字节小豆的三轮同题实测。新京报称 2.0「上线6天下载量突破200万」，与 1.0 的数字相同，页面写成推断「可能混用」。总览描述计数沿用旧口径（读过的篇数）加新增，为 37 与 15。`--new` 为 0。资料页问题无。
 
 **2026-12-14 Instinct 增量**：15 篇新资料（instinct 10 篇、industry 5 篇，collectedAt 12-05 至 12-13）加 4 篇已引用资料的重收（官网 12-11 整体改版、Forter 两篇活页 12-09 快照、Top5Apps 12-11 版）。2 个 Sonnet 子 agent 提取（约 230 条），4 个 general-purpose 子 agent 各改 2–3 页折叠稿，主对话改总览，12 页全改，形态未变按增量处理。主要新内容：12-09 经 RCS 进入美国 Google Messages，12-10 Android 应用与 iOS 早期访问、Google/Telegram/Signal 分发合作；Meta 12-14 起把它挡在 WhatsApp 之外（欧洲、巴西、土耳其除外），以色列竞争管理局拟申请临时禁令；12-07 DoorDash 合作、Bloomberg 节选提 Fandango 与收入分成；公司自称「数百万」活跃用户；官网首次写出隐私安全与连接器；Personal Agent Bench 拆解（E2B 微型虚拟机、工具命令面、三层记忆、审批卡）、Assistant Analysis 基准、PersonalAgentEval（PII 60.5，案例产品中最高）、Haroon 六周长测、Jefferies 印度外卖实测。设备仍只在总览写，App 归入 channels。`--new` 为 0，无 uncited。事故：01:46 有子 agent 重跑了生成折叠稿的脚本，fold/ 被整体重置，8 页修改与总览丢失，让各子 agent 用 SendMessage 原样重做（各约 1.5 分钟）。以后折叠脚本生成后改名或放到子 agent 看不到的位置，并要求子 agent 改完各存一份 `<slug>.done.md`。全页「」检查 38 条找不到原文（17 条在改动行），交 1 个子 agent 处理。
@@ -48,7 +50,7 @@
 | dots | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | claude-duet | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 |
 | grok-bot | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
-| manus-cue | 12-10 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-09 | 12-04 | 12-10 | 12-09 | 12-07 |
+| manus-cue | 12-13 | 12-04 | 12-13 | 12-13 | 12-13 | 12-13 | 12-04 | — | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | lingguang | 12-12 | 12-03 | 12-12 | 12-12 | 12-12 | 12-03 | — | 12-03 | 12-12 | — | 12-03 | 12-12 | 12-12 |
 | today | 12-11 | 12-08 | 12-11 | 12-08 | 12-08 | 12-11 | 12-08 | 12-08 | 12-04 | 12-04 | 12-11 | 12-11 | 12-07 |
 | gemini-spark | 12-12 | 12-11 | 12-11 | 12-13 | 12-11 | 12-11 | 12-11 | 12-10 | 12-13 | 12-12 | 12-13 | — | 12-13 |
@@ -324,6 +326,9 @@
 | 2026-12-13 | today | 打电话能力的官方说明（上线日期、地区、收费）；张小珺访谈的文字稿 | Today 官网与更新日志；小宇宙节目文字稿或第三方整理 |
 | 2026-12-13 | today、poke | PersonalAgentEval 中两者的分项与案例（目前只有排行榜总分） | MatrAIx 排行榜页的各产品详情 |
 | 2026-12-13 | manus-cue | Cloud Computer 两档 12-10 不再列出的原因；12-09 改名的官方说明 | Cue 帮助中心、官方 X 帐号 |
+| 2026-12-14 | manus-cue | 开放注册、商店介绍删去「免费附带 Plus」的官方公告；12 月以后新注册用户是否还有免费 Plus；Plus 正式价格、各档周额度倍数的正文说明（目前只见于套餐页配图） | Cue 官方 X 帐号、help.cue.im 后续更新、新用户实测 |
+| 2026-12-14 | manus-cue | Memory 账号级共享与早期「群聊与私聊记忆不互通」实测的关系；Memory 的查看、编辑、导出界面；张涛所说每天主动浏览用户上下文的机制 | help.cue.im、实测 |
+| 2026-12-14 | manus-cue | Slack 撤出消息渠道的时间与原因；应用连接器帮助页（「如何连接和管理应用」） | help.cue.im |
 | 2026-12-13 | claude-duet | 推广额度 2027-01-08 之后的安排；每 24 小时 75 美元限额的适用条件；结束预览后新加入用户有无限额重置；各套餐能跑多少任务的官方数据 | /docs/claude-duet/sources/official/2026-12-10-help-promotional-credit-december |
 | 2026-12-13 | claude-duet | EEA、英国、瑞士开放时间；Enterprise 私有测试的条件、管理控制与数据规则 | /docs/claude-duet/sources/official/2026-12-10-work-new-rhythm-claude-duet |
 | 2026-12-13 | claude-duet | Duet 专门的训练说明、保存期限与数据区域；Team 所有者可见的「其他数据」；Team 管理 FAQ 原文（不用组织默认模型、须提供最新两个 Opus 版本的出处）；Compliance API 何时纳入 Duet 聊天 | 目前训练只有 CyberQ 记录的引导页一句，/docs/claude-duet/sources/media/2026-12-11-cyberq-taiwan-prompt-injection-test |
