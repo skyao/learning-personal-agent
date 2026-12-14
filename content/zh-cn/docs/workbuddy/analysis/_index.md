@@ -2,10 +2,10 @@
 title: "WorkBuddy 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-12
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
-  WorkBuddy 是腾讯 2026-03-04 正式发布的桌面 AI 工作台，在用户电脑上执行任务，可经微信、企业微信等即时通讯软件远程遥控；分析覆盖截至 2026-12-12 收集的 65 篇 WorkBuddy 资料和 10 篇涉及它的行业资料。
+  WorkBuddy 是腾讯 2026-03-04 正式发布的桌面 AI 工作台，在用户电脑上执行任务，可经微信、企业微信等即时通讯软件远程遥控；分析覆盖截至 2026-12-13 收集的 67 篇 WorkBuddy 资料和 10 篇涉及它的行业资料。
 ---
 
 ## 概要
@@ -88,6 +88,7 @@ description: >
 | 2026-12-09 | 5.13.0（灰度中）：临时对话、连接器推荐、移动端登录与远程连接独立开关、高级用量策略、云端任务选分组；远程控制以 Beta 回归（据社区实测）；获 HarmonyOS 年度先锋榜「年度手机应用」 | [更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})、[WorkBuddy 远程控制回归]({{< relref "/docs/workbuddy/sources/community/2026-12-11-workbuddy-remote-control-returns" >}})、[WorkBuddy 鸿蒙年度应用]({{< relref "/docs/workbuddy/sources/media/2026-12-09-workbuddy-harmonyos-annual-app" >}}) |
 | 2026-12-10 | 5.13.1（灰度中，8 项修复，含关闭锁屏运行后定时任务仍在锁屏执行） | [更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}}) |
 | 2026-12-11 | 国际版定价页（12-11 取文）为 Free、Pro、Pro+、Ultra 四档，新增每日签到积分；雷鸟 iO 智能眼镜发布会称已接入 WorkBuddy | [国际版四档定价]({{< relref "/docs/workbuddy/sources/official/2026-12-11-intl-pricing-details" >}})、[国际版签到积分]({{< relref "/docs/workbuddy/sources/official/2026-12-11-intl-check-in-credits" >}})、[WorkBuddy 接入雷鸟iO]({{< relref "/docs/workbuddy/sources/media/2026-12-11-rayneo-io-workbuddy" >}}) |
+| 2026-12-13 | 教师认证奖励从 1000 积分升至 2000 积分（9 月推出），活动计划持续到 2027-03-31，首次领取限量 100 万份 | [IT之家：教师认证奖励升级]({{< relref "/docs/workbuddy/sources/media/2026-12-13-ithome-teacher-credits" >}}) |
 
 ## 整体架构
 
