@@ -2,16 +2,17 @@
 title: "蚂蚁灵光：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-12
 description: >
-  「帮我管」是灵光 2.0 的核心：用户交代一件事，灵光自己定检查频率和提醒时点，在云端持续盯价格、汇总群消息、出周报，有变化时通知。截至 2026-12-03，托管多停留在「盯着和提醒」；CTO 林怿称主动提醒只做到三层中的第一层加少量第二层，「整体可能太保守了」。实测中定时与盯价大多按时发生，但仍没有一个月以上的长期记录和完成率数据。
+  「帮我管」是灵光 2.0 的核心：用户交代一件事，灵光自己定检查频率和提醒时点，在云端持续盯价格、汇总群消息、出周报，有变化时通知。截至 2026-12-12，托管多停留在「盯着和提醒」；CTO 林怿称主动提醒只做到三层中的第一层加少量第二层，「整体可能太保守了」。实测中定时与盯价大多按时发生，但仍没有一个月以上的长期记录和完成率数据。
 ---
 
 ## 概要
 
 - 官方把 2.0 的变化概括为从「任务执行者」转向「任务管理者」：用户授权后，灵光持续监测状态，满足条件或到达节点时主动提醒或执行。官方例子有钉钉班级群、机票价格、会员自动续费、智能家居条件触发。
 - 实测中最常见的用法是盯价（机票、商品、金价、房源、演唱会票务）和定时汇总（每晚开销、钉钉群、邮件、养车周报）。检查频率常由灵光自己决定，它也会把一个请求主动整理成定时任务。
+- 科技新知 12-12 的同题实测给出了灵光自定的检查节奏：短途游每周三晚、自动续费每月 1 日晚；设任务的当场先交一轮结果。同题的字节小豆先问通知时间、建好任务，再按周期给信息。
 - 主动程度评价不一：多数实测称它会主动跟进、弹窗、重排计划，霞光AI实验室则称灵光「完全依赖用户发起指令」，不像 Today AI 每天发早晚简报。林怿把主动提醒分三层，称灵光现在只做第一层加少量第二层，「整体可能太保守了」。
 - 团队的路线是「先读、再盯、最后才办」：账单分析、航班、价格监控等只读场景先开放，订咖啡、叫车等轻执行其次，支付和发消息的最后一步交回用户。晚点与中国テック番犬都称，目前的托管多停留在盯着和提醒。
 - 仍没有任务数量和时长上限、暂停与重试的说明；最长的实测是 OFweek 的一周，长期任务能否按时交付还没有人验证。
@@ -53,6 +54,11 @@ description: >
 | 自动续费 | 用户让灵光翻两年账单找自动续费，并设每半个月查一次 | [华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}}) |
 | 钉钉班级群 | 双职工家长让灵光盯班级群、整理老师通知成待办，再调用米家打印机打印复习资料 | [华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}}) |
 | 视频平台云包场 | 每天推送可抢的云包场，列出剧目、时间、余座；作者称五款产品中只有灵光和小微完成了一两步（12-04 发表，未写测试日期） | [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) |
+| 周末短途游 | 默认每周三晚检查天津周边短途游，以免票、折扣为准，没有值得去的就不通知；当场先给出本月候选（免票、免费预约、门票折扣），再请用户选择下一步 | [科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}}) |
+| 自动续费 | 每月 1 日晚检查一次支付宝自动扣款，对确认仍在续费的项目设到期前 3 天提醒；当场先读近一年扣款做摸底，等用户确认哪些仍在续费 | [科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}}) |
+| 跨年行程 | 行程存入旅记小应用，设四条日程提醒；作者称次日灵光更新信息，提醒音乐会门票即将售罄 | [科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}}) |
+
+科技新知的概括是：灵光「先给结果，再按照设定周期持续更新」，小豆「先建立定时任务，再按周期提供信息」（[科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}})）。
 
 晚点引产品经理寺二列出的后台用例：把第三方小程序优惠券与订票服务组合规划最便宜的出行方案，减肥、读书打卡，跟进孩子三年级数学竞赛进度，规划 12 月 6 日搬家买行李箱的每个节点（[晚点：托管量]({{< relref "/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric" >}})）。这些是团队转述的用例，不是独立实测。
 
@@ -97,3 +103,4 @@ description: >
 - 社区：[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})、[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})，自定频率与每日汇报；[特工宇宙：内测]({{< relref "/docs/lingguang/sources/community/2026-10-13-tegongyuzhou-beta-hands-on" >}})，内测期的长期任务。
 - 新增（2026-12-05）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})，云包场推送与被动执行的同题实测。
 - 新增（2026-12-04）：[雷峰网：300 万]({{< relref "/docs/lingguang/sources/media/2026-11-11-leiphone-3-million-tasks" >}})，官方对「帮我管」的描述；[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})，林怿的三层提醒；[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})、[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})，持续任务实测；[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，与 Today AI 的主动性对照；[晚点：托管量]({{< relref "/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric" >}})、[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，团队用例、「先读再盯后办」与推送调优；[中国テック番犬]({{< relref "/docs/lingguang/sources/media/2026-11-17-ant-lingguang-2-delegation-3-day-retention" >}})，托管停留在提醒阶段的判断。
+- 新增（2026-12-14）：[科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}})，与小豆同题的定期检查节奏。

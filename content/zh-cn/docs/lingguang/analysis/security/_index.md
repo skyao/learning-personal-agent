@@ -2,10 +2,10 @@
 title: "蚂蚁灵光：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-12
 description: >
-  灵光 2.0 的安全设计以蚂蚁 APASS 为中心：授权密钥与智能体分离托管，授权按需弹出、可随时撤销。CTO 林怿称指令和动作分级、不同等级触发不同权限，支付现阶段都由用户确认；蔡伟称发布前做过红蓝攻防演练。实测中付款、转账、对外发送基本交回用户或被拦截。资料中仍没有提示注入防护的具体机制、独立审查模型或安全事件。
+  灵光 2.0 的安全设计以蚂蚁 APASS 为中心：授权密钥与智能体分离托管，授权按需弹出、可随时撤销。CTO 林怿称指令和动作分级、不同等级触发不同权限，支付现阶段都由用户确认；蔡伟称发布前做过红蓝攻防演练。实测中付款、转账、对外发送基本交回用户或被拦截；12-09 接入支付宝 AI付 后，官方称支付在对话内由用户确认，并以刷脸、指纹或密码核验身份，尚无实测。资料中仍没有提示注入防护的具体机制、独立审查模型或安全事件。
 ---
 
 ## 概要
@@ -13,6 +13,7 @@ description: >
 - 官方称灵光 2.0 接入蚂蚁的 APASS（智能体可信基础设施），把授权密钥与智能体分离并托管，智能体不直接接触凭据；用户可以随时查看、调整或撤销授权。林怿的说法是用户的账号、密码与 agent 隔离。
 - 权限按动作分级：林怿称对指令和执行动作分级，不同等级触发不同权限；支付现阶段都由用户确认，灵光目前偏信息查询，没有大规模执行支付等有风险的动作。
 - 高风险动作在实测中都交回用户：转账没有权限，付款只能跳转，钉钉、飞书发消息要确认或被拦截，发短信要多确认一轮，设闹钟前弹确认。这既是安全设计，也是能力限制。
+- 12-09 灵光接入支付宝 AI付，官方称首次使用须授权，支付时须刷脸、指纹或密码核验身份。这是付款第一次可以在对话内完成，确认方式从交给用户去付变为用户确认并核验身份；资料中还没有独立实测。
 - 蔡伟称发布前专门拉安全部门做红蓝攻防演练，蚂蚁的可信计算和隐私计算都有专门团队。演练的范围和结论没有公开。
 - 《灵光用户服务协议》第 1.3 条规定，Agent 协助完成的操作视为用户本人的操作，后果和风险由用户承担。
 - 截至 2026-12-03 的资料，没有提示注入防护的具体机制、独立审查模型、漏洞或安全事件的信息。
@@ -30,6 +31,8 @@ description: >
 APASS 的具体机制（密钥存放位置、加密方式、云端浏览器登录状态如何处理）资料中没有说明。
 新一轮资料重复了这一描述：华尔街见闻、21世纪经济报道称 APASS 把身份认证、意图安全、隐私保护放进执行流程，身份认证确认授权来自本人，意图安全校验动作是否符合原意，涉及发消息、付款的最后一步交回用户确认（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})）。林怿在访谈中称灵光与蚂蚁内部的 APASS 平台合作，「用户的账号、密码会与 agent 隔离」（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）。这些仍是功能层面的描述，没有技术细节。
 
+新京报 10-29 的记者实测中，让灵光梳理支付宝账单时先弹出授权入口，写着「支付宝请求授权APASS安全连接」，点一下确认即可（[新京报：实测]({{< relref "/docs/industry/sources/media/2026-10-29-bjnews-personal-agent-hands-on" >}})）。
+
 ## 指令和动作分级
 
 林怿在硅谷101 访谈中说，灵光对指令和执行动作分级，不同等级触发不同的权限；支付「现阶段最简单的方式是都由用户确认」。蚂蚁在做「AI付」，满足额度、场景条件时可以代付，但需要整个体系配合；灵光现在仍偏信息查询，没有大规模执行支付这类有风险的动作。他把安全称为「生死攸关的事情」：一旦出现大规模恶性事件，用户失去信任，整个趋势会倒退（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）。
@@ -46,10 +49,12 @@ Z Finance 实测发现授权按需弹出，不在首次使用时一次性索要�
 - 付款：点瑞幸咖啡时「最后一步得你自己点一下确认」，只给出跳转链接（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。
 - 对外发送：在钉钉发群消息、在飞书回复联系人，用户在前端点击「确认发送」后仍然失败，灵光自述是执行环境的安全策略拦截了发消息这类操作（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。原因来自灵光的回答，官方没有说明。
 - 决定类动作：新眸称「支付和重要决定先确认」（[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})）；光子星球称账单对比结果只呈现，是否取消订阅由用户决定（[光子星球]({{< relref "/docs/lingguang/sources/media/2026-10-27-guangzixingqiu-three-life-cases" >}})）。
+- 付款（12-09 之后，官方说法）：接入 AI付 后，灵光生成订单，用户确认后完成支付；首次使用须授权，支付过程中以刷脸、指纹或密码核验身份（[IT之家：接入 AI付]({{< relref "/docs/lingguang/sources/media/2026-12-09-ithome-lingguang-alipay-ai-pay" >}})）。
+- 订房、购票：科技新知 12-12 的实测中灵光称「购票和订房要本人支付，我这边不能代付」，只备好入口；作者想停掉某项自动续费时，灵光告诉作者怎么做，「而非直接替我做决定」（[科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}})）。
 
 AI沃茨在提示语中自设规则「凡是会花钱的动作，先把费用和细节列给我，我说确认才执行」（[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})），这是用户的做法，不是产品默认。
 
-推断：与 Claude Duet、Muse 那种「可以做、但先审批」的设计不同，灵光目前对付款和对外发送基本是「不做」或「交给用户去做」。林怿与蔡伟的说法（动作分级、支付都由用户确认、先读再盯后办）表明这主要是有意的策略；极客公园的发消息案例也说明至少有一部分拦截来自灵光自身。但付款无法在灵光内完成，同时也是因为 AI付 还没有向灵光开放。
+推断：与 Claude Duet、Muse 那种「可以做、但先审批」的设计不同，灵光目前对付款和对外发送基本是「不做」或「交给用户去做」。林怿与蔡伟的说法（动作分级、支付都由用户确认、先读再盯后办）表明这主要是有意的策略；极客公园的发消息案例也说明至少有一部分拦截来自灵光自身。但付款无法在灵光内完成，同时也是因为 AI付 当时还没有向灵光开放；12-09 接入后，官方描述的流程是先由用户确认、再执行，确认之外还加上了支付宝的身份核验。
 新一轮实测中的确认环节：光锥智能称灵光发短信「需要我多确认一轮」，Today AI 则填好收信人和内容、要用户手动点发送（[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）；霞光AI实验室称飞书回复「发送前仍需确认」，设闹钟前弹出确认提示（[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）；11-12 新增的 QQ 机器人，群内定时推送也写明「经确认」（[雷峰网：六项连接器]({{< relref "/docs/lingguang/sources/media/2026-11-12-leiphone-six-connectors" >}})）。
 
 ## 责任条款
@@ -66,6 +71,7 @@ AI沃茨在提示语中自设规则「凡是会花钱的动作，先把费用和
 ## 资料缺口
 
 - APASS 的技术细节：密钥存放、加密、撤销后的生效时间；云端浏览器登录状态的处理。
+- AI付 在灵光内的实际流程：确认时显示什么，有无单笔或单日限额，误下单如何撤回。
 - 动作分级的具体等级与对应的确认方式；用户能否调整。
 - 提示注入、恶意网页的防护；是否有独立审查模型。
 - 红蓝攻防演练的范围与结论；漏洞赏金、外部安全审计、已发生的安全事件。
@@ -77,3 +83,4 @@ AI沃茨在提示语中自设规则「凡是会花钱的动作，先把费用和
 - 社区：[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})，权限粒度；[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})，密钥托管的自述。
 - 新增（2026-12-05）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})，买咖啡时要求填写密钥的实测。
 - 新增（2026-12-04）：[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})，林怿谈账号隔离、动作分级与支付确认；[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})、[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，APASS 的执行流程与红蓝攻防；[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，发短信、飞书回复、闹钟的确认；[雷峰网：六项连接器]({{< relref "/docs/lingguang/sources/media/2026-11-12-leiphone-six-connectors" >}})，QQ 机器人的确认推送；[新浪财经：中国时间]({{< relref "/docs/industry/sources/media/2026-11-28-global-ai-pa-china-time-sina" >}})，Muse 代理支付的对照。
+- 新增（2026-12-14）：[IT之家：接入 AI付]({{< relref "/docs/lingguang/sources/media/2026-12-09-ithome-lingguang-alipay-ai-pay" >}})，AI付 的授权与身份核验；[科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}})，订房购票不代付；[新京报：实测]({{< relref "/docs/industry/sources/media/2026-10-29-bjnews-personal-agent-hands-on" >}})，APASS 授权弹窗。

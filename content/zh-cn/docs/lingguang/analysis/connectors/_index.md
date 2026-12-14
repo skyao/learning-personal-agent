@@ -2,18 +2,19 @@
 title: "蚂蚁灵光：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-12
 description: >
-  灵光 2.0 内置支付宝账单、会员、出行服务，另通过授权、MCP、CLI、Skill 连接外部服务，数量从 11 月初的 40 项增至 12-03 的 63 项，新增微信 ClawBot、QQ 机器人、企业微信、Notion、Steam 等。实测中「读」普遍可用，「写」和付款多数做不到：发消息要确认或被拦截、付款只能跳转、淘宝进不去，微信、抖音、美团等仍未开放授权。CTO 林怿称瓶颈在利益而不只在技术。
+  灵光 2.0 内置支付宝账单、会员、出行服务，另通过授权、MCP、CLI、Skill 连接外部服务，数量从 11 月初的 40 项增至 12-03 的 63 项、12-08 的 79 项，新增微信 ClawBot、QQ 机器人、企业微信、Notion、Steam 与 16 项支付宝商家小程序等；12-09 接入支付宝 AI付，官方称首批商家可在对话内下单并支付，尚无独立实测。此前的实测中「读」普遍可用，「写」和付款多数做不到：发消息要确认或被拦截、付款只能跳转、淘宝进不去，微信、抖音、美团等仍未开放授权。CTO 林怿称瓶颈在利益而不只在技术。
 ---
 
 ## 概要
 
-- 官方称灵光 2.0 内置支付宝账单、会员与出行服务，可连接邮箱、钉钉、飞书、米家，并在开放环境中调用 MCP 与 CLI。外部连接从 11 月初的 40 项起，11-12 增至 47 项、11-20 增至 54 项、12-03 增至 63 项（均据官方消息经媒体刊发）。
+- 官方称灵光 2.0 内置支付宝账单、会员与出行服务，可连接邮箱、钉钉、飞书、米家，并在开放环境中调用 MCP 与 CLI。外部连接从 11 月初的 40 项起，11-12 增至 47 项、11-20 增至 54 项、12-03 增至 63 项、12-08 增至 79 项（均据官方消息经媒体刊发）。
+- 12 月的两步把连接推向交易：12-08 上线小程序直连，可在对话中唤起支付宝内的第三方商家小程序，首批瑞幸、肯德基、星巴克、蜜雪冰城等 16 项；12-09 接入支付宝 AI付，官方称首批瑞幸、肯德基、星巴克、乐乐茶、蜜雪冰城可在同一对话中完成查找、下单和支付，支付前由用户确认并核验身份。此前各家实测中付款只能跳转的限制，在官方说法里已对这几家商家解除；资料中还没有独立实测，12-12 的实测中订房、购票仍要用户自己付款。
 - 新增的连接跨出了蚂蚁与阿里：腾讯的微信 ClawBot、QQ 机器人、企业微信、腾讯文档、腾讯会议，字节的飞书，小米的米家，以及 Notion、Steam、同花顺、高德、携程、知乎等。
 - 接入方式混杂：扫码授权、授权链接、邮箱授权码、官方 MCP、GitHub 上的 Skill。CTO 林怿的原则是：商家开放 MCP 就用 MCP，涉及业务逻辑的查询更适合 A2A（智能体对智能体），不愿开放的平台不硬用 Browser Use。
-- 「看」和「盯」做得到，「办」做不到：读账单、群聊、网盘、设备状态基本可用；发消息要确认或被拦截，转账没有权限，点咖啡只能跳转支付宝、还要自己去取。
+- 「看」和「盯」做得到，「办」做不到：读账单、群聊、网盘、设备状态基本可用；发消息要确认或被拦截，转账没有权限，点咖啡只能跳转支付宝、还要自己去取（均为 12-09 之前的实测）。
 - 生态墙仍是主要限制：蚂蚁与阿里在数据和接口上合规隔离，淘宝购物车、阿里邮箱、淘宝闪购接不上；微信、抖音、小红书、美团等基本未开放授权。数量增长没有改变「读多写少」的格局。
 
 ## 从 40 项到 63 项
@@ -28,13 +29,27 @@ description: >
 | 11-10 | 什么值得买：对比商品、监控好价，降价时主动推送 | 41（稿称「此前」40 个） | [雷峰网：什么值得买]({{< relref "/docs/lingguang/sources/media/2026-11-10-leiphone-smzdm-connector" >}}) |
 | 11-12 | 微信 ClawBot、QQ 机器人、瑞幸咖啡、有道云笔记、滴答清单、腾讯新闻 | 47 | [雷峰网：六项连接器]({{< relref "/docs/lingguang/sources/media/2026-11-12-leiphone-six-connectors" >}}) |
 | 11-20 前后 | 企业微信、腾讯文档、腾讯会议、飞常准等 7 项；另有相册连接，通过快捷指令修改壁纸、备忘录 | 54 | [雷峰网：54 项]({{< relref "/docs/lingguang/sources/media/2026-11-20-leiphone-seven-connectors" >}}) |
-| 12-03 | Steam、Notion、同花顺、高德、携程、知乎、金谷园饺子等 9 项 | 63 | [新浪新闻：63 项]({{< relref "/docs/lingguang/sources/media/2026-12-03-sina-lingguang-63-connectors" >}}) |
+| 12-03 | Steam、Notion、同花顺、高德、携程、知乎、金谷园饺子等 9 项 | 63 | [AIbase：63 项]({{< relref "/docs/lingguang/sources/media/2026-12-03-aibase-lingguang-63-connectors" >}})、[新浪新闻：63 项]({{< relref "/docs/lingguang/sources/media/2026-12-03-sina-lingguang-63-connectors" >}}) |
+| 12-08 | 小程序直连：首批瑞幸、肯德基、星巴克、蜜雪冰城等 16 项支付宝商家小程序 | 79 | [中金在线：小程序直连]({{< relref "/docs/lingguang/sources/media/2026-12-08-lingguang-miniprogram-direct-access" >}}) |
+| 12-09 | 支付宝 AI付（见下文「小程序直连与 AI付」） | 79（「包括支付宝在内」） | [IT之家：接入 AI付]({{< relref "/docs/lingguang/sources/media/2026-12-09-ithome-lingguang-alipay-ai-pay" >}}) |
 
-几点口径说明：11-20 稿正文只说「近日」，7 项中只点名了 4 个服务加相册与快捷指令；12-03 稿 9 项只点名 7 个；三次累计数前后自洽（40+1+6=47，+7=54，+9=63）。21世纪经济报道作者实测时，App 内列有支付宝、钉钉、飞书、夸克等「25 项应用」和日历、位置、文件等「11 项系统服务」（[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})），与官方累计数的统计方式不同。11-12 的微信 ClawBot 与 QQ 机器人是消息渠道，详见[交互渠道]({{< relref "/docs/lingguang/analysis/channels" >}})。
+几点口径说明：11-20 稿正文只说「近日」，7 项中只点名了 4 个服务加相册与快捷指令；12-03 稿 9 项只点名 7 个；三次累计数前后自洽（40+1+6=47，+7=54，+9=63）。12-08 稿只说累计「增至79项」，没有列出 63 项之后新增了什么；推断：首批小程序恰为 16 项（63+16=79），79 项可能把它们逐个计入，原稿没有写明。12-08 稿另称此前已「打通支付宝账单、会员、理财等14项原生服务」（账单、出行、会员权益、芝麻信用、生活缴费、理财、快递等），这 14 项与发布稿所列的内置支付宝账单、会员、出行服务是否同一批、是否计入 79 项，也没有说明（[中金在线：小程序直连]({{< relref "/docs/lingguang/sources/media/2026-12-08-lingguang-miniprogram-direct-access" >}})）。21世纪经济报道作者实测时，App 内列有支付宝、钉钉、飞书、夸克等「25 项应用」和日历、位置、文件等「11 项系统服务」（[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})），与官方累计数的统计方式不同。11-12 的微信 ClawBot 与 QQ 机器人是消息渠道，详见[交互渠道]({{< relref "/docs/lingguang/analysis/channels" >}})。
+
+AIbase 12-03 的报道（译自 TechWeb）列出了几项新连接的能力：Notion 可查询、搜索、阅读指定页面和数据库，也能新建、修改页面、管理数据库内容；Steam 可查看游戏库、游玩时长、好友并追踪愿望单，还可设任务在愿望单游戏打折时主动提醒；同花顺可查公司财报、设股价提醒；金谷园饺子可查门店、优惠、外卖与排队情况并在线排队取号（[AIbase：63 项]({{< relref "/docs/lingguang/sources/media/2026-12-03-aibase-lingguang-63-connectors" >}})）。这些是官方的能力描述，没有实测。
 
 鲸选AI 12-04 的同题实测称灵光「号称可支持54项外部服务」，是五款中最多的，但「很多连接过程都特别麻烦」（[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})）；文章发表时官方累计数已是 63 项，54 项可能是作者测试时的数字。
 
 华尔街见闻指出，54 项外部服务「分属不同阵营」：蚂蚁的支付宝，阿里的钉钉，字节的飞书，腾讯的企业微信和腾讯文档，小米的米家（[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})）。
+
+## 小程序直连与 AI付
+
+中金在线 12-08 的稿件（来源标注生活在线）称，用户在灵光内用语音或文字说出需求，如「帮我点杯瑞幸」，灵光调起对应服务完成商品查询、选择、下单，「支付时再由用户确认」；订机票、酒店、电影、演唱会时可唤起携程、淘票票、票星球等支付宝小程序（[中金在线：小程序直连]({{< relref "/docs/lingguang/sources/media/2026-12-08-lingguang-miniprogram-direct-access" >}})）。稿件没有写明付款是在灵光内完成，还是跳转到小程序完成。
+
+次日 IT之家刊发的商业信息转载稿称，灵光接入支付宝「AI 付」，「用户在同一对话中即可完成点餐等服务查找、商品选择、下单和支付」：首批覆盖瑞幸、肯德基、星巴克、乐乐茶、蜜雪冰城在支付宝小程序上的支付服务，灵光生成订单、用户确认后完成支付，下单后可到对应小程序看订单状态、取餐码和出餐进度；首次使用须授权，支付时以刷脸、指纹或密码核验身份（[IT之家：接入 AI付]({{< relref "/docs/lingguang/sources/media/2026-12-09-ithome-lingguang-alipay-ai-pay" >}})）。
+
+这改变了此前的结论：极客公园实测中灵光无法调用支付宝 AI付，点瑞幸只给出团购券的跳转链接；鲸选AI 12-04 发表的实测买瑞幸卡在填密钥（见下文）。两篇 12 月稿件都是官方消息，资料库中还没有 12-09 之后的点单实测，也不知道 AI付 何时扩展到首批五家之外。
+
+科技新知 12-12 的同题实测（未写测试日期）中，订房和买音乐会门票时灵光仍称「购票和订房要本人支付，我这边不能代付」，只把入口备好、由用户最后点击（[科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}})）。推断：AI付 目前只覆盖首批餐饮商家的小程序支付，订票、订房这类交易仍要用户自己付款。
 
 ## 各种接入方式
 
@@ -91,6 +106,8 @@ AI故事计划的总结是，灵光「已经能把散落在不同 App 里的信�
 | 买瑞幸咖啡 | 跳出「安全凭证储存」，要求填写密钥，作者未能下单；同题中千问GO、小微走到输密码一步 | [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) |
 | 护肤品比价 | 没连购物平台，需登录、没有底层数据，按网页预估做价格对比图，跳转链接要登录 | [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) |
 | 已连高德，查 682 路发车时间 | 拿不到实时车辆定位，只给线路现状；小微经实时公交小程序给出到站时间 | [鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}}) |
+| 订房、买音乐会门票 | 备好入口，称要本人支付、不能代付 | [科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}}) |
+| 查自动续费 | 读取近一年支付宝自动扣款 374 笔，列出疑似订阅待用户确认；自述只覆盖支付宝渠道，看不到微信、App Store | [科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}}) |
 
 OFweek 在 11-11 仍把微信、京东、拼多多、滴滴、抖音列为缺席的高频应用（[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})）；霞光AI实验室称微信、抖音、小红书、美团等「基本都没有开放授权」，据此认为灵光更像工作助理而非衣食住行的管家（[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）。新增的 23 项连接器中，12-04 之前的资料没有任何一项的实测。鲸选AI 12-04 发表的同题实测（未写测试日期）涉及瑞幸与高德：瑞幸 11-12 起是新增连接器，高德在内测期已有官方 MCP、12-03 列入新增，文中没有说明连接方式，无法确定测的是哪一种（[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})）。
 
@@ -112,17 +129,17 @@ OFweek 在 11-11 仍把微信、京东、拼多多、滴滴、抖音列为缺席
 - 亿邦把路线分为平台型助手（自有生态闭环）和独立助手（跨生态整合），称灵光走「平台底子+跨生态连接」的中间路线（[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})）。
 - 奈势AI 的说法是「Agent 能做什么，最终取决于平台愿不愿意开门」（[奈势AI]({{< relref "/docs/industry/sources/community/2026-10-15-naishi-what-can-it-do" >}})），其例子针对 Dots，不是灵光。
 
-蚂蚁一侧的基础设施：36氪称支付宝 5 月披露 AI 支付已支持 95% 的通用智能体框架、累计完成 3 亿笔智能体支付（[36氪]({{< relref "/docs/lingguang/sources/media/2026-10-27-36kr-lingguang-2-china-muse" >}})）；新眸的表述是「覆盖超 95% 的通用智能体场景」（[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})）。两文都是转述，口径不同。这些支付能力截至 2026-11-10 的实测中还没有向灵光开放（[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。
+蚂蚁一侧的基础设施：36氪称支付宝 5 月披露 AI 支付已支持 95% 的通用智能体框架、累计完成 3 亿笔智能体支付（[36氪]({{< relref "/docs/lingguang/sources/media/2026-10-27-36kr-lingguang-2-china-muse" >}})）；新眸的表述是「覆盖超 95% 的通用智能体场景」（[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})）。两文都是转述，口径不同。这些支付能力截至 2026-11-10 的实测中还没有向灵光开放，12-09 官方称已接入（见上文「小程序直连与 AI付」；[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})）。
 
 林怿认为灵光在蚂蚁、阿里生态内协作比对外方便很多，但不会取代淘宝等平台，利益博弈会长期持续，「没有增量，就是零和博弈」（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）。21世纪经济报道把淘宝、阿里邮箱、瑞幸三处打不通归因于数据权限、商业主体和利益分配的壁垒（[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})）。晚点聊节目时间轴列有「留存超预期，但被吐槽『打不透部门墙』」一节，资料页只有标题（[晚点聊：蔡伟]({{< relref "/docs/lingguang/sources/media/2026-11-23-latetalk-190-caiwei" >}})）。
 
-推断：灵光的连接面在数量上增长很快（内测期十几个，11 月初 40 项，12-03 63 项），新增的多是腾讯系办公、知识管理、内容和出行信息类服务，偏「读」和「通知」；每个连接的写权限仍很窄。差别不在接了多少，而在支付宝 AI付、淘宝这些近在咫尺的能力是否开放给它。
+推断：灵光的连接面在数量上增长很快（内测期十几个，11 月初 40 项，12-03 63 项），新增的多是腾讯系办公、知识管理、内容和出行信息类服务，偏「读」和「通知」；每个连接的写权限仍很窄。差别不在接了多少，而在支付宝 AI付、淘宝这些近在咫尺的能力是否开放给它。12-08、12-09 的两步正落在这一点上：先把支付宝内的商家小程序、再把 AI付 接给灵光；淘宝仍未打通。
 
 ## 资料缺口
 
-- 63 项连接的完整清单，以及每项的读写范围；11-20、12-03 两批中未点名的服务。
+- 79 项连接的完整清单，以及每项的读写范围；11-20、12-03 两批中未点名的服务；63 项到 79 项之间新增的是否就是首批 16 项小程序。
 - 11 月以来新增连接器（哈啰打车、瑞幸、微信 ClawBot、Notion 等）的实测，能否完成下单和付款；瑞幸只有一篇实测（卡在填密钥），且未写测试日期。
-- 支付宝 AI付 向灵光开放的计划；蚂蚁对「发消息被拦截」的官方说明。
+- 小程序直连与 AI付 的独立实测：能否在灵光内完成付款，首批五家之外何时扩展，订票、订房能否支付；蚂蚁对「发消息被拦截」的官方说明。
 - 是否向第三方开发者开放接入、是否有审核与分成机制；A2A 在灵光中的实际使用。
 - 授权失效（如米家限流、令牌过期）时的处理和提示。
 
@@ -131,5 +148,6 @@ OFweek 在 11-11 仍把微信、京东、拼多多、滴滴、抖音列为缺席
 - 官方：[官方发布]({{< relref "/docs/lingguang/sources/official/2026-10-27-ant-group-lingguang-2-0" >}})、[App Store 页]({{< relref "/docs/lingguang/sources/official/2026-11-05-app-store-listing" >}})，内置服务与连接范围。
 - 媒体：[极客公园]({{< relref "/docs/lingguang/sources/media/2026-10-31-geekpark-lingguang-2-hands-on" >}})，权限实测与蚂蚁、阿里隔离；[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})，做得到与做不到的清单；[亿邦]({{< relref "/docs/lingguang/sources/media/2026-11-05-ebrun-lingguang-weekly-tasks" >}})，40 项连接器与路线判断；[新眸]({{< relref "/docs/lingguang/sources/media/2026-10-27-xinmou-lingguang-china-solution" >}})、[智东西]({{< relref "/docs/lingguang/sources/media/2026-10-28-zhidx-lingguang-2-hands-on" >}})，连接范围；[品玩]({{< relref "/docs/lingguang/sources/media/2026-10-29-pingwest-super-app-personal-agent" >}})，ETC 与充电订单。
 - 社区：[AI沃茨：15 个 App]({{< relref "/docs/lingguang/sources/community/2026-10-27-kaerdeaiwozi-lingguang-15-apps" >}})，接入方式最全的实测；[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})，交易场景覆盖；[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})，连接入口。
+- 新增（2026-12-14）：[AIbase：63 项]({{< relref "/docs/lingguang/sources/media/2026-12-03-aibase-lingguang-63-connectors" >}})，12-03 新增连接的能力细节；[中金在线：小程序直连]({{< relref "/docs/lingguang/sources/media/2026-12-08-lingguang-miniprogram-direct-access" >}})、[IT之家：接入 AI付]({{< relref "/docs/lingguang/sources/media/2026-12-09-ithome-lingguang-alipay-ai-pay" >}})，小程序直连、79 项与 AI付；[科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}})，订房购票不能代付与自动续费摸底。
 - 新增（2026-12-05）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})，五款国内产品同题实测（账单、买咖啡、比价、高德公交）与「连接过程麻烦」的评价。
 - 新增（2026-12-04）：[雷峰网：300 万]({{< relref "/docs/lingguang/sources/media/2026-11-11-leiphone-3-million-tasks" >}})、[雷峰网：什么值得买]({{< relref "/docs/lingguang/sources/media/2026-11-10-leiphone-smzdm-connector" >}})、[雷峰网：六项连接器]({{< relref "/docs/lingguang/sources/media/2026-11-12-leiphone-six-connectors" >}})、[雷峰网：54 项]({{< relref "/docs/lingguang/sources/media/2026-11-20-leiphone-seven-connectors" >}})、[新浪新闻：63 项]({{< relref "/docs/lingguang/sources/media/2026-12-03-sina-lingguang-63-connectors" >}})，连接器扩容的官方消息；[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})，林怿谈 MCP、A2A 与 Browser Use；[21世纪经济报道]({{< relref "/docs/lingguang/sources/media/2026-12-02-21jingji-lingguang-vs-muse" >}})，App 内 25 项应用与三处打不通；[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})，连接分属不同阵营；[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，与 Today AI 对照的授权与比价实测；[银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}})，米家空气净化器接入；[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})、[数智奔流]({{< relref "/docs/lingguang/sources/media/2026-11-04-shuzhibenliu-lingguang-pa-push" >}})，缺席的高频应用与用户吐槽；[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})，支付宝内置服务清单。

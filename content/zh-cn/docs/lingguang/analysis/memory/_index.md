@@ -2,8 +2,8 @@
 title: "蚂蚁灵光：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-05
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-12
 description: >
   灵光 2.0 的记忆以「一件事」为单位：每个事务是一个持续的线程（内部称 THREAD），保存目标、偏好和进展；CTO 林怿把记忆分为长期偏好、事实、临时事项三类，承认自动总结会「总结过度」。个人数据以授权后的支付宝账单为核心，账单只有扣款流水，实测中出现漏检和误判。用户如何查看、编辑、删除记忆，资料仍没有说明。
 ---
@@ -14,7 +14,7 @@ description: >
 - 林怿把记忆分为三类：长期偏好、事实、临时事项；难点是何时归类、临时的何时升为长期。他承认「越用越好」很难，自动总结容易「总结过度」，例如把「今天不吃辣」总结成永远不吃辣。
 - 个人数据的核心是支付宝账单，另可接邮箱、钉钉、飞书、网盘、米家和手机系统服务。灵光对授权比 Today AI 克制：不在开场索要相册、短信等权限，授权入口要用户自己找。
 - 实测中同一事务内的延续性评价较好（宠物病况、行程变更、预算都能沿用）；跨事务的「认识你」评价不一：光锥智能称它「不能记住你是谁」。
-- 账单只有扣款流水，看不到签约状态和商品明细：一例自动续费核查一漏一误，一例把出差误判为休闲出游。
+- 账单只有扣款流水，看不到签约状态和商品明细：一例自动续费核查一漏一误，一例把出差误判为休闲出游。12-12 的一例实测中灵光自述只覆盖支付宝自动扣款，微信、App Store 等渠道看不到。
 - 用户能否查看、修改、删除记忆，断开连接后数据如何处理，截至 2026-12-03 的资料都没有写。
 
 ## 以事务为单位的记忆
@@ -76,6 +76,8 @@ description: >
 - 光锥智能让灵光做年度出行总结，灵光调用支付宝账单，只查到最近一次外地消费，还把出差误判为休闲出游；Today AI 则翻了短信里的 12306 通知和相册定位（[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})）。
 - OFweek 授权支付宝账单后能读流水，但商家账单缺少商品级明细，无法做精准的品类细分（[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})）。
 
+新实测给出了读取范围：科技新知让灵光查自动续费，灵光读取近一年支付宝自动扣款 374 笔，先区分按次消费与周期订阅，把需要用户确认的项目单列，并说明只覆盖支付宝自动扣款渠道，微信、App Store 等看不到（[科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}})）；新京报 10-29 的记者实测拿到的是近半年账单梳理，剔除转账、红包和购物金后统计真实消费与类目（[新京报：实测]({{< relref "/docs/industry/sources/media/2026-10-29-bjnews-personal-agent-hands-on" >}})）。
+
 ## 记忆的查看、修改与删除
 
 资料没有说明用户如何查看、编辑或删除灵光的记忆，也没有说明断开某个连接后已读取的数据如何处理。潜在工作室资料页的内容摘要写有「灵光断开应用不删除记忆」，但正文中这一点说的是 OpenAI Dots，不是灵光（[潜在工作室]({{< relref "/docs/industry/sources/community/2026-11-10-qianzai-answer-to-follow-up" >}})），本页不采用；该问题已记入 `progress.md`。
@@ -95,3 +97,4 @@ description: >
 - 社区：[三哥：1.0 与 2.0]({{< relref "/docs/lingguang/sources/community/2026-10-13-chanpinbiji-1-0-vs-2-0" >}})，事务卡片；[小朱]({{< relref "/docs/lingguang/sources/community/2026-11-04-aizxiaozhu-lingguang-domestic" >}})、[Z Finance]({{< relref "/docs/lingguang/sources/community/2026-11-01-zfinance-lingguang-2-vs-muse" >}})，连接入口与预算记忆实测。
 - 新增（2026-12-05）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})，每日提问偏生活的同题实测。
 - 新增（2026-12-04）：[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})，林怿的三类记忆与总结过度；[晚点：托管量]({{< relref "/docs/lingguang/sources/media/2026-11-13-latepost-tuoguanliang-metric" >}})，新架构的记忆；[APPSO]({{< relref "/docs/lingguang/sources/media/2026-10-27-appso-lingguang-2-manages-things" >}})、[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})，事务内延续的实测；[光锥智能]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})，授权克制、「不能记住你是谁」与出行误判；[银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}})，自动续费一漏一误；[OFweek]({{< relref "/docs/lingguang/sources/media/2026-11-11-ofweek-lingguang-hands-on" >}})，账单缺商品明细；[华尔街见闻]({{< relref "/docs/lingguang/sources/media/2026-11-29-wallstreetcn-lingguang-domestic-pa" >}})，生活侧上下文。
+- 新增（2026-12-14）：[科技新知：灵光小豆同题实测]({{< relref "/docs/lingguang/sources/community/2026-12-12-woshipm-lingguang-xiaodou-test" >}})、[新京报：实测]({{< relref "/docs/industry/sources/media/2026-10-29-bjnews-personal-agent-hands-on" >}})，账单读取的时间与渠道范围。
