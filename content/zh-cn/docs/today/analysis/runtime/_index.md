@@ -15,7 +15,7 @@ description: >
 - 团队自述「技术原理上是 OS Agent」，设备网关从一开始按可扩展到更多设备设计；放弃纯 IM 形态的原因之一是没有客户端拿不到设备权限。
 - 任务以「单一主对话 + 后台独立任务」运行：实测中多个任务并排显示「运行中」，对话不被阻塞；团队认为 Agent Team 在日常琐事上耗 token、增时延，不采用。
 - 云端环境的规格、是否每用户一台、持久化与休眠策略，截至 2026-12-04 的资料均无官方说明；11 月改版的首页只写「常驻的云端电脑」（国内版「可靠的云端电脑」），可打开浏览器、处理文件、运行代码。
-- 12-06 极客公园创新大会上，齐俊元第一次系统讲了架构：上层是 Interaction、Execution、Memory 三层 Harness，下面是云上 Infra 与模型层；整套放在云上，因为个人助理主要在手机上用，不能让用户自己准备云端环境（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
+- 12-06 极客公园创新大会上，齐俊元第一次系统讲了架构：上层是 Interaction、Execution、Memory 三层 Harness，下面是云上 Infra 与模型层；整套放在云上，因为个人助理主要在手机上用，不能让用户自己准备云端环境（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 云端执行：官方只说「始终在线的云计算机」
 
@@ -57,7 +57,7 @@ Today 自身的成本数据资料中没有。Z Finance 引摩根士丹利对 Mus
 
 ## 三层 Harness 与云上 Infra（2026-12-06 创始人自述）
 
-极客公园创新大会 2027 上，齐俊元按层讲了 Today 的结构（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）：
+极客公园创新大会 2027 上，齐俊元按层讲了 Today 的结构（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）：
 
 | 层 | 做什么 | 创始人的说法 |
 | --- | --- | --- |
@@ -84,4 +84,4 @@ Today 自身的成本数据资料中没有。Z Finance 引摩根士丹利对 Mus
 - 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（「常驻的云端电脑」）；[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（后台任务）。
 - 媒体：[光锥智能实测]({{< relref "/docs/industry/sources/media/2026-11-03-lingguang-vs-today-hands-on-tmtpost" >}})、[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（手机端实测）；[智能涌现]({{< relref "/docs/today/sources/media/2026-10-24-zhinengyongxian-today-ten-questions" >}})（OS Agent、设备网关、Agent Team 取舍）；[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})（multi-task）；[Founder Park]({{< relref "/docs/today/sources/media/2026-10-01-founderpark-today-china-launch" >}})、[极客公园]({{< relref "/docs/today/sources/media/2026-10-08-geekpark-today-ten-days" >}})（后台任务实测）；[Z Finance]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})（行业成本测算）。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（后台任务）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})（插件实测）；[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})（「只是沙箱」，无出处）。
-- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（三层 Harness、云上 Infra、Baby Today）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})（三层 Harness、云上 Infra、Baby Today）。

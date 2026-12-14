@@ -16,7 +16,7 @@ description: >
 - 微信不是能完整接入的数据源，但可以绑定微信作为对话入口（见[交互渠道]({{< relref "/docs/today/analysis/channels" >}})）。团队认为用户想代劳的多是非熟人网络的事，缺微信数据影响有限。
 - 国内版的微信连接只是消息收发入口，不能读聊天记录、朋友圈、公众号、通讯录和文件（霞光AI实验室）。光锥智能称设置里能深度绑定的本土国民级应用都很少，灵光「只比 Today AI，多一个支付宝」；两者都无法调用淘宝、京东、拼多多查实时到手价。
 - 生态策略是开放与谈判并行：集成页开放「List Your Integration」提交；被问到亚马逊封禁 Muse，团队称会「一家家去谈合作」。
-- 齐俊元 12-06 把连接现实世界分三层：通用能力（Browser Use、Phone Use、打电话）、标准化接口（MCP、CLI）、人类通用接口（如打电话订餐厅）；他承认国内环境「不够 Agent-friendly」，有的平台「我就是不想让你操作」（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
+- 齐俊元 12-06 把连接现实世界分三层：通用能力（Browser Use、Phone Use、打电话）、标准化接口（MCP、CLI）、人类通用接口（如打电话订餐厅）；他承认国内环境「不够 Agent-friendly」，有的平台「我就是不想让你操作」（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 国际站：55 项云集成
 
@@ -57,7 +57,7 @@ Today 产品经理 Suki 称微信不能垄断一个人工作和生活的全部�
 
 ## 三层连接方式与「不够 Agent-friendly」（2026-12-06）
 
-齐俊元在极客公园创新大会上讲了 Today 怎么连接国内的服务（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）：
+齐俊元在极客公园创新大会上讲了 Today 怎么连接国内的服务（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）：
 
 | 层 | 例子 | 特点 |
 | --- | --- | --- |
@@ -84,4 +84,4 @@ Today 产品经理 Suki 称微信不能垄断一个人工作和生活的全部�
 - 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（社区技能）。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（Gmail 筛查）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})；[黑咖啡]({{< relref "/docs/industry/sources/community/2026-11-01-heikafei-personal-agent-panorama" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})（国内生态围墙）。
 - 社区（12 月）：[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（国内版 36 项清单与不支持的应用，转述）；[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（海外应用）；[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（执行「待验证」）。
-- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（三层连接方式、FDE 式工作、平台阻力）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})（三层连接方式、FDE 式工作、平台阻力）。

@@ -14,7 +14,7 @@ description: >
 - 各端角色不同：macOS 客户端权限最深（读屏、Computer Control、Shell、iMessage）；手机提供 Apple Health / Health Connect、照片、录音与锁屏提醒；Windows、Linux 部分能力标为 Soon。
 - 平台范围与上线时间各资料说法不一：官方 8 月博客称 Mac、iOS、Android 已正式上线；国内版 10 月初的报道列 macOS、Windows、Linux、iOS；产品笔记称 iPhone 版此前一直走 TestFlight，10 月下旬才正式上线。
 - 晚点访谈中团队称硬件会和合作伙伴一起做，原计划「先软件、再硬件、再模型」，现改为软件和模型同时做，再考虑硬件。
-- 齐俊元 12-06 称 2027 年想验证的第三件事是与硬件连接，把聊天、头脑风暴、听讲座这些生活里的上下文通过硬件接入；他认为硬件不可能由一家做成全家桶，这是中立创业公司的机会（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
+- 齐俊元 12-06 称 2027 年想验证的第三件事是与硬件连接，把聊天、头脑风暴、听讲座这些生活里的上下文通过硬件接入；他认为硬件不可能由一家做成全家桶，这是中立创业公司的机会（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 平台覆盖与上线时间
 
@@ -45,7 +45,7 @@ Today Recording 率先登陆 Mac 和 iPhone：会议室里手机开录，桌面�
 
 ## 2027 年的硬件计划（2026-12-06 创始人自述）
 
-齐俊元在极客公园创新大会上列了 2027 年最想验证的三件事：多模态交互、长程执行交付、与硬件连接（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。硬件一项的说法是：和朋友聊天、头脑风暴、听讲座这些生活时间里的上下文，「我们希望这些上下文能通过硬件的形式，和大家的 Personal AI 系统连在一起」；他认为硬件不可能由一家「全家桶」做完，中立公司可以把各家连在一起（同上）。这与本页「硬件：与合作伙伴做」一节的说法一致，仍没有具体的合作方或产品。
+齐俊元在极客公园创新大会上列了 2027 年最想验证的三件事：多模态交互、长程执行交付、与硬件连接（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）。硬件一项的说法是：和朋友聊天、头脑风暴、听讲座这些生活时间里的上下文，「我们希望这些上下文能通过硬件的形式，和大家的 Personal AI 系统连在一起」；他认为硬件不可能由一家「全家桶」做完，中立公司可以把各家连在一起（同上）。这与本页「硬件：与合作伙伴做」一节的说法一致，仍没有具体的合作方或产品。
 
 ## 资料缺口
 
@@ -62,4 +62,4 @@ Today Recording 率先登陆 Mac 和 iPhone：会议室里手机开录，桌面�
 - 媒体（11 月）：[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（手机接口限制）。
 - 社区：[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})（平台覆盖、TestFlight）；[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})。
 - 社区（12 月）：[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（五平台可装，转述）；[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（App 端暂时下架）。
-- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（2027 年与硬件连接）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})（2027 年与硬件连接）。

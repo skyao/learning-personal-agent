@@ -17,7 +17,7 @@ description: >
 - 12 月鲸选AI 的五款国内产品同题实测中，作者认为 Today 的早晚报是开启即有的「结构」，内容按作者工作领域自主组织，区别于其他产品由用户设定的日报任务。
 - 晚点访谈中团队称主动化是个人 AI 助理最重要的价值来源，并自评当前主动性「只有二三十分」；产品经理 Suki 称团队是「做主动性策略比较激进的团队之一」。
 - 11 月的同题实测中，主动推送和每日查优惠有效，但「每天早上检查邮箱」这类口头的定时要求只执行了一次，要用户提醒才设成定时任务（光锥智能）。
-- 齐俊元 12-06 称 Personal AI 的两个核心是主动性与 always-on，「always-on 的前提则是低成本」；2027 年想做到的是长程执行有结果，「你让它帮你减肥，3 个月以后你真的瘦了」（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
+- 齐俊元 12-06 称 Personal AI 的两个核心是主动性与 always-on，「always-on 的前提则是低成本」；2027 年想做到的是长程执行有结果，「你让它帮你减肥，3 个月以后你真的瘦了」（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 早晚两份简报
 
@@ -73,7 +73,7 @@ Today Recording 的会前提醒也属主动行为：连上日历后在锁屏以 
 
 ## always-on 与长程：2027 年的目标（2026-12-06）
 
-齐俊元在极客公园创新大会上给出的说法（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）：
+齐俊元在极客公园创新大会上给出的说法（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）：
 
 - 两个核心要素是「一个是主动性，一个是 always-on」。always-on 的理由是重要的事情什么时候发生无法预期，比如会上冒出的想法、突然开抢的演唱会票，做不到 always-on 就在第一步错过；而「always-on 的前提则是低成本」，系统要 24×7 运行，成本结构必须先优化。
 - 长程指一件事在一个人身上持续一个月到三个月，例如减重、增肌：现在 50 分钟能做出计划，但拿不到结果。2027 年希望长程执行显著提升，例子是「你让它帮你减肥，3 个月以后你真的瘦了」，或者把一个 side project 做成真正起飞的新项目。
@@ -95,4 +95,4 @@ Today Recording 的会前提醒也属主动行为：连上日历后在锁屏以 
 - 官方（11 月）：[国际版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-intl" >}})、[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})（定时任务示例）；[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})。
 - 社区：[K姐研究社]({{< relref "/docs/today/sources/community/2026-09-30-kjie-today-hands-on" >}})（晨间简报）；[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})。
 - 社区（12 月）：[鲸选AI：五款国内 PA 实测]({{< relref "/docs/industry/sources/community/2026-12-04-five-domestic-agents-hongbao" >}})（早报结构实测）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（推送无关闭选项的用户反馈，转述）。
-- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（always-on、低成本、长程目标）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})（always-on、低成本、长程目标）。

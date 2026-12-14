@@ -15,7 +15,7 @@ description: >
 - 国内版可以绑定微信，直接在微信里发语音、图片、文件，极客公园作者后来不再打开 App；霞光AI实验室称微信连接只做消息入口，不能读聊天记录、朋友圈和通讯录。国际站集成页把 WhatsApp 对话标为 Soon；macOS 可读写 iMessage（作为数据源）。
 - Today 不给智能体分配独立的邮箱、号码或钱包；邮件等对外发送以用户名义进行，先经用户确认。
 - 用户须给助手起名，可设形象与对话风格；官方称语音会作为「一等输入」投入。
-- iOS 1.30.0（2026-12-11）给聊天加了壁纸、主题与气泡样式、消息朗读（Read Aloud）和头像大小选择（[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})）。齐俊元 12-06 称 Today 现在「还是一个只能打字、发语音消息的个人助手」，2027 年希望能看见、听见、自然对话（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
+- iOS 1.30.0（2026-12-11）给聊天加了壁纸、主题与气泡样式、消息朗读（Read Aloud）和头像大小选择（[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})）。齐俊元 12-06 称 Today 现在「还是一个只能打字、发语音消息的个人助手」，2027 年希望能看见、听见、自然对话（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 自有 App 为主，IM 为辅
 
@@ -41,7 +41,7 @@ Today 注册时必须给助手起名（[智能涌现]({{< relref "/docs/today/so
 
 iOS 1.30.0 于 2026-12-11 先在台湾、香港、日本、英国区上架，美区当晚跟进；更新说明是用壁纸、配套主题和气泡样式自定义聊天，用消息朗读（Read Aloud）收听消息，选择聊天头像大小，以及更流畅的聊天动画（[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})）。这一版都是聊天界面本身的改进，与「像一个人」的交互取向一致。
 
-齐俊元在 12-06 的极客公园创新大会上说，Today 现在「还是一个只能打字、发语音消息的个人助手」，2027 年想验证的第一件事是交互模态的大变化：能看见、能听见、能自然对话（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。他解释为什么不做成工作台：Chatbot 像一段段聊天，工作台会变成派一个个任务，Today 选择像一个人，用户不用关心对话线程和任务结构（同上，见[运行环境](../runtime/)）。
+齐俊元在 12-06 的极客公园创新大会上说，Today 现在「还是一个只能打字、发语音消息的个人助手」，2027 年想验证的第一件事是交互模态的大变化：能看见、能听见、能自然对话（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）。他解释为什么不做成工作台：Chatbot 像一段段聊天，工作台会变成派一个个任务，Today 选择像一个人，用户不用关心对话线程和任务结构（同上，见[运行环境](../runtime/)）。
 
 ## 资料缺口
 
@@ -57,4 +57,4 @@ iOS 1.30.0 于 2026-12-11 先在台湾、香港、日本、英国区上架，美
 - 官方（12 月）：[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（消息渠道、Ask Today）；[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（1.30.0 聊天外观与朗读）。
 - 媒体（11 月）：[霞光AI实验室实测]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})（微信只做入口）。
 - 社区：[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})、[53AI：8 款助理对照]({{< relref "/docs/industry/sources/community/2026-12-01-personal-agent-eight-assistants" >}})（渠道路线对照）。
-- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（只能打字和语音、2027 年多模态）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})（只能打字和语音、2027 年多模态）。

@@ -56,7 +56,7 @@ Today AI 由齐俊元创立。他曾创办 Teambition（2019 年被阿里收购�
 | 2026-11-26 | iOS 1.28.0：Tasks 移到个人页，新增深色模式，可把聊天消息分享为链接或图片 | [App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}}) |
 | 2026-11-27 | 通知：配合生成式人工智能服务评估流程，陆续从主要应用商店暂时下架 | [凤凰网：下架通知]({{< relref "/docs/today/sources/media/2026-11-29-ifeng-today-app-store-removal" >}}) |
 | 2026-12-03 | iOS 1.29.0（美国区）：分享表单加入「Ask Today」，按住说话更快；内购为 Pro 20、Pro+ 60、Ultra 200 美元 | [App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}}) |
-| 2026-12-06 | 齐俊元在极客公园创新大会 2027 主舞台对话：三层 Harness、打电话能力、三种商业化、2027 年三项目标 | [极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}}) |
+| 2026-12-06 | 齐俊元在极客公园创新大会 2027 主舞台对话：三层 Harness、打电话能力、三种商业化、2027 年三项目标 | [极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}}) |
 | 2026-12-11 | iOS 1.30.0：聊天壁纸与主题、消息朗读；张小珺商业访谈录 160 期（含 8 月、10 月两次访谈）收录 | [App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})、[齐俊元4小时访谈]({{< relref "/docs/today/sources/community/2026-12-11-zhangxiaojun-qi-junyuan-interview" >}}) |
 
 上线日期各资料不一致：官方 8 月初已称「正式上线」，iOS 版 08-27 首次上架，晚点称全球版 9 月 8 日上线，智能涌现称 9 月 9 日起陆续上线，AIX财经称全球版与 Muse 同日上线（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。本页以晚点的说法为主，并列其他说法。

@@ -16,7 +16,7 @@ description: >
 - 2026-11-27 起陆续从主要应用商店暂时下架，国内新用户的获取渠道受影响，恢复时间未知（见[开放与价格]({{< relref "/docs/today/analysis/access-pricing" >}})）。
 - 商业模式未定：团队认为订阅「可能不是最合适」，按 token 收费与用户目标不一致，导购和广告伤害体验；主动提醒的价值也许会变成基础服务费。
 - 战略上做通用、不做垂类，认为壁垒在长期积累的上下文和切换成本；团队称终局会像运营商和银行一样集中到少数几家。
-- 齐俊元 12-06 列了三种可能的商业化：广告分佣（前提是始终给用户最优选择）、计算变现（为用户提供云上电脑、浏览器、运行环境、电话管线）、服务价值的涌现，都还在早期探索；创业公司的「两线生机」是产品形态远未定型，以及作为中立公司成为大厂生态的共同伙伴（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）。
+- 齐俊元 12-06 列了三种可能的商业化：广告分佣（前提是始终给用户最优选择）、计算变现（为用户提供云上电脑、浏览器、运行环境、电话管线）、服务价值的涌现，都还在早期探索；创业公司的「两线生机」是产品形态远未定型，以及作为中立公司成为大厂生态的共同伙伴（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）。
 
 ## 团队与融资
 
@@ -69,7 +69,7 @@ Founder Park 介绍：齐俊元 2011 年大三时创办 Teambition，2019 年被
 
 ## 创始人的商业化与竞争判断（2026-12-06）
 
-齐俊元在极客公园创新大会上的说法（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})）：
+齐俊元在极客公园创新大会上的说法（[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})）：
 
 | 话题 | 说法 |
 | --- | --- |
@@ -98,4 +98,4 @@ Founder Park 介绍：齐俊元 2011 年大三时创办 Teambition，2019 年被
 - 官方：[App Store 页]({{< relref "/docs/today/sources/official/2026-11-26-app-store-listing" >}})（评分、下载量、内购）。
 - 社区：[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})（融资、合作推断）；[53AI：8 款助理对照]({{< relref "/docs/industry/sources/community/2026-12-01-personal-agent-eight-assistants" >}})。
 - 社区（12 月）：[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（天使轮、累计融资排序、投资方期权观点）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（创始人自评、订阅推断）；[齐俊元4小时访谈]({{< relref "/docs/today/sources/community/2026-12-11-zhangxiaojun-qi-junyuan-interview" >}})（节目页：两次访谈、创业经历）。
-- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-08-geekpark-qi-junyuan-dialogue" >}})（三种商业化、两线生机、中立与小）。
+- 媒体（12 月）：[极客公园：对话齐俊元]({{< relref "/docs/today/sources/media/2026-12-07-geekpark-qi-junyuan-dialogue" >}})（三种商业化、两线生机、中立与小）。
