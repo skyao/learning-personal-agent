@@ -36,6 +36,8 @@
 
 **2026-12-14 灵光增量**：`--new` 7 篇（灵光 5 篇：AIbase 63 项连接能力细节、中金在线小程序直连与 79 项、IT之家整合阿宝团队、IT之家接入 AI付、科技新知灵光与小豆同题实测；industry 3 篇：36氪「伪命题」、新京报灵光与千问 Go 实测、个人博客深度调研，collectedAt 12-05 至 12-12），已引用资料无重收。资料少（正文约 100 KB，三篇 industry 只读灵光段落），主对话直接读正文，用「旧文本恰好出现一次才替换」的脚本改了总览与 connectors、security、continuous-execution、reliability、business、memory 6 页，未派子 agent。主要新内容：12-08 小程序直连（首批 16 项）、累计 79 项连接；12-09 接入支付宝 AI付，官方称首批五家商家可在对话内下单支付、刷脸指纹或密码核验，推翻此前「付款只能跳转」的结论，但两篇都是官方消息，尚无独立实测，12-12 实测中订房购票仍不代付；12-08 蚂蚁整合灵光与阿宝产研团队，蔡伟负责；与字节小豆的三轮同题实测。新京报称 2.0「上线6天下载量突破200万」，与 1.0 的数字相同，页面写成推断「可能混用」。总览描述计数沿用旧口径（读过的篇数）加新增，为 37 与 15。`--new` 为 0。资料页问题无。
 
+**2026-12-14 Instinct 增量**：15 篇新资料（instinct 10 篇、industry 5 篇，collectedAt 12-05 至 12-13）加 4 篇已引用资料的重收（官网 12-11 整体改版、Forter 两篇活页 12-09 快照、Top5Apps 12-11 版）。2 个 Sonnet 子 agent 提取（约 230 条），4 个 general-purpose 子 agent 各改 2–3 页折叠稿，主对话改总览，12 页全改，形态未变按增量处理。主要新内容：12-09 经 RCS 进入美国 Google Messages，12-10 Android 应用与 iOS 早期访问、Google/Telegram/Signal 分发合作；Meta 12-14 起把它挡在 WhatsApp 之外（欧洲、巴西、土耳其除外），以色列竞争管理局拟申请临时禁令；12-07 DoorDash 合作、Bloomberg 节选提 Fandango 与收入分成；公司自称「数百万」活跃用户；官网首次写出隐私安全与连接器；Personal Agent Bench 拆解（E2B 微型虚拟机、工具命令面、三层记忆、审批卡）、Assistant Analysis 基准、PersonalAgentEval（PII 60.5，案例产品中最高）、Haroon 六周长测、Jefferies 印度外卖实测。设备仍只在总览写，App 归入 channels。`--new` 为 0，无 uncited。事故：01:46 有子 agent 重跑了生成折叠稿的脚本，fold/ 被整体重置，8 页修改与总览丢失，让各子 agent 用 SendMessage 原样重做（各约 1.5 分钟）。以后折叠脚本生成后改名或放到子 agent 看不到的位置，并要求子 agent 改完各存一份 `<slug>.done.md`。全页「」检查 38 条找不到原文（17 条在改动行），交 1 个子 agent 处理。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
@@ -50,7 +52,7 @@
 | lingguang | 12-12 | 12-03 | 12-12 | 12-12 | 12-12 | 12-03 | — | 12-03 | 12-12 | — | 12-03 | 12-12 | 12-12 |
 | today | 12-11 | 12-08 | 12-11 | 12-08 | 12-08 | 12-11 | 12-08 | 12-08 | 12-04 | 12-04 | 12-11 | 12-11 | 12-07 |
 | gemini-spark | 12-12 | 12-11 | 12-11 | 12-13 | 12-11 | 12-11 | 12-11 | 12-10 | 12-13 | 12-12 | 12-13 | — | 12-13 |
-| instinct | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-05 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
+| instinct | 12-13 | 12-12 | 12-13 | 12-12 | 12-12 | 12-13 | — | 12-10 | 12-12 | 12-12 | 12-13 | 12-12 | 12-12 |
 | workbuddy | 12-13 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-13 | 12-12 | 12-13 |
 | microsoft-autopilot | 12-12 | 12-10 | 12-12 | 12-12 | 12-04 | 12-04 | — | 12-04 | 12-09 | 12-04 | 12-12 | 12-04 | 12-12 |
 | poke | 12-11 | — | — | 12-10 | 12-10 | 12-11 | — | — | 12-11 | — | 12-10 | 11-29 | 12-10 |
@@ -350,6 +352,9 @@
 | 2026-12-14 | workbuddy | 教师认证奖励活动页原文、所领积分的有效期；「成长计划」积分改 7 天有效的官方条文（现有两篇社区文章） | /docs/workbuddy/sources/media/2026-12-13-ithome-teacher-credits、/docs/workbuddy/sources/community/2026-12-12-nemo-cnblogs-browser-test |
 | 2026-12-14 | lingguang | 小程序直连与 AI付 的独立实测：付款是否在灵光内完成、首批五家之外的扩展、订票订房能否支付；79 项连接清单（63 项之后新增的是否就是 16 项小程序） | /docs/lingguang/sources/media/2026-12-08-lingguang-miniprogram-direct-access、/docs/lingguang/sources/media/2026-12-09-ithome-lingguang-alipay-ai-pay 均为官方消息；官方原稿或支付宝 AI付 公告 |
 | 2026-12-14 | lingguang | 12-08 团队整合后灵光与阿宝两个产品的关系；《科创板日报》原报道 | /docs/lingguang/sources/media/2026-12-08-ithome-ant-lingguang-abao-merger 为 IT之家转引 |
+| 2026-12-14 | instinct | Bloomberg 12-10 与 Sources 12-10 访谈全文（收入分成比例 20%–30% 只见于 Techmeme 标题转述；「数百万」活跃用户的口径）；Android 应用是否需邀请、iOS 早期访问何时结束 | /docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app、/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google |
+| 2026-12-14 | instinct | WhatsApp 12-14 下线后的结果：以色列临时禁令裁定、英国 CMA 临时措施、欧盟普通法院上诉；停用地区用户的迁移比例；跨渠道迁移记忆与任务的实测 | /docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction、/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents |
+| 2026-12-14 | instinct | DoorDash、Fandango 的接入方式与开放地区；E2B 运行环境的第二个出处；Forter 份额 12-01 由 6% 跳到 10% 的原因；PersonalAgentEval 40 个智能体的完整名次 | /docs/instinct/sources/media/2026-12-07-techcrunch-instinct-doordash、/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench |
 
 ## 分析中发现的资料页问题
 
@@ -592,3 +597,4 @@
 | 2026-12-13 | /docs/industry/sources/official/2026-12-08-building-persistent-agents | products 列 grok-bot 依据弱：original.md 中 Grok 仅 1 次（「xAI's Grok Bot」的分类列举），无功能细节 | |
 | 2026-12-13 | /docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick | 摘要称 Grok Bot「界面最干净」，正文只说「界面实用、不杂乱」，摘要说过了 | |
 | 2026-12-13 | /docs/grok-bot/sources/official/2026-11-05-docs-inference-hooks | 11-28 重收后正文已无 `user-computer`、`user-phone`、`user-device` 工具分类，dateNote 未记这项删改 | |
+| 2026-12-14 | /docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google | publisher 为 Sources（Alex Heath 的新闻通讯与播客），内容是记者主持的访谈，归在 community 可商榷，按媒体（media）更合适；tags 含「概念与演进」，节选正文无对应内容 | |
