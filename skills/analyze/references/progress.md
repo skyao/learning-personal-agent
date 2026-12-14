@@ -574,11 +574,11 @@
 | 2026-12-13 | /docs/industry/sources/community/2026-12-07-medium-ai-agents-run-for-days | products 含 gemini-spark 依据弱：original.md 中 Spark / Tasks 出现 0 次，Gemini 5 次都指 10-08 Gemini at Work 面向工作的「Gemini agent」 | 待收集一侧处理：去掉 gemini-spark |
 | 2026-12-13 | /docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool | 收录说明写「12 月 4 日扩至 190 个国家与地区」，其他资料（9to5Google、FreshSynapse、Plain AI Daily）都是 12-02 | 待收集一侧核对日期 |
 | 2026-12-13 | /docs/gemini-spark/sources/official/2026-12-03-tasks-gemini-mena-free | 原文「Gemini\*」带星号，但存档里没有对应的脚注内容 | 待收集一侧核对原页面是否有脚注并补收 |
-| 2026-12-13 | /docs/dots/sources/community/2026-12-08-dotmail-permission-model | 正文版式损坏：「地址本身」「逐个套餐」等小节标题下无内容，「发送是默认，审查是例外」一段并入引用块并混入表格行与 `:::compare` 标记；original.md 同样缺损，收录说明未提 | 待收集一侧重新抽取或手工还原，或在收录说明写明抽取缺损 |
-| 2026-12-13 | /docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas | 收录说明称已去掉模板残留，index.md 与 original.md 仍有 ` endif; ?` 一行 | 待收集一侧删去 |
-| 2026-12-13 | /docs/dots/sources/official/2026-11-13-help-chatgpt-wallet | dateNote 中 12-01 条结尾「…的快照」与 12-02 条之间缺分隔，粘成「快照2026-12-02 发现…」 | 待收集一侧补句号 |
-| 2026-12-13 | /docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces | 内容摘要仍写「说明 dots 在测试期间及之后的管理设置。dots 访问默认关闭」，12-10 版正文已删去管理员预览期，默认关闭只剩本地计算机访问、自定义规则两项 | 待收集一侧按 12-10 版改写摘要 |
-| 2026-12-13 | /docs/dots/sources/official/2026-11-05-docs-dots-security | dateNote 的 11-28 更新漏记：快照「以五天为周期清除、最长不超过七天」已删去，现文只说快照是短期的（git a9b51920 的 diff 可见） | 待收集一侧补记 |
+| 2026-12-13 | /docs/dots/sources/community/2026-12-08-dotmail-permission-model | 正文版式损坏：「地址本身」「逐个套餐」等小节标题下无内容，「发送是默认，审查是例外」一段并入引用块并混入表格行与 `:::compare` 标记；original.md 同样缺损，收录说明未提 | 已处理（2026-12-14）：重新下载原页面，「地址本身」一节因 Cloudflare 邮箱混淆在清理时被删，解码后补回原文与译文；引用块混入第 2 节与截断的 `:::compare` 是原页面 HTML 本身的发布缺陷，在收录说明注明、照录 |
+| 2026-12-13 | /docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas | 收录说明称已去掉模板残留，index.md 与 original.md 仍有 ` endif; ?` 一行 | 已处理（2026-12-14）：index.md、original.md 均删去 |
+| 2026-12-13 | /docs/dots/sources/official/2026-11-13-help-chatgpt-wallet | dateNote 中 12-01 条结尾「…的快照」与 12-02 条之间缺分隔，粘成「快照2026-12-02 发现…」 | 已处理（2026-12-14） |
+| 2026-12-13 | /docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces | 内容摘要仍写「说明 dots 在测试期间及之后的管理设置。dots 访问默认关闭」，12-10 版正文已删去管理员预览期，默认关闭只剩本地计算机访问、自定义规则两项 | 已处理（2026-12-14）：摘要开头按 12-10 版改写 |
+| 2026-12-13 | /docs/dots/sources/official/2026-11-05-docs-dots-security | dateNote 的 11-28 更新漏记：快照「以五天为周期清除、最长不超过七天」已删去，现文只说快照是短期的（git a9b51920 的 diff 可见） | 已处理（2026-12-14）：对照 git 历史中的旧译文补记 |
 | 2026-12-13 | /docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test | 同篇数字自相矛盾：正文「169 美元（原价约 360 美元，他说优惠了 109 美元）」，原文即 `$169 (down from about $360, which he described as $109 off)`，按原文数字应优惠约 191 美元；只有译注指出，收录说明未注 | |
 | 2026-12-13 | /docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan | 12-11 版同页价格口径不一：概览卡与工具表写 Grok Bot「每月 25 美元起」，七款对照表写「每月 30 美元（年付 25 美元）」；收录说明未注 | |
 | 2026-12-13 | /docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps | 同页自相矛盾：Grok Bot 优点写「每个 Bot 有自己的云端电脑」，缺点写所有 Bot 共用一台云端电脑；收录说明未注 | |
