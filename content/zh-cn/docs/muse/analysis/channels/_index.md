@@ -125,7 +125,7 @@ Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能�
 - **Messenger。** 拆解文件显示，Messenger Companion「以用户的身份发送，而不是以 Muse」（[Future Society：Muse 文件审查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})）。
 - **Marketplace 与社交发帖。** 据卫报报道，Muse 在 Facebook Marketplace 上以用户身份回复买家，没有标注 AI；当事人原以为同属 Meta 的几个产品会明确标记由 Muse 发送（[卫报：泄露家庭住址]({{< relref "/docs/muse/sources/media/2026-09-28-guardian-muse-home-address" >}})）。事件经过见 [安全]({{< relref "/docs/muse/analysis/security" >}})。11-20 官方演示的 Marketplace 代卖，要卖家批准后才发布（[Marketplace 代卖上线]({{< relref "/docs/muse/sources/media/2026-11-21-muse-sell-facebook-marketplace" >}})）。有用户让 Muse 以自己的账号在 X、Threads、Instagram 发帖，Threads 每次发布都要点确认卡（[Web3 村长：7 天自动化实测]({{< relref "/docs/muse/sources/community/2026-10-03-cunzhang-seven-day-automation" >}})）。
 
-官方给出的唯一披露手段是：在 Muse 代发的邮件、短信和 artifacts 中，用户可以「让 Muse 加一条说明」，表明内容由 AI 智能体生成（[帮助：开始使用]({{< relref "/docs/muse/sources/official/2026-09-08-help-get-started" >}})）。这是用户自选的设置，不是默认行为。
+官方给出的唯一披露手段是：在 Muse 代发的邮件、短信和 artifacts 中，用户可以让 Muse「加上一条说明」，表明内容由 AI 智能体生成（[帮助：开始使用]({{< relref "/docs/muse/sources/official/2026-09-08-help-get-started" >}})）。这是用户自选的设置，不是默认行为。
 
 推断：以用户名义发消息时，收件人能看到的只有用户的号码或账号，有没有披露全看用户的设置。这也是隐私主题中「非用户」问题的来源，见 [隐私]({{< relref "/docs/muse/analysis/privacy" >}})。
 

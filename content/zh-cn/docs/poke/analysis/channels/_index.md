@@ -43,7 +43,7 @@ description: >
 
 费用方面，von Hagen 称公司按用户数向消息服务商付费，不能透露价格，但「明显低于」Meta 的收费；TechCrunch 文末更正，付款对象是消息服务商，不是 Apple（[TechCrunch：Apple Messages for Business]({{< relref "/docs/poke/sources/media/2026-06-04-techcrunch-apple-messages-for-business" >}})）。Cognition 的公告称 Poke 是「唯一获准在 Apple Messages 上原生发短信的 AI agent」（[Cognition 公告]({{< relref "/docs/poke/sources/official/2026-07-23-cognition-welcoming-interaction" >}})），TechCrunch 短信智能体合集称这让 Poke「格外引人注目」（[TechCrunch 短信智能体合集]({{< relref "/docs/industry/sources/media/2026-10-24-techcrunch-text-message-agents" >}})）。
 
-推断：Apple 审批要求「AI 被清楚标识」，Poke 以独立联系人的身份出现，与此一致；但资料没有说明 Poke 替用户发邮件、发消息时，收信方能否看出是 AI 代发。
+推断：Apple 审批要求 AI 智能体「被清楚地标识为 AI」，Poke 以独立联系人的身份出现，与此一致；但资料没有说明 Poke 替用户发邮件、发消息时，收信方能否看出是 AI 代发。
 
 ## WhatsApp 受平台条款与监管左右
 
