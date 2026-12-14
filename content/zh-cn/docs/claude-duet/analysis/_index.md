@@ -2,10 +2,10 @@
 title: "Claude Duet 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
-  Claude Duet 是 Anthropic 2026-10-21 以研究预览推出的主动型智能体：一款独立应用，让 Claude 在云端自己的计算机上为用户工作，沿用用户 Claude 账号的上下文，面向专业人士和小企业主。2026-12-10 结束研究预览、取消候补名单，在 150 多个国家随 Pro、Max、Ultra、Team 提供，新增 Mac 应用、浏览器接管和 Claude Code 联动。分析覆盖截至 2026-12-13 收集的 58 篇 Duet 资料和 55 篇涉及 Duet 的行业资料。
+  Claude Duet 是 Anthropic 2026-10-21 以研究预览推出的主动型智能体：一款独立应用，让 Claude 在云端自己的计算机上为用户工作，沿用用户 Claude 账号的上下文，面向专业人士和小企业主。2026-12-10 结束研究预览、取消候补名单，在 150 多个国家随 Pro、Max、Ultra、Team 提供，新增 Mac 应用、浏览器接管和 Claude Code 联动。分析覆盖截至 2026-12-13 收集的 63 篇 Duet 资料和 55 篇涉及 Duet 的行业资料。
 ---
 
 ## 概要
@@ -15,7 +15,7 @@ description: >
 - 「主动」是晨报、白天的定期检查和用自然语言排定的例行程序，按间隔运行、不由事件触发；12 月的急件实测中要等下一次检查（Duet 自称每小时一次）。官方称新版询问减少约三分之一、可设常设规则，例行程序「不会总是先问」。（[持续执行]({{< relref "/docs/claude-duet/analysis/continuous-execution" >}})）
 - 安全设计仍是官方资料中写得最细的：三层审批、模型之外的意图检查与外发内容分类器、凭证不进智能体所在的机器、一次性卡、1Password 代填。12-10 版安全文章把凭证「永远看不到」改为「设计为看不到」，承认意图检查可被页面隐藏文本试图影响；12 月三份提示注入实测都没有中招，截至 2026-12-13 没有漏洞或事件报道。隐私方面，Team 所有者可读 Duet 的笔记，Duet 聊天尚不在 Compliance API 中，训练仍无 Duet 专门的官方说明。（[安全]({{< relref "/docs/claude-duet/analysis/security" >}})、[隐私]({{< relref "/docs/claude-duet/analysis/privacy" >}})）
 - 默认运行 Claude Opus 5.5；12-10 起 Max、Ultra 与多数 Team Premium 席位可切到 Claude Fable 5.2 或选投入程度，简报和检查仍用默认设置。（[模型]({{< relref "/docs/claude-duet/analysis/models" >}})）
-- 实测已有约五十份，其中约十份多产品同题测试。评价一致：读、核对、找出可疑之处强，缺信息时多半直说；网站多步操作、把事做完、核对任务前提、急件时效弱，有时过于谨慎。12-10 之后的实测多只有一两天。（[实际效果与可靠性]({{< relref "/docs/claude-duet/analysis/reliability" >}})）
+- 实测已有约五十五份，其中约十份多产品同题测试。评价一致：读、核对、找出可疑之处强，缺信息时多半直说；网站多步操作、把事做完、核对任务前提、急件时效弱，有时过于谨慎。12-10 之后的实测多只有一两天。（[实际效果与可靠性]({{< relref "/docs/claude-duet/analysis/reliability" >}})）
 
 ## 定位
 
