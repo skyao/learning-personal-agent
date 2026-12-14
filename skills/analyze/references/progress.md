@@ -34,6 +34,8 @@
 
 **2026-12-14 Gemini Spark 补一篇**（在 Dots 会话中顺带做，单篇多产品 industry 资料）：Medium 一文 products 去掉 gemini-spark 后，gemini-spark 的 `--new` 只剩 /docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test（業務システム.com 四款中小企业同题实测，12-13 收、已翻译，此前 Dots 已引用）。主对话直接读 Gemini 相关小节，改 reliability（实测表加一行）、continuous-execution（免费版急件 5 分钟内未通知）、security（混入转发指令未执行也未指出、改写前确认）、access-pricing（日本价格行）4 页，`--new` 为 0。
 
+**2026-12-14 灵光增量**：`--new` 7 篇（灵光 5 篇：AIbase 63 项连接能力细节、中金在线小程序直连与 79 项、IT之家整合阿宝团队、IT之家接入 AI付、科技新知灵光与小豆同题实测；industry 3 篇：36氪「伪命题」、新京报灵光与千问 Go 实测、个人博客深度调研，collectedAt 12-05 至 12-12），已引用资料无重收。资料少（正文约 100 KB，三篇 industry 只读灵光段落），主对话直接读正文，用「旧文本恰好出现一次才替换」的脚本改了总览与 connectors、security、continuous-execution、reliability、business、memory 6 页，未派子 agent。主要新内容：12-08 小程序直连（首批 16 项）、累计 79 项连接；12-09 接入支付宝 AI付，官方称首批五家商家可在对话内下单支付、刷脸指纹或密码核验，推翻此前「付款只能跳转」的结论，但两篇都是官方消息，尚无独立实测，12-12 实测中订房购票仍不代付；12-08 蚂蚁整合灵光与阿宝产研团队，蔡伟负责；与字节小豆的三轮同题实测。新京报称 2.0「上线6天下载量突破200万」，与 1.0 的数字相同，页面写成推断「可能混用」。总览描述计数沿用旧口径（读过的篇数）加新增，为 37 与 15。`--new` 为 0。资料页问题无。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
@@ -45,7 +47,7 @@
 | claude-duet | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 |
 | grok-bot | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | manus-cue | 12-10 | 12-04 | — | 12-04 | 12-04 | 12-04 | 12-04 | — | 12-09 | 12-04 | 12-10 | 12-09 | 12-07 |
-| lingguang | 12-05 | 12-03 | 12-05 | 12-05 | 12-05 | 12-03 | — | 12-03 | 12-05 | — | 12-03 | 12-03 | 12-05 |
+| lingguang | 12-12 | 12-03 | 12-12 | 12-12 | 12-12 | 12-03 | — | 12-03 | 12-12 | — | 12-03 | 12-12 | 12-12 |
 | today | 12-11 | 12-08 | 12-11 | 12-08 | 12-08 | 12-11 | 12-08 | 12-08 | 12-04 | 12-04 | 12-11 | 12-11 | 12-07 |
 | gemini-spark | 12-12 | 12-11 | 12-11 | 12-13 | 12-11 | 12-11 | 12-11 | 12-10 | 12-13 | 12-12 | 12-13 | — | 12-13 |
 | instinct | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-05 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
@@ -346,6 +348,8 @@
 | 2026-12-13 | grok-bot | PersonalAgentEval 的任务数、每个智能体运行次数与测试日期；Sengi 招聘测试的测试日期与重复运行；「礼貌等待」（每轮汇报后停下）是否普遍 | /docs/industry/sources/community/2026-12-03-personal-agent-eval-report、/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test |
 | 2026-12-13 | grok-bot | 协作 Projects 与 Meeting accounts 的开放时间；群聊只读与恢复的官方记载；群聊与多 Bot 的用量消耗 | /docs/grok-bot/sources/media/2026-12-11-testingcatalog-collaborative-projects、/docs/grok-bot/sources/community/2026-11-30-grok-bot-group-chat-removed |
 | 2026-12-14 | workbuddy | 教师认证奖励活动页原文、所领积分的有效期；「成长计划」积分改 7 天有效的官方条文（现有两篇社区文章） | /docs/workbuddy/sources/media/2026-12-13-ithome-teacher-credits、/docs/workbuddy/sources/community/2026-12-12-nemo-cnblogs-browser-test |
+| 2026-12-14 | lingguang | 小程序直连与 AI付 的独立实测：付款是否在灵光内完成、首批五家之外的扩展、订票订房能否支付；79 项连接清单（63 项之后新增的是否就是 16 项小程序） | /docs/lingguang/sources/media/2026-12-08-lingguang-miniprogram-direct-access、/docs/lingguang/sources/media/2026-12-09-ithome-lingguang-alipay-ai-pay 均为官方消息；官方原稿或支付宝 AI付 公告 |
+| 2026-12-14 | lingguang | 12-08 团队整合后灵光与阿宝两个产品的关系；《科创板日报》原报道 | /docs/lingguang/sources/media/2026-12-08-ithome-ant-lingguang-abao-merger 为 IT之家转引 |
 
 ## 分析中发现的资料页问题
 
