@@ -2,16 +2,17 @@
 title: "Manus Cue：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
-  Cue 没有单独的隐私政策，沿用 Manus 2026-09-28 版的通用条款：与 Manus 共用账号和数据，不能只删 Cue；Manus 可用去标识化数据改进模型，个人账号没有书面的训练退出方式；广告共享设置默认开启。资料都是第三方对条款的核查和单个账号的截图，没有官方针对 Cue 的隐私说明。
+  Cue 的数据规则沿用 Manus 2026-09-28 版的通用条款，12 月起政策与条款链接改到 cue.im：与 Manus 共用账号和数据，不能只删 Cue；可用去标识化或聚合数据改进模型，退出权取决于所在司法辖区，要发邮件明确提出；广告共享设置默认开启。11 月起有了官方的数据与隐私帮助页，写明 Memory 是账号级共享的，删除内容时是否连带 Memory 要自己问清。
 ---
 
 ## 概要
 
 - Cue 的数据规则就是 Manus 的通用政策。隐私政策和服务条款都是 2026-09-28 版，Cue 与 Manus 共用同一个账号和数据，「你无法只删除 Cue」（Rank Agents 据帮助中心，[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
-- 训练：Manus 可用去标识化数据改进自己的模型，条款禁止第三方 AI 提供商拿这些数据训练通用模型；有书面退出方式的只有 Team 套餐，个人 Cue 账号没有找到（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})、[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。
+- 训练：可用去标识化数据改进自己的模型，条款禁止第三方 AI 提供商拿这些数据训练通用模型（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})、[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。Rank Agents 11 月没有找到个人账号的书面退出方式；Cue 的数据与隐私帮助页（11-18 修改）写明退出权取决于所在司法辖区，要通过隐私联系邮箱明确提出，发出请求不等于已经生效（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})）。
+- Memory 是账号级共享的：帮助页提醒不要以为一个智能体记住的事对同账号的其他智能体不可见，删除文件、对话或智能体数据时，要问清是否连带 Memory（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})，见[记忆与上下文]({{< relref "/docs/manus-cue/analysis/memory" >}})）。
 - 广告：innovaTopia 11-27 的账号上，「关于 Cue 的广告」默认开启，开启后会与营销方共享个人信息（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。政策列出的数据共享对象很宽，包括营销与衡量供应商和未来的买家（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 - 保存：账号删除后 30 天内清除，有例外；云沙箱数据在最后一次活动后，免费版最多保留 7 天，付费版最多 21 天（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 - 通话对象、邮件收件人这些第三方的信息怎么处理，条款里只有「禁止未经授权录音」等使用限制，资料没有讨论对方是否需要知情或同意（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。Rank Agents 的编辑在 10-24 撤回了对 Cue 的推荐，理由是数据由谁、在什么规则下访问不清楚（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
@@ -22,7 +23,7 @@ Rank Agents 的评测（11-20，11-23 更新）没有安装 Cue，而是逐条�
 
 账号和数据是共用的：删除账号会把 Cue 和 Manus 一起删掉，目前没有办法只删 Cue（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）。技能是唯一明确分开的部分（[帮助：Skills]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-skills" >}})）。
 
-## 训练：Manus 可以用，个人账号没有书面退出
+## 训练：可以用，退出要发邮件申请
 
 据 Rank Agents 转述的条款（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）：
 
@@ -30,7 +31,11 @@ Rank Agents 的评测（11-20，11-23 更新）没有安装 Cue，而是逐条�
 - Manus 自身可以用去标识化的数据改进模型，用户授予的许可范围很宽。
 - 有书面记录的训练退出方式只适用于 Team 套餐；个人 Cue 账号「没有找到针对个人 Cue 账号的有书面记录的退出方式」，评测因此标为「可能发生训练」。
 
-13 款助手对比同样摘出「可能使用去标识化数据改进其模型」一句（[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。Cue 的使用模型没有公开，用户的输入会发给第三方 AI 提供商来生成回答（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
+13 款助手对比同样摘出「可能使用去标识化数据来改进模型」一句（[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。
+
+Cue 帮助中心的数据与隐私页（11-18 修改，待翻译，据英文原文转述）给出了官方的做法（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})）：隐私政策描述用去标识化或聚合数据改进模型，退出权取决于适用的司法辖区；第三方 AI 提供商只接收处理请求所需的内容，未经明确披露和必要同意，不得用于自己的通用模型训练。想限制训练或改进用途，要通过隐私联系邮箱（privacy@manus.im）明确提出，并问清哪种退出适用于自己的账号和辖区、何时生效、是否覆盖此前的使用；删除内容、修改 Memory 要作为单独的请求。页面特别写明，发出请求不等于已经完成，也不证明退出已经生效，或此前用过的数据能从已训练的模型中移除。
+
+推断：帮助页把 Rank Agents 说的没有书面退出方式，改成了按辖区、发邮件申请，个人账号仍没有设置里的开关；这和此前的结论方向一致，只是多了一条官方申请途径。Cue 的使用模型没有公开，用户的输入会发给第三方 AI 提供商来生成回答（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 
 ## 采集范围、共享对象与广告
 
@@ -51,13 +56,15 @@ innovaTopia 在自己的设置里看到「关于 Cue 的广告」一项，默认
 | 连接器 | 移除后不再继续访问，但已经保存的内容可能还留在对话、任务文件或记忆里 |
 | 第三方密码 | 只用于登录，可以在聊天里要求删除 |
 
+数据与隐私帮助页补充：删除选定内容与删除整个账号是两回事，删前先保存要留的文件；权利请求包括访问、更正、删除、副本或转移、限制或反对、撤回同意，尽量用 Cue 账号的邮箱发到 privacy@manus.im，可能需要验证身份，请求里不要附密码和验证码；删除后可能有保留例外（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})）。12-05 起应用商店介绍里的隐私政策与使用条款链接由 manus.im 改为 cue.im（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})），隐私联系邮箱仍是 manus.im 域名（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})）。
+
 沙箱只保留 7 天或 21 天，与运行环境页记录的「关掉应用后仍在运行」并不冲突：保留期从最后一次活动算起（见[运行环境]({{< relref "/docs/manus-cue/analysis/runtime" >}})）。
 
 ## 所有权变更带来的不确定
 
 Rank Agents 把 Manus 的所有权变化当作隐私问题来看：Meta 在 2025-12 宣布收购，中国监管在 2026-04 下令撤销，Manus 在 8-11 宣布回归独立，之后删除了 2025-12-29 起为部分用户生成的数据（据 CNBC 和 Manus 致用户信，[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。Muse 替代品对照据路透社记载了同一次删除（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。编辑在 10-24 撤回了推荐，理由是「谁能访问我的数据、在什么规则下」说不清，并强调这是「个人的风险评估，不是滥用的证据」（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 
-条款还有几处与用户权益有关：适用新加坡法律；美国用户须接受仲裁，30 天内寄挂号信可以退出；Manus 的责任上限是问题发生前三个月内用户付过的钱；费用一般不退。年龄口径不一：条款称不面向 18 岁以下，App Store 标 13+，Google Play 标 Everyone（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
+条款还有几处与用户权益有关：适用新加坡法律；美国用户须接受仲裁，30 天内寄挂号信可以退出；Manus 的责任上限是问题发生前三个月内用户付过的钱；费用一般不退。年龄口径不一：条款称不面向 18 岁以下，App Store 标 13+，Google Play 标 Everyone（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）；12-11 的注册帮助页写明须达到所在地法定成年年龄且至少年满 18 岁（[帮助：注册无需邀请码]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-sign-up-sign-in" >}})）。
 
 ## 第三方信息：独立身份把问题推到对方那边
 
@@ -70,9 +77,9 @@ Cue 的智能体用自己的号码打电话、用自己的邮箱收发信，接�
 ## 资料缺口
 
 - 隐私政策、服务条款原文（目前只有 Rank Agents 和 13 款助手对比的转述）；应用商店隐私标签的一手存档。
-- 个人账号的训练退出方式；去标识化的具体做法。
+- 按邮件申请的训练退出实际如何处理、多久生效；去标识化的具体做法。
 - 通话录音是否征得对方同意、是否告知 AI 身份；通话记录的保存期限。
-- 记忆能否查看、导出和删除。
+- 记忆能否逐条查看、导出和删除（帮助页只说删除时要问清是否连带 Memory）。
 
 ## 主要资料
 
@@ -87,4 +94,7 @@ Cue 的智能体用自己的号码打电话、用自己的邮箱收发信，接�
 - [xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})：独立邮箱的隐私好处与注意事项
 
 官方
+- [帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})：数据与隐私帮助页——训练退出按辖区申请、Memory 账号级共享、删除与权利请求
+- [帮助：注册无需邀请码]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-sign-up-sign-in" >}})：年满 18 岁
+- [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})：条款链接改到 cue.im
 - [帮助：Skills]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-skills" >}})：技能与 Manus 分开

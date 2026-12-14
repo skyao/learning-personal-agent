@@ -2,8 +2,8 @@
 title: "Manus Cue：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-09
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
   Cue 仍没有公开的用户或收入数据，能看到的只有商店侧的间接指标：Google Play 下载量 11-20 超过 5 万、11-27 超过 10 万，美国 App Store 评分 4.8。资料中的其他数字都是 Manus 公司层面的。肖弘把 Manus 比作「卖电脑的生意」，Cue 的单项收费（号码、Cloud Computer）与此一致；它是 Manus 脱离 Meta 后推出的产品，被普遍看作 Muse 的直接对手。
 ---
@@ -14,6 +14,16 @@ description: >
 - 商业逻辑：肖弘称 Manus「挺像是一个卖电脑的生意」。Cue 的收费项是会员档位加单独出售的电话号码和 Cloud Computer（39、65 美元），与这个说法一致。抢先体验期间免费，正式价格没有公布。
 - 公司背景：Manus 2025-12 宣布被 Meta 收购，2026-04 交易被中国监管叫停。恢复独立的日期说法不一：8-11（路透社、CNBC）、8 月底（奇点研究社）、9-01（硅星人）。之后据报完成超 5 亿美元融资，目标估值约 40 亿美元。这些数字来自媒体和社区综述，口径不一。
 - 战略意图：硅星人称 Cue 是「一款要和 Muse 抢用户的产品」；中金把 Cue 归为缺少流量入口的「独立型助手」。奇点研究社提醒，Token 成本涨得比收入快，这类生意就难以维系。
+
+## 负责人谈拆分与推广节奏
+
+Manus 合伙人张涛 12-07 在 Founder Park 的对话中（[Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})，AITNT 转载节选）谈到 Cue：
+
+- Cue 原本放在 Manus 里，名字可能叫 Manus Agents，「在发布前的最后两周，我们决定把它拆出来」。理由是两者目标用户和使用场景不同：Manus 继续服务 business 场景，Cue 专注个人生活，上下文管理、对 Harness 的改造和模型选用都会不一样。
+- Cue 面向海外市场；9 月底发布后两个月仍在小规模探索，「Cue 现在还没有发力」，团队在打磨留存和传播系数，能否大规模推广要看首日、七日、三十日留存和传播系数。具体数值没有披露。
+- 导语引美国企业支付平台 Ramp 的数据称，过去一年 Manus 的企业付费采用率增长 72%（编者引述，原始出处未收）。
+
+推断：负责人自己说 Cue 还没有推广，这能解释为什么至今只有商店侧的下载量（见下节）；12-11 帮助页开放免邀请码注册（见[开放与价格]({{< relref "/docs/manus-cue/analysis/access-pricing" >}})），可能是从小规模探索转向推广的一步，资料没有直接说明。
 
 ## Cue 没有规模数据
 
@@ -72,8 +82,10 @@ AIX财经的口径是 Manus 年化收入 4 亿到 5 亿美元、估值约 40 亿
 官方
 - [Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})：发布日期
 - [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})：收费项
+- [帮助：套餐与价格]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-plans-prices" >}})：Pro、Max 年付价，号码与云电脑单独计费
 
 媒体
+- [Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})：张涛谈拆分、海外、留存与传播系数、尚未发力
 - [财经涂鸦]({{< relref "/docs/manus-cue/sources/media/2026-09-29-caijingtuya-xiaohong-on-cue" >}})：肖弘「卖电脑的生意」、出售计算资源的评论
 - [硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})：ARR、收购与独立经过、「要和 Muse 抢用户」
 - [AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})：年化收入与估值，与 Instinct 的口径对比

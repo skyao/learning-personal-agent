@@ -2,8 +2,8 @@
 title: "Manus Cue：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
   Cue 的持续执行靠三样东西：自动化、智能体自己的邮箱和电话（替用户盯通知、接派活邮件、接来电），以及关掉应用后仍在运行的云电脑。官方称自动化可以按事件触发，实测的 Mac 客户端只有按时间触发。蹲守和邮件派活在实测中有效，问题集中在建任务环节：口头答应却没建、日期算错一年。
 ---
@@ -57,6 +57,12 @@ Simon聊AI 实测：给智能体的邮箱发信或回信，会唤醒它去办事
 
 2026-11-25，官方推出 Explore：无论用户身在何处，Cue 都会展示它能在当地代办的事项，通过用户已经在用的本地服务完成，替用户比较选项和费用，「并在得到你的确认后才执行」（[Cue 推出 Explore]({{< relref "/docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch" >}})）。这是 Cue 第一次在官方资料里出现由智能体先提出、用户确认后执行的入口；覆盖哪些地区、怎样判断位置，官方帖没有说明（同上）。
 
+## 后台整理记忆与主动找事
+
+Memory 帮助页写明 Dream 是后台过程，每 12 小时回顾对话上下文、更新 Memory（[帮助：记忆三层机制]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-memory-dream-instructions" >}})，见[记忆与上下文]({{< relref "/docs/manus-cue/analysis/memory" >}})）。这是资料里第一个由官方写明周期的后台过程。张涛在 Founder Park 的对话中称，他把 Gmail、Notion、Slack 交给 Cue 后，它每天自己去这些上下文里浏览，「主动找出很多它能干的事」（[Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})）；这一机制的频率、开关和打扰边界没有官方说明，也没有第三方实测。
+
+用量帮助页提醒，任务中途意外停止时，先看 Cue 是否在请求用户操作或显示了具体的限制提示，「一个看起来卡住的任务本身并不能说明是哪种额度用完了」（[帮助：用量额度]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-usage-allowance" >}})）。
+
 ## 资料缺口
 
 - 受支持的事件和条件清单（官方称有，实测只看到时间触发）；自动化数量与运行频率的上限、失败通知与重试。
@@ -71,6 +77,8 @@ Simon聊AI 实测：给智能体的邮箱发信或回信，会唤醒它去办事
 - [Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})、[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})：按时间表或事件运行
 - [Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})：接电话留摘要
 - [Cue 推出 Explore]({{< relref "/docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch" >}})：Explore
+- [帮助：记忆三层机制]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-memory-dream-instructions" >}})：Dream 每 12 小时更新 Memory
+- [帮助：用量额度]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-usage-allowance" >}})：任务中途停止时的排查
 
 社区
 - [xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})：蹲机票全过程、邮件通知转告、官网示例统计
@@ -81,3 +89,4 @@ Simon聊AI 实测：给智能体的邮箱发信或回信，会唤醒它去办事
 
 媒体
 - [Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})：Manus 2.0 的事件触发器
+- [Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})：张涛称 Cue 每天主动浏览用户的上下文

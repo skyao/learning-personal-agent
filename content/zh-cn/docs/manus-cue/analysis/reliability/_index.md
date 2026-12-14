@@ -2,8 +2,8 @@
 title: "Manus Cue：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-07
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
   Cue 的实测资料从两份增至八份，但大多仍在发布首日，只有奇点研究社一份是一周实测，innovaTopia 一份在发布两个月后。能用的是自带邮箱、邮件派活、后台命令行任务和定时蹲守；问题是「说完成不等于完成」、网页操作慢、群聊要用户当项目经理、身份在风控平台上站不住。国内账号下电话和钱包用不了，与国内产品对照没有明显优势。MatrAIx 的 PersonalAgentEval 基准（12-03）给 Cue 的任务完全解决率是 19.1%，在 10 个案例产品中最低，主动性 16.0 远低于平均。
 ---
@@ -89,6 +89,10 @@ MatrAIx 的 PersonalAgentEval 让 40 个智能体在各自的产品界面里完�
 
 这是 PersonalAgentEval 的一次性评测，评分由 MatrAIx 自定，报告没有说明各产品测试时的套餐与版本。它与实测里智能体倾向于报告动作而非结果的问题指向同一处：Cue 按字面完成了指令，没有核对指令之外的变化。
 
+## 官方侧的信息：仍无成功率
+
+12 月的新资料里没有新的实测。张涛称 Cue 仍在小规模探索，团队在打磨留存与传播系数，没有披露数值（[Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})）。Parallel 称 Cue 用浏览器做本地研究要几分钟、改用 Places API 后约 2 秒（[Parallel：Cue 本地研究]({{< relref "/docs/manus-cue/sources/community/2026-12-10-parallel-cue-places-api" >}})），这是厂商自述的单项速度对比，不是任务成功率。帮助中心的排障页列出付款后没收到号码、额度显示与功能被阻止不一致、多台设备用量不一致等情形（[帮助：智能体电话号码]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-agent-phone-number" >}})、[帮助：用量额度]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-usage-allowance" >}})），说明这些问题出现过，但没有出现频率。
+
 ## 资料缺口
 
 - 同一测试者的复测；数周以上的长期使用记录；用户自己的实测（`exploration/` 为空）。
@@ -99,6 +103,7 @@ MatrAIx 的 PersonalAgentEval 让 40 个智能体在各自的产品界面里完�
 
 媒体
 - [硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})：上手体验、群聊
+- [Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})：仍在小规模探索、打磨留存
 - [极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})：发邮件十分钟、PPT 要人工排版
 - [innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})：两个月后的日本实测
 
@@ -110,4 +115,5 @@ MatrAIx 的 PersonalAgentEval 让 40 个智能体在各自的产品界面里完�
 - [念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})：后台快、网页慢、总评
 - [Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})、[小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})：首日实测与踩坑
 - [RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})：商店评分与评论、发布频率
+- [Parallel：Cue 本地研究]({{< relref "/docs/manus-cue/sources/community/2026-12-10-parallel-cue-places-api" >}})：浏览器做本地研究要几分钟（厂商自述）
 - [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})：PersonalAgentEval，PII 19.1%、主动性 16.0、血检案例 34 分

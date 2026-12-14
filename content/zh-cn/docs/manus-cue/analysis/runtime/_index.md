@@ -2,8 +2,8 @@
 title: "Manus Cue：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
   Cue 的每个智能体有自己的云端电脑，与 Manus 共用基础设施；用户可以看它操作、进终端和浏览器，必要时接管，关掉应用它仍在运行。三份环境报告配置都不同，有一位作者称各智能体共用一台电脑。后台命令行任务快而稳，需要点网页的任务慢且卡；出口 IP 常落在非主要西方国家。
 ---
@@ -19,7 +19,7 @@ description: >
 
 ## 每个智能体一台云端电脑
 
-发布文写明，Cue 中每个智能体都有自己的电子邮件、电话号码、钱包和电脑，能「在自己的机器上把一项任务做完」；Cue「构建在与 Manus 相同的基础设施之上」（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。应用商店介绍也把「专属电脑」列为每个 Cue 的四项身份之一（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})）。据 cellcog.ai 的引用，Google Play 10-08 版的介绍在这句前写着「视可用情况而定（Depending on availability）」，11-04 版已删去（见 [Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}}) 的日期说明）。
+发布文写明，Cue 中每个智能体都有自己的电子邮件、电话号码、钱包和电脑，能「在自己的机器上把一项任务做完」；Cue「构建在与 Manus 相同的基础设施之上」（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。应用商店介绍也把「专属电脑」列为每个 Cue 的四项身份之一（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})）。据 cellcog.ai 的引用，Google Play 10-08 版的介绍在这句前写着「Depending on availability」，11-04 版已删去（见 [Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}}) 的日期说明）。
 
 xiangxiang103 实测新建的智能体开箱即有邮箱和电脑，电话和钱包默认关闭（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。中金、鸿煊等行业资料重述了「每个 Agent 拥有邮箱、电话、钱包和电脑」的官方说法，没有新的信息（[中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。
 
@@ -68,6 +68,10 @@ Rank Agents 据官方文档转述：任务在隔离的云虚拟机里运行，�
 
 推断：云电脑当成命令行服务器用时可靠，图形界面的浏览器操作是瓶颈。而 Cue 的身份路线恰恰常常要求智能体自己去网站注册、填验证码，这类任务最容易落在慢而不稳的那一侧。
 
+## 本地研究改走数据接口
+
+Parallel 12-10 称，Cue 原来做本地研究靠云端浏览器逐页浏览地图，用户反映要几分钟；改用 Parallel 的 Places API 后约 2 秒拿到结构化结果（[Parallel：Cue 本地研究]({{< relref "/docs/manus-cue/sources/community/2026-12-10-parallel-cue-places-api" >}})，厂商自述）。这从官方合作方一侧印证了上节所说的网页操作慢，Cue 的应对是把高频查询移出浏览器，详见[连接器]({{< relref "/docs/manus-cue/analysis/connectors" >}})。套餐页写明云电脑单独计费，智能体数量与计算资源要看当前套餐的权益清单（[帮助：套餐与价格]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-plans-prices" >}})）。
+
 ## 资料缺口
 
 - 官方的电脑规格、持久化方式、休眠与回收、并发与超时；每个智能体一台还是共用一台（念洲与官方说法不一）。
@@ -79,8 +83,12 @@ Rank Agents 据官方文档转述：任务在隔离的云虚拟机里运行，�
 
 官方
 - [Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})：每个智能体一台电脑，与 Manus 共用基础设施
-- [Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})：「专属电脑」；10-08 版曾有「视可用情况而定」
+- [Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})：「专属电脑」；10-08 版曾有「Depending on availability」
 - [App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})：Cloud Computer 内购 39、65 美元
+- [帮助：套餐与价格]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-plans-prices" >}})：云电脑单独计费
+
+社区（厂商博客）
+- [Parallel：Cue 本地研究]({{< relref "/docs/manus-cue/sources/community/2026-12-10-parallel-cue-places-api" >}})：浏览器做本地研究要几分钟，改用 Places API
 
 媒体
 - [财经涂鸦]({{< relref "/docs/manus-cue/sources/media/2026-09-29-caijingtuya-xiaohong-on-cue" >}})：Manus Cloud Computer 是 Ubuntu 虚拟机；肖弘谈云上 Computer Use

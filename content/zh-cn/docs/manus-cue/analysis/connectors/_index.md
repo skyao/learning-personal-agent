@@ -2,10 +2,10 @@
 title: "Manus Cue：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
-  Cue 的应用页（连接器）有 Gmail、Outlook、Google Calendar、GitHub、Shopify 等，可以按应用单独设权限；技能遵循 SKILL.md 格式，可以对话创建、上传或从 GitHub 导入，与 Manus 不互通；付款走钱包，Link 仅限美国。Manus API 据称能联系 Cue 的智能体。连接机制与授权粒度官方仍未说明，Cue 更多依靠智能体自己的身份直接与外部服务打交道。
+  Cue 的应用页（连接器）有 Gmail、Outlook、Google Calendar、GitHub、Shopify 等，可以按应用单独设权限；技能遵循 SKILL.md 格式，可以对话创建、上传或从 GitHub 导入，与 Manus 不互通；付款走钱包，Link 早先仅限美国，桌面版 1.1.9 起跨地区可用。本地研究用 Parallel 的 Places API。Manus API 据称能联系 Cue 的智能体。连接机制与授权粒度官方仍未说明，Cue 更多依靠智能体自己的身份直接与外部服务打交道。
 ---
 
 ## 概要
@@ -14,7 +14,8 @@ description: >
 - 连接器有时在任务中途出现：念洲让智能体注册 Notion 时，弹出了 AgentMail 的授权卡。Cue 自带的 @bot.cue.im 邮箱底层是否用 AgentMail，没有官方说法。
 - 技能有三种添加方式（对话创建、上传、从 GitHub 导入），遵循 SKILL.md 格式，与 Manus 互不相通。
 - 对外接口：Rank Agents 引 Manus API 文档，称 Cue 创建的智能体也可以经 Manus API 联系到；MCP 只是这位编辑的个人观察，官方没有确认。
-- 钱包页列出银行卡、Shop Pay、Link 三种支付方式，Link 只限美国。微信、QQ 等国内信息流接不进来。
+- 钱包页列出银行卡、Shop Pay、Link 三种支付方式；Link 起初只限美国，钱包帮助页（12-01）称桌面版 1.1.9 起跨地区可用。
+- 外部数据接口：Parallel 12-10 称 Cue 用它的 Places API 做本地研究，此前靠云端浏览器逐页看地图要几分钟，现在约 2 秒拿到结构化结果（厂商自述）。微信、QQ 等国内信息流接不进来。
 - 鸿煊把 Cue 归为「独立身份」路线：智能体用自己的邮箱、电话、钱包直接对外办事，连接器反而不是重点。
 
 ## 连接器页
@@ -29,11 +30,17 @@ xiangxiang103 列出设置菜单有「连接器」一项，第一屏是 GitHub�
 
 授权 Gmail 后，智能体可以从用户收件箱里找信息，例如酒店确认号、最晚免费取消时间（据 [xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}}) 转述官网示例）。这类连接器读的是用户自己的账号，与智能体自己的 @bot.cue.im 邮箱是两回事。
 
-连接器用什么机制（官方 API、MCP 或其他）、授权粒度如何、失效如何处理，资料都没有说明。
+连接器用什么机制（官方 API、MCP 或其他）、授权粒度如何、失效如何处理，资料都没有说明。Cue 帮助中心的消息连接页区分了两件事：消息渠道是用来和智能体聊天的，应用连接器是让 Cue 使用另一个服务的，后者另有一篇帮助页（[帮助：消息连接]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-messaging-connections" >}})，资料库未收）。
 
-## 钱包：Stripe Link，仅美国
+## 本地研究：从浏览器转向 Parallel 的 Places API
 
-官网示例里反复出现「费用走我的 Link」，设置页弹窗「为 Cue 设置安全支付」，授权 Link 钱包让智能体替用户完成交易；添加支付方式的弹窗底部写着「仅在美国提供」（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。innovaTopia 11-27 看到的钱包页列出银行卡、Shop Pay、Link 三种支付方式，其中 Link 目前只限美国（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）；国内账号的钱包流程要求绑定国际账号，走不下去（[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）。钱包的审批规则见[安全](../security/)。
+Parallel 12-10 发布面向个人智能体的结构化搜索，Cue 是文中 Places API 的客户案例（[Parallel：Cue 本地研究]({{< relref "/docs/manus-cue/sources/community/2026-12-10-parallel-cue-places-api" >}})，厂商博客）。据该文，Cue 原来做本地研究靠云端浏览器智能体逐页浏览地图，用户反映要花几分钟；改用 Places API 后，「在约 2 秒内把结构化的本地选项拉进其 Trip Planner」（同上）。文中引张涛的话称，查找本地信息是用户最常让 Cue 做的事之一（同上）。Parallel 称在同一批研究任务上与计算机操作并排比较，每个正确答案快 14 倍、便宜 4 倍；标题里的「快 300 倍」在收录的正文里没有对应的对照基数（同上）。这些数字都是厂商自述，没有独立验证。
+
+推断：Cue 的定位是让智能体用自己的身份上网办事，本地研究改走结构化接口，说明高频、可结构化的查询正从浏览器操作移向数据接口，浏览器留给必须点网页的环节。这与运行环境页记录的「后台工具快，网页操作慢」一致（见[运行环境]({{< relref "/docs/manus-cue/analysis/runtime" >}})）。
+
+## 钱包：Stripe Link，从仅限美国到跨地区
+
+官网示例里反复出现「费用走我的 Link」，设置页弹窗「为 Cue 设置安全支付」，授权 Link 钱包让智能体替用户完成交易；添加支付方式的弹窗底部写着「仅在美国提供」（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。innovaTopia 11-27 看到的钱包页列出银行卡、Shop Pay、Link 三种支付方式，其中 Link 目前只限美国（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）；国内账号的钱包流程要求绑定国际账号，走不下去（[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）。钱包帮助页（12-01 修改）称 Link 自桌面版 1.1.9 起跨地区可用，个别银行、卡和商家仍可能拒绝；第三方购买的交易对象是商家，除非公司被标明为卖家（[帮助：钱包与购买]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-wallet-purchases" >}})）。钱包的审批规则见[安全](../security/)。
 
 ## Skills 与 Manus 分开
 
@@ -57,7 +64,8 @@ Rank Agents 的编辑还报告 Cue 支持 MCP 服务器，但这是他个人的�
 
 - 完整连接器清单、连接机制、授权粒度与撤销方式；AgentMail 与 Cue 自带邮箱的关系。
 - Manus API 对 Cue 智能体开放的范围；MCP 支持的官方说明。
-- 与商家（扫码点单、Explore）的合作方式。
+- 与商家（扫码点单、Explore）的合作方式；除 Parallel 外，Cue 还接了哪些结构化数据服务。
+- Link 跨地区可用的实测。
 - 除美国外的钱包地区计划。
 
 ## 主要资料
@@ -65,6 +73,11 @@ Rank Agents 的编辑还报告 Cue 支持 MCP 服务器，但这是他个人的�
 官方
 - [Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})、[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})：连接应用的笼统说明
 - [帮助：Skills]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-skills" >}})：Skills 与 Manus 分开
+- [帮助：钱包与购买]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-wallet-purchases" >}})：Link 自 1.1.9 起跨地区可用
+- [帮助：消息连接]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-messaging-connections" >}})：消息渠道与应用连接器的区分
+
+社区（厂商博客）
+- [Parallel：Cue 本地研究]({{< relref "/docs/manus-cue/sources/community/2026-12-10-parallel-cue-places-api" >}})：Cue 用 Places API 做本地研究，约 2 秒
 
 媒体
 - [财经涂鸦]({{< relref "/docs/manus-cue/sources/media/2026-09-29-caijingtuya-xiaohong-on-cue" >}})：肖弘谈海外生态

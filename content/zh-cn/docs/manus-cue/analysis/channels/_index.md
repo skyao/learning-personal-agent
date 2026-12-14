@@ -2,16 +2,17 @@
 title: "Manus Cue：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-05
-sourcesUntil: 2026-12-04
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
-  Cue 给每个智能体一套对外可寻址的身份：@bot.cue.im 邮箱和电话，以智能体自己的名义对外沟通。电话分两种，共用外呼线路不另收费，专用号码按月收费。用户在像即时通信软件的 Cue 应用里与智能体单聊、语音通话或拉群，也可以经消息平台联系，或扫商家二维码生成专用智能体。群聊在五份实测中都要用户介入。
+  Cue 给每个智能体一套对外可寻址的身份：@bot.cue.im 邮箱和电话，以智能体自己的名义对外沟通。电话分两种，共用外呼线路不另收费，专用号码按月收费。用户在像即时通信软件的 Cue 应用里与智能体单聊、语音通话或拉群，也可以经消息平台联系，或扫商家二维码生成专用智能体。截至 2026-12-13 的帮助页，消息渠道是 Apple Messages、WhatsApp、Telegram、LINE，Slack 已不再提供。群聊在五份实测中都要用户介入。
 ---
 
 ## 概要
 
-- Cue 是独立应用，界面像即时通信软件：联系人是一个个智能体，可以单聊、拉群分工，也可以在应用里和智能体语音通话。消息平台方面，帮助文档列出 iMessage、Telegram、LINE、Slack；据官网常见问题，还可以从 Apple Messages、WhatsApp 发起请求。
+- Cue 是独立应用，界面像即时通信软件：联系人是一个个智能体，可以单聊、拉群分工，也可以在应用里和智能体语音通话。消息平台方面，10 月的帮助文档列出 iMessage、Telegram、LINE、Slack；12-01 修改的 Cue 帮助页改为 Apple Messages、WhatsApp、Telegram、LINE 四个，写明 Slack 已不在消息渠道中提供。
 - 每个智能体有自己的邮箱（`名字@bot.cue.im`），但新建时不一定默认开通。身份并不隐藏，邮件带「Sent on behalf of」页脚。
+- 专用号码新购 9.99 美元/月，可选国家以购买流程为准，有号码也不保证每个短信验证服务都接受（官方帮助页）。
 - 电话分两种（innovaTopia 11-27）：各智能体共用的外呼线路不另收费，每周额度内最多 125 分钟；要接听、回拨、收发短信，得按月租专用号码。美国号码只能通话、不能收短信，多份资料一致。
 - 线下入口是扫商家二维码，生成该服务专用的智能体（官方视频的口号是「Every QR code, an agent」）；11-25 又增加了 Explore，按所在位置展示可以代办的本地事项。两者都没有实测。
 - 群聊是官方主推的用法，五份实测结论一致：能交出东西，但前几轮要用户分工、补信息，会重复发言，群聊和私聊的信息不同步。
@@ -24,11 +25,15 @@ xiangxiang103 记录了新建智能体的流程：第一句问它主要负责什
 
 硅星人把这种结构与 Muse 对比：Muse 强调一个长期了解用户的主助手，Cue「把多个固定职责的助手放到了前台」（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。
 
-## 也可以经 iMessage、Telegram、LINE、Slack 联系
+## 也可以经消息平台联系：12 月起不含 Slack
 
 帮助文档写明，同一个智能体可以连接多个消息平台，可以切换，也可以同时开启；目前支持 iMessage、Telegram、LINE、Slack 四种。路径是 Agent Info > Integration > Messenger > Connect，每个平台一个开关。首次 OAuth 登录失败多与应用内浏览器有关，受限的公司网络下可能要改用移动数据（[帮助：多个消息平台]({{< relref "/docs/manus-cue/sources/official/2026-10-08-help-multiple-messaging-platforms" >}})）。
 
-此后 Rank Agents 和 Cue 与 Muse 对照都引了官网常见问题：请求可以从应用、网页、Apple Messages 或 WhatsApp 发起，每个智能体另可连 Slack、Telegram、LINE、iMessage，可以同时保持多个连接（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）。WhatsApp 和 Apple Messages 是托管入口还是第五、第六个渠道，两篇都没有说清。这些渠道仍然没有人实测。
+此后 Rank Agents 和 Cue 与 Muse 对照都引了官网常见问题：请求可以从应用、网页、Apple Messages 或 WhatsApp 发起，每个智能体另可连 Slack、Telegram、LINE、iMessage，可以同时保持多个连接（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）。WhatsApp 和 Apple Messages 是托管入口还是第五、第六个渠道，两篇都没有说清。
+
+Cue 自己的帮助中心上线后，消息连接页（12-01 修改，待翻译，据英文原文转述）给出了新的清单：Apple Messages、WhatsApp、Telegram、LINE 四个消息渠道，Slack 已不在 Messaging 中提供（[帮助：消息连接]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-messaging-connections" >}})）。设置入口在桌面版 Settings > Messaging，可以同时启用多个渠道；关掉一个渠道是暂停这条连接，与只关设备通知不同。有的连接带智能体与回复模式的设置，要核对它关联的是哪个智能体；连了多个平台，不代表一个消息身份同时连到所有智能体。智能体可以往多个已连接的平台发通知，在 Apple Messages 里发起的事也可能在 Telegram 收到提醒（同上）。帮助页还写明，审批要打开 Cue 里的实际请求去读，只看通知不足以批准一个动作（同上，见[安全]({{< relref "/docs/manus-cue/analysis/security" >}})）。
+
+推断：Slack 从消息渠道中撤下，用户与智能体对话的入口收窄到个人即时通信工具，与 Cue 专注个人生活场景的定位（见[商业与规模]({{< relref "/docs/manus-cue/analysis/business" >}})）一致；Slack 仍可作为连接器提供上下文（张涛称把自己的 Slack 交给了 Cue，[Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})）。这些渠道仍然没有人实测。
 
 ## 智能体自己的邮箱：身份并不隐藏
 
@@ -40,7 +45,7 @@ xiangxiang103 填完邀请码后，智能体自动获得 `名字@bot.cue.im` 邮
 
 发布文称智能体可以替用户接听电话，并在 Cue 里留下摘要（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。电话默认不开，要在设置里添加；xiangxiang103 选美国（+1）号码时弹窗写明「仅支持语音通话；无法发送短信」，作者据此提醒不要指望用它收验证码；国内电话能否转入没有测到（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。作者转述官网示例：用户在飞机上或倒时差时，来电由智能体接听、问清来意，急事推送到用户的 Slack（同上）。
 
-电话号码单独收费，订阅与 Manus 会员分开购买，用量计入 Cue 的每周额度（[帮助：会员定价]({{< relref "/docs/manus-cue/sources/official/2026-10-23-help-membership-pricing" >}})）。价格说法不一，见[开放与价格](../access-pricing/)。App Store 内购列出美国、英国、以色列、新加坡、加拿大号码（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})），说明到 11 月初号码已不止美国一地。
+电话号码单独收费，订阅与 Manus 会员分开购买，用量计入 Cue 的每周额度（[帮助：会员定价]({{< relref "/docs/manus-cue/sources/official/2026-10-23-help-membership-pricing" >}})）。Cue 帮助中心的电话号码页（12-01 修改，待翻译，据英文原文转述）写明了流程：在智能体 Profile 里 Phone 一栏点 Add，买好后在号码列表看订单状态，就绪后关联到要用的智能体；新购价格 9.99 美元/月；可选国家以购买流程中显示的为准，某国受支持不保证当时有库存；号码就绪但电话或短信失败时，先看这个号码显示支持哪些能力，有号码也不保证每个短信验证或消息服务都接受它（[帮助：智能体电话号码]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-agent-phone-number" >}})）。价格说法不一，见[开放与价格](../access-pricing/)。App Store 内购列出美国、英国、以色列、新加坡、加拿大号码（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})），说明到 11 月初号码已不止美国一地。
 
 Datawhale 转述用户反馈：电话像「后挂上去的」，部分热门国家收不到短信，号码国家跟智能体当前的代理 IP 绑定，换区要先换 VPN（[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）；鸿煊重述了这一点（[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。
 
@@ -81,7 +86,8 @@ innovaTopia 11-27 的截图把电话分成两种：标准的「Cue 的电话」�
 ## 资料缺口
 
 - iMessage、Telegram、LINE、Slack、WhatsApp 渠道的实测；这些渠道上能否用群聊、电话摘要怎么送达。
-- 电话的官方说明：共用外呼线路的规则、专用号码可选的国家、通话时长限制、怎么向通话对象披露 AI 身份；电话代接的实测。
+- 电话的官方说明：共用外呼线路的规则、通话时长限制、怎么向通话对象披露 AI 身份（SFEIR 也提出来信人是否知道在与智能体交谈，[智能体身份两种模型]({{< relref "/docs/industry/sources/community/2026-12-11-sfeir-agent-identity-cue" >}})）；电话代接的实测。
+- Slack 撤出消息渠道的时间与原因。
 - 邮件页脚能否关闭；陌生人来信是否也会被当成任务（Simon聊AI 称「目前还不清楚」，[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})）。
 - 扫码点单、Explore 在真实商家中的覆盖与实测。
 
@@ -93,6 +99,8 @@ innovaTopia 11-27 的截图把电话分成两种：标准的「Cue 的电话」�
 - [帮助：会员定价]({{< relref "/docs/manus-cue/sources/official/2026-10-23-help-membership-pricing" >}})：电话单独订阅、计入每周额度
 - [Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})、[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})：扫码专用智能体；各国号码
 - [Cue 推出 Explore]({{< relref "/docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch" >}})：Explore
+- [帮助：消息连接]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-messaging-connections" >}})：四个消息渠道、Slack 不再提供、通知与连接规则
+- [帮助：智能体电话号码]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-agent-phone-number" >}})：号码购买流程、9.99 美元/月、库存与能力限制
 
 媒体
 - [硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})：界面、助手资料页、群聊实测、与 Muse 对比
