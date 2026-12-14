@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-12-07
 tags: [安全, 持续执行]
-products: [dots, gemini-spark, claude-duet]
+products: [dots, claude-duet]
 dateNote: "Medium 仅标 Dec 2026，文内称研究状态核对至 2026-12-05；按抓取时相对时间推断为 2026-12-07"
 ---
 
