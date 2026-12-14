@@ -48,7 +48,7 @@ OpenClaw 与 Hermes Agent 是最好的个人智能体——如果你想要自己
 | **Gemini Spark** | Google Workspace 用户 | 含在符合条件的 Google AI 套餐内；AI Pro 19.99 美元/月 | 在 Google 云端 24/7 运行，花钱或发送前会先询问 | 仅限部分国家，资格条件会变 |
 | **Perplexity Personal Computer** | 想要本地/云端混合智能体的 Mac mini 或台式机用户 | Pro 按年付费 17 美元/月；Max 按年付费 167 美元/月 | 本地模型处理私有文件，在 Mac mini 上 24/7 运行 | 云端工作量按额度计费 |
 | **Manus** | 研究与构建任务，外加一个桌面智能体 | 免费档；付费档为 8,000 或 40,000 额度 | 广域研究（Wide Research），My Computer 桌面桥接 | 按额度计费；2026 年所有权发生变更 |
-| **Poke** | 想用短信使唤助手的人 | 免费；Pro 19 美元/月 | 存在于 Messages、WhatsApp 或 Telegram 里 | 自托管；先读隐私政策 |
+| **Poke** | 想用短信使唤助手的人 | 免费；Pro 19 美元/月 | 存在于 Messages、WhatsApp 或 Telegram 里 | 无自托管（译注：原文为「Self-hosting」，此列列的是限制，指不能自托管）；先读隐私政策 |
 | **Lindy** | 创始人与小团队 | 免费额度；团队版 29.99 美元/月起 | iMessage 接入，收件箱与日历工作流 | 定位更接近工作队友而非个人智能体 |
 
 ## 2026 年如何选择个人 AI 智能体
