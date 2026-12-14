@@ -28,7 +28,7 @@ basedOnUrl: "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-
 
 Meta 员工称 Muse 混淆对话、泄露私人数据
 
-据路透社一份查看了 Meta 内部帖子的新报道，Meta 员工提出担忧，称该公司的 AI 智能体 Muse 一直在混淆不同账户之间的对话，并泄露用户的私人数据。
+据[路透社一份查看了 Meta 内部帖子的新报道](https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/)，Meta 员工提出担忧，称该公司的 AI 智能体 Muse 一直在混淆不同账户之间的对话，并泄露用户的私人数据。
 
 在其中一些事例中，员工称 Muse 推送了有关他们从未提出过的育儿请求、从未问过的职业建议、从未下过的订单，以及不属于他们的银行余额的消息。
 

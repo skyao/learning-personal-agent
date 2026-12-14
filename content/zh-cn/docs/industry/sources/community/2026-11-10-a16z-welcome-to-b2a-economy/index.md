@@ -56,7 +56,7 @@ dateNote: "发表于 2026 年 11 月 10 日，2026 年 11 月 17 日更新；本
 
 [![](images/img-05-9dab1a.png)](#)
 
-随着底层平台允许用户把自己的身份或令牌「借」给其他产品来完成任务（例如「用 ChatGPT 登录」（Sign in with ChatGPT）），用 agent 注册或购买产品只会越来越容易。最终，agent 将能无需人工介入地挑选并安装自己需要的工具——Claude [已经允许](https://x.com/ClaudeDevs/status/2117680635561312732)企业管理员为整个组织连接插件。就在昨天，OpenAI [推出](https://openai.com/index/introducing-businesses-chatgpt/)了 ChatGPT 中的 Businesses——企业现在可以认领自己的商家页面、添加商品信息流，并查看用户在 ChatGPT 上如何与其互动的洞察。
+随着底层平台允许用户把自己的身份或令牌「借」给其他产品来完成任务（例如[「用 ChatGPT 登录」（Sign in with ChatGPT）](https://help.openai.com/en/articles/20001410-sign-in-with-chatgpt)），用 agent 注册或购买产品只会越来越容易。最终，agent 将能无需人工介入地挑选并安装自己需要的工具——Claude [已经允许](https://x.com/ClaudeDevs/status/2117680635561312732)企业管理员为整个组织连接插件。就在昨天，OpenAI [推出](https://openai.com/index/introducing-businesses-chatgpt/)了 ChatGPT 中的 Businesses——企业现在可以认领自己的商家页面、添加商品信息流，并查看用户在 ChatGPT 上如何与其互动的洞察。
 
 有几类公司可能从 B2A（business-to-agent，企业面向 agent）经济中受益：
 

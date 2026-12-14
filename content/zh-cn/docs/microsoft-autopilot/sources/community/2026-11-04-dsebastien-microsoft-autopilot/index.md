@@ -30,11 +30,11 @@ Microsoft Autopilot
 
 简而言之
 
-Microsoft Autopilot 是微软的「持续在线、主动且个人化的智能体，即使你不在也会继续工作」。你给它一个名字、一个角色和一个目标，它就会在你的 Microsoft 365 租户内工作，无需等待提示：它监视频道、跟进线程、运行周期性工作，并会在几天后重新拾起项目。微软举的例子是一次完整的供应商评审：排期、准备、会议、跟进和利益相关方联络。
+Microsoft Autopilot 是[微软](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/Microsoft)的「持续在线、主动且个人化的智能体，即使你不在也会继续工作」。你给它一个名字、一个角色和一个目标，它就会在你的 Microsoft 365 租户内工作，无需等待提示：它监视频道、跟进线程、运行周期性工作，并会在几天后重新拾起项目。微软举的例子是一次完整的供应商评审：排期、准备、会议、跟进和利益相关方联络。
 
 它最初是 **Microsoft Scout**，一款在 2026 年 6 月 2 日 Build 大会上发布的桌面应用。2026 年 9 月 25 日，微软将其更名为 Autopilot，迁移到云端，并纳入「新 Copilot」。目前处于私有预览阶段。
 
-对我来说最有意思的部分是：它的底层运行在 OpenClaw 上。一家大厂商推出了开创整个品类的开源智能体，还把修复回馈给上游。
+对我来说最有意思的部分是：它的底层运行在 [OpenClaw](https://notes.dsebastien.net/30+Areas/33+Permanent+notes/33.02+Content/OpenClaw) 上。一家大厂商推出了开创整个品类的开源智能体，还把修复回馈给上游。
 
 适用对象：使用 Microsoft 365 的公司。仅用于工作，由企业管理。不支持个人 Microsoft 账户。
 

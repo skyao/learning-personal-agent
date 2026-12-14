@@ -40,7 +40,7 @@ products: [dots]
 
 此后，OpenAI 扩大了驱动 ChatGPT dot 的模型范围，在本月早些时候在 GPT-6 Astra 之外新增了 GPT-6.1 Terra。
 
-该公司还推出了多项新功能，包括 iOS 小组件（widgets）与快捷指令（Shortcuts）集成、通过 iMessage 与 RCS 在 Android 上与 Dots 沟通的能力（目前面向美国 Pro 订阅用户测试中），以及直接从 iOS 通知回复的支持。
+该公司还推出了多项新功能，包括 iOS 小组件（widgets）与快捷指令（Shortcuts）集成、[通过 iMessage 与 RCS 在 Android 上与 Dots 沟通的能力](https://9to5mac.com/2026/10/28/openai-expanding-chatgpt-dot-access-to-imessage-and-rcs/)（目前面向美国 Pro 订阅用户测试中），以及直接从 iOS 通知回复的支持。
 
 最近，OpenAI 还新增了自定义指令（custom instructions），用户可以指定其 Dots 应如何表现和回应。
 

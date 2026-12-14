@@ -29,11 +29,11 @@ dateNote: "发表日在窗口外（11-15），属本轮检索新发现的回填�
 
 11 月 12 日，我原定与一位潜在客户开一场 Microsoft Teams 会议，但当我尝试加入时，却一直卡在加载画面。Microsoft 当时正遭遇一场影响 70 多个国家 Outlook 和 Teams 的[全球故障](https://www.aljazeera.com/news/2026/11/13/microsoft-hit-by-global-outages-what-happened-and-why)。
 
-有意思的是，就在同一天，Anthropic 开始推出 Claude 会议（Claude Meetings），它可以让 Claude 加入视频通话，并在对话过程中处理文档和白板。两天前，Anthropic 还发布了 Claude 表格（Claude Sheets）和 Claude 白板（Claude Whiteboards），直接向 Microsoft Office 套件发起挑战。
+有意思的是，就在同一天，Anthropic 开始推出 [Claude 会议（Claude Meetings）](https://claude.com/resources/articles/claude-meetings#:~:text=join%20your%20video%20calls%20as%20a%20visible%20participant)，它可以让 Claude 加入视频通话，并在对话过程中处理文档和白板。两天前，Anthropic 还发布了 [Claude 表格（Claude Sheets）](https://claude.com/resources/articles/sheets-whiteboards-data)和 [Claude 白板（Claude Whiteboards）](https://claude.com/resources/articles/sheets-whiteboards-data)，直接向 Microsoft Office 套件发起挑战。
 
 当然，时间上的巧合也许只是巧合，但我觉得有意思的是，就在同一天，我们看到在位者遭遇了一场重大故障，而挑战者开始亮出一整套全新的办公套件。
 
-无论如何，我认为像 Claude Duet 这样的工具，以及类似的 AI 智能体，无疑将成为那个新「办公套件」的一部分（它已经是我自己的办公套件的一部分了）。Duet 是 Anthropic 的常驻智能体（always-on agent）。它是一个持续运行的智能体，全天候可用，即使用户不在线也能在后台工作，并持续跟进长期任务。它于 10 月 21 日以研究预览（research preview）的形式推出（附带候补名单），媒体报道很少，但我认为这是过去几个月里的一件大事。
+无论如何，我认为像 Claude Duet 这样的工具，以及类似的 AI 智能体，无疑将成为那个新「办公套件」的一部分（它已经是我自己的办公套件的一部分了）。Duet 是 Anthropic 的常驻智能体（always-on agent）。它是一个持续运行的智能体，全天候可用，即使用户不在线也能在后台工作，并持续跟进长期任务。它[于 10 月 21 日以研究预览（research preview）的形式推出](https://claude.com/resources/articles/claude-duet)（附带候补名单），媒体报道很少，但我认为这是过去几个月里的一件大事。
 
 测试 Duet 三周后，我的看法是：**每家 AI 公司都在寻找与常驻智能体协作、把工作完全托付给 AI 的合适形态，而 Anthropic 可能已经借助 Duet 找到了答案。**
 
