@@ -597,4 +597,4 @@
 | 2026-12-13 | /docs/industry/sources/official/2026-12-08-building-persistent-agents | products 列 grok-bot 依据弱：original.md 中 Grok 仅 1 次（「xAI's Grok Bot」的分类列举），无功能细节 | |
 | 2026-12-13 | /docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick | 摘要称 Grok Bot「界面最干净」，正文只说「界面实用、不杂乱」，摘要说过了 | |
 | 2026-12-13 | /docs/grok-bot/sources/official/2026-11-05-docs-inference-hooks | 11-28 重收后正文已无 `user-computer`、`user-phone`、`user-device` 工具分类，dateNote 未记这项删改 | |
-| 2026-12-14 | /docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google | publisher 为 Sources（Alex Heath 的新闻通讯与播客），内容是记者主持的访谈，归在 community 可商榷，按媒体（media）更合适；tags 含「概念与演进」，节选正文无对应内容 | |
+| 2026-12-14 | /docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google | publisher 为 Sources（Alex Heath 的新闻通讯与播客），内容是记者主持的访谈，归在 community 可商榷；tags 含「概念与演进」，节选正文无对应内容 | 2026-12-14 用户决定：保留 community（source-types.md 把 Newsletter、播客归 community）；去掉「概念与演进」标签 |
