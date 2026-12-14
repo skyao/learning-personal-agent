@@ -20,6 +20,8 @@
 
 **2026-12-13 WorkBuddy 增量**：23 篇新资料（12-05 至 12-12 收集）加 4 篇原文更新（助理、助理接入指南、模型配置 12-08 版，更新日志 5.13.0、5.13.1），2 个 Sonnet 子 agent 提取，4 个 general-purpose 子 agent 改折叠稿，改了全部 12 页；设备新建为单独一页（官网 8 个入口、鸿蒙、Flyme AIOS、雷鸟 iO、远程控制回归，资料已够）。`--new` 为 0。跨产品主题页只改了 channels 表中 WorkBuddy 一格（六种改五种）；devices 主题页的 WorkBuddy 仍按「只有总览」写，留给主题维度下次更新。其他产品开工时重新数 `--new`。
 
+**2026-12-14 WorkBuddy 增量**：`--new` 只有 2 篇（12-13 收集：IT之家教师认证奖励升至 2000 积分、掘金 Nemo 浏览器改博客园实测），已引用资料无重收；资料少，主对话直接读正文，改了总览（时间线、计数）、开放与价格（教师认证奖励、成长计划 7 天的第二个社区说法）、实际效果与可靠性（浏览器操作需用户点明）3 页，未派子 agent。`--new` 为 0。资料页问题无。
+
 **2026-12-13 Today、Autopilot、Manus Cue、Poke 合并增量**（用户要求：四个产品新资料少，合在一个会话里做）：开工时 `--new` 为 today 4、microsoft-autopilot 4、manus-cue 4、poke 3，去重后 12 篇（6 篇多产品 industry 资料、6 篇单产品资料），另有 3 篇已引用资料重收（Cue App Store 页 12-05 至 12-10 七次变动与 12-09 改名、Autopilot 已知问题页 12-12 新增管理员须加入 Frontier、Today App Store 页 1.30.0）。2 个 Sonnet 子 agent 提取（industry 6 篇一组，单产品 6 篇加重收 3 篇一组，笔记约 53、112 条），主对话直接改页，改了 30 页（today 11、microsoft-autopilot 7、manus-cue 5、poke 7）。主要新内容：Autopilot 第一份微软以外的实测（新西兰 MVP Mark Smith 三篇：OpenClaw 工作区路径与 12 个文件、浏览器到 12-11 仍连不上、两个对话答案不同、管理员在 All agents 与 Purview 都找不到它）；Today 齐俊元 12-06 极客公园对话（三层 Harness、新上线打电话、Post-training 与专用模型、三种商业化、2027 年三项目标）；MatrAIx PersonalAgentEval（Cue 19.1% 为 10 个案例中最低，Today 19.2%、Poke 33.3% 只有排行榜总分）；Poke 补上了此前缺的 Product Hunt 一周评测（2025-09）。四个产品 `--new` 均为 0，没有需要记入 uncited 的资料。做法：小改动直接用「旧文本恰好出现一次」的编辑脚本和一个按小节插入的脚本（概要末尾加条、某小节前插入新节、资料缺口加条、主要资料按「- 社区：」行追加），写 `[[N1]]` 短宏，最后统一原地展开、按页内新引用资料的最晚 collectedAt 改 sourcesUntil；「」检查 105 条里 16 条不在资料中，8 条是引本页小节名，其余为自己加的引号或简体改写，已改。
 
 **2026-12-13 Claude Duet 增量**：41 篇（开工时 `--new`，pull 后又收进 4 篇 12-13 资料，共 45 篇：duet 23、industry 22，collectedAt 12-05 至 12-13）加 10 篇重收（安全文章、入门帮助、Link 与 Shop Pay 帮助、产品页、推广额度页 12-10 版，Toolcolumn、Top5Apps、MadRobot 四款对照、UseWhichTool）。7 组 Sonnet 提取，6 个 general-purpose 子 agent 改 9 页折叠稿并新写 models、privacy 两页（此前资料不足，12-10 后够了），主对话改总览，11 页全改。主要新内容：12-10 结束研究预览（取消候补、153 国随 Pro/Max/Ultra/Team，EEA、英国、瑞士除外，Team 12-17 默认开启，Enterprise 私有测试）；Mac 应用、浏览器观看与接管、从 Duet 启动 Claude Code 会话；12 月推广额度扩到所有支持国家；Max/Ultra/Team Premium 可切 Fable 5.2；Team 所有者可读 Duet 笔记、删除流程、Compliance API 未纳入；约十份新同题测试与 PersonalAgentEval。形态未变，按增量处理（开放与价格页整页重写）。3 篇记入 uncited。
@@ -45,7 +47,7 @@
 | today | 12-11 | 12-08 | 12-11 | 12-08 | 12-08 | 12-11 | 12-08 | 12-08 | 12-04 | 12-04 | 12-11 | 12-11 | 12-07 |
 | gemini-spark | 12-12 | 12-11 | 12-11 | 12-11 | 12-11 | 12-11 | 12-11 | 12-10 | 12-12 | 12-12 | 12-12 | — | 12-12 |
 | instinct | 12-05 | 12-04 | 12-05 | 12-04 | 12-04 | 12-05 | — | 12-04 | 12-04 | 12-04 | 12-04 | 12-05 | 12-05 |
-| workbuddy | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 |
+| workbuddy | 12-13 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-13 | 12-12 | 12-13 |
 | microsoft-autopilot | 12-12 | 12-10 | 12-12 | 12-12 | 12-04 | 12-04 | — | 12-04 | 12-09 | 12-04 | 12-12 | 12-04 | 12-12 |
 | poke | 12-11 | — | — | 12-10 | 12-10 | 12-11 | — | — | 12-11 | — | 12-10 | 11-29 | 12-10 |
 
@@ -341,6 +343,7 @@
 | 2026-12-13 | grok-bot | 计算机保留期适用哪个套餐（更新日志 v0.79.2 标 Teams，12 月文档标 Enterprise）；专用出口 IP 的开通条件与费用；tailnet 短名称能否访问（私有网络文档与 v1.10.0 说法不一） | /docs/grok-bot/sources/official/2026-12-04-docs-recommended-configuration、/docs/grok-bot/sources/official/2026-11-05-docs-private-networks |
 | 2026-12-13 | grok-bot | PersonalAgentEval 的任务数、每个智能体运行次数与测试日期；Sengi 招聘测试的测试日期与重复运行；「礼貌等待」（每轮汇报后停下）是否普遍 | /docs/industry/sources/community/2026-12-03-personal-agent-eval-report、/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test |
 | 2026-12-13 | grok-bot | 协作 Projects 与 Meeting accounts 的开放时间；群聊只读与恢复的官方记载；群聊与多 Bot 的用量消耗 | /docs/grok-bot/sources/media/2026-12-11-testingcatalog-collaborative-projects、/docs/grok-bot/sources/community/2026-11-30-grok-bot-group-chat-removed |
+| 2026-12-14 | workbuddy | 教师认证奖励活动页原文、所领积分的有效期；「成长计划」积分改 7 天有效的官方条文（现有两篇社区文章） | /docs/workbuddy/sources/media/2026-12-13-ithome-teacher-credits、/docs/workbuddy/sources/community/2026-12-12-nemo-cnblogs-browser-test |
 
 ## 分析中发现的资料页问题
 
