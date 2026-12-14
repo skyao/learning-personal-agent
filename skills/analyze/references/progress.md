@@ -619,4 +619,4 @@
 | 2026-12-14 | /docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google | publisher 为 Sources（Alex Heath 的新闻通讯与播客），内容是记者主持的访谈，归在 community 可商榷；tags 含「概念与演进」，节选正文无对应内容 | 2026-12-14 用户决定：保留 community（source-types.md 把 Newsletter、播客归 community）；去掉「概念与演进」标签 |
 | 2026-12-14 | /docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store | 摘要「实时语音在移动、网页与 Mac 可用，眼镜端即将推出」读来像语音即将上眼镜；原文是 Muse 本身在 AI 眼镜上的访问「coming soon」，与语音无关 | |
 | 2026-12-14 | /docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test | 译文两处把原文「受注前の品のめっき代が入った請求書」译成「交货前货品的电镀费」，原文是接单前（尚未接单）的货品，应改译 | 2026-12-14 已改译为「尚未接单货品」（两处），用户要求当场处理 |
-| 2026-12-14 | /docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents | 对照表 Poke 一行「关键限制」译作「自托管；先读隐私政策」，原文「Self-hosting; read the privacy policy first」指缺少自托管选项，与同文 Poke 小节「你得不到……一个自托管选项」一致；译文易读成有自托管（runtime 主题增量中发现） | 待收集一侧处理：译作「无自托管」 |
+| 2026-12-14 | /docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents | 对照表 Poke 一行「关键限制」译作「自托管；先读隐私政策」，原文「Self-hosting; read the privacy policy first」指缺少自托管选项，与同文 Poke 小节「你得不到……一个自托管选项」一致；译文易读成有自托管（runtime 主题增量中发现） | 已改（2026-12-14，用户要求当场处理）：译作「无自托管」并加译注 |
