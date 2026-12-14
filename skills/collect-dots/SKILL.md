@@ -87,6 +87,8 @@ community.openai.com 的 Dots 分类帖子量大，以 bug 报告和功能请求
 | future-stack-reviews.com「ChatGPT Dots, Tested」（Takashi Fujino，10-09） | 已收节选：页首测试概况与第 05、06、10 节（用户 2026-11-04 决定）；其余各节是模板、FAQ 与文档转述 |
 | X 用户 ChrisUniverse 的「dot 擅自给市政府发邮件」帖（2026-10-02） | 不收：没有实证（一手帖无法读取，只有 orcarouter、explainx 转述，OpenAI 未确认），按 collect-sources 的「没有实证的说法」规则处理（用户 2026-11-04 决定） |
 | WIRED「OpenAI Is Developing a ‘Persistent’ AI Agent」（Maxwell Zeff，2026-08-27） | 不收：报道 Codex CLI 中测试的「Persistent mode」与 proactivity 提示词，全文未提 dots，也没有来源说明两者关系（用户 2026-11-05 决定）；日后官方或媒体确认 dots 源自该功能时再收 |
+| APPSO 公众号原文「用了几天 ChatGPT 的 Dot……」（2026-12-13，用户 2026-12-14 发来） | 已用原文替换 12-13 依据的 AITNT 转载（`2026-12-13-appso-dot-cross-window-test`），AITNT 地址记入 altUrls |
+| 多边形牧师KK君「用了几天 Dot，我才明白 Personal Agent 和通用 Agent 差在哪」（KK，2026-12-08，用户 2026-12-14 发来） | 不收：实测只有「每天 8 点盯创新创业大赛」一个场景，其余是 OpenAI 帮助中心的 Custom rules 教程与 TechCrunch 访谈转述 |
 
 ## 对照旧笔记的判断（2026-11-06）
 
