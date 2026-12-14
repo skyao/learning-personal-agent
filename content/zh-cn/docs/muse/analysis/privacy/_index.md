@@ -2,16 +2,16 @@
 title: "Meta Muse：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-12
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
   Muse 默认用交互训练模型，承诺不把对话和虚拟机数据交给广告系统，但购物和浏览仍会间接影响广告；默认的 Secure VM 下 Meta 人员能在必要时访问数据；12-03 起用户可以改选 Confidential VM，代价是暂时用不了语音、电话、Muse Mail 等功能。他人信息（人物页、Messages 同步、邮件、Signal 通知）是争议最集中的部分，11 月起已引来美国多州调查和英国监管的事前介入；12 月进入欧盟后，挪威数据保护局公开提醒用户退出 AI 训练。
 ---
 
 ## 概要
 
-- **训练默认开启。** 「帮助改进我们的 AI 模型」在首次使用时开启，可以在「设置 > 数据控制」中关闭，关闭也适用于此前的交互。Meta 称训练前会移除姓名、邮箱、电话等类别的个人身份信息，但没有独立审计；退出也无法从已训练的权重中撤回数据。2026-11-24 的英国稿首次写明不用含私人消息的交互训练，这与 11-16 邮箱帮助页的说法不一致；12-07 的欧盟上线稿和 12-10 Meta 在挪威的表态重复了这一说法，资料中的邮箱帮助页仍是旧版。12 月台湾媒体的实测和多篇横评再次确认开关默认开启。
-- **不进广告系统，但会影响广告。** 官方承诺对话和虚拟机数据不与广告系统共享。同时官方也承认，Muse 代用户购物、订餐会「间接影响」广告。到 11 月下旬，Meta 已在美加测试让 Muse 跟进用户看到广告之后的行为；据 CNBC 报道，用户通过智能体买什么，是 Instagram 广告投放的「宝贵资产」。
+- **训练默认开启。** 「帮助改进我们的 AI 模型」在首次使用时开启，可以在「设置 > 数据控制」中关闭，关闭也适用于此前的交互。Meta 称训练前会移除姓名、邮箱、电话等类别的个人身份信息，但没有独立审计；退出也无法从已训练的权重中撤回数据。2026-11-24 的英国稿首次写明不用含私人消息的交互训练，这与 11-16 邮箱帮助页的说法不一致；12-07 的欧盟上线稿和 12-10 Meta 在挪威的表态重复了这一说法，资料中的邮箱帮助页仍是旧版。12 月台湾媒体的实测和多篇横评再次确认开关默认开启，12-10 至 12-13 台湾、香港的个人实测也是如此（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})、[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})、[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})）。关闭的效果有分歧：帮助页称设置的更改也适用于此前的互动，台湾一位作者 12-12 写的却是关掉之后只对之后的对话有效（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）。
+- **不进广告系统，但会影响广告。** 官方承诺对话和虚拟机数据不与广告系统共享。同时官方也承认，Muse 代用户购物、订餐会「间接影响」广告。到 11 月下旬，Meta 已在美加测试让 Muse 跟进用户看到广告之后的行为；据 CNBC 报道，用户通过智能体买什么，是 Instagram 广告投放的「宝贵资产」。12 月台湾的个人实测补充了两点观察：研究类回答里的来源链接都先经 l.meta.ai 跳转；作者援引 Meta 2026 年 Q3 财报中广告占营收 97.6%，对免费额度背后要交出多少数据存疑（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})、[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）。
 - **默认情况下 Meta 能看到数据，12 月起可以选择看不到。** 默认的 Secure VM 只靠运营政策限制 Meta 人员访问，不阻止「必要时」访问；对话不是端到端加密。9 月预告的 Confidential VM 在 2026-12-03 前后上线：选择后，Meta 看不到对话、记忆、文件和代办操作，也就不能用于训练；但 Meta 仍能看到运行元数据、连了哪些服务、与 Meta 自家应用交换的数据，标为「非机密」的连接器也照常经过 Meta。它是可选项而非默认，语音、图像视频生成、电话、眼镜、共享空间、Muse Mail 暂不可用。
 - **他人信息是最大的隐私争议。** 争议有以下几类：
   - 为用户生活中每个人每小时更新的人物页；
@@ -21,6 +21,7 @@ description: >
   - 以用户身份发出、对方不知是 AI 的消息和电话。
 
   非用户没有查看或删除的入口。Meta 在 11 月补充说明：非用户的信息不与 Meta 账户关联。
+- **社交账号默认连上，难以切断。** 12 月的个人实测显示，用 Meta 账号登录后 FB、IG、Threads 自动连接，Muse 里没有断开按钮；把权限全改为拒绝能挡住读取内容，挡不住它知道用户是谁。比利时一位作者用全新 burner 账号测试，48 小时内 Muse 推荐关注的账号里出现了他的真实账号。这些都是单人测试，后一例的关联机制作者没有得到官方证实（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})、[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})）。
 - **监管从 11 月起介入。**
   - **美国：** 蒙大拿州 2026-11-23 牵头多州调查，起因是路透社 11-18 的报道。
   - **英国：** 上线前，CMA 促成了条款修改，ICO 与 Meta 达成自愿监测与报告安排；FCA 则称 Meta 拒绝了联合沙盒测试。
@@ -35,13 +36,16 @@ description: >
 - 媒体：Engadget、WIRED、CNBC、ITmedia（[Engadget：Muse 上手指南]({{< relref "/docs/muse/sources/media/2026-09-12-engadget-getting-started-muse" >}})、[WIRED：更擅长监视]({{< relref "/docs/muse/sources/media/2026-09-20-wired-muse-better-at-surveilling" >}})、[CNBC：Muse 发布报道]({{< relref "/docs/muse/sources/media/2026-09-08-cnbc-meta-pushes-into-personal-agents" >}})、[ITmedia 入门解说]({{< relref "/docs/muse/sources/media/2026-11-22-itmedia-muse-explainer" >}})）；
 - 社区用户（[社区用户]({{< relref "/docs/muse/sources/community/2026-10-09-ugoearn-five-task-types" >}})）；
 - 马恩岛信息专员（[信息专员谈代理式 AI]({{< relref "/docs/muse/sources/community/2026-11-27-isle-of-man-commissioner-agentic-ai" >}})）；
-- 12 月：台湾媒体 CyberQ 上线当天实测，「協助改善我們的 AI 模型」开关「預設是開啟的」（[Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})）；Secmunch 的横评同样提醒训练设置默认开启（[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})）。
+- 12 月：台湾媒体 CyberQ 上线当天实测，「協助改善我們的 AI 模型」开关「預設是開啟的」（[Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})）；Secmunch 的横评同样提醒训练设置默认开启（[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})）；
+- 12 月的个人实测：台湾作者 12-10 至 12-11 在网页版看到「協助改善我們的 AI 模型」「預設是開的」，说明是允许 Meta 用用户与 Muse 的互动数据改善 AI，同页有导出信息和重设（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})）；另一位台湾作者把关训练开关列为上手前要做的事（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）；香港作者把关闭「模型訓練授權」列为第 1 步（[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})）；还有一位台湾作者截取 Meta 说明，指出广告系统与模型改进是两回事，后者「預設開啟」（[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）。
 
 批评集中在三点：
 
 - **默认开启本身。** EPIC 的 Calli Schroeder 认为默认选择加入是重大危险信号（[WIRED：更擅长监视]({{< relref "/docs/muse/sources/media/2026-09-20-wired-muse-better-at-surveilling" >}})）。
 - **去标识化的范围。** 政策点名的类别用「如」列举，清单是开放的，其余信息只与账户解除关联；作者推断，企业的毛利、供应商银行账号等不在去标识化之列（[账本训练模型与三层退出开关]({{< relref "/docs/muse/sources/community/2026-10-19-muse-small-business-data-trains-models" >}})）。
 - **退出的效果。** 连接器带来的信息也是「互动」的一部分，受同一个开关控制（[帮助：数据管理]({{< relref "/docs/muse/sources/official/2026-09-10-help-manage-data" >}})、[账本训练模型与三层退出开关]({{< relref "/docs/muse/sources/community/2026-10-19-muse-small-business-data-trains-models" >}})）；退出只停止今后的使用，已经训练进权重的数据无法抽出（[删除聊天记忆仍在]({{< relref "/docs/muse/sources/community/2026-10-28-muse-delete-chat-memory" >}})）。
+
+关闭开关对此前互动是否有效，资料的说法不一：官方帮助页称设置的更改也适用于此前的互动（[帮助：数据管理]({{< relref "/docs/muse/sources/official/2026-09-10-help-manage-data" >}})）；台湾 Coding.Catz 12-12 的设置建议写的是「關掉之後，只對之後的對話有效」，没有给出处（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）。两者并列，资料没有说明哪一个是现行规则。
 
 私人消息与邮件的口径有变化：
 
@@ -68,6 +72,12 @@ description: >
 推断：官方承诺的范围是「数据不进入广告系统」，不是「Muse 的使用不影响广告」。从以上测试和报道看，Muse 的商业逻辑与广告业务的联系在增强，承诺的边界会越来越受关注。商业层面的分析见 [商业与规模]({{< relref "/docs/muse/analysis/business" >}})。
 
 12 月的欧盟、挪威、海湾上线材料都重复了对话和虚拟机数据不与广告系统共享的承诺，没有新增关于广告影响的说明（[Muse 进入欧盟]({{< relref "/docs/muse/sources/official/2026-12-07-muse-eu-launch" >}})、[挪威监管隐私警告]({{< relref "/docs/muse/sources/media/2026-12-10-tekno-norway-privacy-warning" >}})、[海湾与挪威上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-gulf-norway-launch" >}})）。挪威 NTNU 研究者 Inga Strümke 对 Tek.no 表示不会使用 Muse，认为公司想要个人数据、想赚钱，担心免费智能体使用户的习惯更容易被操纵（[挪威监管隐私警告]({{< relref "/docs/muse/sources/media/2026-12-10-tekno-norway-privacy-warning" >}})）。
+
+12-14 新西兰行业协会的文章称，Meta 没有宣布在 Muse 内投放任何广告，并称 Muse 的对话和数据不与其广告系统共享（[IAB NZ：Muse 新西兰登顶]({{< relref "/docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store" >}})）。台湾两位作者的观察：
+- 人蔘 Try Catch 引 Meta 2026 年第三季财报，「廣告占 97.6%」（广告营收 630.61 亿美元、总营收 646.01 亿美元），由此对免费额度背后要交出多少数据存疑；他又举 FTC 2019 年与 Facebook 的 50 亿美元和解，说明自己为何不全信 Meta 的说明，但也说光凭这段记录不能断定盗号传闻是 Muse 造成的。他的做法是先只让 Muse 看公开帖子，收件箱暂不交出（[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）。
+- Coding.Catz 12-10 至 12-11 实测时看到，研究类回答里「所有連結都先繞過 l.meta.ai 轉址」，作者认为这等于每次点击 Meta 都知道（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）。
+
+推断：l.meta.ai 跳转让 Meta 能看到用户从 Muse 的回答里点出去的链接。这些点击数据是否算「对话和虚拟机内的数据」、是否进入广告系统，官方承诺的措辞没有覆盖，资料也没有说明。
 
 ## Meta 能否看到：默认靠运营政策，可选 Confidential VM
 
@@ -109,13 +119,15 @@ Muse Confidential VM 计划用只有用户持有的密钥加密整台虚拟机�
 ## 采集范围、保存与删除
 
 - **采集范围广。** 互动记录包括文本、语音、照片以及「关于你或他人的信息」，连接器信息属于互动的一部分（[帮助：数据管理]({{< relref "/docs/muse/sources/official/2026-09-10-help-manage-data" >}})）。同一账户中心内的 Facebook、Instagram、Threads 会自动连接（[帮助：连接器]({{< relref "/docs/muse/sources/official/2026-09-08-help-connectors" >}})）。Mac 应用可读取 Messages、Mail、Notes（[帮助：Mac 文件与应用]({{< relref "/docs/muse/sources/official/2026-10-08-help-mac" >}})）。连接器各自的条款决定所收信息的用途，Meta 不审查自定义连接器（[帮助：连接器]({{< relref "/docs/muse/sources/official/2026-09-08-help-connectors" >}})）。《南华早报》记者 12 月试用时，问能否连接 Instagram，Muse 回答已关联其私人 Instagram 账号，并说出用户名和发帖数；它称读私信需要另行授权，连接 WhatsApp 只是多一个与 Muse 对话的入口，不授予读取私聊的权限（[SCMP 香港首日实测]({{< relref "/docs/muse/sources/media/2026-12-10-scmp-day-with-muse" >}})）。
+- **12 月的个人实测：默认连接与身份关联。** 台湾 Coding.Catz 12-10 至 12-11 在 Windows 沙盒里用网页版测试：没有手动连接，FB、IG、Threads 登录时就已显示「已連結」，「Muse 裡沒有中斷按鈕」，要真正断开只能去 Meta 账号管理中心移除，那会牵动其他 Meta 服务。作者把三个连接器共 46 项权限（含背景同步）全改为「拒絕」后，请它读最近的 IG 和 Threads 帖子，得到「內容讀取被政策拒絕」，连公开搜索也被挡；但它仍叫得出账号名称，作者的概括是，拒绝「擋得住讀內容」，挡不住它知道你是谁（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）。比利时 Tech Audit 的作者不信任 Meta 接触银行信息和个人邮箱，另建全新的 burner 账号、用虚构人设测试四天；48 小时内，Muse 推荐关注的 Instagram 与 Threads 账号中，靠前出现了他的真实账号。作者认为这说明 Meta 的社交图谱仍会很快关联回真实身份，并称 Meta 的隐私诉讼多于 Apple、Google、Amazon；关联机制是作者的个人观察，没有官方证实（[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})）。
+- **私信与工作账号。** 巴西 Canaltech 实测让 Muse 统计 2026 年在 Instagram 上和谁聊得最多，需要先启用 Instagram 消息（Direct）连接器并确认（[Instagram年度回顾实测]({{< relref "/docs/muse/sources/media/2026-12-12-canaltech-instagram-recap-muse" >}})）。日本一家业务软件网站提醒，连接 Facebook 或 Instagram 后私人帖子和消息也会成为 Muse 判断的材料，若也用于公司工作，应把连接的应用收窄到工作用的那些（[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})）。香港 ihchk 建议不授权公司或私人 Gmail，改用 @muse.ai 信箱，只把需要处理的邮件手动转寄过去，理由之一是香港「公司電郵保密要求高」（[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})）。
 - **对连接器开发者的约束。** 开发者指南禁止二次使用连接器数据，包括出售、无关广告、推断敏感特征和模型训练（[连接器指南（开发者）]({{< relref "/docs/muse/sources/official/2026-11-04-connector-guidelines" >}})）。
-- **删除有缺口。** 单条消息、对话、目标、文件、提醒可以分别删除，整体可以「Reset」（[帮助：数据管理]({{< relref "/docs/muse/sources/official/2026-09-10-help-manage-data" >}})）。但帮助页承认，删除内容后 Muse 可能仍记得从中学到的信息（[帮助：数据管理]({{< relref "/docs/muse/sources/official/2026-09-10-help-manage-data" >}})）。断开连接器只停止新的数据交换，已用过的信息可能留在记忆和对话历史中（[56 个连接器普查]({{< relref "/docs/muse/sources/community/2026-10-17-muse-connector-census" >}})，转引 Meta 帮助文案）。社区作者按 Meta 文档整理了六层留存：主聊天不能单独删除，唯一完整的清除是 Reset；删除后的备份与保存期限没有公开文档（[2000 万条已删聊天]({{< relref "/docs/muse/sources/community/2026-10-24-muse-subpoena-agent-memory" >}})、[删除聊天记忆仍在]({{< relref "/docs/muse/sources/community/2026-10-28-muse-delete-chat-memory" >}})）。记忆机制见 [记忆与上下文]({{< relref "/docs/muse/analysis/memory" >}})。
+- **删除有缺口。** 单条消息、对话、目标、文件、提醒可以分别删除，整体可以「Reset」（[帮助：数据管理]({{< relref "/docs/muse/sources/official/2026-09-10-help-manage-data" >}})）。但帮助页承认，删除内容后 Muse 可能仍记得从中学到的信息（[帮助：数据管理]({{< relref "/docs/muse/sources/official/2026-09-10-help-manage-data" >}})）。断开连接器只停止新的数据交换，已用过的信息可能留在记忆和对话历史中（[56 个连接器普查]({{< relref "/docs/muse/sources/community/2026-10-17-muse-connector-census" >}})，转引 Meta 帮助文案）。社区作者按 Meta 文档整理了六层留存：主聊天不能单独删除，唯一完整的清除是 Reset；删除后的备份与保存期限没有公开文档（[2000 万条已删聊天]({{< relref "/docs/muse/sources/community/2026-10-24-muse-subpoena-agent-memory" >}})、[删除聊天记忆仍在]({{< relref "/docs/muse/sources/community/2026-10-28-muse-delete-chat-memory" >}})）。台湾一位作者 12-11 让 Muse 删除一条记忆，它先确认范围、说明删除永久不可复原，删完补充说系统的运作记录和备份没法这样删掉，但会排除在日常使用之外；作者的结论是「叫它忘掉，不等於從系統完全消失」（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})）。这是 Muse 的自述，不是官方文档。香港作者提醒，设置页底部的红色「重設」键「撳咗會永久清空所有對話同檔案」（[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})）。记忆机制见 [记忆与上下文]({{< relref "/docs/muse/analysis/memory" >}})。
 - **导出有入口，但内容不明。** 社区作者按 Meta 帮助中心整理：导出路径是「设置」→「数据控制」→「下载你的 Muse 数据」，Meta 称涵盖聊天记录、文件与其他智能体信息，但没有公布逐项清单、格式和大小；提醒与定时任务没有公开的导出路径。取消订阅、重置、删除账号、卸载应用是四件事：重置永久删除聊天记录、文件和进行中的任务，删除账号会删除整个 Meta 账号，没有单独删除 Muse 的方式，卸载应用不影响数据和计费（[退出 Muse 带走什么]({{< relref "/docs/muse/sources/community/2026-12-05-muse-quitting-what-you-keep" >}})）。
 - **语音没有单独的规则。** 眼镜上被判为误唤醒的语音在检测后 90 天内删除（[帮助：眼镜 Beta]({{< relref "/docs/muse/sources/official/2026-10-27-help-glasses-beta" >}})）。眼镜在 Muse 与 Meta AI 之间切换时，分别适用两套隐私政策（[帮助：眼镜 Beta]({{< relref "/docs/muse/sources/official/2026-10-27-help-glasses-beta" >}})）。社区作者并读各地区声明后指出：其他语音最长保留一年；美国版默认存储语音且无关闭选项，英国版可以选择（[眼镜端 Muse beta 解析]({{< relref "/docs/muse/sources/community/2026-11-09-muse-on-glasses-beta" >}})）。Muse 的数据页没有单独的语音转录设置或保存期限（[打开 Muse 语音模式]({{< relref "/docs/muse/sources/community/2026-11-06-how-to-turn-on-muse-voice-mode" >}})）。
 - **保存期限仍未公开。** 社区作者 10 月、11 月两次查阅隐私政策和帮助页，都没有找到 Muse 存储内容的保留期限；以税表为例，删除源文件后，记忆文件里提炼出的税率、余额等事实仍会保留（[税表交给 Muse 之后]({{< relref "/docs/muse/sources/community/2026-12-01-muse-tax-return-meta-keeps" >}})）。 另一篇按帮助页审计称，六类存储数据中只有四类有直接删除按钮，从中学到的推断只能请 Muse 遗忘或整体重置；Meta 为防数据丢失保留备份，但备份保留多久没有公布（[记忆删除审计]({{< relref "/docs/muse/sources/community/2026-12-03-muse-memory-forget-audit" >}})）。
 - **账户主人去世后没有交接路径。** 社区作者按 Meta 帮助页整理：Muse 没有遗产联系人、闲置账户管理或受益人指定，重置或删除账户是唯一的处理方式，没有冻结或只读存档；Meta 也没有发布死亡或丧失行为能力的政策（[数字遗产：死后仍在工作]({{< relref "/docs/muse/sources/community/2026-11-28-muse-digital-estate-agent-keeps-working" >}})）。作者认为，这期间定时任务和被授予「始终允许」的动作会继续运行，付费档继续扣费，属于没有真实案例的推断。
-- **分享链接泄露过。** Claroc 发现，Muse 分享页的主机名含对话标题，并会写入被动 DNS，一次查询即枚举出 6,800 多个分享主机名，部分含贷款申请、营收审查等内容（[Claroc：GhostShares]({{< relref "/docs/muse/sources/community/2026-10-18-claroc-ghostshares" >}})）。Ars Technica 询问后，Meta 于 2026-10-20 暂停了分享功能（[Ars Technica：分享链接泄露]({{< relref "/docs/muse/sources/media/2026-10-20-arstechnica-shared-conversations-exposed" >}})）。
+- **分享链接泄露过。** Claroc 发现，Muse 分享页的主机名含对话标题，并会写入被动 DNS，一次查询即枚举出 6,800 多个分享主机名，部分含贷款申请、营收审查等内容（[Claroc：GhostShares]({{< relref "/docs/muse/sources/community/2026-10-18-claroc-ghostshares" >}})）。Ars Technica 询问后，Meta 于 2026-10-20 暂停了分享功能（[Ars Technica：分享链接泄露]({{< relref "/docs/muse/sources/media/2026-10-20-arstechnica-shared-conversations-exposed" >}})）。另一类公开链接来自 Muse 代管的产出：台湾一位作者让 Muse 每天做一集 Podcast，附带的「RSS 是公開連結，拿到的人都能聽」（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）。
 
 ## 他人的信息
 
@@ -174,6 +186,9 @@ Meta 12-11 发布的研究评测 PSIVal 把信息保护算进任务是否达标�
 - 非用户删除人物页、提出数据主体请求的实际结果；电话对象的 AI 身份披露方式与商家退出机制。
 - 蒙大拿多州调查的参与州名单与后续进展；Meta 对路透社 11-18 报道的正式回应；ICO 自愿监测安排的具体内容。
 - 澳大利亚政策博文（[Muse 干活你做主]({{< relref "/docs/muse/sources/official/2026-11-17-medium-anz-muse-stay-in-control" >}})）只收了链接，原文待补抓。
+- 关闭训练开关是否适用于此前的互动：帮助页与社区说法相反，需要现行帮助页或官方说明核对。
+- 自动连接的 FB、IG、Threads 能否在 Muse 内断开；权限全拒后 Muse 仍知道哪些账号信息；burner 账号被关联回真实账号的机制，Meta 有无说明。
+- l.meta.ai 跳转产生的点击数据如何使用，是否属于不与广告系统共享的范围；Muse 代管的 RSS 等公开产出能否设为私有。
 
 ## 主要资料
 
@@ -202,6 +217,8 @@ Meta 12-11 发布的研究评测 PSIVal 把信息保护算进任务是否达标�
 - [Muse 台湾上线实测]({{< relref "/docs/muse/sources/media/2026-12-10-muse-taiwan-launch-test" >}})：台湾上线实测，训练开关默认开启。
 - [Muse 混淆对话]({{< relref "/docs/muse/sources/media/2026-11-19-techcrunch-muse-mixing-conversations" >}})：路透社调查中不属于员工本人的数据。
 - [SCMP 香港首日实测]({{< relref "/docs/muse/sources/media/2026-12-10-scmp-day-with-muse" >}})：Instagram 账号自动关联的实际体验。
+- [IAB NZ：Muse 新西兰登顶]({{< relref "/docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store" >}})：新西兰行业协会称 Meta 未宣布 Muse 内广告。
+- [Instagram年度回顾实测]({{< relref "/docs/muse/sources/media/2026-12-12-canaltech-instagram-recap-muse" >}})：Instagram 私信连接器的启用。
 
 **社区**
 - [Future Society：Muse 文件审查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})：虚拟机内数据处理文档与集中记录。
@@ -217,3 +234,8 @@ Meta 12-11 发布的研究评测 PSIVal 把信息保护算进任务是否达标�
 - [数字遗产：死后仍在工作]({{< relref "/docs/muse/sources/community/2026-11-28-muse-digital-estate-agent-keeps-working" >}})、[18 岁门槛与孩子]({{< relref "/docs/muse/sources/community/2026-11-29-muse-18-plus-kids-no-parental-controls" >}})：身后数据与未成年人的缺口。
 - [记忆删除审计]({{< relref "/docs/muse/sources/community/2026-12-03-muse-memory-forget-audit" >}})、[英国定价查无英镑价]({{< relref "/docs/muse/sources/community/2026-12-04-muse-uk-pricing-no-pound-figure" >}})：删除按钮审计与备份；英国 ICO 声明与子女档案的核查。
 - [退出 Muse 带走什么]({{< relref "/docs/muse/sources/community/2026-12-05-muse-quitting-what-you-keep" >}})：导出路径与取消、重置、删除账号的区别。
+- [Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})：台湾实测，社交连接器自动连上、46 项权限全拒的效果、l.meta.ai 跳转、关训练开关的效力。
+- [台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})、[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})：台湾、香港的训练开关、删除与重设、@muse.ai 公私隔离。
+- [Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})：比利时 burner 账号被关联回真实账号。
+- [四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})：广告营收占比与对 Meta 说明的保留。
+- [Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})：工作用途下收窄连接。

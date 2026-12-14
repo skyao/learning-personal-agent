@@ -2,8 +2,8 @@
 title: "Meta Muse：设备"
 linkTitle: "设备"
 weight: 60
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-12
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
   Muse 的智能体始终在云端虚拟机里运行，终端只是入口和本地数据的来源。截至 2026-12-11，手机、网页、Mac、iPad、手表和眼镜 Beta 已经可用，12 月又加了 CarPlay 和 Apple 的 HomeView；专用硬件 Muse Charm 于 12-01 在美国开售，售价 299 美元，渠道从向 Muse 下单扩到 Meta 门店和网店，但仍只在美国销售，首批媒体评测普遍认为它做不到手机做不到的事。
 ---
@@ -17,7 +17,7 @@ description: >
   - 约 10 月上旬推出 iPad 专用应用，10-27 起有眼镜 Beta 的帮助页，11-09 登陆 Apple Watch 和 Wear OS；
   - 12-07 iPhone 应用支持 CarPlay，12-10 随 HomeView 27.3 进入 Apple 的家庭中枢，两处都是只有语音、要手动打开的入口。
   
-  手表和眼镜要依赖配对的手机，眼镜端还要切掉 Meta AI，而且音乐、通话、消息、导航都只部分支持。
+  手表和眼镜要依赖配对的手机，眼镜端还要切掉 Meta AI，而且音乐、通话、消息、导航都只部分支持。各市场开放的终端也不一样：欧盟上线后有比利时用户报告 Mac 应用登录报错，几天后才提示 Mac 功能在比利时被地区锁定；台湾用户 12-12 在网页版上没看到眼镜和 Mac 操作功能。
 - **专用硬件 Muse Charm 已开售，但仍是连回云端的入口。** Charm 在 2026-09-23 的 Connect 上发布，12-01 在美国开售：售价 299 美元，含 12 个月 Verizon 5G，只能在 Muse 对话里下单；12-03 起 Meta Lab 门店也有售。官方规格是 2 英寸 OLED、前后摄像头、麦克风、扬声器、指纹传感器、最长 24 小时续航。彭博上手认为，它能做的事 Muse 手机应用和 Apple Watch 大多已能做，而且不支持电话和手机通知。12-07 起 Meta 网店也有售，网店规格栏补上了 IP54、4GB 内存等参数。12-07 至 12-11 的买家与媒体评测结论相近：硬件做工好，但语音模型弱于应用里的 Wonder，打不了电话、发不了短信，WIRED 打 3 分（满分 10）、The Verge 打 5 分；欧盟、新西兰、台湾、挪威上线时都不卖 Charm。家庭网关 Home Link 随订阅附赠，仅限美国，The Verge 报道只做了 5,000 台。
 - **Meta 把硬件路线改为围绕 Muse 的一组设备。** Bosworth 12-03 称硬件的「中心是 Muse」，搁置的智能手表、Portal 都因 Muse 重新有了理由；他内部备忘录的标题是「2027：一切都关于 Muse」。这些是意向，不是已发布的产品。
 - **Meta 也向开发者开放了设备一侧。** Muse Gadgets SDK 开源，每台小设备要凭 Meta 发的令牌配对。社区和涂鸦（Tuya）在这基础上把 Muse 接到量产的智能家居设备。官方没有开放智能体本身。
@@ -33,6 +33,8 @@ description: >
 
 终端也能替云端执行动作。雷峰网和社区拆解都发现，Android 版沿用 OpenClaw 的叫法，把手机叫作「节点」：云端下命令，手机执行（[OpenClaw 同源拆解]({{< relref "/docs/muse/sources/community/2026-11-04-muse-openclaw-teardown" >}})、[雷峰网：Muse 与 OpenClaw]({{< relref "/docs/muse/sources/media/2026-10-23-leiphone-muse-openclaw-lineage" >}})）。Muse 自己文件系统里的文档写明，Android 配对后可以设闹钟、用用户自己的号码打电话、读发短信、读手机通知、搜索通话历史（[Future Society：Muse 文件审查]({{< relref "/docs/muse/sources/community/2026-09-26-future-society-muse-own-files" >}})）。
 
+一位日本副业实验者对照 Meta 公布的规格记录：Muse 在云端虚拟机上运行，手边的 PC 不必常开，这一点成立；但运行记录里仍留着人在浏览器里交接登录、发布前审批、站点限流后停下处理等步骤，所以他把不需要 PC 和不需要人碰就能完成分开评价（[note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}})，用户实测，资料待翻译）。
+
 AIX财经的受访者称，Muse 目前主要靠云端，端云协同（轻量任务放在本地处理）是一种可能的方向，但受发热、内存和本地模型能力的限制（[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。
 
 推断：从上面几点看，终端在 Muse 里的价值主要是数据和权限，不是算力。所以本地权限的宽窄，决定了各端能做的事和风险有多大（见下一节）。
@@ -41,7 +43,7 @@ AIX财经的受访者称，Muse 目前主要靠云端，端云协同（轻量任
 
 据社区整理，Mac 应用 2026-09-17 上线（[拆解实测]({{< relref "/docs/muse/sources/community/2026-11-11-muse-teardown-personalagentbench" >}})、[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。Connect（9-23）上，Wang 介绍了 Mac 上的计算机操作：「你可以离开你的电脑，它会继续为你处理你排好的所有工作」（[TechCrunch：Connect 上的 Muse]({{< relref "/docs/muse/sources/media/2026-09-23-techcrunch-everything-new-muse" >}})）。资料里没有 Windows 版，Ars Technica 特意提了一句（[Ars Technica：Muse 零日漏洞]({{< relref "/docs/muse/sources/media/2026-09-21-arstechnica-muse-zero-day" >}})）；12 月的日文整理同样写明没有面向 Windows 的官方应用（[Muse 操作电脑的风险]({{< relref "/docs/muse/sources/community/2026-12-08-muse-pc-control-security" >}})）。
 
-Mac 应用并不随每个市场一起开放。12-07 的欧盟官方稿只列 iOS、Android 和 muse.ai（[Muse 进入欧盟]({{< relref "/docs/muse/sources/official/2026-12-07-muse-eu-launch" >}})），12-10 的新西兰官方稿则列了 Mac 应用（[Muse 新西兰上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-new-zealand-launch" >}})）；台湾的整理称说明中心有 Mac 应用的说明，但没写台湾是否开放（[台湾上线整理]({{< relref "/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide" >}})），日文整理称 Mac 的电脑操作在日本是否提供「公式に未確認」（[Muse 操作电脑的风险]({{< relref "/docs/muse/sources/community/2026-12-08-muse-pc-control-security" >}})）。彭博的作者还指出，Muse 的 Mail、Calendar 集成只在 Mac 开机时有效（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})），本地数据要靠这台 Mac 在线才能读到。
+Mac 应用并不随每个市场一起开放。12-07 的欧盟官方稿只列 iOS、Android 和 muse.ai（[Muse 进入欧盟]({{< relref "/docs/muse/sources/official/2026-12-07-muse-eu-launch" >}})），12-10 的新西兰官方稿则列了 Mac 应用（[Muse 新西兰上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-new-zealand-launch" >}})）；台湾的整理称说明中心有 Mac 应用的说明，但没写台湾是否开放（[台湾上线整理]({{< relref "/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide" >}})），日文整理称 Mac 的电脑操作在日本是否提供「公式に未確認」（[Muse 操作电脑的风险]({{< relref "/docs/muse/sources/community/2026-12-08-muse-pc-control-security" >}})）。比利时一位作者在欧盟上线后实测（文章 2026-12-12）：手机端和网页端登录立刻可用，macOS 桌面应用每次登录都报错，客服工单没有回复，直到上线后的周六应用推送更新，才提示 Mac 功能在比利时被地区锁定（[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})，单人实测，资料待翻译）。台湾一位作者 12-12 写道，操作 Mac 和即时视频头像在台湾网页版上「我都還沒看到」（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})）。彭博的作者还指出，Muse 的 Mail、Calendar 集成只在 Mac 开机时有效（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})），本地数据要靠这台 Mac 在线才能读到。
 
 帮助文档写明：
 - 计算机操作需要 macOS 授予完全磁盘访问、自动化、通知三项权限；
@@ -60,6 +62,8 @@ Mac 是 Muse 争议最集中的终端：
 ## 手机：iPhone 与 Android 的权限差异
 
 路透社和 Signal、AI Now Institute 的复现结果是：Muse 在 Android 上借推送通知权限读到 Signal 消息，同样的请求在 iPhone 上被拦截；而且这条路径不经过 Muse 自己的连接器（[路透：Muse 安全事故]({{< relref "/docs/muse/sources/media/2026-11-18-muse-early-safety-mishaps-surface" >}})、[Signal 消息与通知权限]({{< relref "/docs/muse/sources/community/2026-11-19-muse-signal-notification-permission" >}})）。路透社还报道，Android 版默认拥有访问推送通知的权限（[路透：Muse 安全事故]({{< relref "/docs/muse/sources/media/2026-11-18-muse-early-safety-mishaps-surface" >}})）。
+
+手机是 Muse 的主入口，社区实测也照此评价。日本一位作者同题测了 Muse 等 5 款智能体，把 Muse 的主要设备列为手机应用，认为「以手机应用为中心的 Muse，我觉得与业务不是一回事」，以笔记本电脑为中心的事务工作更适合 Dots 和 Gemini（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})，个人观点）。香港一篇设置指南建议手机系统低于 iOS 18／Android 10 的用户改用网页版 muse.ai（[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})）。日本一位用户 12-13 实测手机上的语音通话：通话中切到相机应用或让手机息屏，通话都不断，屏幕上浮出显示波形的小窗；但通话中摄像头和屏幕不会自动共享，要发照片或用浏览器的屏幕共享（[note：Muse Voice 日语实测]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-voice-japanese" >}})，资料待翻译）。
 
 推断：同一个产品在两种手机系统上能拿到的权限不同，Android 端的风险面更大。这一点和 Android「节点」能代打电话、读短信的能力一致。各端权限的完整对照，资料里没有。
 
@@ -97,7 +101,8 @@ Mac 是 Muse 争议最集中的终端：
 - 澳大利亚的官方稿写 AI 眼镜支持「即将推出」（[Muse 上线澳大利亚]({{< relref "/docs/muse/sources/official/2026-11-17-muse-available-australia" >}})）；
 - 英国写「未来数月」（[英国第七个市场]({{< relref "/docs/muse/sources/media/2026-11-24-muse-launches-uk" >}})、[英国上线与监管协商]({{< relref "/docs/muse/sources/community/2026-11-24-muse-uk-launch-and-regulators" >}})）；
 - 墨西哥一篇报道一边说眼镜「已经运行由 Muse 驱动的助手」，一边转述 Meta「计划增加」眼镜兼容，前后矛盾（[墨西哥上线]({{< relref "/docs/muse/sources/media/2026-11-05-muse-launches-mexico" >}})）；
-- 欧盟的官方稿（12-07）写「in the months ahead」（[Muse 进入欧盟]({{< relref "/docs/muse/sources/official/2026-12-07-muse-eu-launch" >}})），新西兰的官方稿（12-10）写「coming soon」（[Muse 新西兰上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-new-zealand-launch" >}})）。
+- 欧盟的官方稿（12-07）写「in the months ahead」（[Muse 进入欧盟]({{< relref "/docs/muse/sources/official/2026-12-07-muse-eu-launch" >}})），新西兰的官方稿（12-10）写「coming soon」（[Muse 新西兰上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-new-zealand-launch" >}})）；IAB NZ 转述的新西兰上线说明同样写眼镜端即将推出（[IAB NZ：Muse 新西兰登顶]({{< relref "/docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store" >}})）；
+- 台湾一位作者 12-12 称，AI 眼镜只是官方提过的「還在路上的」功能，台湾网页版上没看到（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})）。
 
 眼镜 Beta 在哪些国家开放，资料都没有写明。
 
@@ -107,7 +112,7 @@ Mac 是 Muse 争议最集中的终端：
 
 Connect 上，Meta 发布了 Muse Charm：一个口袋大小、专门用来和 Muse 交谈的设备，搭载实时语音模型，「今年晚些时候」再公布更多信息（[Connect 2026 全部发布]({{< relref "/docs/muse/sources/official/2026-09-23-connect-2026-everything-announced" >}})、[Connect 2026]({{< relref "/docs/muse/sources/official/2026-09-24-connect-2026" >}})）。Meta 11-05 的语音功能公告说，语音对话「即将登陆 AI 眼镜和 Muse Charm」（[语音与表情化身]({{< relref "/docs/muse/sources/official/2026-11-05-give-your-muse-a-voice" >}})）。36 氪整理的 Wang 访谈称，2026 年 2 月之后的原型里已经有 Charm 的早期版本（[Muse 是玩龙虾玩出来的]({{< relref "/docs/muse/sources/media/2026-10-12-36kr-wang-openclaw-origin" >}})）。
 
-**开售。** 据 TechCrunch，Zuckerberg 12-01 在 Threads 上宣布 Charm 可以订购（[Muse Charm 开售]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-officially-on-sale" >}})）。MacRumors 和 Engadget 的报道一致：售价 299 美元，仅限美国，购买方式是在 Muse 对话里让智能体下单（[Muse Charm 299 美元]({{< relref "/docs/muse/sources/media/2026-12-01-meta-launches-299-muse-charm" >}})、[请 Muse 代买 Charm]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-order-via-agent" >}})）。Engadget 作者问自己的 Muse，得到的回答是有货、免运费、含 12 个月蜂窝服务、需要给 Muse 绑定信用卡；Bosworth 在 X 上写「让你的 Muse 给你买一个 Muse Charm」（[请 Muse 代买 Charm]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-order-via-agent" >}})）。社区核查记录，官方产品页的按钮 12-01 还是「通知我」，12-02 才改为「用 Muse 购买」，网站本身不提供结账（[Charm 进店首日核查]({{< relref "/docs/muse/sources/community/2026-12-03-muse-charm-store-day-buy-with-muse" >}})）。官方首发稿称，12-03 起 Charm 在 Meta Lab 实体店有售，首批限量，售完为止（[Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}})）。网站本身不提供结账，只是开售头几天的情况：12-07 官方稿的 meta.com 版加了一句更新，称 Charm 现已可在 meta.com 购买（[Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}}) 的收录说明）；社区转述 The Verge 同日报道 Charm 上了 Meta 网店，299 美元起（[欧盟上线无国家名单]({{< relref "/docs/muse/sources/community/2026-12-08-muse-eu-no-country-list-no-euro-prices" >}})），12-08 读到的网店页有加入购物袋按钮，也可按 0% 年利率每月 24.92 美元分期（[Charm 五项承诺核查]({{< relref "/docs/muse/sources/community/2026-12-09-promise-ledger-charm-five-rows" >}})）。渠道由此从 Muse 对话（12-01）扩到 Meta Lab 门店（12-03）和网店（12-07）。销售范围没有跟着 Muse 扩张：欧盟上线时 Charm 仍只在美国（[Muse 欧盟上线全记录]({{< relref "/docs/muse/sources/media/2026-12-07-muse-eu-allthingsmuse" >}})、[MacRumors：Muse 在欧盟上架]({{< relref "/docs/muse/sources/media/2026-12-07-muse-eu-macrumors" >}})），新西兰不卖（[Muse 多地扩张汇总]({{< relref "/docs/muse/sources/community/2026-12-10-muse-korea-nz-hk-gulf-europe" >}})），台湾上线时 Meta 公告只在美国贩售（[台湾上线整理]({{< relref "/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide" >}})），挪威也尚未推出（[挪威监管隐私警告]({{< relref "/docs/muse/sources/media/2026-12-10-tekno-norway-privacy-warning" >}})）。此前 The Information 报道的 300 美元、12 个月 5G 与实际基本相符（[Charm 定价 300 美元]({{< relref "/docs/muse/sources/media/2026-11-19-pymnts-muse-charm-price-300" >}})）。
+**开售。** 据 TechCrunch，Zuckerberg 12-01 在 Threads 上宣布 Charm 可以订购（[Muse Charm 开售]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-officially-on-sale" >}})）。MacRumors 和 Engadget 的报道一致：售价 299 美元，仅限美国，购买方式是在 Muse 对话里让智能体下单（[Muse Charm 299 美元]({{< relref "/docs/muse/sources/media/2026-12-01-meta-launches-299-muse-charm" >}})、[请 Muse 代买 Charm]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-order-via-agent" >}})）。Engadget 作者问自己的 Muse，得到的回答是有货、免运费、含 12 个月蜂窝服务、需要给 Muse 绑定信用卡；Bosworth 在 X 上写「让你的 Muse 给你买一个 Muse Charm」（[请 Muse 代买 Charm]({{< relref "/docs/muse/sources/media/2026-12-01-muse-charm-order-via-agent" >}})）。社区核查记录，官方产品页的按钮 12-01 还是「通知我」，12-02 才改为「用 Muse 购买」，网站本身不提供结账（[Charm 进店首日核查]({{< relref "/docs/muse/sources/community/2026-12-03-muse-charm-store-day-buy-with-muse" >}})）。官方首发稿称，12-03 起 Charm 在 Meta Lab 实体店有售，首批限量，售完为止（[Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}})）。网站本身不提供结账，只是开售头几天的情况：12-07 官方稿的 meta.com 版加了一句更新，称 Charm 现已可在 meta.com 购买（[Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}}) 的收录说明）；社区转述 The Verge 同日报道 Charm 上了 Meta 网店，299 美元起（[欧盟上线无国家名单]({{< relref "/docs/muse/sources/community/2026-12-08-muse-eu-no-country-list-no-euro-prices" >}})），12-08 读到的网店页有加入购物袋按钮，也可按 0% 年利率每月 24.92 美元分期（[Charm 五项承诺核查]({{< relref "/docs/muse/sources/community/2026-12-09-promise-ledger-charm-five-rows" >}})）。渠道由此从 Muse 对话（12-01）扩到 Meta Lab 门店（12-03）和网店（12-07）。销售范围没有跟着 Muse 扩张：欧盟上线时 Charm 仍只在美国（[Muse 欧盟上线全记录]({{< relref "/docs/muse/sources/media/2026-12-07-muse-eu-allthingsmuse" >}})、[MacRumors：Muse 在欧盟上架]({{< relref "/docs/muse/sources/media/2026-12-07-muse-eu-macrumors" >}})），新西兰不卖（[Muse 多地扩张汇总]({{< relref "/docs/muse/sources/community/2026-12-10-muse-korea-nz-hk-gulf-europe" >}})），台湾上线时 Meta 公告只在美国贩售（[台湾上线整理]({{< relref "/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide" >}})），台湾实测者也列出 Muse Charm 硬件和即时语音「台灣還沒開放」（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})），挪威也尚未推出（[挪威监管隐私警告]({{< relref "/docs/muse/sources/media/2026-12-10-tekno-norway-privacy-warning" >}})）。此前 The Information 报道的 300 美元、12 个月 5G 与实际基本相符（[Charm 定价 300 美元]({{< relref "/docs/muse/sources/media/2026-11-19-pymnts-muse-charm-price-300" >}})）。
 
 **官方规格**（[Muse Charm 发售]({{< relref "/docs/muse/sources/official/2026-12-03-meet-muse-charm-first-device" >}})、[Charm 开箱与按键]({{< relref "/docs/muse/sources/official/2026-12-03-help-muse-charm-unboxing-controls-hardware" >}})）：
 - 2 英寸 OLED 触屏，圆形按钮内置指纹传感器，用来解锁和唤起 Muse；
@@ -214,7 +219,7 @@ Apple 在 iOS 26.4 为第三方聊天机器人开放 CarPlay，Claude、ChatGPT�
 
 - Muse Charm 的实际发货数量与销量数字；12 个月后蜂窝套餐的价格；审批提示在小屏上怎样呈现；美国以外的开售计划（欧盟、新西兰、台湾、挪威上线时都不卖）；独立拆解对网店规格的核对；向 Muse 下单买 Charm 的买家实测（已有的买家报告都是门店购买）。Fast Company 对 Charm 设计团队的专访只收了链接（[Charm 设计幕后]({{< relref "/docs/muse/sources/media/2026-12-03-meta-muse-charm-design-future-design-studio" >}})）。
 - Charm 上的高级语音对话、语音备忘与笔记在美国以外账号的开放计划；WhatsApp、短信、电话的支持时间；Notes 在得州、伊利诺伊州不可用的原因。
-- Mac 应用在各市场的开放情况（欧盟官方稿未列 Mac，台湾、日本未确认）。
+- Mac 应用在各市场的开放情况（欧盟官方稿未列 Mac，比利时用户 12-12 前后收到 Mac 功能地区锁定的提示，其他欧盟国家是否同样锁定不明；台湾、日本未确认）。
 - CarPlay 支持的官方公告和开放国家（目前只有 MacRumors 转述 Wang 的帖子）。
 - 眼镜 Beta 开放的国家和型号、额外用量的数值，眼镜摄像头数据的处理方式。
 - iPad 应用和 Wear OS 版的官方公告，手表端能用哪些功能、系统要求是什么。
@@ -266,6 +271,12 @@ Apple 在 iOS 26.4 为第三方聊天机器人开放 CarPlay，Claude、ChatGPT�
 - [Charm 模型差距]({{< relref "/docs/muse/sources/community/2026-12-07-muse-charm-model-gap" >}})：付费买家 48 小时实测与语音模型差距。
 - [Charm 后续机型与手表]({{< relref "/docs/muse/sources/community/2026-12-05-charm-successors-smartwatch-2027-plan" >}})：后续机型、手表计划与「2027」备忘录的逐项核查。
 - [Muse 操作电脑的风险]({{< relref "/docs/muse/sources/community/2026-12-08-muse-pc-control-security" >}})：Mac 电脑操作、Chrome 扩展与自建 MCP 三条途径。
+- [Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})：比利时 Mac 应用登录报错、后提示地区锁定。
+- [四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})：以手机应用为中心，与 PC 事务工作分开。
+- [note：Muse Voice 日语实测]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-voice-japanese" >}})：手机语音通话的后台行为。
+- [台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})、[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})：台湾网页版未见眼镜与 Mac 功能，Charm 未开放。
+- [香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})：旧系统改用网页版的建议。
+- [note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}})：云端运行不需常开 PC，但人工步骤仍在。
 
 **实测**
 

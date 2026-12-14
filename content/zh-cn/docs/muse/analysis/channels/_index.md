@@ -2,8 +2,8 @@
 title: "Meta Muse：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-12
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
   所有入口都通向同一个「主对话」，用户和 Muse 说话的方式模仿给人发消息。入口从发布时的 App、网页、WhatsApp 三个，到 11 月底扩展到 Mac、Chrome 扩展、实时语音与化身、自有邮箱、商家电话和 Instagram 私信，12 月又进入 CarPlay、Messenger 和 Facebook。Muse 对外沟通有两种身份：用自己的邮箱和电话时是智能体，代发短信、WhatsApp、Messenger 时是用户本人。后一种怎么向对方披露 AI 身份，是本主题最大的问题。
 ---
@@ -11,15 +11,15 @@ description: >
 ## 概要
 
 - **一个智能体，多个入口。** 发布时（2026-09-08）的入口是 Muse App、muse.ai 网页和 WhatsApp，三处共用同一个主对话。到 11 月底，又陆续加上 Mac 应用、Chrome 扩展、实时语音与化身、Muse Mail，以及仅限美国付费用户的商家电话。11-24 起，美、加、墨、日、新五国还可以在 Instagram 私信里使用 Muse。设计上的参照是「给另一个人发消息」。12-07 起 iPhone 上的 Muse 可以在 CarPlay 里语音对话，12-09 起进入 Messenger 和 Facebook 的聊天（Wang 在 X 上宣布，Meta Newsroom 没有新闻稿）。
-- **各市场能用的渠道不一样。** 英国稿把 WhatsApp 列为上线渠道，澳大利亚官方稿没有列。日本一开始没有语音、化身和邮箱，邮箱到 11 月中旬才开放。Instagram 私信的五国名单不含英国和澳大利亚。实时语音截至 11-28 只公布了美国的推送。12 月新开放的市场同样各不相同：欧盟上线稿和海湾、挪威的上线报道写了 WhatsApp，韩国官方稿和新西兰、台湾、香港的资料没有写；PC Watch 12-05 在日本按通话按钮只得到连接错误；台湾首波没有实时语音和代拨电话。
-- **WhatsApp 入口引来竞争调查。** 英国 CMA 12-09 依《1998 年竞争法》第二章对 Meta 立案，调查它是否一边让 Muse 在 WhatsApp 上突出可得，一边阻止第三方智能体经 WhatsApp 触达用户；CMA 倾向采取临时措施，欧盟委员会已就类似问题采取临时措施。
+- **各市场能用的渠道不一样。** 英国稿把 WhatsApp 列为上线渠道，澳大利亚官方稿没有列。日本一开始没有语音、化身和邮箱，邮箱到 11 月中旬才开放。Instagram 私信的五国名单不含英国和澳大利亚。实时语音截至 11-28 只公布了美国的推送。12 月新开放的市场同样各不相同：欧盟上线稿和海湾、挪威的上线报道写了 WhatsApp，韩国官方稿和新西兰、台湾、香港的资料没有写；PC Watch 12-05 在日本按通话按钮只得到连接错误；台湾首波没有实时语音和代拨电话。12-10 至 12-13 的个人实测补上了几处：台湾网页版设置里的「訊息管道」可以接 WhatsApp（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})），另一篇台湾实测也把 WhatsApp 列为可用入口（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）；日本一位作者 12-13 夜在自己的账号上完成了日语语音通话，官方仍没有日本开放公告（[note：Muse Voice 日语实测]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-voice-japanese" >}})）；比利时的 Mac 应用登录报错，更新后提示 Mac 功能在比利时被地区锁定（[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})）。
+- **WhatsApp 入口引来竞争调查。** 英国 CMA 12-09 依《1998 年竞争法》第二章对 Meta 立案，调查它是否一边让 Muse 在 WhatsApp 上突出可得，一边阻止第三方智能体经 WhatsApp 触达用户；CMA 倾向采取临时措施，欧盟委员会已就类似问题采取临时措施。12-14 起 Instinct 等第三方助手在美国、印度和多数国家被移出 WhatsApp，欧洲、巴西、土耳其例外；Muse 是否也受影响，12-11 至 12-13 的报道说法相反，Meta 没有一手说明（[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})、[WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}})）。
 - **Muse 有了自己对外的身份。** Muse Mail 的 @muse.ai 地址是智能体自己的地址，不连接用户的收件箱，发信前要用户批准。11-10 先向美国、加拿大的付费用户开放，11-20 扩展到所有支持市场，免费档也能用。商家电话的来电显示为 META，社区报告称 Muse 会自报是 AI。
 - **代发消息时，Muse 的身份就是用户本人。** 短信、WhatsApp、Messenger、Marketplace 回复以及社交平台发帖，都以用户的号码或账号发出，对方无从分辨。资料里有过 Marketplace 透露住址、群聊代发内容错误等事件。Meta 没有公布群聊消息是否会标明由智能体发送。
 - **电话功能的透明度最低。** 单价、次数上限、来电号码、开场白是否每次都说明是 AI、商家能否退出，截至 11-14 都没有官方说明。用户报告的开场白前后不一。早期内部测试曾用真人承包商代打，路透社报道后 Meta 撤下了这种做法。
 
 ## 一个主对话，入口逐步增加
 
-官方发布稿称，与 Muse 交谈「如同发消息」，可以在 Muse 应用中进行，「也可以直接在 WhatsApp 中进行」（[推出 Muse]({{< relref "/docs/muse/sources/official/2026-09-08-introducing-muse" >}})）。设计总监 Alex Cornell 对雷峰网说，团队用「如果用户是在跟另一个人说话，这件事该怎么运作？」来校准设计；Muse 只有一个主对话，像通讯录里的一个联系人（[雷峰网：Muse 与 OpenClaw]({{< relref "/docs/muse/sources/media/2026-10-23-leiphone-muse-openclaw-lineage" >}})）。复杂话题可以另开侧边对话。英国上线稿写明，App 和 WhatsApp 两个入口的记忆「始终一致」（[Muse 登陆英国]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})）。
+官方发布稿称，与 Muse 交谈「如同发消息」，可以在 Muse 应用中进行，「也可以直接在 WhatsApp 中进行」（[推出 Muse]({{< relref "/docs/muse/sources/official/2026-09-08-introducing-muse" >}})）。设计总监 Alex Cornell 对雷峰网说，团队用「如果用户是在跟另一个人说话，这件事该怎么运作？」来校准设计；Muse 只有一个主对话，像通讯录里的一个联系人（[雷峰网：Muse 与 OpenClaw]({{< relref "/docs/muse/sources/media/2026-10-23-leiphone-muse-openclaw-lineage" >}})）。复杂话题可以另开侧边对话。英国上线稿写明，App 和 WhatsApp 两个入口的记忆「始终一致」（[Muse 登陆英国]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})）。12 月日本、香港的个人实测都提到侧边聊天：日本一家业务软件网站在侧边聊天里交代的已定事项，回到主聊天后 Muse 仍然记得；菜单里另有按目的归拢对话的「创建空间（Space）」（[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})）。香港作者按主题开了多个「副聊天室」，称主副聊天室记忆互通（[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})）。新西兰行业协会的文章也介绍了 Spaces，称它是用户描述想法后在 Muse 里创建的定制体验（[IAB NZ：Muse 新西兰登顶]({{< relref "/docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store" >}})）。日本作者把 Muse 的口吻（「加好了哦」）与 ChatGPT Dots 的敬语对照，称给人的印象「不是工作上的对象，而是身边的秘书」（[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})）。
 
 各入口的出现时间与范围如下（截至 2026-12-11 的资料）：
 
@@ -47,8 +47,10 @@ description: >
 | 韩国 | 12-10 | iOS、Android、muse.ai；官方稿称 Instagram 私信里直接与 Muse 对话的功能「예정」（将推出），未提 WhatsApp。代拨电话只能打美国本地商家的公开号码，在韩国用不了 | [Muse 韩国上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-korea-launch" >}})、[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}}) |
 | 海湾六国、挪威 | 12-10 | iOS、Android、WhatsApp、muse.ai；海湾支持 40 多种语言，含阿拉伯语 | [海湾与挪威上线]({{< relref "/docs/muse/sources/media/2026-12-10-muse-gulf-norway-launch" >}})、[Muse 多地扩张汇总]({{< relref "/docs/muse/sources/community/2026-12-10-muse-korea-nz-hk-gulf-europe" >}}) |
 | 新西兰 | 12-10 | iPhone、Android、Mac 应用、muse.ai，AI 眼镜即将推出；社区作者实测注册时可申领 @muse.ai 地址 | [Muse 登陆新西兰]({{< relref "/docs/muse/sources/community/2026-12-10-muse-new-zealand" >}}) |
-| 台湾 | 12-10 | iOS、Android、muse.ai，媒体称另有 macOS App；Mac App 与 Chrome 扩展在台湾是否开放，说明中心没有写。据 mashdigi，代拨电话和 Charm 在台湾还不能用，两个付费方案都不含电话额度；首波没有实时语音 | [Muse 台灣上線比較]({{< relref "/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide" >}})、[台灣網頁版實測]({{< relref "/docs/muse/sources/community/2026-12-11-allenusesai-taiwan-test" >}})、[Muse 平台守卫战]({{< relref "/docs/industry/sources/media/2026-12-10-muse-platform-guard-wars" >}})、[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}}) |
+| 台湾 | 12-10 | iOS、Android、muse.ai，媒体称另有 macOS App；Mac App 与 Chrome 扩展在台湾是否开放，说明中心没有写。据 mashdigi，代拨电话和 Charm 在台湾还不能用，两个付费方案都不含电话额度；首波没有实时语音。12-10 至 12-11 的个人实测：网页版登录页有 Facebook、手机号或 Email，设置「訊息管道」可接 WhatsApp；另一篇把 iOS／Android「Muse from Meta」、网页 muse.ai、WhatsApp 列为可用入口，并列实时语音为台湾还没开放 | [Muse 台灣上線比較]({{< relref "/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide" >}})、[台灣網頁版實測]({{< relref "/docs/muse/sources/community/2026-12-11-allenusesai-taiwan-test" >}})、[Muse 平台守卫战]({{< relref "/docs/industry/sources/media/2026-12-10-muse-platform-guard-wars" >}})、[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})、[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})、[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}}) |
 | 香港 | 12-10 | 手机 App 与网页版，支持广东话、英文和中英夹杂；官方预告 AI 眼镜稍后加入 | [Muse 香港實測]({{< relref "/docs/muse/sources/media/2026-12-10-muse-hong-kong-cantonese-test" >}}) |
+
+其他市场的个人实测：日本一家业务软件网站 12-12 前后列出可以对话的地方有三处，Muse 应用、网页版 muse.ai 和 WhatsApp，作者的对照表把 Muse 的搭话方式写为手机应用和 WhatsApp（[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})）。比利时 Tech Audit 的作者在欧盟上线后测试，手机和网页登录正常，macOS 应用每次登录都报错，客服没有回复，周六更新后应用提示 Mac 功能在比利时被地区锁定（[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})）。新西兰行业协会 12-14 的文章写用户可以在 Muse 应用或直接在 WhatsApp 里给 Muse 发消息，而上文新西兰上线资料列的渠道没有 WhatsApp；该文没有说明这一入口在新西兰是否已经可用（[IAB NZ：Muse 新西兰登顶]({{< relref "/docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store" >}})）。
 
 第三方对照的渠道栏落后于这些变化。Toolcolumn 12-11 重核价格后，渠道栏仍写 WhatsApp 只在美国和英国推出（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）；MadRobot 12-07 版的应用栏则写网页、Mac、iPhone、Android、WhatsApp，不限国家（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。
 
@@ -68,11 +70,25 @@ Muse 与 Meta AI 是两个产品。Meta AI 是已经内置在 WhatsApp、Instagr
 
 **WhatsApp 的突出位置引来竞争调查。** 英国 CMA 12-09 依《1998 年竞争法》第二章立案，调查 Meta 是否在让 Muse「readily accessible and prominently placed on WhatsApp」的同时，阻止第三方 AI 智能体经 WhatsApp 触达用户，包括收回部分智能体原有的接入。CMA 称倾向紧急采取临时措施，要求 Meta 在调查期间恢复此前条款；Meta 发言人经路透社回应，称这一逻辑错误地假定 WhatsApp Business API 是这类聊天机器人的关键分发渠道。欧盟委员会也在调查类似问题，并已采取临时措施。是否违法尚无结论（[英国 CMA 立案调查]({{< relref "/docs/muse/sources/media/2026-12-09-uk-cma-whatsapp-rival-agents" >}})）。
 
+**12-14 第三方助手移出 WhatsApp，Muse 是否受影响说法相反。** 截至 12-13 的资料：
+
+| 资料 | 说法 | 依据 |
+| --- | --- | --- |
+| Notebookcheck（12-13） | 自 12-14 起，Instinct 等第三方 AI 助手在美国、印度和多数国家被移出 WhatsApp，欧洲、巴西、土耳其例外；Meta 对 Engadget 表示「通用型 AI 助手不得使用 WhatsApp Business API」。Meta 自家的 Muse 则保留，并引欧盟上线稿称 Muse「可直接在 WhatsApp 里使用」 | Engadget、Meta Newsroom、CMA（[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})） |
+| CNET（12-11 美东下午 5:27，经 museexplained 转述） | Meta 自 12-14 起阻止 AI 智能体访问 WhatsApp，按该报道的说法包括 Meta 自家的 Muse；Meta 发言人的邮件内容是转述，不是直接引语 | [WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}}) |
+| CMA 12-09 新闻稿（经 museexplained 转述） | Meta 11-23 在英国推出 Muse，对数百万 WhatsApp 用户提供突出而直接的访问，同时撤销并禁止若干竞争智能体的访问 | [WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}})、[英国 CMA 立案调查]({{< relref "/docs/muse/sources/media/2026-12-09-uk-cma-whatsapp-rival-agents" >}}) |
+
+museexplained 12-12 没有找到 Meta 关于 12-14 封堵的一手资料；最接近的是 WhatsApp《使用第三方智能体的服务条款》，最后更新于 2026-08-25，文本不含 12 月的公告，并把 Meta AI 与第三方智能体区别对待。作者提出一种「能同时贴合两份文本的假设」：CNET 讲的是使用 WhatsApp Business API 的通用助手，CMA 讲的是 Muse 的突出位置，而 Muse 可能根本不经过这个 API；作者明确标为可能的读法，不是来源所说，并设了 12-14 的核查（[WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}})）。同一篇核查还记录了 Inside AI 12-12 关于 WhatsApp for Android 2.26.48.74 未发布代码的报道，与上文 GSMArena 的爆料指向同一版本号，未获 Meta 确认（[WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}})、[WhatsApp内Muse工具曝光]({{< relref "/docs/muse/sources/media/2026-12-11-gsmarena-whatsapp-tools-leak" >}})）。
+
+推断：Notebookcheck 与 CMA 都把 Muse 写成留在 WhatsApp 里的一方，CNET 的说法目前是孤证；但 12-14 当天实际发生了什么，截至 12-13 的资料不能回答。
+
 ## 实时语音与化身
 
 Connect 大会（09-23）发布了 Muse Realtime Voice 和 Realtime Avatar。Meta 的技术文章给出的指标是：化身输出 25 fps、448×768 竖屏，从用户说完到收到首字节约 870 毫秒；盲测中，评估者对 Runway Characters 的偏好比为 78% 对 22%，对 HeyGen LiveAvatar 为 88% 对 12%（[Muse Realtime Avatar]({{< relref "/docs/muse/sources/official/2026-09-23-bringing-your-muse-to-life" >}})）。这些都是厂商自评。社区作者指出，870 毫秒是化身的数字，不是语音延迟（[打开 Muse 语音模式]({{< relref "/docs/muse/sources/community/2026-11-06-how-to-turn-on-muse-voice-mode" >}})）。
 
-推送经过：10-24 起有用户看到语音功能逐步推送，官方没有公告（[语音悄悄上线]({{< relref "/docs/muse/sources/media/2026-10-25-muse-voice-conversations-rollout" >}})）；11-05 官方宣布在美国的移动端、网页和 Mac 推出，通话中可以随时打断，Muse 一边说话一边在后台处理任务，有「数百种」声音可选，化身有仅语音、并排、全屏三种显示（[语音与表情化身]({{< relref "/docs/muse/sources/official/2026-11-05-give-your-muse-a-voice" >}})）。TechCrunch 称语音向「美国所有人」开放，化身听得见用户但「看不见」（[TechCrunch：语音视频聊天]({{< relref "/docs/muse/sources/media/2026-11-05-muse-video-chat-avatar" >}})）。The Verge 实测觉得响应快，但 Muse 查信息时偶尔会停顿（[The Verge：语音上手]({{< relref "/docs/muse/sources/media/2026-11-05-muse-voice-mode-hands-on" >}})）。社区作者引用 ParseMyApp 11-09 的统计：抽样的近期 Google Play 评论中，约 5% 称自己的账户用不了实时语音（[语音化身设计分析]({{< relref "/docs/muse/sources/community/2026-11-18-voice-avatar-design" >}})）。英国稿称声音里有多种英国口音（[Muse 登陆英国]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})）。日本的情况到 12 月初仍未改变：PC Watch 称 12-05 时应用里已有电话图标，但按下去只得到连接错误，还不能语音对话（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。台湾首波上线也没有实时语音，报道称列在未来规划（[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})）。
+推送经过：10-24 起有用户看到语音功能逐步推送，官方没有公告（[语音悄悄上线]({{< relref "/docs/muse/sources/media/2026-10-25-muse-voice-conversations-rollout" >}})）；11-05 官方宣布在美国的移动端、网页和 Mac 推出，通话中可以随时打断，Muse 一边说话一边在后台处理任务，有「数百种」声音可选，化身有仅语音、并排、全屏三种显示（[语音与表情化身]({{< relref "/docs/muse/sources/official/2026-11-05-give-your-muse-a-voice" >}})）。TechCrunch 称语音向「美国所有人」开放，化身听得见用户但「看不见」（[TechCrunch：语音视频聊天]({{< relref "/docs/muse/sources/media/2026-11-05-muse-video-chat-avatar" >}})）。The Verge 实测觉得响应快，但 Muse 查信息时偶尔会停顿（[The Verge：语音上手]({{< relref "/docs/muse/sources/media/2026-11-05-muse-voice-mode-hands-on" >}})）。社区作者引用 ParseMyApp 11-09 的统计：抽样的近期 Google Play 评论中，约 5% 称自己的账户用不了实时语音（[语音化身设计分析]({{< relref "/docs/muse/sources/community/2026-11-18-voice-avatar-design" >}})）。英国稿称声音里有多种英国口音（[Muse 登陆英国]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})）。日本的情况到 12 月初仍未改变：PC Watch 称 12-05 时应用里已有电话图标，但按下去只得到连接错误，还不能语音对话（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。台湾首波上线也没有实时语音，报道称列在未来规划（[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})）；Coding.Catz 12-10 至 12-11 的实测同样把即时语音列为台湾还没开放（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})），另一位台湾作者只看到输入框里的麦克风，没有使用（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})）。
+
+**日本 12-13 出现日语语音通话。** 日本一位 note 作者称，12-13 夜打开应用时出现语音功能已可用的提示，他用自己的日本账号完成了 2 次日语语音通话；官方仍没有日本开放公告，作者推测是分阶段开放，并补记有报告称 11 月末起部分子账号已经能用，12-13 是报告集中增多的时间。他点聊天右上角的电话图标开始，通话开场的问候会作为消息留在同一聊天里，语音内容也有文字记录；设置里的语音与化身（音声とアバター）一项可以调声线，开启 Live Avatar 和后台会话，实测切到相机应用或息屏时通话不断。作者 12-13 数到的声线目录共 1,098 种，按日语筛选只有 4 种日语专用声线，其余是外语声线读日语；他认为通话版的理解明显弱于聊天版，常听错（[note：Muse Voice 日语实测]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-voice-japanese" >}})）。这是单个账号的实测，与 PC Watch 12-05 的连接错误（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）相隔约一周。香港作者称声音有数百种，可按口音和语气筛选，但「粵語聲線暫時比較少」（[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})）。新西兰行业协会的文章写实时对话可在手机、网页和 Mac 上使用（[IAB NZ：Muse 新西兰登顶]({{< relref "/docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store" >}})）。
 
 用户可以给 Muse 改名、换形象、选声音、定性格，默认形象是毛绒角色 Jolly（[OpenClaw 同源拆解]({{< relref "/docs/muse/sources/community/2026-11-04-muse-openclaw-teardown" >}})、[TechCrunch：语音视频聊天]({{< relref "/docs/muse/sources/media/2026-11-05-muse-video-chat-avatar" >}})）。Wang 宣布了头像跳舞分享，可以把头像发到 Instagram、WhatsApp、Facebook 的 Feed 或 Story（[Muse 头像跳舞分享]({{< relref "/docs/muse/sources/media/2026-11-08-muse-avatar-dance-share" >}})）。
 
@@ -92,7 +108,7 @@ Connect 大会（09-23）发布了 Muse Realtime Voice 和 Realtime Avatar。Met
 - **可以用邮件下指令。** 用户验证一个自己拥有的外部地址后，Muse 会把来自该地址的邮件识别为本人的指令。帮助页同时提醒，任何能访问该账户的人都能借此给 Muse 下指令。Muse 可能拒绝通过邮件处理财务、健康、凭证等敏感话题。
 - **有发送限制。** 发信数量有上限，不能用于批量营销。
 
-Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能更改，只能改发件人姓名；每封邮件发出前会显示收件人、主题和正文，用户不点批准就不发送；未验证的地址发来的邮件不会被当作指令执行（[实测 Muse 邮箱]({{< relref "/docs/muse/sources/community/2026-11-13-muse-mail-hands-on-imafumu" >}})）。
+Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能更改，只能改发件人姓名；每封邮件发出前会显示收件人、主题和正文，用户不点批准就不发送；未验证的地址发来的邮件不会被当作指令执行（[实测 Muse 邮箱]({{< relref "/docs/muse/sources/community/2026-11-13-muse-mail-hands-on-imafumu" >}})）。12 月港台的个人实测：香港作者称免费版也能建 @muse.ai 地址，地址「一經建立改唔到」，显示名称随时可改；他把它当作「防火牆」，不授权整个收件箱，只把需要处理的邮件手动转寄过去，验证常用邮箱后可以直接寄信交办任务（[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})）。台湾一位作者在连接器列表里看到 Muse Mail，没有点开（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})）。
 
 一位中文用户自述把邮件当作工作流程的触发器：助理定时扫他的邮件，看到客户填表后发来的通知，就去表单里找规格、在表格里填订单，按公司模板填 2 份文档发给他，再写邮件给供应商发货（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})）。作者把 Muse 和 Instinct 放在一起说，称两者「有自己的邮箱」，没有说明这个流程用的是哪一款、扫的是 Muse Mail 还是已连接的个人邮箱，也没有提到发信前是否逐封批准。这是单个用户的叙述，没有截图或日期。
 
@@ -146,7 +162,9 @@ Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能�
 - Instagram 私信入口的官方公告原文，以及上线后的实测。
 - Chrome 扩展的官方帮助页；Threads 集成是否上线。
 - 巴西等新市场能否用 WhatsApp；英国商家退出 AI 来电的途径；Confidential VM 下语音、电话、邮件的恢复时间。
-- 12 月新市场的渠道没有统一的官方对照：韩国、新西兰、台湾、香港能否用 WhatsApp，Muse Mail 和 Chrome 扩展在这些地区是否开放；日本、台湾实时语音何时推出。
+- 12 月新市场的渠道没有统一的官方对照：韩国、新西兰、香港能否用 WhatsApp（台湾已有个人实测称设置里可接 WhatsApp，仍无官方说明），Muse Mail 和 Chrome 扩展在这些地区是否开放；台湾实时语音何时推出；日本 12-13 起的日语语音是否全面开放，官方有无公告。
+- Mac 应用在比利时等欧盟国家被地区锁定的范围与原因。
+- 12-14 当天 Muse 在 WhatsApp 上是否受影响；Meta 关于第三方助手移出的一手公告。
 - Messenger、Facebook 入口的 Meta 一手说明：入口位置、国家名单、与 Muse 应用的对话和记忆如何同步。
 - WhatsApp 新工具（代发消息、建群、批量删媒体等）是否上线，代发时如何向对方标明是智能体；CMA 是否采取临时措施，以及对 Muse 在 WhatsApp 上的位置有何影响。
 
@@ -181,6 +199,8 @@ Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能�
 - [三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})：日本 12-05 语音仍连接错误
 - [Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})、[Muse 平台守卫战]({{< relref "/docs/industry/sources/media/2026-12-10-muse-platform-guard-wars" >}})：韩国、台湾不能代拨电话
 - [WIRED Charm 评测]({{< relref "/docs/muse/sources/media/2026-12-10-wired-muse-charm-review" >}})：Charm 没有 iMessage 集成
+- [WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})：WhatsApp 12-14 移出第三方助手，Muse 保留
+- [IAB NZ：Muse 新西兰登顶]({{< relref "/docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store" >}})：新西兰行业协会文章中的 WhatsApp、语音与 Spaces
 
 **社区**
 
@@ -199,3 +219,9 @@ Qiita 的作者实测确认：地址 handle 为 3 到 32 位，确定后不能�
 - [Muse 多地扩张汇总]({{< relref "/docs/muse/sources/community/2026-12-10-muse-korea-nz-hk-gulf-europe" >}})、[Muse 登陆新西兰]({{< relref "/docs/muse/sources/community/2026-12-10-muse-new-zealand" >}})：海湾、新西兰的入口
 - [Charm 五项承诺核查]({{< relref "/docs/muse/sources/community/2026-12-09-promise-ledger-charm-five-rows" >}})：Charm 的销售渠道顺序
 - [七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})：第三方对照的渠道栏
+- [WhatsApp封堵说法冲突]({{< relref "/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict" >}})：12-14 WhatsApp 封堵是否包括 Muse 的说法冲突核查
+- [note：Muse Voice 日语实测]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-voice-japanese" >}})：日本 12-13 日语语音通话实测与声线目录
+- [台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})、[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})：台湾的登录方式、讯息管道与可用入口
+- [香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})：香港的副聊天室、@muse.ai 信箱与声线
+- [Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})：日本的侧边聊天、空间与可对话的三处
+- [Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})：比利时 Mac 应用地区锁定
