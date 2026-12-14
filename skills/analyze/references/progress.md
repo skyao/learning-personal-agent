@@ -42,6 +42,8 @@
 
 **2026-12-14 Muse 增量**：`--new` 17 篇（muse 11 篇、industry 6 篇，collectedAt 均为 12-13，其中 5 篇待翻译只转述），已引用资料无重收。2 组 Sonnet 提取（263 条），4 个 general-purpose 子 agent 各改 3 页折叠稿，主对话改总览，13 页全改，形态未变按增量处理。主要新内容：台湾、香港、日本、比利时的社区实测（定时任务准时，但有未经要求改写台账、往 Vinted 购物车放 22 块手表、播客疑似编造；比利时 Mac 应用锁区；日本 12-13 出现日语 Muse Voice）；12-14 WhatsApp 下线第三方通用助手时 Muse 是否保留，Notebookcheck 与 CNET（经 MuseExplained 转引）说法相反，并列；付费下载与补贴分析（约 2240 万次买来的安装、每次下载应用内收入约 9 美分）；关训练开关是否作用于此前互动，帮助页与台湾实测说法相反。「」检查（新增行 273 条）查出 7 处不是原文：繁体原文写成简体 2 处、自加引号的概括与待翻译资料的转述 5 处，已改。`--new` 为 0。资料页问题 1 条。推送前 fetch 时，另一会话已把这 5 篇待翻译资料和 PSIVal 评测翻译入库；随即派 1 个子 agent 对照译文补核约 106 处引用，改 34 处（其中实质错误 14 处，如 Tech Audit 的 PayPal 未扣款被写成因限额所致、Target 上的 Google 异常流量检查被写成发生在 Google、IAB NZ 无「免费榜」字样、note「主号」误作「主文」），删去 10 处待翻译说明。同日按用户要求补收 CNET 12-11 原文与 Bloomberg 12-09 报道（经 Deccan Chronicle 转载，Meta 称「Muse 不使用 WhatsApp 的 Business API」），译文入库后改交互渠道页与总览：CNET「包括 Muse」只是记者叙述、文中发言人引语未提 Muse，与 Meta 表态相反，页面判为可能有误，但注明 Meta 表态是回应 CMA、不是针对 12-14 的公告，当天实况仍无资料。
 
+**2026-12-14 Claude Duet 增量**：`--new` 5 篇（duet 5 篇：XDA 多日实测、Medium 第二日实测、Medium 登录与自建 MCP、Medium 与常开 Claude Code 机器的成本对照、Moksa 台湾 Mac 版实测，collectedAt 均为 12-13），已引用资料无 12-13 之后的重收。1 个 Sonnet 子 agent 提取（125 条），主对话用「旧文本恰好出现一次」的脚本给 10 个主题页各加一节或一组表行（审批分层实测与官方一致、Team 卡片注明组织规定；云端环境闲置后清空、浏览器登录不保存；自建 MCP 与逐工具「需要核准」；Pro 用户一天约耗 100 美元推广额度、台湾 Team 账号 Duet 只占周额度 3%；XDA 的会议冲突提醒；Mac 版繁体中文界面），总览只改计数（63 篇）与「约五十五份」实测。另派 1 个 Sonnet 子 agent 对照新入库的译文补核 12-13 时据日文原文或收录摘要写的两篇（業務システム.com 四款中小企业实测、innovaTopia 两日实测），约 47 处：改 innovaTopia 5 点定期执行一处（「5 点整开始」是 Duet 自述）、去掉一处规则日期、「读出约定事项」改为「复述既定规则」，删 8 处待翻译说明。子 agent 照译文把「未下单品的电镀费发票」改成「交货前货品」，主对话查原文「受注前の品」是接单前的货品，改回「尚未接单货品」，译文问题记入资料页问题表。新增行「」检查只有 1 处繁体原文写成简体，已改。形态未变，按增量处理。`--new` 为 0。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
@@ -610,3 +612,4 @@
 | 2026-12-13 | /docs/grok-bot/sources/official/2026-11-05-docs-inference-hooks | 11-28 重收后正文已无 `user-computer`、`user-phone`、`user-device` 工具分类，dateNote 未记这项删改 | |
 | 2026-12-14 | /docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google | publisher 为 Sources（Alex Heath 的新闻通讯与播客），内容是记者主持的访谈，归在 community 可商榷；tags 含「概念与演进」，节选正文无对应内容 | 2026-12-14 用户决定：保留 community（source-types.md 把 Newsletter、播客归 community）；去掉「概念与演进」标签 |
 | 2026-12-14 | /docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store | 摘要「实时语音在移动、网页与 Mac 可用，眼镜端即将推出」读来像语音即将上眼镜；原文是 Muse 本身在 AI 眼镜上的访问「coming soon」，与语音无关 | |
+| 2026-12-14 | /docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test | 译文两处把原文「受注前の品のめっき代が入った請求書」译成「交货前货品的电镀费」，原文是接单前（尚未接单）的货品，应改译 | |
