@@ -12,7 +12,7 @@ description: >
 
 - 官方称每个智能体有「自己的电脑」，Cue 与 Manus 构建在同一套基础设施上。规格、休眠与回收规则官方都没有写。据 Rank Agents 转述帮助中心，云沙箱数据在最后一次活动后，免费版最多保留 7 天，付费版最多 21 天（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 - 环境报告有两份，配置不同：xiangxiang103 是 8 核、15.6 GiB 内存、54 GB 磁盘，出口 IP 在孟加拉国；念洲是 4 个物理 CPU（8 个逻辑 CPU）、16G 内存、40G 硬盘，有 root 权限。另有一份是转述。「每个人分到的机器不一样」。
-- 「每个智能体一台电脑」有反例：念洲称各智能体的邮箱和电话是分开的，「但，电脑确实共用一台」，与发布文和设置页的说法不一致。
+- 每个智能体一台电脑的说法有反例：念洲称各智能体的邮箱和电话是分开的，「但，电脑确实共用一台」，与发布文和设置页的说法不一致。
 - 用户能看智能体的电脑画面，能进终端、文件夹和已打开的浏览器，智能体卡住时可以请用户接管浏览器；关掉应用后它继续运行，多份实测都证实了这一点。
 - 能力分化明显：靠后台命令行完成的任务又快又稳（整理 Excel 约 5 分钟，克隆仓库并渲染约 3 分钟），需要点网页的任务慢且容易卡，念洲的结论是「操作电脑这事儿基本不可用」。
 - 出口 IP 落在非主要西方国家的反馈都是转述，影响本地服务的注册和短信验证。
@@ -21,7 +21,7 @@ description: >
 
 发布文写明，Cue 中每个智能体都有自己的电子邮件、电话号码、钱包和电脑，能「在自己的机器上把一项任务做完」；Cue「构建在与 Manus 相同的基础设施之上」（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。应用商店介绍也把「专属电脑」列为每个 Cue 的四项身份之一（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})）。据 cellcog.ai 的引用，Google Play 10-08 版的介绍在这句前写着「Depending on availability」，11-04 版已删去（见 [Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}}) 的日期说明）。
 
-xiangxiang103 实测新建的智能体开箱即有邮箱和电脑，电话和钱包默认关闭（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。中金、鸿煊等行业资料重述了「每个 Agent 拥有邮箱、电话、钱包和电脑」的官方说法，没有新的信息（[中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。
+xiangxiang103 实测新建的智能体开箱即有邮箱和电脑，电话和钱包默认关闭（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。中金、鸿煊等行业资料重述了「每个Agent拥有邮箱、电话、钱包和电脑」的官方说法，没有新的信息（[中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。
 
 ## 实测到的环境：Ubuntu 虚拟机，配置因人而异
 
@@ -43,13 +43,13 @@ Datawhale 转述用户反馈：重启容器会换「住宅」IP，有人连试�
 
 xiangxiang103 实测中，智能体用 @bot.cue.im 邮箱和云电脑注册的 Claude 账号约 22 分钟后因「可疑信号」被暂停，作者推测与机器人邮箱域名、机房 IP 和自动化操作有关（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})），见[实际效果与可靠性](../reliability/)。
 
-推断：出口 IP 不在用户所在地区，对美国本地生活服务（Cue 官网示例的主要场景）和风控严格的平台都是障碍。这与「给智能体独立身份」的路线有关：智能体以自己的身份、从自己的机器出发办事，平台看到的是一个陌生账号加一个异地 IP。
+推断：出口 IP 不在用户所在地区，对美国本地生活服务（Cue 官网示例的主要场景）和风控严格的平台都是障碍。这与给智能体独立身份的路线有关：智能体以自己的身份、从自己的机器出发办事，平台看到的是一个陌生账号加一个异地 IP。
 
 ## 配置仍不统一，是否共用一台说法不一
 
 念洲 9-29 实测的是一台 Ubuntu 服务器：Intel Xeon，4 个物理 CPU（8 个逻辑 CPU），16G 内存，40G 硬盘，有 root 权限；远程桌面「卡的不行」，作者推测服务器在国外（[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})）。他对比称 Muse 是 2 CPU、8G 内存，硬盘 100G（同上）。这与 xiangxiang103 的 8 核、15.6 GiB、54 GB 又不一样（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})），印证了配置因人而异。
 
-念洲还写到，各智能体有各自的邮箱和电话，「但，电脑确实共用一台」（[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})）。这与发布文「每个智能体都有自己的电脑」（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）不一致；innovaTopia 11-27 看到的设置页也写着「每个 Agent 都有自己的专用电脑」（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。资料不足以判断这是早期实现、账号差异，还是作者的理解有误。
+念洲还写到，各智能体有各自的邮箱和电话，「但，电脑确实共用一台」（[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})）。这与发布文所说每个智能体都有自己的电脑（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）不一致；innovaTopia 11-27 看到的设置页也写着「每个 Agent 都有自己的专用电脑」（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。资料不足以判断这是早期实现、账号差异，还是作者的理解有误。
 
 Rank Agents 据官方文档转述：任务在隔离的云虚拟机里运行，关掉设备后继续；机器托管在哪里没有说明，政策称 Manus 总部在新加坡，数据可能传到美国或其他国家；Cue 是封闭的托管服务，不能自托管（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。11-27 的 Windows 版还可以把用户自己的电脑登记为「本地电脑」，见[设备]({{< relref "/docs/manus-cue/analysis/devices" >}})。
 

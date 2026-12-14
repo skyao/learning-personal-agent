@@ -13,9 +13,9 @@ description: >
 - Cue 的数据规则就是 Manus 的通用政策。隐私政策和服务条款都是 2026-09-28 版，Cue 与 Manus 共用同一个账号和数据，「你无法只删除 Cue」（Rank Agents 据帮助中心，[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 - 训练：可用去标识化数据改进自己的模型，条款禁止第三方 AI 提供商拿这些数据训练通用模型（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})、[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})）。Rank Agents 11 月没有找到个人账号的书面退出方式；Cue 的数据与隐私帮助页（11-18 修改）写明退出权取决于所在司法辖区，要通过隐私联系邮箱明确提出，发出请求不等于已经生效（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})）。
 - Memory 是账号级共享的：帮助页提醒不要以为一个智能体记住的事对同账号的其他智能体不可见，删除文件、对话或智能体数据时，要问清是否连带 Memory（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})，见[记忆与上下文]({{< relref "/docs/manus-cue/analysis/memory" >}})）。
-- 广告：innovaTopia 11-27 的账号上，「关于 Cue 的广告」默认开启，开启后会与营销方共享个人信息（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。政策列出的数据共享对象很宽，包括营销与衡量供应商和未来的买家（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
+- 广告：innovaTopia 11-27 的账号上，「与 Cue 相关的广告」默认开启，开启后会与营销方共享个人信息（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。政策列出的数据共享对象很宽，包括营销与衡量供应商和未来的买家（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 - 保存：账号删除后 30 天内清除，有例外；云沙箱数据在最后一次活动后，免费版最多保留 7 天，付费版最多 21 天（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
-- 通话对象、邮件收件人这些第三方的信息怎么处理，条款里只有「禁止未经授权录音」等使用限制，资料没有讨论对方是否需要知情或同意（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。Rank Agents 的编辑在 10-24 撤回了对 Cue 的推荐，理由是数据由谁、在什么规则下访问不清楚（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
+- 通话对象、邮件收件人这些第三方的信息怎么处理，条款里只有禁止未经授权的录音等使用限制，资料没有讨论对方是否需要知情或同意（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。Rank Agents 的编辑在 10-24 撤回了对 Cue 的推荐，理由是数据由谁、在什么规则下访问不清楚（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 
 ## 没有 Cue 专属的条款
 
@@ -43,7 +43,7 @@ Rank Agents 列出政策覆盖的数据，有几类是 Cue 的独立身份带来
 
 政策写明的共享对象包括 Manus 的母公司和关联公司、服务商、AI 提供商、Stripe、RevenueCat、商家、营销与衡量供应商、主管部门，以及未来的收购方；定向广告可以在设置里退出。Rank Agents 还注意到，政策的加州一节仍拿推广 Meta 产品做例子（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 
-innovaTopia 在自己的设置里看到「关于 Cue 的广告」一项，默认是开的。说明写着，开启后会与营销方共享收集到的个人信息，并可能在其他应用和网站上投放 Cue 的广告。作者建议介意的人一开始就关掉（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。
+innovaTopia 在自己的设置里看到「与 Cue 相关的广告」一项，默认是开的。说明写着，开启后会与营销方共享收集到的个人信息，并可能在其他应用和网站上投放 Cue 的广告。作者建议介意的人一开始就关掉（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。
 
 ## 删除与保存期限
 
@@ -58,11 +58,11 @@ innovaTopia 在自己的设置里看到「关于 Cue 的广告」一项，默认
 
 数据与隐私帮助页补充：删除选定内容与删除整个账号是两回事，删前先保存要留的文件；权利请求包括访问、更正、删除、副本或转移、限制或反对、撤回同意，尽量用 Cue 账号的邮箱发到 privacy@manus.im，可能需要验证身份，请求里不要附密码和验证码；删除后可能有保留例外（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})）。12-05 起应用商店介绍里的隐私政策与使用条款链接由 manus.im 改为 cue.im（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})），隐私联系邮箱仍是 manus.im 域名（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})）。
 
-沙箱只保留 7 天或 21 天，与运行环境页记录的「关掉应用后仍在运行」并不冲突：保留期从最后一次活动算起（见[运行环境]({{< relref "/docs/manus-cue/analysis/runtime" >}})）。
+沙箱只保留 7 天或 21 天，与运行环境页记录的关掉应用后仍在运行并不冲突：保留期从最后一次活动算起（见[运行环境]({{< relref "/docs/manus-cue/analysis/runtime" >}})）。
 
 ## 所有权变更带来的不确定
 
-Rank Agents 把 Manus 的所有权变化当作隐私问题来看：Meta 在 2025-12 宣布收购，中国监管在 2026-04 下令撤销，Manus 在 8-11 宣布回归独立，之后删除了 2025-12-29 起为部分用户生成的数据（据 CNBC 和 Manus 致用户信，[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。Muse 替代品对照据路透社记载了同一次删除（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。编辑在 10-24 撤回了推荐，理由是「谁能访问我的数据、在什么规则下」说不清，并强调这是「个人的风险评估，不是滥用的证据」（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
+Rank Agents 把 Manus 的所有权变化当作隐私问题来看：Meta 在 2025-12 宣布收购，中国监管在 2026-04 下令撤销，Manus 在 8-11 宣布回归独立，之后删除了 2025-12-29 起为部分用户生成的数据（据 CNBC 和 Manus 致用户信，[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。Muse 替代品对照据路透社记载了同一次删除（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。编辑在 10-24 撤回了推荐，理由是「谁能访问我的数据、在什么规则之下访问」说不清，并强调这是「个人的风险评估，不是滥用的证据」（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 
 条款还有几处与用户权益有关：适用新加坡法律；美国用户须接受仲裁，30 天内寄挂号信可以退出；Manus 的责任上限是问题发生前三个月内用户付过的钱；费用一般不退。年龄口径不一：条款称不面向 18 岁以下，App Store 标 13+，Google Play 标 Everyone（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）；12-11 的注册帮助页写明须达到所在地法定成年年龄且至少年满 18 岁（[帮助：注册无需邀请码]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-sign-up-sign-in" >}})）。
 

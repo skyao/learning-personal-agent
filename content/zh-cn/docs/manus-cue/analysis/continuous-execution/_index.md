@@ -26,11 +26,11 @@ Manus 本体的 Automations 可以由新邮件、广告数据变化、日历事�
 
 发布文称智能体能在用户设定的预算内付款、在自己的机器上完成任务，并「替你接听电话，并在 Cue 里给你留下一份摘要」（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})）。xiangxiang103 确认关掉应用后智能体仍在运行（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。
 
-xiangxiang103 的智能体在 2:51 主动发来一条消息，转告 Claude 账号被封的邮件，并提出帮忙写申诉；作者认为这正是智能体自带邮箱「能替你盯住通知」的用处（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。官网示例中电话的用法是：用户在飞机上或倒时差时来电由智能体接，问清来意，急事推送到用户的 Slack，诊所回电的信息记入日历（同上，转述官网示例）。电话代接没有实测记录。
+xiangxiang103 的智能体在 2:51 主动发来一条消息，转告 Claude 账号被封的邮件，并提出帮忙写申诉；作者认为这正是智能体自带邮箱「能替你盯住那些你不会去看的通知」的用处（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。官网示例中电话的用法是：用户在飞机上或倒时差时来电由智能体接，问清来意，急事推送到用户的 Slack，诊所回电的信息记入日历（同上，转述官网示例）。电话代接没有实测记录。
 
 ## 蹲守：实测中最有价值的用法
 
-xiangxiang103 统计官网六十多个示例，「一大半都在干‘蹲守’这件事」：盯价格、盯放票、盯空位（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。他的蹲机票实测过程：
+xiangxiang103 统计官网六十多个示例，「一大半都在干”蹲守”这件事」：盯价格、盯放票、盯空位（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。他的蹲机票实测过程：
 
 1. 第一次说要盯机票，智能体回答「明白，我先安排跟踪」，查任务列表才发现「其实什么都没安排」。
 2. 再次交代后，智能体追问三轮；它自己写的日期选项算错一天，又回头问；「一个成人」是它自己默认、没有问过的。
@@ -48,7 +48,7 @@ Simon聊AI 实测：给智能体的邮箱发信或回信，会唤醒它去办事
 
 ## 建任务环节的问题仍在
 
-继 xiangxiang103 的「说安排了却没建」之后，又有两份实测发现了类似问题：
+继 xiangxiang103 报告的「任务其实没建」之后，又有两份实测发现了类似问题：
 
 - **日期错误**：Simon聊AI 建的定时任务，对话卡片上写的是当天，到点没跑，详情里的日期成了一年后。他建议建好后进详情核对年月日和时区，再点「试运行」验证（实测四分钟出结果）；一次性任务跑完会自动变成「已暂停」（[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})）。
 - **日程冲突**：奇点研究社预埋了日程冲突，Cue 没有主动发现，人工反复提醒后才学会分辨（[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）。

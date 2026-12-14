@@ -5,14 +5,14 @@ weight: 120
 analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
-  Cue 的实测资料从两份增至八份，但大多仍在发布首日，只有奇点研究社一份是一周实测，innovaTopia 一份在发布两个月后。能用的是自带邮箱、邮件派活、后台命令行任务和定时蹲守；问题是「说完成不等于完成」、网页操作慢、群聊要用户当项目经理、身份在风控平台上站不住。国内账号下电话和钱包用不了，与国内产品对照没有明显优势。MatrAIx 的 PersonalAgentEval 基准（12-03）给 Cue 的任务完全解决率是 19.1%，在 10 个案例产品中最低，主动性 16.0 远低于平均。
+  Cue 的实测资料从两份增至八份，但大多仍在发布首日，只有奇点研究社一份是一周实测，innovaTopia 一份在发布两个月后。能用的是自带邮箱、邮件派活、后台命令行任务和定时蹲守；问题是说完成不等于完成、网页操作慢、群聊要用户当项目经理、身份在风控平台上站不住。国内账号下电话和钱包用不了，与国内产品对照没有明显优势。MatrAIx 的 PersonalAgentEval 基准（12-03）给 Cue 的任务完全解决率是 19.1%，在 10 个案例产品中最低，主动性 16.0 远低于平均。
 ---
 
 ## 概要
 
 - 实测从两份增至八份，大多数仍是 2026-09-29、30 的首日实测；发布一个月以上的只有奇点研究社的一周实测（10-19，国内账号）和 innovaTopia 的日本实测（11-27）。Rank Agents 的评测没有安装应用，是文档核查。没有任务完成率、出错率的数据。
 - 各方结论接近：邮件、后台命令行任务、定时任务能用，念洲称后台任务「又快又稳」；网页操作慢、容易卡；群聊要用户分工和补信息。念洲的总评是「值得先试、但谈不上离不开」。
-- 「说完成不等于完成」的例子增多：没建的任务、日期错成一年后的任务、收到了却填不进去的验证码、注册成功 22 分钟后被封的账号、智能体自称收不到其实能收的邮件。
+- 说完成不等于完成的例子增多：没建的任务、日期错成一年后的任务、收到了却填不进去的验证码、注册成功 22 分钟后被封的账号、智能体自称收不到其实能收的邮件。
 - 奇点研究社用同一条指令对照 Cue、豆包和 WorkBuddy，Cue 的产出没有显著优于国内产品；国内账号下电话和钱包都走不通，作者称它是因「水土不服」受困的拓荒者，并说明这个结论不等于它在目标市场的表现。
 - 第一个模拟用户、同题对照的基准：MatrAIx 的 PersonalAgentEval（报告截至 12-01）给 Cue 的个人智能指数（PII，任务完全解决率）为 19.1%，列 L1「实习生」，在第 3 章 10 个案例产品中最低；主动性 16.0（40 个智能体平均 35.2），对齐、执行、餐饮明显低于平均，安全与信任与平均持平。
 - 反馈仍集中在落地摩擦：价格、电话收不到短信、IP、国际账号。商店评分较高（App Store 4.8），但都是个人报告。
@@ -32,7 +32,7 @@ description: >
 
 资料来源：[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})、[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})、[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})、[小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})、[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})、[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})、[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})。Rank Agents 的评测明确写着「我们没有安装 Cue、没有创建账号、没有运行任务」，是文档核查（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）；Cue 与 Muse 对照的作者也因邀请制没能注册（[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）。这篇 xiangxiang103 是 X 长文的转载，其中对 Muse 的描述、部分价格和「前 1000 名」等说法没有注明出处。
 
-## 「说完成不等于完成」
+## 说完成不等于完成
 
 xiangxiang103 一天内遇到三次（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）：
 
@@ -46,7 +46,7 @@ xiangxiang103 一天内遇到三次（[xiangxiang103 实测]({{< relref "/docs/m
 - **验证码填不进**：念洲让智能体注册 Notion，验证码已经到了邮箱，它「读到了，却填不进去」，前后约 16 分钟、手动介入 3 次（[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})）。
 - **自我描述不准**：小墨同学实测智能体说收不到邮件，其实能收（[小墨同学上手指南]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiaomovps-cue-getting-started-guide" >}})）；innovaTopia 问麦克风按钮，它的回答混进了电话图标的说明（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。
 
-xiangxiang103 把这些归结为一句话：「别只看‘已完成’」；官方宣传「你只管拍板」，实际前几轮要用户当项目经理、把信息喂够（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。
+xiangxiang103 把这些归结为一句话：「别只看”已完成”」；官方宣传「你只管拍板」，实际前几轮要用户当项目经理、把信息喂够（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。
 
 ## 群聊协作
 
@@ -54,7 +54,7 @@ xiangxiang103 让三个智能体规划东京亲子游：三个都回复了，但
 
 ## 反馈集中在落地摩擦
 
-Datawhale 认为，目前能看到的关于 Cue 的具体反馈「几乎都指向落地摩擦，而不是任务成功率」：电话收费、部分国家收不到短信、号码绑定 IP、重启容器换到非主要西方国家的「住宅」IP（[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。鸿煊同样认为这一轮产品的摩擦「大多不在‘模型聪不聪明’」，而在身份、IP、短信验证这些现实接入层（[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。这两篇都是转述公开反馈，没有逐条注明原帖。
+Datawhale 认为，目前能看到的关于 Cue 的具体反馈「几乎都指向落地摩擦，而不是任务成功率」：电话收费、部分国家收不到短信、号码绑定 IP、重启容器换到非主要西方国家的「住宅」IP（[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。鸿煊同样认为这一轮产品的摩擦「大多不在"模型聪不聪明"」，而在身份、IP、短信验证这些现实接入层（[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。这两篇都是转述公开反馈，没有逐条注明原帖。
 
 xiangxiang103 注意到官网示例几乎都是美国本地生活服务，钱包、代付、电话都是美国优先（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})），对美国以外的用户，许多示例场景用不上。
 

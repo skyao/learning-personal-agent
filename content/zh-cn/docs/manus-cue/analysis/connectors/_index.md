@@ -52,13 +52,13 @@ Parallel 12-10 发布面向个人智能体的结构化搜索，Cue 是文中 Pla
 
 Rank Agents 引 Manus API v2 的文档，称在 Cue 里创建的智能体也可以经 Manus API 联系到，适合想从其他软件给智能体发任务的人（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。据 Muse 替代品对照整理，Manus 的公开 REST API v2 覆盖任务、项目、文件、webhook、技能、连接器、自定义智能体，每个 API 密钥都有账户的完整访问权限（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。这篇对照没有提到 Cue 能否通过它使用。
 
-Rank Agents 的编辑还报告 Cue 支持 MCP 服务器，但这是他个人的观察，「Manus 公开页面没有针对 Cue 具体确认 MCP」（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
+Rank Agents 的编辑还报告 Cue 支持 MCP 服务器，但这是他个人的观察，「Manus 的公开页面没有针对 Cue 具体确认 MCP」（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。
 
 ## 生态策略
 
 肖弘称「海外的生态开放，很容易就能做出不错的体验」，并在准备国内版本、希望与各方合作（据[财经涂鸦]({{< relref "/docs/manus-cue/sources/media/2026-09-29-caijingtuya-xiaohong-on-cue" >}})转述）。中金把 Cue 与 Instinct 归为「独立型助手」，认为其服务和工具调用受平台授权限制，外部模型、账户连接、电话与浏览器执行会产生持续费用（[中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。潮涌认为平台开始反抗（亚马逊封禁 Muse 购物、Manus 被监管拦下），靠模拟用户操作的路线面临平台关系风险（[潮涌]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。奇点研究社在国内实测时发现，要跑通多智能体协同，得配置海外应用的接口并保持网络稳定；家长群、工作群、QQ、微信这些国内信息流「Cue目前都接不进去」（[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）。
 
-推断：Cue 的连接器清单偏向通用办公与电商工具，与官网偏美国生活服务的示例并不完全对应；它对生活服务的覆盖更可能依靠智能体用自己的身份上网和打电话，而不是依靠连接器。这使它少受「平台是否开放接口」的限制，但更容易遇到注册风控和 IP 问题（见[运行环境](../runtime/)）。
+推断：Cue 的连接器清单偏向通用办公与电商工具，与官网偏美国生活服务的示例并不完全对应；它对生活服务的覆盖更可能依靠智能体用自己的身份上网和打电话，而不是依靠连接器。这使它少受平台是否开放接口的限制，但更容易遇到注册风控和 IP 问题（见[运行环境](../runtime/)）。
 
 ## 资料缺口
 

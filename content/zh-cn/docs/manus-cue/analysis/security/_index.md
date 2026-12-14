@@ -12,7 +12,7 @@ description: >
 
 - 付款的三条承诺有两份实测截图为证：每一笔开销都要用户批准；Cue 不保存真实的支付信息；Cue 只负责支付，订单、交付、退款由商家管理。发布文另说付款在用户设定的预算内。
 - 钱包帮助页（12-01）：在桌面版 Wallet 添加银行卡或连接 Link，再为某个智能体授权使用其中的支付方式；批准前核对商家、商品、总额和支付方式；消息里说的预算不能代替核对付款请求。帮助页没有给出具体的限额设置项。
-- 除付款外，审批规则「由你自己设定」，但没有设置开关，靠在指令或对话里写清边界。Simon聊AI 的提醒是「指令里的要求不能代替权限设置」。
+- 除付款外，审批规则「是你自己设定的」，但没有设置开关，靠在指令或对话里写清边界。Simon聊AI 的提醒是「指令里的要求不能代替权限设置」。
 - 实测中智能体会在关键处停下：付款前、条款同意处、PayPay 转账前，验证码填不进时请用户接管浏览器。但 innovaTopia 发现它对自己界面的说明并不总是正确。
 - 条款把风险留给用户：撤销许可不撤销已完成的操作，他人可能把智能体的行为视为用户的行为，已批准的订单由用户负责（据 Rank Agents 转述）。
 - 安全事件：Salt Labs 2026-10-01 公布，Manus 平台曾因恶意邮件中的间接提示注入导致代码执行，已修复。这是 Manus 平台的问题，资料库中仍没有针对 Cue 本身的漏洞报道，也没有官方安全说明。
@@ -33,7 +33,7 @@ Cue 帮助中心的钱包页（12-01 修改）把流程写得更细（[帮助：
 
 ## 其他动作：靠对话立规矩
 
-xiangxiang103 转述官网常见问题：智能体何时需要批准「是你自己设定的」，遇到需要拍板的事会带回来（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。他实测给智能体立了规矩（职责、汇报格式、付款前确认、单笔上限），智能体回复把职责和执行边界记下，之后发邮件前先给草稿确认；但设置菜单里「没有单独的‘审批规则’开关」（同上）。作者建议第一天就把付款、下单、改预约、对外发邮件设为先问用户。
+xiangxiang103 转述官网常见问题：智能体何时需要批准「是你自己设定的」，遇到需要拍板的事会带回来（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。他实测给智能体立了规矩（职责、汇报格式、付款前确认、单笔上限），智能体回复把职责和执行边界记下，之后发邮件前先给草稿确认；但设置菜单里「没有单独的”审批规则”开关」（同上）。作者建议第一天就把付款、下单、改预约、对外发邮件设为先问用户。
 
 在代注册 Claude 的实测中，智能体走到年龄确认和条款同意处停下来问作者，没有替人勾选（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。
 
@@ -49,11 +49,11 @@ xiangxiang103 转述官网常见问题：智能体何时需要批准「是你自
 
 ## 独立身份的安全含义
 
-xiangxiang103 认为，只有给智能体独立身份才能避免交出用户自己的账号密码；他把 Cue 与 Muse 对比：Muse 用用户的账号、看不到密码，发邮件付款前要用户点头，Cue 用智能体自己的身份（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。Datawhale 认为独立邮箱、电话或支付让外部系统能区分行动身份，已发出的信和付出的钱应可审计，但独立身份「并不等于办事一定可靠」（[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。阿言er 强调拥有钱包「也不能被写成可以不经授权任意花钱」（[阿言er]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。鸿煊把「平台会不会封、出错能否撤销」列为这条路线需要核查的问题（[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。
+xiangxiang103 认为，只有给智能体独立身份才能避免交出用户自己的账号密码；他把 Cue 与 Muse 对比：Muse 用用户的账号、看不到密码，发邮件付款前要用户点头，Cue 用智能体自己的身份（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。Datawhale 认为独立邮箱、电话或支付让外部系统能区分行动身份，已发出的信和付出的钱应可审计，但独立身份「并不等于办事一定可靠」（[Datawhale]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）。阿言er 强调拥有钱包「也不能被写成可以不经授权任意花钱」（[阿言er]({{< relref "/docs/industry/sources/community/2026-11-08-ayaner-product-to-architecture" >}})）。鸿煊把「平台会不会封、出错能不能撤销」列为这条路线需要核查的问题（[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。
 
 12 月的两篇横向调研给了同样的判断：Bingqiang Zhou 把 Cue 列为「身份优先」路线最激进的代表，智能体要自己注册、自己收验证码、自己承担风控，「代价是生态不认这个“新身份”」（[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})）；Daisuke Masuda 的十款对照认为独立的消息身份与支付能力「会放大冒充、误支付与钓鱼的影响」，并注明 Cue 专属的隔离与留存机制未公开（[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})）。PersonalAgentEval 给 Cue 的「安全与信任」分项 73.0，与 40 个智能体的平均 72.9 持平（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})，见[实际效果与可靠性](../reliability/)）。
 
-实测中的两面：邮件页脚写明「Sent on behalf of 用户名」，对方知道是 AI 代发（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})，见[交互渠道](../channels/)）；用 @bot.cue.im 邮箱和云电脑注册的 Claude 账号约 22 分钟后因「可疑信号」被暂停（同上，见[实际效果与可靠性](../reliability/)）。
+实测中的两面：邮件页脚写明「Sent on behalf of 你的名字」，对方知道是 AI 代发（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})，见[交互渠道](../channels/)）；用 @bot.cue.im 邮箱和云电脑注册的 Claude 账号约 22 分钟后因「可疑信号」被暂停（同上，见[实际效果与可靠性](../reliability/)）。
 
 ## 企业视角：没有登记、没有担保人的身份
 

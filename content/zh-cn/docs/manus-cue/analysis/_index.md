@@ -27,19 +27,19 @@ Cue 与 Manus 本体既分又合。分开的是应用、域名（cue.im）、技
 
 张涛在 Founder Park 的对话中称，Cue 原本放在 Manus 里，发布前最后两周才拆成独立产品，因为两者目标用户和场景不同：Manus 继续服务 business 场景，Cue 专注个人生活（[Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})）。
 
-Cue 是 Manus 被 Meta 收购、交易遭中国监管叫停、恢复独立后推出的第一款新产品，硅星人称它是「一款要和 Muse 抢用户的产品」（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。官方表示这次更新面向海外市场，国内产品正在组队开发（[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})）。
+Cue 是 Manus 被 Meta 收购、交易遭中国监管叫停、恢复独立后推出的第一款新产品，硅星人称它是「一款要和Muse抢用户的产品」（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。官方表示这次更新面向海外市场，国内产品正在组队开发（[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})）。
 
 第三方资料中与其他跟踪产品的主要差异：
 
 | 对比对象 | 差异 | 资料 |
 | --- | --- | --- |
 | Meta Muse | Muse 是用用户账号办事的「本人的一个代理人」、一个长期了解用户的主助手；Cue 是「拥有固有身份的智能体团队」，多个固定职责的助手放在前台。发布次日 Muse 打电话仍用用户号码，Cue 有专属号码。念洲实测 Cue 的云电脑配置高于 Muse，可以直接进入 | [xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})、[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})、[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}}) |
-| Muse、Dots、Gemini Spark | 中金把它们归为依托既有平台的「平台型助手」，Cue 与 Instinct 是「独立型助手」，优势在跨生态与利益对齐，劣势是缺入口、服务成本高；鸿煊把前者归为「接入现有生态」路线，Cue 归为「独立身份」路线 | [中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}}) |
+| Muse、Dots、Gemini Spark | 中金把它们归为依托既有平台的「平台型助手」，Cue 与 Instinct 是「独立型助手」，优势在跨生态与利益对齐，劣势是缺入口、服务成本高；鸿煊把前者归为「接入现有应用生态」路线，Cue 归为「独立身份」路线 | [中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})、[鸿煊]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}}) |
 | Instinct | 都是独立创业产品；Instinct 没有独立应用，只走短信、电话、iMessage、WhatsApp，Cue 是独立应用并给智能体发独立身份 | [AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}}) |
 | 豆包、WorkBuddy | 奇点研究社在国内账号下用同一条指令对照，Cue 的产出没有显著优于国内产品；千问Go! 借用用户的身份，Cue「给Agent发一张自己的身份证」 | [奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}}) |
 | Microsoft Autopilot | SFEIR 把两者作为智能体身份的两种模型：Autopilot 登记在企业目录、有具名负责人，Cue 是不在任何目录里、没有指定负责人的公开身份 | [智能体身份两种模型]({{< relref "/docs/industry/sources/community/2026-12-11-sfeir-agent-identity-cue" >}}) |
 
-AIX财经称各家对 Personal Agent 定义不一，「Cue 给出的定义最激进」（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。innovaTopia 把 Cue 与 ChatGPT Wallet、Claude Duet 放在一起，看作「让代理人持有金钱与身份」的潮流（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。Muse 替代品对照的选型建议是：想要有自己邮箱、电话和钱包的智能体，选 Cue（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。
+AIX财经称各家对 Personal Agent 定义不一，「肖弘的Cue给出的定义最激进」（[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。innovaTopia 把 Cue 与 ChatGPT Wallet、Claude Duet 放在一起，看作「让代理人持有金钱与身份」的潮流（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})）。Muse 替代品对照的选型建议是：想要有自己邮箱、电话和钱包的智能体，选 Cue（[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})）。
 
 ## 时间线
 
@@ -90,7 +90,7 @@ AIX财经称各家对 Personal Agent 定义不一，「Cue 给出的定义最激
 | [隐私](privacy/) | 沿用 Manus 通用政策；共用账号、不能只删 Cue；训练退出按辖区发邮件申请；Memory 账号级共享；广告共享默认开启；沙箱保留 7 或 21 天 |
 | [开放与价格](access-pricing/) | 12-11 起新用户不凭邀请码也能注册，商店介绍删去免费附带 Plus；Pro 月付 100、年付 1000，Max 月付 200、年付 2000；号码、云电脑单独计费；内购列表几乎每版都变 |
 | [商业与规模](business/) | 无用户与收入数据，Google Play 下载超 10 万；张涛称发布前两周才拆出、尚未发力；「卖电脑的生意」；恢复独立日期三种说法；对标 Muse |
-| [实际效果与可靠性](reliability/) | 八份实测多在首日；邮件、后台任务、蹲守能用；「说完成不等于完成」；国内账号对照无明显优势；PersonalAgentEval PII 19.1%，10 个案例中最低 |
+| [实际效果与可靠性](reliability/) | 八份实测多在首日；邮件、后台任务、蹲守能用；说完成不等于完成；国内账号对照无明显优势；PersonalAgentEval PII 19.1%，10 个案例中最低 |
 
 ## 资料缺口
 
