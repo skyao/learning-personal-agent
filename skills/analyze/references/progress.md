@@ -73,7 +73,7 @@
 
 | 主题 | 状态 | analyzedAt | 覆盖产品 | 备注 |
 | --- | --- | --- | --- | --- |
-| runtime | 完成 | 2026-12-05 | 全部 12 个（Poke 无资料） | 读 11 个产品运行环境页（折叠后约 148 KB，主对话只读概要、小节标题与需要的小节）与 26 篇带「运行环境」标签的 industry 资料（3 个 Sonnet 子 agent 提取，合并后非 products 小节约 41 KB）；Anthropic「Building always-on agents」用于「状态常驻、计算按需」与凭据代理两节 |
+| runtime | 完成 | 2026-12-14 | 全部 12 个（Poke 无资料） | 读 11 个产品运行环境页（折叠后约 148 KB，主对话只读概要、小节标题与需要的小节）与 26 篇带「运行环境」标签的 industry 资料（3 个 Sonnet 子 agent 提取，合并后非 products 小节约 41 KB）；Anthropic「Building always-on agents」用于「状态常驻、计算按需」与凭据代理两节。**2026-12-14 增量**：按 `git diff e29b87c2..HEAD` 读 10 个产品运行环境页的新增内容（灵光未变，折叠后新增行约 116 KB），补读 14 篇 industry 资料（带标签且 12-05 后收的 5 篇、关键词补查 6 篇、12-06 为概念主题收的 E2B 与 OpenClaw 运行时、网关 3 篇；2 个 Sonnet 子 agent 提取，约 200 条）。改了对照表各行、本机执行面表（Duet 12-10 接上用户电脑、Dots 可连多台）、常驻一节（LangChain「大脑与手」、Qiita「常驻」三层、Grok Bot 官方写明按工具调用唤醒、E2B 与 Manus/Instinct）、隔离（LangChain 凭据代理与出站、OpenClaw 自托管边界、CrowdStrike）、网页操作（四种应对，加专用出口 IP 与改走数据接口）、查看与接管（Duet 12-10 起可接管）、规格（新增 Qiita 与 klab.tw 两份多产品同法量测表）、自托管（OpenClaw 网关）、成本结构、概要与资料缺口。Secmunch 六款、Crumpy、小易中美拆解读过未引用（内容已在产品页）。 |
 | memory | 完成 | 2026-12-05 | 全部 12 个（Manus Cue、Poke 只有总览一两句） | 读 10 个产品记忆页（折叠后只读概要与个别小节）与 30 篇带「记忆与上下文」标签的 industry 资料（3 个 Sonnet 子 agent 提取，主对话读非 products 小节约 75 KB）；Anthropic「Building always-on agents」用于记忆存储与「做梦」 |
 | continuous-execution | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页与 30 篇带「持续执行」标签的 industry 资料（3 个 Sonnet 子 agent 提取）；Anthropic「Building always-on agents」已用上 |
 | connectors | 完成 | 2026-12-05 | 全部 12 个 | 读 12 个产品页（折叠后约 160 KB）与 36 篇 industry 资料（29 篇带「连接器」标签，另 7 篇按 MCP、连接器等关键词补查；4 个 Sonnet 子 agent 提取）；资料页问题另由 1 个 Sonnet 子 agent 核对，43 条成立 5 条 |
@@ -272,6 +272,8 @@
 | 2026-12-05 | 主题 runtime | 灵光、Today 是否每用户一台环境、持久化与休眠策略；Today「云电脑实为沙箱」的出处 | 目前只见于 Datawhale 综述与鸿煊「到底新在哪」，均无出处 |
 | 2026-12-05 | 主题 runtime | 不以 Muse 为样本的环境成本数据；中金研报完整测算 | /docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook 只有摘要 |
 | 2026-12-05 | 主题 runtime | 网站方对 Claude-Agent 标记、Web Bot Auth 等智能体身份声明的接受情况 | — |
+| 2026-12-14 | 主题 runtime | Muse 的几份规格实测互相不一致（10 月 2 vCPU、12-03 实际 1.5 核、12-10 4 vCPU），回收间隔也说法不一（空闲几分钟对每数小时）；Grok Bot 的规格只有 klab.tw 10 月一次量测 | /docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison、/docs/muse/sources/community/2026-12-10-meta-muse-taiwan-guide |
+| 2026-12-14 | 主题 runtime | 电脑离线或睡眠期间到期的本机定时任务如何处理（Dots、Claude Duet）；Duet 不能给睡眠中的电脑派活的官方说明 | 目前只有 PC Watch 联网后不补做的实测与 Duet 自述 |
 | 2026-12-05 | 主题 connectors | 各家连接器的完整清单与读写范围（只有 Today 国际站集成页逐项写明）；授权失效处理（只有 WorkBuddy、Grok Bot 有官方说明） | 各产品页资料缺口 |
 | 2026-12-05 | 主题 connectors | Poppy 在任何跟踪产品中的应用内实测；Shopify 开放订单类作用域的时间；OpenAI、Google、Anthropic 对 Poppy 的态度 | /docs/industry/sources/community/2026-11-14-shopify-poppy-file-live-check |
 | 2026-12-05 | 主题 connectors | 智能体实际调用连接器与走浏览器的比例（只有 a16z 购物测试）；第三方开发者平台的审核通过率与分成实际数字 | /docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy |
@@ -617,3 +619,4 @@
 | 2026-12-14 | /docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google | publisher 为 Sources（Alex Heath 的新闻通讯与播客），内容是记者主持的访谈，归在 community 可商榷；tags 含「概念与演进」，节选正文无对应内容 | 2026-12-14 用户决定：保留 community（source-types.md 把 Newsletter、播客归 community）；去掉「概念与演进」标签 |
 | 2026-12-14 | /docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store | 摘要「实时语音在移动、网页与 Mac 可用，眼镜端即将推出」读来像语音即将上眼镜；原文是 Muse 本身在 AI 眼镜上的访问「coming soon」，与语音无关 | |
 | 2026-12-14 | /docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test | 译文两处把原文「受注前の品のめっき代が入った請求書」译成「交货前货品的电镀费」，原文是接单前（尚未接单）的货品，应改译 | 2026-12-14 已改译为「尚未接单货品」（两处），用户要求当场处理 |
+| 2026-12-14 | /docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents | 对照表 Poke 一行「关键限制」译作「自托管；先读隐私政策」，原文「Self-hosting; read the privacy policy first」指缺少自托管选项，与同文 Poke 小节「你得不到……一个自托管选项」一致；译文易读成有自托管（runtime 主题增量中发现） | 待收集一侧处理：译作「无自托管」 |
