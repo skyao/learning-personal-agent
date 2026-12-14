@@ -40,13 +40,15 @@
 
 **2026-12-14 Instinct 增量**：15 篇新资料（instinct 10 篇、industry 5 篇，collectedAt 12-05 至 12-13）加 4 篇已引用资料的重收（官网 12-11 整体改版、Forter 两篇活页 12-09 快照、Top5Apps 12-11 版）。2 个 Sonnet 子 agent 提取（约 230 条），4 个 general-purpose 子 agent 各改 2–3 页折叠稿，主对话改总览，12 页全改，形态未变按增量处理。主要新内容：12-09 经 RCS 进入美国 Google Messages，12-10 Android 应用与 iOS 早期访问、Google/Telegram/Signal 分发合作；Meta 12-14 起把它挡在 WhatsApp 之外（欧洲、巴西、土耳其除外），以色列竞争管理局拟申请临时禁令；12-07 DoorDash 合作、Bloomberg 节选提 Fandango 与收入分成；公司自称「数百万」活跃用户；官网首次写出隐私安全与连接器；Personal Agent Bench 拆解（E2B 微型虚拟机、工具命令面、三层记忆、审批卡）、Assistant Analysis 基准、PersonalAgentEval（PII 60.5，案例产品中最高）、Haroon 六周长测、Jefferies 印度外卖实测。设备仍只在总览写，App 归入 channels。`--new` 为 0，无 uncited。事故：01:46 有子 agent 重跑了生成折叠稿的脚本，fold/ 被整体重置，8 页修改与总览丢失，让各子 agent 用 SendMessage 原样重做（各约 1.5 分钟）。以后折叠脚本生成后改名或放到子 agent 看不到的位置，并要求子 agent 改完各存一份 `<slug>.done.md`。全页「」检查 38 条找不到原文（17 条在改动行），交 1 个子 agent 处理。
 
+**2026-12-14 Muse 增量**：`--new` 17 篇（muse 11 篇、industry 6 篇，collectedAt 均为 12-13，其中 5 篇待翻译只转述），已引用资料无重收。2 组 Sonnet 提取（263 条），4 个 general-purpose 子 agent 各改 3 页折叠稿，主对话改总览，13 页全改，形态未变按增量处理。主要新内容：台湾、香港、日本、比利时的社区实测（定时任务准时，但有未经要求改写台账、往 Vinted 购物车放 22 块手表、播客疑似编造；比利时 Mac 应用锁区；日本 12-13 出现日语 Muse Voice）；12-14 WhatsApp 下线第三方通用助手时 Muse 是否保留，Notebookcheck 与 CNET（经 MuseExplained 转引）说法相反，并列；付费下载与补贴分析（约 2240 万次买来的安装、每次下载应用内收入约 9 美分）；关训练开关是否作用于此前互动，帮助页与台湾实测说法相反。「」检查（新增行 273 条）查出 7 处不是原文：繁体原文写成简体 2 处、自加引号的概括与待翻译资料的转述 5 处，已改。`--new` 为 0。资料页问题 1 条。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
 
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| muse | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 |
+| muse | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | dots | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | claude-duet | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 |
 | grok-bot | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
@@ -360,6 +362,10 @@
 | 2026-12-14 | instinct | Bloomberg 12-10 与 Sources 12-10 访谈全文（收入分成比例 20%–30% 只见于 Techmeme 标题转述；「数百万」活跃用户的口径）；Android 应用是否需邀请、iOS 早期访问何时结束 | /docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app、/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google |
 | 2026-12-14 | instinct | WhatsApp 12-14 下线后的结果：以色列临时禁令裁定、英国 CMA 临时措施、欧盟普通法院上诉；停用地区用户的迁移比例；跨渠道迁移记忆与任务的实测 | /docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction、/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents |
 | 2026-12-14 | instinct | DoorDash、Fandango 的接入方式与开放地区；E2B 运行环境的第二个出处；Forter 份额 12-01 由 6% 跳到 10% 的原因；PersonalAgentEval 40 个智能体的完整名次 | /docs/instinct/sources/media/2026-12-07-techcrunch-instinct-doordash、/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench |
+| 2026-12-14 | muse channels | 12-14 WhatsApp 下线第三方通用助手是否包括 Muse：Notebookcheck 称保留，CNET（12-11，经 MuseExplained 逐字转引）称包括；缺 Meta 一手说明与 CNET 原文 | /docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents、/docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict |
+| 2026-12-14 | muse channels | 日本 Muse Voice 无官方公告（12-13 单账号观察）；比利时 Mac 应用地区锁定的官方说明、其他欧盟国家是否相同 | /docs/muse/sources/community/2026-12-13-note-muse-voice-japanese、/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test |
+| 2026-12-14 | muse privacy | 关闭训练开关是否作用于此前的互动：帮助页称适用，台湾实测称只对之后的对话有效 | /docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test |
+| 2026-12-14 | muse models | IAB NZ 称 Muse 由 Muse Spark 驱动、为 Meta「迄今能力最强」模型，与 10 月 Wonder 的官方定位不一致 | /docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store（待翻译） |
 
 ## 分析中发现的资料页问题
 
@@ -603,3 +609,4 @@
 | 2026-12-13 | /docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick | 摘要称 Grok Bot「界面最干净」，正文只说「界面实用、不杂乱」，摘要说过了 | |
 | 2026-12-13 | /docs/grok-bot/sources/official/2026-11-05-docs-inference-hooks | 11-28 重收后正文已无 `user-computer`、`user-phone`、`user-device` 工具分类，dateNote 未记这项删改 | |
 | 2026-12-14 | /docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google | publisher 为 Sources（Alex Heath 的新闻通讯与播客），内容是记者主持的访谈，归在 community 可商榷；tags 含「概念与演进」，节选正文无对应内容 | 2026-12-14 用户决定：保留 community（source-types.md 把 Newsletter、播客归 community）；去掉「概念与演进」标签 |
+| 2026-12-14 | /docs/muse/sources/media/2026-12-14-iab-nz-muse-app-store | 摘要「实时语音在移动、网页与 Mac 可用，眼镜端即将推出」读来像语音即将上眼镜；原文是 Muse 本身在 AI 眼镜上的访问「coming soon」，与语音无关 | |
