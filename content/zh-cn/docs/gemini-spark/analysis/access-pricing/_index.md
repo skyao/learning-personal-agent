@@ -2,8 +2,8 @@
 title: "Gemini Spark：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-12
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
   Task（原 Spark）2026-11-17 起在美国、印度等六国免费，2026-12-02 起扩大到 190 个国家和地区免费，只有欧洲经济区、英国、瑞士、尼日利亚不可用；付费档（Plus、Pro、Ultra）换来更强的模型、更多更精确的计划、任务记忆、Mac computer use 和更高用量。
 ---
@@ -103,6 +103,7 @@ Google 没有为 Task 单列价格，付费档是 Google AI 订阅：
 | Google AI Plus | 每月 4.99 美元 | [用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})、[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}}) |
 | Google AI Pro | 每月 19.99 美元（年付 199.99 美元） | [Rework 横评]({{< relref "/docs/industry/sources/media/2026-11-03-rework-best-personal-ai-agents" >}})、[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}})、[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}}) |
 | Google AI Ultra | 每月 99.99 美元起，另有 199.99 美元档 | [用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})、[Secmunch 九款比价]({{< relref "/docs/industry/sources/media/2026-11-29-secmunch-nine-agents-priced" >}}) |
+| 日本 | 免费可用（据该文自 11-17 起）；Google AI Pro 每月 2,900 日元，可每小时执行 | [四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}}) |
 | 台湾 | Pro 每月新台币 650 元，Ultra 新台币 3,300 元 | [iThome 五款比较]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}}) |
 
 Toolcolumn 另载，符合条件的 18 岁以上美国大学生在 2026-12-31 前可兑换一年 Google AI Pro，Google 的学生页把 Spark 列在权益之中；该文 12-11 版把这当作 Tasks「唯一的免费入门方式」，与帮助页的免费口径不同（[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。Bloomberg（12-09）则写付费套餐每月 4.99 美元起（[Bloomberg 五款对照]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
@@ -141,3 +142,4 @@ Toolcolumn 另载，符合条件的 18 岁以上美国大学生在 2026-12-31 �
 - 2026-12-05 补充：[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（12-03 核查时官方三页的套餐说法不一）。
 - 2026-12-05 补充：[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})（12-04 版，转述产品页）、[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})、[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})（口径未更新）。
 - 2026-12-13 补充：[Tasks 取消付费要求]({{< relref "/docs/gemini-spark/sources/community/2026-12-02-plainaidaily-tasks-free-no-plan" >}})（帮助页 11-30 至 12-02 的改动与无公告）、[Tasks 中东北非免费]({{< relref "/docs/gemini-spark/sources/official/2026-12-03-tasks-gemini-mena-free" >}})（中东北非免费）、[Bloomberg 五款对照]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（12-09 的 190 国口径与比价）、[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})（12-03 案头对照，同文另一译本 [Dots 对 Gemini Tasks]({{< relref "/docs/industry/sources/community/2026-12-03-chatgpt-dots-vs-gemini-tasks-freshsynapse" >}})）、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})、[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})（未碰到上限）；[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}}) 12-08 版（订阅页两版并存）、[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}}) 12-11 版、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})（仍按六国或 Pro、Ultra 写）。
+- 2026-12-14 补充：[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（日本价格）。

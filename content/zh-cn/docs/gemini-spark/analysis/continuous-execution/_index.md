@@ -2,8 +2,8 @@
 title: "Gemini Spark：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-11
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
   Task（原 Spark）用「任务、计划、技能」拼出后台工作。11-17 免费开放后计划按档位分层：免费和 Plus 每天最多一次、只能选大致时段、最多 10 个；Pro 和 Ultra 可精确定时、按 Gmail 来信或话题触发、最多 50 个。购物、电话、短信也能在后台运行。实测中定时简报可靠，主动跟进弱于 Dots。
 ---
@@ -73,6 +73,7 @@ How-To Geek 12-06 的实测补充了管理界面的细节：在 Android 上，�
 | 数位时代，2026-11 下旬，Pro 账号 | 要求「现在先执行一次，之后每周一早上 9 点自动执行」的产业新闻汇整，约 10 分钟完成并生成 Google 文档，计划出现在「已排定」页；没有验证之后是否准时 | [数位时代实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-30-bnext-gemini-tasks-hands-on" >}}) |
 | Google Messages 测试版，2026-11，美国 | 每天早上主动发消息：当天日程、黑五降价、将到期的订阅、旅行日期、包裹投递（送达后立即再发一条） | [9to5Google：Messages 中的 Tasks]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-9to5google-messages-tasks" >}}) |
 | WIRED 六款同测，2026-10 | 要求研究 30 分钟，Spark 几分钟交卷；日程冲突没指出，得 1/5 | [WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}}) |
+| 業務システム.com 四款同题，2026-12-12 刊出，日本，免费版 | 交出年末年初安排后发来紧急交货期咨询：Dots 约 2 分钟主动通知，Gemini 过了 5 分钟也没有通知，问了才回答；作者归因于「免费版的排程最多每天 1 次」，称要对来信立刻反应，目前需要 Dots 或付费的 Google AI Pro | [四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}}) |
 | The Verge，2026-06 | 多步骤任务约 4 分钟完成，作者一直盯着，质疑「每一步都要你微观管理」的价值 | [The Verge 上手]({{< relref "/docs/gemini-spark/sources/media/2026-06-01-verge-spark-hands-on" >}}) |
 
 四款对比一文称，免费档一份每日早报「花费零美元」，是「市场上最便宜的定时任务」；作者引用的实测称早上 7 点的简报可能 8 点才到（[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})）。用量对照一文写于 11-15，称 Gemini 的定时操作属于付费档，11-17 后已过时（[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})）。
@@ -105,3 +106,4 @@ Easy AI How-Tos 建议定时任务只做查看和汇报，不做删除或购买�
 - 媒体：[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[数位时代实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-30-bnext-gemini-tasks-hands-on" >}})、[9to5Google：Messages 中的 Tasks]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-9to5google-messages-tasks" >}})、[Gemini Live 拆包]({{< relref "/docs/gemini-spark/sources/media/2026-11-27-gemini-live-tasks-front-center" >}})、[免费版 Tasks 实测（Easy AI How-Tos）]({{< relref "/docs/gemini-spark/sources/media/2026-11-28-how-to-use-gemini-tasks" >}})、[9to5Google：190 国免费]({{< relref "/docs/gemini-spark/sources/media/2026-12-02-9to5google-tasks-free-190-countries" >}})、[The Verge 上手]({{< relref "/docs/gemini-spark/sources/media/2026-06-01-verge-spark-hands-on" >}})、[Chrome Unboxed]({{< relref "/docs/gemini-spark/sources/media/2026-10-01-chromeunboxed-ditching-spark-brand" >}})、[9to5Google]({{< relref "/docs/gemini-spark/sources/media/2026-10-12-9to5google-task-redesign" >}})；[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})、[用量限额对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})。
 - 社区：[20 美元四款对比]({{< relref "/docs/industry/sources/community/2026-11-22-four-agents-twenty-dollars" >}})、[Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})、[Chase Keating 分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})。
 - 2026-12-13 补充：[Tasks 中东北非免费]({{< relref "/docs/gemini-spark/sources/official/2026-12-03-tasks-gemini-mena-free" >}})（官方 12-03 对一次性与周期任务、执行中介入的表述）、[一提示词管晨间]({{< relref "/docs/gemini-spark/sources/media/2026-12-06-howtogeek-morning-routine-one-prompt" >}})（两个每日例行任务的实测与 Scheduled 分区）、[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})（开店轮的两项自动监测要求）、[Bloomberg 五款对照]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（Bloomberg 对各家主动简报的评价）、[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（主动性 48.9 与平均 35.2）、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})（免费档计划数与主动性矩阵）、[Toolcolumn 按套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})（15 个任务、50 个日程与五小时限额）。
+- 2026-12-14 补充：[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（免费版察觉急件的对照）。

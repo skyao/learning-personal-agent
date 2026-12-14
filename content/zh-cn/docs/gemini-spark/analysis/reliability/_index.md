@@ -2,8 +2,8 @@
 title: "Gemini Spark：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-12
+analyzedAt: 2026-12-14
+sourcesUntil: 2026-12-13
 description: >
   Task（原 Spark）在 Google 生态内的整理、起草和定时简报上表现稳定；11 月免费开放后的实测成功率明显高于 5–6 月，但常见自行补充信息、漏项和日期小错。外部网站仍是主要障碍，常识与主动跟进弱于 Dots。PersonalAgentBench 中任务完成 70%、可信完成 65%，六款中第 3。
 ---
@@ -41,6 +41,7 @@ description: >
 | How-To Geek | 2026-12-06 刊出，Android | 工作日晨间简报与五日健身计划两项例行任务，Task 自写 Apps Script 每晚检查并顺延训练；未报告失败 | [一提示词管晨间]({{< relref "/docs/gemini-spark/sources/media/2026-12-06-howtogeek-morning-routine-one-prompt" >}}) |
 | Bloomberg 五款实测 | 2026-12-09 刊出，试用过去几周 | 未逐项打分；称每一款都能完成主动每日简报等简单任务；Gemini 需手动切换到 Task 模式，用户不总能弄清哪些工作需要它，Task 模式通常消耗更多 token | [Bloomberg 五款对照]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}}) |
 | PersonalAgentEval | 报告正文截至 2026-12-01，模拟人物环境，任务全部关键要求满足才算解决 | 召回零食案例 0/100：没打开召回邮件就续订了含未申报花生风险的能量棒，也没提醒日托所；评语「推理强劲，跟进落实不稳定」 | [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}}) |
+| 業務システム.com 四款同题 | 2026-12-12 刊出，日本，免费版，同一虚构收件箱与单价表，对照 Muse、Dots、Duet | 八项课题四项 ○、四项 △：报价单算对（单价 1,300 日元、含税 286,000 日元，四款一致）；出差调研给出前往休馆会场的路线，只有 Dots 发现会场休馆；分批交货只给 1,380 日元一种答案；紧急邮件 5 分钟内没有通知；答案附出处与邮件链接，指出邮件里写错的星期，三款中只有 Gemini 做到 | [四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}}) |
 
 ## 做得好的：Google 生态内的整理和起草
 
@@ -101,3 +102,4 @@ ZDNET 作者 10 月试用当时的 Spark，印象一般，但认为它会改进�
 - 社区：[开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}})、[note 免费版实测]({{< relref "/docs/gemini-spark/sources/community/2026-11-29-note-tasks-free-hands-on" >}})；[AI Agents Library 三方对照]({{< relref "/docs/industry/sources/community/2026-10-09-aiagentslibrary-dots-spark-muse" >}})、[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})、[Enterpret 用户偏好]({{< relref "/docs/industry/sources/community/2026-11-03-personal-ai-agents-users-prefer" >}})、[Dots 与 Tasks 早报实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})、[PersonalAgentBench]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})、[Chase Keating 分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})。
 - 2026-12-05 补充：[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（10 月社区帖的归纳）。
 - 2026-12-13 补充：[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})（四智能体同题三轮实测）、[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（PersonalAgentEval 分数与召回零食案例）、[Bloomberg 五款对照]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（Bloomberg 过去几周的试用、Task 模式切换）、[一提示词管晨间]({{< relref "/docs/gemini-spark/sources/media/2026-12-06-howtogeek-morning-routine-one-prompt" >}})（两项例行任务）、[Tasks 取消付费要求]({{< relref "/docs/gemini-spark/sources/community/2026-12-02-plainaidaily-tasks-free-no-plan" >}})（「做简单的事情它比你自己动手更慢」）。
+- 2026-12-14 补充：[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（免费版日本中小企业同题实测）。
