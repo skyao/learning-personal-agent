@@ -1024,3 +1024,13 @@ description: 收集 Meta Muse（Meta 的个人 AI 智能体）的资料时使用
 
 - 帮助文档 slug 以 `help-` 开头，例如 `2026-09-08-help-guidance-and-approval`。
 - 日文资料 slug 用英文意译。
+
+## 2026-12-14 定向补收（connectors 主题分析中发现的一手出处缺口）
+
+用户要求在分析会话里补收，不是一轮完整收集，「最后收集日期」不改。
+
+| 资料 | 判断 |
+| --- | --- |
+| The Straits Times「OCBC blocks AI agents like Muse from transacting on users’ behalf; other banks discourage use」（12-06） | 收（媒体，待翻译）：此前只有 museexplained 12-07 的转述；原站页面标注免费阅读，直接下载可取全文（此前 10-28 一篇按付费墙走 AsiaOne 转载，这次原站可读）；AsiaOne 12-07 转载记入 altUrls |
+| IBTimes Singapore、The Paypers、Fintech News SG、Sumsub、People Matters 等转述 | 不收：同一报道的转述 |
+| 线索：海峡时报所链 MAS 局长提醒「不要把金融账户登录信息交给 AI 智能体」（11 月）与「Singapore authorities urge strict limits on AI agent autonomy」两篇 | 未收，留待下一轮判断（监管表态，可能涉及 industry） |

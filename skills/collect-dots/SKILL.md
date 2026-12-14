@@ -378,3 +378,12 @@ community.openai.com 的 Dots 分类帖子量大，以 bug 报告和功能请求
 | airadar、diffvibe、ochtendkrant 等 Codex CLI tui_dots 转述 | 不收：已收 TestingCatalog 12-09 一手报道的转述 |
 | thebenchmarque「Claude Duet vs. ChatGPT Dots: The Hidden Quota Math Behind Both」（12-11） | 跨产品比较，属 industry 范围，dots 本轮不收，留待 industry 处理 |
 | ZDNET 11-18 免费档限制数字一文 | 仍不收：本轮检索仍未返回 ZDNET 结果，未找到该文有效链接与快照 |
+
+## 2026-12-14 定向补收（connectors 主题分析中发现的一手出处缺口）
+
+用户要求在分析会话里补收，不是一轮完整收集，「最后收集日期」不改。
+
+| 资料 | 判断 |
+| --- | --- |
+| AI타임스「오픈AI '닷츠', 올리브영·무신사 등 국내 8개사 연동...플러스 요금제 확대」（12-03） | 收（媒体，待翻译）：OpenAI 12-03 韩国 8 家平台对接的发布（栏目为新闻稿），此前只有朝鲜 Biz 12-10 一句转述；图注称购物插件，结账留在各平台 |
+| ZDNet Korea、디지털데일리、바이라인네트워크、머니투데이、서울경제TV、이코노믹리뷰、아이뉴스24、파이낸셜뉴스同日报道 | 不收：同一发布的报道，内容与已收一篇重合；openai.com 未找到对应公告页，以后找到时收官方原文 |
