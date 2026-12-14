@@ -3,7 +3,7 @@ title: "实测国内顶流Personal Agent，发现它们真的不太一样"
 linkTitle: "灵光小豆同题实测"
 date: 2026-12-12
 sourceUrl: "https://www.woshipm.com/evaluating/6509268.html"
-altUrls: ["https://www.zmbai.cn/article/6b1bcb5c8e9f0922ca2b60ec/"]
+altUrls: ["https://www.zmbai.cn/article/6b1bcb5c8e9f0922ca2b60ec/", "https://cloud.ofweek.com/news/2026-12/ART-178808-8330-30716297.html"]
 author: "凤梨（编辑九黎）"
 publisher: "人人都是产品经理（科技新知）"
 language: zh
@@ -17,7 +17,7 @@ dateNote: "页面结构化数据时间为 2026-12-12T11:12:57，时区未标"
 
 {{< source-info >}}
 
-**收录说明**：直接下载后用 extract.py 抽取，删去站内导航与作者卡，图片已本地化；中文原文原样保存。对比对象小豆为未纳入跟踪的观察对象，故本篇只列 lingguang 一个产品，放在灵光目录；zmbai.cn 为同文转载，记入 altUrls。
+**收录说明**：直接下载后用 extract.py 抽取，删去站内导航与作者卡，图片已本地化；中文原文原样保存。对比对象小豆为未纳入跟踪的观察对象，故本篇只列 lingguang 一个产品，放在灵光目录；zmbai.cn 与 OFweek（2026-12-13）为同文转载，记入 altUrls。
 
 
 **内容摘要**：作者用同一指令、同一输入条件让灵光与小豆做三项真实生活任务：跨年约会策划、周末短途游留意、自动续费月度检查，并按理解力、主动性、内容力、执行力、协同力、可靠性六维五星评分。文中记录灵光把行程存入旅记小应用并设四条日程提醒，订房购票明确表示不能代付、须本人支付；自动续费为每月 1 日晚检查支付宝扣款并提前 3 天提醒，短途游默认每周三晚定期检查。结论称两款不是全面碾压，而是能力边界不同。
