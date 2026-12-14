@@ -2,7 +2,7 @@
 title: "OpenAI Dots：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   dot 在对话之间持续工作，自主醒来、定时、按事件触发，并做只读的主动研究；活动视图可看进行中与后台盯着的事项。12 月的同题实测中 dot 对新到急件邮件约 1 至 2 分钟主动通知，快于按间隔巡检的同类产品；也有一次批准被当作整串邮件许可、推送通知没有送达的报告。
@@ -55,7 +55,7 @@ description: >
 
 官方没有给出定时任务的数量上限、最短间隔、单任务最长时间和重试策略。FreshSynapse 12-03 的对照称「Dots 对同时运行的任务数没有已公布的上限」，并转述 OpenAI 的 Dots 负责人说 Plus 与 Pro 的每日上限不同、未公布数字（[Dots 对 Gemini Tasks]({{< relref "/docs/industry/sources/community/2026-12-03-chatgpt-dots-vs-gemini-tasks-freshsynapse" >}})）。系统卡的评估使用了 4 分钟、30 分钟、4 小时和一年的模拟「时间预算」，并说明 dots 用时间预算设置引导工作时长；这是评估设定，不是产品限制（[系统卡附录]({{< relref "/docs/dots/sources/official/2026-09-29-gpt-6-astra-system-card-dots" >}})）。
 
-用量上限会直接限制持续执行。帮助中心 12-02 版起写明，Plus 的 dot 每天可做的工作量有上限，目前临时提高、将来可能下调；达到上限后仍可与 dot 聊天，「但它无法在其他线程中启动新任务」，直到上限重置（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。一位 Plus 用户 12-03 补充，dot 在 Work 或 Codex 中启动的任务计入用户自己的用量，dot 看不到用户的用量，不会在接近上限时自动放慢，「OpenAI 尚未公布 Plus 档位上这两个上限的具体数字」（[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})）。業務システム.com 的作者在 Plus 上做完报价、台账、外协调查等六件事后，5 小时额度剩 98%、每周额度剩 96%（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})，日文原文，未翻译）。
+用量上限会直接限制持续执行。帮助中心 12-02 版起写明，Plus 的 dot 每天可做的工作量有上限，目前临时提高、将来可能下调；达到上限后仍可与 dot 聊天，「但它无法在其他线程中启动新任务」，直到上限重置（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。一位 Plus 用户 12-03 补充，dot 在 Work 或 Codex 中启动的任务计入用户自己的用量，dot 看不到用户的用量，不会在接近上限时自动放慢，「OpenAI 尚未公布 Plus 档位上这两个上限的具体数字」（[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})）。業務システム.com 的作者在 Plus 上做完报价、台账、外协调查等六件事后，5 小时额度剩 98%、每周额度剩 96%（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
 
 ## 实测：能跑数天，也会漏跑
 
@@ -110,7 +110,7 @@ Plus 开放后，同题对比开始测事件触发的时延。几组测试的结
 | 测试 | 条件 | dots 的表现 | 资料 |
 | --- | --- | --- | --- |
 | PC Watch（清水理史） | 12-04 至 12-05，错开发送 5 封急件、2 封非急件，要求急件即时通知 | dot 回答「Gmail 一到新邮件就确认」，Muse 答每 15 分钟、Duet 答每 1 小时确认一次；作者称 dot 邮件到达后几乎 1 分钟内反应。Duet 因巡检时点凑巧，有一封急件反而比 Muse 先通知；作者给出的具体时延在图片里，正文未列数字 | [三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}}) |
-| 業務システム.com（久野嘉樹） | Plus，交办年末年始安排后发一封紧急交期邮件 | dot 约 2 分钟主动通知，并与先前的报价案区分开、在台账里记为未回复；Muse 与 Gemini 5 分钟后仍未通知，Duet 10 分钟后仍未通知，都要被问才回答。dot 还自己把监看期限定到最后一次交货的 3 月 5 日 | [四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})（日文原文，未翻译） |
+| 業務システム.com（久野嘉樹） | Plus，交办年末年始安排后发一封紧急交期邮件 | dot 约 2 分钟主动通知，并与先前的报价案区分开、在受注台账里以「未答复」追加；Muse 与 Gemini 5 分钟后仍未通知，Duet 10 分钟后仍未通知，都要被问才回答。dot 还自己把需要盯的期限定到支架第二次交货期的 3 月 5 日 | [四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}}) |
 | Engadget（Igor Bonifacic） | 让 Dot 与 Duet 在 NVIDIA 新闻室发布某公告时提醒 | 「我的 Dot 每 10 分钟检查一次新闻室」，几乎在公告发布的同时抓到；Duet 称只能每小时检查一次 | [Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}}) |
 | Lifehacker（David Nield） | 每小时报告前往某地的驾驶时间 | 及时性与 Muse 不相上下，Muse 附嵌入地图，Dots 只给文字 | [Dots 与 Muse 实测]({{< relref "/docs/industry/sources/media/2026-12-04-lifehacker-dots-vs-muse" >}}) |
 | note 用户（なごり） | Plus，12-05 三次定时提醒，iPhone 与 Windows | 19:00 iPhone 收到推送、Windows 未收到；19:19:40 两端都没有推送，测试消息后来出现在聊天里；19:30 两端都收到。作者认为要把结果出现在聊天里与推送到达终端分开看，提醒只当日常确认的辅助 | [Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}}) |

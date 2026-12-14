@@ -2,7 +2,7 @@
 title: "OpenAI Dots：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   2026-12-02 起 dots 含在 20 美元的 ChatGPT Plus 中并向全球推出，EEA、英国、瑞士同时开放，各地用户陆续在 12-03、12-04 前后拿到；此前只有 100 美元起的 Pro 和 Business Premium 可用。Free、Go 仍不可用；Plus 的每日上限为「临时提高」，固定额度截至 2026-12-13 仍未公布；Enterprise 预览免费至 2027-01-13，次日起按工作类型的固定费率计费。12-08 起的 dot 邮箱、正在测试的外呼电话等新功能又先从 Pro 和 Business 开始。
@@ -51,7 +51,7 @@ UseWhichTool 的 13 款对照（12-03 修订，官方页面核查于 11-21 至 1
 | 代打商家电话 | 帮助页称只向「一小群人」测试，没有写套餐与地区；商家可在 chatgpt.com/stopcalls 退出 | [dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}}) |
 | 免费用户 | 没有时间表（The Verge 引 OpenAI 员工） | [dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}}) |
 
-dot 邮箱的推出顺序与 dots 本身相同，先 Pro 和 Business，再 Plus。业務システム.com 的作者写日本 12-09 开始有 Dotmail，其 Plus 账号截至 12-12 仍建不了 dot 邮箱（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）；PCWorld 12-10 仍写邮箱「即将面向 Plus 账号推出」（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。
+dot 邮箱的推出顺序与 dots 本身相同，先 Pro 和 Business，再 Plus。业務システム.com 的作者写 Dotmail 12-09 开始提供、先从 Pro 和 Business 套餐开始，其 Plus 账号截至 12-12 仍建不了 dot 邮箱（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）；PCWorld 12-10 仍写邮箱「即将面向 Plus 账号推出」（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。
 
 ## 价格与用量
 
@@ -74,7 +74,7 @@ The Verge 的标题称 dots便宜了 80 美元，指的是从 Pro 起价 100 美
 Plus 用户的实测对用量的描述不一：
 
 - Explore AI Together 的作者 12-02 在 Plus 上开通，把用量分成 dot 自身的每日上限与用户的 Work、Codex 用量两处，写「所以 dot 并不会给你免费的 Codex 时间」；Reddit 上有 Plus 用户说自己的 Codex 到上限后 dot 仍在工作，作者推测是 dot 在自己的电脑上工作、占用自己的每日上限。作者还写 dot 看不到用户的用量，无法在接近上限时放慢，OpenAI 尚未公布 Plus 上这两个上限的数字（[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})）。
-- 業務システム.com 的作者 12-11 至 12-12 在日本的 Plus 账号上实测，称在设置的用量页面里，智能体与聊天并入套餐共用的额度，5 小时和每周两档上限由 ChatGPT 与 Codex 共用；做完报价单到外协厂商调查等六件事后，5 小时额度剩 98%、每周额度剩 96%；额度用尽后可重置或购买额外点数（日文原文，资料页待翻译）（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。这与帮助中心所写的对话不计入 ChatGPT 限额、dot 有自身的每日上限不同，是单个用户在单个账号上看到的界面。
+- 業務システム.com 的作者 12-11 至 12-12 在日本的 Plus 账号上实测，称在设置的用量页面里，智能体与聊天并入套餐共用的额度，5 小时和每周两档上限由 ChatGPT 与 Codex 共用；做完报价单到外协厂商调查等六件事后，5 小时额度剩 98%、每周额度剩 96%；为防止达到上限，有恢复额度的重置和购买额外点数（credits）（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。这与帮助中心所写的对话不计入 ChatGPT 限额、dot 有自身的每日上限不同，是单个用户在单个账号上看到的界面。
 - Engadget 12-08 写 Duet 与 Dots「都会与你平时的 Claude 和 ChatGPT 用量共享速率限制」，入门价低也可能得买更贵的订阅才能大量使用（[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})）；就 dots 而言，这与官方对话不计入限额的说法也不一致。
 
 Pro 三档在 dots 上有何差别，官方资料没有说明。有博主称 200 和 500 美元档「只增加用量」（[Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})）；有用户报告 100 美元档的 dot 被分配到 GPT-6.1 Sol Low（[论坛帖]({{< relref "/docs/dots/sources/community/2026-10-16-rabbitdaisuke-dots-model-ab-test" >}})）；另一篇二手整理称一位用户说 10 月底后 100 和 200 美元档只能用次一档模型（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。这些都是单个用户的说法。業務システム.com 的价格表只写 Pro 比 Plus 能交给 dot 更多工作（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。Plus 版的主力模型见[模型]({{< relref "/docs/dots/analysis/models" >}})。

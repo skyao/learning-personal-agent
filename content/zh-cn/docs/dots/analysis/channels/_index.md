@@ -2,7 +2,7 @@
 title: "OpenAI Dots：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   dot 内置在 ChatGPT 中，入口有 ChatGPT 移动与桌面应用、桌面浏览器、Slack、短信测试版、自己的 @dotmail.com 邮箱（12-08 起，先 Pro 与 Business）和 iOS 小组件，可在 ChatGPT 或 CarPlay 里通话。官方文档 11-28 起不再列 Teams。12-09 起 OpenAI 在小范围测试 dot 代用户给商家打电话。
@@ -24,7 +24,7 @@ description: >
 
 各渠道之间的关系，官方的说法是：切换渠道不会重置 dot 的记忆，但 Slack 里只显示在那里交换的消息，ChatGPT 中的消息不会自动复制过去（[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})）。用户可以指定哪类更新走哪个渠道，例如例行进展留在 ChatGPT、需要决定的事带到 Slack（[文档：认识 dots]({{< relref "/docs/dots/sources/official/2026-11-05-docs-meet-dots" >}})）。连接消息渠道本身不授予收件箱、其他应用或本地计算机的访问权（[文档：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-docs-getting-started" >}})）。成员从另一台设备经消息渠道发请求时，dot 可以在已连接的电脑可用时启动附带该电脑的新会话（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})）。
 
-用户实测的说法与此一致：業務システム.com 作者 12 月 11–12 日在 Plus 上实测，写到从 ChatGPT 页面、手机应用、Slack 还是电话联系，接通的都是同一个 dot，手机浏览器不能用，手机上要走 ChatGPT 应用（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})，日文原文）；Explore AI Together 的 Plus 实测也写「手机网页浏览器里无法完成设置」（[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})）。
+用户实测的说法与此一致：業務システム.com 作者 12 月 11–12 日在 Plus 上实测，写到从 ChatGPT 页面、手机应用、Slack 还是电话联系，接通的都是同一个 dot，手机浏览器不能用，手机上要走 ChatGPT 应用（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）；Explore AI Together 的 Plus 实测也写「手机网页浏览器里无法完成设置」（[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})）。
 
 媒体对没有独立 App 这一点看法不一。Wired 记者表示「更喜欢独立应用」，但认为手机小组件是不错的折中（[Wired 全面实测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）；甲子光年写「OpenAI的Dots则藏在ChatGPT中」，与 Muse、Today 的独立 App 对照（[甲子光年]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。Engadget 12-08 的对照指出，Dot 可以经 ChatGPT 移动应用和短信对话，也能打电话，而 Duet 要下载独立应用（[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})）。
 
@@ -88,7 +88,7 @@ TechCrunch 12-02 写范围是美国、加拿大、墨西哥的部分 Pro 用户�
 - MacRumors 转述 OpenAI 12-08 在 X 上的公告，写邮箱「从今天起向 Pro、Business 和 Enterprise 用户提供」，Plus「即将推出」（[dot 有了邮箱地址]({{< relref "/docs/dots/sources/media/2026-12-08-macrumors-dots-email-addresses" >}})）。
 - PCWorld 12-10 列出五个风险：通过自动审查后可不经草稿直接回复全体、回复会参考既往对话、已发出的邮件「即使你从自己的账号删除了该邮件」也留在对方收件箱、欧盟与英国之外邮件默认可能用于训练、转发邮件带来提示注入风险。作者自己的 dot 在有限测试中每次被诱导回复线程都反复确认，但他不指望以后仍如此（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。
 - Kartalio 12-08 的评论认为，邮件是 ChatGPT 助手第一次变得「可寻址」的地方，转发一封邮件比交出整个收件箱的访问小得多（[Dotmail 权限模型]({{< relref "/docs/dots/sources/community/2026-12-08-dotmail-permission-model" >}})）。
-- 業務システム.com 作者写 Dotmail 12 月 9 日开始提供（官方与 MacRumors 写 12-08），他的 Plus 账号到 12 月 12 日还建不了，建议不敢连接真实收件箱的公司先从转发邮件开始（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})，日文原文）。
+- 業務システム.com 作者写 Dotmail 12 月 9 日开始提供（官方与 MacRumors 写 12-08），他的 Plus 账号到 12 月 12 日还建不了，建议不敢连接真实收件箱的公司先从转发邮件开始（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
 - 12-03 的 FreshSynapse 两篇对照写在邮箱上线前，仍称专用邮箱地址「即将推出」或「仍在筹备中」（[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})、[Dots 对 Gemini Tasks]({{< relref "/docs/industry/sources/community/2026-12-03-chatgpt-dots-vs-gemini-tasks-freshsynapse" >}})）。
 
 推断：邮箱把所有者转交、dot 回复的路径做成了默认可直接发送，审查交给自动审查而不是所有者；与短信、Slack 相比，这是 dot 第一次能在所有者不逐条批准的情况下给工作区外的人发消息。官方用只能回复、不能主动新写和只认所有者发件地址两条规则收住范围。
@@ -120,7 +120,7 @@ iOS 的专属入口在 10-12 那周加入：主屏幕小组件「Your dot」、�
 
 ## 对话界面：文字为主，审批界面只有英文
 
-Engadget 12-08 的对照写，给 Dot 发消息时界面会短暂显示已读回执，「有时还会对我的消息发 emoji 反应」，作者认为 OpenAI 想让用户对这个智能体产生个人联系；自定义只能从几个预设中挑（[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})）。Bloomberg 12-09 的一个月实测则认为「Dots 仍然是一个以文本为主的工具」，普通聊天模式反而已能显示购物或预订按钮等交互元素（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。業務システム.com 同一作者的两篇 Plus 实测都提到审批多、审批界面每次都是英文，并把这一点列为 Dots 的缺点（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})，日文原文）。
+Engadget 12-08 的对照写，给 Dot 发消息时界面会短暂显示已读回执，「有时还会对我的消息发 emoji 反应」，作者认为 OpenAI 想让用户对这个智能体产生个人联系；自定义只能从几个预设中挑（[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})）。Bloomberg 12-09 的一个月实测则认为「Dots 仍然是一个以文本为主的工具」，普通聊天模式反而已能显示购物或预订按钮等交互元素（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。業務システム.com 的同一作者在 Plus 单品实测中写审批多，「审批画面每次都以英文显示」（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）；四款同题实测把「批准很多，而且批准界面是英文」列为 Dots 的在意之点（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。
 
 ## 新入口迹象：Codex 终端
 

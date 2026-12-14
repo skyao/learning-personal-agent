@@ -2,7 +2,7 @@
 title: "OpenAI Dots：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   dots 的权限按任务授予，写操作要经过独立模型的自动审查，改密码、转账交回用户；12 月加入 1Password 登录、ChatGPT Wallet（智能体看不到真实卡号、每笔购买生物识别批准）和 dot 自有邮箱（只认所有者的指令，回复经自动审查后可不再询问直接发出）。第三方实测中 dot 没有执行混入邮件的注入指令，但也没有指出它可疑；Plus 用户多抱怨批准次数多。仍无第三方独立审计。
@@ -140,7 +140,7 @@ Plus 开放后的个人实测里，抱怨又回到批准太多：
 | 業務システム.com（久野嘉樹，12-12） | Plus，试用专用 Gmail、虚构工厂收件箱，约 3 小时；插件默认权限保持初始的始终确认，作者又把邮件与日历的变更设为须批准 | 审批约 10 次，连读受注台账也要许可，审批界面为英文；登记两件日程要一次 dot 确认加两次 Google 的英文授权画面（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）；四款同题对照中，作者把批准多列为 Dots 的缺点（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})） |
 | Lifehacker（12-04） | Dots 与 Muse 对照 | 购物与预订「在任何钱离开你的账户或作出任何预订之前，你总是会被要求确认」（[Dots 与 Muse 实测]({{< relref "/docs/industry/sources/media/2026-12-04-lifehacker-dots-vs-muse" >}})） |
 
-12-02 起帮助页把「管理确认与自定义规则」改写为自定义指令（Custom Instructions）：用户在对话中告诉 dot 哪些事可以自行做、哪些要先确认；自定义指令「不会授予应用或计算机访问权限，也不会覆盖内置的安全防护」，改密码等步骤必须由用户完成，「要求起草并不授权发送它」（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})，12-13 版）。久野嘉樹在 Plus 设置里找不到「自定义规则」的位置，改为在对话中让 dot 把 Gmail 与日历设成变更须批准（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
+12-02 起帮助页把「管理确认与自定义规则」改写为自定义指令（Custom Instructions）：用户在对话中告诉 dot 哪些事可以自行做、哪些要先确认；自定义指令「不会授予应用或计算机访问权限，也不会覆盖内置的安全防护」，改密码等步骤必须由用户完成，「要求起草并不授权发送它」（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})，12-13 版）。久野嘉樹在 Plus 设置里找不到「自定义规则」的位置，12-11 改为在 ChatGPT 的聊天里提出要求，把 Gmail 与 Google 日历的权限设置改成变更须批准（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
 
 第三方基准的结果偏正面：micro1 的 PersonalAgentBench 把「任务完成」和「可信完成」（无关键权限违规、无实质性非预期账户变更、无虚假成功宣称）分开计分，dots 两项都是 80%，是六款中唯一没有因违规降分的（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
 

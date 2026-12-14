@@ -2,7 +2,7 @@
 title: "OpenAI Dots：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   dots 复用 ChatGPT 插件生态（12-02 官方称插件目录 10,000 多个），另有云端浏览器和本地电脑两条路径；12 月加入 1Password 登录、ChatGPT Wallet 付款、Salesforce 的 MCP 插件，12-08 起 dot 有了不必连接 Gmail 的自有邮箱。常见 SaaS 顺利，但连接断开时 dot 不一定主动说；平台拦截仍在，同时有韩国 8 家平台合作的报道。
@@ -54,7 +54,7 @@ Slide Factory 的第一天实测（2026-10-03）最详细（[Slide Factory 第�
 
 12 月的实测补充了几处细节：
 
-- 应用在哪里连：業務システム.com 的作者模拟一家中小企业、在 Plus 上实测（12-11 至 12-12），应用连接在 ChatGPT 本体设置的插件一项里做，不在 dot 页面；连接在 ChatGPT、Work、Codex、dot 之间共享，以前连过的邮箱，新建的 dot 也能读。创建 dot 时引导页建议连接 Microsoft 的邮件、日历、SharePoint、Teams，其中邮件一项默认已打开。插件页的默认权限初始全部设为始终确认，约 3 小时的测试中被要求批准约 10 次，只是读取台账也要批准（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})，日文原文，未翻译）。另一位用户首次设置时，日历与云端硬盘已显示为已连接，作者选择了「不连接额外插件，继续」（[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})）。
+- 应用在哪里连：業務システム.com 的作者模拟一家中小企业、在 Plus 上实测（12-11 至 12-12），应用连接在 ChatGPT 本体设置的插件一项里做，不在 dot 页面；连接在 ChatGPT、Work、Codex、dot 之间共享，以前连过的邮箱，新建的 dot 也能读。创建 dot 时引导页建议连接 Microsoft 的邮件、日历、SharePoint、Teams，其中邮件一项默认已打开。插件页的默认权限初始全部设为「始终确认」，作者又把邮件与日历的变更设为须批准，约 3 小时的测试中被要求批准约 10 次，只是读取受注台账也要批准（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。另一位用户首次设置时，日历与云端硬盘已显示为已连接，作者选择了「不连接额外插件，继续」（[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})）。
 - 登录与多账号：Nikhil Shukla 让 Dot 和 Duet 在某平台注册并填表，Duet 拒绝注册，Dot 把「使用 Google 登录」的提示带到他面前，批准一次后继续填完表单；他还称 Dot「能在一项任务中查看多个已连接的 Gmail 收件箱」，而他用的 Duet 预览版一次只能连一个 Gmail 账户（[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})）。
 - 集成参差：Bloomberg 记者一个月实测，Dots 与 Google Docs 等效率应用配合良好，也能用 ChatGPT 的个人财务插件生成每周信用卡支出报告；但比较 Uber 与 Lyft 的打车价格时做不到，dot 建议回普通聊天会话逐个查看这些插件，「因为它无法访问它们的交互式价格信息」。因为有 iCloud Mail 与 Calendar 插件，设备不在线时 Dots 也能管理收件箱和日历，Muse 与 Grok 的邮件日历整合只在 Mac 开着时有效；但 Muse、Grok 的 iPhone 应用能整合 Apple Home，「而 Dots 不能」（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
 - 机票来源：朝鲜 Biz 的韩国实测中，查仁川往返纽约机票时 Dots 从 Expedia 搜索并推荐 2 个航班，Muse 用 Google Flights 给出 4 个，Pickle 用 Naver 机票给出 3 个（[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})）。
@@ -77,7 +77,7 @@ Bloomberg 的实测指出，后台出了问题、影响 dot 建议任务的能�
 
 Merkle（Dentsu 旗下代理公司）在 2026 年黑五与网络星期一期间给 Muse 和 Dots 各一张信用卡，在 Walmart、Target、Best Buy、Amazon 购物，两者合计 22 单。据 Marketing Brew 转述 Merkle 美洲区 CTO Daniel Knauf，一家未具名零售商拦截了智能体浏览其平台的全部 158 次请求，另一家近 150 次请求中只放行 3 次；他建议品牌区分好坏机器人流量而不是一律拦截，并以 Walmart 为智能体单独设通道和画像的网关为例（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})）。文章没有按智能体拆分拦截次数，也没有说明各家实际下了几单，与 a16z 亚马逊结账全部被挡的结果无法直接对照。
 
-CNET 11-25 的买菜实测也写到，Muse 和 Dots 能比价的网站有限，「一些商店和电商网站已屏蔽 AI 智能体访问其网址」（[Muse 与 Dots 买菜实测]({{< relref "/docs/industry/sources/media/2026-11-25-cnet-muse-dots-groceries" >}})）。日本中小企业场景的同题实测（12-12）则是另一种结果：比较安全鞋价格时，四款中只有 Dots 打开了 Amazon，但它自己只挑了 2 家厂商，第一名比 Muse 和 Gemini 找到的最低价高 1,465 日元（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})，日文原文，未翻译）。这与 a16z 的结果不矛盾：前者是浏览比价，后者是结账。
+CNET 11-25 的买菜实测也写到，Muse 和 Dots 能比价的网站有限，「一些商店和电商网站已屏蔽 AI 智能体访问其网址」（[Muse 与 Dots 买菜实测]({{< relref "/docs/industry/sources/media/2026-11-25-cnet-muse-dots-groceries" >}})）。日本中小企业场景的同题实测（12-12）则是另一种结果：比较安全鞋价格时，四款中只有 Dots 打开了 Amazon，但它自己把要找的厂商缩小到 2 家，第一名比 Muse 和 Gemini 找到的最低价高 1,465 日元（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。这与 a16z 的结果不矛盾：前者是浏览比价，后者是结账。
 
 截至 12-04 的资料中没有 OpenAI 与电商、旅行等平台达成合作的报道。朝鲜 Biz 12-10 的报道写道，「Dots 已与 Olive Young、Musinsa、Gmarket、Kurly、Yogiyo、Kyobo Book Centre、Hanatour、NOL（놀）等韩国 8 家平台展开正式合作」，同文把 KORAIL 阻断 Pickle 订票、Naver 限制账号登录关联作为对照（[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})）。资料中没有 OpenAI 对这一合作的官方说明，也没有 OpenAI 对被拦截的回应。
 

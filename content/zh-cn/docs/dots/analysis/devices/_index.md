@@ -2,7 +2,7 @@
 title: "OpenAI Dots：设备"
 linkTitle: "设备"
 weight: 60
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   dot 的执行主体在云端，手机和桌面是入口；桌面应用是连接本地电脑的唯一途径，11-28 起可连多台。iOS 有小组件、快捷指令和 CarPlay 通话，移动端改版给 dot 独立标签页；Android 的深度集成只在 APK 拆解中出现，Codex 终端入口只在代码提交中出现。没有专用硬件。
@@ -48,7 +48,7 @@ description: >
 12 月的几篇实测补上了从手机指挥电脑的具体体验：
 
 - PC Watch 12 月 4–5 日实测，从外出地点经手机给 dot 派活时，dot 不需要给出作业名，就会找到 PC 上 ChatGPT 里已经开始的 Work 会话并接着做；PC 断网后 dots 回答「PC 离线，无法打开文件」，PC 重新联网后也没有自动执行，但会话保存在云端，离线时仍能询问会话内容（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。
-- 業務システム.com 作者在 Plus 上实测，做报价单途中从手机的 ChatGPT 应用追加条件，作者只说刚才那份报价，dot 就明白指的是 PC 上进行中的报价，PC 画面同步显示同一流程；作者没有把自己的电脑连给 dot，只用 dot 的云端电脑（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})，日文原文）。同一作者的四款同题实测认为，事务工作以 PC 为中心时 Dots 或 Gemini 更顺手，以手机应用为中心的 Muse 不合办公室工作（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})，日文原文）。
+- 業務システム.com 作者在 Plus 上实测，做报价单途中从手机的 ChatGPT 应用追加条件，作者只说刚才那份报价，dot 就明白指的是 PC 上进行中的报价，PC 画面同步显示同一流程；作者没有把自己的电脑连给 dot，只用 dot 的云端电脑（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。同一作者的四款同题实测认为，「如果事务工作以 PC 为中心，Dots 或 Gemini 更好用」，而「以手机应用为中心的 Muse，我觉得与业务不是一回事」（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。
 - note.com 用户 12 月 4–5 日在 Windows 11（Web 版与应用版）与 iPhone 上试用，同一条提醒在两端的推送到达情况不一致：第一次只有 iPhone 收到，第二次两端都没收到，第三次 Windows 应用最小化时两端都收到；作者说明无法据此判断原因（[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})）。通知的细节见[持续执行]({{< relref "/docs/dots/analysis/continuous-execution" >}})。
 - Bloomberg 12-09 的一个月实测指出，Dots 有 iCloud Mail 和 Calendar 插件，设备不在线也能远程管理收件箱和日历，而 Muse 与 Grok 的同类整合要 Mac 开着；但 Muse 与 Grok 的 iPhone 应用能与 Apple Home 整合，「而 Dots 不能」（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
 

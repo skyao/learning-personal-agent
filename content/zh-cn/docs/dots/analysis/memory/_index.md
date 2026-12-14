@@ -2,7 +2,7 @@
 title: "OpenAI Dots：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   dot 的上下文分为当前任务、ChatGPT 记忆和 dot 自己的笔记三层，会主动从已连接应用形成记忆；11 月起可设自定义指令，可用 Health、Finances 插件的信息；用户仍不能逐条查看或删除 dot 的记忆，第三方横评普遍把这一点列为短板。12 月的 Plus 实测显示，新建的 dot 一开始就会用上 ChatGPT 历史；12-08 起发给 dot 邮箱的邮件也按对话处理，可能被记住。
@@ -66,7 +66,7 @@ The New Stack 2026-12-02 向 OpenAI 求证后的说法与帮助文档一致，�
 
 实测反馈不一。Reddit 用户在持续多天的文档审阅中发现「Dot 一直记得自己做到了哪里」，中途插问后能回到原任务（[Reddit：拿棍子戳 Dots]({{< relref "/docs/dots/sources/community/2026-10-01-reddit-poking-dots-with-sticks" >}})）；另有用户（经公众号文章转述 Reddit 帖子）称 10 月 19 日那个周末连续任务没接上，要重新唤起 dot 并解释前情（[十个海外案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})）。国内用户指出 dot 只有一个持续对话、没有分栏，长上下文没有任务分区，不利于管理大项目（[靖轩：深度体验 11 天]({{< relref "/docs/industry/sources/community/2026-10-10-jingxuan-dots-11-days" >}})）。三条都是单个用户的报告。
 
-12 月的实测多次提到只有一条对话带来的两面。業務システム.com 作者模拟中小企业的 Plus 实测（12-11 至 12-12）中，作者在手机上只用刚才那个来指代，dot 就接上了电脑上进行中的报价，电脑上也显示同一串往来（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})，日文原文，未翻译）。Vaul Labs 的作者则称一切都发生在一段长长的对话里，几件活同时在跑时，只能请 dot 替他记着，「然后祈祷它没被上下文淹死」（[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。同一作者的 Muse 实测作为对照：Muse 可以用侧聊按话题分开，在侧聊里交代的规矩回到主聊天仍记得（[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})，日文原文，未翻译）。另一位长期用户指出，由于 dots 使用持久的聊天界面，很难判断 dot 的某次主动行为是不是几个月前某条提示的结果（[Dot 自主发现编码新纪录]({{< relref "/docs/dots/sources/community/2026-12-04-dot-made-discovery-without-asking" >}})）。
+12 月的实测多次提到只有一条对话带来的两面。業務システム.com 作者模拟中小企业的 Plus 实测（12-11 至 12-12）中，作者在手机上只说「刚才那份」，dot 就接上了电脑上进行中的报价，电脑上也显示同一串往来（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。Vaul Labs 的作者则称一切都发生在一段长长的对话里，几件活同时在跑时，只能请 dot 替他记着，「然后祈祷它没被上下文淹死」（[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。同一作者的 Muse 实测作为对照：Muse 可以按话题另开侧边聊天（Side chat），「在侧边聊天里交代的已定事项，回到主聊天后它仍然记得」（[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})）。另一位长期用户指出，由于 dots 使用持久的聊天界面，很难判断 dot 的某次主动行为是不是几个月前某条提示的结果（[Dot 自主发现编码新纪录]({{< relref "/docs/dots/sources/community/2026-12-04-dot-made-discovery-without-asking" >}})）。
 
 ## 自定义指令与更多插件数据
 
@@ -85,18 +85,18 @@ The New Stack 2026-12-02 向 OpenAI 求证后的说法与帮助文档一致，�
 | 资料 | 观察 |
 | --- | --- |
 | [Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}}) | 在提出任何要求之前，第一条消息就提出用 ChatGPT 历史记录里已有的数字做月度财务快照；作者提醒「你的 dot 会读取你现有的 ChatGPT 上下文」 |
-| [中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}}) | 新建的 dot 第一次问候就用真名称呼作者，并提议接着做前一天在普通 ChatGPT 里做的订单读取测试；作者只自称社长，dot 也用实名称呼（日文原文，未翻译） |
+| [中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}}) | 新建的 dot 第一次问候就用真名称呼作者，并提议接着做前一天在普通 ChatGPT 里做的订单读取测试；作者只自称社长，dot 也用实名称呼 |
 | [Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}}) | 还在给 dot 起名时，dot 就提出帮忙准备当晚要发布文章的社交媒体告知；dot 自述依据过去的 ChatGPT 对话与记忆和公开的 note 个人页，作者注明「这只是 dot 自己的说明」 |
 | [三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}}) | 问 dot「你对我是如何了解的」，它以此前 ChatGPT 中的讨论为依据作答，但「回答说对最近的日程并不了解」；作者无法判断是共享范围所限，还是 ChatGPT 一侧也没有 |
 | [四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}}) | 「它已经知道我的 ChatGPT 历史和连接的应用，所以一开始就有用」 |
 
-这与官方说法一致：dot 从 ChatGPT 记忆起步，可以搜索过去的对话（[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})）。同一现象也有人列为缺点：日本中小企业场景的四款同题实测把会带入平时 ChatGPT 的信息列在 Dots 的顾虑里（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})，日文原文，未翻译）；上面那位作者建议，不想把工作和私人信息混在同一账号里的，要先决定怎么分开使用（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
+这与官方说法一致：dot 从 ChatGPT 记忆起步，可以搜索过去的对话（[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})）。同一现象也有人列为缺点：日本中小企业场景的四款同题实测把「会带进平时 ChatGPT 的信息」列在 Dots 的顾虑里（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）；上面那位作者建议，不想把工作和私人信息混在同一账号里的，要先决定怎么分开使用（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
 
 推断：对已经长期使用 ChatGPT 的用户，dot 不需要冷启动；代价是用户难以预先知道 dot 会带入哪些旧信息，而 ChatGPT 记忆可以查看、dot 自己的笔记不能，两边的可控程度不对称。
 
 ## 记住规矩：实测与评测
 
-業務システム.com 作者的实测先让 dot 记住三条业务规矩（某客户最优先、报价答复须社长确认后再发、向某外协厂商每月 25 日付款），之后的报价、台账、年末安排中 dot 不用提醒也照做，例如报价回复停在草稿等社长确认；隔天让它复述，三条一字不差。作者同时说明，对话只有一条，前面的回答仍在屏幕上，单靠笔记能记住多少这次没有验证（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})，日文原文，未翻译）。同一作者的四款同题实测中，Dots、Muse、Gemini 的规矩复述都记为通过，Duet 未测（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。
+業務システム.com 作者的实测先让 dot 记住三条业务规矩（某客户最优先、报价答复须社长确认后再发、向某外协厂商每月 25 日付款），之后的报价、年末年初安排中 dot 不用提醒也照做，例如报价回复停在草稿等社长确认、年末安排把该客户放在最优先；验证最后与第二天（12-12）两次让它复述，三条都一字不差。作者同时说明，对话只有一条，之前的回答还留在同一画面上，「仅凭笔记能记住多少，本次验证没能确认」（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。同一作者的四款同题实测中，Dots、Muse、Gemini 的规矩复述都记为通过，Duet 未测（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。
 
 PersonalAgentEval（MatrAIx，排行榜 12-03 更新）的分项中，Dots 的「记忆维护」为 74.5 分，40 个智能体的平均为 53.7 分（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。这是第三方基准，方法见资料页。
 

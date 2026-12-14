@@ -2,7 +2,7 @@
 title: "OpenAI Dots 资料分析和总结"
 linkTitle: "分析总结"
 weight: 20
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   OpenAI Dots 是内置在 ChatGPT 中、每个都有自己云端计算机的常驻智能体；发布时面向 100 美元起的 Pro 和企业，2026-12-02 起下放到 20 美元的 Plus 并开放欧洲，12-08 起可有自己的邮箱。分析覆盖截至 2026-12-13 收集的 61 篇 Dots 资料和行业资料中与 Dots 相关的部分（91 篇）。
@@ -127,4 +127,4 @@ flowchart LR
 - **新功能**：dot 邮箱何时向 Plus 开放、发送上限、Enterprise 预览何时结束；外呼测试的范围、地区、被叫方同意与录音规则；Codex CLI 中的 Dot 是否正式推出。
 - **独立验证**：第三方安全审计；大样本的任务完成率；数周以上的计划任务稳定性；Dotmail、外呼、Android 的实测；Wallet 的实际使用情况；推送通知送达不稳定的原因。
 - **渠道与规则**：Teams 是否仍受支持；「批准一次」覆盖的范围；Plus 的自定义规则入口；欧洲开放后的合规措施；加州起诉 OpenAI 的一手资料。
-- **资料本身**：CNBC DevDay 直播稿只收了两条，IPO 和融资部分未收；「100 万个 dots」的一手出处；FSR 实测只收了节选；两篇日文中小企业实测（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）尚待翻译。
+- **资料本身**：CNBC DevDay 直播稿只收了两条，IPO 和融资部分未收；「100 万个 dots」的一手出处；FSR 实测只收了节选。

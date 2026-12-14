@@ -2,7 +2,7 @@
 title: "OpenAI Dots：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   个人套餐的 dots 数据是否用于训练取决于「为所有人改进模型」设置（PCWorld 称默认开启，欧盟和英国除外），企业版默认不训练；12-02 发布的 dots 隐私中心称不出售个人信息、不直接用后台研究线程训练。12-08 起 dot 有了自己的邮箱，收发的邮件视同 ChatGPT 对话，转发线程里他人的信息也可能被记住；外呼测试中 dot 自报 AI 身份，商家可退出。dot 的记忆仍无法逐条删除；EEA、英国、瑞士 12-02 起开放。
@@ -52,7 +52,7 @@ dots 与带本地访问的 Work 都不提供严格的零数据保留；任务在
 
 导出方面，资料中没有面向用户的 dot 数据导出功能；用户可以通过 OpenAI 隐私门户或 dsar@openai.com 提交访问、更正、删除请求，没有账户也可以提交（[隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}})）。管理员可以通过 Compliance API 和 Analytics API 导出数据。
 
-Plus 开放后的个人实测提醒了另一个方向的数据流：dot 会读取已有的 ChatGPT 上下文。Explore AI Together 的作者收到 dot 的第一条消息，就是根据 ChatGPT 历史里的数字主动提出做月度财务快照，他建议「在设置 dot 之前，先弄清楚里面有什么」（[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})）。業務システム.com 的久野嘉樹称新建的 dot 会带入日常 ChatGPT 的记忆与近期对话（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})），他只自称社长，dot 却用实名称呼他；反过来 dot 的对话也会进入日常 ChatGPT 的记忆，工作与私人信息要分开就得先决定账户怎么用。他还发现新建 dot 时引导页推荐连接 Microsoft 的邮件、日历等服务，其中邮件默认就是打开的，直接点下一步可能接上公司的真实邮箱。
+Plus 开放后的个人实测提醒了另一个方向的数据流：dot 会读取已有的 ChatGPT 上下文。Explore AI Together 的作者收到 dot 的第一条消息，就是根据 ChatGPT 历史里的数字主动提出做月度财务快照，他建议「在设置 dot 之前，先弄清楚里面有什么」（[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})）。業務システム.com 的久野嘉樹称新建的 dot 会带入日常 ChatGPT 的记忆与近期对话（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})），他只自称社长，dot 却用实名称呼他；反过来 dot 的对话有时也会反映到日常 ChatGPT 的记忆里，且「dot 记住的东西无法逐条查看或删除，删除的方法只有重置（删除）dot」，工作与私人信息要分开就得先决定账户怎么用。他还发现新建 dot 时引导页推荐连接 Microsoft 的邮件、日历等服务，其中邮件默认就是打开的，直接点下一步可能接上公司的真实邮箱。
 
 推断：对个人用户来说，dots 的隐私控制颗粒度很粗。能做的是选择连接哪些应用、关闭模型改进、整体删除 dot；看不到 dot 记住了什么，也不能只删一部分。社区有文章认为「能随时收回的权限才产生信任」（[灵络：之后呢]({{< relref "/docs/industry/sources/community/2026-11-04-lingluo-personal-ai-center" >}})），dots 目前的设计在这一点上偏弱。
 

@@ -2,7 +2,7 @@
 title: "OpenAI Dots：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   早期评测分歧大，社交平台好感最低；11 月起的第三方基准（micro1、PlaceBench、AIMultiple、PersonalAgentEval）和 12 月日本几项同题实测把 dots 排在前列或同列。问题集中在网站拦截、浏览器登录、确认过多，以及状态与结果不一致、出问题不主动告知。
@@ -55,7 +55,7 @@ description: >
 
 **能力边界。** NYT 专栏中，dot 以没有基于实时位置触发的能力为由，拒绝「到健身房时推送训练计划」；OpenAI 的 Embiricos 回应称 dots 最初是为比日常杂事难得多的任务设计的。
 
-**确认过多。** 这是 12 月新增的抱怨。業務システム.com 的作者在 Plus 上约 3 小时的验证中审批约 10 次，连读取台账也要许可，审批界面是英文；他查到插件的默认权限初始设置全是总是确认（常に確認），四款同题对照中也记下 Dots 每次作业都要许可（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。VelocityCurve 写「有早期用戶訂一趟接駁車，要分三次按同意」，未注明出处（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。PCWorld 作者测试 dot 邮箱时，dot 每次被诱导回复邮件线程都反复向他确认，他认为「谨慎得过了头」（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。这与上文 Zoya Vasquez 的催款信误发方向相反，说明确认的松紧取决于设置和场景，资料不足以判断默认值是否变过。
+**确认过多。** 这是 12 月新增的抱怨。業務システム.com 的作者在 Plus 上约 3 小时的验证中审批约 10 次，连读取台账也要许可，审批界面是英文；他查到插件的默认权限初始设置全是「始终确认」，四款同题对照中也记下 Dots「批准确认很多，每做一步都来请求许可」（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。VelocityCurve 写「有早期用戶訂一趟接駁車，要分三次按同意」，未注明出处（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。PCWorld 作者测试 dot 邮箱时，dot 每次被诱导回复邮件线程都反复向他确认，他认为「谨慎得过了头」（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。这与上文 Zoya Vasquez 的催款信误发方向相反，说明确认的松紧取决于设置和场景，资料不足以判断默认值是否变过。
 
 **插件与交互式内容。** Bloomberg 记者用 Dots 比较 Uber 和 Lyft 的打车价格失败，dot 建议到普通聊天里逐个查看插件，记者称这「令人沮丧，因为 Dots 被宣传为一个能自行处理任务的工具」（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
 

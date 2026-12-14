@@ -2,7 +2,7 @@
 title: "OpenAI Dots：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-12-13
+analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
   每个 dot 有一台 OpenAI 托管的持久云端计算机（Linux + Chrome），可选连接用户的一台或多台电脑，并能把任务委派给 Codex 和 ChatGPT Work；2026-12-02 开放给 Plus 后形态未变。官方仍未公开规格、并发和超时，12 月有用户实测到 Kata 轻量虚拟机、9 个 CPU、9.7 GiB 内存、仅 20 GB 的 /workspace 可写。
@@ -77,7 +77,7 @@ PC Watch 12-11 的实测补上了电脑离线时的行为：dot 能通过电脑�
 
 ## 成本与限制
 
-官方的用量口径是：与 dot 的对话不计入 ChatGPT 使用限额，dot 在 Work 或 Codex 中启动的任务照常计入；发布稿称发布后第一个月有延长额度（[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})），帮助中心 11-30 版删去了首月延长的说法，12-02 版改为 Plus 的每日工作量上限暂时提高、将来可能下调，达到上限后不能在其他线程启动新任务（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。業務システム.com 的作者在 Plus 上观察到，dot 启动的 ChatGPT Work、Codex 作业与 dot 从同一份额度中扣除，ChatGPT 的使用状况里分 5 小时与每周两档；做完报价、台账、外协调查等六件事后，两档分别剩 98% 和 96%（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})，日文原文，未翻译）。价格与额度的完整说明见[开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}})。官方资料没有给出云端计算机的并发数、单任务超时或算力配额。
+官方的用量口径是：与 dot 的对话不计入 ChatGPT 使用限额，dot 在 Work 或 Codex 中启动的任务照常计入；发布稿称发布后第一个月有延长额度（[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})），帮助中心 11-30 版删去了首月延长的说法，12-02 版改为 Plus 的每日工作量上限暂时提高、将来可能下调，达到上限后不能在其他线程启动新任务（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。業務システム.com 的作者在 Plus 上观察到，dot 启动的 ChatGPT Work、Codex 作业与 dot 从同一份额度中扣除，ChatGPT 的使用状况里分 5 小时与每周两档；做完报价、台账、外协调查等六件事后，两档分别剩 98% 和 96%（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。价格与额度的完整说明见[开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}})。官方资料没有给出云端计算机的并发数、单任务超时或算力配额。
 
 响应速度方面有一例实测：Slide Factory 在 Slack 中 16:24 发出的请求 17:13 才被接到，17:15 收到回答（[Slide Factory 第一天]({{< relref "/docs/dots/sources/community/2026-10-03-slidefactory-dots-first-day" >}})）。《纽约时报》两周实测中，dot 的网页浏览器不断出故障，批量投递求职申请的任务卡住（[NYT 五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}})）。
 
@@ -107,9 +107,9 @@ PC Watch 12-11 的实测补上了电脑离线时的行为：dot 能通过电脑�
 
 ## 12 月的实测：云端浏览器与持久状态
 
-Plus 开放后的用户实测与官方描述一致。業務システム.com 的作者称关掉对话后，dot 做好的文件和打开的页面原样保留，第二天可以接着做；dot 在自己的专用浏览器里打开 Amazon、乐天市场、MonotaRO 比价并加入购物车后停下，作者称同题的三款产品里只有 dot 打开了 Amazon（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})，日文原文，未翻译）。朝鲜 Biz 12-10 的三款 AI 秘书实测中，「Dots 在需要输入护照或卡片信息时，把浏览器控制权直接交给了用户」，敏感信息不必输入聊天窗口，但用户要自己操作网站；Muse 与 Pickle 则让用户在应用内输入（[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})）。一位 note 用户 12-08 在 Plus 首次设置时只选了 dot 专用的云端浏览器、没有授权访问自己的电脑（[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})）。
+Plus 开放后的用户实测与官方描述一致。業務システム.com 的作者称关掉对话后，dot 做好的文件和打开的页面原样保留，第二天可以接着做；dot 在自己的专用浏览器里打开 Amazon、乐天市场、MonotaRO 比价并加入购物车后停下，作者称同题的三款产品里只有 dot 打开了 Amazon（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。朝鲜 Biz 12-10 的三款 AI 秘书实测中，「Dots 在需要输入护照或卡片信息时，把浏览器控制权直接交给了用户」，敏感信息不必输入聊天窗口，但用户要自己操作网站；Muse 与 Pickle 则让用户在应用内输入（[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})）。一位 note 用户 12-08 在 Plus 首次设置时只选了 dot 专用的云端浏览器、没有授权访问自己的电脑（[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})）。
 
-12 月的横评基本都把每个 dot 一台云端电脑作为与 Muse、Duet、Grok Bot 的共同点，差别在入口、主动性和费用（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})）；这些对照多为据官方页面的案头整理，不另作引用。社区观点中，Vaul Labs 作者指出 Dot 的所有工作都在一段长对话里，不能直接找更专门的智能体，多件事并行时只能请它记着，对比 Grok Bot 的专家 Bot 编排（[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。
+12 月的横评基本都把每个 dot 一台云端电脑作为与 Muse、Duet、Grok Bot 的共同点，差别在入口、主动性和费用（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})）；这些对照没有测量运行环境本身，规格只引用上文的用户实测。社区观点中，Vaul Labs 作者指出 Dot 的所有工作都在一段长对话里，不能直接找更专门的智能体，多件事并行时只能请它记着，对比 Grok Bot 的专家 Bot 编排（[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。
 
 每个账户的 dot 数量仍是一个：社区资料称 Pro、Business、Enterprise 每人一个 dot，印度用户的实测也写「每个符合条件的账号可以设置一个」（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})）；Offhand 的对照引 dot 页面「以后会有更多 dot」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。TestingCatalog 报道的 Codex CLI 开发代码中出现了浏览「个人与共享的 Dots」和企业账号的团队 Dots 的界面（[Dots 进 Codex CLI]({{< relref "/docs/dots/sources/media/2026-12-09-dots-support-codex-cli" >}})），说明多个 dot 的形态已在代码中出现，但 OpenAI 没有宣布。帮助中心 12-13 版写明，删除 dot 不会自动生成替代品（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。
 
