@@ -92,6 +92,33 @@ AIX财经称各家对 Personal Agent 定义不一，「肖弘的Cue给出的定�
 | [商业与规模](business/) | 无用户与收入数据，Google Play 下载超 10 万；张涛称发布前两周才拆出、尚未发力；「卖电脑的生意」；恢复独立日期三种说法；对标 Muse |
 | [实际效果与可靠性](reliability/) | 八份实测多在首日；邮件、后台任务、蹲守能用；说完成不等于完成；国内账号对照无明显优势；PersonalAgentEval PII 19.1%，10 个案例中最低 |
 
+## 发展方向
+
+**Cue 走的是按资源收费的订阅生意：会员档位之外，把智能体的电话号码和云电脑单独出售；产品从 Manus 分出来，做成面向个人生活的独立品牌；12 月起从邀请制的小规模探索转向开放注册，市场放在美国、日本等海外地区。**
+
+以下判断依据截至 2026-12-13 收集的资料，只归纳已经发生的做法指向哪里。
+
+1. **从收费结构看，方向是按资源和用量收费，而不是从交易里抽成。** 帮助中心的价格表按会员档位收费（Pro 月付 100、年付 1000 美元，Max 月付 200、年付 2000 美元），电话号码是单独的订阅（新购 9.99 美元/月），云电脑也单独计费（[帮助：套餐与价格]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-plans-prices" >}})、[帮助：智能体电话号码]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-agent-phone-number" >}})）；用量按周计算，用完没有重置包可买，只能等重置或换套餐（[帮助：用量额度]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-usage-allowance" >}})）。App Store 内购里号码按国家、Cloud Computer 按项列出（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）。付款一侧，Cue 只负责支付，订单、交付、退款由商家管理，帮助页写明第三方购买的交易对象是商家（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[帮助：钱包与购买]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-wallet-purchases" >}})）；资料里没有 Cue 抽成的官方说法。见[开放与价格](access-pricing/)、[商业与规模](business/)。
+2. **从拆分与改名看，方向是做成独立于 Manus 的个人生活品牌。** Cue 有自己的应用、域名、帮助中心（help.cue.im）和会员，Skills 与 Manus 分开，会员不通用（[帮助：Skills]({{< relref "/docs/manus-cue/sources/official/2026-10-01-help-skills" >}})、[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）；12-09 App Store 应用名由「Cue by Manus」改为「Cue: Your Personal AI Agent」，12-05 起隐私政策和条款链接改到 cue.im（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）；12 月的消息渠道是 Apple Messages、WhatsApp、Telegram、LINE，Slack 已撤下（[帮助：消息连接]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-messaging-connections" >}})）。分开得还不彻底：账号和数据仍与 Manus 共用，不能只删 Cue（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})），隐私联系邮箱仍是 manus.im 域名（[帮助：数据与隐私]({{< relref "/docs/manus-cue/sources/official/2026-11-18-help-data-privacy" >}})）。见[交互渠道](channels/)、[隐私](privacy/)。
+3. **从开放节奏看，方向是从小规模探索转向开放获客。** 9-28 发布时凭邀请码抢先体验（[Manus 2.0 发布文]({{< relref "/docs/manus-cue/sources/official/2026-09-28-introducing-manus-2-0" >}})），12-11 修改的帮助页写明新用户不凭邀请码也能注册（[帮助：注册无需邀请码]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-sign-up-sign-in" >}})、[帮助：邀请码]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-invitation-code" >}})）；同期帮助中心第一次公布价格表（[帮助：套餐与价格]({{< relref "/docs/manus-cue/sources/official/2026-12-11-help-plans-prices" >}})），两个应用商店的介绍删去了获得资格后免费附带 Plus 的那一句（[Google Play 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-04-google-play-listing" >}})、[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})）。是否意味着新用户不再免费用 Plus，资料没有说明。见[开放与价格](access-pricing/)。
+4. **从地区布局看，方向是以海外为主、逐个地区本地化。** 11 月出现日本本地化界面和「探索日本」页，卡片涉及 PayPay、Suica 等本地服务（[innovaTopia 试用]({{< relref "/docs/manus-cue/sources/media/2026-11-28-innovatopia-cue-hands-on" >}})），Cue 进入日本 App Store 效率类排行榜（[Cue 与 Muse 对照]({{< relref "/docs/industry/sources/community/2026-11-27-cue-vs-muse-design-comparison" >}})）；电话号码陆续开出香港、加拿大、新加坡等地（[App Store 介绍]({{< relref "/docs/manus-cue/sources/official/2026-11-05-app-store-listing" >}})），Link 支付自桌面版 1.1.9 起跨地区可用（[帮助：钱包与购买]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-wallet-purchases" >}})），Explore 按用户所在位置提出可以代办的事（[Cue 推出 Explore]({{< relref "/docs/manus-cue/sources/official/2026-11-25-cue-agents-explore-launch" >}})）。国内账号下电话和钱包走不通（[奇点研究社一周实测]({{< relref "/docs/manus-cue/sources/community/2026-10-19-qidianyanjiushe-cue-one-week" >}})）。见[开放与价格](access-pricing/)、[连接器](connectors/)。
+5. **从执行方式看，方向是把高频查询从浏览器挪到结构化数据接口。** 实测中后台命令行任务快而稳，需要点网页的任务慢（[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})、[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})）；Parallel 12-10 称 Cue 的本地研究改用它的 Places API，从浏览器逐页查看的几分钟缩短到约 2 秒（[Parallel：Cue 本地研究]({{< relref "/docs/manus-cue/sources/community/2026-12-10-parallel-cue-places-api" >}})，厂商自述）。浏览器操作慢，又要按 Token 计成本，与第 1 条的按用量收费直接相关。见[运行环境](runtime/)、[连接器](connectors/)。
+
+**官方与第三方的说法**（与上面的归纳分开）：
+
+- 肖弘称「我一直觉得Manus挺像是一个卖电脑的生意」；财经涂鸦认为 Cue 把出售计算资源与持续运行时间的路线推向了个人智能体（[财经涂鸦]({{< relref "/docs/manus-cue/sources/media/2026-09-29-caijingtuya-xiaohong-on-cue" >}})）。
+- 张涛称 Cue 发布前两周才从 Manus 拆出，Manus 继续服务 business 场景，Cue 专注个人生活、面向海外；Cue「现在还没有发力」，能否大规模推广要看首日、七日、三十日留存和传播系数（[Founder Park：张涛谈 Cue]({{< relref "/docs/manus-cue/sources/media/2026-12-07-founderpark-zhangtao-cue" >}})）。
+- 官方在发布当晚表示国内产品正在组队开发（[极果实测]({{< relref "/docs/manus-cue/sources/media/2026-09-30-jiguo-cue-hands-on" >}})、[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。
+- 小易认为 Cue 有钱包、有扫码生成的商家智能体，「离交易抽成更近」（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）；中金认为独立型助手缺少流量入口、服务成本高（[中金]({{< relref "/docs/industry/sources/community/2026-11-04-cicc-personal-agent-outlook" >}})）。
+
+**约束**：
+
+- 效果：第一个同题基准 PersonalAgentEval 给 Cue 的任务完全解决率 19.1%，在 10 个案例产品中最低（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）；首日实测中智能体注册的 Claude 账号 22 分钟后被封，说已安排的任务其实没建（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。网页操作慢、平台风控是反复出现的短板。见[实际效果与可靠性](reliability/)。
+- 安全：付款之外的审批边界靠在指令里写，没有系统开关（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})、[Simon聊AI 教程]({{< relref "/docs/manus-cue/sources/community/2026-09-29-hanzhang-cue-tutorial" >}})）；钱包帮助页提到权限和限额，但没有给出具体设置（[帮助：钱包与购买]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-wallet-purchases" >}})）；SFEIR 指出，Cue 的智能体身份不在任何企业目录里，也没有指定负责人（[智能体身份两种模型]({{< relref "/docs/industry/sources/community/2026-12-11-sfeir-agent-identity-cue" >}})）。见[安全](security/)。
+- 隐私：Rank Agents 的编辑因数据规则不清、公司两度易主，在 10-24 撤回推荐（[RankAgents 评测]({{< relref "/docs/manus-cue/sources/community/2026-11-20-rankagents-cue-review" >}})）。见[隐私](privacy/)。
+
+**决定方向的未知数**：开放注册后新用户是否需要付费、Plus 的正式价格；用户数、留存与传播系数；会不会从交易中抽成；云电脑两档的区别与是否随会员附带；国内产品的时间表；Cue 使用的模型。
+
 ## 资料缺口
 
 - **实测**：同一测试者的复测、数周以上的长期使用；美国本地环境下的电话代接、扫码点单、付款、消息平台实测；用户自己的实测（`exploration/` 为空）。
