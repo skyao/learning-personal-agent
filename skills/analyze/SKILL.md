@@ -212,6 +212,13 @@ content/zh-cn/
    - 这次最有用的新视角：一是 WhatsApp 一事把「拦截」分成两种，服务方挡外来智能体与宿主平台在自家产品与竞品之间做选择，后者才引来竞争执法，且结果按监管辖区分化（单列一张时间表）；二是 12 月第三方划分开始把企业级（Gemini Minis、Autopilot）单列，按「智能体用谁的身份」划线；三是国内三家同时押个人与办公两条线并合并团队，资料分散在 Tech星球、千问办公分析与灵光总览里，合起来才成一节。
    - 「」检查查出 Mashdigi 的繁体原文被写成简体（同一短语在别的资料里有简体，全库比对会漏判，要按（资料, 短语）成对再核一次）。
 
+30. 做法记录（2026-12-15 主题 concepts，新建页）：
+   - 这个主题没有产品页，结构取自旧仓库总览篇（`../learning-ai-agent/content/zh-cn/agents/personal/presentations/01-introduction-final/` 前四部分）与 `01-introduction/source/evolution-research-2026-10-25.md`；旧版的观点与结构保留，事实一律改引本仓库资料页，旧版有、本仓库没有资料页的节点（Generative Agents、DeepSeek-R1 等）不写，记入资料缺口。
+   - 资料用 `inventory.py tag 概念与演进`（35 篇）加关键词补查（前世今生、家谱、定义、演进、Harness、OpenClaw 等，12 次以上取 7 篇讲定义与演进的），6 组 Sonnet 约 1–4.5 分钟。任务说明的小节改为 definitions、capabilities、layers、evolution、frameworks、others、source-issues；大论文（2024 综述 240 KB、ReAct、Toolformer）要求按章节定位，不逐字读。
+   - 「能做什么」与边界案例不读产品主题页，只用脚本打印 12 个产品总览的「定位」一节（约 49 KB），再链到各主题页与 `analysis/_index.md` 的一句话结论。
+   - 草稿短宏：资料 `[[K12]]`（不写文字时展开取 linkTitle），主题页 `[[a:slug|文字]]`，产品总览 `[[po:产品|文字]]`；展开脚本检查目录存在。
+   - 社区作者的名字以 frontmatter 的 author 为准：起草时把 Datawhale 综述（郑天）写成了「一篇架构长文」（那是阿言er 的文章），核对 author 后改正。繁体原文（Swanky）的引语照原文写。
+
 ## 增量更新
 
 新资料入库后：
