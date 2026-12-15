@@ -53,6 +53,8 @@ Today 产品经理 Suki 称微信不能垄断一个人工作和生活的全部�
 
 集成页称权限按来源授予，可以只连日历、之后再加邮件；断开某来源即移除访问权限；任何会改变事物的操作都先等用户确认；第三方可通过「List Your Integration」提交集成，会被审核用户价值、权限和数据安全（[集成页]({{< relref "/docs/today/sources/official/2026-11-05-integrations" >}})）。官方定义文建议权限分阶段给（[官方定义文]({{< relref "/docs/today/sources/official/2026-08-04-what-is-ai-personal-agent" >}})）。
 
+浏览器路径没有按来源授权这一层。Today 有两种浏览器：首页称云端电脑「可以打开浏览器」（[国内版首页]({{< relref "/docs/today/sources/official/2026-11-28-homepage-china" >}})），中国版 Chrome 插件则让 Today 在用户自己已登录的网站里读取页面、点击、输入和填写表单（[Chrome 插件（中国版）]({{< relref "/docs/today/sources/official/2026-10-15-chrome-extension-china" >}})）。插件商店页写到的控制只有两种：在任务里说明做到哪一步为止，例如「把这张报名表填好，先不要提交。」；以及在插件里退出登录、在 Chrome 中停用或移除插件来断开（同上）。截至 12-08 的资料里，没有网站允许或屏蔽列表、访问网站前的询问设置或按网站设只读；集成页说会改变事物的操作先等确认，但没有说明是否覆盖浏览器操作。对照其他产品，Dots 的管理员可以按域名放行或屏蔽，Grok Bot 有网络控制和管站内操作的 Auto-review 规则，Muse 有网页访问的询问档与按网站放行（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[Grok Bot：连接器]({{< relref "/docs/grok-bot/analysis/connectors" >}})、[Muse：连接器]({{< relref "/docs/muse/analysis/connectors" >}})）。推断：在任务里写「先不要提交」是聊天指令层面的限制，新加坡三机构的提示正提醒不要只靠这类指令约束智能体（[新加坡三机构提示原文]({{< relref "/docs/industry/sources/media/2026-11-06-csa-govtech-imda-personal-ai-agents-advisory" >}})）；插件走的是用户本人的登录状态，浏览器能做什么就等于这些账号能做什么。
+
 晚点访谈中，被问到亚马逊封禁 Muse，受访者称会尽最大努力一家家谈合作，生态不是一成不变的（[晚点]({{< relref "/docs/today/sources/media/2026-10-16-latepost-today-ai-interview" >}})）。产品笔记作者推断，腾讯、蚂蚁在投资人之列，可能为后续开放合作提供可能（[产品笔记]({{< relref "/docs/today/sources/community/2026-10-22-chanpinbiji-today-funding" >}})）。小易的拆解文则认为，超级 App 不开放时独立 Agent 在国内能做深的「只剩办公室里的那部分工作」（[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})）；王安江认为 Today 的执行能力很大程度上取决于平台的开放程度，因此在自己的评估中把它的「执行」一项标为「待验证」（[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})）。
 
 ## 三层连接方式与「不够 Agent-friendly」（2026-12-06）
@@ -74,6 +76,7 @@ Today 产品经理 Suki 称微信不能垄断一个人工作和生活的全部�
 - 国内版完整的连接器清单与读写范围；国际站与国内版的差异对照。
 - 社区 Skills 的数量、来源与审核（11 月首页只给了三个示例）。
 - 连接器失效（授权过期、接口变化）的处理方式。
+- 浏览器路径（云端浏览器与 Chrome 插件）有没有网站层面的设置，以及操作前确认是否覆盖浏览器操作。
 - 与腾讯、蚂蚁等投资方是否有生态合作。
 
 ## 主要资料
