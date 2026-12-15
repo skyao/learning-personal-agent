@@ -33,7 +33,7 @@ Manus 本体的 Cloud Computer 在帮助中心被定义为持续运行的 Ubuntu
 
 ## 用户可以看、关掉应用仍运行
 
-xiangxiang103 用的 Mac 版右侧有「智能体的电脑」面板，可以实时看智能体操作的画面；关掉应用后智能体仍在运行（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。硅星人在群聊中也从右侧展开过智能体的电脑屏幕查看实际操作（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。念洲看到这台电脑默认开着一个浏览器，还能进终端和文件夹；注册 Notion 卡在验证码时，智能体请作者接管浏览器自己填（[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})），说明用户可以接管。
+xiangxiang103 用的 Mac 版右侧有「Agent 的电脑」面板，可以实时看智能体操作的画面；关掉应用后智能体仍在运行（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。硅星人在群聊中也从右侧展开过智能体的电脑屏幕查看实际操作（[硅星人]({{< relref "/docs/manus-cue/sources/media/2026-09-29-guixingren-manus-2-cue" >}})）。念洲看到这台电脑默认开着一个浏览器，还能进终端和文件夹；注册 Notion 卡在验证码时，智能体请作者接管浏览器自己填（[念洲实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-nianzhou-cue-first-test" >}})），说明用户可以接管。
 
 肖弘称云上 Computer Use「不会和我自己争抢电脑光标」，说的是 Manus 本体（[财经涂鸦]({{< relref "/docs/manus-cue/sources/media/2026-09-29-caijingtuya-xiaohong-on-cue" >}})），xiangxiang103 把这句话用在 Cue 的云电脑上（[xiangxiang103 实测]({{< relref "/docs/manus-cue/sources/community/2026-09-29-xiangxiang103-manus-2-cue-hands-on" >}})）。飞雪谈AI 称「个人云电脑」的概念最早由 Manus 提出，作用是 7×24 小时在线、不因用户关机而中断（[飞雪谈AI]({{< relref "/docs/industry/sources/community/2026-10-16-feixue-personal-agent-comparison" >}})）。
 
