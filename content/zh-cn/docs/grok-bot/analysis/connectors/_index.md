@@ -144,6 +144,8 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 
 连接器策略与网络策略是两层：阻止一个应用不会阻止该服务的网站，关闭网页路径需要仅限 Enterprise 的 Network Controls（[文档：安全 FAQ]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security-faq" >}})）。在允许列表模式下，另有「Apply to MCP servers」开关（默认关闭），开启后远程 MCP 服务器和内置连接器的出站主机也须在允许列表内。12-04 的「网络与连接」页解释了原因：连接器由 SpaceXSI 服务器调用，不经 Bot 电脑的网络，默认不受电脑的允许列表约束；开关打开后不匹配的连接器被拒，成员会看到该申请放行哪个目的地，组继承这一设置且无法关闭（[docs：网络与连接]({{< relref "/docs/grok-bot/sources/official/2026-12-04-docs-network-and-connectivity" >}})、[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。
 
+浏览器路径本身有两层控制。一层管去不去：Network Controls 用允许列表或被屏蔽站点约束电脑上的 shell 命令与浏览器、WebFetch 和已连接的应用，被屏蔽站点只收主机名，团队与组合计至多 50 个，文档写明匹配「是按主机名尽力而为，不是安全边界」（[docs：网络与连接]({{< relref "/docs/grok-bot/sources/official/2026-12-04-docs-network-and-connectivity" >}})）。另一层管进了网站之后做什么：Auto-review 和「先询问」「自动允许」规则也覆盖浏览器里的操作，官方提醒避免「允许浏览器里的一切」这类宽泛规则（[docs.x.ai：审批、安全与隐私]({{< relref "/docs/grok-bot/sources/official/2026-10-29-xai-docs-approvals-security-and-privacy" >}})），但规则「指导审查器，不是硬性拦截」（[docs：审批与自动审查]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-approvals-and-auto-review" >}})）。与 Dots 的网站允许与屏蔽列表、Muse 的询问与按网站放行相比，Grok Bot 对网站内的具体操作多了一层由模型判断的检查，但三家都没有按网站设只读这样的硬性限制（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[Muse：连接器]({{< relref "/docs/muse/analysis/connectors" >}})）。
+
 2026-11-13 至 11-16 的 Team Bot 文档写明了团队里的连接器归属（[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})、[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})）：
 
 | 场景 | 用谁的连接器 |
