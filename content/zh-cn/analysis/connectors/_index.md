@@ -15,7 +15,7 @@ description: >
 - **MCP 成了自定义接入的公共底座，结构化接口在挤占浏览器。** Poke 整个连接器体系建在 MCP 上；Grok Bot、Gemini（限美国）、Muse、Dots、Duet、WorkBuddy、灵光都允许接用户自己的 MCP 或自定义连接器。12 月有几处从浏览器换到接口的例子：Manus Cue 的本地研究改用 Parallel 的 Places API，WorkBuddy 借苹果提供的 MCP 编辑 Keynote、Pages、Numbers，Dots 借 MCP Events 订阅外部事件。但千问负责人提醒「MCP 或 Skill 并不等于一个 App 完整的业务能力」。
 - **授权开始细到单个工具，默认值却差得很远。** Muse 把工具分读取、写入、敏感写入三档，敏感写入不能设为「始终允许」；12 月 Grok Bot 管理员可把连接器限定为只读或指定工具，Duet 的每个工具可设「需要核准」。但默认值相反：Duet 引导页写明它可以在几乎每个连接器中读取和行动而无需询问，Dots 在日本实测里插件初始全部「始终确认」。共同的漏洞仍在浏览器：只读插件管不住云端浏览器里登录的同一账户。按封转交的自有邮箱（dot 邮箱、Muse Mail）是比授权整个收件箱更细的替代。
 - **封堵是这个主题最大的变量，而且在跟着各家进新市场。** 亚马逊 9 月起挡住 Muse，a16z 的测试里 Muse、Instinct、Dots 每次亚马逊结账都被挡；美联航 11-11 禁止个人智能体订票；北美银行拒绝智能体用客户凭证登录。12 月 Muse 进入新市场后，新加坡 OCBC、渣打，韩国 Coupang、Catchtable、Korail，日本 Amazon.co.jp 也挡住了它。国内 166 款 App 拒绝豆包手机助手的屏幕代操作，灵光进不了淘宝，Today、Manus Cue 接不进微信。
-- **出路是让服务方「有门可走」，但门由服务方定。** 支付交给 Stripe Link、Shop Pay、Google Pay（AP2）、ChatGPT Wallet、支付宝 AI付 等少数钱包；商家通道有沃尔玛 Agent Gateway、Zocdoc MCP、DoorDash（12 月同时接入 Muse 与 Instinct）、韩国 8 家平台与 Dots 的合作（据朝鲜 Biz）；协议层有 Poppy 1.0。据 Nile 整理，Muse 店内结账目前只经 Shopify；灵光 12-09 接入 AI付，官方称首批五家餐饮商家可在对话内付款，尚无独立实测。外部智能体带来的交易量仍很小：据 Alpha Flow 引述，Uber 万圣节周外部智能体只带来 4 次打车和约 500 单外卖。
+- **出路是让服务方「有门可走」，但门由服务方定。** 支付交给 Stripe Link、Shop Pay、Google Pay（AP2）、ChatGPT Wallet、支付宝 AI付 等少数钱包；商家通道有沃尔玛 Agent Gateway、Zocdoc MCP、DoorDash（12 月同时接入 Muse 与 Instinct）、韩国 8 家平台与 Dots 的对接（12-03 公布，可加购物车，结账仍在各平台）；协议层有 Poppy 1.0。据 Nile 整理，Muse 店内结账目前只经 Shopify；灵光 12-09 接入 AI付，官方称首批五家餐饮商家可在对话内付款，尚无独立实测。外部智能体带来的交易量仍很小：据 Alpha Flow 引述，Uber 万圣节周外部智能体只带来 4 次打车和约 500 单外卖。
 - **实测：连接器内好用，连接器外停住，断了也不一定说。** Grok Bot 与 Duet 六任务对比 25 比 16，作者称「主要是一个连接器分数」；a16z 的 11,307 次购物运行中，智能体主动提出连接应用的比例 Grok Bot 5%、其余不到 1%。Bloomberg 记者的 Google 连接断开时，Grok Bot 立刻通知，Dots 要追问才说，其他产品「要么保持沉默，要么把可用工具全试一遍才承认自己做不到」。
 
 ## 各家做法对照
@@ -133,7 +133,7 @@ Microsoft Autopilot 的做法自成一类：文档反复写「添加技能或插
 | 2026-11 | eBay、The RealReal、Kohl's | 限制或收紧机器人防御；Coach、Gap 只许浏览不许结账 | Muse |
 | 2026-11-11 | 美联航 | 修订运输合同，禁止「AI Agent」订票、改票，无论旅客是否监督 | Muse、Dots |
 | 2026-12-05 | Amazon.co.jp | 日本社区实测：Muse 的云端浏览器访问商品页 12.4 秒后被拒，没有可操作的验证码；12-12 另一篇实测换路径仍是错误页面 | Muse |
-| 2026-12-06 | 新加坡 OCBC；渣打 | 据《海峡时报》报道，OCBC 检测并阻止智能体访问网银；渣打封堵其网络外的第三方智能体（单一报道来源） | Muse |
+| 2026-12-06 | 新加坡 OCBC；渣打 | OCBC 称已部署措施，检测并阻止智能体访问网银和手机银行或在其中自主操作，但《海峡时报》记者测试时，Muse 被导向拒绝访问页后重试几次仍到了登录页；渣打封堵其网络外的第三方智能体，同时研究让智能体为机构交易的受管控通道；DBS 未说是否专门封堵（[海峡时报：OCBC 封堵智能体]({{< relref "/docs/muse/sources/media/2026-12-06-straits-times-ocbc-blocks-ai-agents" >}})） | Muse |
 | 2026-12-10 | 韩国 Coupang、Catchtable；Naver、Korail | 前两家直接拦截智能体访问；Naver 在登录购买时、Korail 在订票时受阻，Korail 也限制了韩国本土的 Pickle | Muse |
 
 a16z 与 The Prompting Company 10-22 至 11-08 的 11,307 次购物运行给出了量化对照：Muse、Instinct、Dots 在亚马逊的每一次结账都被挡，Grok Bot 每次走到购物车；支持游客结账的商店 81% 的运行能走到结账最后一步，强制登录的全部半路放弃（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。Merkle 黑五测试中，一家零售商挡下了智能体全部 158 次浏览请求（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})）。Nile 12-07 的购物实测里，Instinct 对三个 Amazon 商品都说看不到价格，其他网站都能找到（[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})）。Bloomberg 一个月实测后称，这些智能体能做的事受限，「部分原因是品牌方限制自主聊天机器人在其网站上的行为」；Muse 在 Facebook Marketplace、Instagram、Threads 上能做事，是自家平台的例外（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
@@ -142,7 +142,7 @@ a16z 与 The Prompting Company 10-22 至 11-08 的 11,307 次购物运行给出�
 
 美联航给出的三条理由很有代表性：共享凭证可能导致非预期购买或里程使用；智能体值机可能违反旅客本人确认行李的联邦法规；不愿在元搜索和 OTA 之上再加一个中间商。禁令并不禁一切机器：Kayak、Hopper、Google Flights 仍可用。Mule AI 作者的判断是，禁的是「无法归属的机器客户端」，个人智能体持有原始凭证，「是因为没有人交付委托标准」（[美联航首个源站禁令]({{< relref "/docs/industry/sources/community/2026-11-12-muleai-united-origin-site-ban" >}})）。
 
-反方向的动作只有一条：据朝鲜 Biz 12-10 的报道，Dots 已与 Olive Young、Musinsa、Gmarket、Kurly 等韩国 8 家平台正式合作，同文把 KORAIL 阻断 Pickle 订票、Naver 限制账号登录关联作为对照；OpenAI 没有官方说明（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})）。
+反方向的动作只有一条：OpenAI 12-03 宣布 Dots 与 Olive Young、Musinsa、G마켓、Kurly 等韩国 8 家平台正式对接。用户可以在对话中比较商品、查看库存与配送日程后加入购物车，最终购买和付款仍须用户在各平台自己完成；AI타임스 的配图把它称作购物插件，openai.com 上没有找到对应公告页（[AI타임스：韩国 8 家平台对接]({{< relref "/docs/dots/sources/media/2026-12-03-aitimes-dots-korea-eight-partners" >}})）。朝鲜 Biz 12-10 把这一合作与 KORAIL 阻断 Pickle 订票、Naver 限制账号登录关联并列对照（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})）。
 
 **国内：超级 App 的墙。** 豆包手机助手 9 月推出「默认允许、可声明退出」的代操作规则，10-14 公示期满即有 155 款应用声明拒绝，10-21 调整为 166 款；工信部办公厅 11-06 公布 10-24 印发的 42 号文，要求未经应用开发者电子签名同意，智能体不得强制调用应用，把终端智能体调用翻转为「默认禁止、显式同意」（[具体深刻：PA 是怎样的生意]({{< relref "/docs/industry/sources/community/2026-12-04-personal-agent-business-depth" >}})）。跟踪产品的处境：
 
@@ -234,9 +234,9 @@ Alpha Flow 把智能体购物拆成一条流水线，每段各有标准：商务
 - 各家默认权限的官方说明：Duet「几乎每个连接器」不经询问的范围、Muse 自家三个连接器不能在 Muse 内断开的原因、Grok Bot 读取类调用是否经 Auto-review。
 - 连接器授权失效（令牌过期、权限变更、限流）的处理，除 WorkBuddy、Grok Bot 外几乎没有官方说明；连接断开时是否主动告知用户，只有 Bloomberg 一位记者的对照。
 - 第三方开发者平台的审核通过率、周期和分成：Muse 3,000 多份提交中上线多少、Gemini Connected Apps Platform、Poke Recipe 分成的实际数字；Instinct 收入分成的合作方与比例。
-- 12 月新开放的交易通道的独立实测：灵光 AI付 能否在对话内完成付款、Muse 七个商务连接器写回业务系统的深度、DoorDash 在 Muse 与 Instinct 中的接入方式、Dots 与韩国 8 家平台合作的形式。
+- 12 月新开放的交易通道的独立实测：灵光 AI付 能否在对话内完成付款、Muse 七个商务连接器写回业务系统的深度、DoorDash 在 Muse 与 Instinct 中的接入方式、Dots 在韩国 8 家平台加购物车的实际表现。
 - Poppy 在任何跟踪产品中的应用内实测；Shopify 何时开放订单类作用域；OpenAI、Google、Anthropic 对 Poppy 的态度。
-- 被封堵的厂商回应：OpenAI、xAI、Instinct 对亚马逊拦截都没有公开回应；亚马逊与 Meta 谈判只有 Fortune 一个来源；新加坡 OCBC、渣打封堵的一手文件，韩国平台的拦截是否专门针对 Muse；Duet 上线前「选择阻止」的是哪些网站。
+- 被封堵的厂商回应：OpenAI、xAI、Instinct 对亚马逊拦截都没有公开回应；亚马逊与 Meta 谈判只有 Fortune 一个来源；OCBC、渣打对封堵范围的公开说明（目前只有《海峡时报》采访中的表态），韩国平台的拦截是否专门针对 Muse；Duet 上线前「选择阻止」的是哪些网站。
 - 国内：微信、淘宝向独立智能体开放的任何计划；42 号文落地后对 WorkBuddy 电脑操控、灵光、Today 的影响。
 - 连接器被主动使用的频率：除 a16z 购物测试外，没有资料统计智能体实际调用连接器与走浏览器的比例；外部智能体带来的交易量只有 Alpha Flow 转引的 Uber、DoorDash 几个数字。
 
