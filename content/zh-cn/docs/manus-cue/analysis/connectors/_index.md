@@ -32,6 +32,8 @@ xiangxiang103 列出设置菜单有「连接器」一项，第一屏是 GitHub�
 
 连接器用什么机制（官方 API、MCP 或其他）、授权粒度如何、失效如何处理，资料都没有说明。Cue 帮助中心的消息连接页区分了两件事：消息渠道是用来和智能体聊天的，应用连接器是让 Cue 使用另一个服务的，后者另有一篇帮助页（[帮助：消息连接]({{< relref "/docs/manus-cue/sources/official/2026-12-01-help-messaging-connections" >}})，资料库未收）。
 
+浏览器路径同样没有资料显示有单独的控制。Dots 的管理员可以停用云端浏览器、按域名放行或屏蔽，Grok Bot 有 Enterprise 的网络控制和管站内操作的 Auto-review 规则，Muse 有网页访问的询问档与按网站放行（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[Grok Bot：连接器]({{< relref "/docs/grok-bot/analysis/connectors" >}})、[Muse：连接器]({{< relref "/docs/muse/analysis/connectors" >}})）；Cue 截至 12-13 的资料里，没有网站允许或屏蔽列表、网页访问的询问设置或按网站设只读。能看到的约束有两种：实测中智能体在付款前、条款同意处、PayPay 转账前停下等确认（见[安全]({{< relref "/docs/manus-cue/analysis/security" >}})），用户可以在应用右侧的电脑面板实时看它操作、必要时接管浏览器（见[运行环境]({{< relref "/docs/manus-cue/analysis/runtime" >}})）。推断：Cue 常让智能体用自己的邮箱和账号去网站注册办事，浏览器能做什么更多受智能体自己账号的权限限制，而不是用户账号；但用户在云电脑浏览器里登录过的网站，资料没有说明有任何限制。
+
 ## 本地研究：从浏览器转向 Parallel 的 Places API
 
 Parallel 12-10 发布面向个人智能体的结构化搜索，Cue 是文中 Places API 的客户案例（[Parallel：Cue 本地研究]({{< relref "/docs/manus-cue/sources/community/2026-12-10-parallel-cue-places-api" >}})，厂商博客）。据该文，Cue 原来做本地研究靠云端浏览器智能体逐页浏览地图，用户反映要花几分钟；改用 Places API 后，「在约 2 秒内把结构化的本地选项拉进其 Trip Planner」（同上）。文中引张涛的话称，查找本地信息是用户最常让 Cue 做的事之一（同上）。Parallel 称在同一批研究任务上与计算机操作并排比较，每个正确答案快 14 倍、便宜 4 倍；标题里的「快 300 倍」在收录的正文里没有对应的对照基数（同上）。这些数字都是厂商自述，没有独立验证。
@@ -63,6 +65,7 @@ Rank Agents 的编辑还报告 Cue 支持 MCP 服务器，但这是他个人的�
 ## 资料缺口
 
 - 完整连接器清单、连接机制、授权粒度与撤销方式；AgentMail 与 Cue 自带邮箱的关系。
+- 浏览器路径有没有网站层面的设置（放行或屏蔽哪些网站、访问前是否询问）。
 - Manus API 对 Cue 智能体开放的范围；MCP 支持的官方说明。
 - 与商家（扫码点单、Explore）的合作方式；除 Parallel 外，Cue 还接了哪些结构化数据服务。
 - Link 跨地区可用的实测。
