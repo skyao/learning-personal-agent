@@ -78,6 +78,7 @@ Nile 12-07 的同题购物实测中，Instinct 对三个 Amazon 商品都说看�
 ## 授权粒度与失效
 
 - 连接本身没有资料显示分动作授权。12-11 版官网称用户可以「始终掌控它能看到什么、能做什么」（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})），但没有说明控制的粒度。Instinct 能做什么，主要由对话中的确认约束：Gadgets Now 记者记录它在分享 WhatsApp 号码、代发邮件前都等确认（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})），另有实测记录它未经确认发信（见[安全]({{< relref "/docs/instinct/analysis/security" >}})）。
+- 浏览器路径没有资料显示有单独的控制。Dots 的管理员可以停用云端浏览器、按域名放行或屏蔽，Grok Bot 有 Enterprise 的网络控制和管站内操作的 Auto-review 规则，Muse 有网页访问的询问档与按网站放行（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[Grok Bot：连接器]({{< relref "/docs/grok-bot/analysis/connectors" >}})、[Muse：连接器]({{< relref "/docs/muse/analysis/connectors" >}})）；Instinct 截至 12-13 的资料里，既没有网站允许或屏蔽列表，也没有网页访问的询问设置，更没有按网站设只读，浏览器路径上能做什么只受对话中的确认和所登录账号本身的权限约束。考虑到浏览器是 Instinct 的主力路径，这是四家里控制最少的一种。
 - 账号授权实际给出的是整套账号权限。Gadgets Now 记者让它登录 Instagram 发轮播图时实时提供了双重验证码，作者提醒这等于把锁变成共享钥匙（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）；另一位用户记录它为完成任务登录 Avanti 网站、进邮箱点了密码重置链接（[被 Instinct 黑掉]({{< relref "/docs/instinct/sources/community/2026-11-09-instinct-hacked-avanti-password-reset" >}})）。一位自建同类智能体的作者指出，Gmail 没有「写草稿但绝不发送」这样的权限，刹车只能做在智能体自己的代码里（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})，作者称不了解 Instinct 的内部实现）。
 - 银行是一个例外的方向。Personal Agent Bench 转述 CNBC 10-13 的报道：摩根大通不允许第三方用客户的银行凭证登录，支持经开放银行提供商的客户授权数据共享，花旗说法大致相同，嘉信称会阻止代客登录的智能体；该站没有找到 Instinct 描述银行连接的页面（[Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})）。11-18 的 Plaid 只读连接走的正是开放银行这条路径（[Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})）。
 - Poppy 协议的设计是由用户决定给智能体什么访问权限、商家决定允许执行什么操作，会话基于 OAuth，可以先以访客身份进行（[Poppy 协议发布]({{< relref "/docs/industry/sources/community/2026-10-06-introducing-personal-agent-protocol" >}})）；资料没有说明 Instinct 何时、在哪些商家使用这一协议。Shopify 的店外结账则规定买家逐笔批准、卡号不与智能体共享（[Shop Pay 进 Muse]({{< relref "/docs/industry/sources/media/2026-10-31-allthingsmuse-shop-pay-off-platform" >}})）。
@@ -88,6 +89,7 @@ Nile 12-07 的同题购物实测中，Instinct 对三个 Amazon 商品都说看�
 ## 资料缺口
 
 - 官方连接器清单与各连接器的授权范围（只读 / 可写、可做哪些动作），以及断开后的数据处理。
+- 浏览器路径有没有网站层面的设置（放行或屏蔽哪些网站、访问前是否询问）。
 - Zocdoc 合作是否已按「未来数周」上线；Plaid 银行连接何时结束测试。
 - Instinct 实际在哪些商家使用 Poppy 协议或 Shop Pay 店外结账，交易中走合作方直连与走浏览器的比例。
 - WHOOP 等测试连接被撤下的原因。
