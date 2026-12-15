@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-12-13
 updatedAt: 2026-12-13
-tags: [实测评测, 开放与价格, 安全]
+tags: [开放与价格, 安全]
 products: [grok-bot, dots, gemini-spark, muse, instinct, claude-duet]
 dateNote: "2026-12-01 发布；2026-12-13 发现原文更新（六款变七款，新增 Google Workspace Minis，Claude Duet 按 12-10 去候补更新），已覆盖 original.md，已重新翻译"
 ---

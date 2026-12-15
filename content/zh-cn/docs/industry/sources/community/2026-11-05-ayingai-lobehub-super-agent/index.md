@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 不需要
 collectedAt: 2026-11-06
 dateNote: "微信公众号「AI产品阿颖」，发布时间取页面内嵌的 create_time：2026-11-05 19:57（北京时间）。"
-tags: [持续执行, 连接器]
+tags: [持续执行]
 products: []
 ---
 

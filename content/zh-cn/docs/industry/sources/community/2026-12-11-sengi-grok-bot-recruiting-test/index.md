@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-12-11
 tags: [实测评测, 持续执行, 连接器]
-products: [grok-bot, dots, muse]
+products: [grok-bot, dots]
 ---
 
 {{< source-info >}}

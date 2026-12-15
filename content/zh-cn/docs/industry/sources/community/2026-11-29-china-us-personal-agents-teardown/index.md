@@ -17,7 +17,7 @@ products: [muse, dots, claude-duet, grok-bot, microsoft-autopilot, manus-cue, to
 
 {{< source-info >}}
 
-**收录说明**：用户提供链接。原文在微信公众号，用浏览器的客户端标识直接下载页面，从 `#js_content` 抽取正文，图片地址取自 `data-src`。文末参考资料保留；其后的公众号署名卡片（「AI 产品小易 / 深度了解每一个 AI 产品」）属于推广，删去。
+**收录说明**：用户提供链接。原文在微信公众号，用浏览器的客户端标识直接下载页面，从 `#js_content` 抽取正文，图片地址取自 `data-src`。文末参考资料保留；其后的公众号署名卡片（「AI 产品小易 / 深度了解每一个 AI 产品」）属于推广，删去。文中多处「据报道」未点名媒体（Grok Bot 价格档与越权事件、Autopilot 扣 Credits、Today 推送与连接器）；Today 的两个案例即已收品玩与极客公园实测；Cue「iOS 还在等审核」已过时；照录（2026-12-15 处理资料页问题时注）
 
 **内容摘要**：作者按形态拆解 9 月以来中美各家 Personal Agent：个人 App（Muse、Duet）、进工作群（dots、Grok Bot、Autopilot）、嵌在超级 App 里（千问Go!、小豆）、创业公司（Manus Cue、Today），并列出各产品的发布日期与开放方式，如 Grok Bot 1.0 于 11 月 11 日发布、Autopilot 于 11 月 17 日预览。文章认为各家用的是同一套底层设计，记忆可改、推送可关是用户敢交出真事的前提。收费部分称各家收费跟着形态走，例如 Muse Power 档 20 美元/月、Maximum 档 100 美元/月。文章还转引报道称各家都还过不了「稳定办成」这一关，最后按「想交出去的事落在哪种形态里」给出选型建议。
 

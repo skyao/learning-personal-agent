@@ -10,7 +10,7 @@ language: "zh"
 fidelity: "节选"
 translation: "不需要"
 collectedAt: 2026-12-11
-tags: [概念与演进, 商业与规模, 记忆与上下文]
+tags: [概念与演进, 商业与规模]
 products: [today]
 dateNote: "节目页 shownotes 与时间轴存档；访谈正文无官方文字稿，未取得。"
 ---

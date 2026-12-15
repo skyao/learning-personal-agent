@@ -10,7 +10,7 @@ fidelity: 转载全文
 translation: 不需要
 collectedAt: 2026-12-07
 tags: [商业与规模, 概念与演进]
-products: [workbuddy]
+products: [workbuddy, muse, lingguang]
 dateNote: "转载自 Tech星球微信公众号文章，公众号原文链接未找到；转载页未标发布日期，页面显示“3天前”，按 2026-12-05 计"
 ---
 

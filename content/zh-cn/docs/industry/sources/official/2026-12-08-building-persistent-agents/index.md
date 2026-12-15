@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-12-10
 tags: [概念与演进, 持续执行, 安全, 记忆与上下文]
-products: [muse, instinct, claude-duet, dots, grok-bot]
+products: [muse, instinct, claude-duet, dots]
 ---
 
 {{< source-info >}}

@@ -10,7 +10,7 @@ language: zh
 fidelity: 全文
 translation: 不需要
 collectedAt: 2026-11-10
-dateNote: "微信公众号「Archieli」，发布时间取页面内嵌的 create_time：2026-11-11 07:00（北京时间）。"
+dateNote: "微信公众号「Archieli」，发布时间取页面内嵌的 create_time：2026-11-11 07:00（北京时间）。；collectedAt 按收集时的 UTC 日期记为 2026-11-10（收集提交时间为 2026-11-11 02:12 UTC，即北京时间 11-11 上午），不早于发布时间"
 tags: [实测评测, 运行环境]
 products: [grok-bot]
 ---

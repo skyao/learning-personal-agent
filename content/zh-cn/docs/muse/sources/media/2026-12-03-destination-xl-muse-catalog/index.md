@@ -11,6 +11,8 @@ fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-12-04
 tags: [发布, 连接器]
+basedOn: "Commercetools 新闻稿（PR Newswire），2026-11-23"
+basedOnUrl: "http://www.prnewswire.com/news-releases/dxl-expands-customer-reach-through-metas-ai-agent-muse-with-commercetools-302948173.html"
 products: [muse]
 ---
 

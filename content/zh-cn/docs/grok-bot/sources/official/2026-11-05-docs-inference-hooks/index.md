@@ -12,7 +12,7 @@ fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-11-28
 updatedAt: 2026-11-11
-dateNote: "文档不标日期，取收集日期；2026-11-28 发现原文更新：Validate Tool Calls 新配置默认开启（此前须待 Cursor 为团队开通后手动开启），一个响应的全部工具调用合为一个 tool_call 帧、一次裁决；「不覆盖」清单不再列语音通话"
+dateNote: "文档不标日期，取收集日期；2026-11-28 发现原文更新：Validate Tool Calls 新配置默认开启（此前须待 Cursor 为团队开通后手动开启），一个响应的全部工具调用合为一个 tool_call 帧、一次裁决；「不覆盖」清单不再列语音通话；工具分类中的 user-computer、user-phone、user-device 三类已删去"
 tags: [安全, 隐私]
 products: [grok-bot]
 ---

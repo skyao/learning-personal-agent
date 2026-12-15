@@ -19,7 +19,7 @@ products: [muse]
 
 **收录说明**：用户提供链接。原文在微信公众号，用浏览器的客户端标识直接下载页面，从 `#js_content` 抽取正文，图片地址取自 `data-src`。删去文末「End」标记及前后的推广图片；文末话题标签照录。
 
-**内容摘要**：雷科技的文章报道，北京时间 11 月 10 日 Meta 宣布 Muse 正式支持 Apple Watch 和 Google Wear OS 智能手表，用户可在手腕上用语音、文字交办任务、查看执行进度，Apple Watch 还支持表盘快速唤醒。文章称 Muse 的长期记忆和任务执行主要在云端，手表负责指令、提醒和确认，并回顾 Muse 此前接入 AI 眼镜、推出 Muse Charm。随后以 Even G2、Plaud、千问系列硬件为例，讨论硬件厂商对第三方 Personal Agent 的不同态度。
+**内容摘要**：雷科技的文章报道，北京时间 11 月 10 日 Meta 宣布 Muse 正式支持 Apple Watch 和 Google Wear OS 智能手表，用户可在手腕上用语音、文字交办任务、查看执行进度，Apple Watch 还支持表盘快速唤醒。文章称 Muse 的长期记忆和任务执行主要在云端，手表负责指令、提醒和确认，并回顾 9 月 Connect 上宣布 Muse 将接入 AI 眼镜（文中未写已上线）、推出 Muse Charm。随后以 Even G2、Plaud、千问系列硬件为例，讨论硬件厂商对第三方 Personal Agent 的不同态度。
 
 **保留理由**：Muse 登陆智能手表的中文报道，附对可穿戴硬件厂商影响的分析。
 

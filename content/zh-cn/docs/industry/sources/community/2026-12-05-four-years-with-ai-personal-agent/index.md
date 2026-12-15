@@ -12,7 +12,7 @@ translation: 不需要
 collectedAt: 2026-12-05
 dateNote: "微信公众号「一抔野生山泥菌」，发布时间取页面内嵌的 create_time：2026-12-05 17:46（北京时间）。"
 tags: [实测评测, 交互渠道, 持续执行]
-products: [instinct, muse, workbuddy]
+products: [instinct, muse]
 ---
 
 {{< source-info >}}

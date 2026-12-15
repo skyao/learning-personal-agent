@@ -10,6 +10,7 @@ language: en
 fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-12-09
+dateNote: "TechCrunch 发稿时间为 2026-12-09 9:50 AM PST（周三），正文称 Wang 于「周一」（12-07）宣布，原文自身日期不一致；date 取发稿日"
 tags: [交互渠道, 发布]
 products: [muse]
 ---

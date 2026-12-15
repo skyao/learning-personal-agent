@@ -1,7 +1,7 @@
 ---
 title: "GSMArena：未发布 WhatsApp 代码现 Muse 代发消息等六个工具"
 linkTitle: "WhatsApp内Muse工具曝光"
-date: 2026-12-11
+date: 2026-12-10
 originalTitle: "Meta's Muse AI agent will soon be able to send WhatsApp messages for you"
 sourceUrl: "https://www.gsmarena.com/metas_muse_ai_agent_will_soon_be_able_to_send_whatsapp_messages_for_you-news-75852.php"
 author: "未署名"
@@ -10,6 +10,7 @@ language: "en"
 fidelity: "全文"
 translation: "已翻译"
 collectedAt: 2026-12-11
+dateNote: "原文页面署 10 December 2026；目录名沿用收录时按取文日（12-11）所起的名字，未改，以免引用失效"
 tags: [功能更新, 交互渠道]
 products: [muse]
 ---

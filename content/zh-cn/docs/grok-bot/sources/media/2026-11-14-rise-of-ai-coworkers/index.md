@@ -10,7 +10,8 @@ language: en
 fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-11-29
-tags: [持续执行, 运行环境]
+dateNote: "date 为 YC 发布日；节目未标录制日期，嘉宾称 Team Bots「大约两周前」推出，官方 Team Bots 公开 beta 为 2026-09-28，推算录制约在 10 月中旬"
+tags: [持续执行, 运行环境, 安全, 交互渠道]
 products: [grok-bot]
 ---
 

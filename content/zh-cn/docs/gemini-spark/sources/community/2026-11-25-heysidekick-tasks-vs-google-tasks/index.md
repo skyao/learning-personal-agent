@@ -10,7 +10,7 @@ language: en
 fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-11-29
-tags: [安全]
+tags: [安全, 记忆与上下文, 连接器, 开放与价格]
 products: [gemini-spark]
 ---
 

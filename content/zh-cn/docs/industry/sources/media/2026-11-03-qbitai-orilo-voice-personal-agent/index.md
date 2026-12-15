@@ -11,7 +11,7 @@ fidelity: 全文
 translation: 不需要
 collectedAt: 2026-11-06
 dateNote: "微信公众号「量子位」，发布时间取页面内嵌的 create_time：2026-11-03 11:27（北京时间）。"
-tags: [实测评测, 持续执行, 连接器]
+tags: [实测评测, 持续执行, 连接器, 交互渠道]
 products: [muse]
 ---
 

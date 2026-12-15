@@ -11,8 +11,8 @@ fidelity: 全文
 translation: 不需要
 collectedAt: 2026-11-10
 dateNote: "微信公众号「腾讯科技」，发布时间取页面内嵌的 create_time：2026-10-26 17:22（北京时间）。"
-tags: [商业与规模, 记忆与上下文, 隐私]
-products: []
+tags: [商业与规模, 记忆与上下文, 隐私, 连接器]
+products: [muse, dots, manus-cue]
 ---
 
 {{< source-info >}}

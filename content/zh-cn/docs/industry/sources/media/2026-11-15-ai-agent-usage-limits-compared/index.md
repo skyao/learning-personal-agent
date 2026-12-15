@@ -12,7 +12,7 @@ fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-11-17
 tags: [开放与价格, 实测评测, 持续执行]
-products: [muse, gemini-spark, manus-cue]
+products: [muse, gemini-spark]
 ---
 
 {{< source-info >}}
@@ -22,6 +22,8 @@ products: [muse, gemini-spark, manus-cue]
 本页收录的文章于 2026-11-15 发布在 allthingsmuse。直接下载全文，未做任何删改。全文为英文，原文全文存于本目录的 original.md，网站上不显示，已翻译。文中的 Microsoft 一栏是消费级 Microsoft 365 套餐（Personal、Family、Premium），正文没有提到 Autopilot，2026-11-28 从 products 中去掉 microsoft-autopilot（用户决定）。
 
 本页全文无图片；含一张六款对照表。全部数字来自各公司定价与帮助页，非一手实测；Manus 的 4000 积分与每日 300 积分刷新来自读取其定价页的追踪数据而非 Manus 官方原文。文中涉及的 ChatGPT 指 ChatGPT 应用本身，未提及 OpenAI dots，products 字段未列入 dots。文中的 Claude 指 Claude 产品整体（Claude Pro、定时任务），原文没有提到 Claude Duet，2026-12-04 从 products 中去掉 claude-duet（用户决定）。
+
+原文没有 Cue，Manus 一行是 Manus 本体的积分，products 不列 manus-cue；原文「Spark」「Task」均未出现，Gemini 部分讲的是 Gemini 应用整体的订阅倍数与定时操作，按 Gemini 整体口径保留 gemini-spark；「定时操作属于付费档」在 11-17 Tasks 免费开放后已过时（2026-12-15 处理资料页问题时注）。
 
 ## 内容摘要
 

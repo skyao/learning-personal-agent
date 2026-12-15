@@ -10,7 +10,7 @@ language: zh
 fidelity: 全文
 translation: 不需要
 collectedAt: 2026-11-10
-tags: [安全, 商业与规模]
+tags: [安全, 商业与规模, 连接器]
 products: [muse, dots, instinct, grok-bot]
 dateNote: "页面显示的发表日期为 2026 年 10 月 21 日；36氪页面元数据的 article:published_time 显示为 2026-11-10，疑为页面生成时间，日期以页面显示为准。"
 ---

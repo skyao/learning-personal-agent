@@ -11,7 +11,7 @@ language: en
 fidelity: 全文
 translation: 已翻译
 collectedAt: 2026-12-03
-tags: [运行环境, 交互渠道, 持续执行]
+tags: [运行环境, 交互渠道, 持续执行, 开放与价格]
 products: [microsoft-autopilot]
 updatedAt: "2026-12-03"
 dateNote: "文档不标发布日期；日期取页面显示的最后更新日期（updated_at），页面元数据 ms.date 为 2026-11-10。Autopilot 文档集在 Ignite（2026-11-17）前后首次出现，与旧的 Microsoft Scout 文档集（learn.microsoft.com/en-us/microsoft-scout/）并存"

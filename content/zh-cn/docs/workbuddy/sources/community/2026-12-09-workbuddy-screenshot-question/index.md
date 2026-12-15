@@ -9,7 +9,7 @@ language: zh
 fidelity: 全文
 translation: 不需要
 collectedAt: 2026-12-10
-tags: [功能更新, 交互渠道, 实测评测]
+tags: [功能更新, 实测评测]
 products: [workbuddy]
 ---
 
