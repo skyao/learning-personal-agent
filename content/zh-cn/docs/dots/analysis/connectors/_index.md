@@ -5,7 +5,7 @@ weight: 40
 analyzedAt: 2026-12-14
 sourcesUntil: 2026-12-13
 description: >
-  dots 复用 ChatGPT 插件生态（12-02 官方称插件目录 10,000 多个），另有云端浏览器和本地电脑两条路径；12 月加入 1Password 登录、ChatGPT Wallet 付款、Salesforce 的 MCP 插件，12-08 起 dot 有了不必连接 Gmail 的自有邮箱。常见 SaaS 顺利，但连接断开时 dot 不一定主动说；平台拦截仍在，同时有韩国 8 家平台合作的报道。
+  dots 复用 ChatGPT 插件生态（12-02 官方称插件目录 10,000 多个），另有云端浏览器和本地电脑两条路径；12 月加入 1Password 登录、ChatGPT Wallet 付款、Salesforce 的 MCP 插件，12-08 起 dot 有了不必连接 Gmail 的自有邮箱。常见 SaaS 顺利，但连接断开时 dot 不一定主动说；平台拦截仍在，同时 OpenAI 12-03 宣布与韩国 8 家平台对接。
 ---
 
 ## 概要
@@ -14,7 +14,7 @@ description: >
 - 插件之外，dot 还可以用云端浏览器登录网站操作，或通过已连接的电脑使用本地文件、应用和浏览器。浏览器路径会绕过插件的只读限制，官方提醒两边的账户权限都要检查。OpenAI 称在与网站方合作扩大无插件网站的覆盖。
 - 12 月新增四类接入：经用户批准用 1Password 或 ChatGPT 密码管理器登录网站（密码不显示给模型）；ChatGPT Wallet 代付（美国）；Salesforce 通过新的 MCP 服务器提供增强版插件，在 dots 中原生运行；12-08 起 dot 有自己的 @dotmail.com 邮箱（先向 Pro、Business 推出），用户转发邮件即可交代任务，不需要连接 Gmail 或 Outlook。
 - 实测中常见 SaaS（Gmail、Slack、日历、Figma、Drive 等）基本可用，设置比自托管产品简单；非 Gmail 邮箱和自定义 MCP 摩擦较大，本地 MCP 进程无法在云端运行。Bloomberg 一个月的实测指出，连接断开时 dot 不一定主动告知，要追问才知道需要刷新 Google 连接；Uber 与 Lyft 比价也做不到。
-- 平台拦截仍在：a16z 的测试中 Muse、Instinct、Dots 在亚马逊的每一次结账尝试都被挡住；国内电商中淘宝被云端浏览器访问限制拦住。Merkle 11 月底的黑五测试中，一家零售商挡下了智能体全部 158 次浏览请求。另一方面，朝鲜 Biz 12-10 报道 Dots 已与韩国 8 家平台正式合作，这是资料中第一条 dots 与电商、旅行平台合作的报道。
+- 平台拦截仍在：a16z 的测试中 Muse、Instinct、Dots 在亚马逊的每一次结账尝试都被挡住；国内电商中淘宝被云端浏览器访问限制拦住。Merkle 11 月底的黑五测试中，一家零售商挡下了智能体全部 158 次浏览请求。另一方面，OpenAI 12-03 宣布 dots 与 Olive Young、Musinsa 等韩国 8 家平台正式对接，可在对话里比较商品、查库存后加入购物车，结账仍在各平台；这是资料中第一条 dots 与电商、旅行平台合作的报道。
 - 资料中没有 dots 专属的第三方开发者接入方式；商家侧有 Wallet 的 Commerce Partner Playbook。一位开发者的实测显示，dot 可以通过 MCP Events 订阅外部服务的事件，此前综述指出的缺少 webhook 触发的问题因此有了一条变通路径（是否通用未见官方说明）。
 
 ## 插件、浏览器、本地电脑三条路径
@@ -79,9 +79,9 @@ Merkle（Dentsu 旗下代理公司）在 2026 年黑五与网络星期一期间�
 
 CNET 11-25 的买菜实测也写到，Muse 和 Dots 能比价的网站有限，「一些商店和电商网站已屏蔽 AI 智能体访问其网址」（[Muse 与 Dots 买菜实测]({{< relref "/docs/industry/sources/media/2026-11-25-cnet-muse-dots-groceries" >}})）。日本中小企业场景的同题实测（12-12）则是另一种结果：比较安全鞋价格时，四款中只有 Dots 打开了 Amazon，但它自己把要找的厂商缩小到 2 家，第一名比 Muse 和 Gemini 找到的最低价高 1,465 日元（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。这与 a16z 的结果不矛盾：前者是浏览比价，后者是结账。
 
-截至 12-04 的资料中没有 OpenAI 与电商、旅行等平台达成合作的报道。朝鲜 Biz 12-10 的报道写道，「Dots 已与 Olive Young、Musinsa、Gmarket、Kurly、Yogiyo、Kyobo Book Centre、Hanatour、NOL（놀）等韩国 8 家平台展开正式合作」，同文把 KORAIL 阻断 Pickle 订票、Naver 限制账号登录关联作为对照（[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})）。资料中没有 OpenAI 对这一合作的官方说明，也没有 OpenAI 对被拦截的回应。
+OpenAI 12-03 宣布 dots 与韩国 8 家平台正式对接：Olive Young、Musinsa、NOL、G마켓、Kurly、Yogiyo、教保文库、Hana Tour，覆盖时尚美妆、买菜外卖、生活用品与图书、旅行。用户可以在对话中查找、比较各平台的商品与服务，确认库存、配送日程与能否到店自取后加入购物车；「最终确认购买和付款须由用户在各平台亲自完成」。配图注为 Musinsa 购物插件的使用示例，dots 同日起向韩国 Plus 用户开放（[AI타임스：韩国 8 家平台对接]({{< relref "/docs/dots/sources/media/2026-12-03-aitimes-dots-korea-eight-partners" >}})）。这则消息刊在 AI타임스 的新闻稿栏目，openai.com 上没有找到对应公告页。朝鲜 Biz 12-10 的实测文转述了这一合作，同文把 KORAIL 阻断 Pickle 订票、Naver 限制账号登录关联作为对照（[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})）。资料中没有 OpenAI 对被拦截的回应。
 
-推断：韩国的合作与 12-02 官方稿列出的 Walmart、Instacart 等合作应用（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）方向一致，说明 OpenAI 在用合作换通道；但合作的形式（插件、Wallet 商家接入还是浏览器放行）资料没有写。
+推断：韩国的合作与 12-02 官方稿列出的 Walmart、Instacart 等合作应用（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）方向一致，说明 OpenAI 在用合作换通道；AI타임스 的图注显示至少 Musinsa 走的是购物插件，而不是 Wallet 商家接入或浏览器放行；其余 7 家的接入形式资料没有逐一写明。
 
 ## 生态：沿用 ChatGPT 插件，取向偏工作
 
@@ -123,7 +123,7 @@ a16z 与 The Prompting Company 的购物测试（10-22 至 11-08，11,307 次完
 - 插件目录的清单（4,000 多个应用与 10,000 多个插件的口径差别，12 月第三方仍两种数字并用），以及哪些支持写入操作。
 - 第三方开发者为 dots 发布插件的方式、审核与分成规则。
 - 自定义 MCP 的官方接入说明（目前只有 Slide Factory 一例实测和 Offhand 的一句话）。
-- OpenAI 对亚马逊等平台拦截的回应；与网站方合作覆盖无插件网站的名单；韩国 8 家平台合作（据朝鲜 Biz）的官方说明与合作形式。
+- OpenAI 对亚马逊等平台拦截的回应；与网站方合作覆盖无插件网站的名单；韩国 8 家平台对接在 openai.com 上的公告、除 Musinsa 外各家的接入形式，以及加入购物车的独立实测。
 - 连接断开或过期时 dot 是否、何时主动通知用户（Bloomberg 报告不一定会说）。
 - MCP Events 等事件订阅的官方支持范围（目前只有一例用户实测）。
 - 连接器令牌的有效期、连接过期的触发条件，授权粒度是否细到文件夹或频道。
@@ -136,3 +136,4 @@ a16z 与 The Prompting Company 的购物测试（10-22 至 11-08，11,307 次完
 - 2026-12 补充：[发布说明：1Password 登录]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-1password-dots" >}})（1Password 登录）；[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（Wallet 与商家接入）；[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})、[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})（Salesforce）；[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})（a16z 购物测试）；[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（设置对照）。
 - 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（插件限制与浏览器权限的差别）；[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（Merkle 黑五测试中的零售商拦截）。
 - 2026-12-13 补充：[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})（dot 自有邮箱不需连接 Gmail）；[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})（密码管理器种类）；[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（插件数量对照、集成参差、连接断开不告知）；[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})（韩国 8 家平台合作）；[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})（插件设置与默认权限实测）；[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})（Google 登录与多个 Gmail 收件箱）；[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})（MCP Events 订阅）；[智能体身份两种模型]({{< relref "/docs/industry/sources/community/2026-12-11-sfeir-agent-identity-cue" >}})（Agent 365 注册）；[Muse 与 Dots 买菜实测]({{< relref "/docs/industry/sources/media/2026-11-25-cnet-muse-dots-groceries" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（商店屏蔽与 Amazon 比价）。
+- 2026-12-15 补充：[AI타임스：韩国 8 家平台对接]({{< relref "/docs/dots/sources/media/2026-12-03-aitimes-dots-korea-eight-partners" >}})（韩国 8 家平台对接的一手出处：名单、加购物车、结账留在各平台）。
