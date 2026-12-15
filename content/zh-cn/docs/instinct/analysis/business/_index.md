@@ -66,12 +66,12 @@ Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[�
 
 | 来源 | 口径与时间 | Instinct | 对照 |
 | --- | --- | --- | --- |
-| Forter（[七款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})） | 智能体订单份额；近 7 天 12-02 至 12-08 | 10% | Muse 51%、Grok 21%、ChatGPT 15%、Google 2%、Claude Duet 不足 1% |
-| Forter（[七款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})） | 90 天（9-10 至 12-08）订单 / 支出份额，均单 | 10% / 10%，240 美元 | 全部智能体均单 237 美元；Grok 281、ChatGPT 231、Muse 229 美元 |
+| Forter（[六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})） | 智能体订单份额；近 7 天 12-02 至 12-08 | 10% | Muse 51%、Grok 21%、ChatGPT 15%、Google 2%、Claude Duet 不足 1% |
+| Forter（[六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})） | 90 天（9-10 至 12-08）订单 / 支出份额，均单 | 10% / 10%，240 美元 | 全部智能体均单 237 美元；Grok 281、ChatGPT 231、Muse 229 美元 |
 | DataDome（[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})） | 黑五周（11-22 至 11-30）零售站点智能体请求份额 | 10.4%；购物车与结账请求 13.4% | Muse 52.9% / 48.7% |
 | DataDome（[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})） | 网络星期一（11-30）结账请求份额 | 由 13% 降至 9% | Muse 结账 50% |
 
-Forter 是每日刷新的活页，上表取自资料页 12-09 取文的 12-08 版。资料页记载的变化：11-29 版近 7 天份额由 7% 降到 6%，12-01 晚的刷新中近 7 天份额由 6% 跳到 10%、90 天订单与支出份额由 7% 跳到 10%，此后到 12-08 版一直是 10%；均单在 230 到 240 美元之间变动。Forter 没有解释 12-01 那次跳升的原因（[七款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})）。Forter 自 2026-09-01 起检测到 Instinct 的订单，并注明检测日期可能晚于实际开始下单的日期；Instinct 与 Muse、Grok、Claude Duet 一样操作商店自己的结账页面，不走 ACP、UCP 这类商务协议（[七款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})）。Forter 的黑五活页同版给出同一组份额，另给出全部智能体的数字：网络周（11-26 至 12-01）智能体订单为 2025 年旺季的 205 倍（[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})）。DataDome 只是一家厂商的样本，没有给出绝对数（[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})）。
+Forter 是每日刷新的活页，上表取自资料页 12-09 取文的 12-08 版。资料页记载的变化：11-29 版近 7 天份额由 7% 降到 6%，12-01 晚的刷新中近 7 天份额由 6% 跳到 10%、90 天订单与支出份额由 7% 跳到 10%，此后到 12-08 版一直是 10%；均单在 230 到 240 美元之间变动。Forter 没有解释 12-01 那次跳升的原因（[六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})）。Forter 自 2026-09-01 起检测到 Instinct 的订单，并注明检测日期可能晚于实际开始下单的日期；Instinct 与 Muse、Grok、Claude Duet 一样操作商店自己的结账页面，不走 ACP、UCP 这类商务协议（[六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})）。Forter 的黑五活页同版给出同一组份额，另给出全部智能体的数字：网络周（11-26 至 12-01）智能体订单为 2025 年旺季的 205 倍（[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})）。DataDome 只是一家厂商的样本，没有给出绝对数（[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})）。
 
 推断：两家第三方数据都显示 Instinct 在邀请制下拿到了智能体购物的约一成，是 Muse 之外仅次于 ChatGPT、Grok 一档的玩家；这比创始人自述的增长率更能说明它在交易上的实际体量，但份额不等于用户数，也不能换算成交易额。
 
@@ -142,7 +142,7 @@ Forter 是每日刷新的活页，上表取自资料页 12-09 取文的 12-08 �
 - [數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})：创始人经历、抽成未定。
 - [AI 抢订餐位]({{< relref "/docs/instinct/sources/media/2026-09-23-cnn-resy-restaurant-ban" >}})、[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})、[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})、[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})、[TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})：3.5 亿美元的各种写法。
 - [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})：专注是差异、分析师对广告的看法。
-- [七款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})：Forter 智能体订单份额（12-08 版）。
+- [六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})：Forter 智能体订单份额（12-08 版）。
 - [黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})：DataDome 黑五请求份额。
 - [甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})：甲子光年，10 万出头用户、1300 美元、成本与杠杆、4 月测试订阅。
 - [AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})：AIX财经，GMV 不是收入、对比 Manus、可复刻。

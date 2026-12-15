@@ -59,7 +59,7 @@ MarkTechPost 把 Spark 归入「账号即记忆」一类：依靠用户的 Googl
 
 这项功能没有单独公告：Plain AI Daily 在 2026-12-07 才通过帮助页普查发现这篇文章，并指出它是唯一把加拿大、韩国、土耳其列为排除地区的地方；作者据此修正了此前不付费放弃的是「数量和模型，而不是功能」的说法（[Tasks 取消付费要求]({{< relref "/docs/gemini-spark/sources/community/2026-12-02-plainaidaily-tasks-free-no-plan" >}})）。十款常驻智能体对照也写明「任务记忆仅限 AI Pro / Ultra」，并称记忆有区域限制（[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})）。12-02 起 Tasks 本身在更多地区免费（见[开放与价格]({{< relref "/docs/gemini-spark/analysis/access-pricing" >}})），任务记忆仍只给 Pro、Ultra。
 
-与上下文相关的另一项付费差异是上下文窗口：FreshSynapse 引 Google 的限额页称，免费档为 32,000 token，AI Pro 为 100 万 token，作者认为这「31 倍的差距对长篇研究任务很重要」（[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})，同文另一译本 [Dots 对 Gemini Tasks]({{< relref "/docs/industry/sources/community/2026-12-03-chatgpt-dots-vs-gemini-tasks-freshsynapse" >}})；该文是案头对照，作者未亲自运行）。
+与上下文相关的另一项付费差异是上下文窗口：FreshSynapse 引 Google 的限额页称，免费档为 32,000 token，AI Pro 为 100 万 token，作者认为这「31 倍的差距对长篇研究任务很重要」（[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})，同文另一译本 [Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})；该文是案头对照，作者未亲自运行）。
 
 帮助页没有写保存期限、容量和跨设备的情况。同期 ZDNET 报道 Gemini 推出「记忆摘要」，让用户查看和编辑聊天机器人掌握的个人信息（[ZDNET 免费版限额]({{< relref "/docs/gemini-spark/sources/media/2026-11-18-zdnet-tasks-free-limits" >}})）；与任务记忆的关系资料没有说明。PersonalAgentBench 观察到的跨产品现象是撤回偏好不等于删除记忆，重置后早期上下文有时重新出现，没有单列 Spark（[PersonalAgentBench]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
 

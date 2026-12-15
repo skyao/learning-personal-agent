@@ -89,7 +89,7 @@ TechCrunch 12-02 写范围是美国、加拿大、墨西哥的部分 Pro 用户�
 - PCWorld 12-10 列出五个风险：通过自动审查后可不经草稿直接回复全体、回复会参考既往对话、已发出的邮件「即使你从自己的账号删除了该邮件」也留在对方收件箱、欧盟与英国之外邮件默认可能用于训练、转发邮件带来提示注入风险。作者自己的 dot 在有限测试中每次被诱导回复线程都反复确认，但他不指望以后仍如此（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。
 - Kartalio 12-08 的评论认为，邮件是 ChatGPT 助手第一次变得「可寻址」的地方，转发一封邮件比交出整个收件箱的访问小得多（[Dotmail 权限模型]({{< relref "/docs/dots/sources/community/2026-12-08-dotmail-permission-model" >}})）。
 - 業務システム.com 作者写 Dotmail 12 月 9 日开始提供（官方与 MacRumors 写 12-08），他的 Plus 账号到 12 月 12 日还建不了，建议不敢连接真实收件箱的公司先从转发邮件开始（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
-- 12-03 的 FreshSynapse 两篇对照写在邮箱上线前，仍称专用邮箱地址「即将推出」或「仍在筹备中」（[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})、[Dots 对 Gemini Tasks]({{< relref "/docs/industry/sources/community/2026-12-03-chatgpt-dots-vs-gemini-tasks-freshsynapse" >}})）。
+- 12-03 的 FreshSynapse 两篇对照写在邮箱上线前，仍称专用邮箱地址「即将推出」或「仍在筹备中」（[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})、[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})）。
 
 推断：邮箱把所有者转交、dot 回复的路径做成了默认可直接发送，审查交给自动审查而不是所有者；与短信、Slack 相比，这是 dot 第一次能在所有者不逐条批准的情况下给工作区外的人发消息。官方用只能回复、不能主动新写和只认所有者发件地址两条规则收住范围。
 

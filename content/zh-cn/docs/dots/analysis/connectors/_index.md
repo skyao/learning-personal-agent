@@ -34,7 +34,7 @@ description: >
 | 资料 | 写法 | 口径说明 |
 | --- | --- | --- |
 | [Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（12-09） | 插件「超过 10,000 个」，值得注意的有 iCloud Mail 和 iCloud Calendar，其他集中在电商、外卖、交通和娱乐 | 记者一个月实测，与 12-02 官方稿一致 |
-| [Dots 对 Gemini Tasks]({{< relref "/docs/industry/sources/community/2026-12-03-chatgpt-dots-vs-gemini-tasks-freshsynapse" >}})、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})（12-03） | 10,000 多个插件 | 案头整理 |
+| [Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})（12-03） | 10,000 多个插件 | 案头整理 |
 | [史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})（12-10）、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})（12-12）、[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})（12-02） | 4,000 多个应用 | 沿用发布稿 |
 | [个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})（12-10） | 「數千個外掛，可調用 Codex」 | 未给具体数字 |
 

@@ -65,7 +65,7 @@ description: >
 
 | 出处 | 口径 | Muse | Grok | ChatGPT | Instinct | 其他 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Forter（[七款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})，12-09 取文的 12-08 版） | 近 7 天（12-02 至 12-08）智能体订单占比 / 90 天平均订单 | 51% / 229 美元 | 21% / 281 美元 | 15% / 231 美元 | 10% / 240 美元 | Google 2% / 119 美元；Claude Duet 不足 1% / 236 美元；全部智能体均单 237 美元 |
+| Forter（[六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})，12-09 取文的 12-08 版） | 近 7 天（12-02 至 12-08）智能体订单占比 / 90 天平均订单 | 51% / 229 美元 | 21% / 281 美元 | 15% / 231 美元 | 10% / 240 美元 | Google 2% / 119 美元；Claude Duet 不足 1% / 236 美元；全部智能体均单 237 美元 |
 | DataDome（[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})，黑五） | 全部智能体请求 / 购物车与结账请求 | 52.9% / 48.7% | — | 19.4% / 7.2% | 10.4% / 13.4% | Claude 12.7% / 27.2% |
 
 Forter 是每日刷新的活页，本页 12-06 版取的是 12-05 快照（Muse 52%、Grok 与 ChatGPT 各 18%），12-08 版 Grok 升到第二、ChatGPT 降到 15%；11 月底以来 Muse 的近 7 天份额在 51%–54% 之间波动，单个快照不足以说明趋势（各版变化据资料页收录说明，见[Grok Bot：商业与规模]({{< relref "/docs/grok-bot/analysis/business" >}})、[Muse：商业与规模]({{< relref "/docs/muse/analysis/business" >}})）。Forter 统计的是智能体亲自下的订单，窄于「AI 引流」和「AI 影响销售额」；各智能体被计入的起始日期不同（Grok、Instinct 自 9-01，Muse 自 9-21，Claude Duet 自 10-21），增长倍数里含有陆续被检出的因素（[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})）。DataDome 自己也说，请求量「并不能很好地说明谁在进行交易」（[黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}})）。两家都没有说明「Grok」是否就是 Grok Bot。
@@ -198,7 +198,7 @@ Alpha Flow 与王安江都建议用「每次成功交付的完整成本」衡量
 
 | 资料 | 用途 |
 | --- | --- |
-| [七款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}}) | Forter 智能体订单份额与均单（12-08 版） |
+| [六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}}) | Forter 智能体订单份额与均单（12-08 版） |
 | [智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}}) | Forter 智能体订单口径、旺季增长 205 倍、全部交易量 |
 | [黑五智能体超人类]({{< relref "/docs/industry/sources/media/2026-12-01-datadome-ai-agents-black-friday-2026" >}}) | DataDome 黑五智能体请求与结账份额 |
 | [TechCrunch：Uber 的智能体订单]({{< relref "/docs/industry/sources/media/2026-11-04-techcrunch-uber-agent-orders" >}}) | Uber、DoorDash 的智能体订单只有几单到几百单 |

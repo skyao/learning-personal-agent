@@ -49,7 +49,7 @@ Personal Agent Bench 从一个实际账号出发做了拆解（页面标注更�
 
 据 ET Now 报道的 Jefferies 2026-12-07 印度实测，它在 Blinkit、Zepto、Swiggy Instamart、Swiggy、Zomato 之间比价下单，但「Instinct 通过网站而不是手机应用下单」，因此进不了 Ownly、Toing 这类只通过应用提供的平台，也拿不到 Zomato 应用里更高的折扣（[Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}})）。这是云端浏览器路径的直接后果：虚拟环境里没有跑用户手机上的原生应用。
 
-Forter 的两篇活页（12-09 取文快照）把 Instinct 与 Muse、Grok、Claude Duet 归为爬取型（scraper）智能体：像购物者一样操作商店自有页面，浏览、加购、填表、付款，不走 ACP、UCP 这类协议；近 7 天（12-02 至 12-08）Instinct 占 Forter 网络智能体订单的 10%（90 天口径同为 10%），平均订单 240 美元，Forter 自 9-01 起检出它的订单（[七款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})）。这一份额 12-01 晚间的数据刷新中由 6% 跳到 10%，原文未解释原因（据两篇资料页的更新记录）。Forter 提醒，对自动化浏览器一律设验证，会把这些智能体所代表的客户挡在门外（[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})）。浏览器环境也带来遗漏：The Verge 记者的游泳课任务里，它漏掉了藏在弹窗里的先修课要求（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）。这类效果问题见 [实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}})。
+Forter 的两篇活页（12-09 取文快照）把 Instinct 与 Muse、Grok、Claude Duet 归为爬取型（scraper）智能体：像购物者一样操作商店自有页面，浏览、加购、填表、付款，不走 ACP、UCP 这类协议；近 7 天（12-02 至 12-08）Instinct 占 Forter 网络智能体订单的 10%（90 天口径同为 10%），平均订单 240 美元，Forter 自 9-01 起检出它的订单（[六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})）。这一份额 12-01 晚间的数据刷新中由 6% 跳到 10%，原文未解释原因（据两篇资料页的更新记录）。Forter 提醒，对自动化浏览器一律设验证，会把这些智能体所代表的客户挡在门外（[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})）。浏览器环境也带来遗漏：The Verge 记者的游泳课任务里，它漏掉了藏在弹窗里的先修课要求（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）。这类效果问题见 [实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}})。
 
 ## 后台的工作方式
 
@@ -94,7 +94,7 @@ Forter 的两篇活页（12-09 取文快照）把 Instinct 与 Muse、Grok、Cla
 - [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})：弹窗信息遗漏。
 - [Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}})：Jefferies 印度实测，只走网站、进不了纯应用平台。
 - [Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})：点存算力批处理与成本观点。
-- [七款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})：scraper 类归类、Instinct 订单份额与反机器人拦截。
+- [六款购物智能体排名]({{< relref "/docs/industry/sources/media/2026-11-21-forter-ai-shopping-agents-ranked" >}})、[智能体黑五 2026]({{< relref "/docs/industry/sources/media/2026-11-24-forter-agentic-bfcm-2026" >}})：scraper 类归类、Instinct 订单份额与反机器人拦截。
 
 社区
 
