@@ -205,6 +205,12 @@ content/zh-cn/
    - industry 选资料用一个脚本一次分出 TAG（带标签、未引用、collectedAt 晚于 analyzedAt）、RECOL（已引用且重收）、KW（关键词命中）、tag-old（带标签但早于 analyzedAt 且未引用）几类，再逐类取舍；tag-old 里 12-05 当天晚收的（Qiita 三产品比较）初次分析时还没进库，要补进来。共 22 篇约 810 KB，大综述单独一组，4 组 Sonnet 约 1–2.5 分钟。
    - 子 agent 报的资料页问题要回 `original.md` 看：2024 综述「如图 7 所示」与图注不符，原论文即如此，译文忠实，不算问题。
    - 这次最有用的新视角：一是 PersonalAgentEval 的记忆维护分与几个案例放进一张表，看出各家失败都在「照旧笔记行动、不读后来的邮件」，与 Meta 自己的 PSIVal、HorizonBench 说的是同一件事；二是 Dots、Grok Bot、Duet、Manus Cue 12 月的官方文档各有一句删不掉的残留，合成一张表才看出官方开始承认删除做不到；三是 12-07 互通公开信把记忆列为可以留在平台内的内部状态，与「记忆是壁垒」一节直接相关。
+29. 做法记录（2026-12-15 主题 landscape 增量）：
+   - 这个主题没有产品页，产品一侧不用 `git diff`，而是用脚本把 12 个产品总览的「定位」「时间线」两节按行与主题页上次提交（`0dd38564`）的版本比，只打印新增行（relref 折成〔文字〕，约 32 KB，整读），再看 `docs/watchlist.md` 与 `tracking.md` 的 diff。
+   - industry 资料按「标签新资料 + 关键词补查 + 已引用重收」三类挑（同 access-pricing 增量），关键词表加上「互通、反垄断、CMA、监管、Business API」；只看命中次数会漏掉短而关键的资料（互通公开信、国信实名关联只命中个位数），要再扫一遍 12-05 后收的、未引用资料的标题。格局类的关键事件常在产品资料里（CMA 立案、以色列禁令、OCBC 封堵都在 muse、instinct 目录），这几篇也交给子 agent 一起提取。
+   - 任务说明沿用初次的小节（products、comparisons、relations、frameworks、timeline、others、source-issues），38 篇约 1 MB 分 4 组 Sonnet，约 3–4 分钟；relations、comparisons 两节最有用。合并笔记的 Bash 输出超过约 30 KB 会被截存到文件，直接用 Read 读合并后的分节文件。
+   - 这次最有用的新视角：一是 WhatsApp 一事把「拦截」分成两种，服务方挡外来智能体与宿主平台在自家产品与竞品之间做选择，后者才引来竞争执法，且结果按监管辖区分化（单列一张时间表）；二是 12 月第三方划分开始把企业级（Gemini Minis、Autopilot）单列，按「智能体用谁的身份」划线；三是国内三家同时押个人与办公两条线并合并团队，资料分散在 Tech星球、千问办公分析与灵光总览里，合起来才成一节。
+   - 「」检查查出 Mashdigi 的繁体原文被写成简体（同一短语在别的资料里有简体，全库比对会漏判，要按（资料, 短语）成对再核一次）。
 
 ## 增量更新
 
