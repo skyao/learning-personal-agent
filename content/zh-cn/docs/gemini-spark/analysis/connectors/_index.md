@@ -82,6 +82,8 @@ Muse 替代品对照一文称无法确认自定义 MCP 的现状（[Muse 替代�
 
 本地 Chrome 与远程浏览器的分工见[运行环境]({{< relref "/docs/gemini-spark/analysis/runtime" >}})。官方博客承认部分网站上 Gemini 只能走完大部分流程，再把屏幕交还用户点最后一个按钮，并主张智能体与网站之间需要「开放、可验证的标准」，默认拦截机器人的做法需要更细致的处理（[免费开放博客]({{< relref "/docs/gemini-spark/sources/official/2026-11-17-tasks-gemini-free" >}})）。Lifehacker 引 Engadget 称网站正在屏蔽智能体，实测中 Amazon 被立刻拦截（[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})）。The AI Spotlight 12-02 的礼物采购测试中，Gemini 把商品合并进一个 Target 购物车，但因 Target 购物车按浏览器会话保存，商品没能留住（[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})）。WIRED 10 月的午餐测试中，Spark 通过 DoorDash 只给老板点了一个 5 美元的卷，是该项唯一真正失败的一款（[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。
 
+浏览器路径的控制按任务和操作来管，不按网站。设置中的浏览器一项有「权限」下拉菜单，「始终允许」时 Gemini 不经询问就使用网络，「每次都询问」时使用网络前询问（[帮助：任务权限]({{< relref "/docs/gemini-spark/sources/official/2026-11-28-help-task-permissions" >}})）；本地 Chrome 首次使用要授权，此后每项涉及网页浏览的任务先请求确认，用户也可以在某台设备上关闭自动浏览、随时停止浏览（[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})）。操作一层，填写并提交网页表单、购物、用 Google 账号或 Password Manager 登录网站都列在始终要确认的操作里（见[安全]({{< relref "/docs/gemini-spark/analysis/security" >}})）。但截至 12-11 的资料里，没有网站允许或屏蔽列表，也没有按网站设只读；用本地浏览器时，帮助页写明「Gemini 可以访问与你相同的所有网站，包括你已登录的网站」（[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})）。对照其他产品，Dots 的管理员可以按域名放行或屏蔽，Grok Bot 有网络控制和管站内操作的 Auto-review 规则，Muse 有网页访问的询问档与按网站放行（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[Grok Bot：连接器]({{< relref "/docs/grok-bot/analysis/connectors" >}})、[Muse：连接器]({{< relref "/docs/muse/analysis/connectors" >}})）。推断：Gemini 的询问档与 Muse 的「始终询问」相近，都是问要不要上网，而不是问去哪个网站；把提交网页表单单列为必须确认的操作，则是各家资料中少有的直接针对浏览器操作的确认项。
+
 ## 表格写入被策略检查拦截（2026-10）
 
 一则 Google 开发者论坛帖子记录：2026-10-13 起楼主的 Spark 能读表格但写入全部失败，内部工具 `sheets_agent:call` 返回「Blocking policy check failed」，香港和美国的个人账号都遇到；楼主转述 Google 支持建议改用表格里的 Gemini 侧边栏；10-16 楼主回报「后端回归问题似乎已完全解决」（[开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}})）。Google 没有公开说明，此后的资料中没有同类报告。
@@ -92,6 +94,7 @@ Muse 替代品对照一文称无法确认自定义 MCP 的现状（[Muse 替代�
 - 自定义 MCP 应用何时开放到美国以外和 Mac。
 - AP2 的独立分析；哪些商家支持 Google Pay 结账。
 - 10 月表格写入故障的官方说明。
+- 浏览器路径有没有按网站的设置（放行或屏蔽哪些网站）。
 - 第三方数量的第三个口径：Bloomberg 的「约 60 个」与官方「50 多个」「60 多个」的关系；多账户支持是否在计划中。
 
 ## 主要资料
