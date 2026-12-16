@@ -57,6 +57,8 @@ aiagentslibrary 和 Alarcon 都注意到了 Microsoft 365 这一处矛盾（[aia
 
 官方称上线前联系了几家大型网站，给它们阻止 Duet 访问的选择，「有些选择了阻止」；浏览器请求带独特的 User-Agent，所用公共 IP 地址也公开（[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})）。资料没有说明是哪些网站。ChatPRD 的买鞋任务中，Duet「反复遇到被封锁的购物网站」（[ChatPRD：九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})）；有用户报告 Duet 通过云端浏览器搜索租车时，被 Kayak、Priceline、Avis 当作机器人，答不了真人验证而卡住（[Duet 短臂私人助理]({{< relref "/docs/claude-duet/sources/community/2026-11-08-duet-review-short-arms" >}})）。
 
+用户和管理员一侧，截至 12-13 的资料里没有网站层面的设置：没有网站允许或屏蔽列表、访问网站前的询问档，也没有按网站设只读；Team 套餐的所有者能决定是否开启 Duet、它能否处理成员的聊天和项目，但没有写到浏览器能去哪些网站（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})）。能约束浏览器的是按操作类别写的规则，官方没有区分操作走连接器还是浏览器：发送潜在敏感消息、付款或删除前先展示操作并等批准，另有建立在 Claude Code auto mode 分类器上的自动检查评估操作是否符合用户意图；付款或汇款、删除订单、创建账户不受「不要再问我」规则覆盖，买卖证券、账户间转账和访问他人账户即使批准也不允许（[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})）。对照其他产品，Dots 的管理员可以按域名放行或屏蔽，Grok Bot 有网络控制和管站内操作的 Auto-review 规则，Muse 有网页访问的询问档与按网站放行（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[Grok Bot：连接器]({{< relref "/docs/grok-bot/analysis/connectors" >}})、[Muse：连接器]({{< relref "/docs/muse/analysis/connectors" >}})）。推断：Duet 不管去哪些网站，而是对几类高风险操作设了无论在哪里、无论批准过多少次都要询问或不允许的底线；去不去某个网站，目前由网站一侧凭 `Claude-Agent` 标记和 IP 列表决定。
+
 ## 1Password 登录（2026-11 上线）
 
 发布稿列为「即将推出」的 1Password 登录，在 1Password 11 月初的帮助文档中已经可用（[1Password 接入]({{< relref "/docs/claude-duet/sources/official/2026-11-05-help-1password-claude-duet" >}})，合作方文档，页面无发布日期）：
@@ -148,6 +150,7 @@ AIX财经的解释是，模型公司从工作场景切入，因为工作软件�
 - 「15,000 多个」的统计口径，与 CyberQ 看到的 21,967 个的差别。
 - Link 与 Shop Pay 扩展到美国以外和 Team 套餐的计划。
 - 选择阻止 Duet 的网站名单。
+- 浏览器路径有没有用户或管理员一侧的网站设置（放行或屏蔽哪些网站、访问前是否询问）。
 - 1Password「符合条件的国家」的范围、团队账户支持计划；内置密码管理器和 Shopify 可视化编辑器的上线时间。
 - 连接器授权失效时的处理。
 
