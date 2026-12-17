@@ -69,6 +69,8 @@ AI沃茨在内测期把 15 个 App 接进灵光，接入方式各不相同（[AI
 钉钉的门槛较高：个人绑定账号之外，还需要公司管理员在钉钉开放平台开通「CLI数据访问」权限；连通后体验是该次测试中较顺畅的（[AI故事计划：实测]({{< relref "/docs/lingguang/sources/media/2026-10-29-aigushijihua-lingguang-2-test" >}})）。
 CTO 林怿在硅谷101 访谈中说明了接入方式的取舍：商家开放 MCP 就按 MCP 接入；涉及业务逻辑的查询（如「为什么额度这么低」）更适合用 A2A，由信贷业务的智能体来回答；无状态的简单查询直接用接口即可。对方不让用时硬用 Browser Use 进去「就变成对抗」；对愿意开放但没有技术能力的小商家，Browser Use 是好方式（[硅谷101：林怿访谈]({{< relref "/docs/lingguang/sources/media/2026-11-12-guigu101-linyi-interview" >}})）。
 
+浏览器路径的控制，资料几乎没有写到。灵光有一台带浏览器的云电脑（见[运行环境]({{< relref "/docs/lingguang/analysis/runtime" >}})），但截至 12-12 的资料里，没有网站允许或屏蔽列表、访问网站前的询问设置或按网站设只读，也没有说明用户能否观看或接管云端浏览器。能看到的约束是动作一层的：林怿称对指令和执行动作分级、不同等级触发不同权限，实测中发消息、付款等最后一步交回用户确认（见[安全]({{< relref "/docs/lingguang/analysis/security" >}})）；以及上面林怿说的公司取向，不愿开放的平台不硬用 Browser Use 去闯。对照其他产品，Dots 的管理员可以按域名放行或屏蔽，Grok Bot 有网络控制和管站内操作的 Auto-review 规则，Muse 有网页访问的询问档与按网站放行（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[Grok Bot：连接器]({{< relref "/docs/grok-bot/analysis/connectors" >}})、[Muse：连接器]({{< relref "/docs/muse/analysis/connectors" >}})）。推断：灵光的主路径是支付宝内置能力、授权连接和小程序直连，浏览器只是兜底，所以缺少浏览器设置的影响比 Instinct 这类以浏览器为主的产品小；去不去某个网站，目前更多是蚂蚁自己的取舍，而不是交给用户的设置。
+
 新一轮实测中的接入体验：霞光AI实验室想连微博做超话签到，发现不能直接授权，还要开发者认证、服务开通等步骤（[霞光AI实验室]({{< relref "/docs/industry/sources/media/2026-11-04-xiaguang-lingguang-today-alice" >}})）；银杏科技把米家空气净化器接进灵光时，灵光在社区找到开源接入方案，自建通道生成可用米家 App 扫描的二维码，两次后连上；TCL 设备需走涂鸦生态的官方 MCP，海尔需要的插件已久未更新（[银杏科技]({{< relref "/docs/lingguang/sources/media/2026-11-24-yinxing-lingguang-2-butler" >}})）。
 
 ## 读得到，写不进去
@@ -142,6 +144,7 @@ OFweek 在 11-11 仍把微信、京东、拼多多、滴滴、抖音列为缺席
 - 小程序直连与 AI付 的独立实测：能否在灵光内完成付款，首批五家之外何时扩展，订票、订房能否支付；蚂蚁对「发消息被拦截」的官方说明。
 - 是否向第三方开发者开放接入、是否有审核与分成机制；A2A 在灵光中的实际使用。
 - 授权失效（如米家限流、令牌过期）时的处理和提示。
+- 云端浏览器有没有网站层面的设置，用户能否观看或接管。
 
 ## 主要资料
 
