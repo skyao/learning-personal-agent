@@ -109,6 +109,8 @@ description: >
 
 电脑操控（11-20 公测）把没有接口的桌面软件也纳入可操作范围：三哥称它「不需要你建立任何MCP连接」就能跨应用操作（[产品笔记：电脑操控跨应用实测]({{< relref "/docs/workbuddy/sources/community/2026-11-21-workbuddy-computer-control-woshipm" >}})）；cxuanAI 把它定位为对付没有 API、没有 MCP、没有网页版的闭源桌面软件（微信、企业微信、WPS、企业本地客户端）的办法，并建议「能用 MCP / API 解决的，绝对别用 Computer Use」，能用浏览器操控的也不要用桌面 GUI（[cxuanAI：电脑操控打通微信]({{< relref "/docs/workbuddy/sources/community/2026-11-30-cxuanai-computer-use-wechat" >}})）。
 
+浏览器操作（Browser Use）走用户电脑上的浏览器扩展，日志记有兼容 Edge 加载项商店和 QQ 浏览器（[更新日志]({{< relref "/docs/workbuddy/sources/official/2026-11-03-changelog" >}})）。网站层面的设置，WorkBuddy 比多数产品多一层：安全中心的沙箱网络规则可以按域名或 URL 设允许、询问、拒绝，远程 HTTP 请求默认询问，域名白名单内不受限，HTTP 类 MCP 的连接同样受管；工具管控页还可以逐个停用 Agent 可调用的工具（[帮助：权限与沙箱]({{< relref "/docs/workbuddy/sources/official/2026-10-23-help-permission-modes" >}})）。但帮助页说的是控制「任务执行过程中的网络访问」和拦截 HTTP 请求，没有写明在用户自己浏览器里的扩展操作是否同样按这些规则判定；也没有按网站设只读。完全访问权限下访问互联网不再确认（同上，见[安全]({{< relref "/docs/workbuddy/analysis/security" >}})）。对照其他产品，Dots 的管理员可以按域名放行或屏蔽，Grok Bot 有网络控制和管站内操作的 Auto-review 规则，Muse 有网页访问的询问档与按网站放行（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[Grok Bot：连接器]({{< relref "/docs/grok-bot/analysis/connectors" >}})、[Muse：连接器]({{< relref "/docs/muse/analysis/connectors" >}})）。推断：WorkBuddy 的域名规则在形式上最接近 Dots 的网站允许与屏蔽列表，而且由用户自己配置；它能否管住浏览器扩展，取决于扩展发出的访问是否经过沙箱的网络层，资料没有说明。
+
 跨设备迁移不带 MCP 配置，换电脑后连接器要重新配（[甲木未来派：跨电脑迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-24-jiaomu-cross-device-migration" >}})、[郭震：多电脑任务迁移实测]({{< relref "/docs/workbuddy/sources/community/2026-11-30-guozhen-cross-device-migration" >}})、[gdplay：换电脑任务迁移]({{< relref "/docs/workbuddy/sources/community/2026-11-15-gdplay-cross-device-migration" >}})）。另据程序员鱼皮，WorkBuddy 与腾讯的编程工具 CodeBuddy 同一账号体系、积分互通，Skills 和 MCP 配置也能打通（[国产版 Codex 保姆级教程]({{< relref "/docs/workbuddy/sources/community/2026-12-04-yupi-workbuddy-hands-on" >}})），官方资料没有说明打通的方式。
 
 推断：WorkBuddy 的扩展面主要靠技能和 MCP，而不是官方逐个对接的连接器。帮助中心列出的官方连接器几乎都是腾讯自家服务，第三方服务要靠用户或开发者通过 MCP、Skill 接入；12 月的苹果三件套和 AI4S 科研平台也是这个路子，分别借苹果开放的 MCP 和伙伴自建的 Buddy 应用进来。
@@ -148,6 +150,7 @@ description: >
 - 微信（非企业微信）本身能否作为数据源被读取。
 - Buddy 应用与连接器、技能的区别，上架审核与计费；AI4S 各应用是否另收费。
 - 5.13.0「连接器推荐与安装引导」按什么推荐、是否需要用户确认才安装。
+- 沙箱的域名或 URL 规则是否覆盖浏览器扩展在用户自己浏览器里的操作。
 
 ## 主要资料
 
