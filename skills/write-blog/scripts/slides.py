@@ -142,8 +142,66 @@ def figure_frame(slide, title):
 
 
 def talk_frame(slide, part, title, page, series="Personal Agent 介绍", asof="截至 2026 年 12 月 14 日"):
-    """演讲版的页面：面包屑、结论式标题、页脚（系列名、截止日期、页码）。"""
-    text(slide, 0.6, 0.25, 8, 0.35, part, size=12, color=GRAY)
-    text(slide, 0.6, 0.55, 12.1, 0.8, title, size=26, bold=True, color=NAVY)
-    text(slide, 0.6, 7.0, 8, 0.3, f"{series} · {asof}", size=10, color=GRAY)
-    text(slide, 11.7, 7.0, 1.0, 0.3, str(page), size=10, color=GRAY, align="r")
+    """演讲版的页面：面包屑、结论式标题、页脚（系列名、截止日期、页码）。内容区约 y=1.25 到 6.85。"""
+    text(slide, 0.6, 0.18, 8, 0.32, part, size=12, color=GRAY)
+    text(slide, 0.6, 0.45, 12.1, 0.7, title, size=24, bold=True, color=NAVY)
+    text(slide, 0.6, 7.05, 8, 0.3, f"{series} · {asof}", size=10, color=GRAY)
+    text(slide, 11.7, 7.05, 1.0, 0.3, str(page), size=10, color=GRAY, align="r")
+
+
+def notes(slide, content):
+    """讲稿写在备注里。"""
+    slide.notes_slide.notes_text_frame.text = content
+
+
+def cover_page(slide, title, subtitle, meta):
+    box(slide, 0, 0, 13.333, 7.5, fill=WHITE, radius=False)
+    box(slide, 0.6, 2.3, 0.12, 2.2, fill=ORANGE, radius=False)
+    text(slide, 0.95, 2.2, 11.5, 1.1, title, size=44, bold=True, color=NAVY)
+    text(slide, 0.95, 3.35, 11.5, 0.7, subtitle, size=22, color=TEXT)
+    text(slide, 0.95, 4.2, 11.5, 0.5, meta, size=14, color=GRAY)
+
+
+def section_page(slide, part, title, sub=None):
+    """章节页：Part 编号和一个短句（或问题）。"""
+    box(slide, 0, 0, 13.333, 7.5, fill=NAVY, radius=False)
+    text(slide, 0.9, 2.4, 11.5, 0.6, part, size=20, color=PALE_ORANGE)
+    text(slide, 0.9, 3.0, 11.5, 1.2, title, size=44, bold=True, color=WHITE)
+    if sub:
+        text(slide, 0.9, 4.3, 11.5, 0.8, sub, size=18, color=PALE_NAVY)
+
+
+def statement_page(slide, content, sub=None):
+    """收拢页或设问页：页面上只有一句放大的话。content 可用富文本段落。"""
+    text(slide, 1.2, 2.2, 10.9, 2.6, content, size=32, bold=True, color=NAVY, align="c", anchor="m", spacing=1.3)
+    if sub:
+        text(slide, 1.2, 5.0, 10.9, 0.8, sub, size=16, color=GRAY, align="c")
+
+
+def table(slide, x, y, widths, rows, size=13, header=True, row_h=None, hl_col0=True):
+    """简单表格：第一行是表头（深蓝底白字），其余行交替浅底。widths 单位为英寸。"""
+    rh = row_h or 0.5
+    for i, r in enumerate(rows):
+        yy = y + i * rh
+        if header and i == 0:
+            box(slide, x, yy, sum(widths), rh, fill=NAVY, radius=False)
+        elif i % 2 == 0:
+            box(slide, x, yy, sum(widths), rh, fill=PANEL, radius=False)
+        xx = x
+        for j, (w, c) in enumerate(zip(widths, r)):
+            if header and i == 0:
+                text(slide, xx + 0.1, yy, w - 0.2, rh, c, size=size, bold=True, color=WHITE, anchor="m")
+            else:
+                text(slide, xx + 0.1, yy, w - 0.2, rh, c, size=size,
+                     bold=(j == 0 and hl_col0), color=NAVY if (j == 0 and hl_col0) else TEXT, anchor="m")
+            xx += w
+
+
+def bullets(slide, x, y, w, h, items, size=16, spacing=1.45, color=TEXT):
+    return text(slide, x, y, w, h, [[("· " + t, {})] if isinstance(t, str) else t for t in items],
+                size=size, color=color, spacing=spacing)
+
+
+def big_number(slide, x, y, w, num, desc, color=NAVY, num_size=40, desc_size=14):
+    text(slide, x, y, w, 0.85, num, size=num_size, bold=True, color=color)
+    text(slide, x, y + 0.85, w, 1.0, desc, size=desc_size, color=TEXT)
