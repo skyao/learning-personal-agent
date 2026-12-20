@@ -136,11 +136,9 @@ def dot(slide, cx, cy, d=0.16, fill=NAVY):
     return s
 
 
-def figure_frame(slide, title, source=None):
-    """配图版的页面：左上一句标题（结论），底部一行出处；不放面包屑和页码。"""
+def figure_frame(slide, title):
+    """配图版的页面：左上一句标题（结论）；不放资料出处（用户 2026-12-20 决定：影响视觉，出处由正文和参考资料交代）、面包屑和页码。"""
     text(slide, 0.6, 0.35, 12.1, 0.7, title, size=26, bold=True, color=NAVY)
-    if source:
-        text(slide, 0.6, 6.95, 12.1, 0.4, source, size=11, color=GRAY)
 
 
 def talk_frame(slide, part, title, page, series="Personal Agent 介绍", asof="截至 2026 年 12 月 14 日"):
