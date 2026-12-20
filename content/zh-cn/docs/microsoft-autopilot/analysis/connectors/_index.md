@@ -56,6 +56,8 @@ Ignite 公布的插件与技能数量——Dynamics 365 插件 100 多项预构�
 
 已知问题文档另提醒：在 Copilot 应用的「插件」或「代理」页面看到 Autopilot (Frontier) 并不代表租户已启用，从这两个页面创建会报错，必须从 Copilot 主页创建（[文档：已知问题]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-autopilot-known-issues" >}})）。
 
+浏览器路径有两条：官方演示中 Autopilot 在远程电脑上驱动浏览器填报销表，点提交前与用户确认（[Autopilot 实机演示]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-20-autopilot-mechanics-demo-evo-atlas" >}})）；启用后它还能在用户设备的 Microsoft Edge 中工作，但只限用户在私密对话中提出的请求（[管理员配置]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-autopilot-admin-configure" >}})）。管理员文档写到的控制分两层。一层是去不去：「你组织的策略、Edge 策略和数据丢失防护仍可阻止浏览器操作」，也就是沿用企业已有的 Edge 与 DLP 管控，而不是为 Autopilot 另设网站列表；文档没有列出具体能按什么拦。另一层是站内操作：第二个 AI 模型在操作运行前审查，「付款和敏感的浏览器步骤」始终需要用户批准，但「本版本中，自动审查系统没有管理员或用户设置」（同上）。截至 12-04 的资料里没有按网站设只读。对照其他产品，Dots 的管理员可以按域名放行或屏蔽，Grok Bot 有网络控制和管站内操作的 Auto-review 规则，Muse 有网页访问的询问档与按网站放行（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[Grok Bot：连接器]({{< relref "/docs/grok-bot/analysis/connectors" >}})、[Muse：连接器]({{< relref "/docs/muse/analysis/connectors" >}})）。推断：Autopilot 把浏览器的去向交给企业现成的 Edge 策略与 DLP，这在已经管着 Edge 的组织里比另起一套列表省事；站内操作的审查与 Grok Bot 相似，都是模型判断，但 Grok Bot 可以写规则调它，Autopilot 目前不能。
+
 ## 与 Cowork、其他智能体的关系
 
 Shahine 在问答中区分两者：Cowork 是用户「去」的地方，带着具体产出目标；Autopilot 是全天候的智能体，其他人会与之共事；「人类会用 Cowork，Autopilot 也可以用 Cowork」，最终会把 Cowork 的工具交给 Autopilot 作为一项能力（[Ignite 专场：跟进到底]({{< relref "/docs/microsoft-autopilot/sources/official/2026-11-17-automate-follow-through-autopilot" >}})）。Inside Track 的案例中，东南亚远程运维负责人先后试用 Copilot Studio 与 Copilot Cowork，最后把核心工作流迁到 Autopilot（[五条智能体工作流建议]({{< relref "/docs/microsoft-autopilot/sources/official/2026-12-03-five-tips-building-ai-agent-workflows" >}})）。
@@ -71,6 +73,7 @@ Scout 桌面预览可读写本地文件系统、运行 shell 命令，带 Word�
 - Autopilot 可用的第三方插件清单；演示中 10 个插件的名称；Dynamics 365、Salesforce 插件是否适用。
 - 自定义 MCP 的接入方式与审批流程（目前只有专场问答的一句「可以」）。
 - 插件市场的审核规则；授权失效（令牌过期、权限变更）时的处理。
+- Edge 策略与 DLP 能按什么阻止 Autopilot 的浏览器操作（域名、操作类型）；远程电脑上的浏览器是否同样受这些策略约束。
 
 ## 主要资料
 
