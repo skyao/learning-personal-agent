@@ -19,8 +19,7 @@ prs = new_deck()
 # ---------- 1 时间线 ----------
 def fig_timeline():
     s = blank(prs)
-    figure_frame(s, "三个月从一个市场到 30 多个国家和地区，12 月开放明显加快",
-                 "资料：Meta 各地上线稿、财报电话会与媒体报道，截至 2026 年 12 月 14 日")
+    figure_frame(s, "三个月从一个市场到 30 多个国家和地区，12 月开放明显加快")
     d0, d1 = date(2026, 9, 1), date(2026, 12, 16)
     X0, X1, Y = 0.8, 12.6, 3.95
 
@@ -89,8 +88,7 @@ def edge(cx, cy, hw, hh, tx, ty, pad=0.08):
 # ---------- 2 方向总图 ----------
 def fig_direction():
     s = blank(prs)
-    figure_frame(s, "免费换规模、向交易收费：五个方向，四类约束",
-                 "依据文章第一部分「我要去哪里」，截至 2026 年 12 月 14 日")
+    figure_frame(s, "免费换规模、向交易收费：五个方向，四类约束")
     cx, cy = 6.67, 3.95
     label_box(s, cx - 1.6, cy - 0.6, 3.2, 1.2,
               [[("免费换规模", {"size": 22, "bold": True, "color": WHITE})],
@@ -119,8 +117,7 @@ def fig_direction():
 # ---------- 3 约束对照 ----------
 def fig_constraints():
     s = blank(prs)
-    figure_frame(s, "四类约束都指向同一个问题：规模能不能转化成交易",
-                 "资料：摩根士丹利（经 36 氪）、Sensor Tower（经 Adweek）、Meta PSIVal、Merkle、路透社、监管机构公告")
+    figure_frame(s, "四类约束都指向同一个问题：规模能不能转化成交易")
     cols = [
         ("成本与增长", [("约 445 美元", "单用户年成本（摩根士丹利基准情景），Meta 每用户年收入约 70 美元"),
                      ("< 1%", "第 13 周日活周增速（Sensor Tower）")]),
@@ -149,8 +146,7 @@ def fig_constraints():
 # ---------- 4 运行环境 ----------
 def fig_runtime():
     s = blank(prs)
-    figure_frame(s, "一人一台云端虚拟机：智能体在容器里，凭证和出站检查在容器外",
-                 "资料：Meta 安全文章、NebuSec 等第三方拆解、用户实测")
+    figure_frame(s, "一人一台云端虚拟机：智能体在容器里，凭证和出站检查在容器外")
     # 宿主
     box(s, 0.6, 1.25, 8.6, 5.5, fill=PANEL, line=LIGHT)
     text(s, 0.8, 1.32, 6, 0.35, "宿主：Linux、KVM、Cloud Hypervisor", size=13, color=GRAY)
@@ -186,8 +182,7 @@ def fig_runtime():
 # ---------- 5 连接器四条路径 ----------
 def fig_connectors():
     s = blank(prs)
-    figure_frame(s, "四条接入路径，越往下 Meta 管得越少",
-                 "资料：Meta 帮助中心与开发者指南、新加坡网络安全局等联合提示")
+    figure_frame(s, "四条接入路径，越往下 Meta 管得越少")
     rows = [
         ("目录连接器", "Meta 与服务方合作集成，每个连接器一份用法说明", "Meta 分三阶段审核", "读、写、敏感写分档；可只读、可断开"),
         ("自定义连接器", "用户给出 API 文档或 MCP 地址，Muse 自行接通", "不审核", "由用户和 Muse 自行设定"),
@@ -215,8 +210,7 @@ def fig_connectors():
 # ---------- 6 安全架构 ----------
 def fig_security():
     s = blank(prs)
-    figure_frame(s, "模型只提议，放行由模型之外的组件决定",
-                 "资料：Meta「我们如何将安全构建进 Muse」，NebuSec 逆向分析")
+    figure_frame(s, "模型只提议，放行由模型之外的组件决定")
     label_box(s, 0.6, 2.6, 2.4, 1.3, [[("智能体（模型）", {"bold": True, "color": NAVY, "size": 16})],
                                        [("提议操作", {"size": 13})]], fill=PALE_NAVY)
     line(s, 3.0, 3.25, 4.3, 3.25, color=NAVY, width=2, arrow=True)
@@ -246,8 +240,7 @@ def fig_security():
 # ---------- 7 PSIVal ----------
 def fig_psival():
     s = blank(prs)
-    figure_frame(s, "PSIVal：最强的模型也只是勉强四次通过一次，5 次全过几乎为零",
-                 "资料：Meta Superintelligence Labs「PSIVal」，2026-12-11；v0.2.5，每个模型 5 次运行，研究环境，不代表产品成功率")
+    figure_frame(s, "PSIVal：最强的模型也只是勉强四次通过一次，5 次全过几乎为零")
     data = [("Muse Wonder Full", 27.6, 51.4, 5.4, "23 美元"), ("Muse Wonder", 17.8, 40.5, 0.0, "20 美元"),
             ("Muse Spark 1.3", 16.8, 32.4, 2.7, "13 美元"), ("Muse Ember 1.1", 10.9, 32.4, 0.0, "0.25 美元")]
     series = [("平均通过率", NAVY), ("5 次中至少一次通过", LIGHT), ("5 次全过", ORANGE)]
@@ -274,8 +267,7 @@ def fig_psival():
 # ---------- 8 横向实测 ----------
 def fig_rankings():
     s = blank(prs)
-    figure_frame(s, "排名取决于任务：日常使用排前两名，运营和结构化基准排中游或末位",
-                 "资料：各测试方公开结果，2026 年 9 月至 12 月；各测试的输入、套餐、日期不同，只看大致倾向")
+    figure_frame(s, "排名取决于任务：日常使用排前两名，运营和结构化基准排中游或末位")
     tests = [
         ("日常使用", [("Top5Apps 加权评分", 1, 5), ("WIRED 一天五项任务", 2, 6), ("PlaceBench 地点题", 2, 6)]),
         ("运营与基准", [("模拟咖啡公司运营", 3, 3), ("旅行订票基准", 5, 5), ("PersonalAgentBench", 6, 6)]),
@@ -304,8 +296,7 @@ def fig_rankings():
 # ---------- 9 Confidential VM ----------
 def fig_cvm():
     s = blank(prs)
-    figure_frame(s, "Confidential VM：Meta 看不到内容，代价是放弃语音、电话等功能",
-                 "资料：Meta 帮助中心「了解 Muse 的 Confidential VM」，2026-12-03")
+    figure_frame(s, "Confidential VM：Meta 看不到内容，代价是放弃语音、电话等功能")
     cols = [
         ("Meta 看不到", NAVY, PALE_NAVY, ["对话", "记忆", "共同创建的文件与成果物", "Muse 代用户执行的操作", "因此也不能用于训练"]),
         ("Meta 仍看得到", GRAY, PANEL, ["运行元数据与用量（用于计费）", "连了哪个服务、何时、多少数据", "与 Facebook、Instagram、Messenger、Threads 交换的数据", "点赞、点踩和缺陷报告", "标为「非机密」的连接器"]),
@@ -324,8 +315,7 @@ def fig_cvm():
 # ---------- 10 成本 ----------
 def fig_cost():
     s = blank(prs)
-    figure_frame(s, "第三方估算的单用户月成本，多数高于 20 美元的订阅价",
-                 "资料：摩根士丹利（9 月研报）、中金、Evercore、从业者估计（社群转述）；年、日数字按 12 个月、30 天换算")
+    figure_frame(s, "第三方估算的单用户月成本，多数高于 20 美元的订阅价")
     rows = [("摩根士丹利", 3, 130, 37, "3–130 美元，基准约 37 美元"),
             ("从业者估计", 30, 150, None, "每天 1–5 美元，约 30–150 美元"),
             ("中金", 23, 23, 23, "基准中度用户约 23 美元（硬件）"),
