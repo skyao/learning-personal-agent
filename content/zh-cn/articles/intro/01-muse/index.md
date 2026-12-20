@@ -176,7 +176,7 @@ Muse for Small Business 9 月 29 日推出，与 Facebook 公共主页、Instagr
 
 ### 能做什么：生活杂事、购物比价和代办
 
-官方把 Muse 称为面向所有人的个人智能体。设计文章说，Muse 从「助手」演进为「智能体」：一个主对话，主动，有头像和个性。到 11 月 24 日的英国上线稿，官方口径变为「活儿它干，控制权在你」，突出用户掌控与审批。12 月初的多篇对照文把 Muse 定为「日常差事」的个人智能体，Dots 偏长期项目，Duet 偏小企业，Grok Bot 偏团队。
+官方把 Muse 称为面向所有人的个人智能体。设计文章说，Muse 从「助手」演进为「智能体」：一个主对话，主动，有头像和个性。到 11 月 24 日的英国上线稿，官方口径变为「活儿它干，控制权在你」，突出用户掌控与审批。12 月初的多篇对照文把 Muse 定为「日常差事」的个人智能体，Dots 偏长期项目，Duet 偏小企业，Grok Bot 偏团队。多位作者认为 Grok Bot 更像一人公司的工作团队，Muse 对生活场景优化得更好；Dots 内置在 ChatGPT 里、偏工作，Muse 是独立 App、偏生活杂事和购物。Tom's Guide 9 月用 5 个日常提示词对比 Muse 和 ChatGPT，Muse 以 3 比 2 胜出，赢在语气和对人的理解，规划类题目输给了 ChatGPT。
 
 各家实测里常见的用法可以分为六类。
 
@@ -186,10 +186,14 @@ Muse for Small Business 9 月 29 日推出，与 Facebook 公共主页、Instagr
 - Telegraph 记者在柏林用了 24 小时，它预测的火车晚点 9 分钟与实际一致，还翻译了车站广播。
 - 日本一位用户让它规划镰仓、江之岛一日游，8 个移动区间逐段对照官方时刻表，最大偏差约 5 分钟，其余 7 段在 2 分钟以内；两段铁路运费仍是改定前的旧价。
 - 台湾一位作者让它做 30 人、40 人两版尾牙预算表，作者核算两版都对。
+- Axios 的并排测试里，它发现了孩子比赛的改期；AI Agents Library 的对照中，会议准备一项拿到 10 分满分。
+- Qiita 一位用户让它找日程冲突，它和 Claude Duet 都命中了真正的 2 处，Muse 还把截止日算了进去，列出 4 件。
+- Lifehacker 让它做每日新闻简报，作者称「没有严重的错误，也没有幻觉」，但同一条新闻被按五家媒体分列了五次；整理邮件时，它和 Dots 都只按时间、回复数这类表面信号判断重要性。
+- PlaceBench 的 150 道地点题里，它得 83 分，排第二（Dots 92 分），与 Duet、Instinct、Grok Bot 在误差范围内。
 
 #### 购物与比价
 
-据 Q3 财报电话会，超过四分之一的周活跃用户用 Muse 购物，这一类用法在第一部分「购物」和下文「实际效果」中有详细介绍。具体的例子有：CNET 让它以收据为起点比价买菜，方案从约 180 美元降到约 153 美元；日本用户让它做京都站周边 5 家酒店的比较表，价格与人工核对一致；比利时一位作者让它比较能源账单，它计入了供应商折扣与返现，并提醒提前解约会失去第二年的折扣。
+据 Q3 财报电话会，超过四分之一的周活跃用户用 Muse 购物，这一类用法在第一部分「购物」和下文「实际效果」中有详细介绍。具体的例子有：CNET 让它以收据为起点比价买菜，方案从约 180 美元降到约 153 美元；日本用户让它做京都站周边 5 家酒店的比较表，价格与人工核对一致；比利时一位作者让它比较能源账单，它计入了供应商折扣与返现，并提醒提前解约会失去第二年的折扣。日本用户让它比较三款静音鼠标，18.4 秒给出结果。电商服务商 Nile 把 5 个带具体条件的购物请求逐字发给三款智能体，Muse 的做法是先用约 10 秒给出初步答案，再浏览 2 至 8 分钟，定出 3 至 4 张商品卡，最终的选择常与初答不同；三款的首选只有 1 题相同。
 
 #### 定时与监控
 
@@ -206,11 +210,11 @@ Muse for Small Business 9 月 29 日推出，与 Facebook 公共主页、Instagr
 
 #### 生成内容
 
-Muse 能生成图片、视频、音乐、简报和网站。台湾一位作者让它每天做一集游戏新闻播客，附带的 RSS 是公开链接；The AI Spotlight 的开店测试里，它做的网站是前三名中最好的，但把网站做不到的「即时预订」写成了卖点。
+Muse 能生成图片、视频、音乐、简报和网站。台湾一位作者让它每天做一集游戏新闻播客，附带的 RSS 是公开链接；The AI Spotlight 的开店测试里，它做的网站是前三名中最好的，但把网站做不到的「即时预订」写成了卖点。巴西 Canaltech 的年度回顾实测里，它统计出的数字可以直接做成视频、照片或演示文稿，发到 Instagram 的动态或快拍。台湾一位作者让它做简报、图片和短视频，同样能生成，但作者说明没有逐项核对简报备注栏里的数字。
 
 #### 小规模的工作任务
 
-日本一位用户把 Gmail、Drive、Docs 三个连接器串成一项工作，约 6 分钟走通，只在发送、移动文件时请求确认。日本中小企业博客模拟町工厂社长的收件箱，Muse 做的报价单单价与作者核算一致，并按事先记住的规则停在社长确认前。不过这位作者的结论是，个人事务交给 Muse，工作交给 Dots。
+日本一位用户把 Gmail、Drive、Docs 三个连接器串成一项工作，约 6 分钟走通，只在发送、移动文件时请求确认。日本中小企业博客模拟町工厂社长的收件箱，Muse 做的报价单单价与作者核算一致，并按事先记住的规则停在社长确认前。不过这位作者的结论是，个人事务交给 Muse，工作交给 Dots。Claire Vo 用九项任务对比四款智能体时发现，Muse 做不成的工作任务多半是缺少配置，比如没有接 Slack、GitHub；Business Insider 的三款对照中，整理邮件是 Muse 唯一真正有用的任务。
 
 #### 不擅长的方向
 
@@ -1149,10 +1153,13 @@ Muse 是 Meta 用消费级产品的打法做出来的个人智能体。从产品
 - [GeekWire：亚马逊屏蔽 Meta 的 Muse AI 助手](https://www.geekwire.com/2026/amazon-blocks-metas-muse-ai-assistant-in-new-standoff-over-agentic-shopping/)，2026-09-20
 - [TechCrunch：Meta 的 AI 智能体 Muse 即将迎来的所有新功能](https://techcrunch.com/2026/09/23/everything-new-coming-to-metas-ai-agent-muse/)，2026-09-23
 - [The Verge：Muse 显然会让你下载它的整个文件系统](https://www.theverge.com/ai-artificial-intelligence/1000222/meta-muse-ai-filesystem)，2026-09-24
+- [Tom's Guide：用 5 个日常提示词对比 Meta Muse 与 ChatGPT](https://www.tomsguide.com/ai/i-tested-chatgpt-6-vs-meta-muse-with-5-everyday-prompts-heres-the-winner)，2026-09-27
 - [The Guardian：Muse 未经许可泄露用户家庭住址](https://www.theguardian.com/technology/2026/sep/28/metas-ai-agent-muse-home-address)，2026-09-28
 - [Hunterbrook：Muse 按要求列出弱势群体成员名单](https://newsletter.hntrbrk.com/p/dox-for-me-o-muse-metas-new-ai-agent)，2026-09-28
 - [WIRED：Muse 为你所有的朋友和家人建立详细档案](https://www.wired.com/story/muse-creates-detailed-profiles-of-all-your-friends-and-family/)，2026-10-03
 - [36氪：国内外大厂疯抢 Muse 入口，但个人 Agent 仍是伪命题](https://www.36kr.com/p/4025040292188041)，2026-10-14
+- [Axios：实测 Dots 和 Muse 各自擅长什么](https://www.axios.com/2026/10/20/battle-of-bots-openai-meta-ai-agents-test)，2026-10-20
+- [Business Insider：Muse、Dot、Instinct 同做三件事](https://www.businessinsider.com/ai-agents-muse-dot-instinct-test-review-2026-10)，2026-10-22
 - [纽约时报：让你的 AI 智能体干活，五个杀手级任务](https://indianexpress.com/article/technology/artificial-intelligence/put-your-ai-agents-to-work-with-these-5-killer-tasks-10936861/)（经 Indian Express 转载），2026-10-25
 - [WIRED：我花一天测试了所有主要的 AI 智能体，这是最好的一个](https://www.wired.com/story/i-tested-every-major-ai-agent-for-a-day-heres-the-best-one/)，2026-10-27
 - [TechCrunch：Muse 上线 Apple Watch 与 Wear OS](https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/)，2026-11-10
@@ -1166,6 +1173,7 @@ Muse 是 Meta 用消费级产品的打法做出来的个人智能体。从产品
 - [WIRED：Meta 拒绝英国金融监管机构联合测试 Muse](https://www.winzheng.com/en/article/meta-fca-muse-ai-agent-testing)，2026-11-26
 - [Reuters：Muse 买圣诞礼物，11 次结账失败](https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/)，2026-11-30
 - [All Things Muse：Bosworth 称 Muse 让搁置的硬件重新有了意义](https://www.allthingsmuse.com/articles/meta-muse-hardware-constellation-bosworth/)，2026-12-03
+- [Lifehacker：实测 ChatGPT Dots 与 Meta Muse](https://lifehacker.com/tech/chatgpt-dots-vs-meta-muse)，2026-12-04
 - [All Things Muse：摩根士丹利称 Muse 日均下载量达 51 万次](https://www.allthingsmuse.com/articles/morgan-stanley-muse-downloads-retention/)，2026-12-07
 - [Fortune：OpenAI 总裁 Brockman 谈 Meta 的免费智能体](https://fortune.com/2026/12/08/openai-greg-brockman-meta-muse-free-dots-more-powerful-model-brainstorm-ai/)，2026-12-08
 - [TechCrunch：Muse 进入 Messenger 与 Facebook 对话](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/)，2026-12-09
@@ -1182,22 +1190,28 @@ Muse 是 Meta 用消费级产品的打法做出来的个人智能体。从产品
 **实测、数据与社区**
 
 - [AI for Mortals：Grok Bot、Meta Muse 与 ChatGPT Dots 实测](https://www.aiformortals.co/blog/grok-bot-vs-meta-muse-vs-chatgpt-dots)，2026-10-06
+- [AI Agents Library：OpenAI Dots、Gemini Spark 与 Meta Muse 测试结果](https://www.aiagentslibrary.com/blog/openai-dots-vs-gemini-spark-vs-meta-muse/)，2026-10-09
 - [micro1：PersonalAgentBench，20 题实测六款智能体](https://www.micro1.ai/personal-agent-bench)，2026-10-28
+- [ChatPRD「How I AI」（Claire Vo）：九项任务、四个智能体](https://www.chatprd.ai/how-i-ai/grok-vs-dot-vs-muse-vs-claude-duet-nine-tasks-four-agents-no-universal-winner)，2026-10-29
+- [DEV Community：PlaceBench，150 道地点题实测六款助手](https://dev.to/voygr/placebench-we-tested-six-ai-assistants-on-150-questions-about-real-places-4gik)，2026-11-18
 - [NebuSec：黑进 Muse，经浏览器窃取私人对话](https://nebusec.ai/research/meta-muse-credential-exposure/)，2026-11-20
 - [NebuSec：深入 Meta Muse，浏览器、Sentinel 与共享内核边界](https://nebusec.ai/research/inside-meta-muse/)，2026-11-20
 - [Forter：六款购物智能体按真实订单排名](https://ai.forter.com/ai-shopping-agents)，2026-11-21
 - [OpenClaw：ShellBench，面向日常真实任务的智能体基准测试](https://openclaw.ai/blog/shellbench)，2026-11-24
 - [All Things Muse：黑五智能体订单中 Muse 约占七成，但智能体订单不足总购买 1%](https://www.allthingsmuse.com/articles/muse-seven-in-ten-agent-orders-accertify-black-friday/)，2026-11-30
 - [えまのMuse活用ガイド：Muse 日活 11 月下旬达 520 万人](https://muse.emma-muse.com/articles/muse-dau-52m)，2026-12-01
+- [Qiita：向 Claude Duet 和 Meta Muse 提出同样的请求](https://qiita.com/hirokn/items/2b5c0f4b484b93d9c9ca)，2026-12-01
 - [The AI Spotlight：四款智能体同题实测](https://theaispotlight.com/a/gemini-tasks-vs-grok-bot-duet-muse-three-job-agent-test/)，2026-12-02
 - [Marketing Brew：机构给 AI 智能体一张信用卡去黑五购物](https://www.marketingbrew.com/stories/holiday-shopping-agentic-behavior-study-results-dentsu)，2026-12-03
 - [MatrAIx：进入个人智能体时代（PersonalAgentEval）](https://personalagenteval.com/)，2026-12-03
 - [えまのMuse活用ガイド：让 Muse 做镰仓·江之岛旅行计划](https://muse.emma-muse.com/articles/muse-travel-plan-test)，2026-12-05
+- [m32006400n.com：日本实测 Muse 购物代行](https://m32006400n.com/chatgpt/muse-ai-shopping-amazon-rakuten-hotel-captcha-block-comparison-prompt-guide/)，2026-12-05
 - [Nile：如何让 Muse、Instinct 与 ChatGPT Dots 买你的产品](https://nile.app/blog/meta-muse-instinct-dots-shopping-agents/)，2026-12-08
 - [えまのMuse活用ガイド：Muse 说「完成了」能信吗](https://emma-muse.com/articles/muse-fake-done)，2026-12-08
 - [業務システム.com：用中小企业的活比较 Muse、Dots 等个人智能体](https://gyomusystem.com/personal-ai-agent-hikaku/)，2026-12-12
 - [The Tech Audit：Meta Muse 是欧洲最好的免费 AI 智能体](https://the-tech-audit.beehiiv.com/p/meta-muse-best-free-ai-agent-europe)，2026-12-12
 - [Coding.Catz：Meta Muse 實測，它有自己的電腦，也想要你所有帳號的鑰匙](https://starburst.coding-catz.com/research/meta-muse/)，2026-12-12
 - [えまのMuse活用ガイド：把副业全交给 Muse 24 小时](https://emma-muse.com/articles/chibi-emma-24h-revenue-experiment)，2026-12-12
+- [allenusesai.com：Meta Muse 台灣開放完整實測，12 件事](https://allenusesai.com/posts/meta-muse-taiwan-test/)，2026-12-12
 - [AI Home Building：Meta 买下了 Muse 64% 的下载量](https://aihomebuilding.com/stories/muse-growth-paid-downloads-2026.html)，2026-12-13
 - [note：用 Muse 运营副业的日志](https://note.com/zero_kara_no_ai/n/n1e25f00f5691)，2026-12-13
