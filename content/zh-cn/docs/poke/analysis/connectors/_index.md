@@ -57,6 +57,8 @@ Product Hunt 一周评测的作者列出了他用到的集成：Gmail、Notion�
 
 资料中没有平台拦截 Poke 的记录。潮涌AI称亚马逊封禁了 Muse 的购物行为，并称同类产品 Wajo 声称其架构符合亚马逊服务条款（[潮涌AI]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})），这些说的不是 Poke。Poke 处理订餐厅、打电话、下单、叫车这类需要现实操作的任务，交给真人操作员 Poke Human（[FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})、[发布说明]({{< relref "/docs/poke/sources/official/2026-07-23-docs-release-notes" >}})），而不是由智能体自动操作网站。
 
+因此浏览器绕过连接器限制的问题在 Poke 上基本不存在：截至 12-10 的资料里，Poke 没有自己的云端浏览器或浏览器扩展，能碰外部服务的只有 MCP 集成和入站 API，连接器的授权就是它能做什么的边界。对照其他产品，Dots、Grok Bot、Muse 都有浏览器路径，各自用域名列表、网络控制、询问档去补（[Dots：连接器]({{< relref "/docs/dots/analysis/connectors" >}})、[Grok Bot：连接器]({{< relref "/docs/grok-bot/analysis/connectors" >}})、[Muse：连接器]({{< relref "/docs/muse/analysis/connectors" >}})）。代价是两点：一是边界是否收得紧，取决于集成本身的授权粒度，而能否只授权只读、限制可写动作资料没有写（见下方资料缺口）；二是需要上网站办的事改由 Poke Human 的真人操作员完成，官方称操作员「只能看到完成你的任务所需的具体细节」，无法访问聊天记录、记忆或集成（[FAQ]({{< relref "/docs/poke/sources/official/2026-11-09-faq" >}})），这一路的约束靠信息最小化，而不是网站设置。
+
 ## 资料缺口
 
 - 完整的第一方集成清单与每项的读写范围（「40 多项」只出自 Unite.AI）。
