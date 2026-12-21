@@ -141,11 +141,12 @@ def figure_frame(slide, title):
     text(slide, 0.6, 0.35, 12.1, 0.7, title, size=26, bold=True, color=NAVY)
 
 
-def talk_frame(slide, part, title, page, series="Personal Agent 介绍", asof="截至 2026 年 12 月 14 日"):
-    """演讲版的页面：面包屑、结论式标题、页脚（系列名、截止日期、页码）。内容区约 y=1.25 到 6.85。"""
+def talk_frame(slide, part, title, page, series="Personal Agent 介绍"):
+    """演讲版的页面：面包屑、结论式标题、页脚（系列名、页码）。内容区约 y=1.25 到 6.85。
+    截止日期只在封面交代一次，页脚不重复（用户 2026-12-21 决定：每页都写太醒目）。"""
     text(slide, 0.6, 0.18, 8, 0.32, part, size=12, color=GRAY)
     text(slide, 0.6, 0.45, 12.1, 0.7, title, size=24, bold=True, color=NAVY)
-    text(slide, 0.6, 7.05, 8, 0.3, f"{series} · {asof}", size=10, color=GRAY)
+    text(slide, 0.6, 7.05, 8, 0.3, series, size=10, color=GRAY)
     text(slide, 11.7, 7.05, 1.0, 0.3, str(page), size=10, color=GRAY, align="r")
 
 
