@@ -15,7 +15,7 @@ prs = new_deck()
 for n, (kind, part, title, fn, _fig, note) in enumerate(PAGES, start=1):
     s = blank(prs)
     if kind == "cover":
-        cover_page(s, title, "个人智能体介绍系列 · 产品篇 01", "截至 2026 年 12 月 14 日")
+        cover_page(s, title, "个人智能体介绍系列 · 产品篇 01", "资料截至 2026 年 12 月 14 日")
     elif kind == "section":
         section_page(s, part, title, fn if isinstance(fn, str) else None)
     elif kind == "statement":
