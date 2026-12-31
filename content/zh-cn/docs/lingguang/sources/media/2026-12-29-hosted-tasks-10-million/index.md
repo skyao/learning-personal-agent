@@ -3,7 +3,7 @@ title: "灵光事务托管量突破 1000 万"
 linkTitle: "托管量破 1000 万"
 date: 2026-12-29
 sourceUrl: "https://feng.ifeng.com/c/8zFQSGUpM8l"
-altUrls: ["https://www.163.com/tech/article/LFAHG16000098IEO.html"]
+altUrls: ["https://www.163.com/tech/article/LFAHG16000098IEO.html", "https://www.xinhuanet.com/tech/20261229/e682a927d03f48a0b47e25d418bb2ee7/c.html", "https://www.pingwest.com/w/321275", "https://36kr.com/newsflashes/4132723719055112"]
 author: "凤凰网大风号"
 publisher: "凤凰网"
 language: zh
