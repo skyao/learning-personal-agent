@@ -1,9 +1,215 @@
 来源：https://grok.com/product/bot/changelog
-取文：2026-12-11，直接下载（官方 RSS 全文；本次新增 v1.10.2 与 v1.11.1 条目，旧条目未动；Android 1.31.0 移动端条目按既有口径未收入）
+取文：2026-12-30，直接下载（官方 RSS 全文；本次新增 2026-12-14、12-16、12-18、12-20 桌面端条目，旧条目未动；12-12 餐厅预订、12-13 财务卡片、12-15 Apple Watch 三条移动端条目按既有口径未收入，待 Sky 决定）
 
 Grok Bot Changelog
 
-Latest v1.11.1·Dec 11, 2026·[RSS](https://grok.com/product/bot/changelog/rss.xml)
+Latest v1.14.0·Dec 20, 2026·[RSS](https://grok.com/product/bot/changelog/rss.xml)
+
+December 20, 2026
+
+## Point and Chat, app connecting, and bot computer
+
+### New
+
+* Tag @Bot in any Slack thread and your own Bot replies there with its own name and picture. Requires Grok Bot Desktop 1.14.0 or later.
+* Message @Bot directly in Slack to chat one-on-one with your Bot. Requires Grok Bot Desktop 1.14.0 or later.
+* @Bot can read your other Bots' work for context and hand a task to the one that fits best. Requires Grok Bot Desktop 1.14.0 or later.
+* When several people tag @Bot in one thread, each person gets their own Bot. Requires Grok Bot Desktop 1.14.0 or later.
+* Bots in Slack look up the right teammate to tag and follow up when you go quiet. Requires Grok Bot Desktop 1.14.0 or later.
+* Bots in Slack listen to voice clips and notice when you edit a message. Requires Grok Bot Desktop 1.14.0 or later.
+* Bots in Slack can DM several teammates to gather answers, forward messages, or share thread replies to the channel. Requires Grok Bot Desktop 1.14.0 or later.
+* When your Tailscale key is close to expiring, your Bot warns you and offers to reconnect.
+* Typing @ and an app's name in the message box also finds apps you have not connected, with Connect. Requires Grok Bot Desktop 1.2.0 or later.
+* Erase computer in Settings wipes your Bot's computer so it starts fresh. Requires Grok Bot Desktop 1.12.1 or later.
+
+### Improved
+
+* Bots in Slack write short, conversational replies and stay quiet in big channels unless tagged. Requires Grok Bot Desktop 1.14.0 or later.
+* Bots in Slack re-check the thread before replying and step back if a teammate has already answered. Requires Grok Bot Desktop 1.14.0 or later.
+* Team Bots keep replying in a thread they've joined without being tagged again. Requires Grok Bot Desktop 1.14.0 or later.
+* Bots in Slack know who's online or away and each person's local time. Requires Grok Bot Desktop 1.14.0 or later.
+* Bots in Slack can send voice memos and read attached files more reliably. Requires Grok Bot Desktop 1.14.0 or later.
+* After you send from Point and Chat, you can keep working in other apps while the chat stays on top. Requires Grok Bot Desktop 1.14.0 or later.
+
+### Fixed
+
+* Files you attach send even on networks that block the app's usual upload. Requires Grok Bot Desktop 1.14.0 or later.
+* Pressing Esc once closes the details sidebar, even while you are typing in the message box. Requires Grok Bot Desktop 1.14.0 or later.
+* Flight searches in another currency also show fares priced in US dollars, labeled by currency. Requires Grok Bot Desktop 1.14.0 or later.
+
+December 18, 2026
+
+## Read aloud, skill files, and Teams channels
+
+### New
+
+* A Bot reply's menu and right-click menu offer Read aloud, and Stop reading while that reply is being read. Requires Grok Bot Desktop 1.13.1 or later.
+* You can give your Bot background to keep, such as a link, a file, or some text from chat, and remove it later, and a skill your Bot saves can keep a folder of files from its computer.
+* When Point and Chat is on, the Composer actions menu offers Point and Chat, and each pick stays on the draft as a chip with the app's icon and name. Requires Grok Bot Desktop 1.13.1 or later.
+* Your Bot can save skills and notes from what you tell it in chat, and a Bot's Library lists the skills it saved. Requires Grok Bot Desktop 1.2.0 or later.
+* A skill can keep files saved with it, which you can open, edit, and Roll back, and your Bot can read one without turning its computer on. Requires Grok Bot Desktop 1.12.1 or later.
+* In your own chat with a team Bot, you can ask it to create a new Bot on your account. Requires Grok Bot Desktop 1.12.1 or later.
+* A Bot in Microsoft Teams can hear every post in a channel where it is installed, so a channel routine can run on posts that do not mention it, once a team owner or admin approves it.
+* Team admins get a Slack workspace access switch that lets people in their Slack workspace who are not on the team use the team's Bots in channels and direct messages, leaving out Slack guests and Slack Connect channels.
+* Team admins can send an insight to the Bot it is about with Send to bot, when that Bot keeps waking another Bot or its own background work wakes it for nothing, so the Bot can fix it.
+* A cloud agent your Bot starts can run on Windows or macOS, and your Bot can download a file from a connected personal drive.
+* Pressing a picture on a Page opens it full screen with its caption. Requires Grok Bot Desktop 1.13.1 or later.
+* Selecting text in a chat on the web offers Add to chat, and the menu on a meeting that is still going includes Copy meeting ID. Requires Grok Bot Desktop 1.13.1 or later.
+
+### Improved
+
+* During a voice call, the call sits in a bar on top of the message box, double-clicking a turn in a phone call's transcript plays the recording from there, and a call accepts a spoken task of up to 8,000 characters. Requires Grok Bot Desktop 1.13.1 or later.
+* Under Update computer, Ask Bot what could be removed opens a chat about what an update removes, the notes say files and logins stay while installed apps go, and a request to use a computer names it with Allow once. Requires Grok Bot Desktop 1.13.1 or later.
+* You can hide a Bot your admin added to your sidebar with Hide from sidebar, arrow keys move through pinned Bots, and other sections slide aside while you drag one. Requires Grok Bot Desktop 1.13.1 or later.
+* A team member's usage banner offers Optimize usage before the weekly limit, and after asking for more usage the card reads More usage requested for four hours. Requires Grok Bot Desktop 1.13.1 or later.
+* While an app is connecting, its page header has Cancel beside Connecting…, hovering a connector account shows its full name and status, and publishing an app reviews the live app's files for public access. Requires Grok Bot Desktop 1.13.1 or later.
+* A teammate's message that is only a pull request link shows as a pull request card, a quote added to the message box shows as a chip, and the passkey prompt or receipt shows right after you approve a payment. Requires Grok Bot Desktop 1.13.1 or later.
+* A skill change waiting for review lists its files and Approve keeps the text files shown, and skills your Bot adds or updates are listed by a readable name. Requires Grok Bot Desktop 1.13.1 or later.
+* A skill your Bot names in a reply opens as a read-only page. Requires Grok Bot Desktop 1.2.0 or later.
+* A Bot researching on its computer paces itself and wraps up sooner, an open chat follows rules you add or remove right away, and an email draft can be checked and sent from a connected mailbox, including as a reply.
+* A routine that uses Grok and runs again within 15 minutes continues from its last run, and asking for a different cabin each way finds one ticket with both cabins when one exists.
+* Settings rows, dialogs, the command palette, and Find in chat are tighter and better aligned, and colored icons are brighter in dark mode. Requires Grok Bot Desktop 1.13.1 or later.
+
+### Fixed
+
+* Point and Chat outlines what is under the pointer right away, shows the Bot's name as soon as you switch Bots, and says Couldn't pick from your screen. Try again. when a pick fails, and Quick Chat grows out from the bar. Requires Grok Bot Desktop 1.13.1 or later.
+* Switching chats or refreshing keeps earlier messages on screen, switching back to a recent Bot shows its sidebar right away, and a direct chat with a team Bot keeps getting replies after the Bot list refreshes. Requires Grok Bot Desktop 1.13.1 or later.
+* A Bot working on its computer keeps going past an error it can work around or a page still loading, waits and tries again when the computer briefly cannot answer, and checks whether an interrupted action already went through so it never pays twice.
+* With Auto-approve purchases on, an order that matches a product card you saw pays on its own, a second order at the same store waits for your reply, and a product card shows the full product name and description. Requires Grok Bot Desktop 1.13.1 or later.
+* Reconnecting Outlook to another mailbox takes effect on the next check, a new mail routine runs on its first check, and a temporary mail error no longer asks you to sign in again.
+* A skill keeps changes made to it in another chat, keeps the name you gave it, and saves under a name with no Latin letters. Requires Grok Bot Desktop 1.13.1 or later.
+* When your Bot's model is not available to your account, or the service is too busy, the Bot answers on another model instead of the turn failing.
+* The desktop app no longer gets stuck in a crash loop while starting, dock and menu bar unread counts match the app, and on a Mac Restart to Update appears when the app was replaced. Requires Grok Bot Desktop 1.13.1 or later.
+* Asking a Bot to join a meeting, or to turn its camera or speaking on or off, goes through, and a voice call that starts with a silent microphone reopens it once. Requires Grok Bot Desktop 1.13.1 or later.
+
+December 16, 2026
+
+## PR cards, 3D cross-sections, and exit shortcuts
+
+### New
+
+* Team members whose admin manages billing see usage cards as they approach and reach each limit with Request upgrade or Request higher limit, and More usage requested while a request is pending. Requires Grok Bot Desktop 1.12.1 or later.
+* A pull request link in chat shows a card with its title, status, repository, author, branches, and added and removed lines, and each code block in a reply has a Wrap lines control for long lines. Requires Grok Bot Desktop 1.12.1 or later.
+* In the fullscreen 3D viewer, Cross-section cuts a model along X, Y, or Z so you can look inside it and place a comment pin on the cut face. Requires Grok Bot Desktop 1.12.1 or later.
+* Linking a Slack user to your Grok Bot account sends your email a notice with an unlink button, a team Bot in Slack can message another team Bot you chat with, and owners and managers can change a team Bot's name, title, description, or picture from Slack.
+* When a team Bot someone else owns replies in your chat with it, the desktop app notifies you, and a team with only you on it can hold Team Bots. Requires Grok Bot Desktop 1.12.1 or later.
+* A team Bot can work on its shared computer in its main chat and one-to-one chats, and can read and continue its owner's private cloud agent chat when the owner types in the app.
+* In the fullscreen computer, the exit shortcut shows on the control bar, and Settings › General › Input lets you choose it: double-tap Option or Alt, double-tap Control, or Shift and Escape. Requires Grok Bot Desktop 1.12.1 or later.
+* While a connector account is connecting, Cancel stops the sign-in, and a connected Grok connector that signs in through OAuth or single sign-on can be removed with Disconnect and Confirm disconnect. Requires Grok Bot Desktop 1.12.1 or later.
+* When an app needs a secret the server can make, the secrets card shows the generated value with Copy, and you can ask your Bot who can open a published app and whether visitors sign in. Requires Grok Bot Desktop 1.12.1 or later.
+* Team admins get a Phone calls switch, on by default, and turning it off stops members' Bots from placing calls, answering the texting line, or registering a member's own caller ID. (Teams)
+* A Bot can start a cloud agent on Ubuntu or on a blank machine with no repository, and the approval card names that platform.
+* A product with no brand can show a row of similar products, and after an order your Bot can confirm a store's fraud-check email itself instead of stopping to ask.
+* With a self-serve Grok Business seat on a team that is not connected, weekly included usage follows that seat.
+* Enterprise team and organization admins can set desktop local connector modes, the localhost allowlist, and remote triggers, and a team under an organization policy sees those values as Managed by your organization. (Enterprise)
+* When you ask your Bot to turn drafts off or back on, it shows a card, and the setting changes only when you tap it. Requires Grok Bot Desktop 1.4.0 or later.
+* A message that is only a hardware security key code asks Looks like a security key press, and is sent only after Send anyway. Requires Grok Bot Desktop 1.12.1 or later.
+* Once a Library list has grown past its first page, Show less folds it back to that page. Requires Grok Bot Desktop 1.12.1 or later.
+* On a turn with no computer, your Bot can list the names and sizes of the files inside an uploaded zip.
+* When you talk to your Bot through the API and a connector needs sign-in, that conversation gets a private sign-in link marked only for you.
+* Ask your Bot for movies, concerts, games, and shows near you. It shows event cards with showtimes and places to buy, and can buy tickets in one click. Once a ticket is booked, your Bot sends a ticket card. Requires Grok Bot Desktop 1.9.0 or later. Requires Grok Bot iPhone 1.30.0 or later. Requires Grok Bot Android 1.30.0 or later.
+
+### Improved
+
+* Product search keeps listings inside a price range you name and searches again when you ask for something cheaper, and a flight search can start from a holiday name instead of dates.
+* During a voice call your Bot posts helpful cards, links, and maps in the chat beside its short spoken reply, and speaks updates and errors in the call's language.
+* A Bot working on its computer keeps going when it stops early with time left, and a browser run that only partly finished can be sent back to keep working.
+* Add another account on a connector starts sign-in right away and, on Microsoft apps, asks for a work or school account or a personal account, and connector cards show the app's description and wrap long lines. Requires Grok Bot Desktop 1.12.1 or later.
+* When a security check blocks publishing an app, the card lists plain headlines and any step you need to take, and a secrets card reuses a key you already saved and says which apps share it. Requires Grok Bot Desktop 1.12.1 or later.
+* Confirm purchases moves to Settings › Permissions, Ctrl or Cmd+L focuses chat or adds selected text to the prompt, and the time zone list is grouped by region. Requires Grok Bot Desktop 1.12.1 or later.
+
+### Fixed
+
+* Voice calls redial when they drop while connecting, recover a microphone that stopped, keep the voice you saved, and answer photos you send in the chat during the call. Requires Grok Bot Desktop 1.12.1 or later.
+* The app stays signed in when a session refresh cannot sign, reloads your Bots after a network drop, and switching accounts loads that account's Bots and chat instead of an empty window. Requires Grok Bot Desktop 1.12.1 or later.
+* One press of Send sends a message once and clears the box, the box stays empty while a message sends, and typing > quotes only that line. Requires Grok Bot Desktop 1.12.1 or later.
+* Quick Chat and Point and Chat stay open and on top on Windows across display changes and full-screen apps, keep your app in front on a Mac, and no longer crash when displays change during a pick. Requires Grok Bot Desktop 1.12.1 or later.
+* Your Bot's computer finishes waking when its desktop is not running, its browser relaunches if Chrome stops, and newly connected Tailscale hosts and short names work without recreating the computer.
+
+### Removed
+
+* Double-clicking a Bot in the sidebar no longer opens a rename box and Bot actions no longer lists Rename Bot, so rename a Bot in its Details pane, and Lemon is gone from the mark color picker. Requires Grok Bot Desktop 1.12.1 or later.
+
+December 14, 2026
+
+## Apps, Outlook mail routines, and OneNote
+
+### New
+
+* Bots can build and publish web apps from your chat, with a Publish card, an App secrets card, and an Apps section in the Library. Requires Grok Bot Desktop 1.11.3 or later.
+* Routines can start when new mail reaches a connected Outlook account, and they run as soon as the message arrives.
+* You can connect OneNote so a Bot can read and write your notebooks, sections, and pages.
+* People on the X Premium plan get a Bot computer and routines with a weekly allowance, and can upgrade to SuperGrok when they reach it.
+* A personal Bot can learn and keep its own skills without a team, and they show in the Library. Requires Grok Bot Desktop 1.11.3 or later.
+* Bots that join the same meeting share one tile, and the meeting chat answers `/bot list`, `/bot help`, and `/bot kick`.
+* A personal Bot's main chat can use recent messages from its chats in connected apps, such as Notion, when it answers.
+* Saying yes in chat approves a single open approval card, the same as tapping Yes or Pay.
+* The Bot can download attachments from your Outlook email and from Greenhouse.
+* When a task needs access to a code repository, the Bot asks you to connect it and picks the task back up once you do.
+* Teammates can react to messages in their own chat with a Team Bot and in its task threads, and the Bot wakes for the reaction. A Bot can also find and message Bots on other teams that you are allowed to use.
+* Team admins can turn off invite links, so copied links stop working and only email invites let people join.
+* Describe an app to your Bot and it builds a working web app with hosting, a database, and sign-in included. Share it with Viewer or Editor access and open it in Grok Bot or on the web. Every app gets a security check before it goes live. Requires Grok Bot Desktop 1.10.0 or later.
+
+### Improved
+
+* A routine's cloud agents can update and republish your existing apps, and when a new app can't be made, the Bot says why, such as an app that needs an update. The Bot also checks who can open a published app, and a protected public app gets a generated password on the Secrets card.
+* When a Bot's computer reaches a sign-in page for a site you saved a login for, it fills in that login and keeps going, and a site whose connector is connected uses the connector instead of handing you the computer.
+* Movie event cards fill in a missing synopsis, cast, director, runtime, rating, and banner, and event cards list up to 96 start times at one venue, with Show all for a day that has more than eight.
+* In your first week, the Bot checks in every hour during working hours.
+* After a website blocks a routine, later runs wait longer before trying again, then pause and tell you that you can resume the routine.
+* New Bot email addresses are made from your first initial, your last name, and two digits.
+* You can search flights up to 60 times an hour and 200 times a day.
+* A helper the Bot starts can read your own files when you ask in a chat only you can read.
+* When you check Tailscale status, the Bot names tailnet devices whose older Tailscale version keeps their connection from using post-quantum encryption.
+* Point and Chat now works during voice calls. Requires Grok Bot Desktop 1.11.2 or later.
+* At a team spending limit, the button and note say what to do: turn on on-demand usage, raise your limit, or raise the team limit. At the weekly limit, people who can turn on extra usage for their team see Enable on-demand.
+* A restaurant-booking routine pauses once it books a table, or after a site blocks it five times in a row, and tells you why.
+* When a store sends a verified fraud-check email after an order, the Bot can confirm it for you so the order goes through.
+* Bots keep working on websites that post notices against automated visitors, instead of stopping.
+* Files a Bot sends to a Teams channel or group chat link to a page where people allowed to use the Bot can download them, and large videos a Bot sends play without waking its computer.
+* People with the View Grok Bots role can see the team's Overview and Spend insights, and changing Allow live view of Bot computers applies to computers that are already running.
+* When a Bot rings you so you can take over a call, it calls from a number in your country.
+* In meetings, the Bot recognizes the names of your other Bots when it hears them.
+* New Bot email addresses use two everyday words and two digits instead of random characters.
+* When team settings block the model a turn would use, the turn runs on the Bot's usual model instead.
+* When your organization blocks a connector, its sign-in page and card say an admin must allow it, with details to send them. Requires Grok Bot Desktop 0.79.2 or later.
+* When a Microsoft connector needs admin approval, its sign-in page and card show a consent link to send your admin. Requires Grok Bot Desktop 0.75.2 or later.
+* After your Microsoft organization refuses a suite sign-in for want of admin approval, connecting that app again signs in only that app. Requires Grok Bot Desktop 1.0.1 or later.
+
+### Fixed
+
+* Publishing a new app works from cloud agents started in your own room, in a teammate's chat, from a voice call, a Task, a check-in, another of your Bots, or another agent finishing, and an Auto-Publish update waits while an earlier publish finishes.
+* Pairs well with leaves out products the Similar row already shows, both rows drop regulated items named only in a description or another language, and a slow Similar row can still fill in.
+* Check out my cart sends the Bot only secure store links, a purchase card no longer says it expired while it can still be bought, and a replacement order card waits until an earlier payment is checked.
+* A connector that lost its sign-in shows as needing sign-in again, and the Bot uses it on the same turn you sign back in. A connector's blocked and allowed tools also apply to other servers of the same service.
+* Connectors on a tailnet work again after a device wakes from idle and reach hosts outside split DNS, Connect and Retry reach a custom Tailscale server, and a server your tailnet can't reach says so instead of asking you to sign in.
+* Answering a card that paused a routine resumes that same routine, a routine refused by a later limit no longer uses up the hourly allowance, and a routine can't be saved for a Bot you don't have.
+* Stopping a helper keeps it stopped, and answering a card that is already gone no longer resumes a later turn.
+* Stores and links whose web address has an accented letter are no longer dropped from product search, checkout, or replies.
+* Members seated on another person's team use that seat's weekly allowance, a leftover pricing opt-out no longer keeps Grok Bot off a paid plan, and a reached monthly limit says whether it is the team or individual limit.
+* Deleting an account that still has scheduled meeting Bots finishes, and a meeting chat gets one join note per meeting link.
+* A new Bot computer whose saved files don't fit the usual disk gets a larger one, and sites that rejected the computer's signed requests load again.
+* Connected apps lists the Bots you can reach even for an app with many people, and the main chat recalls only connected app messages since your previous message, with secrets removed.
+* After you connect source control, a waiting repository task stays paused until you reply, and a cloud agent's question card gets its answer again.
+* A restaurant booking that resumes on the same tab still counts that restaurant, so a payment step asks for your approval.
+* Messages connects on a Mac whose account name is long.
+* Link pictures and video frames fit the Library hover card, and the reply chip above the composer matches the sent reply.
+* In a chat that used QuickBooks, saved memories show again and new ones are kept.
+* A Slack install that is opened twice, or left on the approval screen for a while, finishes instead of failing.
+* Point and Chat keeps pointing at something when the highlight closes, and clicking the desktop, the Dock or the menu bar while picking closes Quick Chat. Requires Grok Bot Desktop 1.11.2 or later.
+* Files staged in a chat keep their finished upload, so sending still works after switching Bots or waking the computer. Requires Grok Bot Desktop 1.11.2 or later.
+* A Bot's computer stays up while the Bot is working or filling in a login or payment, keeps browsing in its own browser when it can't tell whether your desktop app carries its traffic, and reaches hosts on a connected tailnet without adding them to allowed destinations.
+* A Bot asked for something by a shared Bot from a teammate's chat now answers, a teammate whose plan can't use a shared Bot's usual model still gets a reply, and a teammate's Knowledge card counts the owner's skills from connected apps.
+* When a new message interrupts work, the Bot's reply follows the new message, the Bot stays shown as working until its reply ends, and the chat list previews permission, check-in, X Money and Shop Pay cards in their own words.
+* Publishing an app works from a Bot's first chat in the desktop app and from cloud agents started in your own room, and Bots no longer ask for a passphrase secret when publishing.
+* Google Drive searches and Docs, Sheets or Slides reads respect read tools you switched off, and when a GitHub organization requires single sign-on, the Bot says so and links the sign-in page.
+* Changing a Team Bot's access for outside apps requires being signed in, and connected apps that list a personal Bot's connectors now see the ones its owner installed.
+* While a flight cancellation is still unconfirmed, asking again says how much longer the checks run, or when a new cancellation can start.
+* A restaurant booking that pauses for a verification code, or is retried soon after a failure, stays one booking until it is confirmed.
+* Replies in long group chat threads stay in their thread, and in long meetings a private reply stays next to the messages it answers.
+* Saving a routine no longer fails when the save takes a long time, and a call keeps going when an earlier call's result keeps failing.
+* Signed-in people can open another team's public page from a link in chat.
+* Cloud agents started from Grok Bot keep recording pull request updates, such as merges, instead of stopping with Model Blocked.
 
 December 11, 2026
 
