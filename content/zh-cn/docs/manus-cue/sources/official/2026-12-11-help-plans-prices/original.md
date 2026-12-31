@@ -1,5 +1,5 @@
 来源：https://help.cue.im/en/articles/18457506-what-are-cue-s-plans-and-prices-and-how-can-i-change-my-plan
-取文：2026-12-13，直接下载
+取文：2026-12-30，直接下载（2026-12-21 版）
 
 Compare the plan, billing period and included limits before you confirm a purchase or change your plan.
 
@@ -7,7 +7,7 @@ Compare the plan, billing period and included limits before you confirm a purcha
 
 Please check the membership and any offer shown in your Cue account. If you see a paywall or your access has changed, send support your Cue ID and a screenshot so we can check the access and terms that apply to your account.
 
-Check the membership shown in your Cue account and review your receipts and active subscriptions. Complimentary invitation access is separate from any paid membership, phone number or other resource you purchase.
+You can register for Cue without an invitation code. Registration does not automatically include free or permanent Plus membership. Any complimentary access depends on the offer and terms shown in your account. Promotional membership, referral rewards or usage-reset coins, and paid subscriptions are separate benefits; check each one in your account.
 
 ## Membership prices
 
