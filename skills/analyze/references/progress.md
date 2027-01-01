@@ -4,7 +4,7 @@
 
 **当前计划（用户 2027-01-01 决定，取代下面 2026-12-13 的计划）**：写作又耽误了两周，12-14 以来的资料已补收、翻译完，先把分析补到最新，再继续写作。**本轮资料截止 2027-01-01**：collectedAt 晚于这一天的资料留给下一轮，不追。顺序：
 
-1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始（**muse 已于 2027-01-01 做完，`--new` 为 0**；**grok-bot 同日做完，`--new` 为 0**，下一个 claude-duet）。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
+1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始（**muse 已于 2027-01-01 做完，`--new` 为 0**；**grok-bot 同日做完，`--new` 为 0**；**claude-duet 同日做完，`--new` 为 0**，下一个 dots）。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
 2. **主题维度**：12 个产品都更新完后，14 个主题页只更新受影响的，做法同下面 2026-12-13 计划第 2 步。预计主要是安全与隐私、交互渠道、开放与价格、持续执行，以产品页的实际改动为准。
 3. **继续写作**：回到 `skills/write-blog/references/series.md`，先按新分析修订 01 Muse 二稿（正文、配图、演讲版），交用户细审，再写 10 灵光。文章截止日期改为 2027 年 1 月 1 日，`series.md`「事实纪律」里的「截至 2026 年 12 月 14 日」到时一并改。
 
@@ -66,6 +66,10 @@
 
 **2027-01-01 Muse 增量**：`--new` 32 篇（muse 20 篇、industry 12 篇，collectedAt 12-30、12-31），另有 VelocityCurve 横评重收（12-19 版，runtime、security 两页的引用仍成立）。3 组 Sonnet 提取（330 条），4 个 general-purpose 子 agent 各改 3 页折叠稿，主对话改总览，13 页全改，形态未变按增量处理。主要新内容：12-18 Interests 连接器（兴趣摘要可用于 Meta 广告，「不进广告系统」的旧结论改写，各页统一为「12-18 起有例外」）；12-21 Muse Network 与共享 Spaces；Windows 11 应用；印度、以色列上线；英国 CMA 12-14 临时措施与印度 CCI 投诉；Signal 拟议集体诉讼、佛罗里达传票、荷兰与德国消费者组织的警告；两名以色列用户的 Muse 被合并；Deepwater 六款同题实测（Muse 免费档 86.1%，第三，购物 9 单成 3 单）。此前并列的「12-14 后 Muse 是否仍在 WhatsApp」有了旁证，CNET「包括 Muse」的说法基本可以排除。「」检查新增行 0 条未匹配（任务说明里写明检查脚本并要求子 agent 自查，写回时不必返工）。`--new` 为 0，没有记入 uncited 的。资料页问题 6 条、资料缺口 8 条记入下表。主题页受影响的预计有：privacy、security、channels、connectors、access-pricing、business、reliability，等 12 个产品做完后统一更新。多产品横评（Deepwater、CyberCloud、软银 Slack 一个月、Wattetheria、英国买家指南）其他产品开工时要用，Tom's Guide 的合计数不要引。
 
+**2027-01-01 Claude Duet 增量**：`--new` 18 篇（duet 13 篇、industry 5 篇，collectedAt 12-30 至 2027-01-01），另有 1 篇已引用资料重收（维络曲线比较 12-19 版，引用处逐条对照，改 3 处：台湾与 Team 已开放、模型一栏改为可自选、「無法看它操作瀏覽器」仍未更正）。主对话直接读正文，未派子 agent，用折叠稿和「旧文本恰好出现一次才替换」的脚本改了总览和 10 个主题页。形态判断：仍是叠加功能，按增量处理。主要新内容：12-18 保存登录 beta（始终允许时 Anthropic 持有能打开密码的密钥）；12-21 起 Pro 也可选模型与投入程度，示例图显示 Opus 5.6；2027-01-01 官方公布聊天标题误发给反欺诈供应商 Sift，Duet 网页版与 Desktop 在列；CarPlay。结论变化：「没有安全事件」改为没有被攻击的报道、有一起厂商自报的数据共享失误；「登录不保存」「Pro 固定 Opus 5.5」改为有时间限定；空闲消耗来自后台和定时任务，停掉为 0（LabHounds）；XDA 一个多月的对照称 Duet 比 Dots 主动。核对中发现 CyberCloud 称三家审批清单都没提签署文件，而 Duet 10-21 发布稿列了、安全文章没列，安全页审批表已按此改。总览 description 的篇数改为按页面实际引用数（76 与 54），此前的 63 与 55 口径不同，不能直接相减。`--new` 为 0。
+
+主题维度待更新时，Duet 影响的页：models（Pro 可选模型）、privacy（Sift，涉及整个 Claude 账号）、security（保存登录的密钥归属、明说寄出不再出卡）、access-pricing 与 continuous-execution（空闲消耗、检查次数）、channels 与 devices（CarPlay、Android Auto）、reliability（XDA 对照）。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
@@ -74,7 +78,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | muse | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 |
 | dots | 12-13 | 12-13 | 12-13 | 12-14 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
-| claude-duet | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 |
+| claude-duet | 01-01 | 01-01 | 01-01 | 01-01 | 01-01 | 01-01 | — | 01-01 | 01-01 | 01-01 | 01-01 | — | 01-01 |
 | grok-bot | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 |
 | manus-cue | 12-13 | 12-04 | 12-14 | 12-14 | 12-13 | 12-13 | 12-04 | — | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | lingguang | 12-12 | 12-03 | 12-12 | 12-12 | 12-12 | 12-03 | — | 12-03 | 12-12 | — | 12-03 | 12-12 | 12-12 |
@@ -432,6 +436,14 @@
 | 2027-01-01 | grok-bot | Apps 构建与托管是否计入用量；托管区域与资源上限 | /docs/grok-bot/sources/official/2026-12-31-docs-apps |
 | 2027-01-01 | grok-bot | Pew 关于 Grok 使用率的调查原文（问的是 Grok 还是 Grok Bot） | /docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark 转引 |
 | 2027-01-01 | grok-bot | 11 月「重置换训练同意」弹窗的其他来源 | /docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive 单一来源 |
+| 2027-01-01 | claude-duet | Sift 事件的影响人数、是否逐一通知、Duet 任务标题是否在内、供应商审计结果 | /docs/claude-duet/sources/official/2027-01-01-help-chat-titles-sift，页面称会继续更新 |
+| 2027-01-01 | claude-duet | 保存登录的帮助页原文：始终允许时密钥的保管与访问、何时仍会询问、与内置密码管理器的关系、美国以外的时间表 | /docs/claude-duet/sources/official/2026-12-18-saved-logins-browser-tasks 文末链接 support.claude.com/en/articles/19073289 |
+| 2027-01-01 | claude-duet | 12-21 之后的「开始使用」帮助页：各套餐可选模型清单、默认模型是否已换为 Opus 5.6 | /docs/claude-duet/sources/official/2026-12-21-choose-model-effort；库内帮助页仍是 12-10 版，写 Pro 不能选模型 |
+| 2027-01-01 | claude-duet | 推广额度 2027-01-08 结束后的安排；默认检查与简报占 Pro 每周限额的比例 | /docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review 只有推广额度读数 |
+| 2027-01-01 | claude-duet | 默认检查次数为何因账号而异（每天三次或五次）；约一周还是约两周不使用后暂停的官方规则 | /docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit |
+| 2027-01-01 | claude-duet | CarPlay 支持的官方说明；Android Auto 计划；手机端语音通话时长上限 | /docs/claude-duet/sources/media/2026-12-12-duet-carplay、/docs/claude-duet/sources/media/2026-12-28-android-police-note-taking |
+| 2027-01-01 | claude-duet | 多账号连接的现状（Asana 可接两个，Gmail 是否仍限一个）；Outlook 在 Duet 中是否可用 | /docs/industry/sources/media/2026-12-30-xda-duet-dots-month |
+| 2027-01-01 | claude-duet | 浏览器接管、Mac computer use、保存登录、Opus 5.6 与 Fable 5.2 对比的实测 | — |
 
 ## 分析中发现的资料页问题
 
@@ -694,3 +706,7 @@
 | 2027-01-01 | /docs/grok-bot/sources/media/2026-12-22-grok-bot-imessage | 收录说明称官方 X 帖另收为「仅链接」页，该页现已有正文，说法过时 |  |
 | 2027-01-01 | /docs/grok-bot/sources/official/2026-12-23-local-connectors | 内容摘要所列权限、keychain、企业版默认关等细节超出现有正文（帖文被截断），摘要中没有标明未复核 |  |
 | 2027-01-01 | /docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive | Grok Bot 段写 1.0 为 11-02、新定价档为 11-08，与官方的 11-11、10-12 不符，原文如此；摘要可提示日期有误 |  |
+| 2027-01-01 | /docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve | 内容摘要仍称 Claude Duet 尚未在台湾开放，12-19 版正文已改为台湾可用（12-13 更新记录）；摘要需改 |  |
+| 2027-01-01 | /docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access | 原文称 Muse、dots、Duet 的清单都没提签署文件；Duet 10-21 发布稿写明签署文件前等待批准。译文忠实，建议收录说明加注 |  |
+| 2027-01-01 | /docs/industry/sources/media/2026-12-30-xda-duet-dots-month | 内容摘要称作者能给 Duet 包括大学邮箱在内的个人图景；正文只说想接 Outlook、ChatGPT 一侧需管理员批准，没有明写已在 Duet 连上，建议改窄 |  |
+| 2027-01-01 | /docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review | 12-22 更新的正文仍写 Pro 固定 Opus 5.5、11 月额度 12-31 结束，与 12-21 更新日志和推广额度页不符；原文如此，建议收录说明加注 |  |
