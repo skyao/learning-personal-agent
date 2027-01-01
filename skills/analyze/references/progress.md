@@ -2,6 +2,18 @@
 
 每完成一个产品或一个主题就更新这里。新会话从这里看下一步做什么。
 
+**当前计划（用户 2027-01-01 决定，取代下面 2026-12-13 的计划）**：写作又耽误了两周，12-14 以来的资料已补收、翻译完，先把分析补到最新，再继续写作。**本轮资料截止 2027-01-01**：collectedAt 晚于这一天的资料留给下一轮，不追。顺序：
+
+1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
+2. **主题维度**：12 个产品都更新完后，14 个主题页只更新受影响的，做法同下面 2026-12-13 计划第 2 步。预计主要是安全与隐私、交互渠道、开放与价格、持续执行，以产品页的实际改动为准。
+3. **继续写作**：回到 `skills/write-blog/references/series.md`，先按新分析修订 01 Muse 二稿（正文、配图、演讲版），交用户细审，再写 10 灵光。文章截止日期改为 2027 年 1 月 1 日，`series.md`「事实纪律」里的「截至 2026 年 12 月 14 日」到时一并改。
+
+本轮分析时注意：
+
+- 仍缺正文、只有链接的 2 篇：`muse/sources/media/2026-12-17-israel-launch-israel-hayom`、`muse/sources/community/2026-11-01-wardle-objective-by-the-sea-talk`。它们的内容不能当作已核实的依据。
+- 只有部分原文的：dots 的 t3n 两周社媒实测（付费墙，只有开头）、grok-bot 的本地连接器 X 帖（长帖被截断）。grok-bot 12-22、12-23 两篇 X 帖（周额度翻倍、本地连接器）的摘要有超出现有原文的细节，以收录说明为准，引用前另找出处。
+- claude-duet 的 LabHounds 成本实测用完整版：空闲时的扣费来自后台和定时任务，停掉后约 26 小时为 0，不要写成「Duet 开着就扣费」。
+
 **当前计划**（用户 2026-11-30 决定）：先把全部 12 个产品按现有资料增量更新完（各开一个会话，`--new` 为 0 篇），再开始主题维度（一个主题一个会话）。主题维度此前从未做过，`content/zh-cn/analysis/` 下还没有主题页。2026-11-30 各产品 `--new` 篇数：gemini-spark 22、claude-duet 21、instinct 19、dots 18、lingguang 16、workbuddy 15、muse 15、manus-cue 10、microsoft-autopilot 9、today 7、poke 7、grok-bot 6；收集仍在进行，开工时重新数。2026-12-05 dots 增量（只有 UseWhichTool 13 款对照 1 篇）时连同 claude-duet、gemini-spark 一并更新后，12 个产品的 `--new` 全部为 0；top5apps 12-04 重收（Tasks 190 国免费、Muse 英美加）经核对，gemini-spark、muse 页面已有一手出处、引用处的排名评分未变，不用改。
 
 **2026-12-05 更新**：12-04 收进的 10 篇新资料（3 篇多产品横评与 7 篇单产品资料），以及 Duet 推广额度页、top5apps 横评的原文更新，已在一个会话里补进 muse、dots、grok-bot、instinct、workbuddy、gemini-spark、claude-duet 的分析页；manus-cue、microsoft-autopilot、poke 只涉及 OpenAssistant 横评，记入 uncited。此时 12 个产品 `--new` 均为 0，产品维度完成，下一步开始主题维度。
