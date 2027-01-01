@@ -7,7 +7,7 @@ sourceUrl: "https://x.com/mattyp/status/2137600478431064481"
 author: "Matt Palmer (@mattyp)"
 publisher: "X"
 language: en
-fidelity: 仅链接
+fidelity: 全文
 translation: 待翻译
 collectedAt: 2026-12-31
 tags: [功能更新, 连接器, 持续执行]
@@ -16,12 +16,8 @@ products: [grok-bot]
 
 {{< source-info >}}
 
-**收录说明**：原文页面自动访问未取得可信全文（下载大小 23835 字节、抽取 0 字），先以「仅链接」占位，待补抓原文。
+**收录说明**：帖文（视频章节目录）经 X 官方 oEmbed 接口取得，存于 original.md，待翻译；所附视频未转写。
 
-**内容摘要**：团队成员 11 项汇总，含 changelog 之外的新项：网页变化监控、更主动地发现待办、电话覆盖全美 50 州加加拿大与英国、150+ 新连接器、CarPlay、推荐奖励与 Wrapped。
+**内容摘要**：团队成员 Matt Palmer 发布的新功能视频汇总，帖文列出章节：iMessage、Slack 中的主 Bot、网页变化监控、用量额度翻倍、推荐奖励、朗读、编辑技能文件和 Grok Bot Wrapped。此前摘要还列有更主动地发现待办、电话覆盖范围、150 多个新连接器和 CarPlay，这几项不在本帖文字中，未能复核。
 
 **保留理由**：多项未进 changelog 功能的官方汇总。
-
----
-
-原文链接：https://x.com/mattyp/status/2137600478431064481

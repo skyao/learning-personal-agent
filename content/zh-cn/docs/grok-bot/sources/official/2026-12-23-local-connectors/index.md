@@ -7,7 +7,7 @@ sourceUrl: "https://x.com/kiaraplds/status/2135727970148847800"
 author: "Kiara (@kiaraplds)"
 publisher: "X"
 language: en
-fidelity: 仅链接
+fidelity: 节选
 translation: 待翻译
 collectedAt: 2026-12-31
 tags: [连接器, 安全, 运行环境]
@@ -16,12 +16,8 @@ products: [grok-bot]
 
 {{< source-info >}}
 
-**收录说明**：原文页面自动访问未取得可信全文（下载大小 23835 字节、抽取 0 字），先以「仅链接」占位，待补抓原文。
+**收录说明**：帖文经 X 官方 oEmbed 接口取得开头部分，存于 original.md，待翻译；接口对长帖截断，文末省略号之后的内容没有取到，摘要中关于权限、绑定单机、凭证存储和企业版的内容未能复核。
 
 **内容摘要**：本地 MCP 工具与服务器直连上线：本地命令、localhost、Blender/Unity/Unreal/Roblox Studio；每连接器独立权限、绑定单机、仅个人聊天、凭证存 OS keychain，企业版默认关加 allowlist、沙箱与审计。
 
 **保留理由**：开发者连接器生态与权限设计的官方团队披露。
-
----
-
-原文链接：https://x.com/kiaraplds/status/2135727970148847800

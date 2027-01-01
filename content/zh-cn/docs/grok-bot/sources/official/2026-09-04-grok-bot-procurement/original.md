@@ -103,7 +103,7 @@ From there, Haggle Bot worked out the negotiation and drafted the response for u
 
 Every Friday, our office team orders tech, snacks, and hygiene supplies for the next group of new hires. We use another Bot to place that order, which we call "Amazon Bot." It's logged into our corporate account and can work across Gmail, Ramp, Google Sheets, Rippling, and Vercel to understand headcount and the office floor plan.
 
-![Amazon Bot creates standing office supply orders based on weekly new-hire counts from Slack](images/img-03-052d4a.webp)
+![Amazon Bot creates standing office supply orders based on weekly new-hire counts from Slack](images/img-03-052d4a.jpg)
 
 Rather than treat that as a fixed Amazon order, we gave Haggle Bot the job of shopping the weekly order around. Haggle Bot can see how quickly supplies are being used, the seat map for each building, and the quotes and carts from the last four orders. From that, it builds an editable Google Sheet where office ops can change the number of incoming hires and see the quantities needed for each new-hire kit.
 
@@ -184,7 +184,7 @@ Sheet1+Ready100%
 
 It then drafts an email to our Amazon procurement rep with same-day competitor prices and asks for lower pricing on specific line items through our business discount program.
 
-![Haggle Bot drafts an email to our Amazon procurement rep citing same-day competitor prices on specific line items](images/img-04-14895b.webp)
+![Haggle Bot drafts an email to our Amazon procurement rep citing same-day competitor prices on specific line items](images/img-04-14895b.jpg)
 
 Once pricing is settled, Haggle Bot delegates the order back to Amazon Bot to send. In one run, the process brought a $14,629 tech order down to $6,143, a 58% reduction.
 

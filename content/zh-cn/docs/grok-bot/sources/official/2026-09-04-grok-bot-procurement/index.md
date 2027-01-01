@@ -129,7 +129,7 @@ VOICE: with the operator — direct, dollars first, no fluff. External — per t
 
 每周五，我们的办公团队会为下一批新员工订购科技产品、零食和卫生用品。我们用另一个 Bot 来下这个订单，称它为「Amazon Bot」。它登录了我们的企业账户，可以跨 Gmail、Ramp、Google Sheets、Rippling 和 Vercel 工作，以了解员工人数和办公室平面图。
 
-![Amazon Bot 根据 Slack 中的每周新员工人数创建固定的办公用品订单](images/img-03-052d4a.webp)
+![Amazon Bot 根据 Slack 中的每周新员工人数创建固定的办公用品订单](images/img-03-052d4a.jpg)
 
 我们没有把它当作固定的 Amazon 订单，而是让 Haggle Bot 负责为每周订单货比三家。Haggle Bot 可以看到用品的消耗速度、每栋楼的座位图，以及最近四次订单的报价和购物车。据此，它构建一个可编辑的 Google Sheet，办公运营人员可以在其中更改入职人数，并查看每个新员工礼包所需的数量。
 
@@ -210,7 +210,7 @@ Sheet1　+　就绪　100%
 
 然后，它起草一封给 Amazon 采购代表的电子邮件，附上当日竞争对手价格，并通过我们的企业折扣计划就特定商品行要求更低价格。
 
-![Haggle Bot 起草一封给 Amazon 采购代表的电子邮件，就特定商品行引用当日竞争对手价格](images/img-04-14895b.webp)
+![Haggle Bot 起草一封给 Amazon 采购代表的电子邮件，就特定商品行引用当日竞争对手价格](images/img-04-14895b.jpg)
 
 价格确定后，Haggle Bot 把订单交回 Amazon Bot 发送。在一次运行中，该流程把一笔 14,629 美元的科技产品订单降到 6,143 美元，降幅 58%。
 
