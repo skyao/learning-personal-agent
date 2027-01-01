@@ -1,7 +1,7 @@
-来源：https://docs.x.ai/grok-bot/chat-and-collaboration
-取文：2026-11-28，直接下载（站点提供的 Markdown 版本 https://docs.x.ai/grok-bot/chat-and-collaboration.md）
+来源：https://docs.grok.com/grok-bot/chat-and-collaboration
+取文：2026-12-31，直接下载（Markdown 版）
 
-# Message and collaborate
+## Message and collaborate
 
 Grok Bot is designed to feel like messaging a teammate. Keep requests natural,
 but make the outcome and the decision boundary explicit: what the Bot may
@@ -16,7 +16,7 @@ Open a Bot from the sidebar and type a message. You can:
 * Dictate into the composer
 * Start a voice chat
 * Play a voice memo a Bot sent
-* Ask for a saved [skill](https://docs.x.ai/grok-bot/skills-routines-and-automations) by name
+* Ask for a saved [skill](https://docs.grok.com/grok-bot/skills-routines-and-automations) by name
 * Mention a Bot, group, routine, or app with `@`
 * Reply to a specific message
 * React to a message
@@ -34,7 +34,7 @@ On desktop, choose **Start voice input** in the composer, or press `Cmd/Ctrl+D`
 while the prompt is focused. You can also hold the keys while you talk.
 
 On iPhone and Android, use **Start dictation** in the composer. Stop dictation
-before you start a voice chat. See [Grok Bot for Mobile](https://docs.x.ai/grok-bot/mobile).
+before you start a voice chat. See [Grok Bot for Mobile](https://docs.grok.com/grok-bot/mobile).
 
 ### Play a voice memo
 
@@ -68,7 +68,7 @@ voice chat?**; choose **End and Chat** to switch.
 
 Voice chat works with one Bot at a time, not in group chats; open that Bot's
 own chat to start a call. On desktop you can also voice chat with a teammate's
-[Team Bot](https://docs.x.ai/grok-bot/team-bots) from your own chat with it.
+[Team Bot](https://docs.grok.com/grok-bot/team-bots) from your own chat with it.
 
 If the connection drops, Grok Bot tries to reconnect on its own first, so a
 short drop usually picks back up without you doing anything. If it can't, the
@@ -108,10 +108,10 @@ Bots draft outgoing messages for your review by default. A draft card shows
 **Needs approval**. If you'd rather have a Bot send without preparing drafts,
 open that menu on one of its drafts and choose **Disable drafts for Bot**. The
 Bot then sends directly, subject to your
-[Auto Review](https://docs.x.ai/grok-bot/approvals-security-and-privacy#configure-auto-review)
+[Auto Review](https://docs.grok.com/grok-bot/approvals-security-and-privacy#configure-auto-review)
 settings. The choice applies to that Bot only, and only its owner sees it; it
 isn't offered in group chats. Email from the Bot's [own
-address](https://docs.x.ai/grok-bot/computer-and-apps#give-your-bots-an-email-address) that you
+address](https://docs.grok.com/grok-bot/computer-and-apps#give-your-bots-an-email-address) that you
 didn't request in chat, such as email from a routine, always waits as a draft. To get
 drafts back, choose **Needs approval** on a draft card or ask the Bot. If the
 change doesn't save, the card shows `Couldn't save. Try again.`; choose
@@ -125,7 +125,7 @@ priority over background work and can redirect the current turn.
 Send a direct “Stop now” message when work should end immediately. This does not
 undo actions the Bot already completed.
 
-### Chat in X Chat
+### Chat in X chat
 
 You can also chat with your Bots in X Chat, in the X app on iOS and Android and
 on x.com. They're the same Bots you use in the Grok Bot app. X Chat support is
@@ -133,28 +133,28 @@ rolling out gradually, so it may not show up for you yet even if your plan
 includes it, and it needs the latest version of the X app.
 
 You need a plan that includes Grok Bot. On [The X
-Subscription](https://docs.x.ai/x-subscription/overview), that's **Premium**, **Super**, or
-**Ultra**; **Plus** doesn't include Grok Bot. Legacy Cursor plans and linked
+Subscription](https://docs.grok.com/x-subscription/overview), that's **Premium**, **Super**, or
+**Ultra**; **Plus** doesn't include Grok Bot. Legacy Grok Build plans and linked
 SuperGrok or X Premium+ accounts that include Grok Bot also work. See [Grok Bot
-on The X Subscription](https://docs.x.ai/x-subscription/grok-bot).
+on The X Subscription](https://docs.grok.com/x-subscription/grok-bot).
 
-Your Grok account also needs to be connected to a Cursor account. Connecting
+Your Grok account also needs to be connected to a Grok Build account. Connecting
 from X Chat works only for personal accounts. It isn't available when your
-email is on a domain your company manages, your Cursor account is on a team, or
-your Cursor account is on a [legacy request-based
-plan](https://cursor.com/docs/models-and-pricing#legacy-request-based-pricing).
-If a Cursor account already uses your email, you need to agree before it's
+email is on a domain your company manages, that account is on a team, or
+it's on a [legacy request-based
+plan](https://docs.grok.com/build/agents-window/models-and-pricing#legacy-request-based-pricing).
+If a Grok Build account already uses your email, you need to agree before it's
 connected.
 
 | What's happening | What to do |
 | --- | --- |
 | Your plan doesn't include Grok Bot | Choose **Premium** or higher on The X Subscription. |
-| Your Cursor account, or its team, uses Privacy Mode (Legacy) | Switch your Cursor account to Privacy Mode. On a team, a team admin changes the team's privacy setting. |
-| Your Cursor account is on a legacy request-based plan | Grok Bot isn't available on legacy request-based plans. |
-| Your email is on a domain your company manages, or your Cursor account is on a team | Connecting from X Chat isn't available. Use Grok Bot in the Grok Bot app instead. |
+| Your Grok Build account, or its team, uses Privacy Mode (Legacy) | Switch your account to Privacy Mode. On a team, a team admin changes the team's privacy setting. |
+| Your account is on a legacy request-based plan | Grok Bot isn't available on legacy request-based plans. |
+| Your email is on a domain your company manages, or your Grok Build account is on a team | Connecting from X Chat isn't available. Use Grok Bot in the Grok Bot app instead. |
 | Your Grok account's email isn't verified | Verify your email on Grok, then try again. |
-| More than one Cursor account uses your email | [Contact support](https://docs.x.ai/grok-bot/troubleshooting) with the email address. |
-| You've used up your Grok Bot usage | See [How does Grok Bot usage work?](https://grok.com/help/grok-bot/plans#how-does-grok-bot-usage-work) |
+| More than one Grok Build account uses your email | [Contact support](https://docs.grok.com/grok-bot/troubleshooting) with the email address. |
+| You've used up your Grok Bot usage | See [How much does Grok Bot cost?](https://docs.grok.com/grok-bot/faq#how-much-does-grok-bot-cost) |
 | Your Bots don't show up in X Chat | Update the X app to the latest version, then quit and reopen it. |
 | You see a new Bot instead of your own, or tapping your Bot shows **Something went wrong** | Your X account may be connected to a different Grok account. Follow the steps below. |
 
@@ -172,7 +172,7 @@ use with Grok Bot:
 
 If that Grok account is already connected to a different X account, this
 doesn't work. If none of these match, [contact
-support](https://docs.x.ai/grok-bot/troubleshooting) with your X handle and the email on your
+support](https://docs.grok.com/grok-bot/troubleshooting) with your X handle and the email on your
 Grok account.
 
 ## Shop with a Bot
@@ -191,7 +191,7 @@ the pay button, which shows the total, or choose **Cancel**. If you cancel,
 nothing is charged. Once the order is placed, the card shows what you
 **Paid with**. If the order card expires, ask the Bot to check the price
 again. Only a Bot's owner can pay its orders. See [Pay for
-things](https://docs.x.ai/grok-bot/vault#pay-for-things) for the cards and wallets a Bot pays
+things](https://docs.grok.com/grok-bot/vault#pay-for-things) for the cards and wallets a Bot pays
 with.
 
 ## Book a hotel
@@ -213,19 +213,18 @@ for the hotel's confirmation before you book the same stay again.
 ## Have a Bot make a phone call
 
 A Bot can call a business for you, for example to book a table or ask about an
-order, and tell you how it went. Phone calls are available in the US only,
-from the Grok Bot desktop and phone apps.
+order, and tell you how it went. Phone calls are available in some countries
+from the Grok Bot desktop and phone apps. Ask your Bot where it can call.
 
 The first time, the Bot asks you to agree to the calling terms, including that
-you'll only call US businesses and people who've consented to hear from you.
+you'll only call businesses and people who've consented to hear from you.
 Choose **Accept** or **Decline**. Before each call, the Bot shows who it will
 call; choose **Call** or **Cancel**.
 
 While the call runs, its card shows the status and a live transcript:
 
 * Choose **End call** to hang up.
-* When **Take over** shows, choose it to join the call yourself. The card says
-  **Connecting you…** and then **Transferred to you**.
+* When **Take over** shows, choose it to join the call yourself.
 * If the other side asks something the Bot can't answer, a card shows the
   question and how long you have to respond. Type in **Your answer** and choose
   **Send**, or choose **Skip**.
@@ -237,13 +236,13 @@ After the call, open the call card to read the transcript and play the
 recording. On desktop, the card's **Call actions** menu also has **Copy
 transcript**, **Export transcript**, and **Download recording**.
 
-Phone calls a Bot makes aren't used to train SpaceXSI's models, whatever your
+Phone calls a Bot makes aren't used to train SpaceX models, whatever your
 privacy settings.
 
 ## Start a group chat
 
 Use a group when several Bots need one shared outcome and visible handoffs.
-You can also add a Bot a teammate [shared with you](https://docs.x.ai/grok-bot/team-bots), but
+You can also add a Bot a teammate [shared with you](https://docs.grok.com/grok-bot/team-bots), but
 not alongside Bots that run on your own computer.
 
 1. Choose **New chat**, press `Cmd/Ctrl+Shift+N`, or open the command palette
@@ -262,7 +261,7 @@ chat, tap **Edit**, change the **Name**, and tap **Done**. To change what the
 group is for, tell the Bots in the group.
 
 Group chats don't have the per-Bot **Notifications** switch. See [Control
-notifications](https://docs.x.ai/grok-bot/settings-and-notifications#control-notifications).
+notifications](https://docs.grok.com/grok-bot/settings-and-notifications#control-notifications).
 
 ### Direct a message
 
@@ -327,7 +326,7 @@ Ask for a single owner at each stage. Parallel handoffs create duplicate work
 and noisy updates.
 
 A handoff needs a Bot acting for one person on that turn. Where you talk to it,
-and whether it's a personal Bot or a [Team Bot](https://docs.x.ai/grok-bot/team-bots),
+and whether it's a personal Bot or a [Team Bot](https://docs.grok.com/grok-bot/team-bots),
 decide this:
 
 | Bot | Where you ask | Can it message other Bots? | Acting for | Where the reply lands |
@@ -339,7 +338,7 @@ decide this:
 To hand work between Bots from a Slack channel, share a Bot and add it to Slack.
 A Team Bot has its own Slack app and handle, and anyone in the channel can
 give it work. See [Add a Team Bot to
-Slack](https://docs.x.ai/grok-bot/create-a-team-bot#add-it-to-slack).
+Slack](https://docs.grok.com/grok-bot/create-a-team-bot#add-it-to-slack).
 
 ## Use threads and reactions
 
@@ -412,7 +411,7 @@ To see every shortcut in the app, open the account menu and choose
 * Start a thread or a new Bot when a conversation has changed to a different
   long-lived job.
 
-See [Files and results](https://docs.x.ai/grok-bot/files-and-results) for attachments,
-[Skills and routines](https://docs.x.ai/grok-bot/skills-routines-and-automations) for repeatable work,
-and [Approvals, security, and privacy](https://docs.x.ai/grok-bot/approvals-security-and-privacy) before
+See [Files and results](https://docs.grok.com/grok-bot/files-and-results) for attachments,
+[Skills and routines](https://docs.grok.com/grok-bot/skills-routines-and-automations) for repeatable work,
+and [Approvals, security, and privacy](https://docs.grok.com/grok-bot/approvals-security-and-privacy) before
 authorizing external actions.
