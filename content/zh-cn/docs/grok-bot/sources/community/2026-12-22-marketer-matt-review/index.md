@@ -1,7 +1,8 @@
 ---
 title: "Grok Bot 好用吗？我的评测与是否值得付费"
 linkTitle: "Marketer Matt 长测"
-date: 2026-12-22
+date: 2026-11-05
+updatedAt: 2026-12-22
 originalTitle: "Is Grok Bot Good? My Review and If It's Worth Paying For"
 sourceUrl: "https://marketermatt.com/blog/grok-bot-review"
 author: "Marketer Matt"
@@ -12,7 +13,7 @@ translation: 已翻译
 collectedAt: 2026-12-31
 tags: [实测评测, 开放与价格]
 products: [grok-bot]
-dateNote: "价格核于 2026-12-22，作者 10-29 开始使用。"
+dateNote: "页面署 2026-11-05 发表；价格核于 2026-12-22，updatedAt 取此日。作者 10-29 开始使用，配置与用量多为 11 月初的情况。目录名沿用收录时的 12-22。"
 ---
 
 {{< source-info >}}

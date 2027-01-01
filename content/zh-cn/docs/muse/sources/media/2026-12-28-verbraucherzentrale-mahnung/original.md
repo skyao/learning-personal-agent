@@ -7,8 +7,6 @@ dpa-AFX | 28. Dezember 2026, 18:55
 
 HANNOVER/BERLIN (dpa-AFX) - Die Verbraucherzentrale Niedersachsen hat die Meta  Platforms Ireland Limited wegen der Nutzungsbedingungen ihres persönlichen KI-Assistenten "Muse" und eines fehlenden Impressums abgemahnt. Die Verbraucherschützer sehen zahlreiche unzulässige Klauseln, die Nutzer unangemessen benachteiligten. Insbesondere beim Datenschutz und bei der Transparenz gebe es erhebliche Mängel.
 
-  5 Durchstarter für 2027 (hier klicken)](/europa-comeback-2027)
-
 So behalte sich der Facebook-Konzern unter anderem vor, das Alter der Nutzer zu schätzen, persönliche Inhalte für das KI-Training zu verwenden und jederzeit Gebühren einzuführen, auch rückwirkend. Auch die weitreichenden Rechte zur Überwachung und Steuerung der Aktivitäten des KI-Agenten seien problematisch. Zudem werde die Verantwortung für erforderliche Einwilligungen Dritter, etwa beim Zugriff auf Kontakte, E-Mails oder Chatverläufe, auf die Nutzer abgewälzt. Dies sei "rechtlich nicht haltbar".
 
 Darüber hinaus fehle auf der Website muse.ai ein gesetzeskonformes Impressum. Damit verstößt der Anbieter nach Auffassung der Verbraucherzentrale gegen die vorgeschriebenen Informationspflichten.
