@@ -1,13 +1,13 @@
 来源：https://help.cue.im/en/articles/18457455-how-can-i-get-use-or-share-a-cue-invitation-code
-取文：2026-12-13，直接下载
+取文：2026-12-31，直接下载
 
-## Get an invitation code
+## Referral codes and rewards
 
-Check any Cue invitation email you have received, or ask someone who has an available Cue invitation code to share one with you. Receiving or creating an account is separate from redeeming a valid invitation code.
+For a referral offer, the invited friend enters the inviter’s code in the invitation area of the latest Cue mobile app. The inviter’s own page may show sharing options without a code-entry field. Check the offer’s eligibility and reward terms in the app. Registration, promotional Plus access and usage-reset coins are separate; signing up does not automatically grant all three. If the entry field or an expected reward is missing, contact Cue support with your Cue ID, app version, invitation time, code and a screenshot. Support needs to check the referral before confirming any reward.
 
 All new users can register for Cue without an invitation code. If you cannot complete registration or setup, contact Cue support with your **sign-in method** and a **screenshot of the access screen**.
 
-## Redeem your code
+## If an older invitation-code screen appears
 
 1. Open Cue and sign in to the **account you intend to use**.
 2. If an **invitation-code screen** appears, enter the code exactly as supplied.
@@ -19,9 +19,9 @@ If you have used Cue before and are suddenly asked to activate again, use “How
 
 Use an **available code** from Cue’s invitation-sharing area. The code you already redeemed to activate your own account is not shown there as a code to share.
 
-![Select Invite in the left sidebar, then select Copy invite code or a sharing option. The invitation code and remaining invite count are hidden in this example.](images/img-01-31bf54.png)
+![Select Invite in the left sidebar, then select the copy icon or a sharing option. The invitation code and remaining invite count are hidden in this example.](images/img-01-5b9ade.png)
 
-*Select Invite in the left sidebar, then select Copy invite code or a sharing option. The invitation code and remaining invite count are hidden in this example.*
+*Select Invite in the left sidebar, then select the copy icon or a sharing option. The invitation code and remaining invite count are hidden in this example.*
 
 ## If a code is rejected
 

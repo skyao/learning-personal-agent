@@ -1,5 +1,5 @@
 来源：https://help.cue.im/en/articles/18457487-how-can-i-manage-my-agent-s-wallet-and-purchases
-取文：2026-12-13，直接下载
+取文：2026-12-31，直接下载
 
 Use it to authorize payments for an Agent's purchases.
 
@@ -7,11 +7,30 @@ This guide covers purchases your Agent makes from merchants. For a refund for a 
 
 ## Set up a payment method
 
+### Add a bank card in the Cue mobile app
+
+The screenshots below show the iOS app.
+
+1. Open Cue and tap the **profile icon** at the bottom of the screen.
+2. Tap **Wallet**.
+
+   ![Tap Wallet.](images/img-01-4ebe24.png)
+3. Beside **Payments**, tap **Add**.
+
+   ![Beside Payments, tap Add.](images/img-02-9724aa.png)
+4. On the **Add payments** screen, tap **Add** beside **Card**, then follow the on-screen instructions to complete setup.
+
+   ![On the Add payments screen, tap Add beside Card, then follow the on-screen instructions to complete setup.](images/img-03-0d8ab6.jpg)
+
+Enter payment details only in the payment form. Do not send your card number, security code or verification codes in chat.
+
+### Cue Desktop
+
 1. Open Wallet in Cue Desktop.
 2. Add a bank card or connect Link using the payment form.
 3. Choose your default payment method, or unlink a method you no longer want to keep in Wallet.
 
-[![Open Wallet and select Manage to review your payment methods.](images/img-01-b07e75.png)](https://downloads.intercomcdn.com/i/o/b4ba7oqb/2846563912/f1b5afefe41dc564d86e089d33ee/e16cd1a1-7ff0-4ce0-b95d-956a2a6787b7?expires=1797220800&signature=cb7201277e89f0ddf685e891072d151ace1166d1f4fc08d2840ff5da76f68599&req=digjEMx4noheW%2FMW1HO4zURiEYhXZc9N7wwO4te0aQcfYukMYzcMoG1q%2Blez%0AKMXQ2OOSzLgGmOz5X8U%3D%0A)
+![Open Wallet and select Manage to review your payment methods.](images/img-04-62bcf8.png)
 
 *Open Wallet and select Manage to review your payment methods.*
 
@@ -61,6 +80,7 @@ For a charge you do not recognize, also contact the payment provider shown on th
 
 - How can I use Cue at a participating merchant?
 - How can I set up and manage my Agent's Wallet?
+- How do I add a bank card to Wallet in the Cue mobile app?
 - What should I do if my Cue Agent's purchase goes wrong?
 - How can I change or remove the payment method in my Cue Wallet?
 - How do I allow an Agent to use a payment method from my Wallet?
