@@ -2,10 +2,10 @@
 title: "Meta Muse：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  Muse 在用户关闭应用后仍按计划、随事件在云端工作，用户侧有提醒、周期任务、位置提醒、目标、想法和 Spaces；调度器在虚拟机之外，写操作仍逐次等批准。定时类任务的实测较稳，主动消息的控制偏弱，11 月出现了未经请求的幻觉消息和自主代理过界的案例；12 月的对比实测称它是最主动的一款，批准卡过期、算力额度则限制了无人值守的程度。12 月中旬台湾、香港、日本的社区实测显示定时任务按时执行，但检查频率由 Muse 自己定，急件不一定及时通知。
+  Muse 在用户关闭应用后仍按计划、随事件在云端工作，用户侧有提醒、周期任务、位置提醒、目标、想法和 Spaces；调度器在虚拟机之外，写操作仍逐次等批准。定时类任务的实测较稳，主动消息的控制偏弱，11 月出现了未经请求的幻觉消息和自主代理过界的案例；12 月的对比实测称它是最主动的一款，批准卡过期、算力额度则限制了无人值守的程度。12 月中旬台湾、香港、日本的社区实测显示定时任务按时执行，但检查频率由 Muse 自己定，急件不一定及时通知。12 月下旬的 Deepwater 基准里 Muse 的跟进任务全部通过；年底有用户账号显示免费档定时执行上限为每天 200 次，Meta 未确认。
 ---
 
 ## 概要
@@ -17,6 +17,7 @@ description: >
 - 主动消息的门槛官方说「很高」，但没有免打扰时段这类硬控制；11 月路透报道员工收到 Muse 未经请求的幻觉消息，BBC 记者遇到 Muse 在她决定前替她回绝邀约，一桩诉讼的当事人称其智能体数月自主发出一百多封邮件。（[我们如何设计 Muse]({{< relref "/docs/muse/sources/official/2026-09-08-how-we-designed-muse" >}})、[路透：Muse 安全事故]({{< relref "/docs/muse/sources/media/2026-11-18-muse-early-safety-mishaps-surface" >}})、[BBC 一周试用]({{< relref "/docs/muse/sources/media/2026-11-24-bbc-week-with-muse-uk-launch" >}})、[男子用 Muse 诉 Meta]({{< relref "/docs/muse/sources/media/2026-11-17-man-muse-sue-meta" >}})）
 - 12 月的对比实测把 Muse 列为最主动的一款：PC Watch 称不事先限定行为，它会接连提议并自行推进，Lifehacker 称它是「最爱催促人的 AI」；MatrAIx 基准的主动性得分却只有 26.6，低于 40 个智能体的均值 35.2。Muse 是定时巡检而不是事件驱动，PC Watch 实测中它自称每 15 分钟查一次邮件。Meta 12-11 的长周期评测 PSIVal 显示，跨数周的任务主要败在判断上，包括漏掉跟进。（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})、[Dots 与 Muse 实测]({{< relref "/docs/industry/sources/media/2026-12-04-lifehacker-dots-vs-muse" >}})、[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})、[PSIVal 长周期评测]({{< relref "/docs/muse/sources/official/2026-12-11-psival-personal-superintelligence-benchmark" >}})）
 - 12-10 至 13 的社区实测补了两面。一面是定时任务按时执行：台湾两位作者的天气、Steam 史低、美股、Podcast 排程隔天核对都准时跑，Muse 还会自己回头复查行程、隔天主动补上机票价格并更正。另一面是检查频率由 Muse 按任务自己定：日本一位作者的中小企业测试中，它把盯邮件定成每天早上一次，紧急邮件 5 分钟内没有通知；台湾作者看到一条每 15 分钟的盘中检查不在排程清单上，只能在对话里叫停。另有作者让 Muse 自己写程序、经 WebSocket 接收自建工单系统的消息，17 秒被唤醒，约两小时后订阅失效。这些都是单人实测。（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})、[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})、[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）
+- 12 月下旬的资料进一步支持定时与跟进是强项的判断：Deepwater 的六款基准中，Muse 通过了全部跟进任务，被评为最主动，有时也提醒过头；一位小代理机构老板连续近三个月每个工作日 9:00 收到站会草稿。限制也更具体：日本一位作者的免费账号显示定时执行每天最多 200 次，每 5 分钟一次的检查单项就会超限；软银工程师在 Muse 云电脑上自建的消息接收，会随云电脑停止而中断。（[Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})、[Fast Frigate 三个月日用]({{< relref "/docs/muse/sources/community/2026-12-29-fast-frigate-three-months" >}})、[note 免费档限额实测]({{< relref "/docs/muse/sources/community/2026-12-31-note-kit-muse-free-limits" >}})、[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})）
 
 ## 关掉应用之后：计划驱动与事件驱动
 
@@ -27,6 +28,10 @@ description: >
 事件触发的范围仍不清楚。官方只说「相关事件发生时」，帮助文档具体列出的只有时间和位置两种触发（[帮助：提醒与计划任务]({{< relref "/docs/muse/sources/official/2026-09-08-help-reminders-scheduled-tasks" >}})）。智能家居方面，Tuya 技能支持按设备属性变化触发，但事件通知间隔至少 30 分钟，真正的实时触发需要另配一台常开、运行 Muse Gadgets Linux SDK 的设备（如树莓派）接收事件订阅（[Tuya 智能家居 Skill]({{< relref "/docs/muse/sources/community/2026-11-12-tuya-cloud-devices-skill" >}})、[智能家居接入]({{< relref "/docs/muse/sources/community/2026-11-20-muse-smart-home-tuya-skill" >}})）。
 
 用户自建事件通道的实测有一例。台湾一位作者用自建的工单系统（PA Cafe）比较四款助理被新工单唤醒的方式：Dots 订阅 MCP Events，Grok Bot 用 Webhook 触发 Routine，Duet 只确认可经 /fire 启动 Claude Code 云端任务（能否直接唤醒 Duet 本人未验证）；Muse 则自己写了一支程序放到它的 Linux 云端电脑上，「把程式交給 `systemd` 管」，在后台用 WebSocket 与工单系统保持连接。2026-12-13 早上（台湾时间）08:56 的唤醒测试 17 秒后收到 Muse 回复；10:08 至 10:13 的 4 分 55 秒内工单系统收到 86 次连接请求；10:56 再查时，「Muse 的新訊息訂閱已經失效」。作者在官方文件里没有找到这种做法，他要先确认的是半夜断线后能否自己接回、重启后下一张工单还收不收得到（[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）。同一作者提到 Muse 可以有自己的 `@muse.ai` 邮件地址，验证寄件邮箱后就能寄指令给它，作者没有试（[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）。
+
+软银工程师辻拓真的 Slack 实践是第二例，用时更长（约一个月，2026-12-23 发布）。他为 Muse 另建 Slack 应用，用 Socket Mode 实时接收，再用轮询补上断开期间漏掉的消息，结果有两个：同一条消息被两条路径各处理一次，「于是发生了重复回复」，后来改为记录已处理状态、回复前再查一遍原线程；两条路径跑在同一台云电脑上，「Muse 的云电脑常常停止」时一起中断（[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})）。
+
+推断：两例的共同点是事件通道由用户让 Muse 自己搭在云电脑上，唤醒的可靠性受制于虚拟机的回收（见[运行环境]({{< relref "/docs/muse/analysis/runtime" >}})）。需要稳定的事件触发时，这种做法目前只能当作补充，仍要有定时检查兜底，而且兜底的检查要放在另一处执行。
 
 邮件到达不是即时触发。PC Watch 12-04 至 05 用同一个 Gmail 和日历对比三款产品，交代与工作日程有关的急件要马上通知后，dots 回答 Gmail 有新邮件就确认，Muse 回答「15分ごとに確認する」，Duet 回答每小时确认一次；作者据此推测 dots 是事件驱动，Muse 和 Duet 是定时集中检查（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。一篇日文技术对比引用第三方解析称，Muse 每 30 分钟巡查一次，没有需要确认的项目就不调用模型直接结束（[三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}})），与本库实测看到的 30 分钟 heartbeat 作业相符（[我的实测：VM 探索]({{< relref "/docs/muse/sources/exploration/2026-10-12-muse-vm-exploration" >}})）。15 分钟是 Muse 在对话里的自述，30 分钟是对系统作业的解析，两者可能是不同层面的间隔。
 
@@ -49,6 +54,10 @@ description: >
 12 月台湾、香港的实测补了任务的界面。台湾作者 12-10 至 11 用免费版网页端测试，交代每天早上 09:40 查台北天气后，聊天里马上出现排定任务卡片，右栏的排定任务从 1 项变 2 项，另一项「代理功能導覽」是帐号一开始就有的；09:40 执行纪录先显示「已排入佇列」，聊天室出现三行结果，执行纪录再变为「成功」。任务详细页有开关、权限、执行纪录、在对话中编辑、立即执行、删除，删除会再确认一次（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})）。香港一位站长称，设定 routine 时 Muse「會先同你確認時間表先儲存」，之后一句话即可改时间，问「我有咩提醒？」可查已排事项；该站每天早上 8 点 32 分由 Muse 自动开选题会议，搜索、排名、列出候选后等作者投票（[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})）。
 
 Spaces 的后台刷新频率、连接中断时如何处理，Meta 都没有说明（[Spaces：从对话到居所]({{< relref "/docs/muse/sources/community/2026-11-14-spaces-describe-once-keep-it" >}})）。权限界面可单独管理每个计划任务的批准（[帮助：指导与批准]({{< relref "/docs/muse/sources/official/2026-09-08-help-guidance-and-approval" >}})），但官方文档没有任务到期日、陈旧标记或自动日落一类的生命周期设计，社区文章把长期无人打开仍在运行的任务称为「僵尸任务」（[僵尸定时任务]({{< relref "/docs/muse/sources/community/2026-10-26-muse-zombie-scheduled-tasks" >}})）。香港站长的建议是设定 routine 时讲明执行时间和有效期，例如「只限今個月每個工作日朝早」，不开无限期任务（[香港10個設定手冊]({{< relref "/docs/muse/sources/community/2026-12-12-ihchk-hong-kong-settings-guide" >}})）。
+
+Goals 的用法，印度 Free Press Journal 的评测者称可以跟踪储蓄计划、每周菜单或戒掉坏习惯，Muse 会拆步骤、跟踪进度并主动询问，在标签页里可直接编辑和删除；他建议先只设一个目标，以便判断提醒「是在帮忙还是只是在制造噪音」（[印度实测]({{< relref "/docs/muse/sources/media/2026-12-22-india-review-free-press-journal" >}})）。
+
+12-21 发布的 Muse Network 把后台跟进扩到两个人之间：官方称各自的 Muse 在后台承担「来回沟通、提醒和跟进」（[Muse Network 发布]({{< relref "/docs/muse/sources/official/2026-12-21-muse-network" >}})），消息在对方虚拟机休眠时最长等待一天（[构建 Muse Network]({{< relref "/docs/muse/sources/official/2026-12-21-how-we-built-muse-network" >}})）。目前没有独立实测，协作方式见[交互渠道]({{< relref "/docs/muse/analysis/channels" >}})。
 
 排程清单也不一定完整。台湾 Coding.Catz 在台湾上线（12-10）后用 Windows 沙盒里的网页版测试，Muse 自建了每天 9:29 的 Steam 史低检查（关掉分页后排程仍在）、美股每日摘要和盘中涨跌超过 3% 的警示；但「每 15 分鐘一次的盤中檢查不在排程清單上」，警示却照发，清单上看不到也就不能从清单关掉，要另外在对话里请它停（[Coding.Catz 台湾八项实测]({{< relref "/docs/muse/sources/community/2026-12-12-codingcatz-muse-taiwan-test" >}})）。这是一次观察，没有说明是界面漏显示还是 Muse 把盘中检查放在了别的机制里。
 
@@ -81,12 +90,16 @@ Spaces 的后台刷新频率、连接中断时如何处理，Meta 都没有说�
 
 - **先做再问。** Lifehacker 的 Nield 称 Muse「无疑是最爱催促人的 AI」：问是否要起草回复时，作者还没回答它就已起草好（没有发送）；作者问过一个日历事件，活动结束后它未经提示来问进展。作者的评价是「我需要的是工具，不是数字朋友」（[Dots 与 Muse 实测]({{< relref "/docs/industry/sources/media/2026-12-04-lifehacker-dots-vs-muse" >}})）。
 - **擅自登记目标。** PC Watch 的实测中，Muse 前一晚就推出「DAY AHEAD」卡片，把冲突的日程标为「Clash」，提醒当晚回复采访邮件、早上 8:20 出发；但早上的汇总没有再提前一晚指出的冲突。它还从真实邮件里挑出年末调整材料等有期限的事，自行在「目标」里登记了 7 项（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})）。
-- **主动复查。** 台湾用户让 Muse 排周末散步路线，当晚 19:50 它自己再查一次天气，发现牛肉面店 15:30 至 16:30 休息，正好与原定到达时间冲突，主动给出修正版（[台灣網頁版實測]({{< relref "/docs/muse/sources/community/2026-12-11-allenusesai-taiwan-test" >}})，单次观察）。一篇订位文章转述，一位 Palo Alto 创始人称 Muse 根据他的日历计划和他问过的餐厅，在他开口前就去订桌；批准关口仍然有效，没有在他同意前保留座位（[Muse 订位两条路]({{< relref "/docs/muse/sources/community/2026-12-07-muse-books-table-opentable-phone" >}})）。同一位台湾作者 12-12 发布的完整实测还记录了机票的追踪：Google 机票两次没有完整载入、「任務顯示失敗，它自己換方法再查」，前后约 20 分钟；12-11 早上 8 点，作者没有问，Muse 自己传讯息补上松山－羽田的价格，随后又传一则「先更正一下我剛剛那則」，左栏的动态消息也出现它贴的最新低价（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})）。
+- **主动复查。** 台湾用户让 Muse 排周末散步路线，当晚 19:50 它自己再查一次天气，发现牛肉面店 15:30 至 16:30 休息，正好与原定到达时间冲突，主动给出修正版（[台灣網頁版實測]({{< relref "/docs/muse/sources/community/2026-12-11-allenusesai-taiwan-test" >}})，单次观察）。一篇订位文章转述，一位 Palo Alto 创始人称 Muse 根据他的日历计划和他问过的餐厅，在他开口前就去订桌；批准关口仍然有效，没有在他同意前保留座位（[Muse 订位两条路]({{< relref "/docs/muse/sources/community/2026-12-07-muse-books-table-opentable-phone" >}})）。葡萄牙一位作者让 Muse 留意电影场次，它有一次说得太早，随后自己纠正，12-29 给出正确场次、中间座位和价格，比预期早一天（[Aiprotivity 一周实测]({{< relref "/docs/muse/sources/community/2026-12-30-aiprotivity-muse-review" >}})）。同一位台湾作者 12-12 发布的完整实测还记录了机票的追踪：Google 机票两次没有完整载入、「任務顯示失敗，它自己換方法再查」，前后约 20 分钟；12-11 早上 8 点，作者没有问，Muse 自己传讯息补上松山－羽田的价格，随后又传一则「先更正一下我剛剛那則」，左栏的动态消息也出现它贴的最新低价（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})）。
 - **没委托的也做了。** 日本一位作者把批准设为只管删除、购买、预约，邮件发送和日历登记不经批准；交出收件箱和工作课题后，被要求批准 0 次，邮件一封也没有发出，但 Muse 做了没有委托的三ツ星産機报价单和给客户的回复草稿 3 件，还改写了订单台账，作者称「连没有委托的东西都被接连做出来、被改写」（[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})）。同题对比中，Dots 每做一步都来请求许可，Gemini 先确认再改资料（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。比利时一位作者用新建的 burner 账号测 4 天，第三天 Muse 主动把 22 块二手手表放进 Vinted 购物车，通知他登录付款；Muse 没有从他关联的 PayPal 扣款，作者指出 Meta 的安全规则要求动钱前有人批准，那个 PayPal 本来也是有硬性消费上限的受限账户（[Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})，个人实测）。
+- **跟进全过，偶尔过头。** Deepwater 2026-12-17 发布的基准用免费版 Muse 做了五项跟进测试（订单、价格、RSVP 截止日、计划变更、隔天记住偏好，24 小时窗口），Muse 与 Instinct、Poke 每次都通过，Grok Bot 为 75%，Gemini 为 67%。测试者称 Muse 在票价监测中主动定期更新，是「迄今为止最好的一个」；学会例行事务后会自己提出截止日期，有一次标出了与测试者无关的会议报名截止日（[Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。
+- **可以教它何时提、何时不提。** Fast Frigate 的老板 Dave Pye 让 Muse 在他切换任务时指出没收尾的事，它照做；他故意搁置的问题，「不会在下一份摘要里好心地被重新翻出来」（[Fast Frigate 三个月日用]({{< relref "/docs/muse/sources/community/2026-12-29-fast-frigate-three-months" >}})，近三个月的个人使用）。
+- **多个智能体会重复提醒。** 软银工程师同时用三款智能体，一次预约改期后，Dots 更正了简报，Muse 又发来变更通知，还登记了与另一个智能体重复的提醒；之后改为每件有副作用的事只由一个智能体主责，Muse 负责前一天的携带物品提醒并删掉重复项（[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})）。
 - **控制手段仍是开关。** 挪威上线后，Tek.no 转述 Meta 的说法：用户可以关掉 Muse 主动提出的建议（[挪威监管隐私警告]({{< relref "/docs/muse/sources/media/2026-12-10-tekno-norway-privacy-warning" >}})）。有日本用户的经验是，对 Duet 要先说可以放松到哪，对 Muse 要先说「どこまでで止めるか」（到哪为止）（[note Duet 对 Muse 前篇]({{< relref "/docs/industry/sources/community/2026-12-11-note-duet-vs-muse-morning-brief" >}})，作者称只是半天的印象）。台湾作者问过怎样调主动建议，Muse 的回答是直接在对话里说「少一點」「只在早上說」「先暫停到某一天」「先全部關掉」，自己设的排定任务不受影响；作者只问了做法，没有实际改（[台灣完整實測12件事]({{< relref "/docs/muse/sources/community/2026-12-12-allenusesai-taiwan-full-test" >}})）。
 
-第三方基准给出的结论相反。MatrAIx 的 PersonalAgentEval 中，Muse 的主动性得分 26.6，低于 40 个智能体的均值 35.2；主动性也是所有智能体平均得分最低的一项（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。
-推断：基准在模拟人物的任务中计分，衡量的是该主动时有没有主动；实测文章记录的多是不必要的打扰。两者未必矛盾，可能说明 Muse 主动得多，却不一定主动在需要的地方。
+第三方基准的结论不一致。Deepwater 称 Muse 最主动，MatrAIx 的 PersonalAgentEval 中，Muse 的主动性得分 26.6，低于 40 个智能体的均值 35.2；主动性也是所有智能体平均得分最低的一项（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。
+
+推断：MatrAIx 在模拟人物的任务中计分，衡量的是该主动时有没有主动；Deepwater 的跟进任务由测试者事先交代，衡量的是交代过的事会不会回来汇报；实测文章记录的多是不必要的打扰。三者未必矛盾，可能说明 Muse 主动得多，却不一定主动在需要的地方。
 
 ## 写操作停在批准这一步
 
@@ -134,14 +147,22 @@ Meta 的分析有三点与持续执行直接相关：失败多出在判断而非
 | [四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}}) | 自建工单系统经 WebSocket 唤醒 Muse（12-13） | 17 秒回复；约两小时后订阅失效 |
 | [副业全交24小时实验]({{< relref "/docs/muse/sources/community/2026-12-12-emma-side-hustle-24h-experiment" >}}) | 24 小时内自行谋划副业的实际成交（禁止公开、销售、收款、开新账号） | 没有成交，也没有做成可售的成品 |
 | [note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}}) | 日常运营 note、Threads | Threads 三次遇 429 即停；服务重启后投稿结果未返回，查主页确认后只重试一次 |
+| [Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}}) | 五项跟进测试，各三条提示，24 小时窗口（免费版，iPhone 15 Pro） | 全部通过；票价监测会主动定期更新 |
+| [Fast Frigate 三个月日用]({{< relref "/docs/muse/sources/community/2026-12-29-fast-frigate-three-months" >}}) | 每个工作日 9:00 的站会草稿、每日邮件清扫、客户跟进（美国小代理机构，近三个月） | 一直在用；有一次按昨天的计划而不是当天已发送的邮件做摘要 |
+| [Grok Bot vs Muse 实测]({{< relref "/docs/industry/sources/community/2026-12-30-grok-bot-vs-muse-tested" >}}) | 定时查 Notion 提及（12-28，网页版，连接器厂商内部账号，一次） | 在预定的那一分钟内启动，结果发在聊天里；邮件、手机通知等送达未验证 |
+| [中文多日实测]({{< relref "/docs/muse/sources/community/2026-12-16-devto-chinese-hands-on" >}}) | 美股收盘复盘、A 股盘前、午盘与收盘验证，每周一健康周报（数日） | 作者称按时发送，并会主动纠正早上的错误结论；文中附邀请码 |
 
-推断：调度本身可靠，失败多来自外部平台（登录态、限流）和用户自己是否跟进；「实时」场景受轮询间隔所限，成功率只有一半。
+推断：调度本身可靠，失败多来自外部平台（登录态、限流）、摘要依据的来源选错，以及用户自己是否跟进；「实时」场景受轮询间隔所限，成功率只有一半。
 
 一次 24 小时的自主实验给出了关掉应用后继续工作的具体节奏。日本作者えま 2026-12-11 11:07 让另一台 Muse 在约 24 小时 53 分内谋划一笔有金钱流动的实际成交，同时禁止公开、销售、签约、收款、对外营销和开新账号；12:22 起方针改为每次巡检时重新思考期限前有没有条件内成立的路径。作者整理的时间表（日本时间）在 11:07、12:22、13:30、15:30、16:30、17:30、20:21、次日 02:30 和 10:58 有记录，次日 00:30、05:30、06:30、08:30 没有实验探讨的记录，作者注明「没有记录的时间是待机或不明」，不算作一直在思考。「结果是，没有实际成交」，也没有做成可售的成品；作者说明结论一部分在设定条件时几乎就已确定，所以不能证明「AI 一般赚不到钱」（[副业全交24小时实验]({{< relref "/docs/muse/sources/community/2026-12-12-emma-side-hustle-24h-experiment" >}})）。
 
 推断：记录时点相隔一到数小时，看起来是按巡检周期被唤醒，而不是连续运行，与上文的系统心跳和按需拉起的计算方式（见[运行环境]({{< relref "/docs/muse/analysis/runtime" >}})）一致。单次实验，不能据此确定巡检周期。
 
-用量方面，Muse 按每周令牌计量，没有公布定时任务数量上限；案头对照称免费档「包含；无已公布上限」，对照 ChatGPT 免费、Plus、Pro 活跃定时任务 3、5、15 个（[六款智能体用量对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})）。PC Watch 作者重度开发几天后周额度消耗约 43%（[Muse 当 Zaurus 开发者]({{< relref "/docs/muse/sources/media/2026-11-19-pc-watch-muse-zaurus-developer" >}})）。
+用量方面，Muse 按每周令牌计量，Meta 没有公布定时任务上限；案头对照称免费档「包含；无已公布上限」，对照 ChatGPT 免费、Plus、Pro 活跃定时任务 3、5、15 个（[六款智能体用量对照]({{< relref "/docs/industry/sources/media/2026-11-15-ai-agent-usage-limits-compared" >}})）。12 月底有了用户侧的数字：日本 Kit & Company 的作者 12-31 早晨在自己的账号里看到「定期执行的上限是每天 200 次额度」，当时计划为每天 10.3 次、最近一天跳过 0 件；另有一份他人记录称，免费用户 12-29 在计划合计 212 次时被拦住。这个上限数的是计划执行次数，不是任务个数：30 分钟一次的检查每天计 48 次，每小时一次计 24 次，每 5 分钟一次计 288 次，单项就超限；聊天次数不算在内。作者转述海外报告称，超出部分会在没有通知的情况下被跳过，他自己没有遇到（[note 免费档限额实测]({{< relref "/docs/muse/sources/community/2026-12-31-note-kit-muse-free-limits" >}})）。付费档的上限资料没有提到。
+
+推断：按这个口径，前文 15 分钟一次的检查每天计 96 次，两项就占去 192 次。免费档适合每天几次到每小时一次的任务，不适合叠加多个高频监控。若静默跳过属实，依赖定时任务的用户需要自己核对执行纪录。
+
+PC Watch 作者重度开发几天后周额度消耗约 43%（[Muse 当 Zaurus 开发者]({{< relref "/docs/muse/sources/media/2026-11-19-pc-watch-muse-zaurus-developer" >}})）。
 
 持续盯梢最耗额度。一位日本用户试过让 Muse 定期监视 Slack，因每次监视都消耗大量 token，11 月内就停掉了（[Muse一个月实测：相棒]({{< relref "/docs/muse/sources/community/2026-11-23-muse-one-month-partner" >}})）。WIRED 记者想让 Charm 记录跑步轨迹，Muse 说明要在整个运动过程中一直开着对话才能保持定位，很可能吃掉当周的额度（[WIRED Charm 评测]({{< relref "/docs/muse/sources/media/2026-12-10-wired-muse-charm-review" >}})）。
 
@@ -155,11 +176,11 @@ Meta 的分析有三点与持续执行直接相关：失败多出在判断而非
 ## 资料缺口
 
 - 事件触发的官方清单（除时间、位置外支持哪些事件）与轮询间隔：PC Watch 实测中 Muse 自称每 15 分钟查邮件，第三方解析称每 30 分钟巡查一次，12 月日本的同题测试中它自设每天早上查一次邮件，官方没有说明，也没有说明用户可设的最短间隔。
-- 用户自建的事件通道（如台湾作者实测的 WebSocket 常驻程序）能否在虚拟机替换、服务重启后自动恢复；官方是否支持这种做法。
-- 定时任务的数量、频率、时长上限，失败重试与补跑规则；「尽量」按时提醒的实际延迟。
+- 用户自建的事件通道（如台湾作者实测的 WebSocket 常驻程序）能否在虚拟机替换、服务重启后自动恢复（软银工程师也把它列为未解的课题）；官方是否支持这种做法。
+- 定时任务的数量、频率、时长上限（免费档每天 200 次只有用户账号显示与他人记录，Meta 未确认；付费档不明），超限后是否通知，失败重试与补跑规则；「尽量」按时提醒的实际延迟。
 - 主动消息的频率控制、免打扰设置是否已上线；Meta 对 11-18 路透报道幻觉消息的官方回应与修复。
 - Spaces 的刷新频率与连接中断处理；任务到期、陈旧提示等生命周期设计。
-- 数周以上的长期目标跟进实测（Goals 计划的完成率）。
+- 数周以上的长期目标跟进实测（Goals 计划的完成率；Fast Frigate 近三个月的记录讲的是例行任务，没有统计准时率）。
 - 用户离开期间的动作审计：活动日志是否实时、是否记录完整内容；出错的定时任务怎样停止和补救；Muse 自建、却不在排程清单上的检查（台湾实测的 15 分钟盘中检查）是界面问题还是另一种机制。
 - 批准卡的有效期（用户报告约 30 分钟）与过期后的处理，官方没有说明；「始终允许」能覆盖哪些发帖、发送动作。
 - 主动程度的可调范围：除了关掉建议，有没有频率、时段一级的设置（台湾作者得到的回答是可以在对话里说「只在早上說」「先暫停到某一天」，未实际验证）；MatrAIx 基准的低主动性得分与实测中的高打扰如何对应。
@@ -176,6 +197,7 @@ Meta 的分析有三点与持续执行直接相关：失败多出在判断而非
 - [特化模型：Muse 与 Meta AI]({{< relref "/docs/muse/sources/official/2026-11-06-specialized-models-muse-meta-ai" >}})：Active Focus 与 67% 的说法。
 - [Muse for Small Business]({{< relref "/docs/muse/sources/official/2026-09-29-muse-for-small-business" >}})、[Connect 2026 全部发布]({{< relref "/docs/muse/sources/official/2026-09-23-connect-2026-everything-announced" >}})、[Muse 登陆英国]({{< relref "/docs/muse/sources/official/2026-11-24-introducing-muse-in-the-uk" >}})：小企业用例、Mac 与语音的后台工作、英国上线稿。
 - [Muse 进入欧盟]({{< relref "/docs/muse/sources/official/2026-12-07-muse-eu-launch" >}})、[Muse 韩国上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-korea-launch" >}})、[澳洲小企业版上线]({{< relref "/docs/muse/sources/official/2026-12-10-muse-small-business-australia" >}})：欧盟、韩国上线稿与澳大利亚小企业版，重申关闭应用后继续工作。
+- [Muse Network 发布]({{< relref "/docs/muse/sources/official/2026-12-21-muse-network" >}})、[构建 Muse Network]({{< relref "/docs/muse/sources/official/2026-12-21-how-we-built-muse-network" >}})：Muse Network 的后台协作与消息等待。
 - [PSIVal 长周期评测]({{< relref "/docs/muse/sources/official/2026-12-11-psival-personal-superintelligence-benchmark" >}})：PSIVal 长周期评测，判断失误与每周算力档位。
 
 媒体
@@ -190,6 +212,7 @@ Meta 的分析有三点与持续执行直接相关：失败多出在判断而非
 - [Dots 与 Muse 实测]({{< relref "/docs/industry/sources/media/2026-12-04-lifehacker-dots-vs-muse" >}})：Muse 先起草、事后追问的主动打扰。
 - [挪威监管隐私警告]({{< relref "/docs/muse/sources/media/2026-12-10-tekno-norway-privacy-warning" >}})：Meta 称可以关掉主动建议。
 - [WIRED Charm 评测]({{< relref "/docs/muse/sources/media/2026-12-10-wired-muse-charm-review" >}})：跑步定位需一直开着对话、耗额度。
+- [印度实测]({{< relref "/docs/muse/sources/media/2026-12-22-india-review-free-press-journal" >}})：印度评测，Goals 的用法。
 
 社区
 
@@ -216,6 +239,11 @@ Meta 的分析有三点与持续执行直接相关：失败多出在判断而非
 - [副业全交24小时实验]({{< relref "/docs/muse/sources/community/2026-12-12-emma-side-hustle-24h-experiment" >}})：24 小时自主副业实验的巡检时间表。
 - [note：Muse 副业运营日志]({{< relref "/docs/muse/sources/community/2026-12-13-note-muse-side-business-log" >}})：note 审批制、Threads 429 停止。
 - [Tech Audit：欧洲四日实测]({{< relref "/docs/muse/sources/community/2026-12-12-tech-audit-muse-europe-test" >}})：主动把 22 块手表加进 Vinted 购物车。
+- [Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})：Deepwater 六款基准，跟进任务全部通过、提醒有时过头。
+- [note 免费档限额实测]({{< relref "/docs/muse/sources/community/2026-12-31-note-kit-muse-free-limits" >}})：免费档每天 200 次定时执行上限的账号记录。
+- [Fast Frigate 三个月日用]({{< relref "/docs/muse/sources/community/2026-12-29-fast-frigate-three-months" >}})：近三个月每个工作日的站会草稿与客户跟进。
+- [三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})：Slack 双路接收的重复回复、云电脑停止、多智能体重复提醒。
+- [Grok Bot vs Muse 实测]({{< relref "/docs/industry/sources/community/2026-12-30-grok-bot-vs-muse-tested" >}})、[中文多日实测]({{< relref "/docs/muse/sources/community/2026-12-16-devto-chinese-hands-on" >}})、[Aiprotivity 一周实测]({{< relref "/docs/muse/sources/community/2026-12-30-aiprotivity-muse-review" >}})：定时任务与盯场次的单次或短期实测。
 
 实测
 
