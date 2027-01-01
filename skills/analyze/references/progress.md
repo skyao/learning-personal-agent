@@ -706,7 +706,7 @@
 | 2027-01-01 | /docs/grok-bot/sources/media/2026-12-22-grok-bot-imessage | 收录说明称官方 X 帖另收为「仅链接」页，该页现已有正文，说法过时 |  |
 | 2027-01-01 | /docs/grok-bot/sources/official/2026-12-23-local-connectors | 内容摘要所列权限、keychain、企业版默认关等细节超出现有正文（帖文被截断），摘要中没有标明未复核 |  |
 | 2027-01-01 | /docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive | Grok Bot 段写 1.0 为 11-02、新定价档为 11-08，与官方的 11-11、10-12 不符，原文如此；摘要可提示日期有误 |  |
-| 2027-01-01 | /docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve | 内容摘要仍称 Claude Duet 尚未在台湾开放，12-19 版正文已改为台湾可用（12-13 更新记录）；摘要需改 |  |
-| 2027-01-01 | /docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access | 原文称 Muse、dots、Duet 的清单都没提签署文件；Duet 10-21 发布稿写明签署文件前等待批准。译文忠实，建议收录说明加注 |  |
-| 2027-01-01 | /docs/industry/sources/media/2026-12-30-xda-duet-dots-month | 内容摘要称作者能给 Duet 包括大学邮箱在内的个人图景；正文只说想接 Outlook、ChatGPT 一侧需管理员批准，没有明写已在 Duet 连上，建议改窄 |  |
-| 2027-01-01 | /docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review | 12-22 更新的正文仍写 Pro 固定 Opus 5.5、11 月额度 12-31 结束，与 12-21 更新日志和推广额度页不符；原文如此，建议收录说明加注 |  |
+| 2027-01-01 | /docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve | 内容摘要仍称 Claude Duet 尚未在台湾开放，12-19 版正文已改为台湾可用（12-13 更新记录）；摘要需改 | 2027-01-01 摘要按 12-19 版正文改为台湾可用 |
+| 2027-01-01 | /docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access | 原文称 Muse、dots、Duet 的清单都没提签署文件；Duet 10-21 发布稿写明签署文件前等待批准。译文忠实，建议收录说明加注 | 2027-01-01 收录说明加注，正文照录 |
+| 2027-01-01 | /docs/industry/sources/media/2026-12-30-xda-duet-dots-month | 内容摘要称作者能给 Duet 包括大学邮箱在内的个人图景；正文只说想接 Outlook、ChatGPT 一侧需管理员批准，没有明写已在 Duet 连上，建议改窄 | 2027-01-01 摘要改窄，写明文中没有明写已接上 |
+| 2027-01-01 | /docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review | 12-22 更新的正文仍写 Pro 固定 Opus 5.5、11 月额度 12-31 结束，与 12-21 更新日志和推广额度页不符；原文如此，建议收录说明加注 | 2027-01-01 收录说明加注，正文照录 |
