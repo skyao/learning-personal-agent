@@ -2,10 +2,10 @@
 title: "Claude Duet：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2027-01-01
 description: >
-  Claude Duet 没有自己的连接器体系，直接沿用用户在 Claude 中的连接器和插件，官方口径 12-10 由 6,000 多个改为 15,000 多个；连接器默认几乎都可不经询问读取和操作，且无法只对 Duet 断开。12-10 起它还能启动并指挥 Claude Code 会话、在 Mac 上读日历和文件夹，浏览器可接管，1Password 登录可用；付款仍只有限美国的 Link 与 Shop Pay。实测中连接器之内好用、之外常停住，单个 Gmail 账号、Slack 受限等缺口仍在。
+  Claude Duet 没有自己的连接器体系，直接沿用用户在 Claude 中的连接器和插件，官方口径 12-10 由 6,000 多个改为 15,000 多个；连接器默认几乎都可不经询问读取和操作，且无法只对 Duet 断开。12-10 起它还能启动并指挥 Claude Code 会话、在 Mac 上读日历和文件夹，浏览器可接管，1Password 登录可用；付款仍只有限美国的 Link 与 Shop Pay；12-18 起云端浏览器可保存网站登录（美国，beta）。实测中连接器之内好用、之外常停住，单个 Gmail 账号、Slack 受限等缺口仍在。
 ---
 
 ## 概要
@@ -14,6 +14,7 @@ description: >
 - 默认权限很宽：引导页写明 Duet 可以在几乎每个连接器中读取和行动而无需询问，包括健康、财务类连接器；有用户报告找不到只对 Duet 断开某个连接器的设置。
 - 12-10 起，连接的对象从外部应用扩展到 Claude 自己的产品和用户的电脑：Duet 可以启动 Claude Code 会话或项目并给它们发消息，可以处理 Cowork 任务；Mac 应用在美国可以读写日历和提醒事项，可以读取用户添加的文件夹。没有连接器的网站仍用云端浏览器，12-10 起用户可以观看并接管，1Password 登录在符合条件的国家可用。
 - 付款仍是 Duet 独有的部分：Stripe 的 Link 与 Shopify 的 Shop Pay 内置于 Duet，不在连接器目录里，12-10 起改从 Plugins 图标下的 Payments 连接。Duet 已开放到 150 多个国家，两个钱包仍只限美国的 Pro、Max、Ultra 套餐和美国的付款方式。
+- 12-18 起，没有连接器的网站可以保存登录，不必每次重输，限美国个人套餐（[保存登录 beta]({{< relref "/docs/claude-duet/sources/official/2026-12-18-saved-logins-browser-tasks" >}})）。
 - 实测碰到的缺口：原生 Gmail 连接器一次只能接一个账号（12-07 仍有用户报告）；Slack 在 Duet 中功能受限（12-10 版帮助文档仍这样写）；Gmail 搜索不含垃圾邮件夹；Microsoft 365 的状态没有资料说清。评测者的共同判断不变：在 Gmail、日历、Slack、GitHub 等连接器之内，Duet 读和起草好；在这之外（网站登录、上传、验证码、结账），它常常停住。
 
 ## 沿用 Claude 的连接器与插件
@@ -118,7 +119,7 @@ AIX财经的解释是，模型公司从工作场景切入，因为工作软件�
 | 缺口 | 资料 |
 | --- | --- |
 | 原生 Gmail 连接器只能看到一个账号，作者用 Zapier 绕开 | [Zapier 上手实测]({{< relref "/docs/claude-duet/sources/community/2026-11-04-zapier-what-is-claude-duet" >}}) |
-| 只支持 Google Calendar，每个连接器一个账号 | [Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}}) |
+| 只支持 Google Calendar，每个连接器一个账号（12 月底 XDA 的作者称在 Duet 中几秒就接上了第二个 Asana 账号，见下文） | [Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}}) |
 | iPhone 上的 Exchange 日历连不上，晨报显示「Calendar not connected」；Proton Mail 没有连接器，转发到 Cloudflare Email Worker 的替代办法只能看副本、不能回复 | [Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}}) |
 | 使用整个 Claude 账号的应用连接，除自己的邮箱外还能访问账号所有者的邮件与 Drive，找不到限定到一个邮箱的设置 | [九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}}) |
 | 定时任务不能使用与其他应用的自定义连接，作者因此不能让它催款（TechRounder 认为缺一手来源，视为未证实） | [Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})、[TechRounder：信息防火墙]({{< relref "/docs/claude-duet/sources/community/2026-10-22-claude-duet-information-firewall" >}}) |
@@ -138,14 +139,24 @@ AIX财经的解释是，模型公司从工作场景切入，因为工作软件�
 
 ## 自建 MCP 与逐工具审批（12 月中旬实测）
 
-- 有开发者因云端浏览器的登录不保存，为自己的网站写了 MCP 服务器（25 个工具），作为自定义连接器接入 Duet。接入时遇到两处网络问题：共享主机的防火墙过滤来自 Claude 的请求，作者改在一台 VPS 上放 OAuth 网关转发；网关的 nginx 请求头缓冲过小，同意页点「允许」后报错，调大后连上。日常任务由 Duet 转成任务笔记，交给作者电脑上能连服务器的 Claude Code 会话执行（[Medium：Duet 登录与 MCP]({{< relref "/docs/claude-duet/sources/community/2026-12-13-medium-duet-login-mcp-server" >}})）。
+- 有开发者因云端浏览器的登录不保存（12-18 保存登录 beta 推出之前），为自己的网站写了 MCP 服务器（25 个工具），作为自定义连接器接入 Duet。接入时遇到两处网络问题：共享主机的防火墙过滤来自 Claude 的请求，作者改在一台 VPS 上放 OAuth 网关转发；网关的 nginx 请求头缓冲过小，同意页点「允许」后报错，调大后连上。日常任务由 Duet 转成任务笔记，交给作者电脑上能连服务器的 Claude Code 会话执行（[Medium：Duet 登录与 MCP]({{< relref "/docs/claude-duet/sources/community/2026-12-13-medium-duet-login-mcp-server" >}})）。
 - 台湾的实测者在设置的「连接」页看到，每个连接器的每个工具都可以单独设成「需要核准」；没有接网店连接器时，要求直接退款，Duet 什么都不做（[Moksa：Duet 台湾实测]({{< relref "/docs/claude-duet/sources/community/2026-12-13-moksa-duet-taiwan-test" >}})）。
 - 有用户第二天收到 Duet 建议的两个连接器（Zoom、n8n）；接上 Zoom 后会议纪要页是空的，Duet 如实告知，没有编造摘要（[Medium：Duet 第二日实测]({{< relref "/docs/claude-duet/sources/community/2026-12-12-medium-second-day-duet" >}})）。
+
+## 12 月下旬：保存登录、多账号与自有密钥
+
+- **保存登录**：网站登录可以存下来供 Duet 下次使用，默认逐次用通行密钥批准，也可设为始终允许；许多银行和单点登录不能保存（[保存登录 beta]({{< relref "/docs/claude-duet/sources/official/2026-12-18-saved-logins-browser-tasks" >}})）。密钥归属的取舍见[安全]({{< relref "/docs/claude-duet/analysis/security" >}})。这使浏览器路径第一次能支持重复的、需要登录的任务，实测还没有。
+- **多账号**：XDA 的作者有两个 Asana 账号，在 ChatGPT 里接不上第二个，在 Duet 里「整个过程只花了几秒钟」（[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})）。此前的用户报告是每个连接器一个账号、Gmail 只能接一个；资料没有说明是 Asana 的情况不同，还是限制已经改变。
+- **学校邮箱**：同一作者说明能给 Duet 更完整的生活信息，举的第二个例子是大学的 Outlook 邮箱，ChatGPT 一侧要管理员批准（[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})）。文中没有明写 Outlook 已在 Duet 中连上，不能当作 Microsoft 365 可用的证据。
+- **没有放 API 密钥的地方**：埃森哲日本的作者在 Duet 里找不到存放自有 API 密钥的设置，也不能让它在带密钥的环境里新开 Claude Code 会话；变通办法是由人先建好带密钥的会话，再让 Duet 给它发消息，或经 Google Drive 交给 Claude Code 的定期任务（[Duet 与 Claude Code 搭配]({{< relref "/docs/claude-duet/sources/community/2026-12-07-accenture-duet-claude-code" >}})，研究预览期）。
+- **不经询问的写入**：同一作者看到引导页写明连接器内的操作无需确认，实际向 Google Drive 写入文件也没有出批准卡（[Duet 与 Claude Code 搭配]({{< relref "/docs/claude-duet/sources/community/2026-12-07-accenture-duet-claude-code" >}})）。这与前文的默认权限一致。
+- **技能全部可见**：登记到 claude.ai 的技能在 Duet 里输入「/」就会全部列出，没提名字也可能被调用；只想给特定仓库用的技能应放在仓库里（[Duet 与 Claude Code 搭配]({{< relref "/docs/claude-duet/sources/community/2026-12-07-accenture-duet-claude-code" >}})）。
+- **覆盖面**：Android Police 的作者看重连接器比 Gemini 多，但希望 Duet 能读 WhatsApp 等消息应用，现在只能用语音把线下和聊天里的事补给它（[Android Police 语音记笔记]({{< relref "/docs/claude-duet/sources/media/2026-12-28-android-police-note-taking" >}})）。
 
 ## 资料缺口
 
 - Slack 在 Duet 中的具体限制；Microsoft 365 连接器在 Duet 中是否可用。
-- 多账号（多个 Gmail）支持计划；Mac 以外、美国以外的非 Google 日历支持。
+- 多账号支持的现状：Gmail 是否仍只能接一个，哪些连接器可接多个；Mac 以外、美国以外的非 Google 日历支持。
 - 定时任务能否使用自定义连接器的官方说明。
 - 「15,000 多个」的统计口径，与 CyberQ 看到的 21,967 个的差别。
 - Link 与 Shop Pay 扩展到美国以外和 Team 套餐的计划。
@@ -159,3 +170,4 @@ AIX财经的解释是，模型公司从工作场景切入，因为工作软件�
 - 官方：[工作的新节奏]({{< relref "/docs/claude-duet/sources/official/2026-12-10-work-new-rhythm-claude-duet" >}})（15,000 多个、Claude Code 会话、浏览器接管、1Password 范围）、[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})（连接器清单、Slack 限制、合作伙伴集成、项目与 Claude Code 协同、Team 设置；12-10 改写）、[产品页]({{< relref "/docs/claude-duet/sources/official/2026-11-05-product-page" >}})（12-10 改版的工具数量与标志）、[帮助：Mac 版安装使用]({{< relref "/docs/claude-duet/sources/official/2026-12-10-help-install-use-mac" >}})（Mac 日历、提醒事项与文件夹）、[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})（6,000 多个、示例、即将推出）、[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})（部分连接器受限）、[1Password 接入]({{< relref "/docs/claude-duet/sources/official/2026-11-05-help-1password-claude-duet" >}})（1Password 登录）、[帮助：托管浏览器标识]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-hosted-browser-identification" >}})（网站识别与拒绝）、[帮助：Link]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-link-by-stripe-with-claude-duet" >}})、[帮助：Shop Pay]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-shop-pay-with-claude-duet" >}})（钱包位置与范围；12-10 改写）、[Stripe 新闻稿]({{< relref "/docs/claude-duet/sources/official/2026-10-21-stripe-link-and-stripe-mcp" >}})（Link 与 Stripe MCP）、[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})（一处关闭两处关闭、网站可选择阻止、1Password 可用）
 - 媒体：[CyberQ 台湾注入实测]({{< relref "/docs/claude-duet/sources/media/2026-12-11-cyberq-taiwan-prompt-injection-test" >}})（插件数量、默认权限、垃圾邮件夹）、[Innovatopia 两日实测]({{< relref "/docs/claude-duet/sources/media/2026-12-13-innovatopia-duet-two-day-test" >}})（无法只对 Duet 断开）、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（第三方仍用 6,000 口径）、[All Things Muse：Shop Pay]({{< relref "/docs/industry/sources/media/2026-10-31-allthingsmuse-shop-pay-off-platform" >}})（首批智能体，转述 The Defiant）、[AIX财经]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})（连接器数量对比、工作场景）
 - 社区：[Team 账号设置实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-computingforgeeks-team-setup-test" >}})（引导页默认权限、Team 设置、Claude Code 会话失败）、[Duet联动Claude Code实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-developersio-duet-claude-code" >}})（Claude Code 传话实测）、[Duet 与 Claude Code]({{< relref "/docs/claude-duet/sources/community/2026-12-10-duet-and-claude-code" >}})（本地 MCP、技能、hooks 不随行）、[Duet 接 Xero 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-09-duet-xero-aipathway" >}})（URL 添加的自定义连接器）、[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})（单个 Gmail 账号）、[Qiita Duet 盯守与手机开发]({{< relref "/docs/claude-duet/sources/community/2026-12-09-qiita-duet-advent-watch-todo" >}})（不能从 Slack、Teams 呼叫）、[Grok Bot 与 Duet 配置]({{< relref "/docs/industry/sources/community/2026-12-11-crumpy-grok-bot-duet-setup" >}})（自定义连接器接 WordPress）、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})（6,000 口径）、[两周使用 Duet：幕僚长频道]({{< relref "/docs/claude-duet/sources/community/2026-12-07-duet-two-week-test" >}})（Remote Control 接 Claude Code）、[Duet 短臂私人助理]({{< relref "/docs/claude-duet/sources/community/2026-11-08-duet-review-short-arms" >}})（被当作机器人）、[入门提示词 32 条提案]({{< relref "/docs/claude-duet/sources/community/2026-12-02-libecity-duet-32-proposals" >}})、[Medium Duet 首日实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-medium-first-day-duet" >}})（未连接时如实说明）、[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})（连接器分数）、[Zapier 上手实测]({{< relref "/docs/claude-duet/sources/community/2026-11-04-zapier-what-is-claude-duet" >}})（单账号、Zapier MCP）、[Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}})（Exchange、Proton）、[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})、[TechRounder：信息防火墙]({{< relref "/docs/claude-duet/sources/community/2026-10-22-claude-duet-information-firewall" >}})（连接顺序）、[No Code MBA：初次设置]({{< relref "/docs/claude-duet/sources/community/2026-11-11-nocode-mba-duet-review" >}})、[DEV：先开口的控制权]({{< relref "/docs/claude-duet/sources/community/2026-11-14-devto-claude-duet-control" >}})、[Aakash 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-31-aakash-claude-duet-review" >}})、[Claire Vo 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-26-chatprd-claire-vo-duet-review" >}})、[ChatPRD：九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})、[fig.blue]({{< relref "/docs/claude-duet/sources/community/2026-10-29-figblue-duet-is-the-future" >}})、[aiagentslibrary：Duet 与 Muse]({{< relref "/docs/industry/sources/community/2026-10-22-aiagentslibrary-duet-vs-muse" >}})、[Alarcon：第一天]({{< relref "/docs/claude-duet/sources/community/2026-10-29-chris-alarcon-first-day" >}})、[LaoZhang：入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})、[Medium：Duet 登录与 MCP]({{< relref "/docs/claude-duet/sources/community/2026-12-13-medium-duet-login-mcp-server" >}})（自建 MCP、防火墙与 OAuth 网关）、[Moksa：Duet 台湾实测]({{< relref "/docs/claude-duet/sources/community/2026-12-13-moksa-duet-taiwan-test" >}})（逐工具「需要核准」、无连接器不动作）、[Medium：Duet 第二日实测]({{< relref "/docs/claude-duet/sources/community/2026-12-12-medium-second-day-duet" >}})（建议连接器、Zoom 空纪要）
+- 2027-01-01 补充：官方 [保存登录 beta]({{< relref "/docs/claude-duet/sources/official/2026-12-18-saved-logins-browser-tasks" >}})（保存登录）；媒体 [XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})（第二个 Asana 账号、学校邮箱）、[Android Police 语音记笔记]({{< relref "/docs/claude-duet/sources/media/2026-12-28-android-police-note-taking" >}})（插件与消息应用缺口）；社区 [Duet 与 Claude Code 搭配]({{< relref "/docs/claude-duet/sources/community/2026-12-07-accenture-duet-claude-code" >}})（API 密钥、Drive 写入、技能可见范围）。

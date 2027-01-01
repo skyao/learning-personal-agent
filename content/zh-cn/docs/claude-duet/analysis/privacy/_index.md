@@ -2,19 +2,37 @@
 title: "Claude Duet：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2027-01-01
 description: >
-  Claude Duet 的对话与记忆保留到用户删除或重置，12-10 起帮助页给出个人与 Team 组织的删除流程；Team 所有者可以读 Duet 的笔记，Duet 聊天尚不在 Compliance API 中。是否用于训练，官方 Duet 资料仍未单独说明，只有引导页一句话说适用 Claude 的模型训练设置。
+  Claude Duet 的对话与记忆保留到用户删除或重置，12-10 起帮助页给出个人与 Team 组织的删除流程；Team 所有者可以读 Duet 的笔记，Duet 聊天尚不在 Compliance API 中。是否用于训练，官方 Duet 资料仍未单独说明，只有引导页一句话说适用 Claude 的模型训练设置。2027-01-01 Anthropic 公布，曾误把聊天标题等发给反欺诈供应商 Sift，Duet 网页版与 Claude Desktop 在列。
 ---
 
 ## 概要
 
+- 2027-01-01 官方首次确认 Duet 的数据外发失误：2026 年 9 月至 12 月，网页版与 Claude Desktop 中 Duet 的聊天标题被误发给反欺诈供应商 Sift。官方称完整对话没有共享，但标题可能逐字引用提示词；问题覆盖多款 Claude 产品，不是 Duet 独有（[帮助：标题误发 Sift]({{< relref "/docs/claude-duet/sources/official/2027-01-01-help-chat-titles-sift" >}})）。
 - 训练：截至 2026-12-13，官方 Duet 文章、帮助页和产品页都没有单独谈训练。据 CyberQ 记录的引导页，Duet 学习用户的工作偏好时「適用您的 Claude 模型訓練設定」（[CyberQ 台湾注入实测]({{< relref "/docs/claude-duet/sources/media/2026-12-11-cyberq-taiwan-prompt-injection-test" >}})）；第三方对照表的写法是「取决于你的 Claude 设置」或「页面未说明」（[Offhand：五款并排]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[Freistyle AI：小企业六款对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})）。
 - 保存与删除：官方称对话历史和记忆保留到用户删除或重置，删除账号抹除 Duet 存储的一切（[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})）。12-10 版帮助页补上了个人和 Team 组织的删除流程：个人删除不动其他连接器和账号记忆，「有些工件和文件可能被保留」；组织删除在七天后开始、不可撤销，Duet 须保持关闭 30 天（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})）。
 - Team 上的对话对组织不私密：引导页写明所有者可以读 Claude 的笔记，也可能看到其他 Duet 数据（[Team 账号设置实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-computingforgeeks-team-setup-test" >}})、[Duet联动Claude Code实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-developersio-duet-claude-code" >}})）。所有者还决定 Duet 能否处理每个成员自己的聊天、项目、Claude Code 会话和 Cowork 任务（[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})）。
 - 12-10 推出的 Mac 应用把本机数据带进了对话：computer use 工作时即使 Mac 锁定也会截图并随对话保存，文件在 Anthropic 服务器上处理；Duet 聊天（含截图和文件文本）尚不在 Compliance API 中（[帮助：Mac 版安装使用]({{< relref "/docs/claude-duet/sources/official/2026-12-10-help-install-use-mac" >}})）。
 - 他人的信息由独立于主模型的安全分类器在消息发出前检查（[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})）；通话中旁人的话也可能被保存，官方建议先告知对方（[帮助：Mac 版安装使用]({{< relref "/docs/claude-duet/sources/official/2026-12-10-help-install-use-mac" >}})）。用户侧的普遍建议是只连接必要的账号（[Duet 三周长测]({{< relref "/docs/claude-duet/sources/community/2026-11-15-claude-duet-three-week-test" >}})）。
+
+## 2027-01-01 披露：聊天标题误发给 Sift
+
+Anthropic 在帮助中心称，近期发现无意中把聊天、项目和 artifact 的标题发给了用于检测假账号和欺诈的供应商 Sift，「我们本不该发送」（[帮助：标题误发 Sift]({{< relref "/docs/claude-duet/sources/official/2027-01-01-help-chat-titles-sift" >}})）。与 Duet 有关的内容：
+
+| 项目 | 官方说法 |
+| --- | --- |
+| Duet 受影响的范围 | 「网页版与 Claude Desktop 中的 Claude Duet：2026 年 9 月至 12 月」；没有把 Duet 手机应用列入标题一项 |
+| 同时受影响的其他入口 | Claude 网页版与 Desktop（所有套餐，2024 年 6 月起）、网页版和 Desktop 上的 Claude Code |
+| 共享了什么 | 标题，多为 Claude 自动生成的摘要，「也可能逐字引用提示词」；带预填提示词的页面地址；少数情况下的移动端位置（Claude 移动应用，2025 年 9 月至 2026 年 7 月发布的版本） |
+| 没有共享什么 | 完整对话；Claude API 和几家云平台、终端里的 Claude Code、政府版的标题 |
+| 处置 | 正在修复，Sift 配合删除；Sift 保证不用标题训练模型；正在审计与所有其他供应商共享的数据 |
+| 用户要做的 | 刷新网页标签页、重启 Claude Desktop，手机应用升到 1.260709 或更高 |
+
+公告没有给出受影响的人数、发现时间，也没有说明是否逐一通知用户。起始时间写 9 月，早于 Duet 10-21 的公开发布，官方没有解释。
+
+推断：Duet 的标题比普通聊天的标题更容易带出敏感内容，因为它的任务来自邮件、日历和工作文件，任务名常直接写明对象和事项；但公告没有说 Duet 的任务标题是否算在聊天标题内。这件事也说明，Duet 的隐私边界取决于整个 Claude 账号所用的供应链，Duet 自己的分类器和凭证隔离管不到这一层。
 
 ## 训练：Duet 资料仍未单独说明
 
@@ -84,6 +102,9 @@ Mac 帮助页写明：「Claude Duet 的聊天，包括截图和文件中的文�
 - **不安**：The Verge 的评测者称，知道 Duet 能读每封邮件、每份草稿、每条 Slack，「还是挺怪的」，尽管这是她自己选择分享的（[The Verge 一周实测]({{< relref "/docs/claude-duet/sources/media/2026-11-13-theverge-claude-duet-hands-on" >}})）。
 - **最小权限**：三周长测的作者认为 Duet 的价值来自接触其工具和文档，这就是隐私代价，建议只连接完成委派工作所需的账号、移除不用的连接器（[Duet 三周长测]({{< relref "/docs/claude-duet/sources/community/2026-11-15-claude-duet-three-week-test" >}})）。
 - **工作账号**：日文实测者提醒用公司账号连接前先确认公司的 AI 使用规则（[入门提示词 32 条提案]({{< relref "/docs/claude-duet/sources/community/2026-12-02-libecity-duet-32-proposals" >}})）。
+- **不交出邮箱**：Producing Paradise 的作者没有给 Duet 邮箱和日历权限，只用 Claude 聊天和 Notion 任务板完成审计，说明不连邮箱也能用（[Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}})）。
+- **没告诉过也知道**：LabHounds 的作者没向 Duet 提过自己的网站，它却据此建议任务；作者推测来自历史对话或账号记忆，没有核实，并提醒在 Claude 对话里存放客户或私密材料的人「假定 Duet 能用得到它们」（[LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})）。
+- **断开不等于忘记**：CyberCloud 提醒，取消授权还要在对方服务的设置里移除 Claude，并在 Duet 的浏览器里退出各站点（[CyberCloud 审批清单核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})，转述官方）。
 - **试用账号**：有作者建议用试用专用账户和假资料测试（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）；Bloomberg 的作者建议不愿连接个人账户的人新建账号作试验场（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
 - 有用户出于对 Meta 的顾虑没有把私人信箱接给 Muse，却已接给 Duet（[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）。这是单个用户的选择，不代表普遍判断。
 
@@ -94,6 +115,8 @@ Mac 帮助页写明：「Claude Duet 的聊天，包括截图和文件中的文�
 ## 资料缺口
 
 - 官方 Duet 专属的训练说明：引导页上适用 Claude 模型训练设置的说法只见于 CyberQ 的记录，帮助页和安全文章都没写；Team 是否默认不用于训练没有官方说法。
+- Sift 事件：受影响人数、是否逐一通知、Duet 任务标题是否在内、供应商审计的结果。
+- 保存登录设为始终允许后，Anthropic 所持密钥的保管、访问与保存期限（见[安全]({{< relref "/docs/claude-duet/analysis/security" >}})）。
 - 保存期限与数据区域：对话、记忆、截图、云端浏览器 Cookie 各保存多久、存在哪里。
 - 个人删除后可能被保留的工件和文件具体是什么、保留多久。
 - Team 所有者能看到的其他 Duet 数据的范围，Team 管理 FAQ 原文未收录。
@@ -106,3 +129,4 @@ Mac 帮助页写明：「Claude Duet 的聊天，包括截图和文件中的文�
 - 官方：[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})（个人与组织删除、暂停、所有者的访问开关）、[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})（保留规则、他人信息、分类器）、[帮助：Mac 版安装使用]({{< relref "/docs/claude-duet/sources/official/2026-12-10-help-install-use-mac" >}})（截图、文件、通话、Compliance API、组织限制）、[工作的新节奏]({{< relref "/docs/claude-duet/sources/official/2026-12-10-work-new-rhythm-claude-duet" >}})（删除与重置、学习写作风格前先问）、[帮助：Shop Pay 付款]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-shop-pay-with-claude-duet" >}})（付款信息可见范围）、[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})、[产品页]({{< relref "/docs/claude-duet/sources/official/2026-11-05-product-page" >}})（未涉及训练）
 - 媒体：[CyberQ 台湾注入实测]({{< relref "/docs/claude-duet/sources/media/2026-12-11-cyberq-taiwan-prompt-injection-test" >}})（引导页的训练与项目访问说明）、[The Verge 一周实测]({{< relref "/docs/claude-duet/sources/media/2026-11-13-theverge-claude-duet-hands-on" >}})（读邮件的不安）、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（试验账号建议）
 - 社区：[Team 账号设置实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-computingforgeeks-team-setup-test" >}})（所有者可读笔记、删除实测）、[Duet联动Claude Code实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-developersio-duet-claude-code" >}})（引导页、删除不到的会话上下文）、[Duet 与 Claude Code]({{< relref "/docs/claude-duet/sources/community/2026-12-10-duet-and-claude-code" >}})（训练条款的假设、Compliance API）、[LaoZhang：入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})、[Freistyle AI：小企业六款对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})、[Offhand：五款并排]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（第三方对训练政策的整理）、[note.com：语音实务 14/17]({{< relref "/docs/claude-duet/sources/community/2026-12-01-duet-voice-office-test-14-17" >}})、[Duet 短臂私人助理]({{< relref "/docs/claude-duet/sources/community/2026-11-08-duet-review-short-arms" >}})（通话与他人信息）、[Duet 三周长测]({{< relref "/docs/claude-duet/sources/community/2026-11-15-claude-duet-three-week-test" >}})、[入门提示词 32 条提案]({{< relref "/docs/claude-duet/sources/community/2026-12-02-libecity-duet-32-proposals" >}})、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})（用户的顾虑与做法）、[Moksa：Duet 台湾实测]({{< relref "/docs/claude-duet/sources/community/2026-12-13-moksa-duet-taiwan-test" >}})（Mac 版删除选项）
+- 2027-01-01 补充：官方 [帮助：标题误发 Sift]({{< relref "/docs/claude-duet/sources/official/2027-01-01-help-chat-titles-sift" >}})（标题误发）、[保存登录 beta]({{< relref "/docs/claude-duet/sources/official/2026-12-18-saved-logins-browser-tasks" >}})；社区 [Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}})、[LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})、[CyberCloud 审批清单核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})（用户的顾虑与做法）。

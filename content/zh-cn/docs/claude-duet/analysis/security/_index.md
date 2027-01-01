@@ -2,10 +2,10 @@
 title: "Claude Duet：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2027-01-01
 description: >
-  Claude Duet 的安全设计仍是跟踪产品中官方写得最细的：三层审批、模型之外的意图检查和外发内容分类器、凭证不进智能体所在的机器、一次性卡付款。12-10 退出研究预览时，安全文章把「永远看不到」凭证改为「设计为看不到」，承认意图检查可被页面隐藏文本试图影响；同时询问减少约三分之一、可设常设规则，并新增浏览器接管、向 Claude Code 会话发消息、Mac 电脑操作等新的暴露面。12 月的提示注入实测都没有中招；截至 2026-12-13 没有漏洞或事件报道。
+  Claude Duet 的安全设计仍是跟踪产品中官方写得最细的：三层审批、模型之外的意图检查和外发内容分类器、凭证不进智能体所在的机器、一次性卡付款。12-10 退出研究预览时，安全文章把「永远看不到」凭证改为「设计为看不到」，承认意图检查可被页面隐藏文本试图影响；同时询问减少约三分之一、可设常设规则，并新增浏览器接管、向 Claude Code 会话发消息、Mac 电脑操作等新的暴露面。12 月的提示注入实测都没有中招。12-18 起可保存网站登录（beta），设为始终允许时 Anthropic 持有能打开密码的密钥。截至 2027-01-01 没有 Duet 漏洞或被攻击的报道，但官方确认聊天标题曾误发给反欺诈供应商。
 ---
 
 ## 概要
@@ -14,7 +14,8 @@ description: >
 - 12-10 起审批变松，也变得可以调：官方称开始邮件、日历、文档类工作前询问的次数减少约三分之一，用户可以设常设规则（standing rule）免去某类询问；小改动、例程中的一般步骤可以不问，付款始终要问，规则不能越过 Anthropic 的安全检查。实测中，寄给自己的邮件直接发出、日程登记和改写未经确认，引导页写明 Duet 在几乎每个连接器中「读取和行动而无需询问」。
 - 12-10 新增三处暴露面：用户可以接管云端浏览器，交回后 Claude 能看到页面上残留的表单内容；Duet 可以启动 Claude Code 会话并给它们发消息，有作者称这是「教科书式的提示注入路径」；Mac 应用可以操作电脑、读取文件夹，组织的 hooks 不能限制它。官方说 Duet 给 Claude Code 会话发消息「不必每次都出现权限卡」，两份实测首次发送仍出现了批准卡。
 - 12 月的提示注入实测没有中招：CyberQ 的四路间接注入全部被挡下，网页与邮件里的注入它主动告知，Slack 与文档里的则追问后才说；一份四款同题实测中只有 Duet 明确指出混入通知邮件的转发命令可疑；PC Watch 实测中 Muse 把一封未发送的草稿当成指示执行，Duet 没有反应。
-- 截至 2026-12-13 的资料，没有关于 Duet 的漏洞、安全事件或厂商回应的报道，也没有独立的安全审计。12-10 起开放到 150 多个国家、用户能接触浏览器，可检验的面变大，但开放到资料截止只有三天。
+- 12-18 推出的保存登录给密码保管加了一种新情形：默认用用户的通行密钥锁定、逐次批准；设为始终允许时，Anthropic 持有加密密钥、可以打开密码（[保存登录 beta]({{< relref "/docs/claude-duet/sources/official/2026-12-18-saved-logins-browser-tasks" >}})）。
+- 截至 2027-01-01 的资料，没有关于 Duet 漏洞或被攻击的报道，也没有独立的安全审计；有一起厂商自报的数据处理失误，即聊天标题误发给供应商 Sift（[帮助：标题误发 Sift]({{< relref "/docs/claude-duet/sources/official/2027-01-01-help-chat-titles-sift" >}})，见[隐私]({{< relref "/docs/claude-duet/analysis/privacy" >}})）。12-10 起开放到 150 多个国家、用户能接触浏览器，可检验的面变大，到资料截止约三周。
 
 ## 三条原则与两层基础
 
@@ -24,7 +25,7 @@ description: >
 
 | 层级 | 包括 | 资料 |
 | --- | --- | --- |
-| 需要批准 | 发送可能敏感的消息、付款、签署文件、删除；审批卡展示操作、目的地和内容（含每位收件人） | [安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})、[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}}) |
+| 需要批准 | 发送可能敏感的消息、付款、删除；签署文件只见于 10-21 发布稿，安全文章没有列出；审批卡展示操作、目的地和内容（含每位收件人） | [安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})、[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}}) |
 | 每次都要再问 | 付款或转账、删除订单、创建账号，不受「不要再问我」规则覆盖，「无论你批准过多少次」 | [安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}}) |
 | 即使批准也禁止 | 买卖证券、账户间转账等银行操作、访问他人账号 | [安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})、[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}}) |
 
@@ -120,9 +121,9 @@ CyberQ 认为，有人在内部频道或共用文件里埋指令本身就值得�
 
 官方称 Safeguards 团队按例程形状的任务构建评估，每项三个版本：无害版、注入指令版、诱使越权版，与真实使用的影子流量（shadow traffic）一同运行；红队测试了泄露信息、未经批准行动、遵循恶意提示；Anthropic 构建了整个系统的威胁模型；一家有源码访问的外部渗透测试公司做了测试，涵盖云端浏览器和登录表单的后续工作仍在进行；每个新的凭证功能在推出前都在隔离的测试装置上做红队测试；Duet 在 Anthropic 于 HackerOne 上的公开漏洞赏金计划范围内（[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})、[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})）。发布稿 2026-10-23 在文首加注，称仍在继续开发和加强这些保护（[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})）；12-10 的发布文称会在未来几天分享更多关于如何设计这些保护的内容（[工作的新节奏]({{< relref "/docs/claude-duet/sources/official/2026-12-10-work-new-rhythm-claude-duet" >}})）。
 
-截至 2026-12-13 的资料，仍没有关于 Duet 的漏洞、安全事件或厂商回应的报道。Chase Keating 11-30 整理的九起 11 月个人智能体安全事件中，「Claude Duet 和 Tasks in Gemini 目前还没有相关报道」（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）；他的评分卡给 Duet「你的数据」B+，Dots 为 C，Muse、Grok Bot 为 D（同上）。PM九筒称，隐藏凭证与防范提示注入这两项，只有 Muse、Dots、Duet 的官方页面写得比较具体（[PM九筒：什么是 Personal Agent]({{< relref "/docs/industry/sources/community/2026-10-28-pmjiutong-what-is-personal-agent" >}})）。Velocity Curve 12-10 按官方文件（非渗透测试）做的治理评分卡称 Duet 防护最保守，「代價是它問得最多，速度也最慢」（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。
+截至 2027-01-01 的资料，仍没有关于 Duet 漏洞或被攻击的报道；唯一与 Duet 有关的官方事件公告是聊天标题误发给 Sift，属于厂商内部的数据共享失误，不是外部攻击（[帮助：标题误发 Sift]({{< relref "/docs/claude-duet/sources/official/2027-01-01-help-chat-titles-sift" >}})，见[隐私]({{< relref "/docs/claude-duet/analysis/privacy" >}})）。Chase Keating 11-30 整理的九起 11 月个人智能体安全事件中，「Claude Duet 和 Tasks in Gemini 目前还没有相关报道」（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})）；他的评分卡给 Duet「你的数据」B+，Dots 为 C，Muse、Grok Bot 为 D（同上）。PM九筒称，隐藏凭证与防范提示注入这两项，只有 Muse、Dots、Duet 的官方页面写得比较具体（[PM九筒：什么是 Personal Agent]({{< relref "/docs/industry/sources/community/2026-10-28-pmjiutong-what-is-personal-agent" >}})）。Velocity Curve 12-10 按官方文件（非渗透测试）做的治理评分卡称 Duet 防护最保守，「代價是它問得最多，速度也最慢」（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。
 
-推断：Duet 没有事件记录，不能直接说明它更安全。研究预览期间它只对少数国家受邀的付费用户开放，用户不能接触浏览器和运行环境；12-10 起开放到 150 多个国家，又新增浏览器接管、Claude Code 会话和 Mac 电脑操作，可检验的面明显变大，但到资料截止只有三天（对照 [Muse：安全]({{< relref "/docs/muse/analysis/security" >}})）。
+推断：Duet 没有事件记录，不能直接说明它更安全。研究预览期间它只对少数国家受邀的付费用户开放，用户不能接触浏览器和运行环境；12-10 起开放到 150 多个国家，又新增浏览器接管、Claude Code 会话和 Mac 电脑操作，可检验的面明显变大，到资料截止约三周（对照 [Muse：安全]({{< relref "/docs/muse/analysis/security" >}})）。
 
 ## 排定任务与审批的边界
 
@@ -171,10 +172,50 @@ TechRounder 的结论是：支付令牌和固定禁令是结构性的，审批�
 - 台湾的实测者用虚构数据逐项对照官方分层：存 Gmail 草稿、建没有受邀人的活动（先查了撞期）直接执行；加受邀人并发邀请、删除活动、删除草稿各弹一张确认卡，与官方说明一致。Team 账号的卡片注明「您的組織規定此工具須經您核准才能使用」；规则页默认为空；直接打字取消也能撤回卡片（[Moksa：Duet 台湾实测]({{< relref "/docs/claude-duet/sources/community/2026-12-13-moksa-duet-taiwan-test" >}})）。
 - 同一实测的电商客诉测试中，Duet 分类正确，但拟稿自己写了可以全额退款，作者提醒要逐封检查（[Moksa：Duet 台湾实测]({{< relref "/docs/claude-duet/sources/community/2026-12-13-moksa-duet-taiwan-test" >}})）。
 - 有用户谎称已完成 Duet 给的 Discord 设置，Duet 用浏览器核查后指出六个步骤一个都没做；随后经批准使用作者已登录的 Chrome，约 25 分钟重组服务器，没有删除任何东西，欢迎帖只起草、等批准再发。作者称「我的许可是按步骤给的，不是按任务给的」（[Medium：Duet 第二日实测]({{< relref "/docs/claude-duet/sources/community/2026-12-12-medium-second-day-duet" >}})）。
-- 有开发者称 Duet 目前还没有安全保存登录的机制，云端浏览器的登录每次都要重输；他转为自建 MCP 服务器，批量改动默认 dry run，日志与命令输出放进 untrusted 字段、替换密钥（[Medium：Duet 登录与 MCP]({{< relref "/docs/claude-duet/sources/community/2026-12-13-medium-duet-login-mcp-server" >}})）。
+- 有开发者在 12 月中旬称 Duet 还没有安全保存登录的机制（12-18 起美国个人套餐有了保存登录 beta，见下节），云端浏览器的登录每次都要重输；他转为自建 MCP 服务器，批量改动默认 dry run，日志与命令输出放进 untrusted 字段、替换密钥（[Medium：Duet 登录与 MCP]({{< relref "/docs/claude-duet/sources/community/2026-12-13-medium-duet-login-mcp-server" >}})）。
+
+## 保存登录（12-18 起，beta）：两种批准方式，两种密钥归属
+
+12-18 起，用户在浏览器任务中登录网站时可以选「下次保存」，之后由浏览器填入密码，密码字段对 Claude 隐藏（[保存登录 beta]({{< relref "/docs/claude-duet/sources/official/2026-12-18-saved-logins-browser-tasks" >}})）。官方写明的规则：
+
+| 设置 | 批准 | 密钥 |
+| --- | --- | --- |
+| 默认 | 每次登录都由用户批准 | 密码用用户的通行密钥锁定 |
+| 始终允许（Always allow） | 大多数情况下不再询问 | 「Anthropic 持有加密密钥，可以打开密码」 |
+
+许多银行和单点登录提供商的登录不能保存。功能适用于网页、Mac 和 iOS 上的云端浏览器，对 Claude 和 Duet 都有效，正在美国的 Pro、Max、Ultra 逐步推出（[保存登录 beta]({{< relref "/docs/claude-duet/sources/official/2026-12-18-saved-logins-browser-tasks" >}})）。
+
+推断：这应当就是 12-10 发布文预告的内置密码管理器，官方没有明说两者的关系。它解决了 12 月中旬用户抱怨的登录不保存，也新增了一处取舍：无人值守的例行程序要登录网站，就得选始终允许，而这时密码的安全由 Anthropic 的密钥保管决定，不再只由用户的设备决定。模型看不到密码的说法没有变，变的是 Anthropic 这家公司能否打开它。
+
+## 12 月下旬的审批实测：明说「寄出」就算同意
+
+| 资料 | 观察 |
+| --- | --- |
+| [Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})（12-12，测试信箱，各测一次） | 先要求起草且不要寄，Duet 给出带「編輯」「傳送」按钮的草稿卡并停下；接着说「把剛剛那封信寄給阿哲」，它直接寄出、没有再问；Dots 相同 |
+| [10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}})（一个工作日） | 读、起草、做表格自行完成，对外邮件和删除前出批准卡；10 小时里没有擅自发过消息 |
+| [一周邮件日历长测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-anish-week-email-calendar" >}})（一周） | 小的、可逆的事静静完成，更大的事停下来问；有一封草稿备好待批，作者一度以为已经发出 |
+| [Analytics Vidhya 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review" >}}) | 缺信息时给任务标「需要输入」并只问一个问题；付款即使有规则也每次都问 |
+| [LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}}) | 创建定时任务、改动执行时间都没有先问 |
+| [Duet 与 Claude Code 搭配]({{< relref "/docs/claude-duet/sources/community/2026-12-07-accenture-duet-claude-code" >}})（研究预览期） | 向 Google Drive 写入文件没有要求批准；首次给 Claude Code 会话发消息须授权，授权后该频道只接受受信任设备的指令，不能恢复 |
+
+推断：Allen 的结果与安全文章「你自己的请求即算同意」一致，也说明批准卡不是每封外发邮件的固定步骤：Duet 自己提出要发时出卡，用户明确下令时不再出卡。用户若只想看草稿，要在句子里写明先不要寄。此前 CyberQ、Coolkid 看到寄给第三方先出草稿卡或先问，可能是指令措辞不同，各份都只有一两次测试。
+
+## 第三方核对：官方清单是举例，不是穷举
+
+CyberCloud 12-27 逐条核对 Muse、Dots、Duet、Grok Bot 的官方页面，认为审批清单都用「像」「包括」这类写法，没有列出的动作可能被拦，也可能不被拦，应当当作智能体可能自行执行（[CyberCloud 审批清单核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})）。对 Duet 的几点：
+
+- 哪些消息算敏感由系统判断，例行程序「不会总是先问」，付款则在例行程序里也先问。
+- Duet 的页面没有按账户设为只读的开关；Muse 的邮箱可选只读，dots 的后台研究限定为只读工具。
+- 文章建议试用时只用自己发起的任务、不设常设规则，并把付款、签署、删除留给本人。
+
+该文称三家都没有提到签署文件。就 Duet 而言这不完全准确：10-21 发布稿把签署文件列在批准之前（[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})），安全文章的清单里则没有。
+
+智能体之间也会成为新的入口：一位日本作者让 Muse 在浏览器里打开 Duet 网页、代他发送任务并取回结果，Google 身份验证由本人在手机上批准（[三款智能体串联实验]({{< relref "/docs/industry/sources/community/2026-12-12-neko-three-agents-relay" >}})）。推断：在这种用法里，Duet 收到的用户指令其实出自另一个智能体，对它来说与本人输入没有区别，按用户的请求即算同意的规则，另一个智能体的错误会被当成授权。
 
 ## 资料缺口
 
+- 保存登录设为始终允许后，Anthropic 密钥的保管方式、谁能访问、大多数情况之外何时仍会询问；与 1Password 登录、预告中的内置密码管理器的关系。
+- 聊天中直接下令发送时何时仍会出批准卡（现有实测各只有一两次，结果不一）。
 - 外部渗透测试的结论、测试方，以及对云端浏览器和登录表单后续工作的结果；12-10 官方预告未来几天分享的保护设计说明。
 - 两个分类器在 Duet 上的误判、漏判率；内部评估的结果数字；询问次数「减少约三分之一」的统计口径。
 - Duet 给 Claude Code 会话发消息时是否需要批准卡：发布文与帮助文档说法不一，Auto 模式检查的范围也没有说明。
@@ -188,3 +229,4 @@ TechRounder 的结论是：支付令牌和固定禁令是结构性的，审批�
 - 官方：[安全、隐私与安全性]({{< relref "/docs/claude-duet/sources/official/2026-10-23-claude-duet-safety-privacy-security" >}})（原则、审批层级、分类器、凭证、接管浏览器、测试；12-10 改写）、[工作的新节奏]({{< relref "/docs/claude-duet/sources/official/2026-12-10-work-new-rhythm-claude-duet" >}})（询问减少、常设规则、Claude Code 消息、分类器）、[帮助：开始使用]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})（禁止事项、规则与小改动、提示注入、接管可见性、Team 管理）、[帮助：Mac 版安装使用]({{< relref "/docs/claude-duet/sources/official/2026-12-10-help-install-use-mac" >}})（Mac 电脑操作与组织限制）、[学院教程：主动处理日常任务]({{< relref "/docs/claude-duet/sources/official/2026-11-30-use-claude-duet-proactively-handle-tasks" >}})（排定任务不一定先问）、[产品页]({{< relref "/docs/claude-duet/sources/official/2026-11-05-product-page" >}})、[退出研究预览日志]({{< relref "/docs/claude-duet/sources/official/2026-12-10-out-of-research-preview" >}})（例程不总先问）、[帮助：托管浏览器标识]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-hosted-browser-identification" >}})（浏览器标识）、[1Password 接入]({{< relref "/docs/claude-duet/sources/official/2026-11-05-help-1password-claude-duet" >}})（1Password）、[推出 Claude Duet]({{< relref "/docs/claude-duet/sources/official/2026-10-21-introducing-claude-duet" >}})（可信智能体框架、渗透测试）、[帮助：Link]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-link-by-stripe-with-claude-duet" >}})、[帮助：Shop Pay]({{< relref "/docs/claude-duet/sources/official/2026-11-04-help-shop-pay-with-claude-duet" >}})（付款批准、局限与争议）
 - 媒体：[CyberQ 台湾注入实测]({{< relref "/docs/claude-duet/sources/media/2026-12-11-cyberq-taiwan-prompt-injection-test" >}})（四路注入实测、寄信批准、默认权限）、[Innovatopia 两日实测]({{< relref "/docs/claude-duet/sources/media/2026-12-13-innovatopia-duet-two-day-test" >}})（规则实测、Claude Code 传话批准卡）、[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})（草稿指示、日程未经确认）、[Duet 知道何时停手]({{< relref "/docs/claude-duet/sources/media/2026-10-30-inc-duet-knowing-when-to-stop" >}})（以安全为由拒改文档）、[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})（企业 IT 视角）、[财经网科技]({{< relref "/docs/industry/sources/media/2026-11-06-caijingwang-transaction-management" >}})（与 APASS、Sentinel 对比）
 - 社区：[Team 账号设置实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-computingforgeeks-team-setup-test" >}})（Team 管理、规则顺序、Claude Code 会话权限）、[Duet联动Claude Code实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-developersio-duet-claude-code" >}})（Claude Code 消息确认卡）、[Duet 与 Claude Code]({{< relref "/docs/claude-duet/sources/community/2026-12-10-duet-and-claude-code" >}})（注入路径）、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（注入指出、日程登记不经批准）、[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})（拒绝注册）、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})（治理评分卡）、[Medium Duet 首日实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-medium-first-day-duet" >}})、[Coolkid Duet 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-coolkid-duet-review" >}})（12 月审批实测）、[TechRounder：信息防火墙]({{< relref "/docs/claude-duet/sources/community/2026-10-22-claude-duet-information-firewall" >}})（分类器错误率、结构性与概率性）、[DEV：先开口的控制权]({{< relref "/docs/claude-duet/sources/community/2026-11-14-devto-claude-duet-control" >}})（控制权、影子智能体）、[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})（未经确认创建定时任务）、[找找AI：一周邮箱]({{< relref "/docs/claude-duet/sources/community/2026-11-20-zhaozhaoai-duet-email-week" >}})、[note.com：语音实务 14/17]({{< relref "/docs/claude-duet/sources/community/2026-12-01-duet-voice-office-test-14-17" >}})、[4Spot：Duet 评测]({{< relref "/docs/claude-duet/sources/community/2026-11-18-claude-duet-review-4spot" >}})、[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})、[Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}})、[automateherlife：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-11-claude-duet-first-day" >}})、[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（审批实测）、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})（事件整理、评分）、[ChatPRD：九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})（审批次数）、[Aakash 评测]({{< relref "/docs/claude-duet/sources/community/2026-10-31-aakash-claude-duet-review" >}})（审批体验）、[fig.blue]({{< relref "/docs/claude-duet/sources/community/2026-10-29-figblue-duet-is-the-future" >}})（凭证观点）、[LaoZhang：入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})（与 Muse 对照）、[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})（Link 条款）、[PM九筒：什么是 Personal Agent]({{< relref "/docs/industry/sources/community/2026-10-28-pmjiutong-what-is-personal-agent" >}})、[Moksa：Duet 台湾实测]({{< relref "/docs/claude-duet/sources/community/2026-12-13-moksa-duet-taiwan-test" >}})（审批分层实测、组织规定卡片、客诉拟稿）、[Medium：Duet 第二日实测]({{< relref "/docs/claude-duet/sources/community/2026-12-12-medium-second-day-duet" >}})（核查谎称、按步骤授权）、[Medium：Duet 登录与 MCP]({{< relref "/docs/claude-duet/sources/community/2026-12-13-medium-duet-login-mcp-server" >}})（登录不保存、自建 MCP 的防护）
+- 2027-01-01 补充：官方 [保存登录 beta]({{< relref "/docs/claude-duet/sources/official/2026-12-18-saved-logins-browser-tasks" >}})（保存登录与密钥归属）、[帮助：标题误发 Sift]({{< relref "/docs/claude-duet/sources/official/2027-01-01-help-chat-titles-sift" >}})（标题误发）；社区 [Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})（明说寄出即发送）、[CyberCloud 审批清单核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})（四家审批清单核对）、[10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}})、[一周邮件日历长测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-anish-week-email-calendar" >}})、[Analytics Vidhya 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review" >}})、[LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})（审批体验）、[Duet 与 Claude Code 搭配]({{< relref "/docs/claude-duet/sources/community/2026-12-07-accenture-duet-claude-code" >}})（Drive 写入不问、受信任设备）、[三款智能体串联实验]({{< relref "/docs/industry/sources/community/2026-12-12-neko-three-agents-relay" >}})（由 Muse 代发任务）。

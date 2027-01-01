@@ -2,18 +2,19 @@
 title: "Claude Duet：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2027-01-01
 description: >
-  Claude Duet 的「主动」由每天的晨报、白天的定期检查（Check-in）和用户用自然语言排定的例行程序构成，按间隔运行而不由事件触发，12-10 退出研究预览后仍是如此；官方称新版发消息前推理更久、等对话停顿再通知。12 月的多组同题实测显示它发现问题、推进到发送前一步做得好，但急件要等下一次检查（Duet 自称每小时一次），排定的任务不一定先问，无人回应时会自行暂停。
+  Claude Duet 的「主动」由每天的晨报、白天的定期检查（Check-in）和用户用自然语言排定的例行程序构成，按间隔运行而不由事件触发，12-10 退出研究预览后仍是如此；官方称新版发消息前推理更久、等对话停顿再通知。12 月的多组同题实测显示它发现问题、推进到发送前一步做得好，但急件要等下一次检查（Duet 自称每小时一次），排定的任务不一定先问，无人回应时会自行暂停。12 月下旬一份一个月的对照实测称它比 Dots 主动得多，另一份成本实测则显示默认的检查和简报会持续消耗额度。
 ---
 
 ## 概要
 
 - 官方把主动性当作 Duet 与 Claude 的核心区别：每天早上一份晨报，白天每隔几小时检查已连接的应用，只在需要时发消息；理由是不停检查会更快耗尽套餐限额。12-10 退出研究预览后机制未变，帮助页把后台主动工作（晨报、检查）改为只计每周限额、不计五小时限额，并新增「暂停所有计划任务」开关；官方称新版在发晨报和检查前推理更久、等对话停顿时再通知。
 - 一切都按间隔运行，不由事件触发。12 月的同题实测给出了具体差距：Duet 在 PC Watch、Engadget 的测试中自称每小时检查一次，Dots 由邮件到达触发或每 10 分钟检查；一组急件测试中 Dots 约 2 分钟通知，Duet 10 分钟仍未通知。多名用户提醒不要把它当实时告警，官方也承认紧急事项可能在两次检查之间到达。
-- 用户暂时无法批准时，Duet 先做完其余部分，之后再回来请求批准，不丢工作；但无人回应时它会安静下来，有作者错过待处理的请求，AIMultiple 的九日测试中六天无人回复后它自行暂停了签到。对已交出却没有标记完成的事，Bloomberg 的作者反而嫌它每天跟进太执着，各家观察不一致。
+- 用户暂时无法批准时，Duet 先做完其余部分，之后再回来请求批准，不丢工作；但无人回应时它会安静下来，有作者错过待处理的请求，AIMultiple 的九日测试中六天无人回复后它自行暂停了签到，Producing Paradise 称约两周不打开 Duet 例行程序可能暂停。对已交出却没有标记完成的事，Bloomberg 的作者反而嫌它每天跟进太执着，各家观察不一致。
 - 审批边界：12-10 改写的安全文章写明，用户不在时运行的例行程序有同样的禁区操作，但不会总是先问；帮助页补充小改动（存邮件草稿、加无客人的日历事件）可以不问，付款即使在例行程序里也设计为先问。有实测者让它「设置」定时检查，它没有请示就创建了真实任务。
+- 主动性的正面证据在 12 月下旬变强：XDA 一个多月的对照中，Duet 连续 16 天在 8:04 发来晨间消息，Dots 两三天才主动联系一次（[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})）。代价也更清楚：默认的检查和简报由 Duet 自建，不发消息也每天消耗数美元额度，停掉才归零（[LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})）。
 - 实测评价：发现问题、找出遗漏、把事情推进到发送前一步做得好（PC Watch、Start Ugly、三周长测都有实例）；推进到完成仍弱，例外是以可运行的检查收尾的工作。也有相反的抱怨：一次只提醒一次、不刷屏被视为优点（Inc.），初期通知噪音大又被视为缺点（两周长测）。
 
 ## 晨报、巡检与定时任务
@@ -125,15 +126,45 @@ Kushal Banda 据此给出的用法是：只交两类工作，一类是纯观察�
 - 有用户第二天 8:21 收到第一份晨报，只挑了两件事，没有把收件箱里的一切都列出来（[Medium：Duet 第二日实测]({{< relref "/docs/claude-duet/sources/community/2026-12-12-medium-second-day-duet" >}})）。
 - 台湾的实测者看到用量页写明会在周四重置前为排程任务预留约 20% 额度；官方只说每隔几小时检查一次、频率不能设置，作者测试不到一天，没有观察到实际间隔（[Moksa：Duet 台湾实测]({{< relref "/docs/claude-duet/sources/community/2026-12-13-moksa-duet-taiwan-test" >}})）。
 
+## 12 月下旬：更主动，也更需要修剪
+
+**主动性。** XDA 的作者用了一个多月后，把 Duet 列为首选助手、Dots 列为落败方（[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})）：
+
+- Duet 每天早上都发消息，她数出连续 16 天在 8:04；Dot 通常两三天才联系一次，而且多有具体理由。没什么事的日子，Duet 也会找出可能帮得上的事。
+- 跟进更执着：一篇只差配图的文章，Duet 连续四个早晨提醒；它建议下午 4:30 前没收到回复就申请延期，并在 4:39 回来报告仍无回复、编辑当时在 Slack 上活跃。
+- 提前做完一半：两款都为同一场简报会选了相同时段，Duet 另起草了回信，并在当天早上未经要求整理出产品资料和六个提问。
+
+这与 Bloomberg 作者嫌它跟进太执着是同一种行为的两种评价；XDA 的作者自称爱拖延，认为这「反而对 Duet 有利」。
+
+其他一手记录方向一致：Anish Patil 一周内看到 Duet 当晚标出改期造成的冲突，此前没有让它盯这件事（[一周邮件日历长测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-anish-week-email-calendar" >}})）；Sergio Reis 的一个工作日里，它标出通话与出行撞在一起，并备好改期邮件（[10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}})）；Android Police 的作者没开 Slack 就得知会议改时间（[Android Police 取代 Gemini]({{< relref "/docs/claude-duet/sources/media/2026-12-20-android-police-replacing-gemini" >}})）。
+
+**默认配置与频率。** 新资料给出的检查次数不同：
+
+| 资料 | 检查与简报 |
+| --- | --- |
+| [LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})（12-15，Pro，没有连接应用） | 检查每天 8:10、14:10、20:10 三次，晨间简报 8:40，都不是作者创建的 |
+| [Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}})（12 月，没有邮箱和日历权限） | 检查原设为每天五次；约两周不打开 Duet，例行程序可能暂停 |
+| [Analytics Vidhya 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review" >}})（12 月） | 等一位同事回复时，Duet 自己选定 9:35 至 21:35 每小时查一次，后来自行暂停并先问再继续；作者说明这个频率只属于这次盯守 |
+| [三款智能体串联实验]({{< relref "/docs/industry/sources/community/2026-12-12-neko-three-agents-relay" >}})（12-12） | 只请它核对日期清单，它自行设定每晚 20:40 检查，在重要日子三天前和前一天通知；能否送达尚未验证 |
+
+推断：单项盯守可以到每小时一次，整体检查是每天三到五次。此前 Duet 自称最多每小时检查一次，可能说的是前者。检查次数为何因账号而异，资料没有说明。
+
+**排定任务时不请示、还会改时间。** LabHounds 请它每天 20:00 查价，Duet 先说在任务对话里设不了例行程序，同一条回复里又建好了，没有确认步骤，并把时间改成 19:41，理由是避开「整点时段繁忙的服务器流量」，同时说明可以要求正好 20:00；任务当天 19:41 准时运行（[LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})）。Analytics Vidhya 的 9 点简报也排在约 8:50（[Analytics Vidhya 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review" >}})）。这为前文晨报多在 8:11 至 8:43 之间到达提供了一种解释。
+
+**用法要从聊天改为交办。** Android Police 的一位作者五天里约 60 小时把 Duet 当普通聊天应用用，所有内容堆在主频道，Duet 开始反复回查 15 到 30 分钟前说过的话；改为连接应用、交代持续性任务后才好用，作者推测原因是单个频道过长，没有验证（[用错 Duet 的 60 小时]({{< relref "/docs/claude-duet/sources/media/2026-12-26-android-police-duet-60-hours" >}})）。Producing Paradise 的建议是例行程序要少，先用一件自己知道好结果是什么样的重复工作试；作者的每周数字摘要两次运行都没有新的待办（[Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}})）。
+
+**与 Claude Code 定时任务的区别。** 埃森哲日本的一位员工逐条标注依据后指出：Duet 的预约由 Duet 自己执行，能用连接器、浏览器、记忆和技能；Claude Code 的定期任务每次新开工作区，能用仓库、环境里的 API 密钥和脚本，还能由 API 和 GitHub 事件触发。两者可经 Google Drive 交接，作者没有跑通完整流程（[Duet 与 Claude Code 搭配]({{< relref "/docs/claude-duet/sources/community/2026-12-07-accenture-duet-claude-code" >}})，写于研究预览期）。
+
 ## 资料缺口
 
 - 检查频率的官方数字与可调范围：官方只说「每隔几小时」，Duet 自称每小时一次，用户看到每天约五次，有作者找不到设置项；单项监视（如每 3 小时）与整体巡检的关系未说明。
 - 定时任务数量、频率、时长的上限。
-- 暂停机制的官方规则（多久无回应暂停、如何恢复）；产品简介原文不在资料库中。
+- 暂停机制的官方规则（多久无回应暂停、如何恢复）：第三方说法有约一周和约两周两种，产品简介原文不在资料库中。
 - 定时任务能否使用自定义连接器的官方说明。
 - 排定任务中哪些步骤可以不经确认执行：帮助页只举了存草稿、加无客人事件两例，以及付款必问。
 - 12-10 新版推理更久、等对话停顿再通知的实际效果，以及是否改变了无人回应时的暂停行为。
-- 数周以上的长期运行记录仍少：只有三周、一个月的个人长测和一个自报 27 天的站点。
+- 数周以上的长期运行记录仍少：只有三周、两份一个月左右的个人长测和一个自报 27 天的站点。
+- 默认检查次数因账号而异（每天三次或五次）的原因；Duet 避开整点排程是否为固定规则。
 
 ## 主要资料
 
@@ -145,3 +176,4 @@ Kushal Banda 据此给出的用法是：只交两类工作，一类是纯观察�
   - 官方：[工作的新节奏]({{< relref "/docs/claude-duet/sources/official/2026-12-10-work-new-rhythm-claude-duet" >}})（12-10 新版的晨报、通知时机、Tasks）、[退出研究预览日志]({{< relref "/docs/claude-duet/sources/official/2026-12-10-out-of-research-preview" >}})（退出预览、排定任务不总先问）、[产品页]({{< relref "/docs/claude-duet/sources/official/2026-11-05-product-page" >}})（一天四时段场景）
   - 媒体：[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})（急件响应与检查间隔、推进最远）、[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})（每小时与每 10 分钟的盯守对照）、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（跟进执着）、[Duet 知道何时停手]({{< relref "/docs/claude-duet/sources/media/2026-10-30-inc-duet-knowing-when-to-stop" >}})（只提醒一次）、[Innovatopia 两日实测]({{< relref "/docs/claude-duet/sources/media/2026-12-13-innovatopia-duet-two-day-test" >}})（检查次数与时刻）
   - 社区：[Team 账号设置实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-computingforgeeks-team-setup-test" >}})（通知设置、暂停、Team 用量额度）、[交办杂事一个月]({{< relref "/docs/claude-duet/sources/community/2026-12-05-startugly-duet-errands" >}})（盯守、杂事交办）、[Duet 三周长测]({{< relref "/docs/claude-duet/sources/community/2026-11-15-claude-duet-three-week-test" >}})（三周长测、主动发现疏漏、待审阅）、[Qiita Duet 盯守与手机开发]({{< relref "/docs/claude-duet/sources/community/2026-12-09-qiita-duet-advent-watch-todo" >}})（每 3 小时盯守、不能即时反应）、[Duet 与 Claude Code]({{< relref "/docs/claude-duet/sources/community/2026-12-10-duet-and-claude-code" >}})（找不到频率设置）、[Duet 三日试用]({{< relref "/docs/claude-duet/sources/community/2026-12-04-shumatsu-duet-three-days" >}})（定时执行失败与延迟）、[两周使用 Duet：幕僚长频道]({{< relref "/docs/claude-duet/sources/community/2026-12-07-duet-two-week-test" >}})（通知噪音）、[Duet 短臂私人助理]({{< relref "/docs/claude-duet/sources/community/2026-11-08-duet-review-short-arms" >}})（催促与租车）、[Duet 运营站点案例]({{< relref "/docs/claude-duet/sources/community/2026-11-16-duet-runs-all-things-duet" >}})（定时运营站点）、[Duet 首日试用四优点]({{< relref "/docs/claude-duet/sources/community/2026-12-01-duet-first-day-four-points" >}})（定时任务可能不经确认）、[首次试用：四任务四分钟]({{< relref "/docs/claude-duet/sources/community/2026-12-02-hiroaki-duet-first-four-tasks" >}})（四任务并行）、[Duet联动Claude Code实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-developersio-duet-claude-code" >}})（向 Claude Code 会话传话）、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（急件 10 分钟未通知）、[note Duet 一天后篇]({{< relref "/docs/industry/sources/community/2026-12-11-note-duet-one-day-projects" >}})、[note Duet 对 Muse 前篇]({{< relref "/docs/industry/sources/community/2026-12-11-note-duet-vs-muse-morning-brief" >}})（巡查不通知、自设标准）、[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})（错过待处理请求）、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})（只建议不执行）
+- 2027-01-01 补充：媒体 [XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})（一个多月对照、连续 16 天晨间消息）、[用错 Duet 的 60 小时]({{< relref "/docs/claude-duet/sources/media/2026-12-26-android-police-duet-60-hours" >}})（单频道误用）、[Android Police 取代 Gemini]({{< relref "/docs/claude-duet/sources/media/2026-12-20-android-police-replacing-gemini" >}})；社区 [LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})（自建任务、改时间、空闲消耗）、[Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}})（两周暂停、每天五次检查）、[Analytics Vidhya 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review" >}})（每小时盯守）、[一周邮件日历长测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-anish-week-email-calendar" >}})、[10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}})（冲突提醒）、[三款智能体串联实验]({{< relref "/docs/industry/sources/community/2026-12-12-neko-three-agents-relay" >}})（自设每晚检查）、[Duet 与 Claude Code 搭配]({{< relref "/docs/claude-duet/sources/community/2026-12-07-accenture-duet-claude-code" >}})（与 Claude Code 定期任务的区别）。

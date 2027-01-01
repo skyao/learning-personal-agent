@@ -2,8 +2,8 @@
 title: "Claude Duet：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2027-01-01
 description: >
   Claude Duet 直接沿用用户 Claude 账号的记忆、技能、插件、连接器和历史聊天，12-10 退出研究预览后还能读取和处理用户的项目、Claude Code 会话与 Cowork 任务（引导页默认开启项目访问）；频道共享一份记忆，规则可设为长期规则。断开应用或删除 Duet 数据都不会清除已经进入记忆、聊天和 Claude 账号的内容。继承来的上下文仍是评测者最称道的部分。
 ---
@@ -119,12 +119,23 @@ description: >
 - 台湾的实测者在设置页看到「连接」所列全部从 Claude 账号沿用，装好那一刻 Duet 能看的范围就是在 Claude 里连过的全部（[Moksa：Duet 台湾实测]({{< relref "/docs/claude-duet/sources/community/2026-12-13-moksa-duet-taiwan-test" >}})）。
 - 有用户拒绝 Duet 推荐的 n8n 后，Duet 表示不再推荐，并记住了将来要用也是本地 Docker（[Medium：Duet 第二日实测]({{< relref "/docs/claude-duet/sources/community/2026-12-12-medium-second-day-duet" >}})）。
 
+## 12 月下旬：跨项目检索是长处，长对话是短处
+
+- **跨项目审计**：Producing Paradise 的作者让 Duet 浏览 16 个项目里的约 310 个聊天（主要看标题），找出约 60 个建在项目之外的聊天，并发现同一信息在各项目指令之间已经不一致。普通 Claude 聊天只能搜当前项目，或搜不属于任何项目的聊天；Duet 需要打开「搜索并引用聊天」设置（[Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}})）。这是 Duet 相对 Claude 应用的一项具体能力差别。
+- **同一作者的任务板**：154 张开放卡片中重排 46 张、改写 13 张、关闭 12 张，依据是标题和下一步，没有读完每张卡（[Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}})）。
+- **单频道堆积**：Android Police 的作者把五天的内容都放在主频道，Duet 不断回查 15 到 30 分钟前说过的话，作者要反复提醒；原因是作者的推测（[用错 Duet 的 60 小时]({{< relref "/docs/claude-duet/sources/media/2026-12-26-android-police-duet-60-hours" >}})）。
+- **不同来源互相校正**：Duet 比对自己的记忆和邮件，指出另一款智能体 Muse 长期沿用的一个日期前提有误，作者确认 Duet 是对的；它同时也带来了未经确认的说法（[三款智能体串联实验]({{< relref "/docs/industry/sources/community/2026-12-12-neko-three-agents-relay" >}})）。
+- **不用自我介绍**：多名作者再次报告，首次打开就知道在办项目和写作风格（[10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}})），能把人名对应到项目（[Android Police 取代 Gemini]({{< relref "/docs/claude-duet/sources/media/2026-12-20-android-police-replacing-gemini" >}})）。LabHounds 的作者则为此不安，因为他从没告诉 Duet 自己的网站，而它给的建议还是过时的（[LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})）。
+- **另存一份长期上下文**：Android Police 的作者让 Duet 把内容同步进 Obsidian，以防清单变长后出现幻觉和上下文漂移（[Android Police 语音记笔记]({{< relref "/docs/claude-duet/sources/media/2026-12-28-android-police-note-taking" >}})）。
+
+推断：继承账号上下文的优势在 12 月的实测里更明确，可以落到跨项目检索这样具体的能力；短处在单个对话过长之后的近期记忆。官方没有说明主对话如何压缩或检索旧内容。
+
 ## 资料缺口
 
 - Duet 记忆的形成方式与存放形态的官方说明；在 Duet 中查看、逐条编辑、删除记忆的方式（目前只有第三方转述和截图）。
 - Duet 记忆与 Claude 主应用记忆的关系：Duet 中形成的记忆、偏好笔记、长期规则是否回写到 Claude 账号；Claude 账号记忆关闭时 Duet 保留什么（目前只有 Duet 自己的回答）。
 - 本地 Claude Code 会话、本地技能进入 Duet 的具体条件（受信任设备的要求、Team 默认值）；12-10 之后是否仍有项目指令不生效的情况。
-- 历史聊天多久后可被 Duet 搜索到。
+- 历史聊天多久后可被 Duet 搜索到；主对话变长后如何压缩、检索旧内容。
 - Duet 数据是否用于训练的官方说明：目前只有引导页一句适用 Claude 模型训练设置（据 CyberQ 截图），官方文章与帮助页未谈。
 - 数据导出何时包含 Duet 数据。
 
@@ -137,3 +148,4 @@ description: >
   - 官方：[产品页]({{< relref "/docs/claude-duet/sources/official/2026-11-05-product-page" >}})（两个界面共用记忆与成果物）、[工作的新节奏]({{< relref "/docs/claude-duet/sources/official/2026-12-10-work-new-rhythm-claude-duet" >}})（插件、学写作风格前先问）、[帮助：Mac 版安装使用]({{< relref "/docs/claude-duet/sources/official/2026-12-10-help-install-use-mac" >}})（Mac 通话内容保存）
   - 媒体：[CyberQ 台湾注入实测]({{< relref "/docs/claude-duet/sources/media/2026-12-11-cyberq-taiwan-prompt-injection-test" >}})（引导页的项目访问、训练设置、导出说明）、[Innovatopia 两日实测]({{< relref "/docs/claude-duet/sources/media/2026-12-13-innovatopia-duet-two-day-test" >}})（项目选择、规则生效、记忆关闭时保留什么）、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（每天跟进）
   - 社区：[note Duet 一天后篇]({{< relref "/docs/industry/sources/community/2026-12-11-note-duet-one-day-projects" >}})（读 Claude 项目、违反约定、历史聊天搜索）、[Duet联动Claude Code实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-developersio-duet-claude-code" >}})（与 Claude Code 会话共享上下文、所有者可读笔记）、[Duet 短臂私人助理]({{< relref "/docs/claude-duet/sources/community/2026-11-08-duet-review-short-arms" >}})（够不到本地 Code、11-08 更新）、[Duet 三周长测]({{< relref "/docs/claude-duet/sources/community/2026-11-15-claude-duet-three-week-test" >}})（频道各有对话、搜索不含项目聊天）、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})（频道连 Claude 项目）、[两周使用 Duet：幕僚长频道]({{< relref "/docs/claude-duet/sources/community/2026-12-07-duet-two-week-test" >}})（幕僚长规则文件）、[三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}})（应要求删除）、[双智能体同题对照实测]({{< relref "/docs/industry/sources/community/2026-12-01-qiita-duet-vs-muse-comparison" >}})（无积累记忆的对照）、[note Duet 对 Muse 前篇]({{< relref "/docs/industry/sources/community/2026-12-11-note-duet-vs-muse-morning-brief" >}})（打开共享文件夹）、[Duet 首日试用四优点]({{< relref "/docs/claude-duet/sources/community/2026-12-01-duet-first-day-four-points" >}})、[Qiita Duet 盯守与手机开发]({{< relref "/docs/claude-duet/sources/community/2026-12-09-qiita-duet-advent-watch-todo" >}})、[Medium Duet 首日实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-medium-first-day-duet" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})（继承上下文的实测）、[Duet 三日试用]({{< relref "/docs/claude-duet/sources/community/2026-12-04-shumatsu-duet-three-days" >}})（自建对话导出）
+- 2027-01-01 补充：媒体 [用错 Duet 的 60 小时]({{< relref "/docs/claude-duet/sources/media/2026-12-26-android-police-duet-60-hours" >}})（单频道回查）、[Android Police 取代 Gemini]({{< relref "/docs/claude-duet/sources/media/2026-12-20-android-police-replacing-gemini" >}})、[Android Police 语音记笔记]({{< relref "/docs/claude-duet/sources/media/2026-12-28-android-police-note-taking" >}})（Obsidian）；社区 [Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}})（跨项目审计）、[三款智能体串联实验]({{< relref "/docs/industry/sources/community/2026-12-12-neko-three-agents-relay" >}})（纠正另一智能体的前提）、[10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}})、[LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})（继承上下文）。

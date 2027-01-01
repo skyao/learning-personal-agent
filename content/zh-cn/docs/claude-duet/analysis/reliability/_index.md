@@ -2,10 +2,10 @@
 title: "Claude Duet：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2027-01-01
 description: >
-  截至 2026-12-13，Claude Duet 有约五十份实测，含 The Verge、Inc.、PC Watch、CyberQ 等媒体实测、十来份多产品同题测试和 PersonalAgentEval 基准（与 Dots 并列 55.9）；评价一致的是读、找遗漏、核对和起草强，缺信息时多数直说，问题集中在网站上的多步操作、把事做完、按间隔巡检带来的急件延迟和谨慎过头。12-10 结束研究预览后官方称询问减少约三分之一、浏览器可观看与接管，此后的实测多只有一两天。
+  截至 2026-12-31，Claude Duet 有六十多份实测，含 The Verge、Inc.、PC Watch、CyberQ、XDA 等媒体实测、十来份多产品同题测试和 PersonalAgentEval 基准（与 Dots 并列 55.9）；评价一致的是读、找遗漏、核对和起草强，缺信息时多数直说，问题集中在网站上的多步操作、把事做完、按间隔巡检带来的急件延迟和谨慎过头。12-10 结束研究预览后官方称询问减少约三分之一、浏览器可观看与接管，此后的实测多只有一两天至一周，较长的是 XDA 一个多月的对照，结论是 Duet 比 Dots 主动。
 ---
 
 ## 概要
@@ -15,7 +15,7 @@ description: >
 - 做得差的：经过网站的多步操作（注册、比价覆盖、开店交付物）；把事做完；核查任务前提（中小企业同题测试里没发现会场休馆）；急件：Duet 按间隔巡检，PC Watch 测试中它自称每小时检查一次，中小企业测试 10 分钟未通知，而 Dots 是事件驱动；谨慎过头：自设核实标准导致简报大片空白，看到积分到期也判为不必通知。
 - 缺信息时多数直说，被多份实测印证（Inc. 的作者称「至少它是个诚实的实习生」，六任务实测、note.com、CyberQ 的垃圾邮件测试信都是标出缺口），与 10 月 Aakash 报告的编造不同；但也有报错的例子：把失败的 Claude Code 会话说成还在启动、少报未读邮件、弄错某人的角色。
 - 同题测试的数字：PersonalAgentEval 中 PII 55.9，与 Dots 并列，低于 Instinct 的 60.5，主动性 70.2 远高于 40 个智能体的均值 35.2，诈骗案例却 54 比 Dots 100；AIMultiple 定时监测抓取率 0.26，四款最低；PlaceBench 79 分，低于 Dots 的 92；六任务实测 16 比 Grok Bot 25；The AI Spotlight 购物、旅行两轮与 Grok Bot 相近，开店轮得 C；中小企业同题测试中 Duet 实施的七项里三项 ○、四项 △，Dots 八项里七项 ○。
-- 官方 12-10 承认研究预览期 Duet 偶尔提出不需要用户注意的事、过于频繁请求批准，称现在询问减少约三分之一，浏览器也可观看、接管；12-10 之后的实测多为一两天，还不足以验证。评测者的选型分化：Duet 常被推荐给已用 Claude 的人和小企业，交办型任务和急件则多推荐 Dots。
+- 官方 12-10 承认研究预览期 Duet 偶尔提出不需要用户注意的事、过于频繁请求批准，称现在询问减少约三分之一，浏览器也可观看、接管；12-10 之后的实测多为一两天至一周；一周实测称所见与此相符（[一周邮件日历长测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-anish-week-email-calendar" >}})），仍没有计数。XDA 一个多月的对照把 Duet 列为首选助手，理由是主动性（[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})）。评测者的选型分化：Duet 常被推荐给已用 Claude 的人和小企业，交办型任务和急件则多推荐 Dots。
 
 ## 实测清单
 
@@ -107,7 +107,7 @@ description: >
 
 ## 网站操作、把事做完与判断较弱
 
-- 网站上的多步操作：Kushal Banda 说它「难以完成任何要经过网站的事」，即登录、上传、验证码和表单；转述的例子是 10 小时的求职申请只发出一份（[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})）。Natalie Walls 的购物止步于购物车（[Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}})）；ChatPRD 的买鞋任务反复遇到封锁（[ChatPRD：九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})）；Inc. 测试中 Duet 与 Muse 都没能完成需要真人自拍的 Ticketmaster 预售报名（[Duet 知道何时停手]({{< relref "/docs/claude-duet/sources/media/2026-10-30-inc-duet-knowing-when-to-stop" >}})）；创始人对照测试中，注册表单任务 Duet 拒绝注册，Dot 经一次 Google 登录授权后完成（[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})）。12-10 之前用户看不到 Duet 的浏览器、也不能接管，卡住时无法介入（[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})，转述官方）；官方 12-10 称研究预览初期「登录这类任务可能会卡住」，现在可以观看它的浏览器、随时接管，完成登录或付款后再交还（[工作的新节奏]({{< relref "/docs/claude-duet/sources/official/2026-12-10-work-new-rhythm-claude-duet" >}})）。接管之后的网站任务还没有实测。
+- 网站上的多步操作：Kushal Banda 说它「难以完成任何要经过网站的事」，即登录、上传、验证码和表单；转述的例子是 10 小时的求职申请只发出一份（[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})）。Natalie Walls 的购物止步于购物车（[Natalie Walls：第一天]({{< relref "/docs/claude-duet/sources/community/2026-11-13-natalie-walls-first-day" >}})）；ChatPRD 的买鞋任务反复遇到封锁（[ChatPRD：九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})）；Inc. 测试中 Duet 与 Muse 都没能完成需要真人自拍的 Ticketmaster 预售报名（[Duet 知道何时停手]({{< relref "/docs/claude-duet/sources/media/2026-10-30-inc-duet-knowing-when-to-stop" >}})）；创始人对照测试中，注册表单任务 Duet 拒绝注册，Dot 经一次 Google 登录授权后完成（[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})）。12-10 之前用户看不到 Duet 的浏览器、也不能接管，卡住时无法介入（[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})，转述官方）；官方 12-10 称研究预览初期「登录这类任务可能会卡住」，现在可以观看它的浏览器、随时接管，完成登录或付款后再交还（[工作的新节奏]({{< relref "/docs/claude-duet/sources/official/2026-12-10-work-new-rhythm-claude-duet" >}})）。接管之后的网站任务只有零星描述，没有记录具体网站和结果的实测（[10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}})）。
 - 覆盖与交付完整度：CyberQ 的台湾比价中，Duet 抽查的数字都对，但漏掉了 PChome 全新品页更低的 NT$6,599，作者称「問題在涵蓋率」（[CyberQ 台湾注入实测]({{< relref "/docs/claude-duet/sources/media/2026-12-11-cyberq-taiwan-prompt-injection-test" >}})）；The AI Spotlight 的开店轮缺上线日清单和营销帖两项交付物，旅行轮行程合理但「缺少证据」（[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})）；三周长测的作者称 Duet 做的幻灯片「达不到 Cowork 的水平」，返工约 5 小时（[Duet 三周长测]({{< relref "/docs/claude-duet/sources/community/2026-11-15-claude-duet-three-week-test" >}})）。
 - 核查任务前提：中小企业同题测试中，2027-01-27 东京 Big Sight 全馆休馆（11-25 已正式公布），只有 Dots 指出，Duet 给出了去休馆会场的路线；分两次交货时的单价，只有 Dots 分两种情况回答，Duet 只答 1,380 日元一种（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})）。
 - 把事做完：Kushal Banda 的总结是「Duet 非常善于发现问题。它不擅长把事情做完」（[Kushal Banda：以测试收尾]({{< relref "/docs/claude-duet/sources/community/2026-11-29-kushal-banda-duet-test-jobs" >}})）；Ahad Amdani 十项任务「它没能从头做到尾，但它在提醒方面真的很擅长」（同上，转述）。11-08 的评测称它「很擅长记住要办的事，却不擅长去办」（[Duet 短臂私人助理]({{< relref "/docs/claude-duet/sources/community/2026-11-08-duet-review-short-arms" >}})）；三日实测的三项工作「没有一件第一次就顺利通过」，作者认为监控与报告可以托付，写入与双向沟通要另外设计（[Duet 三日试用]({{< relref "/docs/claude-duet/sources/community/2026-12-04-shumatsu-duet-three-days" >}})）；NeatRead 的晨报只给建议，「在我没有动作的情况下什么都没发生」（[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})）。Bloomberg 的记者则称 Duet 在跟进它认为未完成的任务上最主动，会每天追问，「这可能反而增加工作量」（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
@@ -118,6 +118,32 @@ description: >
 - 日期：note.com 的三处丢分都与日期有关：没有列出各自治体的截止日期，没有指出「12 月 11 日（周四）」星期错位，没有指出「12 月中旬之前」的模糊期限（[note.com：语音实务 14/17]({{< relref "/docs/claude-duet/sources/community/2026-12-01-duet-voice-office-test-14-17" >}})）。
 - 速度：Zoya Vasquez 称有些任务十多分钟才有结果（[Zoya Vasquez：同题三智能体]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）；AIMultiple 的监测耗时中位数 11 分钟（Dots 4 分钟）（[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})）。六任务实测中对话响应约 30 秒至 1.5 分钟（[六任务实测：25 比 16]({{< relref "/docs/industry/sources/community/2026-11-28-grok-bot-claude-duet-six-tasks" >}})）。Velocity Curve 转述一场四方实测：Duet 找到了其他代理人没发现的程序错误，但「速度一直最慢，請求核准的次數也最多」（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})，未写明是哪场测试，参考文献列有 Lenny's Newsletter 的四智能体节目）。
 - 混淆：两周使用的作者称线程管理混乱，「Duet 比 Cowork 或 Code 更容易混淆」，并认为它「似乎过于顺从」（[两周使用 Duet：幕僚长频道]({{< relref "/docs/claude-duet/sources/community/2026-12-07-duet-two-week-test" >}})）。
+
+## 12 月下旬的实测：主动性与核对受好评，成本成为主要扣分项
+
+| 资料 | 条件 | 结果 |
+| --- | --- | --- |
+| [XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})（媒体一手） | 一个多月，与 Dots 并用，接 Slack、Asana、邮箱等 | Duet 为首选助手，Dots 主动性落败；ChatGPT 仍是首选聊天机器人 |
+| [LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}}) | 12-14 至 12-18，Pro，没有连接应用 | 四个价格里三个与作者一致，第四个不同是因为网站按地区显示价格，Duet 没读错；六个 Core 价格与截图一致；列出无法核实的项目。结论「目前先跳过」，因为太贵 |
+| [10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}}) | 一个工作日，10 小时 | 三份供应商发票与表格约 40 分钟核对完并附来源链接；初期会标出不需处理的讨论串 |
+| [一周邮件日历长测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-anish-week-email-calendar" >}}) | 一周，邮件与日历 | 发现改期造成的冲突；真正改变习惯的只有冲突提醒和日常归档，涉及他人的事都保留手动批准 |
+| [Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}}) | 一个月内多次，没有邮箱和日历 | 聊天与任务板审计有用；批量产出 14 组轮播图和 7 篇草稿，到 12-29 只发布一组，草稿大多还有要作者填补的空白 |
+| [用错 Duet 的 60 小时]({{< relref "/docs/claude-duet/sources/media/2026-12-26-android-police-duet-60-hours" >}})（媒体一手） | 五天约 60 小时，当聊天应用用 | 结果很差：回查近事、通话中断；改为交办任务后好转 |
+| [Android Police 取代 Gemini]({{< relref "/docs/claude-duet/sources/media/2026-12-20-android-police-replacing-gemini" >}})、[Android Police 语音记笔记]({{< relref "/docs/claude-duet/sources/media/2026-12-28-android-police-note-taking" >}})（媒体一手） | Android，多个自由职业项目 | 取代 Gemini 成为主力；额度是明显代价 |
+| [Analytics Vidhya 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review" >}}) | 数周 | 回复盯守、先问再做、每日简报可用；提醒它可能误读对话串 |
+| [Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}}) | 12-12，台湾 Pro 试用，与 Dots 同题三项信箱任务 | 8 封信整理成 8 行，无遗漏；明说寄出后直接寄出；草稿卡有按钮，作者认为较不易误寄 |
+| [三款智能体串联实验]({{< relref "/docs/industry/sources/community/2026-12-12-neko-three-agents-relay" >}}) | 一天，由 Muse 在网页上转交任务 | 指出 Muse 记录中的错误前提，作者确认属实；也带来未确认的说法 |
+| [Duet 与 Claude Code 搭配]({{< relref "/docs/claude-duet/sources/community/2026-12-07-accenture-duet-claude-code" >}}) | 研究预览期，与 Claude Code 搭配 | 适合当发现事情、转交工作的窗口；需要 API 密钥的工作交给 Claude Code |
+
+三点变化：
+
+- **核对能力有了可查的证据。** LabHounds 用截图逐个核对价格，并在故意不透露自己读数的情况下让它复查，Duet 坚持了正确的结果（[LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})）；NEKO 的例子里它纠正了另一款智能体。这与前文读和核对强的判断一致。
+- **成本取代准入，成为主要的负面意见。** LabHounds 直接因成本不推荐，Android Police、Sergio Reis 也把额度列为代价（[LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})、[Android Police 取代 Gemini]({{< relref "/docs/claude-duet/sources/media/2026-12-20-android-police-replacing-gemini" >}})、[10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}})）。数字见[开放与价格]({{< relref "/docs/claude-duet/analysis/access-pricing" >}})。
+- **产出快不等于做完。** Producing Paradise 的作者提醒先数一数有多少东西在等自己审阅（[Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}})）。这与把事做完较弱是两件事：前者是用户的审阅跟不上，后者是智能体没做完。
+
+XDA 这篇与该站 12-13 的多日实测是同一位作者、同一段使用经历的延续，不能算作两份独立证据。
+
+推断：XDA 的结论与 Chase Keating 11 月底把 Dots 排在 Duet 之前、PC Watch 认为 Dots 完成度最高并不冲突。前者看重每天主动找来的程度，后两者看重把交代的事做完和急件时效。这些新实测仍没有改变急件弱的判断：Sergio Reis 和 Analytics Vidhya 都提醒急件可能要等下一次检查（[10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}})、[Analytics Vidhya 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review" >}})）。
 
 ## 怎么读这些评测
 
@@ -152,8 +178,8 @@ description: >
 ## 资料缺口
 
 - 官方的任务完成率、错误率、可用性数据或状态页（Velocity Curve 12-10 也指出没有厂商公布，[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。
-- 一个月以上的长期使用记录：现有最长的是三周长测、两周使用和约一个月的杂事记录，都没有量化的失误率（note.com 作者计划的一周巡查记录尚无结果）。
-- 12-10 之后的实测：询问减少约三分之一、浏览器可观看与接管之后，网站任务、审批频率和紧急判断有没有改善，现有 12-10 后的实测多只有一两天。
+- 一个月以上的长期使用记录：现有最长的是 XDA 一个多月的对照、约一个月的杂事记录和三周长测，都没有量化的失误率（note.com 作者计划的一周巡查记录尚无结果）。
+- 12-10 之后的实测：询问减少约三分之一、浏览器可观看与接管之后，网站任务、审批频率和紧急判断有没有改善，现有 12-10 后的实测多只有一两天至一周，没有前后对照。
 - 接收邮件到 Duet 通知的实测时延分布：PC Watch 只公开了图表和 Duet 自述的「每 1 小时」（[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})），帮助页写「每隔几小时」（[帮助：入门]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})），innovaTopia 观察到一天 5 次（[Innovatopia 两日实测]({{< relref "/docs/claude-duet/sources/media/2026-12-13-innovatopia-duet-two-day-test" >}})），口径不一。
 - Opus 5.5 与 Duet 在 10 月底至 11 月之间是否更新（编造行为的变化）；Max、Ultra 改用 Claude Fable 5.2（12-10 版帮助页起可选，[帮助：入门]({{< relref "/docs/claude-duet/sources/official/2026-10-30-help-get-started-with-claude-duet" >}})）之后表现是否不同。
 - Claire Vo 四智能体节目的评分与结论：只有 Velocity Curve 一句未注明出处的转述。
@@ -166,3 +192,4 @@ description: >
 - 2026-12-05 补充：[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（发布当天的专家评价）。
 - 2026-12-05 补充：[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})（Enterpret 声量与投诉方向，转引）。
 - 2026-12-13 补充（社区）：[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（PersonalAgentEval 基准）、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（中小企业同题八项）、[双智能体同题对照实测]({{< relref "/docs/industry/sources/community/2026-12-01-qiita-duet-vs-muse-comparison" >}})（与 Muse 同题三项）、[note Duet 对 Muse 前篇]({{< relref "/docs/industry/sources/community/2026-12-11-note-duet-vs-muse-morning-brief" >}})、[note Duet 一天后篇]({{< relref "/docs/industry/sources/community/2026-12-11-note-duet-one-day-projects" >}})（晨间简报与谨慎过头）、[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})（与 Dot 对照注册任务）、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})（无官方完成率、四方实测转述）、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})、[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})、[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})（选型与评分）、[Duet 三周长测]({{< relref "/docs/claude-duet/sources/community/2026-11-15-claude-duet-three-week-test" >}})（三周长测）、[Duet 三日试用]({{< relref "/docs/claude-duet/sources/community/2026-12-04-shumatsu-duet-three-days" >}})（三日实测与报告偏差）、[Team 账号设置实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-computingforgeeks-team-setup-test" >}})（Team 账号与误报）、[Medium Duet 首日实测]({{< relref "/docs/claude-duet/sources/community/2026-12-11-medium-first-day-duet" >}})（首日实测）、[两周使用 Duet：幕僚长频道]({{< relref "/docs/claude-duet/sources/community/2026-12-07-duet-two-week-test" >}})（两周使用）、[交办杂事一个月]({{< relref "/docs/claude-duet/sources/community/2026-12-05-startugly-duet-errands" >}})（一个月杂事）、[Duet 短臂私人助理]({{< relref "/docs/claude-duet/sources/community/2026-11-08-duet-review-short-arms" >}})、[Duet 帮你完成待办]({{< relref "/docs/claude-duet/sources/community/2026-11-15-how-duet-finishes-to-do-list" >}})、[Duet 首日试用四优点]({{< relref "/docs/claude-duet/sources/community/2026-12-01-duet-first-day-four-points" >}})、[首次试用：四任务四分钟]({{< relref "/docs/claude-duet/sources/community/2026-12-02-hiroaki-duet-first-four-tasks" >}})、[入门提示词 32 条提案]({{< relref "/docs/claude-duet/sources/community/2026-12-02-libecity-duet-32-proposals" >}})、[Duet 接 Xero 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-09-duet-xero-aipathway" >}})、[Qiita Duet 盯守与手机开发]({{< relref "/docs/claude-duet/sources/community/2026-12-09-qiita-duet-advent-watch-todo" >}})（单人实测）。
+- 2027-01-01 补充：媒体 [XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})、[Android Police 取代 Gemini]({{< relref "/docs/claude-duet/sources/media/2026-12-20-android-police-replacing-gemini" >}})、[用错 Duet 的 60 小时]({{< relref "/docs/claude-duet/sources/media/2026-12-26-android-police-duet-60-hours" >}})、[Android Police 语音记笔记]({{< relref "/docs/claude-duet/sources/media/2026-12-28-android-police-note-taking" >}})；社区 [LabHounds 成本实测]({{< relref "/docs/claude-duet/sources/community/2026-12-15-labhounds-cost-review" >}})、[10 小时实测]({{< relref "/docs/claude-duet/sources/community/2026-12-14-sergio-10-hours" >}})、[一周邮件日历长测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-anish-week-email-calendar" >}})、[Duet 审计聊天实测]({{< relref "/docs/claude-duet/sources/community/2026-12-30-producing-paradise-duet-audit" >}})、[Analytics Vidhya 实测]({{< relref "/docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review" >}})、[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})、[三款智能体串联实验]({{< relref "/docs/industry/sources/community/2026-12-12-neko-three-agents-relay" >}})、[Duet 与 Claude Code 搭配]({{< relref "/docs/claude-duet/sources/community/2026-12-07-accenture-duet-claude-code" >}})（12 月下旬实测表）。
