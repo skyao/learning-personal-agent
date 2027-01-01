@@ -457,6 +457,7 @@
 | 2027-01-01 | dots | 暂停期间到期的计划任务是否运行；删除后是否自动出现新 dot；本地电脑任务为何不在活动记录里（都只有一例） | /docs/dots/sources/community/2026-12-18-my2cents-hands-on |
 | 2027-01-01 | dots | t3n 两周社媒实测的付费墙后正文 | /docs/dots/sources/media/2026-12-29-t3n-dots-social-media-test |
 | 2027-01-01 | dots | Apple Watch 应用、iPhone 四个插件、dot 代发邮件的第三方实测 | — |
+| 2027-01-01 | dots | Dots 漏看编辑要求暂缓的紧急邮件、未经确认寄信两例的一手出处：可能在 Fortune 2026-11-05「OpenAI's Dots are coming up against the price of privacy, and the price of compute」，MakeUseOf 关于 Plus 用量的一篇也未收 | /docs/dots/sources/community/2026-12-25-code-tw-dots-review 文末来源 |
 
 ## 分析中发现的资料页问题
 
@@ -723,4 +724,4 @@
 | 2027-01-01 | /docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access | 原文称 Muse、dots、Duet 的清单都没提签署文件；Duet 10-21 发布稿写明签署文件前等待批准。译文忠实，建议收录说明加注 | 2027-01-01 收录说明加注，正文照录 |
 | 2027-01-01 | /docs/industry/sources/media/2026-12-30-xda-duet-dots-month | 内容摘要称作者能给 Duet 包括大学邮箱在内的个人图景；正文只说想接 Outlook、ChatGPT 一侧需管理员批准，没有明写已在 Duet 连上，建议改窄 | 2027-01-01 摘要改窄，写明文中没有明写已接上 |
 | 2027-01-01 | /docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review | 12-22 更新的正文仍写 Pro 固定 Opus 5.5、11 月额度 12-31 结束，与 12-21 更新日志和推广额度页不符；原文如此，建议收录说明加注 | 2027-01-01 收录说明加注，正文照录 |
-| 2027-01-01 | /docs/dots/sources/community/2026-12-25-code-tw-dots-review | 正文「無法用手機建立」与官方 10-09 起可在手机应用创建 dot 不符；所引漏看紧急邮件、未经确认寄信等案例没有给一手出处。原文如此，建议收录说明加注 | |
+| 2027-01-01 | /docs/dots/sources/community/2026-12-25-code-tw-dots-review | 正文「無法用手機建立」与官方 10-09 起可在手机应用创建 dot 不符；所引漏看紧急邮件、未经确认寄信等案例没有给一手出处。原文如此，建议收录说明加注 | 2027-01-01 收录说明加注两处，正文照录；文末统列三个来源，其中 Fortune、MakeUseOf 两篇未收，另记入缺口表 |
