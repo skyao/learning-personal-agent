@@ -4,7 +4,7 @@
 
 **当前计划（用户 2027-01-01 决定，取代下面 2026-12-13 的计划）**：写作又耽误了两周，12-14 以来的资料已补收、翻译完，先把分析补到最新，再继续写作。**本轮资料截止 2027-01-01**：collectedAt 晚于这一天的资料留给下一轮，不追。顺序：
 
-1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始（**muse 已于 2027-01-01 做完，`--new` 为 0**；**grok-bot 同日做完，`--new` 为 0**；**claude-duet 同日做完，`--new` 为 0**；**dots 同日做完，`--new` 为 0**，下一个 instinct 与 gemini-spark，合一个会话）。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
+1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始（**muse 已于 2027-01-01 做完，`--new` 为 0**；**grok-bot 同日做完，`--new` 为 0**；**claude-duet 同日做完，`--new` 为 0**；**dots 同日做完，`--new` 为 0**，**instinct、gemini-spark 同日做完，`--new` 为 0**，下一个 lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke，合一个会话）。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
 2. **主题维度**：12 个产品都更新完后，14 个主题页只更新受影响的，做法同下面 2026-12-13 计划第 2 步。预计主要是安全与隐私、交互渠道、开放与价格、持续执行，以产品页的实际改动为准。
 3. **继续写作**：回到 `skills/write-blog/references/series.md`，先按新分析修订 01 Muse 二稿（正文、配图、演讲版），交用户细审，再写 10 灵光。文章截止日期改为 2027 年 1 月 1 日，`series.md`「事实纪律」里的「截至 2026 年 12 月 14 日」到时一并改。
 
@@ -74,6 +74,14 @@
 
 主题维度待更新时，Dots 影响的页：channels（94 行邮箱规则、会议跟随、Apple Watch）、security（178 行邮箱规则、明说寄出即直接寄）、access-pricing（122 行邮箱 Plus、额度合并与触限）、devices（手表、iPhone 插件）、continuous-execution（会议、暂停与定时、与 Duet 的主动性对照）、privacy（会议转写、欧盟驻留边界）、connectors（Wallet 暂停、多账号）、reliability、business。
 
+**2027-01-01 Instinct 增量**：`--new` 9 篇（collectedAt 12-30、12-31），没有已引用资料重收。主对话直接读正文，未派子 agent，折叠稿加替换脚本改了总览和 11 个主题页。形态判断：叠加功能，按增量处理。主要新内容：英国 CMA 12-14 临时措施；以色列 12-16 禁令、12-23 恢复 WhatsApp（禁令至 2027-12-31），WhatsApp 可用地区改为英国、欧洲经济区、以色列、土耳其、巴西；12-21 亚马逊合作，只给推荐、不开放结账；12-23 版隐私政策（WPlaybook 转述）。结论变化：「邀请制」改为无邀请可注册但进等候名单、只能聊天和搜索；「断开不等于删除」改为断开 Google Workspace 会清空整个账号、断开其他服务不删数据；可靠性补 Deepwater 六款 87.0% 第二、小镇基准第二但协作最低；模型补「夏末大量依赖开源模型」（GeekWire 转述 The Information）；团队 14 人与 30 人两说并列。总览 description 的篇数改为按页面实际引用数（98），此前的 88 口径不同。`--new` 为 0。
+
+主题维度待更新时，Instinct 影响的页：channels（WhatsApp 五个地区）、access-pricing（等候名单）、connectors（亚马逊只推荐不结账）、privacy（断开 Google 清空账号）、business、landscape（WhatsApp 监管与亚马逊合作）、reliability、security、models、continuous-execution。
+
+**2027-01-01 Gemini Spark 增量**：`--new` 9 篇（gemini-spark 7 篇、industry 2 篇，collectedAt 12-30、12-31），另有 2 篇已引用资料重收：维络曲线比较（12-19 版，把 Tasks 由六国更正为 190 国，access-pricing 已改）、explained-ai（12-13 版，引用处仍成立）。主对话直接读正文，未派子 agent，改了总览和 11 个主题页。形态判断：12-14 的新 Gemini agent（Agent 标签页，一条持续对话，主动概要与提醒，四国免费）是叠加的新入口，Task 模式保留，运行环境与额度共用，按增量处理；页面里 Task 指任务模式、agent 指新标签页。**官方预告 Chat 与 Tasks 将汇合，汇合后要重看总览「定位」与 channels，可能整页重写。** 结论变化：「主动性弱」改为产品设计已改、效果没有长期实测；新 agent 官方支持 Windows 应用；默认模型 12-18 起为 Gemini Helium（帮助页仍写 Hydrogen，以公告为准）；代打电话有了实测（ZDNET 成功并回电核实，CNET 两家被屏蔽）；Deepwater 六款第五，购物 9 成 1、监测 6 次沉默 5 次，测的是新 agent 之前的版本。全页核对「」时发现约 40 处旧引语与资料页现文不符（重译后失配，或把概括写成引语），已按现文改或去掉引号，剩下的 4 处「查找与管理任务」是帮助页标题。总览 description 的篇数改为按页面实际引用数（53 与 34），此前的 46 与 32 口径不同。`--new` 为 0。两个产品都没有新记入 uncited 的。
+
+主题维度待更新时，Gemini Spark 影响的页：continuous-execution（主动更新、监测沉默）、channels（Agent 标签页、代打电话实测、每日简报迁移）、models（Helium）、access-pricing（四国与 190 国两层）、devices（Windows）、memory（持续对话、Workspace 前提）、privacy（后台持续读取）、security（Helium 提示注入数字、「始终允许」跨两个入口）、reliability（Deepwater、CNET、ZDNET）、landscape、concepts。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
@@ -87,8 +95,8 @@
 | manus-cue | 12-13 | 12-04 | 12-14 | 12-14 | 12-13 | 12-13 | 12-04 | — | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | lingguang | 12-12 | 12-03 | 12-12 | 12-12 | 12-12 | 12-03 | — | 12-03 | 12-12 | — | 12-03 | 12-12 | 12-12 |
 | today | 12-11 | 12-14 | 12-11 | 12-08 | 12-08 | 12-11 | 12-08 | 12-08 | 12-04 | 12-04 | 12-11 | 12-14 | 12-07 |
-| gemini-spark | 12-12 | 12-11 | 12-11 | 12-13 | 12-11 | 12-11 | 12-11 | 12-10 | 12-13 | 12-12 | 12-13 | — | 12-13 |
-| instinct | 12-13 | 12-12 | 12-13 | 12-12 | 12-12 | 12-13 | — | 12-10 | 12-12 | 12-12 | 12-13 | 12-12 | 12-14 |
+| gemini-spark | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | — | 12-31 |
+| instinct | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | — | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 |
 | workbuddy | 12-13 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-12 | 12-13 | 12-12 | 12-13 |
 | microsoft-autopilot | 12-12 | 12-10 | 12-12 | 12-12 | 12-04 | 12-04 | — | 12-04 | 12-09 | 12-04 | 12-12 | 12-04 | 12-12 |
 | poke | 12-11 | — | — | 12-10 | 12-10 | 12-11 | — | — | 12-11 | — | 12-10 | 11-29 | 12-10 |
@@ -458,6 +466,18 @@
 | 2027-01-01 | dots | t3n 两周社媒实测的付费墙后正文 | /docs/dots/sources/media/2026-12-29-t3n-dots-social-media-test |
 | 2027-01-01 | dots | Apple Watch 应用、iPhone 四个插件、dot 代发邮件的第三方实测 | — |
 | 2027-01-01 | dots | Dots 漏看编辑要求暂缓的紧急邮件、未经确认寄信两例的一手出处：可能在 Fortune 2026-11-05「OpenAI's Dots are coming up against the price of privacy, and the price of compute」，MakeUseOf 关于 Plus 用量的一篇也未收 | /docs/dots/sources/community/2026-12-25-code-tw-dots-review 文末来源 |
+| 2027-01-01 | instinct | 亚马逊合作的财务条款、推荐是否标明来源；合作上线后的实测 | 12-21 起美国 iMessage、RCS 用户可用，目前只有公告与报道 |
+| 2027-01-01 | instinct | 12-23 版隐私政策原文；断开 Google Workspace 清空账号时是否含 Vault 与 git 历史 | 目前只有 WPlaybook 转述 |
+| 2027-01-01 | instinct | 等候名单的等待时长；iOS 应用是否结束早期访问；「83 个国家」的出处 | WPlaybook 12-28 实测 |
+| 2027-01-01 | instinct | 英国 CMA、以色列竞争管理局调查的结论；以色列恢复后的覆盖范围 | /docs/industry/sources/official/2026-12-14-uk-cma-whatsapp-interim-measures |
+| 2027-01-01 | instinct | The Information 关于算力与开源模型、分成 20%–30% 的原文；团队 14 人还是 30 人 | 目前只有 GeekWire、Techmeme 等转述 |
+| 2027-01-01 | gemini-spark | 12-14 公告四条脚注的内容（购买、电话、Google Messages 的地区与条件）；代打电话在美国以外的官方开放范围 | /docs/gemini-spark/sources/official/2026-12-14-new-gemini-agent；维络曲线称含加拿大、澳大利亚、新西兰 |
+| 2027-01-01 | gemini-spark | 新 agent 第二批国家与日期；Chat 与 Tasks 汇合的时间 | 官方只说明年初、随着时间推移 |
+| 2027-01-01 | gemini-spark | 新 agent 主动更新的长期实测（频率、漏报、误报）；购物、预订、监测的同题复测 | Deepwater 测的是新 agent 之前的 Spark |
+| 2027-01-01 | gemini-spark | 隐私中心「主动帮助」条目、12 月更新隐私控制的官方文章（训练与 History 是否已分开控制） | /docs/gemini-spark/sources/official/2026-12-31-help-use-manage-agent、/docs/gemini-spark/sources/official/2026-12-14-new-gemini-agent 文内链接 |
+| 2027-01-01 | gemini-spark | Gemini Live 智能体能力的官方文章、Agent Compute Engine 深度文章 | 均为 /docs/gemini-spark/sources/official/2026-12-14-new-gemini-agent 文内链接 |
+| 2027-01-01 | gemini-spark | Task 模式是否也换用 Helium；帮助页模型说明何时更新 | /docs/gemini-spark/sources/official/2026-12-18-helium-default-model |
+| 2027-01-01 | gemini-spark | Deepwater 中 Gemini 的总分（文中只给名次第五） | /docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark |
 
 ## 分析中发现的资料页问题
 
@@ -725,3 +745,5 @@
 | 2027-01-01 | /docs/industry/sources/media/2026-12-30-xda-duet-dots-month | 内容摘要称作者能给 Duet 包括大学邮箱在内的个人图景；正文只说想接 Outlook、ChatGPT 一侧需管理员批准，没有明写已在 Duet 连上，建议改窄 | 2027-01-01 摘要改窄，写明文中没有明写已接上 |
 | 2027-01-01 | /docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review | 12-22 更新的正文仍写 Pro 固定 Opus 5.5、11 月额度 12-31 结束，与 12-21 更新日志和推广额度页不符；原文如此，建议收录说明加注 | 2027-01-01 收录说明加注，正文照录 |
 | 2027-01-01 | /docs/dots/sources/community/2026-12-25-code-tw-dots-review | 正文「無法用手機建立」与官方 10-09 起可在手机应用创建 dot 不符；所引漏看紧急邮件、未经确认寄信等案例没有给一手出处。原文如此，建议收录说明加注 | 2027-01-01 收录说明加注两处，正文照录；文末统列三个来源，其中 Fortune、MakeUseOf 两篇未收，另记入缺口表 |
+| 2027-01-01 | /docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark | 原文称 Muse、Instinct、Gemini 不提供通话，与 Instinct 的电话代办、Muse 与 Gemini 11 月起的代打商家电话不符（Gemini 一项可能因测试早于或未覆盖该功能）；译文忠实，建议收录说明加注 | 待处理 |
+| 2027-01-01 | /docs/gemini-spark/sources/official/2026-12-14-new-gemini-agent | 正文保留脚注标号 1–4，脚注内容未收（original.md 也没有），其中应含地区与条件限制；建议补收，补不到则在收录说明写明 | 待处理 |
