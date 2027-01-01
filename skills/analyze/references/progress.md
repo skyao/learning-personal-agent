@@ -4,7 +4,7 @@
 
 **当前计划（用户 2027-01-01 决定，取代下面 2026-12-13 的计划）**：写作又耽误了两周，12-14 以来的资料已补收、翻译完，先把分析补到最新，再继续写作。**本轮资料截止 2027-01-01**：collectedAt 晚于这一天的资料留给下一轮，不追。顺序：
 
-1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
+1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始（**muse 已于 2027-01-01 做完，`--new` 为 0**，下一个 grok-bot）。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
 2. **主题维度**：12 个产品都更新完后，14 个主题页只更新受影响的，做法同下面 2026-12-13 计划第 2 步。预计主要是安全与隐私、交互渠道、开放与价格、持续执行，以产品页的实际改动为准。
 3. **继续写作**：回到 `skills/write-blog/references/series.md`，先按新分析修订 01 Muse 二稿（正文、配图、演讲版），交用户细审，再写 10 灵光。文章截止日期改为 2027 年 1 月 1 日，`series.md`「事实纪律」里的「截至 2026 年 12 月 14 日」到时一并改。
 
@@ -62,13 +62,15 @@
 
 **2026-12-15 资料页问题清理与 Muse 一篇**（开写前检查后用户要求）：「资料页问题」表中处理栏为空或写着「待收集一侧」的 79 条全部处理：改 50 多篇资料页（tags、products、摘要、dateNote、收录说明加注），FreshSynapse 重复页合并到 12-06 一页（13 处引用改指），Linkloud 一页删去抽取时重复的约 100 行；有些条目此前已改、只是表里没记，这次核对后补记。products 新补的产品（腾讯科技一文补 muse、dots、manus-cue，Tech星球一文补 muse、lingguang）只是顺带提到，记入 uncited。Muse 订阅帮助页重收未成（正文由脚本渲染），留给 muse 收集会话。海峡时报 11-06「新加坡三机构提示」报道（collectedAt 12-15）经用户决定纳入介绍篇系列，补进 Muse 连接器页（三机构提示一段与主要资料）。12 个产品 `--new` 均为 0。
 
+**2027-01-01 Muse 增量**：`--new` 32 篇（muse 20 篇、industry 12 篇，collectedAt 12-30、12-31），另有 VelocityCurve 横评重收（12-19 版，runtime、security 两页的引用仍成立）。3 组 Sonnet 提取（330 条），4 个 general-purpose 子 agent 各改 3 页折叠稿，主对话改总览，13 页全改，形态未变按增量处理。主要新内容：12-18 Interests 连接器（兴趣摘要可用于 Meta 广告，「不进广告系统」的旧结论改写，各页统一为「12-18 起有例外」）；12-21 Muse Network 与共享 Spaces；Windows 11 应用；印度、以色列上线；英国 CMA 12-14 临时措施与印度 CCI 投诉；Signal 拟议集体诉讼、佛罗里达传票、荷兰与德国消费者组织的警告；两名以色列用户的 Muse 被合并；Deepwater 六款同题实测（Muse 免费档 86.1%，第三，购物 9 单成 3 单）。此前并列的「12-14 后 Muse 是否仍在 WhatsApp」有了旁证，CNET「包括 Muse」的说法基本可以排除。「」检查新增行 0 条未匹配（任务说明里写明检查脚本并要求子 agent 自查，写回时不必返工）。`--new` 为 0，没有记入 uncited 的。资料页问题 6 条、资料缺口 8 条记入下表。主题页受影响的预计有：privacy、security、channels、connectors、access-pricing、business、reliability，等 12 个产品做完后统一更新。多产品横评（Deepwater、CyberCloud、软银 Slack 一个月、Wattetheria、英国买家指南）其他产品开工时要用，Tom's Guide 的合计数不要引。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
 
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| muse | 12-14 | 12-13 | 12-13 | 12-13 | 12-15 | 12-14 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-14 | 12-13 |
+| muse | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 |
 | dots | 12-13 | 12-13 | 12-13 | 12-14 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | claude-duet | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 |
 | grok-bot | 12-13 | 12-13 | 12-13 | 12-14 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
@@ -411,6 +413,14 @@
 | 2026-12-15 | 主题 landscape | Meta 关于 WhatsApp 12-14 限制的一手公告与适用范围（Muse 是否受影响）；英国 CMA 临时措施、以色列临时禁令、欧盟普通法院 T-521/26 案的结果 | /docs/muse/sources/community/2026-12-13-museexplained-whatsapp-block-conflict 没找到一手公告；CNET 与 Notebookcheck 说法相反 |
 | 2026-12-15 | 主题 landscape | 2026 年 5 月网信办等三部门《智能体规范应用与创新发展实施意见》原文；小豆公测日期（11-24 与 10-29 两说） | 只有 /docs/industry/sources/community/2026-12-02-personal-agent-deep-dive 转述 |
 | 2026-12-20 | 主题 connectors | 各产品浏览器路径的网站层面设置：Instinct、Manus Cue、Today、灵光、Duet 的用户或管理员一侧有无网站放行、屏蔽或访问前询问；WorkBuddy 沙箱域名规则是否覆盖浏览器扩展；Today 集成页的操作前确认是否覆盖浏览器；Autopilot 的 Edge 策略与 DLP 能按什么拦、是否约束远程电脑上的浏览器；Gemini 有无按网站设置；Dots 按网站上传下载权限的上线 | 各产品连接器页资料缺口 |
+| 2027-01-01 | muse | 以色列上线的报道正文（渠道、定价、本地伙伴，目前只有标题）；Windows 应用的官方公告 | /docs/muse/sources/media/2026-12-17-israel-launch-israel-hayom |
+| 2027-01-01 | muse | Interests 帮助中心页面原文（12-22 起注册自动启用、适用地区）；欧盟隐私政策是否随之修改；下一轮留意 3 月 31 日前的变化 | /docs/muse/sources/community/2026-12-31-aiklaar-muse-europe 转引 |
+| 2027-01-01 | muse | Ramirez 诉 Meta 的诉状原文与 Bloomberg Law 12-21 首发；Meta 答辩；佛罗里达州 12-14 传票的一手公告 | /docs/muse/sources/community/2026-12-21-trustycrouton-muse-signal-lawsuit |
+| 2027-01-01 | muse | 荷兰 Consumentenbond 12-22 原文、德国下萨克森消费者中心原始声明；Meta 的回应 | /docs/muse/sources/media/2026-12-23-consumentenbond-muse-privacy-risks、/docs/muse/sources/media/2026-12-28-verbraucherzentrale-mahnung 均为转述或通稿 |
+| 2027-01-01 | muse | 两名以色列用户合并事件的成因、修复与 Meta 说明 | /docs/muse/sources/media/2026-12-24-ynet-two-users-merged |
+| 2027-01-01 | muse | Muse Network 的用户实测、独立安全评估、WhatsApp 内上线时间 | 目前只有 12-21 两篇官方稿 |
+| 2027-01-01 | muse | Confidential VM 年底是否已上线：切换帮助页与隐私帮助页说法不一 | /docs/muse/sources/official/2026-12-03-help-confidential-virtual-machine、/docs/muse/sources/community/2026-12-31-aiklaar-muse-europe |
+| 2027-01-01 | muse | Deepwater 日活 2000 万至 2500 万的推算方法 | /docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark |
 
 ## 分析中发现的资料页问题
 
@@ -662,3 +672,9 @@
 | 2026-12-14 | /docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test | 保留理由称「巡回间隔的实测数字」，正文是三款被问到时自述的检查间隔（dots「Gmail 有新邮件就确认」、Muse「每 15 分钟」、Duet「每 1 小时」），实测时延只在图中 | 已处理（2026-12-15）：保留理由改为「各款自述的巡检间隔与图中的实测时延」 |
 | 2026-12-14 | /docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us | 正文第 438–537 行与第 538–637 行逐行相同（星主画像、AI 使用阶段、Instinct 每天早上对话等约 50 段重复一遍），疑为抽取时拼接重复；收录说明未提 | 已处理（2026-12-15）：删去重复的一份，收录说明注明 |
 | 2026-12-15 | /docs/industry/sources/media/2026-12-05-techstar-office-agent-personal-agent、/docs/industry/sources/community/2026-12-10-qwenwork-organizational-path | products 只列 workbuddy；Tech星球一文正文 Muse 出现 8 次、灵光 2 次，讲 Muse Charm 与灵光 2.0 的段落不止一句，products 可补 muse、lingguang（千问办公一文以 WorkBuddy 为主，可不改） | 已处理（2026-12-15）：Tech星球一文 products 补 muse、lingguang，两产品下记入 uncited（无新事实）；千问办公一文不改 |
+| 2027-01-01 | /docs/muse/sources/community/2026-12-30-aiprotivity-muse-review | 内容摘要称一周纠正 5 次「包括重复发言、提醒命名错误、活动列表误报「已预订」」；正文所列 5 次是自己打电话、二次索要资料、催开文字稿、提示词漏写距离、自查照片和菜单，那三项是 5 次之外的小故障 |  |
+| 2027-01-01 | /docs/muse/sources/community/2026-12-31-note-kit-muse-free-limits | 内容摘要把视频「约近 7 日合计 2 分钟上下即锁定」标为作者 12-29 亲历；正文中 2 分钟是归纳他人记录，作者亲历的只是用完当周视频额度 |  |
+| 2027-01-01 | /docs/muse/sources/community/2026-12-21-trustycrouton-muse-signal-lawsuit | 站点是夹带戏仿内容的幽默体裁，虚构人物与事实混排，收录说明与摘要未提示；建议加注只有诉状与公开记录部分可引 |  |
+| 2027-01-01 | /docs/muse/sources/media/2026-12-28-verbraucherzentrale-mahnung | 收录说明称已去掉广告，正文第 35 行仍残留一条广告链接（5 个 2027 年的强劲开局者） |  |
+| 2027-01-01 | /docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100 | 摘要照录作者合计（Dots 133.64、Muse 32.36 英镑），未提示原文算法有误：食品差价每月 84.64 英镑在 Dots 一侧加、Muse 一侧减，计了两次，且每六个月的杂志续订 70 英镑当作每月节省；建议加注 |  |
+| 2027-01-01 | /docs/industry/sources/official/2026-12-14-uk-cma-whatsapp-interim-measures、/docs/muse/sources/media/2026-12-22-india-cci-complaint-techcrunch | 标签含「安全」，正文是竞争法临时措施与反垄断投诉，没有安全内容；CMA 一篇可改「商业与规模」，CCI 一篇去掉「安全」即可 |  |
