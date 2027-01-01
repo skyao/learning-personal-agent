@@ -2,19 +2,19 @@
 title: "OpenAI Dots：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  2026-12-02 起 dots 含在 20 美元的 ChatGPT Plus 中并向全球推出，EEA、英国、瑞士同时开放，各地用户陆续在 12-03、12-04 前后拿到；此前只有 100 美元起的 Pro 和 Business Premium 可用。Free、Go 仍不可用；Plus 的每日上限为「临时提高」，固定额度截至 2026-12-13 仍未公布；Enterprise 预览免费至 2027-01-13，次日起按工作类型的固定费率计费。12-08 起的 dot 邮箱、正在测试的外呼电话等新功能又先从 Pro 和 Business 开始。
+  2026-12-02 起 dots 含在 20 美元的 ChatGPT Plus 中并向全球推出，EEA、英国、瑞士同时开放，各地用户陆续在 12-03、12-04 前后拿到；此前只有 100 美元起的 Pro 和 Business Premium 可用。Free、Go 仍不可用；Plus 的每日上限为「临时提高」，固定额度截至 2026-12-31 仍未公布，12 月下旬有用户触限后要等约 1 至 21 小时；Enterprise 预览免费至 2027-01-13，次日起按工作类型的固定费率计费。dot 邮箱 12-15 起扩到 Plus，会议跟随只给 Business 与 Enterprise，ChatGPT Wallet 12-31 暂时不可用。
 ---
 
 ## 概要
 
 - 门槛在两个多月里降了一档：发布时（2026-09-29）只有 Pro（100、200、500 美元）和 Business Premium；11-19 开始向少量 Plus 用户测试，并向 Business Standard 推出；12-02 官方宣布 Plus 全球可用，Free、Go 仍不可用。推出是逐步的：据朝鲜 Biz，韩国 Plus 用户 12-03 起可用；一位日本用户 12-04 才在自己的 Plus 账号上看到 dots。帮助中心 12-13 版一边写 Plus「在受支持地区」包含 dots，一边仍写 Plus 逐步推出，并新增了 Plus 用户找不到 dot 时的排查说明。
 - 地区限制同日解除：EEA、英国、瑞士的 Plus、Pro、Business 用户可以使用（18 岁以上）。OpenAI 的推文点名欧盟、英国、冰岛、挪威、瑞士和列支敦士登；官方博客写「全球」，发布说明写「支持地区」，帮助中心写「受支持地区」，没有公布国家清单。
-- 用量：dots 含在套餐内；帮助中心 12-13 版写明 Plus 的 dot 每日工作量上限是临时提高的、将来可能下调，达到上限后仍能聊天，但不能再在其他线程启动新任务；与 dot 对话不计入 ChatGPT 限额，委派给 Work 和 Codex 的任务照常计入。各档的固定额度仍没有公布。一位日本用户 12-11 至 12-12 在自己的 Plus 账号上看到的却是与 Codex 共用的5 小时、每周两档额度，与官方的说法不一致。
+- 用量：dots 含在套餐内；帮助中心 12-13 版写明 Plus 的 dot 每日工作量上限是临时提高的、将来可能下调，达到上限后仍能聊天，但不能再在其他线程启动新任务；与 dot 对话不计入 ChatGPT 限额，委派给 Work 和 Codex 的任务照常计入。各档的固定额度仍没有公布。一位日本用户 12-11 至 12-12 在自己的 Plus 账号上看到的却是与 Codex 共用的5 小时、每周两档额度，与官方的说法不一致。据 EPOGRAPH，12-14 起 ChatGPT 与 Codex 的额度合并，帮助页写 dot 自己做的工作「目前不会扣减」共享额度；但 dot 的每日上限在 12 月下旬开始被普通 Plus 用户撞到，而且触限后有人连聊天也用不了。
 - 企业计费日期改过两次：11-04 的更新称 11-18 起计费，之后的管理员指南改为 11-18 起默认开启、预览期免费，12-02 定为 2027-01-14 起计费。帮助中心 12-13 版写明 Enterprise 按与工作类型对应的固定费率付费，具体价格要联系 OpenAI 客户代表；单价仍只有一篇媒体资料给出（每个 dot 每月 50、200 或 500 美元）。工作区管理帮助页 12-10 删去了管理员预览期的时限表述。
-- 部分功能的范围仍比 dots 本身窄，而且新功能又从高档位开始：短信只对部分 Pro 用户（美国、加拿大、墨西哥）开放；ChatGPT Wallet 只在美国；12-08 推出的 dot 邮箱先给 Pro 和 Business，Plus「即将推出」；外呼电话只在小范围测试。免费用户没有时间表。
+- 部分功能的范围仍比 dots 本身窄，而且新功能又从高档位开始：短信只对部分 Pro 用户（美国、加拿大、墨西哥）开放；ChatGPT Wallet 只在美国；12-08 推出的 dot 邮箱先给 Pro 和 Business，一周后（12-15）扩到 Plus；12-22 的会议跟随只给 Business 和 Enterprise；Apple Watch 应用不含 Enterprise；外呼电话只在小范围测试。Wallet 的帮助页 12-31 在页首写「暂时不可用」。免费用户没有时间表。
 - 与同类产品相比，dots 从入门价格最高变成与 Claude Duet 同在 20 美元一档。12 月上旬同类产品又各自放宽：据多份资料，Gemini Tasks 12-02 起在 190 个国家和地区免费；Duet 12-10 起在 153 国取消候补。Muse 仍是唯一有永久免费档的大厂产品；Duet 与 Gemini Tasks 都不覆盖 EEA、英国、瑞士，dots 在这些地区可用。
 
 ## 谁能用：从 Pro 到 Plus
@@ -29,6 +29,8 @@ description: >
 | 2026-12-02 | Plus 全球推出；Plus、Pro、Business Standard、Business Premium 在全球可用，扩展到 EEA、英国、瑞士；Enterprise 默认开启 | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})、[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}}) |
 | 2026-12-03 | 据朝鲜 Biz，韩国的 Plus 订阅者可用，最低费用从每月 100 美元降到 20 美元（约 2.6 万韩元） | [Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}}) |
 | 2026-12-04 | 一位日本用户的 Plus 账号开始可用，距 12-02 的公告两天 | [Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}}) |
+| 2026-12-14 | 据 Ai Klaar，OpenAI 完成 Plus、Pro、Business 与符合条件的 Enterprise、Edu、Healthcare 的全球放量；官方发布说明没有对应条目（资料页收录说明） | [Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}}) |
+| 2026-12-16 | 一位台湾用户在自己的 Plus 账号上实测可用，界面有繁体中文 | [Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}}) |
 
 12-02 的官方博客写「把 dots 带给全球的 ChatGPT Plus 用户」（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）；同日发布说明写 Plus 面向「支持地区」的 18 岁以上用户，Pro 用户「现在也可以」在 EEA、英国、瑞士使用（[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})）。据 TestingCatalog 转引，OpenAI 的推文写「Dots 现已纳入全球的 Plus、Pro、Business 和 Enterprise 套餐」，「是的，欧盟、英国、冰岛、挪威、瑞士和列支敦士登也包括在内」（[Dots 进 Codex CLI]({{< relref "/docs/dots/sources/media/2026-12-09-dots-support-codex-cli" >}})）。
 
@@ -42,16 +44,19 @@ UseWhichTool 的 13 款对照（12-03 修订，官方页面核查于 11-21 至 1
 
 部分功能的范围比 dots 窄：
 
-| 功能 | 范围（截至 2026-12-13） | 资料 |
+| 功能 | 范围（截至 2026-12-31） | 资料 |
 | --- | --- | --- |
 | 短信（iMessage、RCS） | 部分 Pro 用户（测试版），美国、加拿大、墨西哥；帮助中心写明 Plus、Business、Enterprise 不可用 | [dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})、[TC：Dots 登陆 Plus]({{< relref "/docs/dots/sources/media/2026-12-02-techcrunch-dots-plus" >}})、[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}}) |
-| ChatGPT Wallet | 11-13 起美国 Pro；12-02 起美国 Plus 和 Pro；18 岁以上、住在美国、卡账单地址在美国，只能在与 dot 的对话中使用；12-10 版帮助页写部分美国发行的借记卡可用（Chase 借记卡除外），旧版只收信用卡 | [推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}}) |
+| ChatGPT Wallet | 11-13 起美国 Pro；12-02 起美国 Plus 和 Pro；18 岁以上、住在美国、卡账单地址在美国，只能在与 dot 的对话中使用；12-10 版帮助页写部分美国发行的借记卡可用（Chase 借记卡除外），旧版只收信用卡；12-31 版页首写 Wallet「暂时不可用」，没有说明原因和恢复时间 | [推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}}) |
 | 移动端新体验（dot 独立标签页） | 11-19 首批 Pro 和少量 Plus，不含 EEA、英国、瑞士、韩国；12-02 推给全部 Plus、Pro、Business；据 Engadget，12-05 起更广泛发布，仍只限 Pro 与 Plus，需在设置里手动开启 | [发布说明：移动端新体验]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-new-mobile-experience" >}})、[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})、[新版ChatGPT如何开启]({{< relref "/docs/dots/sources/media/2026-12-05-engadget-redesigned-chatgpt-app" >}}) |
-| dot 邮箱（@dotmail.com） | 12-08 起向全球 Pro 和 Business 推出，Plus「即将推出」；Enterprise 在管理员预览期间默认关闭，预览「没有已确认的结束日期」；MacRumors 转述 OpenAI 的公告时把 Enterprise 列在首批 | [发布说明：dot 邮箱]({{< relref "/docs/dots/sources/official/2026-12-08-relnotes-email-your-dot" >}})、[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})、[dot 有了邮箱地址]({{< relref "/docs/dots/sources/media/2026-12-08-macrumors-dots-email-addresses" >}}) |
+| dot 邮箱（@dotmail.com） | 12-08 起向全球 Pro 和 Business 推出，12-15 起向 Plus 推出；Plus、Pro、Business 可让 dot 代自己给他人发邮件，Enterprise 仍只收主人的邮件，预览期默认关闭；MacRumors 转述 OpenAI 的公告时把 Enterprise 列在首批 | [发布说明：dot 邮箱]({{< relref "/docs/dots/sources/official/2026-12-08-relnotes-email-your-dot" >}})、[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})、[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[dot 有了邮箱地址]({{< relref "/docs/dots/sources/media/2026-12-08-macrumors-dots-email-addresses" >}}) |
+| Apple Watch 应用 | 12-17 起，支持地区 18 岁以上的 Plus、Pro、Business；Enterprise、Edu、Healthcare 和要求单点登录的工作区不可用，开启高级账号安全（Advanced Account Security）时不能登录 | [发布说明：Apple Watch]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-apple-watch" >}})、[Apple Watch 帮助]({{< relref "/docs/dots/sources/official/2026-12-17-help-apple-watch" >}}) |
+| iPhone 提醒事项、通讯录、家庭、闹钟插件 | 12-17 起，Plus 与 Pro | [发布说明：iPhone 四插件]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-iphone-plugins" >}}) |
+| 会议跟随与转写 | 12-22 起，Business 与 Enterprise 的 macOS 桌面应用；Enterprise 要管理员先开启 | [发布说明：会议跟随]({{< relref "/docs/dots/sources/official/2026-12-22-relnotes-meeting-follow" >}}) |
 | 代打商家电话 | 帮助页称只向「一小群人」测试，没有写套餐与地区；商家可在 chatgpt.com/stopcalls 退出 | [dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}}) |
 | 免费用户 | 没有时间表（The Verge 引 OpenAI 员工） | [dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}}) |
 
-dot 邮箱的推出顺序与 dots 本身相同，先 Pro 和 Business，再 Plus。业務システム.com 的作者写 Dotmail 12-09 开始提供、先从 Pro 和 Business 套餐开始，其 Plus 账号截至 12-12 仍建不了 dot 邮箱（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）；PCWorld 12-10 仍写邮箱「即将面向 Plus 账号推出」（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。
+dot 邮箱的推出顺序与 dots 本身相同，先 Pro 和 Business，再 Plus。业務システム.com 的作者写 Dotmail 12-09 开始提供、先从 Pro 和 Business 套餐开始，其 Plus 账号截至 12-12 仍建不了 dot 邮箱（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）；PCWorld 12-10 仍写邮箱「即将面向 Plus 账号推出」（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。12-15 的发布说明写「我们正在向 ChatGPT Plus 推出 dot 的邮箱功能」（[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})），两个档位相差一周。
 
 ## 价格与用量
 
@@ -71,11 +76,15 @@ The Verge 的标题称 dots便宜了 80 美元，指的是从 Pro 起价 100 美
 
 用量口径一直没有落定。发布时有两种说法：发布说明称第一个月用量不计入套餐额度，发布稿称第一个月有延长的限额（[发布说明：认识你的 dot]({{< relref "/docs/dots/sources/official/2026-09-29-relnotes-meet-your-dot" >}})）。第三方推算首月约在 10 月 29 日结束，此后 OpenAI 没有公布各套餐的固定额度（[入门成本对比]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})）。帮助中心旧版曾写首个 dot 包含在 Pro 或 Business Premium 中、首月延长限额、将来可添加更多 dots，11-30 版删去（资料页 dateNote 记载）。12-02 的说法仍是暂时延长的用量；有社区作者引 OpenAI 称每日上限是「临时提高」的，以后可能下调（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。帮助中心 12-13 版写「我们已临时提高了你的 dot 每天可以完成的工作量上限。该上限将来可能下调」（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。11-19 时 9to5Mac 就指出 Plus 和 Business Standard 的额度是否与高档位相同「尚不清楚」（[dots 向 Plus 用户测试]({{< relref "/docs/dots/sources/media/2026-11-19-openai-dots-plus-testing-business-access" >}})）。七款产品的套餐对照显示，没有一款按套餐公布固定的智能体任务数（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。12-02 当天，The New Stack 写明 Plus 与 Pro 的每日用量上限不同、Pro 的额度更高，但 OpenAI 没有公布任何一个数字（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）；AI Explained 按 12-03 核查的官方页同样写 Plus 推广「有每日用量限制」（[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})）。
 
+12-14 前后额度规则又变了一次。EPOGRAPH（编辑部专栏，自述站点在试运营、可能有误）写，OpenAI 在 12-14 的更新中把 ChatGPT 与 Codex 的额度合并为一份，逐步推给 Plus、Pro、Business，而帮助页写 dot 承担的工作「目前不会扣减」共享额度，dot 在 ChatGPT 或 Codex 里启动的任务则要计入。两条把开发项目交给 dot、省下 Codex 额度的 X 帖到 12-29 分别有约 34 万和 22 万次浏览（[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})）。本库没有这份额度合并的官方原文。
+
 Plus 用户的实测对用量的描述不一：
 
 - Explore AI Together 的作者 12-02 在 Plus 上开通，把用量分成 dot 自身的每日上限与用户的 Work、Codex 用量两处，写「所以 dot 并不会给你免费的 Codex 时间」；Reddit 上有 Plus 用户说自己的 Codex 到上限后 dot 仍在工作，作者推测是 dot 在自己的电脑上工作、占用自己的每日上限。作者还写 dot 看不到用户的用量，无法在接近上限时放慢，OpenAI 尚未公布 Plus 上这两个上限的数字（[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})）。
 - 業務システム.com 的作者 12-11 至 12-12 在日本的 Plus 账号上实测，称在设置的用量页面里，智能体与聊天并入套餐共用的额度，5 小时和每周两档上限由 ChatGPT 与 Codex 共用；做完报价单到外协厂商调查等六件事后，5 小时额度剩 98%、每周额度剩 96%；为防止达到上限，有恢复额度的重置和购买额外点数（credits）（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。这与帮助中心所写的对话不计入 ChatGPT 限额、dot 有自身的每日上限不同，是单个用户在单个账号上看到的界面。
 - Engadget 12-08 写 Duet 与 Dots「都会与你平时的 Claude 和 ChatGPT 用量共享速率限制」，入门价低也可能得买更贵的订阅才能大量使用（[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})）；就 dots 而言，这与官方对话不计入限额的说法也不一致。
+- EPOGRAPH 编辑部的 Plus dot 12-29 上午 9 点过后报告达到每日上限，11 点过后恢复；触限期间发一个只有一个词的问题也得到同样的提示，与帮助页触限后仍可聊天的说法不符，GitHub 与 OpenAI 论坛上有用户报告同样情况。X 上从 12-20 起出现一串触限帖，显示的等待时间约 1 小时到 21 小时；另一位用户并行运行智能体约 10 小时后触限。是上限调低了还是用得多了，「并不清楚」（[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})）。
+- Allen 12-16 在 Plus 上问 dot 用了多少额度，dot 回答查不到；同一问题 Muse 直接答出本周用了 2% 和重置日（[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})）。
 
 Pro 三档在 dots 上有何差别，官方资料没有说明。有博主称 200 和 500 美元档「只增加用量」（[Pat Simmons]({{< relref "/docs/industry/sources/community/2026-10-06-pat-simmons-grok-muse-dots" >}})）；有用户报告 100 美元档的 dot 被分配到 GPT-6.1 Sol Low（[论坛帖]({{< relref "/docs/dots/sources/community/2026-10-16-rabbitdaisuke-dots-model-ab-test" >}})）；另一篇二手整理称一位用户说 10 月底后 100 和 200 美元档只能用次一档模型（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})）。这些都是单个用户的说法。業務システム.com 的价格表只写 Pro 比 Plus 能交给 dot 更多工作（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。Plus 版的主力模型见[模型]({{< relref "/docs/dots/analysis/models" >}})。
 
@@ -91,6 +100,8 @@ Pro 三档在 dots 上有何差别，官方资料没有说明。有博主称 200
 | 2026-12-13 收集的帮助中心 | Enterprise、Edu、Healthcare 工作区「普遍提供」，每个成员一个个人 dot；按工作类型的固定费率付费；2027-01-14 起对所有已启用的 dots 计费 | [帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}}) |
 
 Toolcolumn 的套餐对照 12-11 版写 Enterprise 在 2027-01-13 之前不收费，与官方一致；同一份对照仍写这些工作区「除非退出，否则自 11 月 18 日起默认开启」，是帮助中心 12-10 删去的旧表述（[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})）。11-18 起计费的说法没有执行，原因资料中没有说明。
+
+Ai Klaar 12-31 对照四篇当天更新的官方帮助页后写，Enterprise 固定费率仍没有公开价目表，Plus、Pro、Business 的每日配额也都没有公布；它给欧洲企业的建议是在 1 月 13 日前查清已启用的 dot 数量并向客户经理问价，因为后台工作不计入日活（[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})）。
 
 计费按「已启用的 dot」计，而不是按活跃用户。工作区管理帮助页写明，已启用的 dot 指未暂停的 dot，「已启用 dot 的数量不同于活跃用户数量」；管理员暂停某个 dot 时停止计费、恢复后继续，删除个人 dot 时暂停计费，撤销成员的全部 dots 授权时也停止计费（[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})）。
 
@@ -114,15 +125,20 @@ Toolcolumn 的套餐对照 12-11 版写 Enterprise 在 2027-01-13 之前不收�
 
 12 月初的第三方对照对开放范围的更新程度不一：OpenAssistant 12-02 复核后写 Plus、Pro、Business Standard、Business Premium 各含一个 dot，Enterprise 全面开放（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})）；AI Explained 12-03 核查后写 Dots 在支持地区随 Plus（美国每月 20 美元）推广，也随 Pro 与符合条件的工作区提供（[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})）；Top5Apps 12-04 版仍写 Dots 仅限 Pro（每月 100 美元起）与 Business Premium、不含欧盟与英国的 Pro 用户（[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；Engadget 12-08 的对照仍写欧洲不可用（[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})）。引用第三方对照的开放范围时须看其核查日期。
 
-推断：发布时 100 美元起的门槛与 OpenAI 自述的算力约束相符；两个月后降到 Plus，同时把 Enterprise 计费推迟到 2027 年，说明 OpenAI 在用量没有定价的情况下优先扩大用户面。用量写成「暂时延长」、每日上限写成「临时提高」且「将来可能下调」，意味着 Plus 用户实际能用多少仍可能收紧。12-08 以后的 dot 邮箱、外呼电话又先给 Pro、Business 或小范围用户，可能说明 OpenAI 仍把高档位当作新功能的首发层，Plus 拿到的是滞后一步的功能集。
+12 月下旬的资料从单个国家看门槛。一位英国作者的案头指南写，英国专业用户当时实际可用的是 Dots、Grok Bot、Muse、抢先体验中的 Manus Cue 和 Perplexity，Claude Duet 与新版 Gemini agent 都不含英国（[英国买家指南]({{< relref "/docs/industry/sources/community/2026-12-28-uk-buyers-guide" >}})）；台湾的 Allen 建议已订 ChatGPT Plus 的人直接开 dot，不必为助理功能多订一家，「三家做的事重疊很多」（[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})）。Tom's Guide 的英国作者用 dots 找省钱机会，提醒要把每月 19.99 英镑的 Plus 订阅费算进去，而 Muse 免费（[Dots 与 Muse 省钱实测]({{< relref "/docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100" >}})，省钱金额见[实际效果与可靠性]({{< relref "/docs/dots/analysis/reliability" >}})）。
+
+推断：发布时 100 美元起的门槛与 OpenAI 自述的算力约束相符；两个月后降到 Plus，同时把 Enterprise 计费推迟到 2027 年，说明 OpenAI 在用量没有定价的情况下优先扩大用户面。用量写成「暂时延长」、每日上限写成「临时提高」且「将来可能下调」，意味着 Plus 用户实际能用多少仍可能收紧。12-08 以后的 dot 邮箱、外呼电话又先给 Pro、Business 或小范围用户，可能说明 OpenAI 仍把高档位当作新功能的首发层；不过邮箱只隔一周就到了 Plus，Apple Watch 与 iPhone 插件则直接包含 Plus，滞后主要留在短信、会议这类功能上。
+
+推断：EPOGRAPH 预测 dot 的上限最终会并入共享额度，或者保持分开但被下调（[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})，作者观点）。官方两处都写了「目前」「临时」，12 月下旬触限的报告又集中出现，Plus 用户不宜把长时间任务的进度建立在当前额度上。
 
 ## 资料缺口
 
-- Plus、Pro、Business 各档在 dots 上的固定额度（截至 12-13 只知道 Pro 的每日上限高于 Plus），「临时提高」何时结束、之后如何计费；官方所写的 dot 自身每日上限与日本用户看到的 5 小时、每周共用额度为何不同。
+- Plus、Pro、Business 各档在 dots 上的固定额度（截至 12-31 只知道 Pro 的每日上限高于 Plus），「临时提高」何时结束、之后如何计费；官方所写的 dot 自身每日上限与日本用户看到的 5 小时、每周共用额度为何不同。
 - Plus 版与 Pro 版在模型、速度、功能上的差别（系统卡只说 Plus 主要由 GPT-6.2 Sol 驱动）。
 - Enterprise 固定费率的具体价格（目前只有一篇媒体资料给出单价）；11-18 计费推迟的原因。
 - Free、Go 何时开放；「受支持地区」的官方国家清单；各国 Plus 实际到达的日期。
-- dot 邮箱何时向 Plus 开放；外呼电话测试的套餐与地区范围。
+- 12-14 ChatGPT 与 Codex 额度合并的官方原文；触限后能否聊天为何与帮助页不符，12 月下旬每日上限是否下调过。
+- ChatGPT Wallet 12-31 暂停的原因与恢复时间；会议跟随何时给个人套餐；外呼电话测试的套餐与地区范围。
 - 更多 dots 和扩容的价格。
 
 ## 主要资料
@@ -133,3 +149,4 @@ Toolcolumn 的套餐对照 12-11 版写 Enterprise 在 2027-01-13 之前不收�
 - 2026-12-05 补充：[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（12-03 修订的案头对照：帮助中心仍称 Plus 逐步推出、价格区间、10 月社区对 Pro 门槛的反馈）。
 - 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（Plus 与 Pro 的每日上限、Enterprise 试用期计费）；[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})、[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})（12 月初的第三方开放范围核查）；[Top5Apps]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})（12-04 版仍写仅限 Pro）。
 - 2026-12-13 补充：[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})（12-13 版帮助中心：Plus 每日上限、Plus 排查、Enterprise 固定费率）；[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})（12-10 删去管理员预览期、计费启停）；[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[发布说明：dot 邮箱]({{< relref "/docs/dots/sources/official/2026-12-08-relnotes-email-your-dot" >}})、[dot 有了邮箱地址]({{< relref "/docs/dots/sources/media/2026-12-08-macrumors-dots-email-addresses" >}})（dot 邮箱的推出顺序）；[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})（外呼测试）；[Dots 进 Codex CLI]({{< relref "/docs/dots/sources/media/2026-12-09-dots-support-codex-cli" >}})（OpenAI 推文列出的欧洲国家）；[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})、[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})（Plus 用户的用量实测）；[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})、[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})、[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})（日本、韩国、台湾的到达情况）；[Brockman 谈 Dots 与 Muse]({{< relref "/docs/industry/sources/media/2026-12-08-brockman-dots-vs-free-muse" >}})（Brockman 谈 20 美元的价值）；[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})、[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})（12 月的横评与对照）；[六款智能体对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})（Business Premium 价格）。
+- 2027-01-01 补充：[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})（邮箱扩到 Plus）；[Apple Watch 帮助]({{< relref "/docs/dots/sources/official/2026-12-17-help-apple-watch" >}})、[发布说明：Apple Watch]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-apple-watch" >}})、[发布说明：iPhone 四插件]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-iphone-plugins" >}})、[发布说明：会议跟随]({{< relref "/docs/dots/sources/official/2026-12-22-relnotes-meeting-follow" >}})（Apple Watch、iPhone 插件、会议跟随的范围）；[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（Wallet 12-31 暂时不可用）；[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})（额度合并与触限）；[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})（欧洲开放与 Enterprise 计费核查）；[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})、[英国买家指南]({{< relref "/docs/industry/sources/community/2026-12-28-uk-buyers-guide" >}})、[Dots 与 Muse 省钱实测]({{< relref "/docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100" >}})（台湾、英国用户的门槛）。

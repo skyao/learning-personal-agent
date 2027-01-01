@@ -2,10 +2,10 @@
 title: "OpenAI Dots：模型"
 linkTitle: "模型"
 weight: 70
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  dots 发布时由 GPT-6 Astra 驱动，11 月加入 GPT-6.1 Terra；12-02 的系统卡称 Plus 版 dots 起初主要由 GPT-6.2 Sol 驱动。三种模型配置并存，选择规则和用户自选均未公开。
+  dots 发布时由 GPT-6 Astra 驱动，11 月加入 GPT-6.1 Terra；12-02 的系统卡称 Plus 版 dots 起初主要由 GPT-6.2 Sol 驱动。三种模型配置并存，选择规则和用户自选均未公开；12 月中旬有用户提到 dots 曾能用 GPT-6.3 Astra、12-18 停用，官方没有说明。
 ---
 
 ## 概要
@@ -15,7 +15,7 @@ description: >
 - 为 dots 所做的适配，资料中体现在运行框架（harness）、时间预算、dots 专用的确认和审查策略上，没有为 Personal Agent 单独训练模型的说法；系统卡写 dots「构建在现有的模型和智能体能力之上」。
 - 官方只有一句「你的 dot 可以针对工作的不同部分调用不同的模型」，没有公开选择规则；资料中没有用户自选模型的界面。
 - 有用户在开发者论坛报告自己的 dot 实际被分配到 GPT-6.1 Sol（低推理强度），怀疑是对 100 美元档的降级测试；这是单个用户的报告，没有官方回应。Plus 版由 Sol 驱动，使 Plus 与 Pro 是否用同一模型成为新的问题。
-- 截至 2026-12-13 的资料，官方没有再公布模型变化。12 月的第三方横评仍写 Astra 或 Astra 加 Terra，没有一篇提到 Sol；OpenAI 总裁 Brockman 12-08 在 Fortune 的大会上把 Dots 收费、Muse 免费的差别归因于 Dots「由一个强大得多的模型驱动」，没有点名模型。12-13 有用户提到 Codex 已可用 Astra 6.3，但「還不確定」Dots 是否换上。
+- 截至 2026-12-13 的资料，官方没有再公布模型变化。12 月的第三方横评仍写 Astra 或 Astra 加 Terra，没有一篇提到 Sol；OpenAI 总裁 Brockman 12-08 在 Fortune 的大会上把 Dots 收费、Muse 免费的差别归因于 Dots「由一个强大得多的模型驱动」，没有点名模型。12-13 有用户提到 Codex 已可用 Astra 6.3，但「還不確定」Dots 是否换上；据 EPOGRAPH，一位 X 用户 12-18 写 GPT-6.3 Astra 在 dots 中已停止工作。
 
 ## 从 GPT-6 Astra 到「模型家族」
 
@@ -62,6 +62,10 @@ Fortune 12-08 报道 Brockman 在 Brainstorm AI 大会上回应「Muse 免费」
 
 12-13 有台湾用户在横评中写，Codex 里已能用 Astra 6.3，但 Dots 一栏「還不確定是否換上 Astra 6.3」（[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）。资料中没有 OpenAI 关于 Astra 6.3 与 dots 的说法。
 
+12 月下旬多了一条相反方向的线索：EPOGRAPH 转述一位 X 用户，该用户让 dot 并行运行智能体约 10 小时后触到每日上限，又在 12-18 写道 GPT-6.3 Astra 在 dots 中已经停止工作；同文另一条 12-14 的用户帖称 dot 调用了顶级模型而 Codex 额度没有变化（[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})）。这暗示部分 Plus 用户的 dot 一度能调用 6.3，但都是专栏转述的用户帖，没有官方确认，也分不清是 dot 自身换了模型，还是它启动的任务用了该模型。
+
+第三方口径到 12 月底仍没有更新：Ai Klaar 12-31 核对官方帮助页后写 dots 使用 GPT-6 Astra 和 GPT-6.1 Terra，并重申 Enterprise 的模型控制和默认模型设置不适用于 dots（[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})）；VelocityCurve 12-19 更新版仍写「GPT-6 Astra」（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。两者都没有提到 GPT-6.2 Sol。
+
 ## 资料缺口
 
 - 不同模型的分工规则：Astra、Terra、Sol 三者谁负责主对话、谁负责长任务，Pro 是否也改用 Sol。
@@ -69,7 +73,7 @@ Fortune 12-08 报道 Brockman 在 Brainstorm AI 大会上回应「Muse 免费」
 - 语音通话使用的模型。
 - OpenAI 对论坛帖中 GPT-6.1 Sol 报告的回应。
 - 驱动 dots 的 Codex 框架开源一说的官方出处。
-- Astra 6.3 发布后 dots 是否改用（截至 12-13 只有用户「還不確定」的说法）。
+- Astra 6.3 发布后 dots 是否改用（截至 12-31 只有用户「還不確定」和一条称 12-18 停用的转述）。
 - 12-09 官方称小范围测试的外呼电话（dot 代用户给商家打电话）用什么语音模型。
 - Terra 加入的日期：官方条目为 11-04，Think Facility 转引的 OpenAI 页面为 11-03。
 
@@ -79,3 +83,4 @@ Fortune 12-08 报道 Brockman 在 Brainstorm AI 大会上回应「Muse 免费」
 - 社区：[rabbitdaisuke 论坛帖]({{< relref "/docs/dots/sources/community/2026-10-16-rabbitdaisuke-dots-model-ab-test" >}})（GPT-6.1 Sol 报告）。
 - 2026-12 补充：[Plus 系统卡]({{< relref "/docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card" >}})（Plus 系统卡：GPT-6.2 Sol）；[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})（「扩展了驱动它们的模型系列」）；[最佳个人智能体对照]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})（第三方的模型口径）。
 - 2026-12 增量：[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})（安全文档：主 dot 对话与委派任务的模型控制）；[Brockman 谈 Dots 与 Muse]({{< relref "/docs/industry/sources/media/2026-12-08-brockman-dots-vs-free-muse" >}})（Brockman：「强大得多的模型」）；[奥特曼dot纪录遭表格证伪]({{< relref "/docs/dots/sources/media/2026-12-06-thinkfacility-altman-dot-641" >}})（Terra 自 11-03 起）；[三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}})、[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})、[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[Dots 进 Codex CLI]({{< relref "/docs/dots/sources/media/2026-12-09-dots-support-codex-cli" >}})（12 月第三方口径）；[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})（Astra 6.3 是否换上）。
+- 2027-01-01 补充：[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})（GPT-6.3 Astra 在 dots 中停用的用户说法）；[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})（12-31 的第三方口径）。

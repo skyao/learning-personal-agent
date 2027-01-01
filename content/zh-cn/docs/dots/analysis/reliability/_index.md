@@ -2,10 +2,10 @@
 title: "OpenAI Dots：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  早期评测分歧大，社交平台好感最低；11 月起的第三方基准（micro1、PlaceBench、AIMultiple、PersonalAgentEval）和 12 月日本几项同题实测把 dots 排在前列或同列。问题集中在网站拦截、浏览器登录、确认过多，以及状态与结果不一致、出问题不主动告知。
+  早期评测分歧大，社交平台好感最低；11 月起的第三方基准（micro1、PlaceBench、AIMultiple、PersonalAgentEval）和 12 月日本几项同题实测把 dots 排在前列或同列。问题集中在网站拦截、浏览器登录、确认过多，以及状态与结果不一致、出问题不主动告知。12 月下旬的长测里，XDA 认为它不如 Duet 主动，t3n 两周的社媒运营称结果参差，Tom's Guide 的省钱测试与 Muse 大致持平。
 ---
 
 ## 概要
@@ -16,6 +16,7 @@ description: >
 - 做不好的：网站拦截和浏览器故障（亚马逊、淘宝、机票网站、求职网站；a16z 测试中亚马逊结账全部被挡）；浏览器登录验证码；非 Gmail 邮箱和自定义 MCP 等非标准集成；设计和视频等创意输出；没有基于位置的触发。
 - 状态与结果不一致是反复出现的问题：dot 在证据出现前就宣布成功，计划任务没有送达却标为「已完成」；11 月的实测中又出现一次批准被当作整串邮件许可、给已付款客户发催款信的情况。
 - 12 月的资料（截至 2026-12-13）延续这一格局：PersonalAgentEval 的 PII 55.9，与 Claude Duet 并列，低于 Instinct 的 60.5；日本两项同收件箱实测中 dots 约 1–2 分钟内主动通知急件，是唯一指出出差目的地展馆当天全馆休馆的产品；Bloomberg 近一个月实测称它「最适合通用场景」，但「并不总是在出问题时主动告诉你」；Engadget 称 Duet 与 Dot 都是「半成品」，CNET 买菜实测的 Dots 方案最便宜却缺了不少东西。
+- 12 月下旬（截至 12-31）的实测偏混合：XDA 一个多月后选 Duet 作主力助理；t3n 让 Dots 运营两个社媒频道两周，称远不能替代社媒经理；Tom's Guide 的三项省钱任务互有胜负；英国 Plus 用户的五项小任务全部完成且能核对的结果都正确。
 - 新出现的抱怨是确认过多：日本实测者约 3 小时审批约 10 次，有横评转述早期用户订一次接驳车要按三次同意，PCWorld 作者觉得 dot 回邮件前反复确认「谨慎得过了头」。
 - 官方自己也提醒 dot「可能出错，包括在遵循你的指令时」，「运行完成本身并不确认」结果已实现；12-02 官方称 dot「更快、更可靠」，没有给数字。
 
@@ -125,10 +126,28 @@ echo.ls 的作者只让 dot 留意几个数学问题的新进展，12-04 16:00 d
 
 前者是有用户独立验证的个案；后者是高管的宣称，截至 12-06 没有可核查的材料，且码表已列更高的 646 词（无法判断与 Altman 发帖的先后）。两者都只说明 dot 能在长时间运行中自主尝试数学搜索，不代表一般任务的可靠性。
 
+## 12 月下旬的长测与个人实测
+
+| 测试方 | 时间与条件 | Dots 的结果 | 资料 |
+| --- | --- | --- | --- |
+| XDA（Mahnoor Faisal） | 12-30 发布，与 Claude Duet 并用一个多月 | 主动消息少（通常每两三天一次），但多有具体理由；选简报会时段的建议与 Duet 相同，没有像 Duet 那样起草回信和备提问；结论是 ChatGPT 仍是首选聊天机器人，Duet 是首选助手 | [XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}}) |
+| t3n（Florian Zandt） | 12-29 发布，约两周，按事先定好的图文语言为两个社媒频道产出内容 | 导语称结果参差；正文开头写「用 Dots 还远远不能让社交媒体经理被自动化掉」，有些领域「连基础工作都做不到」。付费墙后的内容没有收到，失败的具体环节不明 | [t3n：Dots 运营社媒两周]({{< relref "/docs/dots/sources/media/2026-12-29-t3n-dots-social-media-test" >}}) |
+| Tom's Guide（David Crookes） | 12-28 发布，英国，与 Muse 同题三项省钱任务 | 账单：Dots 找到每月省 14 英镑的宽带方案，Muse 给出砍价依据省 17 英镑，并提醒作者取消 70 英镑的杂志续订；Switch 2：Dots 省 35 英镑（多找到一个 5 英镑的邮件订阅优惠），Muse 省 30 英镑；48 件杂货：Dots 91.20 英镑、换自有品牌后 84.95 英镑，Muse 106.11 英镑，部分因为 Muse 选了更大规格。作者认为两者「大致持平」 | [Dots 与 Muse 省钱实测]({{< relref "/docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100" >}}) |
+| my2cents.ai（Fabio Douek） | 12-15 至 12-16，英国 Plus，五项任务 | 75 秒做出一页研究 PDF，9 篇文章中 7 篇的标题与日期核对无误、2 篇日期无法核对；表单经批准提交；改密码拒绝并交还；用户电脑上的摘要正确，并指出笔记里写错的星期 | [英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}}) |
+| Allen | 12-16，台湾 Plus，收件箱三题（对 Duet）、研究三题（对 Muse），没有三家同跑的题 | 14 封信列全 14 行并核对期限；发现同内容的信四天前已寄过；部门尾牙预算约 2 分钟完成（Muse 约 4 分钟），两边加总都正确；支架比较三款都连到同一个购物网站 | [Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}}) |
+| 软银工程师（辻拓真） | 12-23 发布，三个智能体共用 Slack 约一个月 | 被形容为「一本正经，严格遵守约定好的规则」，分到技术调查、开发与核对；一次早间简报写了旧的预约时间，查邮件后自己更正 | [三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}}) |
+
+Tom's Guide 文末的合计（Dots 每月 133.64 英镑、Muse 32.36 英镑）不宜引用：杂货差价每月 84.64 英镑在 Dots 一侧加、在 Muse 一侧减，计了两次，每六个月一次的续订和游戏机的一次性差价也算成了每月节省（资料页收录说明记载），比较时应看逐项金额。
+
+可核查性仍有缺口。my2cents.ai 作者发现，在自己的 Mac 上完成的任务没有出现在活动记录里；暂停期间到期的任务是否运行过，dot 自己也答不上来（[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})）。EPOGRAPH 编辑部与 GitHub、论坛上的用户则遇到触限后连聊天也停掉，与帮助页不符（[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})）。code-tw 12-25 的综述提到 Dots 漏掉编辑要求暂缓工作的紧急邮件、未经确认寄信，没有注明各案例出处，且仍写不能用手机创建 dot（10-09 起已可以），本页只记录，不作依据（[繁中 Dots 评测]({{< relref "/docs/dots/sources/community/2026-12-25-code-tw-dots-review" >}})）。
+
+推断：个人测试里任务边界清楚、结果可核对的项目（查资料、做表、读本机文件）dots 几乎都做对；评价转差的是没有明确终点的长期工作，即主动发现该做什么（XDA）和持续产出合格内容（t3n）。这与 11 月基准测的多是前一类任务有关，基准名次不能直接推到长期使用。
+
 ## 资料缺口
 
 - 系统性的任务完成率、出错率（按套餐、任务类型、时间）；现有基准都在 20–150 题量级。
 - 数周以上的计划任务稳定性；电脑关机时计划任务的表现。
+- t3n 两周社媒实测的正文（付费墙，只有开头）：哪些基础工作失败。
 - Windows、移动端、Slack、短信的独立实测。
 - Plus 与 Pro 各档的效果对比（Plus 主要由 GPT-6.2 Sol 驱动）。
 - OpenAI 对计划任务状态、Slack 延迟、模型降级等报告的回应；「更快、更可靠」的数据。
@@ -148,3 +167,4 @@ echo.ls 的作者只让 dot 留意几个数学问题的新进展，12-04 16:00 d
 - 2026-12-05 补充：[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})（转引 Enterpret 截至 11-29 的声量、口碑与虚假完成投诉）。
 - 2026-12-13 补充：[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（PersonalAgentEval）；[Muse 与 Dots 买菜实测]({{< relref "/docs/industry/sources/media/2026-11-25-cnet-muse-dots-groceries" >}})（CNET 买菜）；[Dots 与 Muse 实测]({{< relref "/docs/industry/sources/media/2026-12-04-lifehacker-dots-vs-muse" >}})（Lifehacker）；[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})（创始人实测）；[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})（Engadget）；[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（Bloomberg 一月实测）；[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})（朝鲜 Biz）；[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})（PC Watch 急件）；[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（日本中小企业实测）；[Dot 业务改进实测]({{< relref "/docs/dots/sources/community/2026-12-09-dots-plus-business-improvement" >}})（业务改进实测）；[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})、[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})（Plus 新手实测）；[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})（两周并用）；[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})（转述 Claire Vo、无官方完成率）；[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})（Dotmail 实测）；[Dot 自主发现编码新纪录]({{< relref "/docs/dots/sources/community/2026-12-04-dot-made-discovery-without-asking" >}})、[奥特曼dot纪录遭表格证伪]({{< relref "/docs/dots/sources/media/2026-12-06-thinkfacility-altman-dot-641" >}})（编码纪录与 Altman 的 641）；[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})（未实测的对照）；[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})（运行完成不等于结果）。
 - 2026-12-14 补充：[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})（三款同题购物）。
+- 2027-01-01 补充：[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})（与 Duet 一个多月的对照）；[t3n：Dots 运营社媒两周]({{< relref "/docs/dots/sources/media/2026-12-29-t3n-dots-social-media-test" >}})（两周社媒运营，只有开头）；[Dots 与 Muse 省钱实测]({{< relref "/docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100" >}})（省钱同题）；[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})、[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})（Plus 个人实测）；[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})（三智能体共用 Slack）；[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})（触限）；[繁中 Dots 评测]({{< relref "/docs/dots/sources/community/2026-12-25-code-tw-dots-review" >}})（二手综述，不作依据）。

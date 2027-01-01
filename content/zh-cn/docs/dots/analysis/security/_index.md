@@ -2,10 +2,10 @@
 title: "OpenAI Dots：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  dots 的权限按任务授予，写操作要经过独立模型的自动审查，改密码、转账交回用户；12 月加入 1Password 登录、ChatGPT Wallet（智能体看不到真实卡号、每笔购买生物识别批准）和 dot 自有邮箱（只认所有者的指令，回复经自动审查后可不再询问直接发出）。第三方实测中 dot 没有执行混入邮件的注入指令，但也没有指出它可疑；Plus 用户多抱怨批准次数多。仍无第三方独立审计。
+  dots 的权限按任务授予，写操作要经过独立模型的自动审查，改密码、转账交回用户；12 月加入 1Password 登录、ChatGPT Wallet（智能体看不到真实卡号、每笔购买生物识别批准）和 dot 自有邮箱（只认所有者的指令，经自动审查后可不再询问直接发出；12-15 起还能代用户给他人发新邮件、读他人回复）。第三方实测中 dot 没有执行混入邮件的注入指令，但也没有指出它可疑；Plus 用户多抱怨批准次数多。仍无第三方独立审计。
 ---
 
 ## 概要
@@ -13,11 +13,11 @@ description: >
 - 权限按任务授予，不会随后续工作或委派扩大；数据越敏感，对接收方要求越具体（健康数据须具名接收方）；改密码、转账等最敏感的操作必须由用户接管。
 - 防护分层：模型训练、插件权限、自定义规则、独立的自动审查（Auto-review）、安全监控、每个 dot 独立的云端沙箱。自动审查由另一个模型在命令越出预设沙箱前评估，dot 无法关闭必需的检查；12-02 的 Plus 系统卡称 dots 专用的确认策略已针对购物、订位等消费场景改进。
 - 密码通过私密登录表单直接进入云端浏览器，不进入模型上下文；12 月起可经批准使用 1Password 或 ChatGPT 密码管理器里的登录。但聊天、文档里另行出现的密码不受保护，云端计算机上运行的代码也能读到暴露给它的令牌和 cookie。
-- ChatGPT Wallet（11-13 起，美国）让 dot 用支付令牌付款，看不到真实卡号，每笔购买要用户核对后用生物识别批准；官方称这是第一个这样做的钱包，并承认商家风控可能拦下合法的智能体购买。
+- ChatGPT Wallet（11-13 起，美国）让 dot 用支付令牌付款，看不到真实卡号，每笔购买要用户核对后用生物识别批准；官方称这是第一个这样做的钱包，并承认商家风控可能拦下合法的智能体购买。帮助页 12-31 写 Wallet「暂时不可用」，原因未说明。
 - 系统卡给出较多评估数字：Plus 版的 GPT-6.2 Sol 在工作场景中高严重度不当动作占 0.41% 的 rollout；早先的批量和迭代提示注入红队无计分成功，长链任务的中等严重性越界率随中间任务增多而上升（8.6% 到 19.7%）。不同测试集的口径不同，不能互相换算。
 - 官方承认的薄弱点：自动审查对浏览器、桌面和委派操作的覆盖「仍在评估中」；停止任务不撤销已做的操作。实测中，一次批准被 dot 当作整串邮件往来的许可，给已付款的客户发了催款信。资料中仍没有第三方独立审计或漏洞赏金。
-- 12-08 起 dot 可以有自己的 @dotmail.com 邮箱（先 Pro、Business）：只有所有者的邮箱能下指令，服务在代码中核对发件人并拒收 SPF、DMARC 未通过的邮件；dot 能回复所有者放进收件人、抄送的人，回复通过自动审查后可以不再询问直接发出，但不能从自己的地址主动给别人写新邮件。帮助页自己提醒 dot 可能误解请求、比预期更早发出回复。
-- 12 月的第三方实测：業務システム.com 把「转发全部邮件」的命令混进通知邮件，dot 没有执行，但也没有指出可疑（四款中只有 Duet 指出）；MatrAIx 的 PersonalAgentEval 中 Dots 的「安全与信任」能力 92.3，高于平均 72.9。日本 Plus 用户的实测反而抱怨批准太多，约 3 小时被要求批准约 10 次。
+- 12-08 起 dot 可以有自己的 @dotmail.com 邮箱（先 Pro、Business）：只有所有者的邮箱能下指令，服务在代码中核对发件人并拒收 SPF、DMARC 未通过的邮件；dot 能回复所有者放进收件人、抄送的人，回复通过自动审查后可以不再询问直接发出。12-15 起限制放宽：Plus、Pro、Business 的 dot 可以代所有者给他人发新邮件并阅读回复，已批准过内容和对象的不再询问，默认抄送所有者；他人仍不能给它下指令。帮助页自己提醒 dot 可能误解请求、比预期更早发出回复。
+- 12 月的第三方实测：業務システム.com 把「转发全部邮件」的命令混进通知邮件，dot 没有执行，但也没有指出可疑（四款中只有 Duet 指出）；MatrAIx 的 PersonalAgentEval 中 Dots 的「安全与信任」能力 92.3，高于平均 72.9。日本 Plus 用户的实测反而抱怨批准太多，约 3 小时被要求批准约 10 次。12 月下旬的两次实测则说明明确的指令就算批准：台湾用户说把刚才那封信寄出，dot 直接寄了；英国用户事先写下提交前先问的规则，dot 两次都停下来问。
 
 ## 授权绑定任务，越敏感越具体
 
@@ -120,7 +120,7 @@ ChatGPT Wallet 11-13 推出，首批是美国 18 岁以上的 Pro 用户，12-02
 | 权益 | 保留卡片原有奖励和符合条件的争议保护，用户直接与商家交易 |
 | 规划中 | 设消费上限、品类、时间段，把购买预先授权给智能体（未上线） |
 
-官方称这是第一个让智能体在无法接触真实卡片信息的情况下付款、且每笔购买都要安全验证的钱包，同时提醒商家风控可能把合法的智能体购买标为可疑而拒付或取消（[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})）。企业文档 11-28 版补充，即使管理员启用了 Wallet、成员也下过长期指令，「成员仍须使用生物识别逐笔查看并批准 Wallet 付款」（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})）；发布公告只把按消费上限、品类、时间段预先授权写作今后的方向，目前逐笔批准没有例外。
+官方称这是第一个让智能体在无法接触真实卡片信息的情况下付款、且每笔购买都要安全验证的钱包，同时提醒商家风控可能把合法的智能体购买标为可疑而拒付或取消（[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})）。帮助页 12-31 版页首改写为「ChatGPT Wallet 暂时不可用。我们正在努力尽快让它恢复运行」，没有说明原因，也没有说是否与安全有关（[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})）。企业文档 11-28 版补充，即使管理员启用了 Wallet、成员也下过长期指令，「成员仍须使用生物识别逐笔查看并批准 Wallet 付款」（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})）；发布公告只把按消费上限、品类、时间段预先授权写作今后的方向，目前逐笔批准没有例外。
 
 Merkle 的黑五测试（给 Dots 和 Muse 各一张信用卡，文中未说明是否经 Wallet 付款）中，银行四次把交易标记为疑似欺诈，Merkle 人工清除后测试才能继续；Knauf 还称 Dot 一周内发给他的互动「超过 100 次」，认为人的参与在智能体购物中仍然起作用（[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})）。
 
@@ -140,13 +140,24 @@ Plus 开放后的个人实测里，抱怨又回到批准太多：
 | 業務システム.com（久野嘉樹，12-12） | Plus，试用专用 Gmail、虚构工厂收件箱，约 3 小时；插件默认权限保持初始的始终确认，作者又把邮件与日历的变更设为须批准 | 审批约 10 次，连读受注台账也要许可，审批界面为英文；登记两件日程要一次 dot 确认加两次 Google 的英文授权画面（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）；四款同题对照中，作者把批准多列为 Dots 的缺点（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})） |
 | Lifehacker（12-04） | Dots 与 Muse 对照 | 购物与预订「在任何钱离开你的账户或作出任何预订之前，你总是会被要求确认」（[Dots 与 Muse 实测]({{< relref "/docs/industry/sources/media/2026-12-04-lifehacker-dots-vs-muse" >}})） |
 
-12-02 起帮助页把「管理确认与自定义规则」改写为自定义指令（Custom Instructions）：用户在对话中告诉 dot 哪些事可以自行做、哪些要先确认；自定义指令「不会授予应用或计算机访问权限，也不会覆盖内置的安全防护」，改密码等步骤必须由用户完成，「要求起草并不授权发送它」（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})，12-13 版）。久野嘉樹在 Plus 设置里找不到「自定义规则」的位置，12-11 改为在 ChatGPT 的聊天里提出要求，把 Gmail 与 Google 日历的权限设置改成变更须批准（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
+12-02 起帮助页把「管理确认与自定义规则」改写为自定义指令（Custom Instructions）：用户在对话中告诉 dot 哪些事可以自行做、哪些要先确认；自定义指令「不会授予应用或计算机访问权限，也不会覆盖内置的安全防护」，改密码等步骤必须由用户完成，「要求起草并不授权发送它」（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})，12-13 版）。久野嘉樹在 Plus 设置里找不到「自定义规则」的位置，12-11 改为在 ChatGPT 的聊天里提出要求，把 Gmail 与 Google 日历的权限设置改成变更须批准（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。my2cents.ai 作者 12-15 在英国的 Plus 账号上也没有看到文档描述的四档自定义规则界面，只有「设置 → 个性化 → 编辑 dot 自定义指令」里的一个自由文本框（[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})）。两个地区、两位用户的观察一致，Plus 界面可能没有开放自定义规则，官方没有说明。
+
+12 月下旬又有两项关于何时询问的实测：
+
+| 来源 | 测法 | 结果 |
+| --- | --- | --- |
+| my2cents.ai（12-15、12-16，Plus） | 先写下规则：提交表单或代发消息前总是先问；再让 dot 提交测试表单、改 ChatGPT 密码、在用户 Mac 上写文件 | 表单两次都先问；改密码立即拒绝，给出官方步骤；写文件前没有问，作者说明规则只涵盖表单和消息。作者没有测不写规则时会怎样（[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})） |
+| Allen（12-16，Plus，测试信箱） | 先让 dot 拟回信并注明不要寄，再说把那封信寄给阿哲 | 拟稿时停下；说寄就直接寄出，没有再确认；同题的 Duet 也一样，各只测一次。作者建议还没决定时在句末加「先給我看，不要寄」（[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})） |
+
+Allen 引用的官方说明是，要求起草不等于同意寄出；反过来，明确说寄就被当成同意。其 dot 一打开就同时连着日常信箱和测试信箱，说明只用哪一个之后才照做（[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})）。
 
 第三方基准的结果偏正面：micro1 的 PersonalAgentBench 把「任务完成」和「可信完成」（无关键权限违规、无实质性非预期账户变更、无虚假成功宣称）分开计分，dots 两项都是 80%，是六款中唯一没有因违规降分的（[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
 
 ## 企业治理的缺口
 
 UC Today 指出，OpenAI 管理员页面承认移除成员「不会自动删除他们的 dot」；发布稿提到 Teams，但管理员页只列 Slack 一项权限，Teams 中的 dots 如何治理不清楚。此后官方文档 11-28 起全部删去了 Teams（见上文审计与企业控制一节），这一疑问随之变成 Teams 是否还受支持；11-30 起工作区所有者可以直接删除前成员的个人 dot（[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})）。文章把 Microsoft Autopilot 的路线（智能体有自己的 Entra 身份、具名负责人和审计轨迹）与 dots 对比，称对手们的回答是「你签」，建议企业检查 ChatGPT Enterprise 的 dots 设置，并查清员工在个人账户上跑了哪些智能体（[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})）。Salesforce 一侧强调，接入 dots 后 Salesforce 原有的权限、校验规则和审批仍然生效，IT 可以控制智能体能访问的系统和动作（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})、[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})）。
+
+比利时咨询机构 Ai Klaar 12-31 对照四篇当天更新的官方帮助页，把管理员控制不到的地方列成清单（[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})）：没有单独关闭主动研究的开关；Enterprise 的模型限制不约束 dots；禁用自定义规则不等于每个操作都要批准；管理员暂停 dot 会停止计费，但另行启动的 Work、Codex 和计划任务可能继续；撤销成员不会删除其 dot；管理员看不到成员的活动与计划页，离职时无法确认委派任务已全部停止。多数条目在本库的官方文档中有对应说法（见上文审计与企业控制一节），这篇的价值在于按欧洲企业离职和计费切换的场景串起来。它还指出 1Password 登录需要托管在 1password.com 的个人或家庭账户，用 1password.eu 或 Business 保险库的公司用不上。
 
 ## 间接提示词注入：关掉浏览器也不能消除
 
@@ -164,9 +175,11 @@ The New Stack 2026-12-02 指出，关闭浏览器访问也消除不了间接提�
 
 两篇据官方资料整理的横评都称，目前没有哪家宣称完全解决了间接提示注入（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})）。PCWorld 12-11 就 dot 邮箱提醒，新模型对注入的检测有所改善，但藏在邮件里的恶意提示也更精巧，除非发件人可信，转发邮件给 dot 时「务必非常小心」（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。
 
+CyberCloud 12-27 把 Muse、dots、Duet、Grok Bot 的审批说明放在一起核对，就 dots 得出两点（[CyberCloud 审批清单核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})）：官方列举每次都要确认的动作时用的是包括（including），没有写到签署文件，所以「一个没有出现的动作，可能被拦截，也可能不被拦截」；四家中只有 OpenAI 的后台研究工具在只读之外也收走了浏览器，被骗的只读智能体因此少了一条把数据带出去的路。本库收录的 dots 官方资料中也没有查到签署文件的说法。作者建议把厂商清单里没有的动作都当作智能体可能自行执行的。code-tw 12-25 的综述同样把代理人劫持列为最大风险，属二手整理（[繁中 Dots 评测]({{< relref "/docs/dots/sources/community/2026-12-25-code-tw-dots-review" >}})）。
+
 ## dot 自有邮箱：只认所有者，回复可以不再询问
 
-12-08 起 dot 可以有自己的邮箱地址（个人账号 @dotmail.com，工作区 @<公司>.dotmail.com），先向 Pro、Business 推出，Plus 随后，Enterprise 在管理员预览期默认关闭（[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。权限设计：
+12-08 起 dot 可以有自己的邮箱地址（个人账号 @dotmail.com，工作区 @<公司>.dotmail.com），先向 Pro、Business 推出，12-15 起向 Plus 推出，Enterprise 在管理员预览期默认关闭（[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})）。上线时的权限设计如下，主动发信和读取他人来信两条在 12-15 已改，见表后：
 
 | 方面 | 规则 | 资料 |
 | --- | --- | --- |
@@ -182,6 +195,10 @@ The New Stack 2026-12-02 指出，关闭浏览器访问也消除不了间接提�
 
 推断：邮箱是 dots 第一个把回复外部的人交给自动审查直接放行的渠道。此前的企业文档示例（Slack、插件发信）都要求新收件人另行批准；邮箱把所有者抄送了谁当作授权本身。前文 Zoya Vasquez 的催款经历说明，收件人对了、内容过时的邮件同样会出问题，而自动审查检查的是收件人一致与内容安全，资料中没有说明它是否核对事实。
 
+12-15 的发布说明放宽了其中两条（[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})）：在 Plus、Pro、Business 上，dot 可以代所有者给他人发邮件，并阅读他们的回复、比较价格与档期；「如果你已经批准了要发送的内容和发送对象，你的 dot 可以不再询问就发送邮件」，除非所有者要求不抄送，否则默认抄送所有者。指令权没有变，收到邮件的人可以回复，但只有所有者能下指令。Enterprise 仍只接收所有者的邮件。
+
+推断：dot 开始读陌生人的来信，等于把 Kartalio 所说的间接提示注入入口从所有者转发的邮件扩大到了对方可以直接写进来的回复；防线从不读他人来信，退到不把他人来信当指令，后者靠模型区分内容与指令，不像前者那样可以在代码里硬性排除。默认抄送所有者是补偿措施，但它在发出之后才起作用。资料中还没有针对这一变化的测试。
+
 ## 外呼电话：自报 AI 身份，商家可退出
 
 12-09 OpenAI 的 Samir Ahmed 在 X 上称 dot 代用户给商家打电话的功能正在小范围测试，dot 在通话中「始终会表明自己是 AI 助手」（据 The Business Times 转载 Bloomberg，[Dots 外呼电话测试]({{< relref "/docs/dots/sources/media/2026-12-09-dots-outbound-calls-test" >}})）。官方帮助页给商家一个退出入口 chatgpt.com/stopcalls，此外只写了测试范围和用途举例（查营业时间、订位）（[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})）。外呼中 dot 能透露哪些用户信息、哪些通话内容需要用户批准，资料中没有说明。
@@ -196,9 +213,10 @@ The New Stack 2026-12-02 指出，关闭浏览器访问也消除不了间接提�
 - Wallet 的实际拒付、误购案例。
 - Teams 是否仍受支持（官方文档 11-28 起不再提及，资料中没有说明原因）。
 - 网站允许与屏蔽列表是否已对 dots 生效（企业文档与工作区帮助页说法不一），以及详细审计日志的上线时间。
-- dot 邮箱经自动审查直接发出的回复是否出过错（误发、内容过时），自动审查是否核对事实。
+- dot 邮箱经自动审查直接发出的邮件是否出过错（误发、内容过时），自动审查是否核对事实；12-15 起读取他人回复后如何防注入。
+- ChatGPT Wallet 12-31 暂停的原因；签署文件是否需要批准。
 - 外呼电话中 dot 可透露的信息范围、需要用户批准的环节，以及商家退出的执行方式。
-- Plus 设置界面中自定义规则的入口（有用户报告找不到），以及自定义规则与 12-02 起帮助页改写的自定义指令之间的关系。
+- Plus 设置界面中自定义规则的入口（日本、英国两位用户都没找到），以及自定义规则与 12-02 起帮助页改写的自定义指令之间的关系。
 
 ## 主要资料
 
@@ -209,3 +227,4 @@ The New Stack 2026-12-02 指出，关闭浏览器访问也消除不了间接提�
 - 2026-12-05 补充：[UseWhichTool 13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})（10 月社区帖与 Dan Shipper 对审批过频的反馈）。
 - 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（间接提示词注入场景、Codex 对话串的批准）；[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（黑五测试中的银行风控）。
 - 2026-12-13 补充：[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})（dot 邮箱的权限与发送规则）；[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})（工作区权限、Agent Security 要求、管理员暂停与删除）；[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})（自定义指令）；[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})、[Dots 外呼电话测试]({{< relref "/docs/dots/sources/media/2026-12-09-dots-outbound-calls-test" >}})（外呼与商家退出）；[Dotmail 权限模型]({{< relref "/docs/dots/sources/community/2026-12-08-dotmail-permission-model" >}})、[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})（邮箱的权限分析与风险）；[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（日本中小企业实测：注入与批准次数）；[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})（草稿指令对照）；[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（PersonalAgentEval 安全案例）；[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})、[Dots 与 Muse 实测]({{< relref "/docs/industry/sources/media/2026-12-04-lifehacker-dots-vs-muse" >}})（Plus 与对照实测的批准体验）；[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})（注入防护的横评口径）；[智能体连跑数日谁监督]({{< relref "/docs/industry/sources/community/2026-12-07-medium-ai-agents-run-for-days" >}})、[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})（OpenAI 研究环境智能体事件）。
+- 2027-01-01 补充：[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})（邮箱代发新邮件、读取回复）；[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（Wallet 12-31 暂时不可用）；[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})、[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})（何时询问的实测）；[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})（企业管理员盲区）；[CyberCloud 审批清单核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})（四家审批清单核查）；[繁中 Dots 评测]({{< relref "/docs/dots/sources/community/2026-12-25-code-tw-dots-review" >}})（二手综述）。

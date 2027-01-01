@@ -2,10 +2,10 @@
 title: "OpenAI Dots：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  每个 dot 有一台 OpenAI 托管的持久云端计算机（Linux + Chrome），可选连接用户的一台或多台电脑，并能把任务委派给 Codex 和 ChatGPT Work；2026-12-02 开放给 Plus 后形态未变。官方仍未公开规格、并发和超时，12 月有用户实测到 Kata 轻量虚拟机、9 个 CPU、9.7 GiB 内存、仅 20 GB 的 /workspace 可写。
+  每个 dot 有一台 OpenAI 托管的持久云端计算机（Linux + Chrome），可选连接用户的一台或多台电脑，并能把任务委派给 Codex 和 ChatGPT Work；2026-12-02 开放给 Plus 后形态未变。官方仍未公开规格、并发和超时，12 月有用户实测到 Kata 轻量虚拟机、9 个 CPU、9.7 GiB 内存、仅 20 GB 的 /workspace 可写，软银工程师 12-23 的观测与之相同。
 ---
 
 ## 概要
@@ -13,10 +13,10 @@ description: >
 - 每个 dot「住在云端」，有自己的计算机和浏览器，建立在与 ChatGPT Work 相同的云端计算机基础设施上；用户设备关机时工作可以继续。2026-12-02 的 Plus 系统卡沿用同一描述：每个 dot 有自己的云端计算机和浏览器，在 dots 运行框架（harness）中运行，常把工作委派给子智能体。
 - 执行路径有三条：dot 自己的云端计算机、可选连接的用户电脑、委派给 Work 和 Codex 的任务；另有不占用计算机、只读的后台研究智能体。社区实测确认这些路径可以并行。Learn 文档 11-28 起从一次只能连一台电脑改为可连多台，每个线程一次用一台。已连接电脑离线时 dot 无法在上面作业，PC Watch 12 月实测电脑重新联网后也不会自动补做。
 - 云端计算机是持久的：会话之间保留快照，文件和浏览器登录状态可以保留；删除或重置 dot 会删除这台计算机。
-- 独立安全研究者 Cyera 的检查显示，环境是 Debian 13 桌面，容器位于 Kata 虚拟机边界内并叠加 bubblewrap 沙箱，出站流量经代理。Qiita 作者 12-03 的实测与此大体吻合，并给出规格：可见 9 个 CPU、9.7 GiB 内存，只有 20 GB 的 /workspace 可写；虚拟机保持运行，每次执行重建容器。这些细节都没有官方确认。
+- 独立安全研究者 Cyera 的检查显示，环境是 Debian 13 桌面，容器位于 Kata 虚拟机边界内并叠加 bubblewrap 沙箱，出站流量经代理。Qiita 作者 12-03 的实测与此大体吻合，并给出规格：可见 9 个 CPU、9.7 GiB 内存，只有 20 GB 的 /workspace 可写；虚拟机保持运行，每次执行重建容器。软银工程师 12-23 列出的规格（Debian 13、9 核、9.7 GiB）与之一致。这些细节都没有官方确认。
 - 云端环境无法满足需要 Docker、VPN、公司设备或内部服务器的任务，官方和实测都建议这类任务改用已连接的电脑。企业工作区里，云端浏览器、云端网络访问、云端计算机使用三项开关同时作用于 dots 和 Work Cloud；把更广的网络策略用于 dot 云端任务仍在开发中。
 - 12 月的新变化在可见性和覆盖面上：用户可以在对话里实时跟看 dot 操作网站；OpenAI 称在与网站方合作，让没有插件的网站也能被云端计算机使用。
-- 官方没有公开计算机规格、并发上限和单任务时长；用量是暂时提高的额度，截至 2026-12-13 各套餐的固定额度仍未公布。Plus 用户实测，dot 启动的 Work、Codex 任务与 dot 共用同一份 5 小时与每周额度。
+- 官方没有公开计算机规格、并发上限和单任务时长；用量是暂时提高的额度，截至 2026-12-31 各套餐的固定额度仍未公布。Plus 用户的实测说法不一：一位日本用户看到 dot 与 Work、Codex 共用 5 小时与每周额度；据 EPOGRAPH 引帮助页，dot 自己做的工作目前不扣与 Codex 共享的额度，但有单独的每日上限。
 - 12-09 TestingCatalog 据 Codex 开源仓库的提交报道，Codex CLI 的开发中版本出现了 Dots 支持，藏在默认关闭的功能标志后；OpenAI 没有宣布。
 
 ## 每个 dot 一台持久的云端计算机
@@ -39,6 +39,8 @@ Qiita 作者 hisashi-ito 12-03 发表的三产品技术比较，在 dot 的云�
 | 启动方式 | 虚拟机保持运行，每次执行重建容器 | 持续运行，每数小时更换一次 | 每条消息启动，约 3 秒后开始执行 |
 
 （据 [三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}})，三者口径不同：有的是作者观测，有的是作者引用他人的解析。）
+
+软银工程师辻拓真在约一个月的并用后列出三款的云电脑（截至 12-23）：dots 为 Debian 13、9 核、9.7 GiB 内存，Muse 为 Ubuntu 24.04、1.5 核、6 GiB，Pickle 为 2 核、1.5 GiB（[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})）。dots 的数字与 Qiita 作者完全相同，Muse 的内存则与上表的 7.7 GiB 不同。两次独立观测相隔约三周而结果一致，说明这可能是 dots 的固定配置，仍不是官方规格。文中说 Muse 的云电脑时常停止、两条接收路径一起中断，没有报告 dots 有同样问题。
 
 这组数字与此前的资料有出入，并列如下：Cyera 10-14 的检查写主目录和工作区可写并持久（[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})），Qiita 作者观测到只有 /workspace 可写；有用户报告云端只有 8G 存储空间（[靖轩：深度体验 11 天]({{< relref "/docs/industry/sources/community/2026-10-10-jingxuan-dots-11-days" >}})），Qiita 作者观测到的可写磁盘是 20 GB。三者检查的时间不同，环境可能调整过，也可能是观测方法不同，资料无法判断。
 
@@ -77,7 +79,7 @@ PC Watch 12-11 的实测补上了电脑离线时的行为：dot 能通过电脑�
 
 ## 成本与限制
 
-官方的用量口径是：与 dot 的对话不计入 ChatGPT 使用限额，dot 在 Work 或 Codex 中启动的任务照常计入；发布稿称发布后第一个月有延长额度（[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})），帮助中心 11-30 版删去了首月延长的说法，12-02 版改为 Plus 的每日工作量上限暂时提高、将来可能下调，达到上限后不能在其他线程启动新任务（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。業務システム.com 的作者在 Plus 上观察到，dot 启动的 ChatGPT Work、Codex 作业与 dot 从同一份额度中扣除，ChatGPT 的使用状况里分 5 小时与每周两档；做完报价、台账、外协调查等六件事后，两档分别剩 98% 和 96%（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。价格与额度的完整说明见[开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}})。官方资料没有给出云端计算机的并发数、单任务超时或算力配额。
+官方的用量口径是：与 dot 的对话不计入 ChatGPT 使用限额，dot 在 Work 或 Codex 中启动的任务照常计入；发布稿称发布后第一个月有延长额度（[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})），帮助中心 11-30 版删去了首月延长的说法，12-02 版改为 Plus 的每日工作量上限暂时提高、将来可能下调，达到上限后不能在其他线程启动新任务（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。業務システム.com 的作者在 Plus 上观察到，dot 启动的 ChatGPT Work、Codex 作业与 dot 从同一份额度中扣除，ChatGPT 的使用状况里分 5 小时与每周两档；做完报价、台账、外协调查等六件事后，两档分别剩 98% 和 96%（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。EPOGRAPH 12-29 的专栏则引帮助页称，dot 承担的工作「目前不会扣减」12-14 合并后的 ChatGPT 与 Codex 共享额度，只有它在 ChatGPT 或 Codex 里启动的任务才计入；dot 自己的每日上限用完后会整个停下，编辑部的 dot 停了约两小时（[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})）。价格与额度的完整说明见[开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}})。官方资料没有给出云端计算机的并发数、单任务超时或算力配额。
 
 响应速度方面有一例实测：Slide Factory 在 Slack 中 16:24 发出的请求 17:13 才被接到，17:15 收到回答（[Slide Factory 第一天]({{< relref "/docs/dots/sources/community/2026-10-03-slidefactory-dots-first-day" >}})）。《纽约时报》两周实测中，dot 的网页浏览器不断出故障，批量投递求职申请的任务卡住（[NYT 五个杀手级任务]({{< relref "/docs/industry/sources/media/2026-10-25-nyt-five-killer-tasks" >}})）。
 
@@ -111,12 +113,13 @@ Plus 开放后的用户实测与官方描述一致。業務システム.com 的�
 
 12 月的横评基本都把每个 dot 一台云端电脑作为与 Muse、Duet、Grok Bot 的共同点，差别在入口、主动性和费用（[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})）；这些对照没有测量运行环境本身，规格只引用上文的用户实测。社区观点中，Vaul Labs 作者指出 Dot 的所有工作都在一段长对话里，不能直接找更专门的智能体，多件事并行时只能请它记着，对比 Grok Bot 的专家 Bot 编排（[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。
 
-每个账户的 dot 数量仍是一个：社区资料称 Pro、Business、Enterprise 每人一个 dot，印度用户的实测也写「每个符合条件的账号可以设置一个」（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})）；Offhand 的对照引 dot 页面「以后会有更多 dot」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。TestingCatalog 报道的 Codex CLI 开发代码中出现了浏览「个人与共享的 Dots」和企业账号的团队 Dots 的界面（[Dots 进 Codex CLI]({{< relref "/docs/dots/sources/media/2026-12-09-dots-support-codex-cli" >}})），说明多个 dot 的形态已在代码中出现，但 OpenAI 没有宣布。帮助中心 12-13 版写明，删除 dot 不会自动生成替代品（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。
+每个账户的 dot 数量仍是一个：社区资料称 Pro、Business、Enterprise 每人一个 dot，印度用户的实测也写「每个符合条件的账号可以设置一个」（[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})、[Dots 与 Tasks 实测]({{< relref "/docs/industry/sources/community/2026-11-24-dots-vs-gemini-tasks-real-world-test" >}})）；Offhand 的对照引 dot 页面「以后会有更多 dot」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。TestingCatalog 报道的 Codex CLI 开发代码中出现了浏览「个人与共享的 Dots」和企业账号的团队 Dots 的界面（[Dots 进 Codex CLI]({{< relref "/docs/dots/sources/media/2026-12-09-dots-support-codex-cli" >}})），说明多个 dot 的形态已在代码中出现，但 OpenAI 没有宣布。帮助中心 12-13 版写明，删除 dot 不会自动生成替代品（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）；但 my2cents.ai 作者删除自己的 dot 后不久，账户上出现了一个没有名字、不是作者设置的新 dot，作者用它继续测试（[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})），与帮助页的说法不符，是单次报告。同一作者在 dot 工作时打开它的云端浏览器，观看的 16 秒里只显示正在唤醒浏览器，看不出页面是用哪个工具抓取的（[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})）。
 
 ## 资料缺口
 
 - 云端计算机规格的官方说明：Qiita 作者观测到 9 个 CPU、9.7 GiB 内存、20 GB 可写磁盘，与此前用户报告的 8G 存储不一致；单任务最长时间、并发上限、虚拟机闲置多久停机、停机后 /workspace 是否保留，都没有资料；Plus 与 Pro 是否有差别。
 - Kata 虚拟机、bubblewrap 等隔离细节的官方确认。
+- 删除 dot 后是否会自动出现新的 dot（帮助页说不会，一位用户遇到了）。
 - 多个 dot 并存时环境如何共享或隔离：目前每个账户只有一个主 dot，Codex CLI 开发代码中出现了共享 Dots 和团队 Dots。
 - 已连接电脑离线期间到期的本地任务如何处理：PC Watch 只测到联网后不自动补做，没有测定时任务。
 - 桌面应用是否支持 Linux（Reddit 用户连接的是 Linux 电脑，官方未说明）。
@@ -130,3 +133,4 @@ Plus 开放后的用户实测与官方描述一致。業務システム.com 的�
 - 社区：[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})（环境与隔离的技术细节）；[Reddit：拿棍子戳 Dots]({{< relref "/docs/dots/sources/community/2026-10-01-reddit-poking-dots-with-sticks" >}})（执行路径与并行）；[Slide Factory 第一天]({{< relref "/docs/dots/sources/community/2026-10-03-slidefactory-dots-first-day" >}})（云端环境的限制）。
 - 2026-12 补充：[Plus 系统卡]({{< relref "/docs/dots/sources/official/2026-12-02-expanding-dots-to-chatgpt-plus-system-card" >}})（Plus 版运行框架）；[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})（本地访问边界）；[九日定时任务实测]({{< relref "/docs/industry/sources/community/2026-11-16-aimultiple-always-on-agents-nine-day" >}})（与 Grok Bot 的环境对照）；[BI 三智能体实测]({{< relref "/docs/industry/sources/media/2026-10-22-muse-dot-instinct-test-business-insider" >}})（浏览器登录的摩擦）。
 - 2026-12-13 补充：[三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}})（云端环境的实测规格）；[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})、[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})（12-08 与 12-10 版：云端计算机三项开关、网络策略仍在开发、按操作系统定向时本地访问不可用）；[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})（12-13 版：本地访问、Codex 云端任务、重置即删除）；[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})（电脑离线时的行为、接续 Work 会话）；[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})（多台电脑）；[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})（持久状态与共用额度）；[Dots 进 Codex CLI]({{< relref "/docs/dots/sources/media/2026-12-09-dots-support-codex-cli" >}})（Codex CLI 中的 Dots）；[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})（敏感信息交还浏览器控制）。
+- 2027-01-01 补充：[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})（三款云电脑规格的第二次观测）；[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})（与共享额度的关系）；[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})（删除后出现新 dot、云端浏览器观察）。

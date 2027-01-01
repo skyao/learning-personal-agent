@@ -2,18 +2,19 @@
 title: "OpenAI Dots：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  dot 内置在 ChatGPT 中，入口有 ChatGPT 移动与桌面应用、桌面浏览器、Slack、短信测试版、自己的 @dotmail.com 邮箱（12-08 起，先 Pro 与 Business）和 iOS 小组件，可在 ChatGPT 或 CarPlay 里通话。官方文档 11-28 起不再列 Teams。12-09 起 OpenAI 在小范围测试 dot 代用户给商家打电话。
+  dot 内置在 ChatGPT 中，入口有 ChatGPT 移动与桌面应用、桌面浏览器、Slack、短信测试版、自己的 @dotmail.com 邮箱（12-08 起 Pro 与 Business，12-15 起 Plus，可代用户给他人发信）、iOS 小组件和 Apple Watch（12-17 起），可在 ChatGPT 或 CarPlay 里通话。官方文档 11-28 起不再列 Teams。12-09 起 OpenAI 在小范围测试 dot 代用户给商家打电话。
 ---
 
 ## 概要
 
-- dot 内置在 ChatGPT 中，没有独立 App。截至 2026-12-13 的官方文档，入口是 ChatGPT 移动应用、桌面应用、桌面浏览器（不支持移动端网页），以及 Slack、短信（iMessage / RCS）、dot 自己的邮箱、iOS 小组件和快捷指令；移动端新界面给 dot 一个底部标签页。官方文档在 2026-11-28 收集时已删去 Microsoft Teams，原因没有说明，第三方对照至 12 月仍把 Teams 列为渠道。
+- dot 内置在 ChatGPT 中，没有独立 App。截至 2026-12-31 的官方资料，入口是 ChatGPT 移动应用、桌面应用、桌面浏览器（不支持移动端网页），以及 Slack、短信（iMessage / RCS）、dot 自己的邮箱、iOS 小组件和快捷指令，12-17 起还有 Apple Watch 应用；移动端新界面给 dot 一个底部标签页。官方文档在 2026-11-28 收集时已删去 Microsoft Teams，原因没有说明，第三方对照至 12 月仍把 Teams 列为渠道。
 - 切换渠道不重置记忆，但各渠道的可见对话互不镜像；把私人信息带到共享频道前会先征求所有者同意。
 - 短信是测试版，截至 2026-12-13 的帮助中心写明面向美国、加拿大、墨西哥的有限数量 Pro 用户，Plus、Business、Enterprise 不可用；经第三方服务商 Linq 收发，即使用 iMessage 或 RCS 也不是端到端加密。
-- 2026-12-08 起 dot 可以有自己的邮箱（个人账号 @dotmail.com，工作区账号为工作区子域名），先向全球 Pro 与 Business 推出，Plus 随后，Enterprise 预览期默认关闭。只有所有者能用邮件给 dot 下任务；dot 通过自动审查后可不经确认回复所有者放进收件人、抄送栏的人，包括工作区外的人，但不能用自己的地址给别人新写邮件。
+- 2026-12-08 起 dot 可以有自己的邮箱（个人账号 @dotmail.com，工作区账号为工作区子域名），先向全球 Pro 与 Business 推出，12-15 起扩到 Plus，Enterprise 预览期默认关闭。只有所有者能用邮件给 dot 下任务；dot 通过自动审查后可不经确认回复所有者放进收件人、抄送栏的人，包括工作区外的人。12-15 起规则放宽：在 Plus、Pro、Business 上，dot 可以从自己的地址给他人发邮件并阅读回复，内容与对象已批准过的可不再询问，默认抄送所有者；此前的版本不允许。
+- 2026-12-22 起 dot 可以跟随会议并转写：用用户电脑的音频，不以参会者身份加入，会中可私下给它发消息。只在 macOS 桌面应用，面向 Business 与 Enterprise。
 - 用户可以在 ChatGPT 或 Apple CarPlay 里给 dot 打电话，dot 仍不能主动给用户打。2026-12-09 前后，OpenAI 帮助页与负责 Dots 的员工都说正在小范围测试让 dot 代用户给商家打电话，商家可登记退出；12-10 的韩国实测写 Dots 还不能拨外部号码。
 - 在 Slack 中，dot 可以用所有者的账户行事，也可以有自己的 Slack 身份；只有所有者能指挥它。需要批准的动作不在短信或 Slack 里完成，而是发链接回到 ChatGPT 审阅。
 - Codex CLI 的公开代码提交中出现了在终端里与 Dot 对话的开发中功能（默认关闭），官方尚未宣布。
@@ -28,7 +29,7 @@ description: >
 
 媒体对没有独立 App 这一点看法不一。Wired 记者表示「更喜欢独立应用」，但认为手机小组件是不错的折中（[Wired 全面实测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）；甲子光年写「OpenAI的Dots则藏在ChatGPT中」，与 Muse、Today 的独立 App 对照（[甲子光年]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。Engadget 12-08 的对照指出，Dot 可以经 ChatGPT 移动应用和短信对话，也能打电话，而 Duet 要下载独立应用（[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})）。
 
-推断：OpenAI 选择把 dot 放进已有的 ChatGPT 应用和办公协作工具，而不是另起一个 App，入口依赖 ChatGPT 的既有用户和企业办公场景。12-08 之前，短信是唯一不必打开 ChatGPT 或 Slack 的渠道，且范围最窄；邮箱上线后，Pro 与 Business 用户多了一个覆盖面更广的同类入口。
+推断：OpenAI 选择把 dot 放进已有的 ChatGPT 应用和办公协作工具，而不是另起一个 App，入口依赖 ChatGPT 的既有用户和企业办公场景。12-08 之前，短信是唯一不必打开 ChatGPT 或 Slack 的渠道，且范围最窄；邮箱上线后，付费用户多了一个覆盖面更广的同类入口（12-15 起含 Plus）。
 
 ## 短信：Pro 测试版，美加墨，经 Linq 收发
 
@@ -57,25 +58,27 @@ TechCrunch 12-02 写范围是美国、加拿大、墨西哥的部分 Pro 用户�
 
 社区实测中，Claire Vo 的 Slack 回复任务里 Dot 能理解她的偏好，Muse 因未连接 Slack 无法参与这项任务（[ChatPRD 九项任务]({{< relref "/docs/industry/sources/community/2026-10-29-chatprd-four-agents-nine-tasks" >}})）。
 
+软银工程师辻拓真把 dots、Muse、Pickle 放进同一个个人 Slack 工作区用了约一个月，给出 dots 的接入优势：标准 Slack 联动就能以 dot 自己的名义发帖、加表情并实时响应，Muse 与 Pickle 的标准连接只能以用户名义发帖，要另建 Slack 应用。作者还让 dot 查看目标频道里没有提及它的新消息。三个智能体在共享频道互相补充，一次改约之后曾重复提醒，后来约定简报更正归 dot、日历更新归 Pickle、携带物品提醒归 Muse（[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})）。这是所有者本人设定的协作，与官方只有所有者能指挥 dot 的规则不冲突；其他智能体的发帖在什么条件下会影响 dot，文中没有说明。
+
 ## 身份：Slack 身份、短信号码与 @dotmail.com 邮箱
 
 管理员指南区分了 Slack 的两种接入方式：通过插件使用成员自己的 Slack 账户，此时 dot 没有自己的身份；或者给 dot 一个自己的 Slack 身份，它的帖子对对话中的人可见。关闭 dot 的 Slack 身份不会移除它通过成员账户获得的访问，两者要分别检查（[管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}})）。帮助中心写明 dot 的默认标识「是 @yourname-dot」，取名后变为 @yourname-agentname（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）；Cyera 的分析认为这种 handle 让 dot 在设计上更像同事（[Cyera]({{< relref "/docs/dots/sources/community/2026-10-14-cyera-dots-double-edged-sword" >}})）。
 
 短信渠道里 dot 有一个可以发短信的号码：帮助中心写明不能拨打 dot 的电话号码，「只能给你的 dot 的电话号码发短信」，Learn 文档也提到设置后会收到 dot 的联系人卡片（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})、[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})）。这个号码是每个 dot 独有还是 Linq 的共用号码，资料没有说明。
 
-邮箱方面，帮助中心原先写明上线时不能给 dot 独立邮箱地址，2026-12-13 收集的版本删去了这句，改写为 dot 自己的邮箱说明（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}}) 资料页收录说明记载）。12-02 官方预告「很快」dot 会有自己的邮箱地址（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})），12-08 上线，细节见下一节。11-05 收集的隐私常见问题已写到 dot「有了自己的电子邮件或 Slack 账户」时的情形（[隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}})），当时与帮助中心的说法不一致，邮箱上线后两者才对上。企业预览中的「专职 dots」有自己的身份、凭证和 IT 配置的硬件（[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})）。行业资料把公开身份（自己的邮箱、电话、钱包、电脑）归给 Manus Cue 等产品（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[智能体身份两种模型]({{< relref "/docs/industry/sources/community/2026-12-11-sfeir-agent-identity-cue" >}})）；dot 有了邮箱后，仍只对所有者负责，不能用自己的地址主动联系他人。
+邮箱方面，帮助中心原先写明上线时不能给 dot 独立邮箱地址，2026-12-13 收集的版本删去了这句，改写为 dot 自己的邮箱说明（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}}) 资料页收录说明记载）。12-02 官方预告「很快」dot 会有自己的邮箱地址（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})），12-08 上线，细节见下一节。11-05 收集的隐私常见问题已写到 dot「有了自己的电子邮件或 Slack 账户」时的情形（[隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}})），当时与帮助中心的说法不一致，邮箱上线后两者才对上。企业预览中的「专职 dots」有自己的身份、凭证和 IT 配置的硬件（[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})）。行业资料把公开身份（自己的邮箱、电话、钱包、电脑）归给 Manus Cue 等产品（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})、[智能体身份两种模型]({{< relref "/docs/industry/sources/community/2026-12-11-sfeir-agent-identity-cue" >}})）；dot 有了邮箱后，仍只对所有者负责；12-15 起在 Plus、Pro、Business 上可以代所有者主动联系他人。
 
 ## 自己的邮箱：12-08 起，只听所有者，可直接回复收件人与抄送
 
 | 项目 | 官方说法 | 资料 |
 | --- | --- | --- |
 | 上线 | 2026-12-08 发布说明：正向全球 Pro 和 Business 推出；Enterprise 预览期间默认关闭，管理员可在工作区设置中开启 | [发布说明：dot 邮箱]({{< relref "/docs/dots/sources/official/2026-12-08-relnotes-email-your-dot" >}}) |
-| Plus | 12-10 版帮助页：「即将登陆 ChatGPT Plus」；12-13 版开始使用帮助页：先 Pro 与 Business、然后 Plus | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}}) |
+| Plus | 12-10 版帮助页：「即将登陆 ChatGPT Plus」；12-15 发布说明：「我们正在向 ChatGPT Plus 推出 dot 的邮箱功能」 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}}) |
 | 地址 | 个人账号 name@dotmail.com，工作区账号 name@工作区.dotmail.com（Business 通常带四位随机数字，所有者可缩短一次）；Enterprise 按工作邮箱分配；用户名设置后不能改 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}}) |
 | 设置 | 在聊天中让 dot 设置，或在网页、桌面端 dot 资料的自定义 > 联系信息 > 邮箱处设置；手机上只能在聊天中设置 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}}) |
 | 谁能下任务 | 只有拥有该 dot 的 ChatGPT 账号所用的邮箱；服务在把请求交给模型前检查发件人与邮件身份验证，未通过 SPF 与 DMARC 的邮件被拒收 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}}) |
-| 谁会收到回复 | 所有者及所有者放进收件人、抄送的人，包括工作区外的人；他人回复时 dot 不读取，也不把新抄送的人加进来；单独转发则只回复所有者 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}}) |
-| 主动发信 | 可以给所有者新写邮件通报进展，不能用自己的地址给别人新写邮件 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}}) |
+| 谁会收到回复（12-10 版帮助页） | 所有者及所有者放进收件人、抄送的人，包括工作区外的人；他人回复时 dot 不读取，也不把新抄送的人加进来；单独转发则只回复所有者 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}}) |
+| 主动发信 | 12-15 前：可以给所有者新写邮件，不能用自己的地址给别人新写。12-15 起：Plus、Pro、Business 上可代所有者给他人发邮件、阅读回复、比较价格与档期；已批准过内容和对象的可以不再询问；默认抄送所有者。Enterprise 仍只接收所有者的邮件 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})、[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}}) |
 | 发件身份 | 邮件默认带一行说明发件方是 ChatGPT 中的 AI 助手，不可编辑，欧盟境内一直保留 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}}) |
 | 限制 | 每个 dot 有发送上限（数字未公布）；团队 dot、已归档 dot、只在电脑上运行的 dot 没有邮箱；使用 EKM 的工作区预览期内不能开启 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}}) |
 
@@ -91,7 +94,9 @@ TechCrunch 12-02 写范围是美国、加拿大、墨西哥的部分 Pro 用户�
 - 業務システム.com 作者写 Dotmail 12 月 9 日开始提供（官方与 MacRumors 写 12-08），他的 Plus 账号到 12 月 12 日还建不了，建议不敢连接真实收件箱的公司先从转发邮件开始（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
 - 12-03 的 FreshSynapse 两篇对照写在邮箱上线前，仍称专用邮箱地址「即将推出」或「仍在筹备中」（[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})、[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})）。
 
-推断：邮箱把所有者转交、dot 回复的路径做成了默认可直接发送，审查交给自动审查而不是所有者；与短信、Slack 相比，这是 dot 第一次能在所有者不逐条批准的情况下给工作区外的人发消息。官方用只能回复、不能主动新写和只认所有者发件地址两条规则收住范围。
+推断：邮箱把所有者转交、dot 回复的路径做成了默认可直接发送，审查交给自动审查而不是所有者；与短信、Slack 相比，这是 dot 第一次能在所有者不逐条批准的情况下给工作区外的人发消息。官方起初用只能回复、不能主动新写和只认所有者发件地址两条规则收住范围，12-15 放开了第一条，只剩指令权一条。
+
+12-15 的发布说明举的例子是让 dot 给几家本地场所发邮件，看哪些能承办团队晚餐；收到邮件的人都可以回复，「但只有你能给它下指令」（[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})）。本库收录的邮箱帮助页和企业安全文档早于这次更新，仍写 dot 不读他人回复、不能给他人新写邮件，与发布说明不一致处以 12-15 的说法为准。Ai Klaar 12-31 核对官方帮助页后也写，Plus、Pro、Business 的 dot 可以发起新线程、直接读取外部客户的回复，Enterprise 的外部回复要由所有者手动转发（[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})）。
 
 ## 语音通话：用户可以打，dot 给商家打电话在小范围测试
 
@@ -101,6 +106,10 @@ TechCrunch 12-02 写范围是美国、加拿大、墨西哥的部分 Pro 用户�
 
 使用反馈偏负面：Datawhale 的综述转引有用户称语音不如 GPT Live、有评测者称通话在测试中没有接通（[Datawhale 综述]({{< relref "/docs/industry/sources/community/2026-10-18-datawhale-personal-agent-overview" >}})）；一位用户对《中国新闻周刊》称，语音电话有时要反复尝试几分钟才能接通（[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})）。2026-11-04 官方称已让 dot 在通话中更快开口。OpenAssistant 12-02 复核后写，可以在 ChatGPT 应用里呼叫 dot，但它不会呼叫其他人，尚不能加入群发短信或会议（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})）。
 
+## 会议跟随：12-22 起，用电脑音频，不入会
+
+官方 12-02 预告的会议协助在 12-22 上线。「在所有人的许可下」，dot 可以跟随会议并转写；它使用用户电脑的音频，「不会以参会者身份加入会议」。会中用户可以私下给它发消息提问，它也可以主动提出处理用户刚承诺的事，例如备好一份定价审计草稿；停止录音后给出会议纪要和行动项清单，存入 ChatGPT Space。范围是全球符合条件的 Business 与 Enterprise 用户的 macOS 桌面应用，Enterprise 要管理员先启用（[发布说明：会议跟随]({{< relref "/docs/dots/sources/official/2026-12-22-relnotes-meeting-follow" >}})）。dot 不出现在参会名单里，其他人是否知情取决于用户是否征得许可，隐私影响见[隐私]({{< relref "/docs/dots/analysis/privacy" >}})。
+
 ## 不一致的说法
 
 - **移动网页**：发布稿称可「在桌面、网页和移动端的 ChatGPT 中」给 dots 发消息（[推出 dots]({{< relref "/docs/dots/sources/official/2026-09-29-introducing-dots" >}})）；Learn 文档与帮助中心都写明不支持移动端网页（[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})、[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。发布稿的「网页」是否只指桌面浏览器，资料没有澄清。
@@ -108,11 +117,14 @@ TechCrunch 12-02 写范围是美国、加拿大、墨西哥的部分 Pro 用户�
 - **邮箱的 Enterprise 范围**：官方发布说明写 Enterprise 预览期默认关闭、管理员可开启（[发布说明：dot 邮箱]({{< relref "/docs/dots/sources/official/2026-12-08-relnotes-email-your-dot" >}})）；MacRumors 转述的公告写「从今天起向 Pro、Business 和 Enterprise 用户提供」（[dot 有了邮箱地址]({{< relref "/docs/dots/sources/media/2026-12-08-macrumors-dots-email-addresses" >}})）。两者可能是同一件事的不同表述。
 - **他人能否回复 dot**：帮助页写 dot 不读取他人对线程的回复（[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})）；Kartalio 的评论写「供应商可以回复它」（[Dotmail 权限模型]({{< relref "/docs/dots/sources/community/2026-12-08-dotmail-permission-model" >}})），与官方规则不符。
 - **移动端新界面的开放方式**：官方 12-02 稿写更新后的移动端体验推给全部 Plus、Pro、Business（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）；Engadget 12-05 写改版只向 Pro 与 Plus 提供，要在设置中手动打开「New ChatGPT design」（[新版ChatGPT如何开启]({{< relref "/docs/dots/sources/media/2026-12-05-engadget-redesigned-chatgpt-app" >}})）。
-- **Teams**：发布稿和 11-05 收集的文档把 Microsoft Teams 列为渠道，2026-11-28 收集时「认识 dots」「给你的 dot 发消息」、任务与记忆文档、管理员指南和安全文档都已删去 Teams（[文档：认识 dots]({{< relref "/docs/dots/sources/official/2026-11-05-docs-meet-dots" >}})、[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})、[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})、[管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}})、[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}}) 资料页收录说明记载），OpenAI 没有说明原因。第三方对照至 12 月仍列 Teams（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})、[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})），多半沿用发布稿；UC Today 11-18 已指出管理员页只列 Slack 一项权限（[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})），The New Stack 12-02 转述的 Activity 视图范围也只有 ChatGPT、Slack 与短信（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。
+- **网页版有没有输入框**：一位日本作者 12-12 从浏览器打开 dot，只看到「在 ChatGPT 应用中继续」的提示，没有输入栏，切到桌面显示也一样（[三款智能体串联实验]({{< relref "/docs/industry/sources/community/2026-12-12-neko-three-agents-relay" >}})）；英国作者 12-15、台湾作者 12-16 都在网页版正常对话（[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})、[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})）。官方支持桌面浏览器、不支持移动端网页，前者是账号放量、浏览器识别还是其他原因，资料没有说明。
+- **Teams**：发布稿和 11-05 收集的文档把 Microsoft Teams 列为渠道，2026-11-28 收集时「认识 dots」「给你的 dot 发消息」、任务与记忆文档、管理员指南和安全文档都已删去 Teams（[文档：认识 dots]({{< relref "/docs/dots/sources/official/2026-11-05-docs-meet-dots" >}})、[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})、[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})、[管理员指南]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-admin-guide" >}})、[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}}) 资料页收录说明记载），OpenAI 没有说明原因。第三方对照至 12 月仍列 Teams（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})、[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})），多半沿用发布稿（12-28 的英国买家指南也仍列入，[英国买家指南]({{< relref "/docs/industry/sources/community/2026-12-28-uk-buyers-guide" >}})）；my2cents.ai 12-18 也注意到发布稿之后的文档都没有提 Teams（[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})）；UC Today 11-18 已指出管理员页只列 Slack 一项权限（[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})），The New Stack 12-02 转述的 Activity 视图范围也只有 ChatGPT、Slack 与短信（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。
 
 ## 移动端：dot 有了自己的标签页
 
 iOS 的专属入口在 10-12 那周加入：主屏幕小组件「Your dot」、快捷指令「Open your dot」（消息、听写、通话模式），可以分配给 iPhone 的操作按钮（[What's new：iOS 小组件]({{< relref "/docs/dots/sources/official/2026-10-12-docs-whats-new-ios-widgets" >}})）。11-19 起新的移动端界面开始推出，dot 在主屏幕底部有自己的标签页，首批面向 Pro 和少量 Plus 用户，不含 EEA、英国、瑞士、韩国（[发布说明：移动端新体验]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-new-mobile-experience" >}})）；12-02 官方称推给全部 Plus、Pro、Business 用户（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。The Verge 描述为 Home、Dots、Explore 三个标签（[dots 降价 80 美元]({{< relref "/docs/dots/sources/media/2026-12-02-the-verge-dots-plus-80-dollars" >}})）。Engadget 12-05 写改版正在更广泛发布，但只向 Pro 与 Plus 提供，要在设置菜单顶部手动打开「New ChatGPT design」；Dot 在主导航栏有自己的标签页，可以发消息、看它在做什么、回顾已完成的任务，常用功能（如 Dot 与 Codex）可以固定到底部栏（[新版ChatGPT如何开启]({{< relref "/docs/dots/sources/media/2026-12-05-engadget-redesigned-chatgpt-app" >}})）。
+
+12-17 起 Apple Watch 上新的 ChatGPT 应用可以看 dot 的消息、打字或听写回复、发起应用内语音通话，表盘上能放聊天、听写、通话的快捷方式；普通 ChatGPT 对话在手表上不可用（[发布说明：Apple Watch]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-apple-watch" >}})）。dot 的电话号码仍只用于短信，不能从手表拨打（[Apple Watch 帮助]({{< relref "/docs/dots/sources/official/2026-12-17-help-apple-watch" >}})）。条件与通知规则见[设备]({{< relref "/docs/dots/analysis/devices" >}})。
 
 12-02 官方列出的语音入口是在 ChatGPT 或 Apple CarPlay 里给 dot 打电话（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。Holiday Extras 的客户故事里，一位员工每天至少两小时与自己的 dot 语音对话，称双向语音是「颠覆性改变」（[Holiday Extras 客户故事]({{< relref "/docs/dots/sources/official/2026-11-16-holiday-extras-dots" >}})，客户自述）。Salesforce 稿提到 Slackbot 语音预计 2027 年初推给符合条件的工作区（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})）。
 
@@ -130,8 +142,9 @@ TestingCatalog 12-09 依据 OpenAI 公开仓库 openai/codex 的提交报道，C
 
 - 短信使用的号码是每个 dot 独有还是 Linq 的共用号码、号码的国别，以及测试名额的分配规则和扩大计划。
 - Teams 是否仍受支持：11-28 起官方文档不再提及，第三方对照仍列入；OpenAI 没有说明。
-- dot 邮箱向 Plus 开放的时间、每个 dot 的发送上限数字，以及 Enterprise 预览的结束时间（帮助页写「预览没有已确认的结束日期」，[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})）。
+- dot 邮箱代发新邮件后的帮助页细则（本库的帮助页早于 12-15）、每个 dot 的发送上限数字，以及 Enterprise 预览的结束时间（帮助页写「预览没有已确认的结束日期」，[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})）。
 - dot 给商家打电话的测试范围、地区、是否收费，以及是否会扩大；商家退出登记的效果。资料中没有外呼的一手实测。
+- 会议跟随的实测、支持的会议软件、录音与转写的保存期限，以及是否会给 Plus、Pro。
 - Codex CLI 中的 Dot 对话是否会正式推出。
 - WhatsApp、Telegram 等渠道有无计划；WhatsApp 只在「Enterprise 不支持」通过 iMessage、RCS 或 WhatsApp 进行手机消息传递一句中出现（[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})）。
 - 短信渠道、语音通话和 dot 邮箱的回复行为都缺少第三方系统性实测（PCWorld 只有作者有限测试）。
@@ -144,3 +157,4 @@ TestingCatalog 12-09 依据 OpenAI 公开仓库 openai/codex 的提交报道，C
 - 2026-12 补充：[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})（邮箱预告、CarPlay、移动端推出）；[What's new：iOS 小组件]({{< relref "/docs/dots/sources/official/2026-10-12-docs-whats-new-ios-widgets" >}})、[发布说明：移动端新体验]({{< relref "/docs/dots/sources/official/2026-11-19-relnotes-new-mobile-experience" >}})（iOS 小组件与移动端标签页）；[TC：Dots 登陆 Plus]({{< relref "/docs/dots/sources/media/2026-12-02-techcrunch-dots-plus" >}})（短信范围）；[UC Today 11-18]({{< relref "/docs/industry/sources/media/2026-11-18-uctoday-autopilot-vs-personal-agents" >}})（Teams 治理）。
 - 2026-12-05 补充：[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})（第三方对 Teams、通话、群聊的说法）；[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（Activity 视图覆盖的渠道）。
 - 2026-12-13 补充：[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[发布说明：dot 邮箱]({{< relref "/docs/dots/sources/official/2026-12-08-relnotes-email-your-dot" >}})（dot 邮箱规则与上线范围）；[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})、[Dots 外呼电话测试]({{< relref "/docs/dots/sources/media/2026-12-09-dots-outbound-calls-test" >}})（给商家打电话的测试）；[新版ChatGPT如何开启]({{< relref "/docs/dots/sources/media/2026-12-05-engadget-redesigned-chatgpt-app" >}})（移动端改版）；[Dots 进 Codex CLI]({{< relref "/docs/dots/sources/media/2026-12-09-dots-support-codex-cli" >}})（Codex CLI 迹象）；[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})、[Dotmail 权限模型]({{< relref "/docs/dots/sources/community/2026-12-08-dotmail-permission-model" >}})（邮箱的风险与评论）；[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})、[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})（Plus 实测中的渠道）；[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（对话界面）；[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})（韩国实测：无外呼）；[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})、[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})、[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})（重收后的邮箱、短信与 Slack 说法）。
+- 2027-01-01 补充：[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})（邮箱扩到 Plus、可代发新邮件）；[发布说明：会议跟随]({{< relref "/docs/dots/sources/official/2026-12-22-relnotes-meeting-follow" >}})（会议跟随）；[Apple Watch 帮助]({{< relref "/docs/dots/sources/official/2026-12-17-help-apple-watch" >}})、[发布说明：Apple Watch]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-apple-watch" >}})（Apple Watch）；[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})（各套餐邮箱差别）；[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})（三智能体共用 Slack）；[三款智能体串联实验]({{< relref "/docs/industry/sources/community/2026-12-12-neko-three-agents-relay" >}})、[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})、[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})（网页版入口）；[英国买家指南]({{< relref "/docs/industry/sources/community/2026-12-28-uk-buyers-guide" >}})（仍列 Teams）。

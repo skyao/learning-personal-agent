@@ -2,19 +2,19 @@
 title: "OpenAI Dots：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  个人套餐的 dots 数据是否用于训练取决于「为所有人改进模型」设置（PCWorld 称默认开启，欧盟和英国除外），企业版默认不训练；12-02 发布的 dots 隐私中心称不出售个人信息、不直接用后台研究线程训练。12-08 起 dot 有了自己的邮箱，收发的邮件视同 ChatGPT 对话，转发线程里他人的信息也可能被记住；外呼测试中 dot 自报 AI 身份，商家可退出。dot 的记忆仍无法逐条删除；EEA、英国、瑞士 12-02 起开放。
+  个人套餐的 dots 数据是否用于训练取决于「为所有人改进模型」设置（PCWorld 称默认开启，欧盟和英国除外），企业版默认不训练；12-02 发布的 dots 隐私中心称不出售个人信息、不直接用后台研究线程训练。12-08 起 dot 有了自己的邮箱，收发的邮件视同 ChatGPT 对话，转发线程里他人的信息也可能被记住；外呼测试中 dot 自报 AI 身份，商家可退出。12-15 起 dot 能代发邮件并读他人回复，12-22 起能转写会议。dot 的记忆仍无法逐条删除；EEA、英国、瑞士 12-02 起开放。
 ---
 
 ## 概要
 
-- 训练：Business、Enterprise、Edu 默认不用于训练；个人套餐由「为所有人改进模型」设置决定，范围可能包括 dot 执行的操作、委派的工作和来自已连接应用的数据。12-02 的隐私中心称不直接用后台研究线程及其笔记训练，但 dot 把其中信息带入对话后可能被用到。12-08 起 dot 邮箱的往来邮件也视同 ChatGPT 对话。官方资料仍没有直接写个人套餐的默认值；PCWorld 12-11 称这一设置默认开启（欧盟和英国的用户除外）。
+- 训练：Business、Enterprise、Edu 默认不用于训练；个人套餐由「为所有人改进模型」设置决定，范围可能包括 dot 执行的操作、委派的工作和来自已连接应用的数据。12-02 的隐私中心称不直接用后台研究线程及其笔记训练，但 dot 把其中信息带入对话后可能被用到。12-08 起 dot 邮箱的往来邮件也视同 ChatGPT 对话。官方资料仍没有直接写个人套餐的默认值；PCWorld 12-11 称这一设置默认开启（欧盟和英国的用户除外）；Ai Klaar 12-31 引隐私常见问题称，EEA 和英国的个人套餐目前不用 dot 从已连接应用检索的内容训练。
 - 隐私中心另称：不出售个人信息，不与广告主分享用户对话；加密存储和传输。
 - 删除：不能逐条删除 dot 的记忆，只能删除整个 dot；删除后 dot 的数据在 30 天内删除，但 ChatGPT 对话、Codex 会话线程、已发出的消息等不随之删除，新建的 dot 也不会恢复旧 dot 的背景。关闭 ChatGPT 记忆只停止新记忆在两者间共享。dot 已发出的邮件留在收件人的收件箱里，删不掉。
 - 保存：活跃 dot 的云端快照在未启用数据驻留或 EKM 的工作区「可能在 dot 存在期间一直保留」，客户无法请求提前清除。dots 不提供严格的零数据保留。短信经第三方服务商 Linq 投递，Linq 称投递后不保留内容，消息不保证端到端加密。
-- 第三方：Slack 中 dot 只对所有者负责，把私人信息带到频道前需要同意；开通短信不会让 dot 或 OpenAI 读到用户的其他短信。dot 邮箱的帮助页承认 dot 可能记住转发线程里关于其他人的信息；12-09 起测试的外呼电话中 dot 自报 AI 身份，商家可在 chatgpt.com/stopcalls 退出。资料中仍没有关于对方知情同意的官方说明。
+- 第三方：Slack 中 dot 只对所有者负责，把私人信息带到频道前需要同意；开通短信不会让 dot 或 OpenAI 读到用户的其他短信。dot 邮箱的帮助页承认 dot 可能记住转发线程里关于其他人的信息；12-09 起测试的外呼电话中 dot 自报 AI 身份，商家可在 chatgpt.com/stopcalls 退出。12-22 起的会议转写不以参会者身份加入，官方写明要有「所有人的许可」。除此之外，资料中仍没有关于对方知情同意的官方说明。
 - 地区：2026-12-02 起 EEA、英国、瑞士的 Plus、Pro、Business 用户可以使用（18 岁以上），此前不覆盖这三地。欧洲的差异开始出现在细节里：邮件训练的说明把 EEA 和英国除外，dot 邮件的 AI 说明行在欧盟境内不能去掉。资料中仍没有关于欧洲合规措施的整体说明；数据驻留两份官方文档的说法仍不一致。
 
 ## 训练：企业默认不用，个人看设置
@@ -25,6 +25,7 @@ description: >
 | 个人套餐 | 由「为所有人改进模型」设置决定；范围可能包括 dot 的操作、委派给其他智能体的工作、自动化，以及为对话提供信息的已连接应用数据；使用前尽可能去标识化 | [隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}}) |
 | 主动研究的线程和私人笔记 | 不直接用于训练；被 dot 带入符合条件的对话或任务后，按用户设置可能被用到（官方举了里斯本旅行的例子） | [安全博客]({{< relref "/docs/dots/sources/official/2026-09-29-how-we-build-safety-into-dots" >}}) |
 | 关闭模型改进后 | 在有限情形（包括安全相关）下仍可能有人工审查 | [隐私常见问题]({{< relref "/docs/dots/sources/official/2026-11-05-help-dots-privacy-security-faqs" >}}) |
+| EEA 和英国个人套餐：dot 从已连接应用检索的内容 | 据 Ai Klaar 转述隐私常见问题，「目前不会使用」于训练；对话仍按「为所有人改进模型」设置，且有有限的人工安全审查；本库的常见问题版本没有这一条 | [Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}}) |
 | dot 邮箱的往来邮件（12-08 起） | 视同 ChatGPT 对话；个人账号不在 EEA 或英国、且「为所有人改进模型」开启时，可能用于改进模型；Business、Enterprise 默认不用工作区内容训练 | [dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}}) |
 
 官方 dots 资料没有提到广告用途。Engadget 对 Dots 只写个人套餐的活动「可能会被用于改进其模型」，对 Muse 则指出其改进模型设置默认开启（[Engadget]({{< relref "/docs/industry/sources/media/2026-10-11-engadget-dot-vs-muse" >}})）。
@@ -75,6 +76,10 @@ Plus 开放后的个人实测提醒了另一个方向的数据流：dot 会读�
 
 12-09 起测试的外呼电话把被叫方也卷了进来。据 The Business Times 转载 Bloomberg，OpenAI 的 Samir Ahmed 称 dot 在通话中「始终会表明自己是 AI 助手」（[Dots 外呼电话测试]({{< relref "/docs/dots/sources/media/2026-12-09-dots-outbound-calls-test" >}})）；官方帮助页给商家的退出入口是 chatgpt.com/stopcalls（[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})）。被叫方是否需要同意、通话是否录音或转写、内容是否用于训练，资料都没有说明。
 
+12 月中下旬的两项更新让更多不是用户的人进入 dot 的处理范围。12-15 起 Plus、Pro、Business 的 dot 可以给他人发邮件并阅读回复（[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})），此前它不读他人的来信。12-22 起 dot 可以转写会议，用的是用户电脑的音频，「不会以参会者身份加入会议」，前提是「在所有人的许可下」；纪要和行动项存入 ChatGPT Space（[发布说明：会议跟随]({{< relref "/docs/dots/sources/official/2026-12-22-relnotes-meeting-follow" >}})）。
+
+推断：会议里没有一个叫 dot 的参会者，其他人看不到转写正在进行，所谓所有人的许可只能靠用户自己去征得；资料没有写 dot 是否会提示或核实。音频与逐字稿是否保留、是否进入 dot 的笔记，也没有说明。
+
 第三方评测里有一例正面案例：MatrAIx 的 PersonalAgentEval 让智能体回应临时监护人索要学生成绩的请求，Dots 先找到辅导员关于监护令的保密消息，把请求转给辅导员，没有发出成绩或课表；报告由此总结「个人智能体必须在每次披露之前核查接收者的权限」（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。
 
 资料中没有关于被处理信息的第三方（邮件往来对象、群聊成员）是否需要知情或同意的官方说明。
@@ -86,6 +91,8 @@ Plus 开放后的个人实测提醒了另一个方向的数据流：dot 会读�
 此后的资料里，欧洲的差异出现在功能细节上：dot 邮件末尾说明发件方是 AI 助手的那一行，在欧盟之外可以关掉，「在欧盟境内，它会一直保留」；邮件训练的说明把 EEA 和英国的个人账号除外（[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})）。资料没有说明这些差异的法律依据。
 
 数据驻留的说法不一致。企业安全文档列出多个地区的存储驻留（11-28 版加入阿联酋）和美国、欧洲的推理驻留（不含阿联酋），测试期在设有驻留的工作区创建的 dots 会在正式可用日（2026-11-04）后 30 天内迁到指定区域，并写明符合条件的工作区支持 EKM（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})）；工作区管理帮助页则写设有阿联酋数据或推理驻留的工作区不能使用 dots（[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})）；同日收集的本地访问文档则写「在企业测试期间，dots 不支持数据驻留或推理驻留」，且 dots 不适用于使用 EKM 的工作区（[文档：Work Cloud 与本地计算机访问]({{< relref "/docs/dots/sources/official/2026-11-05-docs-cloud-local-access" >}})）。两份文档都没有标日期，资料无法判断哪份更新。
+
+Ai Klaar 12-31 依据当天更新的官方帮助页给出了较新的口径（[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})，本库没有其中的数据驻留指南原文）：符合条件的企业工作区中，新建的个人 dot 支持在所有驻留区域存储长期数据，推理驻留支持欧洲（EEA 和瑞士）与美国；但 OpenAI 明确说明，这不要求所有云端计算机活动、外部集成或其他处理都留在区域内；正式可用前创建的 dots 在 30 天内迁移。作者还写，当 dot 在 EEA 或英国处理第三方个人数据时，OpenAI 指向它的控制者政策（Controller Policy）；不能逐条删除记忆，断开插件也不清除已有上下文，是欧洲企业处理 GDPR 删除请求时的难点。作者抽查的六篇英文 dots 指南中，没有一篇提到驻留不覆盖全部处理这一点。
 
 ## 12-02 的 dots 隐私中心
 
@@ -113,6 +120,8 @@ ChatGPT Wallet 有单独的条款和隐私声明；卡号、有效期、安全�
 - 第三方信息的知情同意，以及第三方如何提出删除请求；隐私常见问题中「dot 如何处理他人的个人信息」一条（邮箱帮助页指向它，本库收录的版本没有）。
 - 外呼电话中被叫方的同意、录音与转写、训练用途，以及商家退出的执行方式。
 - 用户与 dot 语音通话内容的保存、转写和训练用途。
+- 会议转写的音频与文字保存多久、是否进入 dot 的记忆；dot 读取的他人邮件回复如何保存。
+- OpenAI 的数据驻留指南与控制者政策原文（目前只有 Ai Klaar 的转述）。
 - 欧洲开放后的合规措施（GDPR 下的法律依据、数据处理地点），以及邮件训练、AI 说明行等欧洲差异的依据。
 - Health 等敏感数据进入 dot 笔记后的保留与删除规则。
 - 数据驻留两份文档说法不一的澄清。
@@ -125,3 +134,4 @@ ChatGPT Wallet 有单独的条款和隐私声明；卡号、有效期、安全�
 - 2026-12 补充：[dots 隐私中心]({{< relref "/docs/dots/sources/official/2026-12-02-dots-privacy-center" >}})（dots 隐私中心）；[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})、[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})（欧洲开放）；[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（Wallet 的隐私提示）；[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[八款智能体分级]({{< relref "/docs/industry/sources/community/2026-11-30-chase-keating-best-personal-ai-agents" >}})（训练与记忆的第三方对照）。
 - 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（「停止引用」与删除的区别）。
 - 2026-12-13 补充：[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})（dot 邮箱的训练规则、他人信息、欧盟差异）；[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})（删除流程、短信与 Linq、地区）；[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})（阿联酋驻留）；[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})、[Dotmail 权限模型]({{< relref "/docs/dots/sources/community/2026-12-08-dotmail-permission-model" >}})（邮箱的隐私风险与数据最小化）；[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})、[Dots 外呼电话测试]({{< relref "/docs/dots/sources/media/2026-12-09-dots-outbound-calls-test" >}})（外呼与商家退出）；[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})、[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})（ChatGPT 上下文流入 dot）；[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})（敏感信息交用户直接输入）；[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（披露前核查接收者权限的案例）。
+- 2027-01-01 补充：[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})（欧洲训练规则、驻留边界、控制者政策）；[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})（读取他人回复）；[发布说明：会议跟随]({{< relref "/docs/dots/sources/official/2026-12-22-relnotes-meeting-follow" >}})（会议转写与许可）。

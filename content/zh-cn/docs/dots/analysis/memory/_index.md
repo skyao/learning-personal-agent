@@ -2,8 +2,8 @@
 title: "OpenAI Dots：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   dot 的上下文分为当前任务、ChatGPT 记忆和 dot 自己的笔记三层，会主动从已连接应用形成记忆；11 月起可设自定义指令，可用 Health、Finances 插件的信息；用户仍不能逐条查看或删除 dot 的记忆，第三方横评普遍把这一点列为短板。12 月的 Plus 实测显示，新建的 dot 一开始就会用上 ChatGPT 历史；12-08 起发给 dot 邮箱的邮件也按对话处理，可能被记住。
 ---
@@ -59,6 +59,8 @@ The New Stack 2026-12-02 向 OpenAI 求证后的说法与帮助文档一致，�
 
 推断：dot 会主动从应用中形成记忆，用户却不能逐条审查，这使得连接哪些应用成为唯一真正有效的控制点。官方入门文档允许创建时跳过插件、以后再加（[文档：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-docs-getting-started" >}})），Cyera 则明确建议少连应用、用完撤销。
 
+12 月下旬的资料没有改变这一点。my2cents.ai 作者在 Plus 上能找到的唯一清除手段是删除 dot，删除对话框写「这将归档你与此 dot 的对话，并删除其记忆和计划任务。它创建的聊天将被保留。这无法撤销」（[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})）；Ai Klaar 12-31 核对的帮助页仍写用户无法查看、编辑或删除单个 dot 的记忆（[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})）。Allen 引官方说明提醒，即使没有提问，dot 也会主动去看已连接的资料并自己记下来，其 dot 一开始就连着日常信箱（[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})）。
+
 ## 跨设备、跨渠道、跨任务
 
 同一个 dot 在 ChatGPT 和 Slack 之间切换，不会新建 dot，也不会重置它保存的笔记；但各渠道的可见对话彼此独立，dot 能用某条信息不代表有权向另一批人披露，在团队频道中分享私密细节仍需许可（[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})）。渠道文档的说法相同：通过每种联系方式联系到的都是同一个 dot，「切换渠道不会重置它的记忆」，分享私人对话中的信息之前它会检查用户是否允许（[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})）。这两份文档 11-28 起删去了 Teams（资料页收录说明记载），此前的版本写的是 ChatGPT、Slack 和 Teams。短信中的 dot 与应用内的 dot「共享同样的记忆和插件」（[发布说明：给你的 dot 发短信]({{< relref "/docs/dots/sources/official/2026-10-28-relnotes-texting-your-dot" >}})）。
@@ -104,6 +106,14 @@ PersonalAgentEval（MatrAIx，排行榜 12-03 更新）的分项中，Dots 的�
 ## dot 邮箱里的邮件按对话处理
 
 12-08 推出的 dot 自有邮箱带来一个新的记忆入口。官方帮助页写明，与 dot 往来的邮件「视同你在 ChatGPT 中与它的对话」，dot 可以用你分享的消息和附件，取决于记忆设置可能为将来记住细节，「这可能包括你转发的线程中关于其他人的信息」；删除邮件只删 dot 邮箱里的那份，已分享到聊天或任务里的内容仍留在那里（[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})）。PCWorld 12-11 指出，dot 回复邮件时「它不只看线程本身，还会看你之前的所有对话」，作者担心它在邮件往来中说出不该说的细节（[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})）。邮箱的权限与渠道细节见[交互渠道]({{< relref "/docs/dots/analysis/channels" >}})。
+
+## 上下文能给多少：连接的难易影响记忆
+
+XDA 作者用 dots 的时间比 Duet 长，ChatGPT 也是其首选工具，但一个多月后认为自己给 Duet 的生活图景更完整，原因在接入：第二个 Asana 账号在 ChatGPT 里始终没接成，大学的 Outlook 邮箱在 ChatGPT 一侧显示需要管理员批准；Duet 接第二个 Asana 账号只花了几秒。文中也举了 dot 记得旧事的例子：查不到某篇文章的切入角度后，隔了几条无关消息，dot 又主动提出去翻最初讨论它的 Slack 讨论串（[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})）。
+
+软银工程师把 dots、Muse、Pickle 放在同一个 Slack 工作区，用频道里的对话充当三者共享的上下文，同时说明这不是同步内部记忆，也不共享邮件、日历的访问权；文中提醒三者说法一致不等于正确，因为它们可能引用同一份过时的日程（[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})）。
+
+推断：这两篇说明 dots 依托 ChatGPT 历史的起步优势不是决定性的；能否接上用户的第二个账号和单位邮箱，对上下文完整程度的影响可能更大。
 
 ## 第三方对照：记忆看不见是 dots 的短板
 
@@ -152,3 +162,4 @@ APPSO 在 Plus 开放后连续实测数日，最看重的一点是 dot 能跨进
 - 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（关闭记忆后的行为、「停止引用」不等于删除）。
 - 2026-12-13 补充：[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})（12-08 版保留与删除表）；[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})（切换渠道不重置记忆）；[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})、[PCWorld：Dotmail 五个坑]({{< relref "/docs/dots/sources/media/2026-12-11-pcworld-dotmail-gotchas" >}})（邮件按对话处理）；[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})、[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})、[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})、[三产品技术比较]({{< relref "/docs/industry/sources/community/2026-12-03-qiita-muse-duet-dot-comparison" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})（新建 dot 带入 ChatGPT 历史）；[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（记忆评测与规矩实测）；[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})（记忆可见性对照）；[Muse 九件事实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-muse-nine-errands" >}})、[Dot 自主发现编码新纪录]({{< relref "/docs/dots/sources/community/2026-12-04-dot-made-discovery-without-asking" >}})（单条对话的两面）。
 - 2026-12-14 补充：[APPSO：Dot 跨窗口实测]({{< relref "/docs/dots/sources/media/2026-12-13-appso-dot-cross-window-test" >}})（跨 Chat、Work 窗口只读提取原文）。
+- 2027-01-01 补充：[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})、[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})（只能删除整个 dot）；[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})（接入差异与上下文）；[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})（默认带入已连接信箱）；[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})（以 Slack 共享上下文）。

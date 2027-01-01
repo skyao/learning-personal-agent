@@ -2,20 +2,21 @@
 title: "OpenAI Dots：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-14
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  dot 在对话之间持续工作，自主醒来、定时、按事件触发，并做只读的主动研究；活动视图可看进行中与后台盯着的事项。12 月的同题实测中 dot 对新到急件邮件约 1 至 2 分钟主动通知，快于按间隔巡检的同类产品；也有一次批准被当作整串邮件许可、推送通知没有送达的报告。
+  dot 在对话之间持续工作，自主醒来、定时、按事件触发，并做只读的主动研究；活动视图可看进行中与后台盯着的事项。12 月的同题实测中 dot 对新到急件邮件约 1 至 2 分钟主动通知，快于按间隔巡检的同类产品；也有一次批准被当作整串邮件许可、推送通知没有送达的报告。12-22 起可跟随会议（Business、Enterprise）；XDA 一个多月的对照认为它不如 Claude Duet 主动，Plus 的每日上限在 12 月下旬开始打断工作。
 ---
 
 ## 概要
 
 - dot 在对话之间持续工作，可以自己决定何时暂停、何时醒来，不需要为每次跟进设固定时间表；也支持指定时间的定时任务和受支持服务的事件监控。早期官方用「始终在线」描述它，帮助中心 12-02 版改称「主动式助手」（proactive assistant）。
 - 主动研究是 dots 的特色机制：后台智能体只读地查看已连接来源、记私人笔记，有发现时由 dot 带来建议或问题；只读限制「在代码中强制执行」。截至 12-13 的帮助中心，Enterprise 管理员不能单独关闭主动研究。12-04 有用户报告 dot 未经要求在一个编码理论问题上找到新的下界，作者独立验证了结果。
-- 任务可以分给并行的后台智能体、云端会话线程或本地 Work/Codex 任务；暂停 dot 不删除信息，但单独的 Work/Codex 任务和 dot 另行安排的任务可能继续，要分别查看和停止。Plus 的 dot 有每日工作量上限（暂时提高，数字未公布），达到后仍可聊天，但不能在其他线程启动新任务。
+- 任务可以分给并行的后台智能体、云端会话线程或本地 Work/Codex 任务；暂停 dot 不删除信息，但单独的 Work/Codex 任务和 dot 另行安排的任务可能继续，要分别查看和停止。Plus 的 dot 有每日工作量上限（暂时提高，数字未公布），达到后仍可聊天，但不能在其他线程启动新任务；12 月下旬有 Plus 用户触限后连聊天也停了，等待约 1 至 21 小时。
 - 2026-12-02 起有活动视图（Activity view）：点 dot 的头像可看 ChatGPT、Slack、短信中进行中的任务和后台盯着的事项，查看近期结果，删除不再需要的任务；帮助中心把定时任务的暂停与恢复也移到这里。The New Stack 同日称该视图是「计划中的」，此后帮助中心和 12-07、12-12 的用户实测都已在用它。官方同时称 dot 更会判断何时继续、何时询问，较少重复索要已给过的许可。
-- 主动联系的渠道是 ChatGPT、Slack 和短信（测试版，Plus 不可用）；官方文档 11-28 起不再列 Microsoft Teams。12-08 起 dot 可以有自己的邮箱，但只能回复，不能主动给别人发新邮件。dot 仍不能主动给用户打电话；12-09 前后官方帮助页披露，正在小范围测试让 dot 代用户给商家打电话。打扰频率由用户的指示控制，官方没有频率上限或免打扰机制。
+- 主动联系的渠道是 ChatGPT、Slack 和短信（测试版，Plus 不可用）；官方文档 11-28 起不再列 Microsoft Teams。12-08 起 dot 可以有自己的邮箱，起初只能回复，12-15 起在 Plus、Pro、Business 上也能代用户给他人发新邮件、读回复。dot 仍不能主动给用户打电话；12-09 前后官方帮助页披露，正在小范围测试让 dot 代用户给商家打电话。打扰频率由用户的指示控制，官方没有频率上限或免打扰机制。
 - 事件触发的实测比 11 月更具体：PC Watch 与業務システム.com 12 月的同题测试中，dot 对新到的 Gmail 急件约 1 至 2 分钟主动通知，Muse、Duet、Gemini 按固定间隔检查，通知晚得多或没有通知；Engadget 的测试中 dot 每 10 分钟检查一次新闻室。定时任务方面，AIMultiple 九个工作日的测试中 dots 跑满全部 18 次定时任务。问题也仍在：一次批准被 dot 当作整串邮件许可、给已付款客户发催款信；有用户测到提醒出现在聊天里但推送没有到达终端；早期还有定时任务没有运行、到期任务标为「已完成」的报告。没有基于实时位置的触发；webhook 式唤醒有一例用户经 MCP Events 实现。
+- 12 月下旬的长测给出另一面：XDA 作者一个多月里通常每两三天才收到一次 dot 的主动消息，Duet 则每天早上都发，结论是 Duet 更主动；两次定时任务实测各晚了约 3 至 4 分钟；暂停期间到期的每日任务没有留下运行记录，恢复后也没有补做。
 
 ## 自己决定何时醒来，也可以定时或按事件
 
@@ -65,11 +66,13 @@ description: >
 
 社区评价两极：一方面有人认为 dots「擅长主动调研」（[中国新闻周刊]({{< relref "/docs/industry/sources/media/2026-11-08-china-newsweek-personal-agents" >}})）；另一方面有人批评其主动性「近乎定时任务、缺常识、空转烧 token」（[鸿煊：到底新在哪]({{< relref "/docs/industry/sources/community/2026-11-06-hongxuan-what-is-new" >}})）。
 
+my2cents.ai 作者 12-15 专门测了暂停：在 21:10 的每日任务到期前约 15 分钟暂停 dot，到点后聊天和活动记录里都没有新内容，恢复后也没有补做；问起时 dot 说「我无法核实 9:10 PM 的检查在我暂停期间是否运行过」。作者认为暂停似乎拦住了这次运行，同时提醒「那是一次测试，不是保证」（[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})）。这与文档所说暂停不取消将来的计划运行不一致，可能是计划随 dot 一起停住，也可能是运行了但没有回报。同一测试中，dot 能暂停计划，却不能删除已保存的计划，要用户到 ChatGPT 的计划任务页面删除；删除 dot 的对话框则写会一并删除它的记忆和计划任务（[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})）。
+
 ## 打扰的边界由用户的指示决定
 
 官方建议用户告诉 dot 把更新发到哪里、什么时候打断自己，例如例行进展留在 ChatGPT，需要决定的事带到 Slack 或短信，「只有在某个截止日期面临风险或你需要我做决定时，才在 ChatGPT 里给我发消息」（[文档：任务与记忆]({{< relref "/docs/dots/sources/official/2026-11-05-docs-tasks-and-memory" >}})，示例提示词）。2026-10-28 起，短信测试版中的 dot「也会主动给你发短信」，回复 STOP 可停止（[发布说明：给你的 dot 发短信]({{< relref "/docs/dots/sources/official/2026-10-28-relnotes-texting-your-dot" >}})）；截至 12-13，短信仍只向美国、加拿大和墨西哥的部分 Pro 用户开放，Plus 不可用（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。Learn 文档写「由 dot 发起的通话计划在发布之后推出」（[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})），帮助中心 12-13 版仍写「你的 dot 在上线时不能主动给你打电话」（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）。
 
-12-08 起 dot 可以有自己的 @dotmail.com 邮箱（先向 Pro 与 Business 推出），但它不是主动联系的新渠道：企业安全文档 12-08 版写明，dot 从自己的地址出发可以回复所有者包含的人，「但不能主动向他们发送新邮件」（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})）。邮箱的设置与风险见[交互渠道]({{< relref "/docs/dots/analysis/channels" >}})。
+12-08 起 dot 可以有自己的 @dotmail.com 邮箱。上线时它不是主动联系他人的渠道：企业安全文档 12-08 版写明，dot 从自己的地址出发可以回复所有者包含的人，「但不能主动向他们发送新邮件」（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})）。12-15 的发布说明改了这一条：Plus、Pro、Business 上可以请 dot 代自己给他人发邮件、阅读回复并比较价格与档期，例如向几家场所询价；已批准过内容和对象的可以不再询问，默认抄送所有者（[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})）。邮箱的设置与风险见[交互渠道]({{< relref "/docs/dots/analysis/channels" >}})。
 
 另一项正在测试的是 dot 代用户对外打电话：官方帮助页（约 12-09 更新）称「我们正在测试一项功能」，让一小群人的 dot 代他们给商家打电话，例如查节假日营业时间或订位，商家可在 chatgpt.com/stopcalls 登记号码退出（[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})）。据 The Business Times 转载的 Bloomberg 报道，负责 Dots 的 OpenAI 员工 Samir Ahmed 12-09 在 X 上说「通话功能正在一小群人中测试」（[Dots 外呼电话测试]({{< relref "/docs/dots/sources/media/2026-12-09-dots-outbound-calls-test" >}})）。朝鲜 Biz 12-10 的实测则写「Dots 则还没有向外部电话号码拨出的功能」（[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})）；两种说法可能只是测试范围不同，资料没有说明作者是否在测试名单内。
 
@@ -89,7 +92,7 @@ The New Stack 12-02 的说法不同：文中把 Activity 视图（总览 dot 在
 
 同日官方称 dot 现在更懂得何时继续、何时询问，「不太会再为你已经授予的权限征求许可」，但重要动作前仍会确认（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。据 9to5Mac 转述，OpenAI 的 Thibault Sottiaux 在 11-19 称主动性经多次改进「已经变得非常出色」（[dots 向 Plus 用户测试]({{< relref "/docs/dots/sources/media/2026-11-19-openai-dots-plus-testing-business-access" >}})）。
 
-官方给 Plus 用户的例子偏生活：发现网费意外上涨并找更优方案；发现几周前买的电视降价 300 美元，查价格保护政策并在用户批准后发起退款；跨网站盯符合预算的公寓；发现志愿活动排班冲突（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。工作场景的例子包括夜间发现销售线索、标出沉默的交易并起草跟进；Salesforce 的新闻稿称 dot 可以带着 Salesforce 的实时数据 24/7 盯重点账户，客户问题升级时更新简报并在 Slack 通知（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})、[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})）。官方预告 dot 将能在会议中做笔记、私下回答问题、实时提示问题，并在会议还在进行时开始处理后续（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。据 The New Stack 转述 OpenAI 公告，工程团队在缺陷排查活动（bug bash）期间用 dots 分流报告、运行测试并更新 Linear 工单；文章指出公告没有说明哪些任务交给了 Codex，也没有说明 dot 何时可以不经进一步批准就开启 Codex 对话串（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。
+官方给 Plus 用户的例子偏生活：发现网费意外上涨并找更优方案；发现几周前买的电视降价 300 美元，查价格保护政策并在用户批准后发起退款；跨网站盯符合预算的公寓；发现志愿活动排班冲突（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。工作场景的例子包括夜间发现销售线索、标出沉默的交易并起草跟进；Salesforce 的新闻稿称 dot 可以带着 Salesforce 的实时数据 24/7 盯重点账户，客户问题升级时更新简报并在 Slack 通知（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})、[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})）。官方预告 dot 将能在会议中做笔记、私下回答问题、实时提示问题，并在会议还在进行时开始处理后续（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})），这项功能 12-22 上线，见下文。据 The New Stack 转述 OpenAI 公告，工程团队在缺陷排查活动（bug bash）期间用 dots 分流报告、运行测试并更新 Linear 工单；文章指出公告没有说明哪些任务交给了 Codex，也没有说明 dot 何时可以不经进一步批准就开启 Codex 对话串（[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})）。
 
 ## 11 月的实测：定时任务跑满，批准范围出问题
 
@@ -119,8 +122,32 @@ Engadget 作者据此认为，依赖时效的重复任务目前 OpenAI 的产品
 
 长期任务的写法上，一位 Plus 用户 12-03 的经验是 dot 擅长持续数天或数周、难在记得去查看的任务；他说这项工作不必永远跑之后，dot 自己定了完成线（两个方向各测一次改动，每台电脑各看到三次无人值守的健康运行后停止检查），他的建议是「如果你没有给一项定期任务设定终点，就让 dot 自己定一个」。同一篇也提醒，dot 提出问题后会一直等，「它问一个问题，然后就等着」，有 Reddit 用户半天后才发现它卡住，作者建议每天查看一次对话（[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})）。另一位日本用户称关掉对话后 dot 仍继续交付改进后的文件，但 dot 的自评分偏宽松，不应不验货就用（[Dot 业务改进实测]({{< relref "/docs/dots/sources/community/2026-12-09-dots-plus-business-improvement" >}})）。
 
+## 会议跟随：12-22 起，边开会边接活
+
+12-22 起，dot 在所有人许可下可以跟随会议并转写，用用户电脑的音频，不以参会者身份加入。会中用户可私下问它，例如刚才同意发整套幻灯片还是只发定价那一页；用户说周五前会发出更新后的定价审计，它「可以主动跟进，给你一份审计草稿供审阅」；停止录音后给出纪要和行动项清单，存在 ChatGPT Space。范围是 Business 与 Enterprise 的 macOS 桌面应用，Enterprise 要管理员先启用（[发布说明：会议跟随]({{< relref "/docs/dots/sources/official/2026-12-22-relnotes-meeting-follow" >}})）。资料中没有实测。
+
+推断：会议是 dots 第一个由用户当场说过的话触发、而不是由邮件或定时触发的任务来源，把承诺转成待办这一步从用户手里移给了 dot；它同时依赖用户手动开始和停止录音，不是自动加入日历上的会议。
+
+## 12 月下旬的长测：主动性不及 Duet，定时晚几分钟
+
+| 测试 | 条件 | dots 的表现 | 资料 |
+| --- | --- | --- | --- |
+| XDA（Mahnoor Faisal） | Duet 与 Dots 并用一个多月，学生兼记者 | 除非用户先开口，通常每两三天才收到一次 dot 的消息，多有具体理由（续订提醒、可能漏看的邮件、临近期限）；Duet 连续 16 天在 8:04 发晨间消息。同一封约简报会的邮件，两者建议的时段相同，Duet 还起草了回信，当天又主动备好提问清单 | [XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}}) |
+| my2cents.ai | 12-15，英国 Plus，网页端 | 一句话设好每日任务；另设的一次性检查晚约 3 分钟，dot 自己说明「我晚了几分钟检查」，答案正确 | [英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}}) |
+| Allen | 12-16，台湾 Plus，网页版 | 定时查天气设在 23:05，23:09 出现；同题 Muse 设 09:40、约 09:41 出现；离开网页两分钟，14 封邮件的分类表已做好 | [Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}}) |
+| Tom's Guide（David Crookes） | 英国，盯 Switch 2 价格 | dot 没等提示就定了一个日期再查促销；Muse 提出每天早上查到 1 月底 | [Dots 与 Muse 省钱实测]({{< relref "/docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100" >}}) |
+| 软银工程师（辻拓真） | 三个智能体在 Slack 共用约一个月 | dot 的早间简报放了旧的预约时间，核对确认邮件后更正了同一条发帖；Pickle 捕捉到 GitHub 支付通知后，dot 接手核对两个月的账单，查出 GitHub Actions 费用增加 | [三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}}) |
+
+XDA 作者的结论是 ChatGPT 仍是首选聊天机器人，但 Duet 是首选助手，而作者用 dots 的时间更长（[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})）。这与 PersonalAgentEval 给 dots 的主动性高于平均、与 PC Watch 和業務システム.com 测得的急件响应更快并不矛盾：后两者测的是用户交代过的事件多快触发，XDA 看的是没有交代时多久来找一次用户。Lifehacker 作者偏好 dots 的克制，XDA 作者则把 Duet 的追问看成优点，说明主动的频率是偏好问题。
+
+用量上限会打断这些任务。EPOGRAPH 编辑部的 Plus dot 12-29 上午 9 点过后停工，约两小时后恢复；触限的提示从 12-20 起在 X 上成串出现。作者的建议是安排日常工作时「让它能经受住你的 dot 停下来」（[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})），额度细节见[开放与价格]({{< relref "/docs/dots/analysis/access-pricing" >}})。
+
+推断：从这几次实测看，dots 的定时精度在几分钟量级，适合日程简报和盯守，不适合卡点的提醒；要长期运行的任务还要考虑每日上限和暂停后的漏跑。
+
 ## 资料缺口
 
+- 暂停期间到期的计划任务是否运行、恢复后是否补做：文档与一次实测的说法不同。
+- 会议跟随的实测与支持的会议软件。
 - 定时任务的数量上限、最短间隔、单任务时长、失败重试与失败通知；FreshSynapse 12-03 仍称同时运行的任务数没有公布上限。
 - 主动研究多久运行一次，什么程度的发现会推送给用户。
 - 哪些服务支持事件监控：Gmail 的事件触发有 12 月的实测（约 1 至 2 分钟），Slack、GitHub 等其他来源的延迟没有实测；经 MCP Events 唤醒 dot 只有一例用户实测，官方没有说明。
@@ -139,3 +166,4 @@ Engadget 作者据此认为，依赖时效的重复任务目前 OpenAI 的产品
 - 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（Activity 视图「计划中」的说法、缺陷分流示例）；[六款智能体对照]({{< relref "/docs/industry/sources/community/2026-12-01-six-agents-compared-explained-ai" >}})（活动视图中的计划运行）。
 - 2026-12-13 补充：[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})（12-13 版：暂停的范围、Plus 每日上限、Activity 中暂停定时任务、Enterprise 不能单独关闭主动研究）；[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})（12-08 版：主动研究不主动写入、dot 邮箱只能回复、状态报告延迟）；[三款急件响应实测]({{< relref "/docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test" >}})（Gmail 急件通知时延对比）；[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})（中小企业场景的急件通知与活动页面）；[Duet 对 Dots]({{< relref "/docs/industry/sources/media/2026-12-08-claude-duet-vs-chatgpt-dots-engadget" >}})（10 分钟盯守）；[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})（提醒推送送达）；[Plus 实测：设置与用量上限]({{< relref "/docs/dots/sources/community/2026-12-03-dots-plus-setup-first-jobs-limits" >}})（Plus 的完成线与用量）；[Dot 自主发现编码新纪录]({{< relref "/docs/dots/sources/community/2026-12-04-dot-made-discovery-without-asking" >}})、[奥特曼dot纪录遭表格证伪]({{< relref "/docs/dots/sources/media/2026-12-06-thinkfacility-altman-dot-641" >}})（未经要求的编码发现与 Altman 帖子的核查）；[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（主动性评分）；[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})（经 MCP Events 唤醒）；[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})、[Dots 外呼电话测试]({{< relref "/docs/dots/sources/media/2026-12-09-dots-outbound-calls-test" >}})（外呼电话测试）。
 - 2026-12-14 补充：[Linkloud Talk：硅谷 PA 见闻]({{< relref "/docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us" >}})（袁晓辉：看不到 dot 调用的其他 Agent 做了什么，与 Grok Bot 对比）。
+- 2027-01-01 补充：[发布说明：会议跟随]({{< relref "/docs/dots/sources/official/2026-12-22-relnotes-meeting-follow" >}})（会议跟随）；[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})（邮箱可代发新邮件）；[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})（与 Duet 一个多月的主动性对照）；[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})（暂停与定时实测）；[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})、[Dots 与 Muse 省钱实测]({{< relref "/docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100" >}})、[三智能体 Slack 一个月]({{< relref "/docs/industry/sources/community/2026-12-23-softbank-three-agents-slack" >}})（定时、盯价、Slack 简报）；[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})（每日上限打断工作）。

@@ -2,18 +2,18 @@
 title: "OpenAI Dots：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  dots 复用 ChatGPT 插件生态（12-02 官方称插件目录 10,000 多个），另有云端浏览器和本地电脑两条路径；12 月加入 1Password 登录、ChatGPT Wallet 付款、Salesforce 的 MCP 插件，12-08 起 dot 有了不必连接 Gmail 的自有邮箱。常见 SaaS 顺利，但连接断开时 dot 不一定主动说；平台拦截仍在，同时 OpenAI 12-03 宣布与韩国 8 家平台对接。
+  dots 复用 ChatGPT 插件生态（12-02 官方称插件目录 10,000 多个），另有云端浏览器和本地电脑两条路径；12 月加入 1Password 登录、ChatGPT Wallet 付款、Salesforce 的 MCP 插件，12-08 起 dot 有了不必连接 Gmail 的自有邮箱，12-17 起可接 iPhone 的提醒事项、通讯录、家庭和闹钟；Wallet 12-31 暂时不可用。常见 SaaS 顺利，但连接断开时 dot 不一定主动说；平台拦截仍在，同时 OpenAI 12-03 宣布与韩国 8 家平台对接。
 ---
 
 ## 概要
 
 - 连接应用的主要机制是 ChatGPT 的插件生态：发布时官方称可连接 4,000 多个应用，12-02 官方稿写插件目录有 10,000 多个插件。插件权限在 dots、ChatGPT、ChatGPT Work、Codex 之间共享，12 月的用户实测也确认应用连接在 ChatGPT 本体的插件设置里做，此前连过的邮箱新建的 dot 也能读。第三方的数字仍不统一：Bloomberg 12-09 写插件超过 10,000 个（含 iCloud Mail 与 iCloud Calendar），12 月的几篇横评仍沿用 4,000 多个应用。
 - 插件之外，dot 还可以用云端浏览器登录网站操作，或通过已连接的电脑使用本地文件、应用和浏览器。浏览器路径会绕过插件的只读限制，官方提醒两边的账户权限都要检查。OpenAI 称在与网站方合作扩大无插件网站的覆盖。
-- 12 月新增四类接入：经用户批准用 1Password 或 ChatGPT 密码管理器登录网站（密码不显示给模型）；ChatGPT Wallet 代付（美国）；Salesforce 通过新的 MCP 服务器提供增强版插件，在 dots 中原生运行；12-08 起 dot 有自己的 @dotmail.com 邮箱（先向 Pro、Business 推出），用户转发邮件即可交代任务，不需要连接 Gmail 或 Outlook。
-- 实测中常见 SaaS（Gmail、Slack、日历、Figma、Drive 等）基本可用，设置比自托管产品简单；非 Gmail 邮箱和自定义 MCP 摩擦较大，本地 MCP 进程无法在云端运行。Bloomberg 一个月的实测指出，连接断开时 dot 不一定主动告知，要追问才知道需要刷新 Google 连接；Uber 与 Lyft 比价也做不到。
+- 12 月新增四类接入：经用户批准用 1Password 或 ChatGPT 密码管理器登录网站（密码不显示给模型）；ChatGPT Wallet 代付（美国）；Salesforce 通过新的 MCP 服务器提供增强版插件，在 dots 中原生运行；12-08 起 dot 有自己的 @dotmail.com 邮箱（先向 Pro、Business 推出），用户转发邮件即可交代任务，不需要连接 Gmail 或 Outlook；12-15 起扩到 Plus，并可代用户给他人发邮件。12-17 又为 Plus、Pro 加入 iPhone 提醒事项、通讯录、家庭、闹钟四个插件。
+- 实测中常见 SaaS（Gmail、Slack、日历、Figma、Drive 等）基本可用，设置比自托管产品简单；非 Gmail 邮箱和自定义 MCP 摩擦较大，本地 MCP 进程无法在云端运行。Bloomberg 一个月的实测指出，连接断开时 dot 不一定主动告知，要追问才知道需要刷新 Google 连接；Uber 与 Lyft 比价也做不到。XDA 作者没能把第二个 Asana 账号接进 ChatGPT，学校的 Outlook 邮箱要管理员批准。
 - 平台拦截仍在：a16z 的测试中 Muse、Instinct、Dots 在亚马逊的每一次结账尝试都被挡住；国内电商中淘宝被云端浏览器访问限制拦住。Merkle 11 月底的黑五测试中，一家零售商挡下了智能体全部 158 次浏览请求。另一方面，OpenAI 12-03 宣布 dots 与 Olive Young、Musinsa 等韩国 8 家平台正式对接，可在对话里比较商品、查库存后加入购物车，结账仍在各平台；这是资料中第一条 dots 与电商、旅行平台合作的报道。
 - 资料中没有 dots 专属的第三方开发者接入方式；商家侧有 Wallet 的 Commerce Partner Playbook。一位开发者的实测显示，dot 可以通过 MCP Events 订阅外部服务的事件，此前综述指出的缺少 webhook 触发的问题因此有了一条变通路径（是否通用未见官方说明）。
 
@@ -36,6 +36,7 @@ description: >
 | [Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（12-09） | 插件「超过 10,000 个」，值得注意的有 iCloud Mail 和 iCloud Calendar，其他集中在电商、外卖、交通和娱乐 | 记者一个月实测，与 12-02 官方稿一致 |
 | [Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})（12-03） | 10,000 多个插件 | 案头整理 |
 | [史旺基九款代理比較]({{< relref "/docs/industry/sources/community/2026-12-10-swanky-personal-agents-compared" >}})（12-10）、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})（12-12）、[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})（12-02） | 4,000 多个应用 | 沿用发布稿 |
+| [英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})（12-18） | 两个数字都引，推测 10,000 多个「很可能是整个插件目录」 | 个人实测者的判断 |
 | [个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})（12-10） | 「數千個外掛，可調用 Codex」 | 未给具体数字 |
 
 同一篇 Bloomberg 报道给出的对照是：Duet 超过 6,000 个、Grok Bot 超过 500 个、Muse 超过 60 个，Gemini 的第三方连接器最少（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。各家口径（插件、应用、连接器）不同，只能看量级。
@@ -56,8 +57,11 @@ Slide Factory 的第一天实测（2026-10-03）最详细（[Slide Factory 第�
 
 - 应用在哪里连：業務システム.com 的作者模拟一家中小企业、在 Plus 上实测（12-11 至 12-12），应用连接在 ChatGPT 本体设置的插件一项里做，不在 dot 页面；连接在 ChatGPT、Work、Codex、dot 之间共享，以前连过的邮箱，新建的 dot 也能读。创建 dot 时引导页建议连接 Microsoft 的邮件、日历、SharePoint、Teams，其中邮件一项默认已打开。插件页的默认权限初始全部设为「始终确认」，作者又把邮件与日历的变更设为须批准，约 3 小时的测试中被要求批准约 10 次，只是读取受注台账也要批准（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。另一位用户首次设置时，日历与云端硬盘已显示为已连接，作者选择了「不连接额外插件，继续」（[Dots 新手实测与通知]({{< relref "/docs/dots/sources/community/2026-12-08-dots-plus-first-use-notifications" >}})）。
 - 登录与多账号：Nikhil Shukla 让 Dot 和 Duet 在某平台注册并填表，Duet 拒绝注册，Dot 把「使用 Google 登录」的提示带到他面前，批准一次后继续填完表单；他还称 Dot「能在一项任务中查看多个已连接的 Gmail 收件箱」，而他用的 Duet 预览版一次只能连一个 Gmail 账户（[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})）。
-- 集成参差：Bloomberg 记者一个月实测，Dots 与 Google Docs 等效率应用配合良好，也能用 ChatGPT 的个人财务插件生成每周信用卡支出报告；但比较 Uber 与 Lyft 的打车价格时做不到，dot 建议回普通聊天会话逐个查看这些插件，「因为它无法访问它们的交互式价格信息」。因为有 iCloud Mail 与 Calendar 插件，设备不在线时 Dots 也能管理收件箱和日历，Muse 与 Grok 的邮件日历整合只在 Mac 开着时有效；但 Muse、Grok 的 iPhone 应用能整合 Apple Home，「而 Dots 不能」（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
+- 集成参差：Bloomberg 记者一个月实测，Dots 与 Google Docs 等效率应用配合良好，也能用 ChatGPT 的个人财务插件生成每周信用卡支出报告；但比较 Uber 与 Lyft 的打车价格时做不到，dot 建议回普通聊天会话逐个查看这些插件，「因为它无法访问它们的交互式价格信息」。因为有 iCloud Mail 与 Calendar 插件，设备不在线时 Dots 也能管理收件箱和日历，Muse 与 Grok 的邮件日历整合只在 Mac 开着时有效；但 Muse、Grok 的 iPhone 应用能整合 Apple Home，「而 Dots 不能」（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）；12-17 的家庭插件补上了这一项（[发布说明：iPhone 四插件]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-iphone-plugins" >}})）。
 - 机票来源：朝鲜 Biz 的韩国实测中，查仁川往返纽约机票时 Dots 从 Expedia 搜索并推荐 2 个航班，Muse 用 Google Flights 给出 4 个，Pickle 用 Naver 机票给出 3 个（[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})）。
+- 第二个账号与单位邮箱：XDA 作者花了很长时间也没弄清怎么在不解除第一个 Asana 账号的情况下把第二个接到 ChatGPT，最后放弃，同一件事在 Duet 里几秒完成；学校的 Outlook 账号登录时显示 ChatGPT 需要管理员批准（[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})）。这与上面 Nikhil Shukla 所说能查看多个 Gmail 收件箱并不冲突，多账号支持可能因插件而异，官方没有列表。
+- 连了什么要先看：Allen 的 dot 一打开就同时连着日常和测试两个信箱，因为连接与 ChatGPT 共用；作者先指明只用哪一个，dot 才照做，并回报没有读另一个（[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})）。
+- 价格来源：Tom's Guide 的英国作者让 dots 比较 48 件食品杂货，dots 用购物篮比价工具定价，Muse 则在浏览器里逐家打开门店，耗时更长、价格也更高（[Dots 与 Muse 省钱实测]({{< relref "/docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100" >}})）。
 
 ## 连接断开时不一定主动告知
 
@@ -65,7 +69,7 @@ Bloomberg 的实测指出，后台出了问题、影响 dot 建议任务的能�
 
 ## dot 自有邮箱：不经 Gmail 或 Outlook 插件的入口
 
-12-08 起，dot 可以有自己的 @dotmail.com 地址，用户把任务、邮件线程或附件转发给它，或在邮件中抄送它，「你不需要连接自己的 Gmail 或 Outlook 收件箱」（[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})）。给 dot 一个地址不会让它访问收件箱的其他部分（[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})）；只有所有者能通过邮件下达任务，dot 可以回复所有者包含的人，但不能从自己的地址主动给其他人发新邮件；管理员单独关闭 Gmail 或 Outlook 不会禁用 dot 的邮箱（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})，12-08 版）。帮助页写明邮箱先向 Pro 和 Business 推出，然后是 Plus，Enterprise 取决于工作区设置（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})，12-13 版）。上面那位作者据此建议，不放心把真实收件箱连给 dot 的公司可以从转发邮件开始（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
+12-08 起，dot 可以有自己的 @dotmail.com 地址，用户把任务、邮件线程或附件转发给它，或在邮件中抄送它，「你不需要连接自己的 Gmail 或 Outlook 收件箱」（[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})）。给 dot 一个地址不会让它访问收件箱的其他部分（[文档：给你的 dot 发消息]({{< relref "/docs/dots/sources/official/2026-11-05-docs-message-your-dot" >}})）；只有所有者能通过邮件下达任务，dot 可以回复所有者包含的人，上线时不能从自己的地址主动给其他人发新邮件，12-15 起在 Plus、Pro、Business 上可以（[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})）；管理员单独关闭 Gmail 或 Outlook 不会禁用 dot 的邮箱（[文档：dots 的安全与防护]({{< relref "/docs/dots/sources/official/2026-11-05-docs-dots-security" >}})，12-08 版）。邮箱先向 Pro 和 Business 推出，12-15 起向 Plus 推出，Enterprise 取决于工作区设置（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})、[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})）。上面那位作者据此建议，不放心把真实收件箱连给 dot 的公司可以从转发邮件开始（[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})）。
 
 推断：自有邮箱把连接整个收件箱换成按封转交，授权粒度比 Gmail 插件细，正好对应资料缺口里授权能否细到单个对象的问题；但它只覆盖邮件，日历、文件等仍要走插件。渠道层面的细节见[交互渠道]({{< relref "/docs/dots/analysis/channels" >}})。
 
@@ -99,11 +103,13 @@ OpenAI 12-03 宣布 dots 与韩国 8 家平台正式对接：Olive Young、Musin
 
 ## 12 月的新接入：密码管理器、Wallet、Salesforce
 
-登录：12-02 起，经用户批准，dot 可以使用 ChatGPT Password Manager、已连接的 1Password 保险库或 iOS、Android 本机密码管理器里保存的登录信息（[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})）。1Password 中的密码不向模型显示，可以在登录时或「设置 > 密码」中连接个人账号，随时断开；同一能力也向 ChatGPT Work 开放（[发布说明：1Password 登录]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-1password-dots" >}})）。12-13 版帮助页补充：Plus、Pro、Business 的 dot 都可用，但需要托管在 1password.com 上的个人账号，Business 工作区也一样（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）；工作区管理页把「Use password manager」列为与云端浏览器分开的一项控制（[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})）。
+登录：12-02 起，经用户批准，dot 可以使用 ChatGPT Password Manager、已连接的 1Password 保险库或 iOS、Android 本机密码管理器里保存的登录信息（[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})）。1Password 中的密码不向模型显示，可以在登录时或「设置 > 密码」中连接个人账号，随时断开；同一能力也向 ChatGPT Work 开放（[发布说明：1Password 登录]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-1password-dots" >}})）。12-13 版帮助页补充：Plus、Pro、Business 的 dot 都可用，但需要托管在 1password.com 上的个人账号，Business 工作区也一样（[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})）；工作区管理页把「Use password manager」列为与云端浏览器分开的一项控制（[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})）。Ai Klaar 指出这对欧洲公司是个限制：托管在 1password.eu 或受管 Business 保险库里的登录信息用不上（[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})）。
 
-付款：ChatGPT Wallet 11-13 推出，首批只在 dots 中使用。商家侧的 Commerce Partner Playbook 列出的接入方式有认领商家资料并上传商品数据源、配置 CDN 和防火墙识别 Web Bot Auth 签名请求、与 Forter、Riskified、Stripe 等风控和支付方合作、构建插件或添加 WebMCP 工具；官方同时写明「浏览器访问不需要插件或商品数据源」（[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})）。帮助页提醒「Wallet 可能无法在每家商店完成结账」，购买失败时先看商家的订单确认，再直接向商店尝试别的付款方式（[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})，12-10 版）。安全设计见[安全]({{< relref "/docs/dots/analysis/security" >}})。
+付款：ChatGPT Wallet 11-13 推出，首批只在 dots 中使用。商家侧的 Commerce Partner Playbook 列出的接入方式有认领商家资料并上传商品数据源、配置 CDN 和防火墙识别 Web Bot Auth 签名请求、与 Forter、Riskified、Stripe 等风控和支付方合作、构建插件或添加 WebMCP 工具；官方同时写明「浏览器访问不需要插件或商品数据源」（[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})）。帮助页提醒「Wallet 可能无法在每家商店完成结账」，购买失败时先看商家的订单确认，再直接向商店尝试别的付款方式（[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})，12-10 版）。12-31 版页首改写为 Wallet 暂时不可用、正在恢复，没有说明原因（[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})）。安全设计见[安全]({{< relref "/docs/dots/analysis/security" >}})。
 
 企业应用：Salesforce 与 OpenAI 的「ChatGPTforce」合作中，增强版 Salesforce in ChatGPT 插件通过 Salesforce 新的 MCP 服务器连接，含销售、营销、收入运营技能；Tableau 插件、MuleSoft MCP Bridge 同时可用，「插件在 OpenAI 的 dots 中原生运行」，能否使用取决于套餐和工作区（[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})）。同日的发布说明称更新 Sales Cloud、Marketing Cloud、Revenue Cloud 记录的工作流为测试版，管理员控制哪些工具可以改记录，Salesforce 仍执行所连账号的权限、校验规则和审批（[发布说明：Salesforce 工作流]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-salesforce-workflows" >}})）。
+
+iPhone 系统应用：12-17 起，iPhone 上的 Plus 与 Pro 用户可以让 ChatGPT 或 dot 查联系人并建提醒、关灯、设闹钟；让 dot 连接，或在插件目录选择应用并查看它请求的权限。闹钟只在闹钟插件的设置里管理，不进系统时钟（[发布说明：iPhone 四插件]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-iphone-plugins" >}})）。设备一侧见[设备]({{< relref "/docs/dots/analysis/devices" >}})。
 
 官方举例的消费类合作应用有 OpenTable、Instacart、DoorDash、Walmart、Best Buy、Shop，工作类有 Figma、HubSpot、Atlassian、SharePoint、Google Drive（[dots 走进 Plus]({{< relref "/docs/dots/sources/official/2026-12-02-bringing-dots-to-more-people" >}})）。
 
@@ -122,6 +128,8 @@ a16z 与 The Prompting Company 的购物测试（10-22 至 11-08，11,307 次完
 
 - 插件目录的清单（4,000 多个应用与 10,000 多个插件的口径差别，12 月第三方仍两种数字并用），以及哪些支持写入操作。
 - 第三方开发者为 dots 发布插件的方式、审核与分成规则。
+- 哪些插件支持同一服务的多个账号；iPhone 四个插件的实测，以及 dot 在后台能否调用它们。
+- ChatGPT Wallet 12-31 暂停的原因与恢复时间。
 - 自定义 MCP 的官方接入说明（目前只有 Slide Factory 一例实测和 Offhand 的一句话）。
 - OpenAI 对亚马逊等平台拦截的回应；与网站方合作覆盖无插件网站的名单；韩国 8 家平台对接在 openai.com 上的公告、除 Musinsa 外各家的接入形式，以及加入购物车的独立实测。
 - 连接断开或过期时 dot 是否、何时主动通知用户（Bloomberg 报告不一定会说）。
@@ -137,3 +145,4 @@ a16z 与 The Prompting Company 的购物测试（10-22 至 11-08，11,307 次完
 - 2026-12-05 补充：[Enterprise 默认开启 dots]({{< relref "/docs/dots/sources/media/2026-12-02-the-new-stack-dots-plus-enterprise" >}})（插件限制与浏览器权限的差别）；[信用卡黑五购物对照]({{< relref "/docs/industry/sources/media/2026-12-03-merkle-muse-dots-holiday-shopping-test" >}})（Merkle 黑五测试中的零售商拦截）。
 - 2026-12-13 补充：[dot 邮箱设置指南]({{< relref "/docs/dots/sources/official/2026-12-08-help-dot-email" >}})（dot 自有邮箱不需连接 Gmail）；[发布说明：Plus 与欧洲]({{< relref "/docs/dots/sources/official/2026-12-02-relnotes-dots-plus-eea" >}})（密码管理器种类）；[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（插件数量对照、集成参差、连接断开不告知）；[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})（韩国 8 家平台合作）；[中小企业实测 dot]({{< relref "/docs/dots/sources/community/2026-12-12-dots-plus-small-business-test" >}})（插件设置与默认权限实测）；[Duet 对 Dots 创始人实测]({{< relref "/docs/industry/sources/community/2026-12-07-claude-duet-vs-openai-dots-nikhil-shukla" >}})（Google 登录与多个 Gmail 收件箱）；[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})（MCP Events 订阅）；[智能体身份两种模型]({{< relref "/docs/industry/sources/community/2026-12-11-sfeir-agent-identity-cue" >}})（Agent 365 注册）；[Muse 与 Dots 买菜实测]({{< relref "/docs/industry/sources/media/2026-11-25-cnet-muse-dots-groceries" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})（商店屏蔽与 Amazon 比价）。
 - 2026-12-15 补充：[AI타임스：韩国 8 家平台对接]({{< relref "/docs/dots/sources/media/2026-12-03-aitimes-dots-korea-eight-partners" >}})（韩国 8 家平台对接的一手出处：名单、加购物车、结账留在各平台）。
+- 2027-01-01 补充：[发布说明：iPhone 四插件]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-iphone-plugins" >}})（iPhone 四个插件）；[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})（邮箱代发）；[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（Wallet 12-31 暂时不可用）；[XDA 一个月对比长测]({{< relref "/docs/industry/sources/media/2026-12-30-xda-duet-dots-month" >}})、[Allen 三助理实测]({{< relref "/docs/industry/sources/community/2026-12-23-allen-duet-muse-dot" >}})（多账号与默认带入的连接）；[Dots 与 Muse 省钱实测]({{< relref "/docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100" >}})（比价方式）；[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})（1Password 限制）；[英国 Plus 实测]({{< relref "/docs/dots/sources/community/2026-12-18-my2cents-hands-on" >}})（插件数口径）。

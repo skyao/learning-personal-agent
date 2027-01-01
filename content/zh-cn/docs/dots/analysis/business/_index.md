@@ -2,16 +2,16 @@
 title: "OpenAI Dots：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  dots 不单独收费，12-02 起含在 20 美元的 Plus 及 Pro、Business 中，Enterprise 2027-01-14 起按工作类型的固定费率、按已启用的 dot 计费；同期 OpenAI 用 ChatGPT Wallet、Salesforce 合作和正在测试的外呼电话把 dots 推向购物、商家和企业 CRM。12-08 Brockman 称 20 美元换来「价值数千美元的东西」，Fortune 则指出 OpenAI 没有 Meta 那样的广告收入来补贴免费。截至 2026-12-13 官方仍没有 dots 的用户数，只有 ChatGPT 周活 12 亿的口径。
+  dots 不单独收费，12-02 起含在 20 美元的 Plus 及 Pro、Business 中，Enterprise 2027-01-14 起按工作类型的固定费率、按已启用的 dot 计费；同期 OpenAI 用 ChatGPT Wallet、Salesforce 合作和正在测试的外呼电话把 dots 推向购物、商家和企业 CRM。12-08 Brockman 称 20 美元换来「价值数千美元的东西」，Fortune 则指出 OpenAI 没有 Meta 那样的广告收入来补贴免费。截至 2026-12-31 的资料，官方仍没有 dots 的用户数，只有 ChatGPT 周活 12 亿的口径。
 ---
 
 ## 概要
 
 - 商业模式是订阅捆绑：dots 不单独收费。发布时放在 100 美元起的 Pro 和 Business Premium 里，12-02 起下放到 20 美元的 Plus 和全部 Business 席位；Enterprise 默认开启，计费从原定的 11-18 推迟到 2027-01-14。帮助中心 12-13 版写明 Enterprise 按与工作类型对应的固定费率付费，工作区管理帮助页写明计费对象是已启用（未暂停）的 dot。另有面向企业职能的「专职 dots」试点和与微软 Agent 365 的集成。
-- 交易方向出现了：11-13 的 ChatGPT Wallet 让 dot 代用户付款，OpenAI 称要从帮人选转到帮人完成购买；官方稿称商家保留客户关系和定价，没有提抽佣。Salesforce 稿提到其 Data 360 可把转化数据共享给 ChatGPT 广告。12-09 前后的帮助页称 OpenAI 正小范围测试让 dot 代用户给商家打电话，商家可登记退出；朝鲜 Biz 称 Dots 已与韩国 8 家平台正式合作，但本库没有 OpenAI 的对应资料。
+- 交易方向出现了：11-13 的 ChatGPT Wallet 让 dot 代用户付款，OpenAI 称要从帮人选转到帮人完成购买；官方稿称商家保留客户关系和定价，没有提抽佣。Salesforce 稿提到其 Data 360 可把转化数据共享给 ChatGPT 广告。12-09 前后的帮助页称 OpenAI 正小范围测试让 dot 代用户给商家打电话，商家可登记退出；OpenAI 12-03 宣布与韩国 8 家平台对接（[韩国 8 家平台对接]({{< relref "/docs/dots/sources/media/2026-12-03-aitimes-dots-korea-eight-partners" >}})）。Wallet 的帮助页 12-31 写暂时不可用，交易这条线当时处于中断状态。
 - 企业方向：12-02 与 Salesforce 宣布「ChatGPTforce」，Salesforce 插件在 dots 内原生可用；官方客户故事有 Holiday Extras，客户引语有 Zendesk、West Monroe 等。UC Today 指出各家都缺客户证据，OpenAI 给的多是例子。
 - 规模：官方资料没有 dots 的用户数、收入或付费数据，只有 ChatGPT 每周 12 亿用户、TechCrunch 转述的超 1 亿付费订阅用户。据二手转述，OpenAI 高管在 2026-10-11 称已有 100 万个 dots 在运行，这是智能体数量，不是独立用户数。截至 12-13 的资料仍是如此；官方只在 Enterprise 的工作区分析里定义了活跃 dot 用户（当天至少给 dot 发一条消息）与已启用 dot 两个口径。
 - 口碑：Enterpret 对 27.7 万条公开帖子的统计显示，Dots 上线五周的发帖用户约为 Gemini Spark 的四倍，但用户好感在 12 款产品中最低；11 月后的第三方基准和评级则多把 dots 排在前列（见[实际效果与可靠性]({{< relref "/docs/dots/analysis/reliability" >}})）。
@@ -98,13 +98,23 @@ UC Today 的评价是，各家（包括 OpenAI）都缺客户证据，OpenAI 给
 
 TechCrunch 转述 OpenAI 称 ChatGPT 每周有 12 亿用户、超过 1 亿付费订阅用户（[TC：Dots 登陆 Plus]({{< relref "/docs/dots/sources/media/2026-12-02-techcrunch-dots-plus" >}})）；Wallet 稿和 Salesforce 稿都写每周 12 亿人（[推出 ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-introducing-chatgpt-wallet" >}})、[ChatGPTforce 发布]({{< relref "/docs/dots/sources/official/2026-12-02-chatgptforce" >}})）。这是 ChatGPT 整体的数字，不是 dots 的。
 
+## 12 月下旬：额度、计费与交易的新情况
+
+- **额度当作独立产品还是并入共享池。** 据 EPOGRAPH，12-14 起 ChatGPT 与 Codex 共用一份额度，而 dot 自己的工作「目前不会扣减」，于是出现借 dot 跑开发项目、省下 Codex 额度的用法，两条帖子合计约 56 万次浏览。专栏预测 dot 的上限会并入共享额度，或保持分开但被下调；反面证据是 Enterprise 从 2027-01-14 起按工作类型对 dots 单独收固定费率，等于把它当独立产品（[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})）。
+- **企业买家看不到价格。** Ai Klaar 12-31 写，距计费开始两周，Enterprise 固定费率仍没有公开价目表，要问客户代表；它建议欧洲企业在 1 月 13 日前清点已启用的 dot、撤销不用的授权，因为默认开启加按已启用数量计费可能产生意外支出（[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})）。
+- **新功能按付费层分流。** 会议跟随只给 Business 与 Enterprise（[发布说明：会议跟随]({{< relref "/docs/dots/sources/official/2026-12-22-relnotes-meeting-follow" >}})），邮箱代发一周内到 Plus（[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})），iPhone 插件给 Plus 与 Pro（[发布说明：iPhone 四插件]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-iphone-plugins" >}})）。
+- **交易中断。** Wallet 帮助页 12-31 的页首写暂时不可用（[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})），原因未说明。
+
+推断：会议转写这类直接对应工作场景的功能留给 Business 与 Enterprise，个人功能放进 Plus，与发布时按价格档位先后放开的做法不同，分层依据可能正从付费多少转向使用场景；这只有 12 月下旬的几项更新作依据。
+
 ## 资料缺口
 
 - dots 的用户数、活跃度、付费转化和收入；「100 万个 dots」的一手出处。
 - dots 的单位成本和毛利；Plus 用量「暂时延长」结束后的安排。
 - 专职 dots 的试点客户、Enterprise 固定费率的档位与价格、Agent 365 集成进度。
 - Wallet 是否向商家或用户收费、是否抽佣；dots 推荐与广告的关系；外呼电话的测试范围与对商家的条款。
-- 朝鲜 Biz 所说 Dots 与韩国 8 家平台的合作，缺 OpenAI 一侧的资料。
+- Dots 与韩国 8 家平台合作的商业条款；openai.com 上没有找到公告页。
+- ChatGPT Wallet 12-31 暂停的原因、持续时间和对商家的影响。
 - 广告收入、年化营收中有多少与 dots 相关（Fortune 列出的都是 OpenAI 整体的数字）。
 - CNBC DevDay 直播稿中关于 IPO 和融资的内容（本库只收了与 dots 相关的两条）。
 
@@ -118,3 +128,4 @@ TechCrunch 转述 OpenAI 称 ChatGPT 每周有 12 亿用户、超过 1 亿付费
 - 2026-12-05 补充：[Alpha Flow：全球 PA 盘点]({{< relref "/docs/industry/sources/community/2026-12-05-global-personal-agent-review-2026" >}})（Enterpret 截至 11-29 的声量与口碑、用量未披露）；[王安江：读懂 Personal Agent]({{< relref "/docs/industry/sources/community/2026-12-05-personal-agent-valuation-ccte" >}})（母产品用户数不等于 dots 用户数）；[小易：拆解中美各家 PA]({{< relref "/docs/industry/sources/community/2026-11-29-china-us-personal-agents-teardown" >}})（订阅捆绑的成本判断）。
 - 2026-12-13 补充：[帮助中心：开始使用]({{< relref "/docs/dots/sources/official/2026-11-05-help-getting-started-with-your-dot" >}})（Enterprise 固定费率与计费日期）；[帮助中心：工作区管理]({{< relref "/docs/dots/sources/official/2026-11-05-help-manage-dots-in-workspaces" >}})（按已启用 dot 计费、活跃用户口径）；[Brockman 谈 Dots 与 Muse]({{< relref "/docs/industry/sources/media/2026-12-08-brockman-dots-vs-free-muse" >}})（Brockman 谈 20 美元的价值、OpenAI 的广告与营收数字）；[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（收入动机、Gartner 支出预测）；[Muse 等三款 AI 秘书实测]({{< relref "/docs/industry/sources/media/2026-12-10-muse-pickle-dots-korea-test" >}})（只向付费用户提供、韩国平台合作）；[dot外呼与商家退出]({{< relref "/docs/dots/sources/official/2026-12-09-dot-call-business-opt-out" >}})（外呼测试与商家退出）；[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})（价格与覆盖的定位）；[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})（Codex 与 Agent 的周活口径、Gartner 数字）。
 - 2026-12-14 补充：[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})（商家侧数据来源、结账与收费对照）。
+- 2027-01-01 补充：[Dots 不占 Codex 额度]({{< relref "/docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit" >}})（额度合并与套利用法）；[Ai Klaar dots 欧洲核查]({{< relref "/docs/dots/sources/community/2026-12-31-aiklaar-dots-europe" >}})（企业计费准备）；[发布说明：会议跟随]({{< relref "/docs/dots/sources/official/2026-12-22-relnotes-meeting-follow" >}})、[发布说明：邮箱扩 Plus]({{< relref "/docs/dots/sources/official/2026-12-15-relnotes-email-plus" >}})、[发布说明：iPhone 四插件]({{< relref "/docs/dots/sources/official/2026-12-17-relnotes-iphone-plugins" >}})（新功能的套餐分布）；[帮助：ChatGPT Wallet]({{< relref "/docs/dots/sources/official/2026-11-13-help-chatgpt-wallet" >}})（Wallet 暂时不可用）；[韩国 8 家平台对接]({{< relref "/docs/dots/sources/media/2026-12-03-aitimes-dots-korea-eight-partners" >}})（韩国 8 家平台）。
