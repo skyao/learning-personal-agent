@@ -2,18 +2,18 @@
 title: "Instinct：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  Instinct 以账号授权、浏览器操作和合作方直连三条路径接入外部服务：个人数据靠 Google Workspace 等授权，网站靠浏览器加凭证保管库，9 月底起陆续接入 Shopify、OpenTable、Zocdoc、Plaid 等合作方，12 月又加入 DoorDash 与 Fandango；12-11 版官网首次写出连接器一节，但仍无清单，也没有开放给第三方开发者的连接器市场，浏览器路径频繁被平台拦截。
+  Instinct 以账号授权、浏览器操作和合作方直连三条路径接入外部服务：个人数据靠 Google Workspace 等授权，网站靠浏览器加凭证保管库，9 月底起陆续接入 Shopify、OpenTable、Zocdoc、Plaid 等合作方，12 月又加入 DoorDash、Fandango 和只推荐不结账的亚马逊；12-11 版官网首次写出连接器一节，但仍无清单，也没有开放给第三方开发者的连接器市场，浏览器路径频繁被平台拦截。
 ---
 
 ## 概要
 
-- **三条接入路径并存。** 个人数据经账号授权接入（Gmail、日历、Google Workspace、Slack、Notion 等）；没有接口的网站由 Instinct 像人一样用浏览器操作，密码放在凭证保管库（Vault）里填入；2026-09 底起又陆续与 Shopify、OpenTable、Zocdoc、Plaid 建立直连合作，12-07 宣布 DoorDash，12-10 据 Bloomberg 又增加 Fandango。
+- **三条接入路径并存。** 个人数据经账号授权接入（Gmail、日历、Google Workspace、Slack、Notion 等）；没有接口的网站由 Instinct 像人一样用浏览器操作，密码放在凭证保管库（Vault）里填入；2026-09 底起又陆续与 Shopify、OpenTable、Zocdoc、Plaid 建立直连合作，12-07 宣布 DoorDash，12-10 据 Bloomberg 又增加 Fandango，12-21 亚马逊宣布经 Alexa for Shopping 向它提供商品推荐。
 - **连接器数量不公开，也没有面向开发者的市场。** 截至 2026-11 的资料里，连接选项是设置页上的十来项；Offhand 的对照表把它写成「Google Workspace 和你的登录」，与 Claude Duet 的 6,000+ 形成对比。12-11 改版的官网首次单列连接器一节，只概括为邮箱、日历、文档和购物应用，仍无清单。Personal Agent Bench 看到，连接器数据单独存为一层索引化数据、放在查询接口之后，未连接的集成在工具面里只回一行状态。
 - **浏览器路径是主力，也是瓶颈。** Resy 封号、亚马逊结账全部被挡、Gmail 清理时被谷歌踢出、演唱会门票一张未抢到等记录集中在这条路径上；12 月 Jefferies 的印度实测还记录它只走网站，进不了只有应用的平台；a16z 的测试里 Instinct 提出连接应用的运行低于 1%。
-- **合作方直连补上了交易环节。** Shop Pay 结账、OpenTable 订位、Zocdoc 挂号、Plaid 只读金融数据、DoorDash 短信下单，均由合作方或创始人宣布；Instinct 还是 Sierra 主导的 Personal Agent Protocol（Poppy）的共同开发伙伴。据 Bloomberg 节选，Instinct 已开始与在其内运营的商业伙伴签收入分成协议。12 月与 Google、Telegram、Signal 的合作是分发渠道，不是连接器；创始人称已连接账号随用户在渠道间迁移。
+- **合作方直连补上了交易环节。** Shop Pay 结账、OpenTable 订位、Zocdoc 挂号、Plaid 只读金融数据、DoorDash 短信下单，均由合作方或创始人宣布；亚马逊从封锁转为合作，但结账留在自己的应用和网站，Instinct 不能代为下单；Instinct 还是 Sierra 主导的 Personal Agent Protocol（Poppy）的共同开发伙伴。据 Bloomberg 节选，Instinct 已开始与在其内运营的商业伙伴签收入分成协议。12 月与 Google、Telegram、Signal 的合作是分发渠道，不是连接器；创始人称已连接账号随用户在渠道间迁移。
 - **授权粒度粗。** 连接后能做什么主要由对话中的确认决定，凭证保管库避免把密码回传到聊天里，但测试者用双重验证码、密码重置链接等例子说明，连接一项服务往往等于交出整套账号权限（见[安全]({{< relref "/docs/instinct/analysis/security" >}})）。
 
 ## 三条接入路径
@@ -48,8 +48,11 @@ description: >
 | 2026-11-18 | Plaid | 为「数千」名美国用户提供只读金融账户连接，用于追踪退款、HSA 报销、分摊账单、起草争议扣款 | [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}}) |
 | 2026-12-07 | DoorDash | 连接 DoorDash 账号一次，即可短信下单餐厅、杂货店、零售店的商品，送货上门；可从邀请、购物清单或食谱截图中取日期、地址和商品 | [Instinct短信下单送货]({{< relref "/docs/instinct/sources/media/2026-12-07-techcrunch-instinct-doordash" >}}) |
 | 2026-12-10 | Fandango（及 DoorDash） | Bloomberg 节选称 Instinct 同日推出自有应用时增加对 DoorDash、Fandango 的支持，未说明 Fandango 的具体功能 | [Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}}) |
+| 2026-12-21 | 亚马逊 | 美国的 iMessage、RCS 用户谈到购物时，推荐里可以出现亚马逊商品，由 Instinct 与 Alexa for Shopping 两个智能体经亚马逊的 Shopping MCP 对话取得；无需设置，也不用关联亚马逊账号；结账要点链接转到亚马逊应用或网站 | [Amazon 合作公告]({{< relref "/docs/instinct/sources/official/2026-12-21-amazon-partnership" >}})、[GeekWire 解读 Amazon 交易]({{< relref "/docs/instinct/sources/media/2026-12-21-geekwire-amazon-deal" >}}) |
 
 Shopify 合作的日期来自 Instinct 官方 LinkedIn 帖，帖子只显示相对时间，资料页按二手核对填为 09-28（[与 Shopify 合作]({{< relref "/docs/instinct/sources/official/2026-09-28-instinct-shopify-partnership" >}})）。Zocdoc、Plaid 两篇是合作方的公告，数字（如「数千」用户）是合作方的口径。DoorDash 合作出自 Shinn 在 X 上的帖子，TechCrunch 引用其原话：「把你的 DoorDash 账号连接一次，然后给它发短信说要什么。」报道没有说明接入方式是 API 还是浏览器，也没有说明开放地区（[Instinct短信下单送货]({{< relref "/docs/instinct/sources/media/2026-12-07-techcrunch-instinct-doordash" >}})）。Zocdoc 的分工说明是：Instinct 检索选项并代用户行动，Zocdoc 核实医生、保险与时段，并把预约直接确认到医生的日历上（[Zocdoc：预约挂号合作]({{< relref "/docs/instinct/sources/community/2026-10-29-zocdoc-instinct-booking" >}})）。
+
+**亚马逊的合作只开放推荐。** GeekWire 称这是亚马逊 9 月封锁 Muse 以来与外部购物智能体的首个已知交易：外部智能体可以经亚马逊自己的购物助手接触商品目录，结账、客户关系和赞助商品的展示机会都留在亚马逊；亚马逊没有披露财务条款，也没有说明其他智能体能否获得同样的接入。亚马逊 CEO Andy Jassy 前一周称正与「每一家」横向智能体交谈，合作需要「恰当的价值交换」（[GeekWire 解读 Amazon 交易]({{< relref "/docs/instinct/sources/media/2026-12-21-geekwire-amazon-deal" >}})）。用户可以告诉 Instinct 自己愿意在哪里购物，它会记住；转到亚马逊之前可以让它替换或移除商品（[Amazon 合作公告]({{< relref "/docs/instinct/sources/official/2026-12-21-amazon-partnership" >}})）。对 Instinct 而言，这补上了此前看不到亚马逊价格与商品的缺口，代购亚马逊商品仍不可行。
 
 合作开始带来收入。据 Bloomberg 12-10 的节选，Shinn 在采访中称公司已开始与可在 Instinct 内运营的商业伙伴启动收入分成协议；每笔交易最高抽取 20%–30% 的说法只见于 Techmeme 标题转述，不在节选原文内（[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})，商业模式见[商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）。同周与 Google（RCS for Business 进入 Google Messages）、Telegram、Signal 的合作属于分发渠道（[Noah Shinn 谈应用与 Google 合作]({{< relref "/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google" >}})、[Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})），见[交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})。
 
@@ -67,13 +70,14 @@ Shopify 合作的日期来自 Instinct 官方 LinkedIn 帖，帖子只显示相�
 | 2026-10-22 至 11-08 | 亚马逊 | a16z 测试中 Muse、Instinct、Dots 的每一次亚马逊结账都被挡住，Grok Bot 每次都走到购物车 | [B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}}) |
 | 2026-11 | 票务、LinkedIn、X | 75 天实测中演唱会门票一张未抢到，LinkedIn 自动评论被过滤，X 上发出被截断的帖子 | [75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}}) |
 | 2026-11 | Dorian（伦敦） | 每小时检查空位，始终没订到；文章称 OpenTable 与达美航空曾封禁或限制 AI 智能体 | [britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}}) |
+| 2026-09-27 之后约六周 | Amazon、Target、Walmart | Deepwater 的九次真实购物里完成 5 次：Uber Eats 与 DoorDash 的三次全部完成，Walmart、Nespresso 各一次；Target 订单未完成，亚马逊没有任何智能体完成结账；Walmart 在另一笔订单上拒绝了它的 Link 一次性卡 | [Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}}) |
 | 2026-12 | Swiggy、Ownly、Toing（印度） | Jefferies 实测中，Swiggy 上 UPI 与货到付款均失败，Zomato 上 UPI 二维码付款成功；Instinct 只走网站，进不了只有应用的 Ownly、Toing；各平台须分别完成 OTP 验证才能看到最终价格 | [Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}}) |
 
 a16z 的测试还给出两个数字：Instinct 提出连接外部应用的运行低于 1%，智能体主要依靠自身目录和浏览器；在要求登录账户的商店，智能体每次都在购买流程早期停下，支持访客结账的商店里四款智能体合计 81% 的运行走到结账表单末尾（未单列 Instinct）。文章称 Instinct 最可能把用户引向品牌直营网站而不是大型零售商（[B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})）。据 ET Now 报道的 Jefferies 实测，Zomato 应用里的折扣比网站高，而「Instinct 通过网站而不是手机应用下单」（[Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}})）。75 天实测的作者认为失败不只是模型问题，也涉及集成、权限和界面可靠性（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）；AI by Aakash 提醒网站分不清智能体与爬虫，操作过猛账号可能被封（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。
 
-Nile 12-07 的同题购物实测中，Instinct 对三个 Amazon 商品都说看不到价格，其他网站都能找到；Nile 认为这与 Amazon 更广泛地限制智能体相符，但五个请求证明不了这一点（[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})）。
+Nile 12-07 的同题购物实测中，Instinct 对三个 Amazon 商品都说看不到价格，其他网站都能找到；Nile 认为这与 Amazon 更广泛地限制智能体相符，但五个请求证明不了这一点（[Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})）。该测试早于 12-21 的亚马逊合作，账号也在美国以外。
 
-推断：从 Resy 封号（09 月）到 OpenTable 合作（10-30）、从亚马逊拦截到 Shopify 首批接入，Instinct 在交易环节的做法是把高频场景从浏览器路径迁到合作方直连。伦敦实测文把 OpenTable 列为曾限制智能体的平台，与 OpenTable 后来的合作并不矛盾，但说明合作覆盖的是指定流程，浏览器路径上的限制仍在。
+推断：从 Resy 封号（09 月）到 OpenTable 合作（10-30）、从亚马逊拦截到 Shopify 首批接入，Instinct 在交易环节的做法是把高频场景从浏览器路径迁到合作方直连。伦敦实测文把 OpenTable 列为曾限制智能体的平台，与 OpenTable 后来的合作并不矛盾，但说明合作覆盖的是指定流程，浏览器路径上的限制仍在。12-21 的亚马逊合作走得更窄：平台只让出推荐，不让出结账。
 
 ## 授权粒度与失效
 
@@ -94,8 +98,9 @@ Nile 12-07 的同题购物实测中，Instinct 对三个 Amazon 商品都说看�
 - Instinct 实际在哪些商家使用 Poppy 协议或 Shop Pay 店外结账，交易中走合作方直连与走浏览器的比例。
 - WHOOP 等测试连接被撤下的原因。
 - DoorDash、Fandango 合作的接入方式（API 还是浏览器）、开放地区，以及 Fandango 的具体功能（Bloomberg 只有节选）。
-- 收入分成协议的合作方名单与比例；20%–30% 只有 Techmeme 标题转述。
+- 收入分成协议的合作方名单与比例；20%–30% 只有媒体转述；亚马逊合作的财务条款。
 - 12-11 版官网所说「掌控它能看到什么、能做什么」在设置中对应哪些开关。
+- 亚马逊推荐在实际对话中出现的频率、是否标明来源、赞助商品是否影响推荐；上线后的第三方实测。
 - 经 Google Messages 使用时 Instinct 能访问哪些消息。
 - Instinct 对 Resy、亚马逊、谷歌拦截的回应（对 The Verge 拒绝置评）。
 
@@ -105,11 +110,13 @@ Nile 12-07 的同题购物实测中，Instinct 对三个 Amazon 商品都说看�
 
 - [与 Shopify 合作]({{< relref "/docs/instinct/sources/official/2026-09-28-instinct-shopify-partnership" >}})：Shopify 商品与 Shop Pay 结账。
 - [与 OpenTable 合作]({{< relref "/docs/instinct/sources/official/2026-10-30-instinct-opentable-partnership" >}})：OpenTable 订位合作。
+- [Amazon 合作公告]({{< relref "/docs/instinct/sources/official/2026-12-21-amazon-partnership" >}})：亚马逊商品推荐与结账边界。
 - [官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})：12-11 版官网的连接器、隐私与付款说法。
 
 **媒体**
 
 - [TechCrunch：专属邮箱]({{< relref "/docs/instinct/sources/media/2026-09-09-techcrunch-email-address" >}})：Stripe、1Password 合作。
+- [GeekWire 解读 Amazon 交易]({{< relref "/docs/instinct/sources/media/2026-12-21-geekwire-amazon-deal" >}})：亚马逊交易的背景、未披露的条款与 Jassy 的说法。
 - [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})：值机、会员注册、Instagram 发帖与凭证保管库的实测。
 - [The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})：可连接的 Google Workspace、Slack、Notion 与保险库流程。
 - [AI 抢订餐位]({{< relref "/docs/instinct/sources/media/2026-09-23-cnn-resy-restaurant-ban" >}})：Resy 封号事件。
@@ -132,6 +139,7 @@ Nile 12-07 的同题购物实测中，Instinct 对三个 Amazon 商品都说看�
 - [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：创始人谈平台合作。
 - [Poppy 协议发布]({{< relref "/docs/industry/sources/community/2026-10-06-introducing-personal-agent-protocol" >}})：Poppy 协议与 Instinct 的伙伴身份。
 - [B2A 经济：智能体购物]({{< relref "/docs/industry/sources/community/2026-11-23-b2a-economy-how-agents-buy" >}})：a16z 的购物测试数字。
+- [Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})：九次真实购物的商家与结果。
 - [五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})：连接数量对照。
 - [Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})：索引化连接器数据、只填不读的保险库、银行凭证登录的限制。
 - [Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})：基准未接入真实账户。

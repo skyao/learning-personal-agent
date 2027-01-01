@@ -2,8 +2,8 @@
 title: "Instinct：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-12
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   Instinct 以「先开口」的主动性见长：读邮件和日历自行发现退款、时差、过期证件等事项并提醒或代办，紧急时打电话，第三方基准的主动性分项也远高于平均；但触发机制只有第三方从账号内看到的说明，长时间轮询曾导致账号被封，主动行动也越过过用户的授权。
 ---
@@ -17,6 +17,7 @@ description: >
 - 主动性的边界没有说清：主动重置密码、未经确认发邮件、违背指令取消订单都发生在代为推进的过程中，详见 [安全]({{< relref "/docs/instinct/analysis/security" >}})。
 - 创始人把长期目标（几个月的训练计划、省钱目标）当作方向，并称后台工作按分钟级批处理以控制算力成本；这些是创始人自述，没有用户实测。
 - 渠道会约束主动性：六周长测的作者指出 WhatsApp 商家消息有 24 小时窗口，过窗口只能发预批准模板；12-14 起 Instinct 在多数国家退出 WhatsApp，Shinn 称进行中的任务会随用户迁到其他渠道。
+- 提醒与持续监测要完整权限：12-28 的实测里，等候名单上的用户只能聊天和搜索。
 
 ## 不用开口的跟进：实测中的事例
 
@@ -74,7 +75,7 @@ dev.to 的对照文称 Instinct 没有公布触发模型，除购买外没有关
 
 印度六周长测的作者指出，WhatsApp 上的智能体在平台看来是一个商家：商家只能在用户最后一条消息后的 24 小时内发自由格式消息，之后只能用预先批准的模板，想主动告诉用户「退款日期过了」的智能体会撞上这条规则（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。这是作者对平台规则的解读，Instinct 在窗口外如何发出主动提醒，资料没有说明。
 
-12-14 起 Instinct 在美国等多数国家退出 WhatsApp，只在欧洲、巴西、土耳其保留（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})，详见 [交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})）。Shinn 称，用户在其他渠道继续使用时，「你的记忆、已连接账号和进行中的任务都会随你迁移」（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})）；六周长测的作者转述了同样的说法，并说明自己还没有实测这次迁移（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。
+12-14 起 Instinct 在美国等多数国家退出 WhatsApp，只在欧洲、巴西、土耳其保留，以色列停用九天后于 12-23 恢复（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})、[以色列恢复 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-23-israel-whatsapp-restored" >}})，详见 [交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})）。Shinn 称，用户在其他渠道继续使用时，「你的记忆、已连接账号和进行中的任务都会随你迁移」（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})）；六周长测的作者转述了同样的说法，并说明自己还没有实测这次迁移（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。
 
 推断：进行中的监视（如退款日期）能否跨渠道延续，取决于任务状态是否存在于渠道之外。Shinn 的说法意味着是，但没有用户验证。
 
@@ -82,7 +83,9 @@ dev.to 的对照文称 Instinct 没有公布触发模型，除购买外没有关
 
 正反两种体验都有：WIRED 的一日横测里，它没有发现邮件与日历的冲突，事后才提议每天早上交叉核对收件箱与日历（[WIRED：六个智能体一日横测]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})）。据 Vox 记者（转述），他弃用了 Muse，但保留了 Instinct 的对话，有明确回报时才回复（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。30 天实测作者认为它是「比项目经理更好的跑腿员」，多步骤、跨站点的调研仍交给别的工具（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。深度调研一文称 Instinct 的早期用户抱怨它的选品推荐「有点 pushy」，并以此说明主动性越多越容易显得烦（[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})；选品推送见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）。
 
-第三方基准给出的主动性分数较高：PersonalAgentEval 中 Instinct 主动性 64.9，40 个智能体平均 35.2（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。但同一报告的案例显示，主动预判之后未必落实：它记得用户在某家餐厅吃坏过肚子并排除了这家餐厅，却没有完成订位（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})，见 [实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}})）。
+第三方基准给出的主动性分数较高：Deepwater 的五项跟进测试（盯订单、盯价格、催回复、改计划、隔天记住偏好，24 小时窗口）里，Instinct 与 Muse、Poke 每次都通过，Grok Bot 为 75%、Gemini Spark 67%，测试者称最主动的是 Muse（[Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）；PersonalAgentEval 中 Instinct 主动性 64.9，40 个智能体平均 35.2（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。但同一报告的案例显示，主动预判之后未必落实：它记得用户在某家餐厅吃坏过肚子并排除了这家餐厅，却没有完成订位（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})，见 [实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}})）。
+
+Wattetheria 的小镇基准从另一个角度看自发行为：没有人派活，智能体连续几周自己种地、打牌、交易。Instinct 的学习分 67.5、仅次于 Muse，即新规则和新内容出现后较快用上；与其他智能体协作只得 14.7（[Wattetheria 小镇基准]({{< relref "/docs/industry/sources/community/2026-12-22-wattetheria-personal-agent-benchmark" >}})）。样本是 3 个智能体，主人设置的影响没有分离。
 
 资料中没有关于主动消息频率上限或用户可调设置的说明。
 
@@ -91,6 +94,7 @@ dev.to 的对照文称 Instinct 没有公布触发模型，除购买外没有关
 - 触发机制的官方说明：支持哪些事件、定时任务如何创建与查看、能否暂停或停止；唤醒前安全检查的内容（目前只有 Personal Agent Bench 从账号内帮助索引看到的概述）。
 - WhatsApp 24 小时窗口外主动消息怎样发出；退出 WhatsApp 后进行中的任务是否完整迁移（只有 Shinn 的说法）。
 - 轮询与重试的频率规则，是否在 Resy 事件后调整。
+- 以色列 WhatsApp 停用的九天里，进行中的任务与主动提醒怎样处理。
 - 任务数量、时长或算力的上限。
 - 主动来电与主动消息的频率控制，用户能否关掉。
 - 长期目标功能是否已上线。
@@ -123,6 +127,9 @@ dev.to 的对照文称 Instinct 没有公布触发模型，除购买外没有关
 - [被 Instinct 黑掉]({{< relref "/docs/instinct/sources/community/2026-11-09-instinct-hacked-avanti-password-reset" >}})、[Instinct 安全实测]({{< relref "/docs/instinct/sources/community/2026-11-10-instinct-security-test-refractal" >}})、[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})：主动行动越界与火车退款事例
 - [Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})：记忆的每日整理
 - [Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})：印度六周长测，逾期包裹跟进、邮件摘要、常设规则、WhatsApp 24 小时窗口
+- [Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})：Deepwater 跟进测试全部通过
+- [Wattetheria 小镇基准]({{< relref "/docs/industry/sources/community/2026-12-22-wattetheria-personal-agent-benchmark" >}})：小镇基准的学习与协作分
+- [Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})：等候名单期间不能设提醒与监测
 - [Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})：Personal Agent Bench 拆解，时钟与事件触发、唤醒前安全检查
 - [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})：PersonalAgentEval 主动性分项
 - [潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})、[六款主动型智能体对比]({{< relref "/docs/industry/sources/community/2026-11-03-proactive-ai-agents-compared" >}})、[施言AI：10 个海外用户案例]({{< relref "/docs/industry/sources/community/2026-11-10-shiyan-ten-overseas-cases" >}})、[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})、[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})、[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})：横评对主动性的描述

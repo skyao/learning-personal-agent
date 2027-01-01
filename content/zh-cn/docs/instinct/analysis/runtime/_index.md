@@ -2,10 +2,10 @@
 title: "Instinct：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-12
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  Instinct 在公司服务器上为智能体配一台云端电脑和一部虚拟手机，像人一样操作网站，受托任务在 E2B 的 Firecracker 微型虚拟机里运行，主要工作在后台批量完成；截至 2026-12-13 的资料没有在用户设备上运行任务的组件，12 月推出的 App 与新渠道只是入口。
+  Instinct 在公司服务器上为智能体配一台云端电脑和一部虚拟手机，像人一样操作网站，受托任务在 E2B 的 Firecracker 微型虚拟机里运行，主要工作在后台批量完成；截至 2026-12-31 的资料没有在用户设备上运行任务的组件，12 月推出的 App 与新渠道只是入口。
 ---
 
 ## 概要
@@ -45,7 +45,7 @@ Personal Agent Bench 从一个实际账号出发做了拆解（页面标注更�
 
 ## 像人一样操作网站
 
-实测记录的操作都走网站自己的界面。數位時代的记者看到它用浏览器查餐厅空位并填写订位表单，在小田急 EMot 替记者注册账号购票，在 TableCheck 以访客身份预约（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。75 天长测的作者记录它在预订平台替作者创建账号、找场地、付款，约十场 padel 比赛全流程办妥，也会在购物车里直接试促销码（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）。一份旅行订票实测把它的方式写为「浏览器 + 订票接口」，改签因需要 Duffel 支持而未完成（[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})）。登录凭证方面，有用户实测它可使用 1Password 同步的凭证（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。
+实测记录的操作都走网站自己的界面。數位時代的记者看到它用浏览器查餐厅空位并填写订位表单，在小田急 EMot 替记者注册账号购票，在 TableCheck 以访客身份预约（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。75 天长测的作者记录它在预订平台替作者创建账号、找场地、付款，约十场 padel 比赛全流程办妥，也会在购物车里直接试促销码（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）。一份旅行订票实测把它的方式写为「浏览器 + 订票接口」，改签因需要 Duffel 支持而未完成（[旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})）。登录凭证方面，有用户实测它可使用 1Password 同步的凭证（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）。Deepwater 的九次真实购物中它完成五次，登录验证码自己从邮箱取，碰到拦截约 5 分钟内说明情况并停下；Walmart 有一次拒绝了它的 Link 一次性卡（[Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。亚马逊的商品推荐则不走浏览器，由它与 Alexa for Shopping 经 MCP 对话取得，见 [连接器]({{< relref "/docs/instinct/analysis/connectors" >}})。
 
 据 ET Now 报道的 Jefferies 2026-12-07 印度实测，它在 Blinkit、Zepto、Swiggy Instamart、Swiggy、Zomato 之间比价下单，但「Instinct 通过网站而不是手机应用下单」，因此进不了 Ownly、Toing 这类只通过应用提供的平台，也拿不到 Zomato 应用里更高的折扣（[Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}})）。这是云端浏览器路径的直接后果：虚拟环境里没有跑用户手机上的原生应用。
 
@@ -67,7 +67,7 @@ Forter 的两篇活页（12-09 取文快照）把 Instinct 与 Muse、Grok、Cla
 
 成本控制是免费策略的前提。据 Z Finance 整理的访谈，创始人称自建了混合推理与分发管线：不需即时响应的后台任务用空闲集群批处理，同一份算力的吞吐提高 3 到 8 倍；他还称算力集群交付周期长达数月，预判失误有「三到四倍的致命惩罚」，自己「耗费 40% 精力」在这件事上（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。Z Finance 另一篇文章转述同一播客，补充后台任务被推迟到低谷时段、用价格极低的点存（spot）算力处理，并认为不自建调度、全靠上游实时接口的话，免费模式「几个月内就会被算力账单击穿」（资料作者观点，[Z Finance：齐俊元与伪命题]({{< relref "/docs/industry/sources/media/2026-10-21-zfinance-qi-junyuan-today" >}})）。12-02 的播客里，创始人称服务成本「每三个月 10 倍」地下降，且参与度和信任指标没有退化，预计 12 到 18 个月后服务一个个人助理的成本几乎可以忽略（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。12-10 接受 Bloomberg 采访时他再次称，随着用量增长，交付服务的成本已大幅下降（据节选，[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})）。推理管线与模型的关系见 [模型]({{< relref "/docs/instinct/analysis/models" >}})。
 
-用户侧可见的限制：Top5Apps 称它仅限邀请、满负荷运行，满负荷时「回复可能更慢」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；Assistant Analysis 称私人访问阶段是公司扩展算力的时期，其 9-19 的 iMessage 基准会话中位回复时间 78 秒、p95 为 189 秒，一个日历任务耗时 861 秒（[Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})）；數位時代实测中 iMessage 曾约 10 分钟才回复（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）；Supermemory 作者称 24 小时内发太多消息，它会让用户「明天再来」，原因是超过一定 token 阈值就无法再压缩上下文（[Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})）。资料没有公开的额度、并发或超时规则。
+用户侧可见的限制：Top5Apps 称它仅限邀请、满负荷运行，满负荷时「回复可能更慢」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）；Assistant Analysis 称私人访问阶段是公司扩展算力的时期，其 9-19 的 iMessage 基准会话中位回复时间 78 秒、p95 为 189 秒，一个日历任务耗时 861 秒（[Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})）；數位時代实测中 iMessage 曾约 10 分钟才回复（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）；Supermemory 作者称 24 小时内发太多消息，它会让用户「明天再来」，原因是超过一定 token 阈值就无法再压缩上下文（[Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})）。资料没有公开的额度、并发或超时规则。Deepwater 的基准里，日常任务通过运行的中位时间是 2 分钟，与 Poke 同为最慢（其余产品 1 分钟），测试者归因于走短信（[Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）；GeekWire 转述 The Information 称，夏末它租用 AI 服务器，有时会警告用户正满负荷运行（[GeekWire 解读 Amazon 交易]({{< relref "/docs/instinct/sources/media/2026-12-21-geekwire-amazon-deal" >}})）。12-28 的等候名单回复仍以扩展算力与可靠性解释为何限制人数（[Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})）。
 
 ## 资料缺口
 
@@ -88,6 +88,7 @@ Forter 的两篇活页（12-09 取文快照）把 Instinct 与 Muse、Grok、Cla
 - [SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})：C 轮公告中虚拟电话与计算机的说法。
 - [播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})：12-02 创始人谈 VM、浏览器与降本速度。
 - [Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})：12-10 创始人称交付成本大幅下降（节选）。
+- [GeekWire 解读 Amazon 交易]({{< relref "/docs/instinct/sources/media/2026-12-21-geekwire-amazon-deal" >}})：夏末租用 AI 服务器、满负荷提示的转述。
 - [Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})、[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})：Google Messages 入口、渠道间迁移记忆与已连接账号。
 - [Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})：云机器与 Muse、OpenClaw 的对照。
 - [數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})：浏览器订位、注册购票与 10 分钟回复。

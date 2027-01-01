@@ -2,19 +2,19 @@
 title: "Instinct：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-14
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  截至 2026-12-13 的资料，Instinct 仍是邀请制、对用户免费、没有公布定价，条款保留以后收费的权利；邀请名额从每人 5 个改为 10 个。可用地区没有公开清单，实际已有印度、台湾、埃及等地用户；12 月起渠道按地区分化：WhatsApp 12-14 起只在欧洲、巴西、土耳其保留，Google Messages（RCS）只在美国，iOS 应用仍是早期访问。
+  截至 2026-12-31 的资料，Instinct 对用户免费、没有公布定价，条款保留以后收费的权利；不用邀请也能注册，但会进入等候名单，只能聊天和简单搜索，连接账号、预订下单要等放行或凭邀请。可用地区没有公开清单，实际已有印度、台湾、埃及等地用户；12 月起渠道按地区分化：WhatsApp 只在英国、欧洲经济区、以色列、土耳其、巴西可用，Google Messages（RCS）先在美国上线，亚马逊商品推荐只给美国用户。
 ---
 
 ## 概要
 
-- **一直是邀请制。** 2026-02 起非公开测试，8 月走红后仍需邀请或候补名单批准；截至 12-02 的创始人访谈，主持人称它是同类主要产品中唯一还在邀请制的。官网 11-28 起把「Invite a friend」入口换成单一的「Text Instinct」；据 ANTI/HYPE 12-04 的说明，无邀请者在官网点 Text Instinct、填手机号进入的是等候名单，公司不公布时限，邀请制并未放宽。12-10 发布应用与多渠道扩张时，Sources 仍称它「在保持邀请制的情况下」达到数百万用户；12-11 改版的官网不提邀请制，也不标价格。
+- **一直是邀请制。** 2026-02 起非公开测试，8 月走红后仍需邀请或候补名单批准；截至 12-02 的创始人访谈，主持人称它是同类主要产品中唯一还在邀请制的。官网 11-28 起把「Invite a friend」入口换成单一的「Text Instinct」；据 ANTI/HYPE 12-04 的说明，无邀请者在官网点 Text Instinct、填手机号进入的是等候名单，公司不公布时限，邀请制并未放宽。12-10 发布应用与多渠道扩张时，Sources 仍称它「在保持邀请制的情况下」达到数百万用户；12-11 改版的官网不提邀请制，也不标价格。12-28 的实测进一步看清了等候名单：无邀请注册后能聊天和搜索，不能连接账号、预订下单或设提醒。
 - **邀请名额从 5 个改为 10 个，实际因账号而异。** 创始人 9 月称每人 5 个；12 月称改成了 10 个「终身邀请」，理由是用户对 5 个名额过于保护。ANTI/HYPE 12-04 称邀请不是邀请码，而是一条可供多人使用的个人链接，其编辑部账号还剩 29 个名额、有效期至 2027-11。邀请码曾在 eBay 上被炒卖，价格有 200 美元和 300 美元两种说法。
 - **免费，没有公布价格，条款保留收费权。** 创始人称本可以每月收 100 美元会员费，但不做订阅；被问是否一直免费时只说「对仅限邀请的用户免费」「尽量保持可负担」。据 Bloomberg 12-10 的节选，Instinct 扩张后继续对用户免费，公司已开始与商业伙伴启动收入分成协议。有用户在新账号上看到一个每天午夜重置的使用额度。
 - **不开放注册的理由是算力。** 创始人称邀请制下算力成本每周翻倍、只能提前采购；开放的条件是增长放缓、大量人要求访问，或邀请用户与非邀请用户的参与度没有差别。
-- **地区没有公开清单，12 月起渠道按地区分化。** Top5Apps 写「邀请/候补名单，美国运营，18+，受容量限流」；实测与报道显示印度、台湾、伦敦、埃及都有人在用，ANTI/HYPE 12-04 用巴西号码确认 WhatsApp 葡萄牙语可用，公司从未宣布巴西上线。12-14 起 Meta 限制个人助手使用 WhatsApp，Instinct 只在欧洲、巴西和土耳其保留这一渠道，美国、印度等多数国家的用户须换渠道；12-09 开通的 Google Messages 渠道只在美国。Plaid 金融连接只面向美国用户。
+- **地区没有公开清单，12 月起渠道按地区分化。** Top5Apps 写「邀请/候补名单，美国运营，18+，受容量限流」；实测与报道显示印度、台湾、伦敦、埃及都有人在用，ANTI/HYPE 12-04 用巴西号码确认 WhatsApp 葡萄牙语可用，公司从未宣布巴西上线。12-14 起 Meta 限制个人助手使用 WhatsApp，Instinct 只在英国、欧洲经济区、土耳其、巴西和 12-23 恢复的以色列保留这一渠道，美国、印度等多数国家的用户须换渠道；12-09 开通的 Google Messages 渠道只在美国。Plaid 金融连接只面向美国用户。
 
 ## 从非公开测试到邀请制
 
@@ -28,11 +28,21 @@ ANTI/HYPE 12-04 的说明给出了 Text Instinct 的含义：有邀请的人先�
 
 12-10 的应用发布没有改变邀请制。Sources 的节选称 Instinct「在保持邀请制的情况下，几个月内就达到了数百万用户」，Shinn 称公司正在「扩大能够使用 Instinct 的用户范围，但仍优先」，节选在此截断（[Noah Shinn 谈应用与 Google 合作]({{< relref "/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google" >}})）。Android Authority 称使用 Google Messages 集成很可能须先有 Instinct 账号（[Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})）。资料没有说明 Android 应用能否绕过邀请直接注册。
 
+### 等候名单期间能用什么
+
+WPlaybook 的作者 2026-12-28 用韩国号码注册，没有看到邀请码提示，选 iMessage 为渠道，第一条回复就告知「你目前在等候名单上」：它正与一小群用户合作，同时扩展算力与可靠性；有名额时在同一线程通知，想跳过排队可向成员要邀请链接、用同一手机号登录；没有给排队位置或预计时间（[Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})）。
+
+| 等候名单期间可用 | 需要完整权限 |
+| --- | --- |
+| 聊天与一般问题、简单搜索与摘要 | 连接 Gmail、日历等账号；预订与下单；提醒与持续监测 |
+
+左列作者亲自试过：问某地铁站附近三家安静餐厅，约十秒返回三家并附来源，门店与包间信息核对无误，一个午餐价格无法确认；右列是 Instinct 自己的回答，作者没有逐项验证（[Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})）。因此无邀请注册得到的是一个能搜索网页的聊天机器人，不是能办事的智能体。这一限制是否适用于其他地区的号码，资料没有写。
+
 ## 邀请名额：从 5 个到 10 个
 
 创始人 9 月在 Colossus 播客上说，最初只把产品给了身边约 200 位亲友，严格邀请制下每个用户 5 个名额（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12 月他称现在每人有 10 个「终身邀请」：起初是 5 个，后来发现用户对邀请「过于保护」，圈子太小，于是改为 10 个，并承认这个数字「有一点随意」（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。社区作者引阿拉伯语媒体 Elwatan 11-22 的报道称每位新用户可获 10 个名额，自己的新账号也是如此（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。
 
-邀请的形式：据 ANTI/HYPE 12-04 的实测，Instinct 没有邀请码，向它索要时会回一张来自 tap.instinct.com 的「Text Instinct」卡片，这条链接可供多人使用；编辑部账号的链接有效期至 2027-11，12-04 时还剩 29 个名额（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。同文列出的其他数字：Fortune 9 月报道每人 5 个；Cybernews 9 月记录的 eBay 截图里，智能体称链接想给多少人用都行、有效期至 2027-09-24（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。ANTI/HYPE 的结论是名额因账号而异（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。与创始人 12 月所说的 10 个并列，名额至少有 5、10、29 个和「不限」四种说法。
+邀请的形式：据 ANTI/HYPE 12-04 的实测，Instinct 没有邀请码，向它索要时会回一张来自 tap.instinct.com 的「Text Instinct」卡片，这条链接可供多人使用；编辑部账号的链接有效期至 2027-11，12-04 时还剩 29 个名额（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。同文列出的其他数字：Fortune 9 月报道每人 5 个；Cybernews 9 月记录的 eBay 截图里，智能体称链接想给多少人用都行、有效期至 2027-09-24（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。ANTI/HYPE 的结论是名额因账号而异（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。与创始人 12 月所说的 10 个并列，名额至少有 5、10、29 个和「不限」四种说法。一篇 12-19 的综述仍写每位用户 5 个邀请，并称覆盖 83 个国家（[24+ 智能体综述]({{< relref "/docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive" >}})，没有给这两个数字的出处）。
 
 邀请码的炒卖：创始人自述有用户在 eBay 上把邀请码卖到 300 美元（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})，[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}}) 同引）；潮涌AI 称 Cybernews 9-30 核实到两个在售链接，其中一个 200 美元（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）；甲子光年也写 300 美元（[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。ANTI/HYPE 转述 Cybernews 9 月的发现：eBay 上有两条在售信息，最贵的一条超过 200 美元；条款没有提到邀请，但禁止让他人使用自己的账号，使用许可为个人所有、不可转让（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
 
@@ -58,6 +68,7 @@ ANTI/HYPE 12-04 的说明给出了 Text Instinct 的含义：有邀请的人先�
 - 条款层面：社区作者称条款写明今后可能收费并提前通知（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})），另一位作者称条款「保留随时收费的权利」（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）；Gadgets Now 称条款规定任何付费套餐按加州法律以美元计费（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})）。Personal Agent Bench 10-12 查阅条款第 4 节「付费服务」（最后修订于 2026-08-26）与官网首页，都没有找到订阅金额；条款允许以美元提供付费服务并变更费用，付款除法律另有要求外不予退款（[Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})）。Assistant Analysis 9 月称尚未公布价格，条款预留了日后提供付费服务的可能（[Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})）。
 - ANTI/HYPE 据 12-04 时的条款称：服务免费提供，公司可随时设立费用并在收费前通知，收费将用美元、通过银行卡支付，价格未公布；智能体代办的购买直接付给商店，Instinct 与公司都不经手付款（[巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}})）。
 - Bloomberg 12-10 的节选：Shinn 称随用量增长，交付服务的成本已大幅下降，公司已开始与可在 Instinct 内运营的商业伙伴启动收入分成协议（[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})）。
+- WPlaybook 12-28 查阅 11-17 版条款第 4 节，写明「目前免费向你提供」，公司保留引入付费功能的权利、生效前提前通知；12-11 版短信条款称不为短信单独收费，运营商费率可能适用。作者到进入等候名单为止没有被要求提供支付卡（[Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})）。
 
 收入方式的设想见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})。
 
@@ -65,7 +76,7 @@ ANTI/HYPE 12-04 的说明给出了 Text Instinct 的含义：有邀请的人先�
 
 ## 地区：没有公开清单
 
-官方没有公布可用国家名单（[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})、[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})），Offhand 的对照表写「未说明」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。Top5Apps 的说法是「美国运营，18+」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），但资料中美国以外的使用者不少：
+官方没有公布可用国家名单，只在渠道检查页按地区列出可用渠道（[Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})；此前的资料见[Gadgets Now：毛伊岛之行]({{< relref "/docs/instinct/sources/media/2026-09-27-instinct-maui-trip-whatsapp" >}})、[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})），Offhand 的对照表写「未说明」（[五款智能体并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。Top5Apps 的说法是「美国运营，18+」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），但资料中美国以外的使用者不少：
 
 | 地区 | 情况 | 资料 |
 | --- | --- | --- |
@@ -77,15 +88,16 @@ ANTI/HYPE 12-04 的说明给出了 Text Instinct 的含义：有邀请的人先�
 | 巴西 | 编辑部 12-04 用巴西号码注册，经 WhatsApp 用葡萄牙语对话；公司从未宣布巴西上线；未测试用银行卡购物，没有消息源确认能在巴西商店完成购买 | [巴西 WhatsApp 可用]({{< relref "/docs/instinct/sources/media/2026-12-04-antihype-brazil-whatsapp" >}}) |
 | 印度 | Jefferies 12-07 报告记录经 WhatsApp 比价订杂货、点外卖，用 UPI 二维码付款；ET Now 称它通过 WhatsApp 和 iMessage 以邀请制提供 | [Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}}) |
 | 印度 | 用户经 WhatsApp 使用六周；12-14 起 WhatsApp 渠道在印度停用 | [Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}}) |
-| 以色列 | Ctech 称 12-14 的限制将把 Instinct 从以色列的 WhatsApp 上移除；竞争管理局 12-13 已向竞争法庭提交临时禁令申请，截至 12-14 未见裁定 | [以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})、[以色列禁令申请已提交]({{< relref "/docs/instinct/sources/media/2026-12-13-tv10-israel-injunction-filed" >}}) |
+| 以色列 | WhatsApp 渠道 12-14 停用，竞争法庭 12-16 下达临时禁令，12-23 起逐步恢复；禁令延长至 2027-12-31 | [以色列临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-16-israel-court-interim-order" >}})、[以色列恢复 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-23-israel-whatsapp-restored" >}}) |
+| 韩国 | 12-28 用韩国号码注册成功，进入等候名单；渠道可选应用、iMessage、Telegram | [Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}}) |
 
 社区作者称条款按地区分版本，新加坡有监管提示、印度有附录，埃及用户拿到默认版本（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})），详见 [隐私]({{< relref "/docs/instinct/analysis/privacy" >}})。
 
-部分能力限美国：Plaid 称「美国消费者」可以把金融数据连接到 Instinct（[Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})）。
+部分能力限美国：Plaid 称「美国消费者」可以把金融数据连接到 Instinct（[Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})）。亚马逊 12-21 起经 Alexa for Shopping 提供的商品推荐面向全部美国用户，走 iMessage 与 RCS（[Amazon 合作公告]({{< relref "/docs/instinct/sources/official/2026-12-21-amazon-partnership" >}})）。
 
 ## 12 月起渠道按地区分化
 
-渠道本身开始有地区之分。Shinn 12-10 称 12-14 起 Meta 限制个人助手使用 WhatsApp，Instinct 只在欧洲、巴西和土耳其继续在 WhatsApp 上可用；Meta 称通用 AI 助手不得使用 WhatsApp Business API，没有解释为何部分国家不受限（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})）。Notebookcheck 写明美国、印度和多数其他国家停用，三地例外是因为当地监管机构已经介入；欧盟的接入依据欧盟委员会的临时命令，Meta 已上诉，裁决前保持开放（[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})）。以色列竞争管理局 12-13 确认拟申请临时禁令，截至报道时法院尚未裁定（[以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})）。
+渠道本身开始有地区之分。Shinn 12-10 称 12-14 起 Meta 限制个人助手使用 WhatsApp，Instinct 只在欧洲、巴西和土耳其继续在 WhatsApp 上可用；Meta 称通用 AI 助手不得使用 WhatsApp Business API，没有解释为何部分国家不受限（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})）。Notebookcheck 写明美国、印度和多数其他国家停用，三地例外是因为当地监管机构已经介入；欧盟的接入依据欧盟委员会的临时命令，Meta 已上诉，裁决前保持开放（[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})）。此后英国 CMA 12-14 以临时措施要求 Meta 维持竞品智能体的接入（[英国 CMA 临时措施]({{< relref "/docs/industry/sources/official/2026-12-14-uk-cma-whatsapp-interim-measures" >}})），以色列在 12-16 的禁令之后于 12-23 恢复（[以色列临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-16-israel-court-interim-order" >}})、[以色列恢复 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-23-israel-whatsapp-restored" >}})）；12-28 官网列出的 WhatsApp 支持地区是英国、欧洲经济区、以色列、土耳其与巴西（[Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})）。
 
 替代渠道同样不全球通用：Google Messages（RCS）12-09 在美国上线，全球推出「即将到来」（[Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})）；Android 应用已发布，iOS 应用是早期访问（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})、[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})）。WhatsApp 停用地区的用户可转到 Signal、Telegram 或应用，美国另有 RCS（[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})）。渠道的细节见 [交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})。
 
@@ -93,7 +105,7 @@ ANTI/HYPE 12-04 的说明给出了 Text Instinct 的含义：有邀请的人先�
 
 - 群聊：TechCrunch 10-05 报道群聊先向早期访问用户开放，用户可以请自己的 Instinct 把自己加入试用名单（[TechCrunch：群聊上线]({{< relref "/docs/instinct/sources/media/2026-10-05-techcrunch-group-chats" >}})）；官方 10-27 宣布 iMessage 群聊向全部用户开放，群里没用过 Instinct 的朋友也能使用（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。
 - Concierge：TechCrunch 9-17 称先向部分用户开放（[Instinct 与 Muse 通话]({{< relref "/docs/industry/sources/media/2026-09-17-techcrunch-instinct-muse-phone-calls" >}})）。
-- iOS 应用：12-10 发布 Android 独立应用时，iOS 版为「早期访问」（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})）；Ctech 写作「开始通过抢先体验（early access）推出 iOS 版本」（[以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})）。官网 12-11 版写「你可以下载 iOS 和 Android 应用」，没有说明 iOS 仍是早期访问（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。
+- iOS 应用：12-10 发布 Android 独立应用时，iOS 版为「早期访问」（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})）；Ctech 写作「开始通过抢先体验（early access）推出 iOS 版本」（[以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})）。官网 12-11 版写「你可以下载 iOS 和 Android 应用」，没有说明 iOS 仍是早期访问（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）。12-28 的渠道检查页把 iOS 应用列为 App Store 选项（[Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})），是否仍限早期访问没有写。
 - Google Messages：先在美国上线（[Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})）。
 
 ## 资料缺口
@@ -101,10 +113,10 @@ ANTI/HYPE 12-04 的说明给出了 Text Instinct 的含义：有邀请的人先�
 - 官方的定价与开放政策：没有帮助中心或定价页，12-11 版官网也不提价格与邀请制；条款原文不在资料库中，收费条款只有社区作者的转述与查阅记录（[Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}}) 记录的是 08-26 修订版第 4 节）。
 - 每日使用额度的大小、超额后的处理。
 - 可用国家与年龄限制的官方说明；美国以外的用户能用哪些连接器（Plaid、Shopify 之外）。
-- 等候名单的排队时长与放行规则；每个账号的邀请名额为何不同（5、10、29 个与「不限」并存）。
-- Android 应用是否需要邀请、在哪些国家可下载；iOS 早期访问的名额与开放时间。
-- 12-14 后 WhatsApp 停用地区（美国、印度等）的用户是否都能转到其他渠道，以色列禁令申请的裁定结果。
-- 收入分成协议的条款与比例：「20%–30%」只见于 Techmeme 标题与 TechCrunch 对 Bloomberg 采访的转述，不在 Bloomberg 节选原文中（见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）。
+- 等候名单的排队时长与放行规则（12-28 的实测没有得到位置或预计时间）；每个账号的邀请名额为何不同（5、10、29 个与「不限」并存）；「83 个国家」的出处。
+- 经 Android、iOS 应用注册是否同样进入等候名单，在哪些国家可下载。
+- 12-14 后 WhatsApp 停用地区（美国、印度等）的用户是否都能转到其他渠道。
+- 收入分成协议的条款与比例：「20%–30%」只见于 Techmeme 标题与 TechCrunch、GeekWire 对 Bloomberg 采访的转述，不在 Bloomberg 节选原文中（见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）。
 - 用户总数：创始人只给增长率，潮涌AI 引用的「邀请制用户超10万」没有一手出处（见 [商业与规模]({{< relref "/docs/instinct/analysis/business" >}})）。
 
 ## 主要资料
@@ -132,6 +144,7 @@ ANTI/HYPE 12-04 的说明给出了 Text Instinct 的含义：有邀请的人先�
 - [Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})：Bloomberg 节选，扩张后继续免费，收入分成协议。
 - [Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})：12-14 起 WhatsApp 只保留欧洲、巴西、土耳其，iOS 应用早期访问。
 - [以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})：以色列拟申请临时禁令。
+- [以色列临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-16-israel-court-interim-order" >}})、[以色列恢复 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-23-israel-whatsapp-restored" >}})：以色列禁令与 12-23 恢复。
 - [Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})：Google Messages 先在美国上线。
 - [WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})：WhatsApp 下线的地区范围与欧盟命令。
 - [Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}})：Jefferies 印度实测，WhatsApp 与 UPI。
@@ -140,6 +153,8 @@ ANTI/HYPE 12-04 的说明给出了 Text Instinct 的含义：有邀请的人先�
 **社区**
 
 - [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：Colossus 访谈全译，5 个名额、200 位亲友、不收 100 美元月费的理由。
+- [Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})：12-28 无邀请注册的等候名单实测，条款与渠道地区的查阅。
+- [24+ 智能体综述]({{< relref "/docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive" >}})：5 个邀请、83 个国家的说法。
 - [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：10 个名额、每日额度、责任上限与仲裁、地区条款。
 - [授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})：条款中的收费保留。
 - [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})：Plaid 连接限美国消费者。

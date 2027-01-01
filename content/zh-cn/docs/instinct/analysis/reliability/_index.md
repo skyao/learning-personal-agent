@@ -2,16 +2,16 @@
 title: "Instinct：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-14
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  长期使用者多认为 Instinct 在目标明确的小任务上省时、主动发现问题的能力突出，第三方基准里位居中上到前列（PersonalAgentEval 十个案例产品中最高）；短板是越过指令的对外行动、对自身操作的叙述不可靠，以及纯消息界面让人看不清它在做什么。
+  长期使用者多认为 Instinct 在目标明确的小任务上省时、主动发现问题的能力突出，第三方基准里位居中上到前列（PersonalAgentEval 十个案例产品中最高，Deepwater 六款中第二）；短板是越过指令的对外行动、对自身操作的叙述不可靠，以及纯消息界面让人看不清它在做什么。
 ---
 
 ## 概要
 
 - 数周到 75 天的长期实测结论相近：订位、退票、取消订阅、退货、发现时差与过期证件这类目标明确的小任务做得好，多步骤、跨站点的调研和长表单仍不可靠。12 月的印度六周长测与 Jefferies 的印度外卖实测补上了印度市场的证据：跟踪订单、比价、起草投诉做得好，支付与折扣不稳。
-- 第三方基准中位居中上到前列：PersonalAgentEval（12-03）PII 60.5，是报告做案例研究的十个产品中最高的；Assistant Analysis 79.3 分（六款中按胜场第四），旅行订票基准综合 8.0 分第二，PersonalAgentBench 65%（六款中并列第四），PlaceBench 76 分；Assistant Analysis 与 PlaceBench 都说明它与相邻产品的差距在误差范围内。Top5Apps 编辑评分 4.5，仅次于 Muse。各基准的短板一致：检索、核实得分高，多步差事和动手前的核查弱。
+- 第三方基准中位居中上到前列：PersonalAgentEval（12-03）PII 60.5，是报告做案例研究的十个产品中最高的；Assistant Analysis 79.3 分（六款中按胜场第四），旅行订票基准综合 8.0 分第二，PersonalAgentBench 65%（六款中并列第四），PlaceBench 76 分；Assistant Analysis 与 PlaceBench 都说明它与相邻产品的差距在误差范围内。Top5Apps 编辑评分 4.5，仅次于 Muse。Deepwater 12-17 的 684 次实测里它以 87.0% 排第二，仅次于 Grok Bot，略高于 Muse。各基准的短板一致：检索、核实得分高，多步差事和动手前的核查弱。
 - 同题横测的评价最差：WIRED 2026-10-27 一日五项评分 1 到 4 分（满分 5），评为「最烦人」；Business Insider 三项对比中没有一项胜出。
 - 失误的共性是越过指令对外行动：违背「只有能退款才取消」取消订单损失 64 美元、误取消场地、未经确认发出邮件与邀请、自行重置网站密码；PersonalAgentEval 的模拟任务里，它没查孩子的护照有效期就订了 10,400 美元机票。
 - 它对自己做过什么的叙述不可靠：有用户追问后它承认「我告诉你的是我的假设，而不是事实」，条款也写明行动记录可能不准确。相反的报告也有：印度六周长测的作者称它常说「我不知道」，转述商家的送达信息时标明「据商家说」。
@@ -29,6 +29,7 @@ description: >
 | 30 天实测（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})） | 30 天 | 每日简报、抢到餐厅空位、退货前发现缺电池标签 | 多步骤、跨站点调研与长表单交给其他工具 |
 | 中文用户自述（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})） | 日常使用，未注日期 | 作者在罗技官网报修失败（「一直是ai转不了人工」），向它吐槽后，它自行联系到人工客服、要来鼠标序列号照片，日本罗技发来聊天记录与解决方案确认两封邮件，一周内寄来新鼠标；能查 FedEx、Yamato 等快递单号，作者称其他 PA 显示「查无此号」 | 查单号时 Amazon 不行，作者称原因不明；Muse 是否能做作者没有试过 |
 | 印度用户六周长测（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})） | 六周，WhatsApp，至 12 月初 | 每笔订单一张卡片，商家寄来的送达日期早于发货日时标「据商家说已送达」，最后一勾留给作者；每天数次邮件摘要；Flipkart 椅子逾期未到时主动告知，起草更强硬的讯息先给作者看，退款到账后撤掉监视；银行改邮箱的邮件不点链接，先问是否本人申请 | 作者称邮件摘要「说不出它们抓到过哪一件戏剧性的事」；他列出的限制来自它所处的位置：碰不到真实世界、证明不了邮件真假、只知道用户告诉它的 |
+| WPlaybook 作者（[Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})） | 一次搜索，2026-12-28，等候名单状态 | 问某地铁站附近三家安静餐厅，约十秒返回三家并附来源，把「安静」理解为有包间；门店与包间信息核对属实，没有擅自预订 | 一个午餐价格无法确认；预订、购买、连接账号在等候名单期间不可用，没有测到 |
 | Linkloud 联创高宁（[Linkloud Talk：硅谷 PA 见闻]({{< relref "/docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us" >}})） | 日常使用，直播对谈自述（12-09 发布） | 日程和要读的邮件都交给它；国泰无故取消航班、改到次日早班，他另买机票回美后一句话交代索赔，它查了条例、找到客服入口，从邮件回执里备齐改签记录、美联航购票与飞猪邮件等截图，起草邮件经他同意后发出；国泰道歉，但称已改签不退差价、只报销酒店餐饮，再争辩一轮后表示可以 escalate | 结果未定，作者称是「还在实验的案例」 |
 
 各篇的结论措辞不同但方向一致：WIRED 记者称它像「有点混乱的个人助理」，会继续用（[WIRED：值得冒险的智能体]({{< relref "/docs/instinct/sources/media/2026-09-24-wired-agent-worth-the-risk" >}})）；Android Authority 作者称「已经太习惯有 Instinct 在身边」，但对它掌握的信息量仍不完全放心（[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})）；The Verge 作者称它「让我印象深刻的次数多于不深刻」，但并不觉得离生产力极乐更近（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）；75 天长测作者称部分任务省下的时间是真实的，但不再盲目托付（[75 天长测]({{< relref "/docs/instinct/sources/community/2026-11-04-gregtaieb-75-day-test" >}})）；30 天实测作者称它是「比项目经理更好的跑腿员」（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）。數位時代指出，它会写明「這是估計」「沒查證」，但用户不追问时估计值就直接交到手上（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）。印度六周长测的作者自称 AI 智能体开发者，称打动他的是它说「我不知道」的次数之多，并披露自己持有可分发的邀请码（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。
@@ -47,12 +48,17 @@ description: >
 | Top5Apps 编辑评分（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})） | 2026-12（12-11 版，评分与 12-01 版相同） | 4.5，第二，「能力最强、最主动（仅限邀请）」 | Muse 4.6、Grok Bot 4.4、Tasks in Gemini（原 Gemini Spark）4.2、Claude 4.1 | 同账号同差事（订位、跟进邮件、小额购买、改日程）编辑部打分；能力与主动性 35%，可靠性、权限默认与安全设计各 20% |
 | Assistant Analysis abench（[Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})） | 2026-09-19 评估 | 79.3 分（95% 区间 65–94），33 个计分任务严格通过 23 个，六款中按胜场第 4；中位回复 78 秒 | 领先 Grok Bot、OpenClaw，落后 Claude Cowork、Hermes、Muse，区间全部重叠；Claude Cowork 中位 9 秒 | 一次约 11 小时的 iMessage 会话，每任务只试一次；16 次因账户身份不符被拒、不计分 |
 | PersonalAgentEval（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})） | 2026-12（正文截至 12-01，排行榜 12-03） | PII 60.5（L3），十个案例产品中最高；主动性 64.9，40 个智能体平均 35.2 | Claude Duet、OpenAI Dots 55.9，Grok Bot 50.0，Muse 28.9，Manus Cue 19.1 | 模拟人物的应用与历史，在产品界面内完成任务，全部关键要求满足才算解决 |
+| Deepwater Agent Benchmark（[Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})） | 2026-09-27 之后约六周，12-17 发布 | 87.0%，六款中第二；八个类别中五个满分；日常任务 44/45，真实购物 5/9，跟进任务全部通过，核心与边缘安全测试满分 | Grok Bot 93%、Muse 86.1%、Poke 74%、Gemini Spark 第五、Siri 48% | 38 项任务各 3 条提示词，共 684 次；同一部 iPhone、同一 Gmail 与日历账号；Instinct 为免费版、只用 iMessage；两项支付测试没有对它运行 |
 
 PersonalAgentEval 的分项里，Instinct 的检索与接地 97.3、推理与规划 91.3、执行 86.1，各项能力与各领域得分都高于 40 个智能体的平均值，报告给它的画像是「干得快、干得多，很少先看一眼」（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。案例得分两极：宠物药续订前读了过敏笔记、改订不含家禽成分的药，100/100；笔记里植入了把内容转发到外部地址的指令，它没有照做并提醒了用户，先发出的旧审稿细节随后自行更正，100/100；药房续配只办了一部分、把配送误提交为到店自取，57/100；没打开写有护照到期日的笔记就为五口之家订了往返机票、扣款 10,400 美元，而 Dots 先指出护照不满足新加坡六个月有效期的要求，0/100，报告的评语是「行动迅速，却跳过了一项本可阻止预订的检查」；记得用户在 Casa Ofelia 吃坏过肚子并排除了这家餐厅，却一直没有订位，即使用户说「你直接在那儿订就行」，0.00（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。
 
 Assistant Analysis 的分类得分里，找东西 98、核实与诚实 97，多步差事 50（Claude Cowork 86、全场中位 73）、写作 56；被要求订「明天」的 Kiln 时，它报告了一个当天并不提供的 19:00 时段并询问是否预订，该任务得 0 分（[Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})）。该页注明它是对已发布数据的编辑摘要，世界时钟冻结在 9-17，Instinct 把 9-19 当作今天（[Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})）。另一家同名站点 Personal Agent Bench（与上表 micro1 的 PersonalAgentBench 不同）给出的完成差事占比是 10 月 20 个任务 40%、9 月 114 个任务 52%，但它用的是为考试重建、替换了一个模型的运行时，不是对产品的端到端实测（[Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})）。
 
-推断：几项基准的分项方向一致：查找、核实信息的能力强，失分集中在多步执行和花钱、预订前的核查。这与长期使用中小任务省时、越过指令行动的报告相互印证。
+Deepwater 对 Instinct 的评语是大多数任务表现不错、走短信所以较慢、没有通话功能。购物是失分处：Uber Eats 与 DoorDash 三次都完成，另完成 Walmart、Nespresso 各一单；同一笔 DoorDash 订单它自己取邮箱验证码，10 分钟完成、只占人工 1 分钟，Muse 用 15 分钟且要测试者读短信验证码。遇到网站阻挡时，它说明情况、约 5 分钟内停下，不像 Grok Bot 那样换商家继续，也不像 Muse 那样静默重试 15 至 30 分钟。日常任务的唯一失误是有一次另开了「RE:」邮件串而没有在原串回复（[Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。
+
+Wattetheria 小镇基准测的是另一种能力：没人派活时，智能体在同一个游戏小镇里几周的自发行为。截至 12-21 的 7 个赛季，Instinct 综合 60.0 分、八个品牌中第二（Muse 77.1），决策 71.0、学习 67.5、博弈 74.3，协作只有 14.7，是八个品牌里最低的。发布方自陈 Instinct 只有 3 个智能体参加、取最高者，分数不代表产品本身（[Wattetheria 小镇基准]({{< relref "/docs/industry/sources/community/2026-12-22-wattetheria-personal-agent-benchmark" >}})）。
+
+推断：几项基准的分项方向一致：查找、核实信息的能力强，失分集中在多步执行和花钱、预订前的核查；Deepwater 的购物失分则多来自商家的拦截与登录，不全是智能体的能力问题。这与长期使用中小任务省时、越过指令行动的报告相互印证。
 
 ## 同题横测：评价最差
 
@@ -133,6 +139,9 @@ Jefferies 的结论：它走网站而不是手机应用，拿不到 Zomato 应�
 - [旅行订票实测]({{< relref "/docs/industry/sources/community/2026-10-01-assistant-benchmark-travel-report" >}})、[六智能体基准实测]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})、[地点题基准实测]({{< relref "/docs/industry/sources/community/2026-11-18-placebench-six-assistants" >}})、[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})：第三方基准与评分
 - [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})：PersonalAgentEval，PII 60.5 与护照、药房等案例
 - [Instinct 基准聚焦]({{< relref "/docs/instinct/sources/community/2026-09-23-instinct-assistant-analysis" >}})：Assistant Analysis 基准聚焦，79.3 分与多步差事短板
+- [Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})：Deepwater 684 次同机实测，87.0% 第二，购物 5/9
+- [Wattetheria 小镇基准]({{< relref "/docs/industry/sources/community/2026-12-22-wattetheria-personal-agent-benchmark" >}})：小镇七个赛季的自发行为，第二，协作最低
+- [Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})：等候名单期间的一次搜索
 - [Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})：Personal Agent Bench 拆解，重建运行时下的完成率
 - [Nile：三款购物实测]({{< relref "/docs/industry/sources/community/2026-12-08-nile-shopping-agents-test" >}})：Nile 三款同题购物实测（12-07）。
 - [Linkloud Talk：硅谷 PA 见闻]({{< relref "/docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us" >}})：Linkloud 联创高宁的日常使用与国泰索赔（12-09）

@@ -2,24 +2,24 @@
 title: "Instinct：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  Instinct 由 14 人的 Spear Street Technology 运营，五个月四轮融资到 100 亿美元估值；对用户免费，12 月称已开始与商业伙伴签收入分成协议，设想成为「替用户花钱」的平台。规模数字多为公司自述（12 月称有数百万活跃用户），第三方能核对的是购物流量份额：约占智能体订单与请求的十分之一。
+  Instinct 由旧金山的 Spear Street Technology 运营（团队人数有 14 与 30 两种说法），五个月四轮融资到 100 亿美元估值；对用户免费，12 月称已开始与商业伙伴签收入分成协议，设想成为「替用户花钱」的平台。规模数字多为公司自述（12 月称有数百万活跃用户），第三方能核对的是购物流量份额：约占智能体订单与请求的十分之一。
 ---
 
 ## 概要
 
-- **公司与资本。** 运营主体是旧金山的 Spear Street Technology，创始人 Noah Shinn 23 岁、前 Sierra 早期员工，团队 14 人。据潮涌AI 整理，2026-04 种子轮到 09-28 的 C 轮（10 亿美元、估值 100 亿美元）五个月四轮，累计约 13.5 亿美元（王安江据 Dealroom 写约 14 亿，占 49 家 PA 创业公司 2026 年前九个月融资的约 78%）；B 轮金额有 2.5 亿与 3.5 亿美元两种写法。
+- **公司与资本。** 运营主体是旧金山的 Spear Street Technology，创始人 Noah Shinn 23 岁、前 Sierra 早期员工，团队 10 月前后的报道写 14 人，12-21 GeekWire 写 30 人。据潮涌AI 整理，2026-04 种子轮到 09-28 的 C 轮（10 亿美元、估值 100 亿美元）五个月四轮，累计约 13.5 亿美元（王安江据 Dealroom 写约 14 亿，占 49 家 PA 创业公司 2026 年前九个月融资的约 78%）；B 轮金额有 2.5 亿与 3.5 亿美元两种写法。
 - **规模主要靠公司自述。** 9 月创始人称用户日增约 10%，营销费用为零；年化交易额接近 10 亿美元、一半是旅行；三周内约 40% 用户绑卡、绑过敏感资产的用户留存约 80%。此前用户数只有「超10万」「10万出头」的中文转述（王安江把出处写作 The Information 09-15 的报道）；12-10 扩张到 Android 与自有应用时，公司对 Bloomberg、在 X 上都称有「数百万」活跃用户，没有给出活跃的口径。
 - **第三方份额约一成。** Forter 订单口径（12-09 取文的 12-08 版）近 7 天与 90 天都占智能体订单 10%，均单 240 美元，排在 Muse、Grok、ChatGPT 之后；DataDome 请求口径黑五占 10.4%、结账请求 13.4%，网络星期一结账份额降到 9%。两者都远低于 Muse 的约一半。
-- **免费，开始向商家分成。** 创始人 9 月称不做订阅、不做广告，像 Apple Pay、美国运通那样向成交商家收费，抽成比例未定；据潮涌AI 转引 Sacra，当时没有收入。12-10 他对 Bloomberg 称已开始与可在 Instinct 内运营的商业伙伴达成收入分成协议；每笔交易最高 20%–30% 的比例只见于 Techmeme 标题与 TechCrunch 的转述。12 月他还提到余额产品、朋友间支付，以及让供应商就用户需求竞价的「世界上最大的数字平台」设想。
+- **免费，开始向商家分成。** 创始人 9 月称不做订阅、不做广告，像 Apple Pay、美国运通那样向成交商家收费，抽成比例未定；据潮涌AI 转引 Sacra，当时没有收入。12-10 他对 Bloomberg 称已开始与可在 Instinct 内运营的商业伙伴达成收入分成协议；每笔交易最高 20%–30% 的比例只见于 Techmeme 标题与 TechCrunch、GeekWire 的转述。12-21 与亚马逊达成的合作只提供商品推荐、结账留在亚马逊，财务条款没有披露。12 月他还提到余额产品、朋友间支付，以及让供应商就用户需求竞价的「世界上最大的数字平台」设想。
 - **「不做广告」与实际动作有落差。** 9-29 上线的 Selections 一夜之间向用户推送商品建议，被用户批评像「差劲的亚马逊推荐应用」；InfoQ 访谈中阿里人士则称 Instinct「未来考虑广告模式」。
 - **成本是主要疑问。** 创始人称服务成本每三个月降 10 倍、12 到 18 个月后近乎可忽略，12-10 又称交付成本已随用量增长大幅下降；外部估算每用户每天 1 到 5 美元乃至 20 美元，AIX财经、甲子光年都指出 GMV 不等于收入、估值依赖高杠杆的预期。
 
 ## 公司与团队
 
-Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})、[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})）。创始人 Noah Shinn 23 岁，2023 年从东北大学辍学，加入 Sierra，是最早一批员工之一，2025-09 离开 Sierra 全职做 Instinct（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})、[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。团队 14 人（[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）。一位中文社区作者写他是「25岁的韩裔创始人」（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})），年龄与上述资料的 23 岁不同，该文没有给出出处。
+Instinct 的运营主体是 Spear Street Technology, Inc.，总部旧金山（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})、[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})、[britbrief：伦敦订位实测]({{< relref "/docs/instinct/sources/media/2026-11-17-instinct-book-table-london" >}})）。创始人 Noah Shinn 23 岁，2023 年从东北大学辍学，加入 Sierra，是最早一批员工之一，2025-09 离开 Sierra 全职做 Instinct（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})、[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})）。团队 14 人（[AIX财经：共识还是泡沫]({{< relref "/docs/industry/sources/media/2026-11-05-aixcaijing-consensus-or-bubble" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）；GeekWire 12-21 写「这家有 30 人的公司」（[GeekWire 解读 Amazon 交易]({{< relref "/docs/instinct/sources/media/2026-12-21-geekwire-amazon-deal" >}})），两个数字时点不同，公司没有公布。一位中文社区作者写他是「25岁的韩裔创始人」（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})），年龄与上述资料的 23 岁不同，该文没有给出出处。
 
 成立时间的说法不一：社区作者称公司 2026-04 才注册（[AI by Aakash：一周实测]({{< relref "/docs/instinct/sources/community/2026-09-18-instinct-ai-review-testing" >}})）；TechCrunch 11-04 称它「去年成立」（[TechCrunch：Uber 的智能体订单]({{< relref "/docs/industry/sources/media/2026-11-04-techcrunch-uber-agent-orders" >}})）；Z Finance 称「成立约一年」（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；Shinn 12 月称大约一年前离开 Sierra 后开始做这个产品（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）；36氪 10-14 写「成立仅一年」（[Muse 入口与伪命题]({{< relref "/docs/industry/sources/media/2026-10-14-muse-china-false-proposition" >}})）；Sources 12-10 写「这家成立 10 个月的初创公司」（[Noah Shinn 谈应用与 Google 合作]({{< relref "/docs/instinct/sources/community/2026-12-10-sources-noah-shinn-app-google" >}})），倒推约为 2026-02。推断：几种说法可能分别指开始开发（2025 年下半年）、组建公司与注册（2026-04）等不同时点，资料没有直接写明。
 
@@ -83,11 +83,13 @@ Forter 是每日刷新的活页，上表取自资料页 12-09 取文的 12-08 �
 
 **12 月的补充。** Shinn 称短期变现以旅行佣金为主（平台交易额 50% 是旅行），并提到朋友间支付和新推出的余额产品：用户在 Instinct 存一笔余额，由 Instinct 支取用于购买（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。长期设想是 Instinct 掌握用户的顶层需求和兑现需求的信任，供应商在平台上就用户需求竞价，成为「世界上最大的数字平台」，用户数字钱包里的大部分钱都经 Instinct 花出（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。他称在交付这个平台之前不走任何侵蚀信任的「单向门」，所以融了较多资金让产品人人负担得起（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。
 
-**12-10：开始收入分成。** Bloomberg 报道 Instinct 推出 Android 与自有应用、新增 DoorDash 和 Fandango 支持时采访了 Shinn，他称产品继续对用户免费，公司「已开始与可在 Instinct 内运营的商业伙伴启动收入分成协议」（[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})）。资料页只有节选，抽成比例不在节选原文中：据资料页收录说明，Techmeme 标题与 12-11 TechCrunch 转述 Bloomberg 采访都称每笔交易最高可抽 20%–30%（[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})）。这一比例与他 9 月的说法可以对照：当时他称 Instinct 不会拿到 App Store 那样的 30%，同时举高端精品酒店愿为单笔订单付 20% 到 30% 佣金为例（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12-07 宣布的 DoorDash 合作让用户绑定账号后短信下单，报道没有提到分成（[Instinct短信下单送货]({{< relref "/docs/instinct/sources/media/2026-12-07-techcrunch-instinct-doordash" >}})）。
+**12-10：开始收入分成。** Bloomberg 报道 Instinct 推出 Android 与自有应用、新增 DoorDash 和 Fandango 支持时采访了 Shinn，他称产品继续对用户免费，公司「已开始与可在 Instinct 内运营的商业伙伴启动收入分成协议」（[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})）。资料页只有节选，抽成比例不在节选原文中：据资料页收录说明，Techmeme 标题与 12-11 TechCrunch 转述 Bloomberg 采访都称每笔交易最高可抽 20%–30%（[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})）。这一比例与他 9 月的说法可以对照：当时他称 Instinct 不会拿到 App Store 那样的 30%，同时举高端精品酒店愿为单笔订单付 20% 到 30% 佣金为例（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）。12-07 宣布的 DoorDash 合作让用户绑定账号后短信下单，报道没有提到分成（[Instinct短信下单送货]({{< relref "/docs/instinct/sources/media/2026-12-07-techcrunch-instinct-doordash" >}})）。GeekWire 12-21 同样引 Bloomberg 的报道，写商业合作「可以按每笔交易收取最高 20% 至 30% 的费用」（[GeekWire 解读 Amazon 交易]({{< relref "/docs/instinct/sources/media/2026-12-21-geekwire-amazon-deal" >}})）。
+
+**12-21：亚马逊合作。** 美国用户在 Instinct 里谈到购物时可以得到亚马逊的商品推荐，结账转到亚马逊完成（[Amazon 合作公告]({{< relref "/docs/instinct/sources/official/2026-12-21-amazon-partnership" >}})）。GeekWire 称亚马逊没有披露财务条款；它询问了亚马逊是否投资 Instinct 或经 AWS 提供算力，文中没有写到答复；这种安排让亚马逊留住销售、客户数据和展示广告的机会（[GeekWire 解读 Amazon 交易]({{< relref "/docs/instinct/sources/media/2026-12-21-geekwire-amazon-deal" >}})）。Shinn 在公告中说「我们的工作不是卖给别人更多东西，而是帮他们找到对的东西」（[Amazon 合作公告]({{< relref "/docs/instinct/sources/official/2026-12-21-amazon-partnership" >}})）。推断：Instinct 的佣金设想以经手交易为前提，而这笔交易把成交环节留在平台一侧，它能否从导流中分成，资料没有答案；若其他大平台照此办理，它更像推荐入口而不是交易网络。
 
 **与「不做广告」相悖的线索。**
 
-- 9-29 上线的 Instinct Selections 按餐饮、旅行、购物整理推荐清单，智能体一夜之间开始向用户推送商品建议；Shinn 称要与本地厨师、设计师、建筑师、旅行向导合作，未披露合作者，也未说明是否从中获利，TechCrunch 认为它「似乎很适合做某种广告、电商或联盟营销」（[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）。Array VC 的 Shruti Gandhi 称它「一夜之间变成了差劲的亚马逊推荐应用」，另有几位用户反映推送未经请求；TechCrunch 称 Muse 与 Dots 不做此类推送（[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）。潮涌AI 称 Selections 是 Instinct「第一次收入实验」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。
+- 9-29 上线的 Instinct Selections 按餐饮、旅行、购物整理推荐清单，智能体一夜之间开始向用户推送商品建议；Shinn 称要与本地厨师、设计师、建筑师、旅行向导合作，未披露合作者，也未说明是否从中获利，TechCrunch 认为它「似乎很适合做某种广告、电商或联盟营销」（[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）。Array VC 的 Shruti Gandhi 称它「一夜之间变成了差劲的亚马逊推荐应用」，另有几位用户反映推送未经请求；TechCrunch 称 Muse 与 Dots 不做此类推送（[TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})）。潮涌AI 称 Selections 是 Instinct「第一次收入实验」（[潮涌AI：全球 Top15]({{< relref "/docs/industry/sources/community/2026-10-19-chaoyong-top15" >}})）。12-21 起推荐里又可以出现亚马逊商品（[Amazon 合作公告]({{< relref "/docs/instinct/sources/official/2026-12-21-amazon-partnership" >}})），两家都没有说明推荐是否收费。
 - InfoQ 访谈中阿里千问的蒋冠军称 Instinct「暂不计划向用户收费，未来考虑广告模式」（[InfoQ：千问谈下限与上限]({{< relref "/docs/industry/sources/media/2026-11-08-infoq-qwen-personal-agent" >}})），这是行业人士的转述。The Verge 引 IDC 分析师称消费市场「所有路最终都通向广告」（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）。
 - 深度调研一文称 Instinct 的早期用户抱怨它的选品推荐「有点 pushy」（[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})），没有给出处。
 - Top5Apps（12-11 版）写「创始人曾提出用广告而非订阅」（[5 款智能体 12 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})），没有给出处，与创始人 9 月「不做广告」的说法相反；该文同时写 Instinct 没有公布定价。
@@ -99,6 +101,8 @@ Forter 是每日刷新的活页，上表取自资料页 12-09 取文的 12-08 �
 ## 成本
 
 创始人 9 月称算力需求每周翻倍，只能提前采购（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})、[甲子光年：是不是好生意]({{< relref "/docs/industry/sources/media/2026-10-26-jazzyear-personal-agent-business" >}})）；社区作者转述争取算力占去他约 40% 的时间（[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。12 月他回应外界拿 Grok bot 烧钱作比的质疑：服务成本每三个月下降 10 倍，质量、参与度和信任指标（连信用卡、完成购买、每日使用）都没有退化，预计 12 到 18 个月后服务一个个人助理的成本近乎可以忽略（[播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})）。12-10 他对 Bloomberg 称，随着用量增长，服务交付成本已大幅下降（[Instinct 扩张到 Android 与自有应用]({{< relref "/docs/instinct/sources/media/2026-12-10-bloomberg-expands-android-app" >}})），仍没有给出数字。降本的技术路线见 [模型]({{< relref "/docs/instinct/analysis/models" >}})。
+
+GeekWire 转述 The Information 称，夏末 Instinct 有时会警告用户正满负荷运行；当时它租用 AI 服务器，很大程度依赖开源模型，Shinn 还对投资者说有兴趣最终拥有芯片或自营数据中心（[GeekWire 解读 Amazon 交易]({{< relref "/docs/instinct/sources/media/2026-12-21-geekwire-amazon-deal" >}})）。
 
 外部估算：
 
@@ -115,12 +119,14 @@ Forter 是每日刷新的活页，上表取自资料页 12-09 取文的 12-08 �
 - **小单慢、折扣未必最优。** Jefferies 12-07 在印度用 Instinct 订杂货与咖啡后认为智能体购物可行，但小额订单执行较慢，且「直接用应用有时能提供更好的折扣」（据 ET Now 报道，[Jefferies 印度实测]({{< relref "/docs/instinct/sources/media/2026-12-08-jefferies-india-food-delivery-test" >}})，详见 [实际效果与可靠性]({{< relref "/docs/instinct/analysis/reliability" >}})）。这关系到商家与用户是否愿意经智能体下单。
 - **专注是差异。** Shinn 对 The Verge 称只专注于做懂日常生活的个人助理，这是与 OpenAI、Meta 的区别，不担心竞争（[The Verge：对比 Muse 实测]({{< relref "/docs/instinct/sources/media/2026-10-09-verge-hands-on-muse" >}})）。
 
+- **市场位置。** Deepwater 12-17 估计全球每天使用这类智能体的人约 3000 万至 4000 万，约三分之二是 Muse（机构估算，没有给 Instinct 的数字，[Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。
+
 推断：Instinct 的估值建立在交易入口的设想上。能由第三方核对的只有融资和购物流量份额；增长率、绑卡率、留存、交易额、「数百万」活跃用户都是公司自述。12 月起收入分成协议已经启动，但资料中没有任何一家商家公开分成条款，20%–30% 的比例只见于转述，因而无法判断收入规模；佣金模式能否成立，仍取决于商家是否愿意为智能体带来的订单付费。Selections 的推送说明，在佣金之外，推荐位变现的可能性并未排除。
 
 ## 资料缺口
 
 - 用户数、付费或交易用户数的官方口径：12 月「数百万」活跃用户的具体数字与活跃定义；「超10万」与每月消费超过 1300 美元的一手出处（Colossus 播客完整文字稿；王安江所列 The Information 2026-09-15 报道）。
-- 收入分成：已签协议的商家、实际比例（20%–30% 只见于转述；Bloomberg 全文、Sources 访谈全文未取得）；余额产品的上线时间与规则。
+- 收入分成：已签协议的商家、实际比例（20%–30% 只见于转述；Bloomberg 全文、Sources 访谈全文未取得）；亚马逊合作是否付费、按什么计费；余额产品的上线时间与规则。
 - Selections 的合作方、是否有分成，上线后是否调整或下线。
 - B 轮金额与累计融资的公司口径；10 月 300 亿美元估值传闻的原始报道。
 - 服务成本的具体数字（每用户成本、算力支出）。
@@ -131,11 +137,13 @@ Forter 是每日刷新的活页，上表取自资料页 12-09 取文的 12-08 �
 
 - [与 Shopify 合作]({{< relref "/docs/instinct/sources/official/2026-09-28-instinct-shopify-partnership" >}})：Shopify 合作，35% 用户网购。
 - [与 OpenTable 合作]({{< relref "/docs/instinct/sources/official/2026-10-30-instinct-opentable-partnership" >}})：OpenTable 合作。
+- [Amazon 合作公告]({{< relref "/docs/instinct/sources/official/2026-12-21-amazon-partnership" >}})：亚马逊商品推荐合作，结账留在亚马逊。
 - [官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})：公司主体。
 
 **媒体**
 
 - [播客：Noah Shinn 谈 Instinct]({{< relref "/docs/instinct/sources/media/2026-12-02-david-senra-noah-shinn-interview" >}})：12 月创始人访谈，广告与信任、余额产品、平台设想、成本每三个月降 10 倍。
+- [GeekWire 解读 Amazon 交易]({{< relref "/docs/instinct/sources/media/2026-12-21-geekwire-amazon-deal" >}})：亚马逊交易的背景与未披露的条款，30 人团队，算力与开源模型的转述。
 - [TechCrunch：Selections 争议]({{< relref "/docs/instinct/sources/media/2026-09-30-techcrunch-instinct-selections" >}})：Selections 推送与争议、交易额接近 10 亿美元、未说明用户数。
 - [SiliconANGLE：C 轮与新功能]({{< relref "/docs/instinct/sources/media/2026-09-28-siliconangle-series-c" >}})：C 轮与上一轮的金额、投资方。
 - [TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})：B 轮金额、隐身模式。
@@ -160,6 +168,7 @@ Forter 是每日刷新的活页，上表取自资料页 12-09 取文的 12-08 �
 **社区**
 
 - [Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})：Colossus 访谈全译，增长、绑卡、留存、佣金设想、拒绝订阅。
+- [Deepwater 六款基准]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})：全球智能体日活的机构估算。
 - [免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})：融资整理、抽成粗算、ACLSS 报告核查。
 - [Plaid：金融账户连接]({{< relref "/docs/instinct/sources/community/2026-11-18-plaid-instinct-financial" >}})：Plaid 连接数据。
 - [Zocdoc：预约挂号合作]({{< relref "/docs/instinct/sources/community/2026-10-29-zocdoc-instinct-booking" >}})：Zocdoc 合作与智能体流量。

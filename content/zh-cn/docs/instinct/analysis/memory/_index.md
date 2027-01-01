@@ -2,10 +2,10 @@
 title: "Instinct：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  Instinct 接入邮件、日历、位置、金融账户和购物记录，记忆是一套按日整理、用 git 管理、靠关键词检索的文本文件；显式回忆表现尚可，隐式个性化和遗忘是短板，断开服务不等于删除数据。
+  Instinct 接入邮件、日历、位置、金融账户和购物记录，记忆是一套按日整理、用 git 管理、靠关键词检索的文本文件；显式回忆表现尚可，隐式个性化和遗忘是短板，断开 Google 以外的服务不等于删除数据，断开 Google 则会清空整个账号。
 ---
 
 ## 概要
@@ -13,7 +13,7 @@ description: >
 - **接入的数据面很宽。** 上手时授予 Google Workspace 权限，之后可接其他工具、信用卡和登录凭证，另有位置共享、Plaid 金融账户、购物记录；它读不到用户与他人的 iMessage、WhatsApp 对话。
 - **记忆是文本文件，不是向量库。** 据 Supermemory 创始人的黑盒拆解：人物、组织、偏好、决策等存成带别名的 Markdown 式文件，用 git 管理；检索只做关键词匹配，没有向量索引；智能体对记忆只读，由后台进程约每 24 小时整理一次。InfoQ 访谈中千问负责人的描述、Personal Agent Bench 对一个账号的拆解都与此一致；后者还指出记忆分三处：git 跟踪的文件、可查询的连接器数据索引、只填不读的凭证保险库。
 - **显式回忆强，隐式个性化弱，记住不等于办成。** 实测中能凭模糊描述从购买记录里找出商品、记住试用到期日并提前取消、复用旅客档案；MatrAIx 评测中「记忆维护」75.5 分，高于 40 个智能体平均的 53.7。但拆解作者认为「自然个性化不一致」，PersonalAgentBench 称它在持久个人上下文上较弱，也有记者遇到它把旧区号当成所在地；MatrAIx 的一条故事线里它记住了用户的忌口餐厅，却没有完成预订。
-- **遗忘没有保障。** 拆解作者称没有自动遗忘，旧信息留在 git 历史；断开 Google 以外的服务后，已收集的数据仍保留，删除要另行请求。
+- **遗忘没有保障。** 拆解作者称没有自动遗忘，旧信息留在 git 历史；断开 Google 以外的服务后，已收集的数据仍保留，删除要另行请求；断开 Google Workspace 则相反，据 12-28 查阅的隐私政策，会立即删除全部账号数据并重置。
 - **上下文跨渠道、跨用户延伸。** iMessage 与 WhatsApp 共用一份记忆；2026-12 WhatsApp 在多数国家下线前后，创始人称记忆、已连接账号和进行中的任务会随用户迁到 RCS、Signal、Telegram 和自有应用，尚无实测。可信网络让家人朋友的 Instinct 之间互通，群聊里的 Instinct 则不碰个人账户。
 
 ## 接入哪些个人数据
@@ -76,6 +76,7 @@ description: >
 
 - **没有自动遗忘。** Shah 观察到，明确说「不会发生」的事会被删掉，但「这周末要考试」这类过期信息会一直留着，除非模型注意到；旧信息保留在 git 历史中（[Supermemory 拆解 Instinct 记忆]({{< relref "/docs/instinct/sources/community/2026-09-20-supermemory-instinct-memory-teardown" >}})）。
 - **断开不等于删除。** 2026-08 内测期，Claire Vo 断开 Google 三小时后仍收到收件箱摘要，Instinct 称邮件以纯文本保存供日后搜索；Peter Yang 要求删除 Gmail 记录被拒，团队之后在设置里加了删除外部数据的工具（[TechCrunch：隐私与安全担忧]({{< relref "/docs/instinct/sources/media/2026-08-24-techcrunch-privacy-security" >}})）。据两篇转述 2026-11-17 版条款的文章，现在断开 Google 会停止保留其数据，断开其他服务则已收集的内容（含对话记录）仍保留，要另行请求删除（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})、[免费智能体的代价]({{< relref "/docs/instinct/sources/community/2026-11-24-instinct-hidden-cost-free-agent" >}})）。Android Authority 与 Timeline 也写明断开 Gmail 不会自动删除已存数据（[Android Authority：一个月使用]({{< relref "/docs/instinct/sources/media/2026-10-17-androidauthority-one-month" >}})、[搭建个人助手六种方案]({{< relref "/docs/industry/sources/community/2026-11-22-timeline-build-personal-ai-assistant" >}})）。
+- **断开 Google 等于清空。** WPlaybook 12-28 查阅 12-23 版隐私政策：在 app.instinct.com/workspace 断开 Google Workspace，Google 与非 Google 的全部 Instinct 账号数据立即删除，账号重置，要留副本须先下载（[Instinct AI 指南]({{< relref "/docs/instinct/sources/community/2026-12-29-instinct-waitlist-hands-on" >}})）。这比 11-17 版条款解读中的「停止保留」更彻底，也意味着用户无法只撤回 Google 而保留已积累的记忆。作者没有实际操作验证。
 - **删除有成文说明，范围未及 git 历史。** Personal Agent Bench 称在账号里看到「删除有成文的说明，覆盖存储、训练、位置与桌面索引」（[Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}})），但没有引用说明正文，也没有说删除是否覆盖记忆文件的 git 历史；同文认为版本控制让纠正前的旧信息可以找回。
 - **官网的新说法。** 12-11 改版的官网称用户「可以随时移除它的访问权限」（[官网首页]({{< relref "/docs/instinct/sources/official/2026-11-05-instinct-homepage" >}})）；移除访问与删除已存数据的关系，官网没有说明。
 
@@ -83,14 +84,14 @@ description: >
 
 ## 跨渠道与跨用户的上下文
 
-- **跨渠道。** 数位時代实测，iMessage 与 WhatsApp「兩邊共用同一份記憶」（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）；作者按「四项测试」判断，一切都在同一个连续对话串里（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。2026-12 Meta 限制 WhatsApp 上的通用 AI 助手后，Instinct 自 12-14 起只在欧洲、巴西和土耳其保留 WhatsApp；Shinn 在 X 上称用户换到其他渠道，「你的记忆、已连接账号和进行中的任务都会随你迁移」（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})），进入 Google Messages 时也说「无论你在哪里用它，都是同一个 Instinct」（[Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})），Ctech、Notebookcheck 的转述相同（[以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})、[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})）。这些都是创始人的说法；六周长测的作者写明「我还没有实测过这次迁移」（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。
+- **跨渠道。** 数位時代实测，iMessage 与 WhatsApp「兩邊共用同一份記憶」（[數位時代实测]({{< relref "/docs/instinct/sources/media/2026-10-02-instinct-hands-on-businessnext" >}})）；作者按「四项测试」判断，一切都在同一个连续对话串里（[授权改写四条规则]({{< relref "/docs/instinct/sources/community/2026-11-20-instinct-terms-authorization-rules" >}})）。2026-12 Meta 限制 WhatsApp 上的通用 AI 助手后，Instinct 自 12-14 起只在欧洲、巴西和土耳其保留 WhatsApp（以色列 12-23 恢复，[以色列恢复 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-23-israel-whatsapp-restored" >}})）；Shinn 在 X 上称用户换到其他渠道，「你的记忆、已连接账号和进行中的任务都会随你迁移」（[Meta 限制 Instinct 用 WhatsApp]({{< relref "/docs/instinct/sources/media/2026-12-10-engadget-whatsapp-ban" >}})），进入 Google Messages 时也说「无论你在哪里用它，都是同一个 Instinct」（[Instinct 进入 Google Messages]({{< relref "/docs/instinct/sources/media/2026-12-10-androidauthority-google-messages" >}})），Ctech、Notebookcheck 的转述相同（[以色列拟申请临时禁令]({{< relref "/docs/instinct/sources/media/2026-12-13-ctech-israel-whatsapp-injunction" >}})、[WhatsApp 下线竞品智能体]({{< relref "/docs/industry/sources/media/2026-12-13-notebookcheck-whatsapp-rival-agents" >}})）。这些都是创始人的说法；六周长测的作者写明「我还没有实测过这次迁移」（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）。
 - **跨用户。** 创始人称可信网络（Trusted Person）让他人把日历、邮件片段按关系开放给用户的 Instinct，带「信任权重与细粒度访问边界」（[Z Finance：Noah Shinn 访谈整理]({{< relref "/docs/instinct/sources/community/2026-09-30-zfinance-noah-shinn-interview" >}})）；30 天实测的用户称她的 Instinct 能与丈夫的 Instinct 协调（[Instinct 30 天实测]({{< relref "/docs/instinct/sources/community/2026-11-05-women-ai-club-30-day-review" >}})）；一位中文用户称借两人互联的 Instinct 问到了同事的近况（[山泥菌：用 Instinct 与 Muse]({{< relref "/docs/industry/sources/community/2026-12-05-four-years-with-ai-personal-agent" >}})）。六周长测的作者设了一条常设规则：他开会或被安排占住时，他的 Instinct 自动告诉女友的 Instinct，这是全文唯一不先问他的动作，范围由他限定为「一个人、一类信息、我的会议和安排」（[Instinct 六周长测]({{< relref "/docs/instinct/sources/community/2026-12-09-haroon-six-weeks" >}})）；两个智能体之间传的是什么格式，作者也不知道。
 - **群聊。** 官方称群聊里的 Instinct「只知道群聊里的内容」，不知道任何人的账户，需要个人信息时经个人 Instinct 并先确认（[群聊全面开放]({{< relref "/docs/instinct/sources/official/2026-10-27-instinct-group-chats-everyone" >}})）。详见 [交互渠道]({{< relref "/docs/instinct/analysis/channels" >}})。
 
 ## 资料缺口
 
 - 官方从未说明记忆的结构、保存期限和整理频率；12-11 改版的官网只说连接哪些数据、用户可移除访问。现有描述来自两篇独立拆解和一段行业访谈。
-- 用户能否查看、编辑记忆文件；删除说明的正文（[Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}}) 只说覆盖存储、训练、位置与桌面索引），删除是否覆盖 git 历史中的旧记忆，删除工具是按单条记忆还是整个数据源。
+- 用户能否查看、编辑记忆文件；删除说明的正文（[Instinct 拆解]({{< relref "/docs/instinct/sources/community/2026-10-27-instinct-teardown-personal-agent-bench" >}}) 只说覆盖存储、训练、位置与桌面索引），删除是否覆盖 git 历史中的旧记忆，删除工具是按单条记忆还是整个数据源。断开 Google 触发的清空是否包括 git 历史与 Vault。
 - 连接器数据索引层的检索方式；记忆规模增长后（数月使用、超过百万 token）的检索表现，两篇拆解都未测。
 - 可信网络中对方如何授权、能否撤回。
 - 12-14 起从 WhatsApp 迁到其他渠道后，记忆与进行中的任务是否完整带过去，只有创始人的说法，未见实测。
