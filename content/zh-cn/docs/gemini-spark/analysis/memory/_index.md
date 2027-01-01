@@ -2,8 +2,8 @@
 title: "Gemini Spark：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-11
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   Task（原 Spark）的上下文主要来自用户的 Google 账号：Personal Intelligence、Gmail 与 Workspace、相册、位置和已登录网站，第三方称之为「账号即记忆」；2026-11-30 起 Pro、Ultra 用户另有按主题组织、可查看编辑的任务记忆。实测个人化程度很高，但人际关系会判断错。
 ---
@@ -17,6 +17,7 @@ description: >
 - 另一类用户能显式管理的长期上下文是技能（可复用的指令加文件，`SKILL.md` 格式）。2026-11 起技能可以分享，Gems 逐步迁移为技能。
 - 2026-11-30 起有了任务自己的记忆（Task memory）：开启后 Gemini 在对话间记住工作流、项目背景、偏好、身边的人，按主题组织，可查看、编辑；只给 Pro、Ultra 订阅者，加拿大、韩国、土耳其、欧洲经济区、英国、瑞士、尼日利亚不可用。「不再提及」某条记忆并不删除它。12-02 Tasks 本身扩大免费范围后，任务记忆仍要付费。
 - Gemini 对用户的了解绑定在单一 Google 账号上，不能同时连接多个账号（Bloomberg，2026-12-09）。
+- 2026-12-14 的新 agent 把上下文放进一条跨设备同步、不断延续的对话，不必每次重新交代；连接 Google Workspace 从可选变成前提。删除这条对话会连带删除从中创建的计划，其他聊天、已生成的文件和远程浏览器数据保留。
 - PersonalAgentEval 的召回案例中，Spark 按「常买的」续订零食棒，没有打开收件箱里的召回邮件，得 0 分；同题 Dots 得 100 分。
 
 ## 上下文来自 Google 账号
@@ -63,7 +64,20 @@ MarkTechPost 把 Spark 归入「账号即记忆」一类：依靠用户的 Googl
 
 帮助页没有写保存期限、容量和跨设备的情况。同期 ZDNET 报道 Gemini 推出「记忆摘要」，让用户查看和编辑聊天机器人掌握的个人信息（[ZDNET 免费版限额]({{< relref "/docs/gemini-spark/sources/media/2026-11-18-zdnet-tasks-free-limits" >}})）；与任务记忆的关系资料没有说明。PersonalAgentBench 观察到的跨产品现象是撤回偏好不等于删除记忆，重置后早期上下文有时重新出现，没有单列 Spark（[PersonalAgentBench]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})）。
 
-推断：任务记忆补上了此前「Task 不沉淀自己的记忆」的空白，但只给 Pro、Ultra，且地区范围比免费任务窄；免费用户的个人化仍完全依赖 Google 账号数据和 Personal Intelligence。12-02 的扩围让免费用户变多，付费与免费在记忆和上下文窗口上的差别随之影响更多人。
+推断：任务记忆补上了此前Task 不沉淀自己的记忆的空白，但只给 Pro、Ultra，且地区范围比免费任务窄；免费用户的个人化仍完全依赖 Google 账号数据和 Personal Intelligence。12-02 的扩围让免费用户变多，付费与免费在记忆和上下文窗口上的差别随之影响更多人。
+
+## 新 agent：一条持续对话作为上下文（2026-12-14 起）
+
+新 agent 让用户从上次停下的地方继续，不必每次新建聊天（[帮助：Gemini 智能体]({{< relref "/docs/gemini-spark/sources/official/2026-12-31-help-use-manage-agent" >}})）。官方把个人化的来源归于 Personal Intelligence：它连接用户选择的 Google 应用，Gemini 因此已经了解用户的日程、偏好和持续的计划（[新 Gemini agent]({{< relref "/docs/gemini-spark/sources/official/2026-12-14-new-gemini-agent" >}})）。与 Task 相比：
+
+- **前提更硬**：必须通过 Personal Intelligence 连接 Google Workspace，Task 只把它列为可用来源之一。
+- **延续方式不同**：Task 每项任务一个线程；agent 的历史都在同一条对话里。
+- **关闭主动更新不清除记忆**：聊天历史、Gemini 记忆和用户自建的计划都保留。
+- **删除是整体的**：删除 agent 聊天历史会删掉全部消息、从中创建的计划和后台子任务；其他聊天、短信、文件、远程浏览器和远程代码执行数据不删。
+
+帮助页没有说明长对话如何压缩或检索旧内容，也没有说明它与付费档任务记忆的关系。CNET 的经历提示上下文会断：agent 刚给笔记加过标签，随后就称自己做不到，作者贴出截图后才改口（[CNET 初体验]({{< relref "/docs/gemini-spark/sources/media/2026-12-29-cnet-gemini-agent-first-time" >}})）。
+
+推断：一条持续对话把记忆问题从跨线程能否记住，变成同一条对话能记多久，资料不足以判断后者。
 
 ## 实测：个人化强，关系判断会错
 
@@ -102,6 +116,7 @@ Task 线程放在 Gemini 的侧栏，按就绪、需要关注、进行中筛选�
 - 任务记忆的保存期限、容量、跨设备情况；与 Gemini「记忆摘要」的关系；任务记忆的独立实测。
 - 任务记忆为什么不在加拿大、韩国、土耳其提供。
 - Personal Intelligence 在任务中默认是否开启、不开启时任务能用哪些来源。
+- 新 agent 持续对话的上下文长度与压缩方式；它是否使用任务记忆（加拿大、韩国没有任务记忆却在首批）。
 - 多账号支持是否在计划中；Gemini 对话用于个性化搜索时是否包括任务数据。
 - PersonalAgentEval 两个总分哪个是最终口径。
 
@@ -111,3 +126,4 @@ Task 线程放在 Gemini 的侧栏，按就绪、需要关注、进行中筛选�
 - 媒体：[WIRED 上手]({{< relref "/docs/gemini-spark/sources/media/2026-05-29-wired-spark-hands-on" >}})、[The Verge 上手]({{< relref "/docs/gemini-spark/sources/media/2026-06-01-verge-spark-hands-on" >}})、[The Verge 旅行规划]({{< relref "/docs/gemini-spark/sources/media/2026-06-02-verge-spark-trip-planning" >}})、[TechRadar 五项实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-20-gemini-tasks-free-five-jobs" >}})、[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[Techno360 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-19-techno360-tasks-free-india" >}})、[ZDNET 免费版限额]({{< relref "/docs/gemini-spark/sources/media/2026-11-18-zdnet-tasks-free-limits" >}})；[MarkTechPost 横评]({{< relref "/docs/industry/sources/media/2026-11-22-best-personal-ai-agents-2026-marktechpost" >}})。
 - 社区：[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})；[Freistyle AI 小企业对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})、[PersonalAgentBench]({{< relref "/docs/industry/sources/community/2026-10-28-personal-agent-bench-micro1" >}})。
 - 2026-12-13 补充：[Tasks 取消付费要求]({{< relref "/docs/gemini-spark/sources/community/2026-12-02-plainaidaily-tasks-free-no-plan" >}})（Personal Intelligence 要求的增删、History 改名进度、任务记忆未公告）、[帮助：查找与管理任务]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-find-and-manage-tasks" >}})（12-10 改称 History）、[一提示词管晨间]({{< relref "/docs/gemini-spark/sources/media/2026-12-06-howtogeek-morning-routine-one-prompt" >}})（Workspace 连接器设置）、[Bloomberg 五款对照]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（单账号绑定、个性化搜索）、[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})（记忆维护得分与召回案例）、[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})（上下文窗口）、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})（任务记忆仅限付费）。
+- 2027-01-01 补充：[新 Gemini agent]({{< relref "/docs/gemini-spark/sources/official/2026-12-14-new-gemini-agent" >}})、[帮助：Gemini 智能体]({{< relref "/docs/gemini-spark/sources/official/2026-12-31-help-use-manage-agent" >}})（持续对话、Workspace 前提、整体删除）、[CNET 初体验]({{< relref "/docs/gemini-spark/sources/media/2026-12-29-cnet-gemini-agent-first-time" >}})（不记得自己刚做过的操作）。

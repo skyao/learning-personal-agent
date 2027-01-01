@@ -2,8 +2,8 @@
 title: "Gemini Spark：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-11
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   Task（原 Spark）的连接以 Google 自家服务为主，11-17 起加入 Google Pay 与 Wallet；第三方应用官方称有 50 多个或 60 多个，另可自填 MCP 服务器（限美国）。没有连接器的网站靠浏览器，购物走 AP2 协议。10 月曾出现表格写入被策略检查拦截的故障。
 ---
@@ -14,7 +14,9 @@ description: >
 - 第三方应用从 I/O 时的 Canva、OpenTable、Instacart 三家扩到「50 多个」（11 月产品页）或「60 多个」（11-17 博客），产品页列出的品牌包括 Lyft、Peloton、Notion、Figma、Shopify、QuickBooks、Adobe Creative Cloud 等。开发者可申请加入 Connected Apps Platform。
 - 自定义 MCP 应用 6 月 29 日起可用，限美国、18 岁以上、个人账号、英语；Google 不监控第三方服务器，所有写入操作要手动确认。
 - 购物走 Google Pay 与 Agent Payments Protocol（AP2），Visa、Mastercard 提供令牌；Universal Commerce Protocol（UCP）是下一步。
-- 连接器之外，网站交给本地 Chrome 或远程浏览器；开放网页对智能体「相当敌对」，Amazon 等网站会拦截。
+- 连接器之外，网站交给本地 Chrome 或远程浏览器；开放网页对智能体并不友好，Amazon、Walmart 等网站会拦截。
+- 12-14 的新 agent 沿用同一批连接，条件更硬：必须先连接 Google Workspace；Google Messages 连接将以 Android 测试版推出，UCP 结账称「很快」推出。
+- 集成的能力边界连 Gemini 自己也说不准：CNET 作者让它给 Google Keep 笔记加标签，第一次做成，第二次先说不支持、看过截图后改口，再执行又说工具不支持，几天后换 iPad 不到 3 分钟完成。
 - 2026-10-13 至 10-16 Spark 能读不能写 Google 表格，报错「Blocking policy check failed」；Google 没有公开说明。
 - 12 月的横向对照（截至 2026-12-11）：Bloomberg 12-09 称 Gemini 的插件约 60 个，第三方连接器在五款中最少（Dots 超过 10,000 个、Duet 超过 6,000 个、Grok Bot 超过 500 个、Muse 超过 60 个），且 Gemini 只能绑定单一 Google 账户。几份对照的共同判断是 Task 胜在 Google 生态内不用额外配置，覆盖面受生态限制。
 
@@ -35,7 +37,11 @@ Workspace 中能做的操作（[帮助：任务与工作流]({{< relref "/docs/g
 
 这些能力分批加入：6 月 29 日接入 Google Tasks、Keep 和读取文档评论，7 月 14 日扩充表格、幻灯片和共享文件的编辑（[更新日志]({{< relref "/docs/gemini-spark/sources/official/2026-07-17-whats-new-for-spark" >}})）；8 月 13 日改用 Gemini 3.7 Flash 时官方称改进了对 Workspace 的工具使用（[3.7 Flash 发布]({{< relref "/docs/gemini-spark/sources/official/2026-08-13-gemini-3-7-flash-spark" >}})）；约 2026-09 起相册在任务中逐步可用（[帮助：相册工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-google-photos-workflows" >}})）。heysidekick 指出，Gemini 里的 Google Workspace 是一个连接，断开会同时切断 Gmail、日历、云端硬盘、Keep、Tasks（[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})）；Easy AI How-Tos 的免费账号实测也只遇到一个同意屏，而不是每个应用一个，同意屏中提到人工审核和数据可能用于训练（[免费版 Tasks 实测（Easy AI How-Tos）]({{< relref "/docs/gemini-spark/sources/media/2026-11-28-how-to-use-gemini-tasks" >}})，详见[隐私]({{< relref "/docs/gemini-spark/analysis/privacy" >}})）。
 
-Lifehacker 认为 Gmail 集成「深入而稳定，光这一点就值了」，留在 Google 生态内最好（[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})）。
+Lifehacker 认为 Gmail 集成深入扎实，单凭这一点就值了，留在 Google 生态内最好（[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})）。
+
+新 agent 的设置页要求先通过 Personal Intelligence 连接 Google Workspace（[帮助：Gemini 智能体]({{< relref "/docs/gemini-spark/sources/official/2026-12-31-help-use-manage-agent" >}})）；Google Messages 连接即将以 Android 测试版推出，可从短信提取信息、起草和发送回复（[新 Gemini agent]({{< relref "/docs/gemini-spark/sources/official/2026-12-14-new-gemini-agent" >}})）。
+
+Keep 的实测暴露了集成能力的不稳定。CNET 作者约有 1,300 条笔记，agent 找出约 350 条可删的并建标签归类，作者只剔除了 3 条；接着让它给食谱笔记加已有标签，它称集成不允许，看过作者的截图后承认「我的系统里有一些过时的信息，说我没法通过集成管理标签」，再执行时又说当前会话的工具不支持；几天后在 iPad 上重试，不到 3 分钟完成（[CNET 初体验]({{< relref "/docs/gemini-spark/sources/media/2026-12-29-cnet-gemini-agent-first-time" >}})）。帮助页对 Keep 只列了查找和创建，没有列标签（[帮助：任务与工作流]({{< relref "/docs/gemini-spark/sources/official/2026-11-05-help-tasks-and-workflows" >}})）。
 
 ## 第三方应用
 
@@ -76,6 +82,8 @@ Muse 替代品对照一文称无法确认自定义 MCP 的现状（[Muse 替代�
 - 用 Google 的 Shopping Graph 比较商品；博客示例中 Gemini 还找到折扣码。Instacart 的流程是 Gemini 加好购物车后把订单交给 Instacart 完成。
 - 下一步要把 Universal Commerce Protocol（UCP）集成进 Gemini。
 
+Deepwater 的真实购物测试中，Gemini 9 次只完成 1 次，是 DoorDash 订单；Walmart 先用 CAPTCHA 迫使人工接管，又拒绝了 Link 的一次性卡（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。这是 Link 卡的结果，不代表 Google Pay 与 AP2 的成功率。12-14 公告称符合条件的商品很快改由 UCP 结账，可保留信用卡奖励（[新 Gemini agent]({{< relref "/docs/gemini-spark/sources/official/2026-12-14-new-gemini-agent" >}})）。
+
 支付的确认与额度规则见[安全]({{< relref "/docs/gemini-spark/analysis/security" >}})。
 
 ## 没有连接器时走浏览器
@@ -92,6 +100,7 @@ Muse 替代品对照一文称无法确认自定义 MCP 的现状（[Muse 替代�
 
 - 第三方应用的完整清单（50 多个还是 60 多个）；Connected Apps Platform 的审核规则。
 - 自定义 MCP 应用何时开放到美国以外和 Mac。
+- UCP 结账的推出时间与覆盖商品；Keep 标签操作是否为正式支持的能力。
 - AP2 的独立分析；哪些商家支持 Google Pay 结账。
 - 10 月表格写入故障的官方说明。
 - 浏览器路径有没有按网站的设置（放行或屏蔽哪些网站）。
@@ -103,3 +112,4 @@ Muse 替代品对照一文称无法确认自定义 MCP 的现状（[Muse 替代�
 - 媒体：[Lifehacker 实测]({{< relref "/docs/gemini-spark/sources/media/2026-11-24-gemini-tasks-surprisingly-useful" >}})、[免费版 Tasks 实测（Easy AI How-Tos）]({{< relref "/docs/gemini-spark/sources/media/2026-11-28-how-to-use-gemini-tasks" >}})；[iThome 五款比较]({{< relref "/docs/industry/sources/media/2026-10-02-ithome-five-proactive-agents" >}})、[WIRED：六款智能体]({{< relref "/docs/industry/sources/media/2026-10-27-wired-every-major-ai-agent" >}})、[Muse 替代品对照]({{< relref "/docs/industry/sources/media/2026-11-25-meta-muse-alternatives-9-agents" >}})。
 - 社区：[开发者论坛：表格写入失败]({{< relref "/docs/gemini-spark/sources/community/2026-10-13-google-dev-forum-sheets-blocked" >}})、[heysidekick 辨析]({{< relref "/docs/gemini-spark/sources/community/2026-11-25-heysidekick-tasks-vs-google-tasks" >}})；[Freistyle AI 小企业对比]({{< relref "/docs/industry/sources/community/2026-11-05-ai-agents-compared-small-business" >}})。
 - 2026-12-13 补充：[Bloomberg 五款对照]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})（约 60 个插件、同类最少、单账户绑定）、[一提示词管晨间]({{< relref "/docs/gemini-spark/sources/media/2026-12-06-howtogeek-morning-routine-one-prompt" >}})（Workspace 连接器开启路径）、[Tasks 取消付费要求]({{< relref "/docs/gemini-spark/sources/community/2026-12-02-plainaidaily-tasks-free-no-plan" >}})（第三方连接清单含 Viator）、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})（60+ 个应用、MCP 仅限美国）、[Dots 与 Tasks 对照]({{< relref "/docs/industry/sources/community/2026-12-03-dots-vs-gemini-tasks-freshsynapse" >}})（Dots 插件数对照）、[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})（Target 购物车留不住商品）、[Personal Agent 深度调研]({{< relref "/docs/industry/sources/community/2026-12-02-personal-agent-deep-dive" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})（生态原生的定位）。
+- 2027-01-01 补充：[新 Gemini agent]({{< relref "/docs/gemini-spark/sources/official/2026-12-14-new-gemini-agent" >}})、[帮助：Gemini 智能体]({{< relref "/docs/gemini-spark/sources/official/2026-12-31-help-use-manage-agent" >}})（Workspace 前提、Google Messages、UCP）、[CNET 初体验]({{< relref "/docs/gemini-spark/sources/media/2026-12-29-cnet-gemini-agent-first-time" >}})（Keep 标签能力前后不一）、[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})（真实购物与支付被拒）。
