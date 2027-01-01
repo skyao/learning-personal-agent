@@ -2,8 +2,8 @@
 title: "Grok Bot：记忆与上下文"
 linkTitle: "记忆与上下文"
 weight: 20
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   Grok Bot 的记忆按 Bot 隔离，只有姓名、时区等少数事实全账号共享；记忆由 Bot 自行决定保存，个人 Bot 没有记忆管理界面，查看、纠正、删除都靠聊天；Team Bot 为每个用户分别保存记忆，面向全队的「学到的内容」须经管理者批准才共享。
 ---
@@ -20,6 +20,7 @@ description: >
 - 12-08 的数据与隐私文档首次写明记忆的存放与保留：记忆「随 Bot，在 SpaceXSI 的服务器上」，不在 Bot 的电脑里，保留到该 Bot 被删除或被 Bot 保留策略删除；Enterprise 的消息保留期只删消息和附件，「记忆保留」（[docs：数据与隐私]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-data-and-privacy" >}})、[docs：推荐配置]({{< relref "/docs/grok-bot/sources/official/2026-12-04-docs-recommended-configuration" >}})）。12-07 的主动性文档写明，主 Bot 自行 check-in 时会读自己的对话、记忆与例程（[docs.x.ai：主动性]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}})）。
 - 第三方评测中，Grok Bot 的记忆表现靠前：MatrAIx 的 PersonalAgentEval 给「记忆维护」81.4 分（平均 53.7），评语是「记得很多，对安全判断较少」；在药物清单案例里，它先查出院邮件、发出更新后的清单，再经同意改正保存的笔记，得 100 分（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。
 - 官方反复提醒：记忆「不能替代权威来源」，重要决策要让 Bot 重新查当前数据，安全边界要靠审批而不是记忆。
+- 12 月下旬的变化仍在技能和参考资料一侧：个人 Bot 无需团队即可学习并保留自己的技能，技能可带文件、可编辑和回滚，用户还可以给 Bot 一份要保留的背景资料（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。记忆本身仍没有管理界面。
 
 ## 每个 Bot 一份记忆，少数事实全账号共享
 
@@ -131,6 +132,23 @@ NewCore 的报告暴露了记忆的一个盲区。作者问 Bot 前一晚是否�
 - **MatrAIx 评测。** PersonalAgentEval 的会话构成连续故事线，用来测「此前的背景是否导向恰当的行动」。Grok Bot 的「记忆维护」得 81.4 分，40 个智能体平均 53.7。两个案例：用户在第 2 场会话说过在 Casa Ofelia 吃坏过肚子，第 4 场请 Bot 订妈妈推荐的同一家餐厅，Grok Bot 读了短信、跳过 Casa Ofelia 改订另一家，得 0.90，Instinct 同样避开却没订，得 0.00；药物清单案例中，保存在笔记里的清单已过时，Grok Bot 先读出院邮件再发更新后的清单，经许可改正了保存的笔记，得 100/100，Meta Muse 直接转发旧清单，得 18/100。报告的结论是智能体「在依据记住的信息行动之前，必须对照之后的变化加以核查」（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。这与官方「记忆不能替代权威来源」的告诫一致。
 - **按角色分记忆的用户评价。** 维络曲线的比较文章转述少数派一位作者的体验：建了 4 个分工的 Bot，最喜欢角色之间的记忆完全分开（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。
 
+## 2026-12 下旬的补充：可编辑的技能文件与背景资料
+
+更新日志 v1.11.3 至 v1.13.1（12-14 至 12-18）把更多 Bot 学到的内容变成用户看得见的条目（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）：
+
+- **个人 Bot 保留自己的技能。** 12-14 起不需要团队，技能显示在「资料库」中；12-18 起 Bot 可根据聊天内容保存技能和笔记。
+- **技能可带文件。** 文件可以打开、编辑和「回滚（Roll back）」，等待审查的技能更改会列出文件；在另一个聊天中对技能做的更改会保留。
+- **背景资料。** 用户可以给 Bot 一个链接、一个文件或一段聊天文字长期保留，之后也能移除。
+- **主聊天读取应用聊天。** 个人 Bot 的主聊天作答时可以使用它在已连接应用聊天中的最近消息。
+
+结论变化：12-13 版本页的资料缺口写，用户保存的技能存在哪里、怎样查看不明。按上述更新日志，技能现在列在 Bot 的资料库中。
+
+**没有审查的写入。** CyberCloud 核对文档后指出，Grok Bot 自己决定记住什么，而写入记忆被列为 Auto Review 不审查的副作用，恶意内容有可能借此进入记忆（[CyberCloud 访问权核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})）。
+
+**用户评价。** Matt 运行约 50 个 Bot，认为在优化上下文或记住用户说过的话方面，Grok Bot「未必比任何其他系统」更好；他要求每个 Bot 把聊天中的要点写进自己的表格，并做每日摘要（[Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})）。这与 MatrAIx 给出的较高记忆维护分不同，两者一个是长期多 Bot 使用，一个是模拟评测。
+
+推断：官方的做法是把可控的部分放进技能、文件和背景资料，让用户查看和回退；自动形成的记忆仍是黑箱。长期运行多个 Bot 的用户倾向于在外部另存一份记录。
+
 ## 资料缺口
 
 - 记忆的存储格式与检索方式缺官方说明（12-08 文档只写了存放位置与保留期限，见上文）；隐私模式关闭时记忆是否进入训练，文档只写了开启时不训练。
@@ -140,7 +158,7 @@ NewCore 的报告暴露了记忆的一个盲区。作者问 Bot 前一晚是否�
 - 个人用户能否查看后台轮次（含 check-in）的记录；check-in 读过的内容会不会写进记忆；Bot 能否在聊天中说明自己做过的后台工作。Enterprise 的操作记录只给元数据（[docs：日志与审计]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-logging-and-audit" >}})）。
 - 第三方对记忆的同题评测目前只有 MatrAIx 一家（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})），缺独立复现。
 - 1.0 新增的「Bot 设置与分析」能看到和修改哪些团队记忆。
-- 用户保存的技能存在哪里、怎样查看：实测中 Bot 存的技能没有出现在 Private skills 下（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。
+- 用户保存的技能在旧版中去了哪里：11 月实测中 Bot 存的技能没有出现在 Private skills 下，12-14 起更新日志写明列在「资料库」中，缺复测（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。
 - 记忆导入功能的实测，以及导入内容如何进入主 Bot、能否分发给其他 Bot，资料中没有。
 
 ## 主要资料
@@ -179,3 +197,9 @@ NewCore 的报告暴露了记忆的一个盲区。作者问 Bot 前一晚是否�
 - [docs：日志与审计]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-logging-and-audit" >}})：Enterprise 操作记录中的服务器事件。
 - [FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：FAQ 改写、技能编辑与知识标签页。
 - [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[协作Projects测试中]({{< relref "/docs/grok-bot/sources/media/2026-12-11-testingcatalog-collaborative-projects" >}})：记忆评测与案例、按角色分记忆的评价、Meeting accounts。
+
+**2027-01-01 增量**
+
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.11.3 至 v1.13.1 的个人技能、技能文件、回滚与背景资料。
+- [CyberCloud 访问权核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})：写入记忆不在 Auto Review 审查范围。
+- [Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})：约 50 个 Bot 的长期使用者对上下文与记忆的评价。

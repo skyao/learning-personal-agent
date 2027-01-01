@@ -2,10 +2,10 @@
 title: "Grok Bot：设备"
 linkTitle: "设备"
 weight: 60
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  Grok Bot 的工作在每位用户一台的云端计算机上完成。桌面端（macOS、Windows、Linux）和手机端（iPhone、Android）只用来聊天、审核和审批，两端看到的是同一批 Bot 和同一台云端计算机。桌面电脑还可以作为 Bot 的本地执行端和网络出口。车内可经 CarPlay 和 Tesla 与 Bot 语音交流。2026-12 起 iPhone 应用可读 Apple Health，Apple Watch 应用可在手腕上与 Bot 语音通话；资料中没有眼镜或专用硬件。
+  Grok Bot 的工作在每位用户一台的云端计算机上完成。桌面端（macOS、Windows、Linux）和手机端（iPhone、Android）主要用来聊天、审核和审批，两端看到的是同一批 Bot 和同一台云端计算机。桌面电脑还可以作为 Bot 的本地执行端和网络出口；Mac 版 1.17.0 起，获准的 Bot 还能看屏幕并操作鼠标键盘，仍在渐进放量。车内可经 CarPlay 和 Tesla 与 Bot 语音交流。2026-12 起 iPhone 应用可读 Apple Health，Apple Watch 应用可在手腕上与 Bot 语音通话；资料中没有眼镜或专用硬件。
 ---
 
 ## 概要
@@ -20,6 +20,7 @@ description: >
 - 2026-12 Apple 设备一侧有两次扩展。12-04 iPhone 应用加入 Apple Health 连接器，只读心率、活动、睡眠等用户允许的数据，读取后发给 Grok 作答（[接入 Apple Health]({{< relref "/docs/grok-bot/sources/media/2026-12-04-grok-bot-apple-health" >}})）。12-10 Apple Watch 应用上线，有通话按钮、设置和以文字显示回复的界面，主要是与 Bot 语音通话（[登陆 Apple Watch]({{< relref "/docs/grok-bot/sources/media/2026-12-10-grok-bot-apple-watch" >}})）；社区作者称手表是启动和批准任务的遥控器，工作仍在云端电脑上完成（[Grok Bot 手表与健康数据]({{< relref "/docs/grok-bot/sources/community/2026-12-10-the5krunner-apple-watch-health" >}})）。资料中没有眼镜或专用硬件。
 - Bloomberg 12-09 比较 Apple 用户的体验时写道，Dots 有 iCloud Mail 和 Calendar 插件，设备不在线也能处理；Muse 和 Grok 的邮件与日历整合「只在你的 Mac 开着时才有效」，但两者的 iPhone 应用能与 Apple Home 整合（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。这类经用户设备读写 Apple 数据的集成，与托管电脑上的工作不同，依赖用户设备在线。
 - 2026-11 中旬有一份 Windows 真机安装实测（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）：安装包由 Cursor 背后的 Anysphere, Inc. 签名，Windows 1.1.0 版中作者找不到 Settings 界面，用量和连接改到 grok.com/dashboard 管理。
+- 2026-12 下旬，用户自己的 Mac 多了一个角色：第三方在 1.17.0 版中核实，Bot 可在获准后看到屏幕、移动鼠标和打字；功能按账号渐进放量，官方更新日志与文档截至 12-31 都没有记载（[GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})）。12-18 iPhone 应用正式支持 CarPlay（[9to5Mac：CarPlay]({{< relref "/docs/grok-bot/sources/media/2026-12-18-grok-bot-carplay" >}})）。
 
 ## 桌面与手机：同一台云端计算机的两个入口
 
@@ -134,12 +135,35 @@ Not a Tesla App 在 2026-10-15 的报道中提到，上个月特斯拉在车辆�
 
 推断：语音指南说明车里至少有语音入口；更新日志的审批规则说明 Bot 还能向 Tesla 车辆发出开锁、借车类控制命令。两者是否是同一个集成、经车载系统还是 Tesla 账号连接器实现，资料没有说明。
 
+2026-12 下旬两个入口都有了进展。9to5Mac 12-18 报道 iPhone 应用正式支持 CarPlay，也可在 Apple 的 HomeView 上使用；Muse 与 Claude Duet 在同一个月登陆 CarPlay（[9to5Mac：CarPlay]({{< relref "/docs/grok-bot/sources/media/2026-12-18-grok-bot-carplay" >}})）。英国选购指南写 Tesla 2026 Holiday Update（2026.44.25）让已有 Grok Bot 的车主可从驾驶座与 Bot 对话（[英国选购指南]({{< relref "/docs/industry/sources/community/2026-12-28-uk-buyers-guide" >}})，案头整理）。
+
+## Mac 本地电脑控制（2026-12-31 起见于第三方核查）
+
+此前 Bot 对用户电脑只能执行命令、处理文件和借用网络出口，看不到屏幕。GrokShelf 12-31 打开自有 Mac 上的 1.17.0 应用，在 Settings > Permissions 下看到「Control this computer」，应用的说明是「Grok Bot 在工作时会看到你的屏幕并移动你的鼠标和键盘。按 Stop 即可收回控制权。」（[GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})）
+
+| 方式 | 在哪里工作 | 能做什么 |
+| --- | --- | --- |
+| Bot 自己的计算机 | 云端 | 浏览、运行应用、生成文件；用户合上电脑仍继续 |
+| Execution on this computer | 用户的电脑 | 运行命令、处理文件，看不到屏幕 |
+| Control this computer（新） | 用户的 Mac | 看屏幕、点击、打字；Mac 须唤醒并打开 Grok Bot |
+
+使用条件与授权（同上）：
+
+- 仅有 1.17.0 不够，还要 xAI 为账号打开开关；macOS 会另外请求屏幕录制等权限，工作用 Mac 可能需要管理员批准。
+- 授权从严到宽有四档：每次点击或按键前都问、本轮回复内有效、空闲两小时后失效、不再询问。按 Stop 立即收回。
+- Windows 版有单独的开关，作者没有发现已经开通的迹象。
+
+作者说明只核实了应用内的文字，没有做正式测试，不算评测。同文梳理的经过是：11 月初 Cursor 论坛的工作人员称该能力在 Grok Bot 中不可用，11 月下旬 TestingCatalog 发现了标为不可用的设置区块。风险见[安全]({{< relref "/docs/grok-bot/analysis/security" >}})。
+
+推断：Grok Bot 此前的定位是把工作放在云端、不占用用户的机器。本地控制补上了没有网页版的桌面应用和只存在本机的文件，但要求用户的电脑在线，与云端持续运行、合上笔记本也不中断的主线相反，更像补充而不是替代。
+
 ## 资料缺口
 
 - 眼镜、专用硬件：资料中没有任何说明。Apple Watch 应用除语音通话外能否审批、看任务进度，没有官方说明；Android 手表（Wear OS）没有对应资料。
 - Apple Health 数据的保留期限、是否用于训练；手机离线时例程能否读取 Health；Android 是否有对应的健康数据连接器。
 - 依赖 Mac 在线的邮件与日历整合具体指哪些应用（Bloomberg 只有一句）。
-- Tesla 与 CarPlay 集成的形态、上线时间、开放范围，以及 Bot 可执行的车辆命令清单。语音指南只有一句说明和一张截图。
+- Tesla 集成的官方说明与开放范围，以及 Bot 可执行的车辆命令清单；CarPlay 已于 12-18 开放，官方文档仍未见。
+- Mac 本地电脑控制的官方文档、开放范围与独立实测；Windows 版何时开通。
 - Windows 版的设置界面：11 月中旬的 1.1.0 实测找不到 Settings，官方文档没有说明各平台设置界面的差别。
 - `user-phone`、`user-device` 的具体能力：Bot 能在手机上做什么，是否像其他产品一样读写短信、通知（这份工具分类已从推理钩子文档的现行版本中消失）。
 - 手机端与桌面端功能差异的完整清单（11-28 版入门文档删去了「仍在桌面端」一句，现行限制不明）；Android 平板的支持情况（官方只写明 iOS 应用可在 iPad 上运行）。
@@ -191,3 +215,8 @@ Not a Tesla App 在 2026-10-15 的报道中提到，上个月特斯拉在车辆�
 - [常见问题]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})：iPad 支持、语言数。
 - [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：受管手机的登录策略。
 - [Grok Bot 详解]({{< relref "/docs/grok-bot/sources/community/2026-08-20-grok-bot-explained-stacktree" >}})、[Grok Bot 与 Duet 配置]({{< relref "/docs/industry/sources/community/2026-12-11-crumpy-grok-bot-duet-setup" >}})：第三方对 Android 的过时说法。
+
+**2027-01-01 增量**
+
+- [GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})：三种工作方式、授权四档与放量状态。
+- [9to5Mac：CarPlay]({{< relref "/docs/grok-bot/sources/media/2026-12-18-grok-bot-carplay" >}})、[英国选购指南]({{< relref "/docs/industry/sources/community/2026-12-28-uk-buyers-guide" >}})：CarPlay 正式开放与 Tesla 车内使用。

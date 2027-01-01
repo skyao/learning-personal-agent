@@ -2,8 +2,8 @@
 title: "Grok Bot：商业与规模"
 linkTitle: "商业与规模"
 weight: 110
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   Grok Bot 不单独收费，捆绑在 X、Cursor 和 SuperGrok 的订阅里，用量超出部分按量计费，同时以 Team Bots 和 Enterprise 功能面向企业；规模数字只有官方的「数千家组织」「数百万个 Bot」、第三方的日活估计和经中文文章转引的周用户数字，Musk 在 2026-11-01 承认服务成本相对收入「高得不可持续」并收紧了用量。
 ---
@@ -19,6 +19,7 @@ description: >
 - Grok Bot 依托 SpaceX 对 Cursor 的收购：账号、计费和文档原本都在 Cursor 体系内，12-10 版官方文档已把 Cursor 统一改称 Grok Build（[FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})、[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）；SpaceX 文件称 AI 占公司收入 52%，但资料中没有 Grok Bot 单独的收入。
 - 12 月的第三方评价多把价格当作短板：The AI Spotlight 的同题测试称「价格与质量正在脱钩」，免费的 Gemini Tasks 赢下最难一轮（[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})）；维络曲线把它推荐给需要分工的行销、电商与成长团队，同时提醒「要預留用量預算」（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。
 - 2026-12-02 官方发布面向小企业的连接器（QuickBooks、Gusto、Shopify、HubSpot、Google Ads 等 12 个），用三家四人左右小企业的自述作证据，把「交给承担完整职责的 Bot」从企业团队延伸到人手最紧的小企业；仍没有用户数或收入（[小企业连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-02-grok-bot-small-business-connectors" >}})）。
+- 12 月下旬的商业动作有三项：周额度临时翻倍（[周额度翻倍]({{< relref "/docs/grok-bot/sources/official/2026-12-22-weekly-limits-doubled" >}})）、8 美元的 Plus 开始放量（[GrokShelf：Plus 放量]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-plus-plan" >}})）、向商家开放认领网站和添加商品目录的门户（[商家页面]({{< relref "/docs/grok-bot/sources/official/2026-12-30-merchant-portal" >}})）。仍没有官方用户数。Deepwater 称 10 月中旬 Grok Bot 约有 100 万注册用户，但同一文章引用的 Pew 比例会推出 2,500 万美国试用者，两者对不上（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。
 
 ## 不单独收费，随订阅捆绑、超额按量计费
 
@@ -172,6 +173,19 @@ a16z 与 The Prompting Company 在 2026-10-22 至 11-08 对 Grok Bot、Muse、In
 - 官方 12-03 的指南称，SpaceXSI 内部「最热门的团队 Bot」是一个开通账号与订阅的 Bot，使用方覆盖 GTM（为潜在客户开通试用账号）、招聘（为参加工作试用的面试者开通账号）、工程与产品（测试账号）和支持团队（赠送额度）（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。这是厂商自述，没有使用量数字。
 - Latent Space 12-03 的节目页转述 Lauren Tan：她的团队 10 月合并约 11,000 个 PR，新功能不到五分之一（[深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})）。YC 访谈中「每月提交四千个 PR」说的是 Tan 本人（[YC 核心团队访谈]({{< relref "/docs/grok-bot/sources/media/2026-11-14-rise-of-ai-coworkers" >}})），两者口径不同，不能直接比较。
 
+## 2026-12 下旬：放宽额度、下探价位、接入商家
+
+**从收紧到放宽。** 11-01 Musk 以成本为由收紧限额，12-22 官方把周额度翻倍到 2027-01-04（[周额度翻倍]({{< relref "/docs/grok-bot/sources/official/2026-12-22-weekly-limits-doubled" >}})），12-31 又有 8 美元 Plus 用户获得 Grok Bot（[GrokShelf：Plus 放量]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-plus-plan" >}})）。推断：成本压力可能有所缓解，也可能是用假期促销换取新用户；翻倍是临时的，Plus 放量没有书面承诺，现有资料不足以判断限额政策已经转向。
+
+**商家门户（12-30）。** 官方页面邀请商家用工作邮箱登录商家门户，认领网站并添加商品目录，「以便 Grok Bot 能更频繁地展示它们」，购买走商家自己的结账流程（[商家页面]({{< relref "/docs/grok-bot/sources/official/2026-12-30-merchant-portal" >}})）。页面没有提到费用、抽成或排序规则。推断：这是 Grok Bot 资料中第一个面向商家的入口，商品目录会影响展示频率，推荐结果与商家合作之间的关系值得留意。
+
+**用户规模的第三方数字。** Deepwater 的基准测试文章给出两组数字（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）：
+
+- 到 10 月中旬，Muse 已有超过 1000 万注册用户，Grok Bot「约有 100 万」。
+- 引用 Pew Research，约 11% 的美国男性和 4% 的美国女性使用过 Grok Bot，由此推算美国约 2500 万人试用过，每天约 500 万至 1000 万用户。
+
+两组数字相差一个数量级以上。同一段落前面刚说明 1.17 亿这个数字指 Grok 聊天机器人。推断：Pew 的比例很可能指的是 Grok 聊天，而不是 Grok Bot；在找到 Pew 原文之前，不宜当作 Grok Bot 的用户规模。注册用户约 100 万与经中文文章转引的付费周用户约 80 万（10 月上旬）在量级上相容，但两处都没有一手出处。
+
 ## 资料缺口
 
 - 官方的用户数、日活、付费人数、Grok Bot 单独的收入；「数千家组织」「数百万个 Bot」的口径。
@@ -184,6 +198,8 @@ a16z 与 The Prompting Company 在 2026-10-22 至 11-08 对 Grok Bot、Muse、In
 - 小企业连接器的客户规模、开放档位与独立案例。
 - Cursor 改称 Grok Build 的官方公告与生效日期（12-10 版文档已全文改称，「11 月 30 日之前」只有 MadRobot 一处）；改名是否影响 Grok Build 与 Grok Bot 的计费归属。
 - Forter 各版快照的原始存档：资料页只保留最新快照，此前各版数字只在收录说明里。
+- Deepwater 所引 Pew 调查的原文与问法（是 Grok 还是 Grok Bot）；「约有 100 万」注册用户的出处。
+- 商家门户是否收费、抽成，商品目录如何影响推荐排序，已有多少商家加入。
 
 ## 主要资料
 
@@ -243,3 +259,9 @@ a16z 与 The Prompting Company 在 2026-10-22 至 11-08 对 Grok Bot、Muse、In
 - [FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})、[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})（12-10 重收）、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：Cursor 改称 Grok Build，Team Bot 的组织内共享与移交所有权。
 - [Grok Bot 手表与健康数据]({{< relref "/docs/grok-bot/sources/community/2026-12-10-the5krunner-apple-watch-health" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})：归属链与 600 亿美元收购的第三方说法。
 - [四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})、[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})、[过夜迁移 QuickBooks]({{< relref "/docs/grok-bot/sources/community/2026-12-11-paintos-overnight-migration" >}})、[群聊回来了]({{< relref "/docs/grok-bot/sources/community/2026-11-30-grok-bot-group-chat-removed" >}})：价格与质量、市场规模、用户与厂商自述的单位经济、群聊成本。
+
+**2027-01-01 增量**
+
+- [商家页面]({{< relref "/docs/grok-bot/sources/official/2026-12-30-merchant-portal" >}})：商家门户与商品目录。
+- [周额度翻倍]({{< relref "/docs/grok-bot/sources/official/2026-12-22-weekly-limits-doubled" >}})、[GrokShelf：Plus 放量]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-plus-plan" >}})：额度翻倍与 Plus 放量。
+- [Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})：注册用户与 Pew 比例的第三方说法。

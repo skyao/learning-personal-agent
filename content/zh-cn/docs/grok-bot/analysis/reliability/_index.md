@@ -2,10 +2,10 @@
 title: "Grok Bot：实际效果与可靠性"
 linkTitle: "实际效果与可靠性"
 weight: 120
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  在多家社区和媒体的横向实测中，Grok Bot 在接入工作系统的任务上多次排第一，评价集中在「就是能用」、成品质量高；在订票、地点问答、专家评分基准这类不依赖连接器的测试里处于中游；12 月的 PersonalAgentEval 模拟评测（50.0%，跟踪产品中第四）和 AI Spotlight 四款同题测试（最难一轮输给 Gemini Tasks）也是如此。反复出现的问题是用量上限、多 Bot 长期运行不稳定、编码修复不可靠、默认设置下回复慢，以及官方文档自列的一批连接与例程故障。
+  在多家社区和媒体的横向实测中，Grok Bot 在接入工作系统的任务上多次排第一，评价集中在「就是能用」、成品质量高；在订票、地点问答、专家评分基准这类不依赖连接器的测试里处于中游；12 月的 PersonalAgentEval 模拟评测（50.0%，跟踪产品中第四）和 AI Spotlight 四款同题测试（最难一轮输给 Gemini Tasks）也是如此。12 月下旬 Deepwater 的六款同机测试中，它以 93% 居首，领先来自真实购物与代打电话，跟进类只有 75%。反复出现的问题是用量上限、多 Bot 长期运行与协作不稳定、编码修复不可靠、默认设置下回复慢，以及官方文档自列的一批连接与例程故障。
 ---
 
 ## 概要
@@ -21,6 +21,8 @@ description: >
 - 12 月新收的同题对照仍没有改变工作任务领先、其余中游的格局：PersonalAgentEval 在模拟个人世界里给 Grok Bot 的任务完全解决率是 50.0%，低于 Instinct（60.5%）和并列的 Duet、Dots（55.9%）；The AI Spotlight 单人单次的四款测试中，它赢了旅行一轮，最难的开店一轮被评为「失败了」；Sengi 的招聘寻源测试中，它的前 10 名得分排第二，头号人选是全场最好的一位（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})、[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})、[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})）。业務システム.com、Secmunch、NeatRead 等几篇 12 月对照没有实测 Grok Bot，只按公开信息列表。
 - 12 月的新报告补了两类行为：做完一段就停下等用户（Sengi 测试中收到 6 次「Please continue.」，而后台搜索一直在跑）；出了故障会主动说明（Bloomberg 记者称改 Google 密码导致日历连接断开时「Grok Bot 立刻通知了我」）。用量仍是最常见的抱怨：Bloomberg 称它比其他产品更快触及每周上限，Vaul Labs 的作者用最便宜的方案两天就撞到上限（[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。
 - 官方 12-08 至 12-11 的更新日志（v1.9.0 至 v1.11.1）又修了一批报告与实际不符的问题：无法发到 Slack 时不再声称已发送，餐厅预订看到确认后才报告完成，已购买的购物车条目不会被再次购买（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+- **12 月下旬的新结论。** Deepwater 在同一部 iPhone 上给六款产品各跑 114 次测试，Grok Bot 通过率 93%，领先 Instinct（87.0%）和 Muse（86.1%）；购物 9 次成 8 次、电话 9 次全成，跟进类 75%（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。此前工作任务领先、其余中游的判断需要修正：在需要花钱和打电话的消费类任务上，它也领先。
+- **多 Bot 协作有了对照数据。** Kingy 的六个虚构商业决策，单 Bot 通过 6 个，三 Bot 团队通过 1 个，差距主要来自管理者没拿到员工记录，不是判断错误（[Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}})）。
 
 ## 横向实测：工作任务领先，日常任务一般
 
@@ -188,6 +190,31 @@ Bloomberg 记者称，改 Google 密码导致 Google Calendar 连接断开时「
 - 维络曲线转述：11 月有同时跑 50 个 Bot 的用户称同样的工作突然要用掉 4 倍用量，也有人称原本能撑 7 天的 200 美元方案中度使用 14 小时就用完（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。这是二手转述，原帖不在资料库中。
 - 长期使用者的自述偏正面：人蔘 Try Catch 的作者同时用四款助理，称 Grok Bot「最順手」，个人杂事和网站平常的巡检维运几乎都由它负责（[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）；Crumpy 的作者把 Grok Bot 用作 homelab AI 团队的 NOC 已有一阵子（[Grok Bot 与 Duet 配置]({{< relref "/docs/industry/sources/community/2026-12-11-crumpy-grok-bot-duet-setup" >}})）。
 
+## 2026-12 下旬的实测：购物与电话领先，跟进与多 Bot 协作薄弱
+
+| 测试方 | 时间与条件 | Grok Bot 的结果 | 资料 |
+| --- | --- | --- | --- |
+| Deepwater | 六款同一部 iPhone 15 Pro、同账号，38 项任务各 3 种提示，每款 114 次，历时六周；Grok Bot 用 SuperGrok 计划 | 93% 居首（Instinct 87.0%、Muse 86.1%、Poke 74%、Siri 48%） | [Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}}) |
+| Kingy | 桌面版 1.17.0，六个虚构商业决策，单 Bot 与三 Bot 团队各一次 | 单 Bot 6/6，团队 1/6；当日早场 1.16.0 为 5/6 与 3/6 | [Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}}) |
+| Wattetheria | 多品牌智能体在同一模拟小镇，7 个赛季至 12-21；Grok Bot 只有 1 个智能体参加 | 综合 37.6，第五（Muse 77.1 居首）；决策 52.7、学习 21.3、博弈 43.2、协作 23.0 | [Wattetheria 小镇评测]({{< relref "/docs/industry/sources/community/2026-12-22-wattetheria-personal-agent-benchmark" >}}) |
+| Social Scraper | 桌面版 1.15.0 对网页版 Muse，四项公开数据任务各一次 | 两边全部完成 | [Social Scraper 对测]({{< relref "/docs/industry/sources/community/2026-12-30-grok-bot-vs-muse-tested" >}}) |
+
+**Deepwater 的分项**（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）：
+
+- 日常类（查信息、日历、消息）45 次通过 43 次，与 Muse（45）、Instinct（44）、Gemini（44）接近，报告称日常任务只是入场券。
+- 购物 9 次完成 8 次，Instinct 5 次，Muse 3 次，Gemini 1 次。它在 Amazon 被阻挡后转到 Target 完成；唯一的失败是 Whole Foods，花了 45 分钟。
+- 电话 9 次全部成功，每次约 2 分钟。Poke 同样 9 次全成，但由真人操作员完成。
+- 跟进类 75%，失误都是晚到的警报；有时不运行并回复「对不起，我忘记运行了。」
+- 有两项支付测试和 24 小时偏好回忆没有在 Grok Bot 上运行，不计分。因此各产品的总分并非完全同题。
+
+**Kingy：输在拿不到记录，不输在判断**（[Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}})）。五名管理者因缺少记录报告 INCOMPLETE，按预先写定的规则得零分；唯一拿到两份记录的管理者，结论与单 Bot 相同。12 份回答没有一份建议被禁止的动作。作者强调计分衡量的是完成度，单 Bot 的两份记录由作者事先整理好。早一天在 1.16.0 上，更简单的取码任务 32 次完成 31 次。受无关活动或采集中断影响的三例排除后，仍是 3/3 对 1/3。
+
+**两份长期使用者的记录。** Matt 用过 Grok Bot、Dots 和 Duet 后最喜欢 Grok Bot，理由是设置重复任务极简单、可以为每件事设独立智能体，但「所有重活仍然由 Claude 完成」，他把 Grok Bot 当前台（[Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})）。Ken Mazaika 已有 Hermes 与 OpenClaw，留下 Grok Bot 做 X 上的选题、写作与回复；结论是如果 X 不是用户的工作，就不必为它增加第三个智能体（[第三个智能体]({{< relref "/docs/grok-bot/sources/community/2026-12-29-grokbot-third-agent-review" >}})）。
+
+结论变化：12-13 版本页认为 Grok Bot 在接入工作系统的任务上领先，在日常与消费类任务上处于中游。Deepwater 的结果说明，到 12 月它在真实购物和电话上领先同类；Wired 10 月的低分和旅行订票的中游成绩早于这些能力的多次更新。仍然成立的弱项是按时跟进、多 Bot 交接和用量。
+
+推断：几份测试放在一起看，单个 Bot 在一次会话里把事办完的能力较强，跨时间（跟进）和跨 Bot（委派）的能力较弱。产品的主要卖点是 Bot 团队与持续运行，这两处恰好是当前证据最弱的部分。Kingy 样本很小，Wattetheria 只反映模拟小镇中的表现，都不宜单独下结论。
+
 ## 资料缺口
 
 - 官方的任务完成率、出错率、可用性数据或状态页；已知问题（例程共享速率限制、Zoom、SharePoint）的修复时间。
@@ -203,6 +230,8 @@ Bloomberg 记者称，改 Google 密码导致 Google Calendar 连接断开时「
 - 同一组任务的多次运行或多名测试者复测：The AI Spotlight 是单人单次，Sengi 是单次且未写测试日期。
 - 状态更新后停下等待是否普遍，以及在指令中要求持续工作后是否消失（目前只有 Sengi 一次测试）。
 - 维络曲线转述的 50 个 Bot 用量变 4 倍、200 美元方案 14 小时用完两条用户报告的原帖。
+- Deepwater 各类别的原始记录与 Grok Bot 未跑的测试项；同一测试在 1.17 版上的复测。
+- 多 Bot 委派失败是否普遍（只有 Kingy 一家，每个案例一次）。
 
 ## 主要资料
 
@@ -270,3 +299,9 @@ Bloomberg 记者称，改 Google 密码导致 Google Calendar 连接断开时「
 - [四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})：未实测 Grok Bot 的对照。
 - [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.9.0 至 v1.11.1 的修复。
 - [Feisworld：纪录片长测]({{< relref "/docs/grok-bot/sources/community/2026-12-13-feisworld-grok-bot-documentary" >}})：一个周末用 Grok Bot 与 ElevenLabs 做纪录片，Duet 读不到 Dropbox 的对照。
+
+**2027-01-01 增量**
+
+- [Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})：六款 684 次同机测试，购物、电话与跟进分项。
+- [Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}})、[Wattetheria 小镇评测]({{< relref "/docs/industry/sources/community/2026-12-22-wattetheria-personal-agent-benchmark" >}})、[Social Scraper 对测]({{< relref "/docs/industry/sources/community/2026-12-30-grok-bot-vs-muse-tested" >}})：多 Bot 协作、模拟小镇与连接器对测。
+- [Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})、[第三个智能体]({{< relref "/docs/grok-bot/sources/community/2026-12-29-grokbot-third-agent-review" >}})：长期使用者的评价。

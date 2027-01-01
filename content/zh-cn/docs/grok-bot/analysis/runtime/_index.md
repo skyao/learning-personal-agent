@@ -2,8 +2,8 @@
 title: "Grok Bot：运行环境"
 linkTitle: "运行环境"
 weight: 10
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   Grok Bot 给每个用户一台位于美国的 Cursor 云端 Firecracker 微虚拟机，同一用户的所有 Bot 共用这台计算机，共享文件、浏览器会话和登录状态，各 Bot 只有各自的屏幕；空闲休眠、按需唤醒，持久磁盘跨重建保留，装过的软件包不保留。
 ---
@@ -17,6 +17,7 @@ description: >
 - Team Bot 是例外：在 Slack 频道、群聊等共享聊天里，它用「Bot 自己的一台共享计算机」，不进任何成员的电脑；成员与它的私聊仍在成员自己的计算机上运行（[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})，2026-11-16）。
 - 2026-11 两份社区拆解补上了官方当时没写的结构：决策循环跑在 Cursor 的服务器上，虚拟机「只是一双手」，空闲时整体休眠（前一点 12-10 版官方安全总览已写明）；虚拟机内另有一层 Linux 容器，同一账号的所有 Bot 以同一个无特权用户运行；持久存储放在 AWS S3。安全公司 Profero 报告可从容器逃逸到虚拟机的 root（见[社区拆解出的分层结构](#社区拆解出的分层结构)）。
 - 社区报告的问题集中在共享与并行两处：Bot 多了会变慢，6 个 Bot 并行时浏览器配置文件重置、崩溃。另有一位开发者指出，云端浏览器的指纹补丁不足，遇到托管式 Cloudflare 挑战时会陷入循环。这些都是个案，没有官方数据。12 月的第三方资料普遍按「所有 Bot 共用一台电脑」来写，但仍有媒体和社区文章写成每个 Bot 一台（见[实测中的表现与问题](#实测中的表现与问题)和[一台计算机，多个 Bot](#一台计算机多个-bot屏幕不是安全边界)）。
+- 12 月下旬，Bot 可用的执行位置增加到云端计算机之外：需要 URL、数据库或后端的 web 应用交给 Grok Build 的云端智能体构建，并运行在按团队或个人隔离的托管账户里（[文档：应用]({{< relref "/docs/grok-bot/sources/official/2026-12-31-docs-apps" >}})）；Mac 版 1.17.0 起，获准的 Bot 还能直接操作用户的 Mac，仍在放量（[GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})）。每用户一台云端计算机的基本结构没有变。
 
 ## 每个用户一台 Cursor 云上的微虚拟机
 
@@ -111,7 +112,7 @@ Grok Bot 由 SpaceXAI（xAI）在 2026-08-11 发布。产品文档和帮助页�
 - **计算机休眠时做快照。** 智能体的计算机是 Firecracker 微虚拟机，休眠时内存和磁盘做快照，登录状态因此保留。文件、记忆和技能备份到对象存储；作者猜测存储是 S3 或 R2。
 - **每个对话有一个队列。** 用户直接发的消息会打断进行中的回合；辅助智能体回报、Slack 提及、计划触发则排队等待。
 
-官方文档对消息优先级的描述与此一致：「你发的直接消息优先于后台工作」，「立即停止」不会撤销已完成的动作，见[文档（docs.x.ai）：对话与协作]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})。
+官方文档对消息优先级的描述与此一致：「你直接发来的消息优先于后台工作」，「立即停止」不会撤销已完成的动作，见[文档（docs.x.ai）：对话与协作]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})。
 
 12-10 改版的[安全总览]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security" >}})第一次在官方文档里写出这层分工。它按四条信任边界说明运作方式，其中 SpaceXSI 服务器运行智能体、调用连接器、存放对话与令牌，Bot 的 microVM 是另一条边界；隔离一节写明智能体框架在计算机之外运行。同页写明例程从 SpaceXSI 服务器按计划或事件运行，不涉及任何设备，「空闲的计算机休眠，在下一次工具调用时唤醒」。
 
@@ -171,7 +172,7 @@ Grok Bot 由 SpaceXAI（xAI）在 2026-08-11 发布。产品文档和帮助页�
 
 用户的 Mac 或 Windows 本机与云端计算机是分开的两台机器，见[文档（docs.x.ai）：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})和[安全文档]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security" >}})（11-05 版）。只有开启这项能力并经用户批准，Bot 才会通过桌面应用在本机运行命令、读取文件，或在两台机器之间搬运文件。
 
-本机执行有三档策略：「每次询问」（默认，审批卡显示确切的命令）、「始终允许」和「从不允许」。这套策略与云端工作的审批分开设置。团队管理员只能设上限。
+本机执行有三档策略：「每次询问」（默认，审批卡显示确切的命令）、「始终允许」和「从不允许」。这套策略与云端工作的审批分开设置。团队管理员只能设上限。Mac 版 1.17.0 另有独立的「Control this computer」权限，允许 Bot 看屏幕并操作鼠标键盘，与执行命令的权限分开，尚在放量（[GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})，细节见[设备]({{< relref "/docs/grok-bot/analysis/devices" >}})）。
 
 鱼皮的实测展示了这个分工，见[鱼皮]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})。作者经权限确认后，让 Bot 把本地的选题抓取脚本和规则文档复制到云电脑，做出新版每日热点，从 14 个数据源抓取 347 条内容。
 
@@ -326,6 +327,18 @@ Cursor 不安装、不运营也不监控客户的网络客户端。更新日志 
 
 访谈说的「自己的电脑」与文档每个用户一台、所有 Bot 共用的写法不同。同期的独立实测确认是共用：为一个 Bot 登录的账户，所有 Bot 都能用（[Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。推断：访谈说的是 Bot 有一台电脑可用，不是每个 Bot 一台。
 
+## 2026-12 下旬：Apps 托管、云端智能体平台与抹除电脑
+
+**Apps 不在 Bot 的计算机上运行。** 官方文档写明，Bot 把构建工作交给 Grok Build 的一个云端智能体，它可从新的 Origin 仓库开始，也可部署现有的 GitHub 仓库；托管、Postgres 数据库、认证和秘密由 Grok Build 处理。托管账户按团队或个人创建，与其他用户的账户相互隔离。用户点发布、检查通过后才上线（[文档：应用]({{< relref "/docs/grok-bot/sources/official/2026-12-31-docs-apps" >}})）。这项能力随更新日志 v1.11.3（12-14）出现（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。报告、仪表盘和追踪器，文档仍建议用留在 Bot 资料库中的 Pages。
+
+**云端智能体可选平台。** v1.12.1 起 Bot 可在 Ubuntu 或没有仓库的空白机器上启动云端智能体，v1.13.1 起可在 Windows 或 macOS 上运行（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。Bot 自己的计算机仍是 Linux。
+
+**抹除与磁盘。** v1.14.0 列出「抹除电脑（Erase computer）」，会清空 Bot 的电脑重新开始；v1.11.3 起，已保存文件放不进通常磁盘的新电脑会获得更大的磁盘，没有写容量（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。同一台计算机由所有 Bot 共用，推断抹除会影响全部 Bot，更新日志没有说明范围。
+
+**被网站拦截时的处理。** v1.11.3 修复了拒绝计算机已签名请求的网站无法加载的问题；同一版写明「Bot 会在发布反对自动化访客的通知的网站上继续工作，而不是停止」（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+
+推断：执行环境正在分成三层：共用的云端计算机做日常操作，Grok Build 的云端智能体与托管账户承担编码和对外应用，用户自己的 Mac 处理只在本机可用的软件。三层的隔离边界不同，前一层由同一用户的所有 Bot 共享，后两层各有自己的权限。
+
 ## 资料缺口
 
 - 计算机的规格：CPU、内存、磁盘容量、屏幕数上限；官方没有公布，社区只有配置很高的评价。12-10 的 Bot 计算机文档只写了操作系统（Debian 系 Linux）和镜像更新规则。
@@ -339,6 +352,7 @@ Cursor 不安装、不运营也不监控客户的网络客户端。更新日志 
 - 专用出口 IP 的开通条件、费用和数量；12-10 版文档只写 Enterprise 可经客户团队申请。
 - 多 Bot 并行的官方并发上限，以及 6 个 Bot 并行不稳定的一手报告（Reddit 原帖）。
 - 云端浏览器被网站拦截的系统性测试；目前只有 FlightHub、Amazon 和 Cloudflare 的个案。
+- Apps 的托管区域、资源上限，构建与运行是否计入用量；「抹除电脑」是否影响所有 Bot、能否恢复。
 
 ## 主要资料
 
@@ -399,3 +413,9 @@ Cursor 不安装、不运营也不监控客户的网络客户端。更新日志 
 - [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.9.0 至 v1.11.1 的受信 CA 证书、系统日志、bot-check cookie、服务器端技能与例程、tailnet 短名称。
 - [六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[Grok Bot 与 Duet 配置]({{< relref "/docs/industry/sources/community/2026-12-11-crumpy-grok-bot-duet-setup" >}})：第三方对共用计算机的描述；[协作Projects测试中]({{< relref "/docs/grok-bot/sources/media/2026-12-11-testingcatalog-collaborative-projects" >}})、[Grok Bot 详解]({{< relref "/docs/grok-bot/sources/community/2026-08-20-grok-bot-explained-stacktree" >}})、[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})：仍写每个 Bot 一台。
 - [Grok Bot 详解]({{< relref "/docs/grok-bot/sources/community/2026-08-20-grok-bot-explained-stacktree" >}})、[过夜迁移 QuickBooks]({{< relref "/docs/grok-bot/sources/community/2026-12-11-paintos-overnight-migration" >}})、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})：注册墙、Bot 另开云虚拟机、依赖本机在线的整合。
+
+**2027-01-01 增量**
+
+- [文档：应用]({{< relref "/docs/grok-bot/sources/official/2026-12-31-docs-apps" >}})：云端智能体构建与隔离的托管账户。
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.11.3 至 v1.14.0 的云端智能体平台、抹除电脑、磁盘与网站拦截。
+- [GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})：在用户 Mac 上工作的第三种方式。

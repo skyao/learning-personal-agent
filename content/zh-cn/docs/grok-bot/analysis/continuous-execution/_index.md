@@ -2,8 +2,8 @@
 title: "Grok Bot：持续执行"
 linkTitle: "持续执行"
 weight: 30
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-14
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   Grok Bot 的持续执行以「例程」（Routine）为核心：每个 Bot 可挂最多 50 个按时间表或按 Slack、GitHub、邮件、webhook 等事件触发的例程，在云端运行、不依赖用户设备；2026-11-30 起事件触发的例程只在事件发生时运行，不再为定时检查消耗用量；限制主要来自用量额度与每小时运行次数，写操作仍要用户批准，无人在场时发起的批准约 30 分钟后过期。
 ---
@@ -14,7 +14,7 @@ description: >
 - 例程有明确的数量与频率上限：每个 Bot 最多 50 个例程，日程间隔至少 5 分钟，所有例程合计每小时最多 300 次、单个例程最多 200 次，超限即失败且不自动重试。合计上限在 2026-10-23 由 100 次提高到 300 次。
 - 实际约束更多来自用量：每次运行（包括「测试」）都消耗用量，官方提醒每小时的日程或繁忙频道的 Slack 触发器「可能一天就用掉一周的用量」。
 - 无人值守不等于自动执行：官方建议发送、购买、删除、发布、生产变更始终放在批准之后。用户不在场时开始的工作，其批准约 30 分钟后过期（2026-10-26 前为约 10 分钟）。
-- 主动性由三部分构成：主 Bot 主动找可分担的工作（2026-10-02 起）、Bot 自己创建和修改例程、「默认安静」的汇报约定。实测中，简报、监控类周期任务运行较稳；资料中没有完成率等量化数据。
+- 主动性由三部分构成：主 Bot 主动找可分担的工作（2026-10-02 起）、Bot 自己创建和修改例程、「默认安静」的汇报约定。实测中，简报、监控类周期任务运行较稳；截至 12-13 的资料中没有完成率等量化数据，12 月下旬才有 Deepwater 的跟进类通过率。
 - 2026-11 主动性成为 1.0 的主线之一：官方称 Bot 会监视进行中的项目、跟进未完成的工作、与其他 Bot 协调，「在任何人开口之前发现工作」（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})）。同月 NewCore 的网关日志显示，主 Bot 的内置后台检查在没有例程时也会去读已连接的应用，用户四次拒绝后仍在继续。截至 11-19 的官方文档，关闭通知不等于关闭检查（见[2026-11：主动出手与内置后台检查](#2026-11主动出手与内置后台检查)）。
 - 12-07 主动性文档新增一节，官方首次写明这种检查：主 Bot「会不时自行主动检查（check-in）」，在用户未要求时读取已连接应用以及它的对话、记忆与例程，无事则保持安静；要让检查不进某个应用只能断开该应用，而应用是账号级的，其他 Bot 也随之失去它（[docs.x.ai：主动性]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}})）。检查的频率文档没写。12-10 的 v1.10.2 让用户给 Bot 自行发起的消息设常设指示（提什么、跳过什么、多久一次、语气），管的是消息，不是检查本身（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 - 长时间无人值守的工作有了更多一手记录：一位用户睡前用约 30 分钟提示让 Bot 过夜迁移 QuickBooks 数据，次日核对无误，作者估算为 36 到 40 小时的工作（[过夜迁移 QuickBooks]({{< relref "/docs/grok-bot/sources/community/2026-12-11-paintos-overnight-migration" >}})）；另一项招聘寻源测试中，Bot 每次发完状态更新就停下等待，作者发了 6 次「Please continue.」，事后查日志发现它从未卡住（[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})）。第三方对 Grok Bot 主动性的评价不一：MatrAIx 的评测给 50.0 分，高于 40 个智能体的平均 35.2 分（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）；Bloomberg 作者认为它在建议任务上不如 dots 或 Duet 主动（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
@@ -22,6 +22,7 @@ description: >
 - 主 Bot 有一项改动不等用户同意：把自己的、开启中的、只汇报发现的定时例程改挂到对应的事件触发器上，事后在聊天里告知（2026-12-01 文档更新，[docs.x.ai：主动性]({{< relref "/docs/grok-bot/sources/official/2026-11-19-xai-docs-initiative" >}})）。同一页写明主 Bot「不会自行建立例程」，只以建议卡片提出。
 - 有用户把例程从按时钟改为按手机位置触发，每周后台运行从 568 次降到 274 次，周额度从周四耗尽变为周日仍剩 40% 以上。作者的经验是「门控必须放在模型之外」：只在提示词里让 Bot 先判断，仍要烧一整轮（[Timeline：按位置省额度]({{< relref "/docs/grok-bot/sources/community/2026-11-23-timeline-footsteps-quota" >}})）。
 - 2026-12-03 的官方指南给出一个团队用法：Slack 支持频道里一个例程按 /help 技能答问，另一个例程每天复盘问答、提议更新这个技能（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。同日 Latent Space 的访谈节目页提到列席会议的 Bot 和两个 Bot 接力启动云端编码智能体（[深挖 Grok Bot 1.0]({{< relref "/docs/grok-bot/sources/community/2026-12-03-latent-space-deep-dive-grok-bot-1-0" >}})）。
+- 12 月中下旬，例程新增 Outlook 邮件触发，遇到网站阻止时退避重试再暂停；Bot 在用户第一周的工作时间内每小时主动检查一次（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。Deepwater 的同机测试给出了首个跟进类通过率：Grok Bot 为 75%，三次失误都是警报晚到，Muse、Instinct 和 Poke 全部通过（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。
 
 ## 例程：按时间表或事件唤醒 Bot
 
@@ -83,6 +84,8 @@ description: >
 | v1.10.0（2026-12-09） | 失败的运行在运行历史中标为失败，不再一直显示运行中；定时自动化多等一会儿让连接器加载；运行等助手的结果出来再报告 |
 | v1.10.2（2026-12-10，含 1.10.1） | 助手在后台持续工作时，Bot 发简短进度更新，「而不是保持沉默」；刚开启的 Gmail 例程不再处理开启前的邮件；设在精确某一分钟的一次性例程在该分钟后几秒内运行；仪表板上繁忙的例程显示真实运行次数和每次运行的成本 |
 | v1.11.1（2026-12-11，含 1.11.0） | 保存例程前 Bot 检查所需连接器，请用户连接缺少的；需要 Mac 或手机应用的运行暂停并说明原因；长期运行的后台助手汇报进度，达到时限时收尾 |
+| v1.11.3（2026-12-14） | 新邮件到达已连接的 Outlook 账户时可启动例程；网站阻止例程后，后续运行等待更久再重试，然后暂停并告知；餐厅预订例程连续五次被阻止后暂停；被上限拒绝的例程不再耗尽每小时额度 |
+| v1.13.1（2026-12-18） | 使用 Grok 且 15 分钟内再次运行的例程从上次继续；经批准的 Teams 频道例程可在未提及 Bot 的帖子上运行；被中断的操作先查是否已执行 |
 
 官方文档称关闭应用、笔记本或手机不会停止后台回合或例程（[FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})、[文档总览]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-overview" >}})）。用户实测也提到，把本地选题工作流搬到云端后，电脑关机也能每天收到简报，但「它工作的速度不算快，适合交代完任务就去忙别的」（[鱼皮实测]({{< relref "/docs/industry/sources/community/2026-10-12-yupi-why-big-tech-personal-agent" >}})）。
 
@@ -183,18 +186,42 @@ Timeline 应用的开发者称自己用 webhook 驱动的 Grok Bot 跑了一个�
 - **第三方对主动性的打分。** MatrAIx 的 PersonalAgentEval（截至 12-01，40 个智能体）中，主动性是平均得分最低的维度（35.2），Grok Bot 得 50.0（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。Bloomberg 作者近一个月实测后认为它「在建议任务上不如 Dots 或 Duet 主动」，但需要帮助时更坦白（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。Vaul Labs 的作者认为四款产品的「始终在线」「多半是营销」：它们自己定日程、到点醒来检查，聪明处在于日程不用用户来设（[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。
 - **唤醒方式的对照。** 人蔘 Try Catch 的作者 12-13 比较四款助理被新工单唤醒的方式：Grok Bot 要先接好例程，留一个网址，工单来时由对方用 webhook 推送通知；文中只有 Muse 做了计时，Grok Bot 一侧只描述了机制，没有给出耗时或成功率（[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）。Secmunch 的六款对照同样写 Grok Bot 的例程可按计划或在邮件、Slack 消息到达时运行，对照的 Duet 按设定间隔检查（[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})）。LangChain 12-08 的白皮书把 Grok Bot 与 Claude Duet、OpenAI Dots 并列为「职场队友」类持久智能体，这一类的特征之一是始终在线、在事件发生时醒来（[构建持久智能体]({{< relref "/docs/industry/sources/official/2026-12-08-building-persistent-agents" >}})）。
 
+## 2026-12 下旬：主动检查的频率与跟进的实测
+
+**首次写明检查频率。** v1.11.3（12-14）写道：「在你的第一周，Bot 会在工作时间内每小时主动检查一次。」（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）此前文档只写「不时」。第一周之后的频率、是否计入用量，仍没有说明。
+
+**跟进类测试。** Deepwater 的五项跟进测试都以 24 小时为窗口，包括监测订单和价格、截止日期后跟进、计划变更后调整、隔天记住偏好（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）：
+
+| 产品 | 跟进类通过率 |
+| --- | --- |
+| Muse、Instinct、Poke | 100% |
+| Grok Bot | 75% |
+| Gemini Spark | 67% |
+| Siri | 0 |
+
+Grok Bot 的三次失误都是窗口之后才到的警报，报告称之为「迟到，不是缺席」；一次票价监测超过 12 小时才确认价格没有达到目标。另有一次提醒从未触发，Bot 也无法解释原因；报告还记录它有时不运行，并回复「对不起，我忘记运行了。」
+
+**准点情况。** Social Scraper 12-28 的无人值守测试中，Grok Bot 的例程在原定时间六分钟后启动，Muse 在预定的那一分钟内启动；两边任务不同，作者没有据此比较速度（[Social Scraper 对测]({{< relref "/docs/industry/sources/community/2026-12-30-grok-bot-vs-muse-tested" >}})）。更新日志曾写一次性例程会在设定分钟后几秒内运行，两者不是同一类例程。
+
+**Bot 之间的委派。** Kingy 的测试中，管理者 Bot 需要向员工 Bot 索取 12 份记录，只有 5 次索取出现在双方记录里，且都拿到了准确内容；6 次管理者报告找不到员工，1 次主动跳过。作者事后直接询问六名员工，都在几秒内回复（[Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}})）。推断：瓶颈在管理者查找和唤起其他 Bot 的环节，而不是员工 Bot 不响应；依赖多 Bot 接力的长流程，需要检查每次交接是否真的发生。
+
+**长期运行的规模。** Matt 在 11-03 让 Grok Bot 负责 106 个重复流程中的 101 个，用量在前一天已耗尽，所有 Bot 暂停到 11-05 重置（[Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})）。推断：事件触发和续跑可以降低单次开销，但流程多时，周额度仍是能否持续运行的决定因素。
+
+**网页监视。** 官方团队成员的假期功能汇总把「监视网页（Watch a web page）」列为一节（[假期版功能汇总]({{< relref "/docs/grok-bot/sources/official/2026-12-28-holiday-edition-roundup" >}})），与 12-01 触发器文档中的监视应用对应，帖文没有新规则。
+
 ## 资料缺口
 
 - 例程的实际成功率、失败原因分布；「共享速率限制」已知问题的影响范围与修复时间。
 - 各套餐的每周用量额度分别能支撑多少次例程运行。
 - 数周以上的长期例程运行报告；自动更新重启对正在运行的任务有什么影响。
-- 主 Bot 主动检查（check-in）的触发条件和频率：12-07 的文档写了读哪些内容，频率只写「不时」；个人用户能否自行关闭检查（文档仍写「联系支持」，xAI 支持 11-12 称管理员可关）。
+- 主 Bot 主动检查（check-in）的触发条件和频率：12-07 的文档写了读哪些内容，频率只写「不时」，12-14 更新日志补充第一周工作时间内每小时一次，之后的频率不明；个人用户能否自行关闭检查（文档仍写「联系支持」，xAI 支持 11-12 称管理员可关）。
 - 后台检查是否计入每周用量：v1.10.2 起 Bot 被问到时会做用量审查，但官方没有公开答案。
 - 「礼貌等待」（发完状态更新就停下，要用户催）是否普遍、v1.10.2 的进度更新是否改变了这种行为：目前只有一篇厂商自述型实测（[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})）。
 - 例程经 webhook 被唤醒的实际耗时与可靠性：12-13 的四款对照只描述了 Grok Bot 的机制，没有计时（[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})）。
 - 管理员管理成员例程的实际做法：审批文档写「不存在团队级的例程列表」，更新日志写管理人员可在聊天中获取、暂停、删除成员的个人例程，两者如何配合缺实测。
 - 事件触发相比定时轮询实际省下多少额度；监视应用（每 10 分钟检查）是否按检查次数计用量。
 - 主 Bot 把定时例程改挂事件触发器的判断依据，以及移动后的通知是否会遗漏。
+- 管理者 Bot 找不到其他 Bot 的原因，是否为 1.17.0 的缺陷（目前只有 Kingy 一家测试）；跟进警报晚到是否与例程排队有关。
 
 ## 主要资料
 
@@ -260,3 +287,10 @@ Timeline 应用的开发者称自己用 webhook 驱动的 Grok Bot 跑了一个�
 - [过夜迁移 QuickBooks]({{< relref "/docs/grok-bot/sources/community/2026-12-11-paintos-overnight-migration" >}})、[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})：过夜迁移、「礼貌等待」。
 - [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})、[四款助理与 PA Cafe]({{< relref "/docs/industry/sources/community/2026-12-13-ginseng-four-assistants-pacafe" >}})、[六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})、[构建持久智能体]({{< relref "/docs/industry/sources/official/2026-12-08-building-persistent-agents" >}})：第三方对主动性与唤醒方式的评价。
 - [Linkloud Talk：硅谷 PA 见闻]({{< relref "/docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us" >}})：袁晓辉对比 Grok Bot 与 dots 的过程可见性
+
+**2027-01-01 增量**
+
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.11.3 至 v1.13.1 的例程触发、退避与首周检查。
+- [Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})、[Social Scraper 对测]({{< relref "/docs/industry/sources/community/2026-12-30-grok-bot-vs-muse-tested" >}})：跟进类通过率与例程准点情况。
+- [Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}})、[Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})：Bot 间委派失败与大规模例程的用量。
+- [假期版功能汇总]({{< relref "/docs/grok-bot/sources/official/2026-12-28-holiday-edition-roundup" >}})：网页监视。

@@ -2,8 +2,8 @@
 title: "Grok Bot：模型"
 linkTitle: "模型"
 weight: 70
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   Grok Bot 不绑定单一模型，由系统为每个任务挑选后端模型（xAI 第一方模型或子处理方名单上的第三方模型）。用户看不到、选不了，也屏蔽不了某个模型。具体用的是哪个模型，第三方说法互相矛盾：有说 Grok 4.7 的，也有说 Claude Opus 5.5 的。
 ---
@@ -16,6 +16,7 @@ description: >
 - 具体由哪个模型驱动，第三方说法并存且互相矛盾：Grok 4.7（AI for Mortals、湾区OPC指南、AI问消）、Claude Opus 5.5（程序员鱼皮转述团队成员），以及「官方未说明」（Top5Apps、iThome）。资料库中没有官方的模型分配比例或规则。
 - 模型之外还有两层专门分工：编码交给 Cursor 内的专用编码运行框架；有风险的操作在执行前由独立的审查模型（Auto-review）评估。
 - 截至 2026-12-11 的资料仍不点名型号。12 月的更新日志出现了「Auto」、所有者的模型、默认模型、Private Inference 与「标准模型」等说法（v1.10.0、v1.10.2），提示内部存在按用户或团队指定模型的状态，但 FAQ 仍写没有模型选择器，资料不足以说明两者关系。12-10 改版的安全文档不再写不保证固定供应商集合的那句话。Bloomberg 记者发现 Grok 比其他产品更快触及每周上限，并举例说不能像 Gemini 那样按任务指定模型（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})、[docs.x.ai 常见问题]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
+- 12 月下旬仍不点名型号。v1.13.1（12-18）写明，Bot 的模型对账户不可用或服务太忙时，会换另一个模型作答，而不是让该轮次失败（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）；12-31 的一份实测也写「应用没有说明底层模型」（[Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}})）。
 
 ## 每个任务由系统选模型，用户不可见、不可选
 
@@ -115,6 +116,18 @@ Peter Piekarczyk 的博客文章大部分转述自 Cursor 的 Lee Robinson 关�
 
 12 月的第三方对照表多数照官方口径写：维络曲线写「自動選擇，介面不顯示模型」，同一表中 Duet 写 Claude Opus 5.5、Dots 写 GPT-6 Astra、Gemini Tasks 写 Gemini 4 Hydrogen（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）；NeatRead 的模型一栏只写「xAI 的 Grok 模型」，它的 Grok Bot 部分是案头整理（[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})）。Top5Apps 12-11 版仍称 SpaceXAI 没有说 Bots 是否运行 Grok 4.7（[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})）。
 
+## 2026-12 下旬：模型不可用时自动换用
+
+更新日志又有三处与模型有关（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）：
+
+- v1.11.3（12-14）：团队的模型设置阻止某个轮次所用的模型时，改用 Bot 常用的模型。
+- v1.13.1（12-18）：「当你的 Bot 的模型对你的账户不可用，或服务太忙时，Bot 会用另一个模型作答，而不是让该轮次失败。」
+- 同一版：使用 Grok 且在 15 分钟内再次运行的例程，会从上一次运行继续。
+
+推断：第一条说明团队的模型设置在某些轮次上会影响 Grok Bot，与 12-10 版安全文档不能限制模型的答复不完全一致；第三条的「使用 Grok」说明例程也可能使用非 Grok 模型。换用模型提高了可用性，代价是同一任务前后可能由不同模型完成，而资料没有说明用户是否会得到提示。
+
+第三方一侧没有新的型号证据。Kingy 12-30 测试 1.17.0 与 1.16.0，记录中写明应用没有说明底层模型，思考设置也未记录（[Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}})）。Ken Mazaika 把不用挑模型看作「既是优点也是缺点」，大体上是优点（[第三个智能体]({{< relref "/docs/grok-bot/sources/community/2026-12-29-grokbot-third-agent-review" >}})）；他写 Grok Bot 用的是 Grok 模型，这是用户的理解，没有官方依据。
+
 ## 资料缺口
 
 - 第一方模型的名称与版本（Grok 4.7 是否、何时用于 Grok Bot），以及第一方与第三方模型的分配规则或比例。
@@ -124,6 +137,7 @@ Peter Piekarczyk 的博客文章大部分转述自 Cursor 的 Lee Robinson 关�
 - 图像、视频、语音生成所用的模型或服务。
 - 更新日志 v1.10.0 至 v1.10.2 提到的 Private Inference、Auto、所有者的模型、默认模型分别指什么，用户能否设置，与 FAQ「没有模型选择器」如何对应。
 - 12-10 改版后的安全文档是否仍不承诺固定的模型供应商集合（新版不再写这一句）。
+- 自动换用模型时是否告知用户、换成哪个模型；团队模型设置对 Grok Bot 的实际影响（文档与更新日志说法不完全一致）。
 
 ## 主要资料
 
@@ -165,3 +179,8 @@ Peter Piekarczyk 的博客文章大部分转述自 Cursor 的 Lee Robinson 关�
 - [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.2.0、v1.10.0、v1.10.2 中的模型可用性、Private Inference 与默认模型。
 - [Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})：不能按任务选模型的使用体验。
 - [个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})：12 月对照表中的模型一栏。
+
+**2027-01-01 增量**
+
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.11.3、v1.13.1 的模型换用与例程续跑。
+- [Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}})、[第三个智能体]({{< relref "/docs/grok-bot/sources/community/2026-12-29-grokbot-third-agent-review" >}})：第三方对底层模型与模型选择的记录。

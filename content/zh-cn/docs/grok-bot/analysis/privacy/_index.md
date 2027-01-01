@@ -2,8 +2,8 @@
 title: "Grok Bot：隐私"
 linkTitle: "隐私"
 weight: 90
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   Grok Bot 的数据政策整体沿用 Cursor（12-10 起文档改称 Grok Build）：训练与否取决于账号或团队的隐私模式，删除账号即删除 Grok Build 账号，Enterprise 另有保留期、批量删除、客户管理密钥和美国数据驻留；2026-12-08 起官方有了单独的数据与隐私页，列出存储位置、四条外流路径与删除对照。同一用户的所有 Bot 共用一台云端计算机，是已发生隐私事件的根源。
 ---
@@ -20,10 +20,11 @@ description: >
 - **健康数据进入 Bot（2026-12）。** iPhone 应用 12-04 起可连接 Apple Health，Bot 在用户询问时读取允许的数据并发送给 Grok 作答（[接入 Apple Health]({{< relref "/docs/grok-bot/sources/media/2026-12-04-grok-bot-apple-health" >}})）。the5krunner 核对 App Store 隐私标签，Grok Bot 声明 Health and Fitness 数据与用户身份关联，官方没有像 OpenAI 那样为 Health 数据作出不训练声明（[Grok Bot 手表与健康数据]({{< relref "/docs/grok-bot/sources/community/2026-12-10-the5krunner-apple-watch-health" >}})）。
 - 2026-11-30 之后的新功能带来两类新数据。一是代打电话：官方写明 Bot 的通话「无论你的隐私设置如何」都不用于训练 SpaceXSI 的模型（[xAI 文档：聊天与协作]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})），通话转录与录音的保存期限仍未说明。二是数据经纪商退订：v1.4.0 起 Bot 可代用户向数据经纪商网站申请退订，并逐站报告结果（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})），这是资料中第一个以保护用户个人信息为目的的功能。
 - 面向企业的控制较完整：美国数据驻留、零数据保留（沿用 Cursor 与模型提供商的协议）、推理钩子不在 Cursor 侧留存内容、操作记录只记清理过的元数据。面向个人用户的说明则较少，有社区作者在 2026-10 把 xAI 的 Bot 页面列为五家中唯一「完全没有数据说明」的一家；12-08 的数据与隐私子页补上了存储与删除的说明，但仍面向管理员。
+- 12 月下旬新增三处数据边界。Apps 可以公开到互联网，公开分享在 Teams 默认开启、Enterprise 默认关闭，个人套餐用户可以不登录就公开分享（[文档：应用]({{< relref "/docs/grok-bot/sources/official/2026-12-31-docs-apps" >}})）；Mac 本地控制开启后，屏幕上的内容对 Bot 可见（[GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})）；iMessage 群聊让 Bot 接触到没有使用 Grok Bot 的人的消息，官方没有相应说明（[进入 iMessage]({{< relref "/docs/grok-bot/sources/official/2026-12-22-imessage-launch" >}})）。
 
 ## 隐私政策整体沿用 Cursor
 
-Grok Bot 用 Cursor 账号登录，数据与隐私设置也随之沿用。xAI 文档的常见问题此前写明 Grok Bot 使用 Cursor 的身份验证和账号数据设置；12-10 版全文把 Cursor 改称 Grok Build，写作「Grok Bot 使用 Grok Build 的身份验证和账号数据设置。退出训练遵循你的账号和隐私设置」，数据问题改指 security 下的数据与隐私子页。模型由系统自动选择，可能是 SpaceXSI 的第一方模型，也可能是子处理方名单上的第三方模型，「只有子处理方名单上的提供方才能处理你的数据」（[xAI 文档：常见问题]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})）。审批与安全页同样只给出指向：隐私和数据共享通过 Cursor 账户设置管理，合同细节「请查看当前的 Cursor 隐私政策」（[xAI 文档：批准、安全与隐私]({{< relref "/docs/grok-bot/sources/official/2026-10-29-xai-docs-approvals-security-and-privacy" >}})）。
+Grok Bot 用 Cursor 账号登录，数据与隐私设置也随之沿用。xAI 文档的常见问题此前写明 Grok Bot 使用 Cursor 的身份验证和账号数据设置；12-10 版全文把 Cursor 改称 Grok Build，写作「Grok Bot 使用 Grok Build 的身份验证和账号数据设置。退出训练遵循你的账号和隐私设置」，数据问题改指 security 下的数据与隐私子页。模型由系统自动选择，可能是 SpaceXSI 的第一方模型，也可能是子处理方名单上的第三方模型，「只有子处理方名单上的提供方才能处理你的数据」（[xAI 文档：常见问题]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})）。审批与安全页同样只给出指向：隐私和数据共享通过 Cursor 账户设置管理，合同细节请用户查看当前的 Cursor 隐私政策（[xAI 文档：批准、安全与隐私]({{< relref "/docs/grok-bot/sources/official/2026-10-29-xai-docs-approvals-security-and-privacy" >}})）。
 
 Cursor 侧的企业文档写得更具体：成员在团队中时由团队的隐私模式管辖，启用 Privacy Mode 时客户数据不用于训练，在服务器端强制执行，「当设置无法验证时，系统默认不训练」（[Cursor 文档：团队]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。12-08 的数据与隐私子页写法相同：对成员适用团队的设置，成员不能更改，「如果无法核实该设置，Grok Bot 就不训练」。零数据保留遵循现有的提供方协议，提供方不保留提示词或输出、也不在其上训练，但「可能做滥用检查，并保留被标记的内容以供调查」；团队的模型允许列表不适用于 Grok Bot（[docs：数据与隐私]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-data-and-privacy" >}})）。11-05 版安全页原有的这段说明，12-10 改版后压缩为总览里的一句（[Cursor 文档：安全]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security" >}})）。
 
@@ -113,7 +114,7 @@ Grok Bot 计算机在美国运行，并受 Cursor 的仅限美国数据驻留计
 
 ## 电话与数据经纪商退订（2026-11-30 起）
 
-聊天与协作文档写明，代打电话仅限美国，首次使用需同意通话条款（只拨打已同意接听的商家和个人），且「无论你的隐私设置如何，Bot 拨打的电话都不会用于训练 SpaceXSI 的模型」（[xAI 文档：聊天与协作]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。这是 Grok Bot 资料中少有的由 xAI 一侧直接写明、且不随 Cursor 隐私模式变化的训练规则。官方语音指南把被叫方的知情放在首位：「接到电话的人应该知道是谁在打、为什么打」（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})）。一份独立的部署指南转述，通话会表明 Bot 是虚拟助手、可能被录音、责任由用户承担，并把「未同意对话或录音的人」列入不应交给 Bot 的对象（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。资料没有说明通话录音和文字稿保存多久、被叫方能否要求删除。
+聊天与协作文档写明，代打电话在部分国家可用（12-30 版；此前写仅限美国），首次使用需同意通话条款（只联系同意接听的商家和个人），且「无论你的隐私设置如何，Bot 拨打的电话都不会用于训练 SpaceX 模型」（[xAI 文档：聊天与协作]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。这是 Grok Bot 资料中少有的由 xAI 一侧直接写明、且不随 Cursor 隐私模式变化的训练规则。官方语音指南把被叫方的知情放在首位：「接到电话的人应该知道是谁在打、为什么打」（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})）。一份独立的部署指南转述，通话会表明 Bot 是虚拟助手、可能被录音、责任由用户承担，并把「未同意对话或录音的人」列入不应交给 Bot 的对象（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。资料没有说明通话录音和文字稿保存多久、被叫方能否要求删除。
 
 v1.4.0（2026-11-30）加入数据经纪商退订：Bot 确认相关网站，把每个网站报告为「已完成」「等待中」或「已阻止」，被某个网站阻止时向用户展示屏幕（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。资料没有列出覆盖哪些经纪商网站，也没有退订效果的独立记录。
 
@@ -139,6 +140,18 @@ the5krunner 12-10 核对了 App Store 隐私标签：Grok Bot「声明 Health an
 
 作者引用的是 xAI 的隐私政策（分享的材料可用于训练，除非在设置中退出），并据此推断健康读数「似乎就落入同一政策之下」（[Grok Bot 手表与健康数据]({{< relref "/docs/grok-bot/sources/community/2026-12-10-the5krunner-apple-watch-health" >}})）；这是作者的推断，资料页收录说明也注明非官方确认。Grok Bot 文档的口径则是训练遵循 Grok Build 账号与隐私设置、Privacy Mode 开启时不训练（[xAI 文档：常见问题]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})、[docs：数据与隐私]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-data-and-privacy" >}})）。两份资料指向的政策不同，Health 数据按哪一套处理，资料没有直接说明。
 
+## 2026-12 下旬：对外应用、屏幕内容与群聊
+
+**Apps 的可见范围。** 应用有三档可见性：被邀请的人、团队、任何拿到链接的人。公开分享在 Teams 上默认开启，在 Enterprise 上默认关闭；前两档需登录 Grok Build。用 API key 发出的请求标识该 key，不标识某个人。Enterprise 管理员可设 60 至 365 天保留期，到期前 30 天邮件通知所有者，取消发布后秘密和数据库无法恢复（[文档：应用]({{< relref "/docs/grok-bot/sources/official/2026-12-31-docs-apps" >}})）。应用的数据库可能收集访客信息，例如文档示例中收集邮箱的报名表，这部分数据的责任由应用所有者承担；文档写 SpaceXSI 不对用户的应用负责。
+
+**屏幕内容。** Mac 本地控制需要屏幕录制权限。GrokShelf 提醒，Bot 能看到屏幕时，就能看到上面的任何东西，并建议先关掉银行、密码管理器和私人聊天（[GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})）。屏幕画面是否上传、保存多久、是否用于训练，没有官方说明。
+
+**群聊与跨聊天的读取。** 官方称 Bot 可以加入用户和朋友的 iMessage 群聊（[进入 iMessage]({{< relref "/docs/grok-bot/sources/official/2026-12-22-imessage-launch" >}})），没有说明群内其他人的消息如何处理。v1.11.3 起，个人 Bot 的主聊天在作答时可以使用已连接应用聊天中的最近消息（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})），外部对话的内容因此会进入主聊天的上下文。
+
+**关于训练弹窗的单一说法。** 一份 24 款智能体的二手综述写道，Grok Bot 在 11 月出现未作说明的弹窗，提供用量重置以换取用户同意训练（[24 款智能体综述]({{< relref "/docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive" >}})）。该文关于 Grok Bot 的部分日期与官方资料有出入，这一条没有其他来源，只作线索。
+
+推断：到 12 月底，数据离开个人账号的途径除连接器和模型提供方外，又多了对外应用、用户屏幕和他人在场的群聊。前一项有明确的管理员控制，后两项仍缺书面规则。
+
 ## 资料缺口
 
 - xAI（SpaceXSI）自己是否接触、使用 Grok Bot 数据；Cursor 与 xAI 之间的数据流向和子处理方名单的具体内容。
@@ -152,6 +165,8 @@ the5krunner 12-10 核对了 App Store 隐私标签：Grok Bot「声明 Health an
 - 会议转录的保存期限、存放位置，参会者的知情与拒绝方式。
 - 通话录音与文字稿的保存期限、被叫方的删除途径；数据经纪商退订覆盖的网站与实际效果。
 - 对话洞察中管理员可见的内容范围。12-08 数据与隐私子页提到合同结束时按 DPA 删除或返还数据，但 DPA 文本不在资料库中，个人用户是否适用也未说明。
+- Mac 本地控制时屏幕画面的传输、保存与训练；iMessage 群聊中其他成员消息的处理方式。
+- 11 月以用量重置换取训练同意的弹窗是否属实（只有一份二手综述提到）。
 
 ## 主要资料
 
@@ -206,3 +221,10 @@ the5krunner 12-10 核对了 App Store 隐私标签：Grok Bot「声明 Health an
 - [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：通话内容不进聊天、Do Not Call 名单。
 - [接入 Apple Health]({{< relref "/docs/grok-bot/sources/media/2026-12-04-grok-bot-apple-health" >}})、[Grok Bot 手表与健康数据]({{< relref "/docs/grok-bot/sources/community/2026-12-10-the5krunner-apple-watch-health" >}})：Apple Health 接入与隐私标签、训练声明。
 - [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})：评测中的儿童信息越权披露。
+
+**2027-01-01 增量**
+
+- [文档：应用]({{< relref "/docs/grok-bot/sources/official/2026-12-31-docs-apps" >}})：可见性默认值、API key 标识与保留期。
+- [GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})、[进入 iMessage]({{< relref "/docs/grok-bot/sources/official/2026-12-22-imessage-launch" >}})、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：屏幕内容、群聊与跨聊天读取。
+- [聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})（12-30 版）：电话不用于训练的现行措辞。
+- [24 款智能体综述]({{< relref "/docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive" >}})：训练弹窗的单一说法。

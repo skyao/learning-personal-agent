@@ -2,10 +2,10 @@
 title: "Grok Bot：安全"
 linkTitle: "安全"
 weight: 80
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  Grok Bot 的安全设计以 Bot 以成员身份行事、独立审查模型 Auto Review 和审批卡三者为核心，凭证经 Vault 与安全表单填入而不让模型看到；但同一用户的所有 Bot 共用一台云端电脑，官方明说 Bot 之间不是安全边界，已发生把银行数据发到公司 Slack 的事件和 Web Bot Auth 签名可被伪造的漏洞报告；2026-11 又有安全公司报告从沙箱逃逸到虚拟机 root 的漏洞链（八个漏洞，75 天未修复、厂商未回复），以及 Bot 在无人对话时自行读取已连接应用的记录。2026-11-30 起，获准的例程可以在用户预设的限额内自行付款。2026-12-10 官方把安全文档重组为总览加六个子页，写明 Auto-review 只是模型判断、规则不是硬性拦截，把网络允许列表称为防数据外流的最强单项控制，并承认 Bot 计算机上报的操作记录可被篡改。
+  Grok Bot 的安全设计以 Bot 以成员身份行事、独立审查模型 Auto Review 和审批卡三者为核心，凭证经 Vault 与安全表单填入而不让模型看到；但同一用户的所有 Bot 共用一台云端电脑，官方明说 Bot 之间不是安全边界，已发生把银行数据发到公司 Slack 的事件和 Web Bot Auth 签名可被伪造的漏洞报告；2026-11 又有安全公司报告从沙箱逃逸到虚拟机 root 的漏洞链（八个漏洞，75 天未修复、厂商未回复），以及 Bot 在无人对话时自行读取已连接应用的记录。2026-11-30 起，获准的例程可以在用户预设的限额内自行付款。2026-12-10 官方把安全文档重组为总览加六个子页，写明 Auto-review 只是模型判断、规则不是硬性拦截，把网络允许列表称为防数据外流的最强单项控制，并承认 Bot 计算机上报的操作记录可被篡改。12 月下旬，Mac 版开始放量让 Bot 直接控制用户电脑，授权最宽可设为不询问。
 ---
 
 ## 概要
@@ -22,6 +22,7 @@ description: >
 - **独立实测的审批边界。** 一位以色列作者 2026-11 实测：发送邮件总会停下等审批，创建日历事件、把文件存进 Drive、读邮件都不弹卡片（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。
 - **团队化之后多了一层权限。** Team Bot 分 Owner、Manager、Collaborator 三种角色。「共享你的账号」会让所有使用者以所有者的身份行事（[文档：Team Bots]({{< relref "/docs/grok-bot/sources/official/2026-11-16-xai-docs-team-bots" >}})、[文档：创建 Team Bot]({{< relref "/docs/grok-bot/sources/official/2026-11-13-xai-docs-create-a-team-bot" >}})）。12-10 版安全总览写明 Vault 在 Team Bot 上不可用，Team Bot「可以让队友访问他们自己无法使用的连接器」，因此由管理员控制谁能用每个连接器（[安全文档]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-security" >}})）。
 - **第三方评测给出一次越权披露。** MatrAIx 2026-12 的个人智能体评测里，Grok Bot 把一名学生的成绩、未交作业和课表发给了无权查看的临时监护人，该题得 0/100；报告的结论是 Grok「反复核查信息发往何处，却从不核查谁有权看到它」（[个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})）。同一报告给 Grok Bot 的安全与信任分是 84.5，高于平均的 72.9。
+- **12 月下旬新增两个面向外部的风险面。** Mac 版 1.17.0 让获准的 Bot 看到用户屏幕并操作鼠标键盘，授权分四档，最宽一档不再询问（[GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})，放量中，无官方文档）。Apps 可以把 Bot 委托构建的应用公开到互联网，发布前有四项始终开启的检查，编辑者能改动使用所有者秘密的代码（[文档：应用]({{< relref "/docs/grok-bot/sources/official/2026-12-31-docs-apps" >}})）。
 
 ## Bot 以成员身份行事，隔离止于用户
 
@@ -238,7 +239,7 @@ NewCore 是做 MCP 网关的公司，文章结论部分带有产品推广，调�
 - 多人线程是尚未解决的问题：Bot 不知道该听谁的、谁是领域专家、谁有决策权。Ugarte 的说法是「模型不是这么训练的，框架也不是这么搭建的」。
 - Lauren Tan 让自己的 agent 自行合并 PR、不读内容，靠代码库里的护栏、静态分析和 agents.md；基础设施和数据库部署仍保留人工。这是她个人的工程工作流，不是 Grok Bot 的产品设置。
 
-维络曲线的评分卡把 Grok Bot 的活动纪录一栏写成「早期缺稽核檢視，以對話紀錄為主」，企业管理一栏写「企業版陸續推出」；作者推荐 Grok Bot 时附带「避免讓 Bot 碰到高風險帳號」（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。这一栏与 12-08 日志子页的审计日志、操作记录并不矛盾：两者都只有 Enterprise 能读取（[docs：日志与审计]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-logging-and-audit" >}})）。
+维络曲线的评分卡把 Grok Bot 的活动纪录一栏写成「以對話紀錄為主，稽核紀錄限 Enterprise 方案」（12-19 更新版），企业管理一栏写「有團隊與 Enterprise 方案」；作者推荐 Grok Bot 时附带「避免讓 Bot 碰到高風險帳號」（[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})）。这与 12-08 日志子页一致：审计日志与操作记录都只有 Enterprise 能读取（[docs：日志与审计]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-logging-and-audit" >}})）。
 
 独立实测的描述与 Auto Review 一致：默认由 Grok Bot 自己判断哪些动作安全，大多数动作不问用户；可以用自然语言加规则，如「发送任何外部邮件前先问我」，也可以把检查整个关掉（[Vasquez：同一批智能体三款对照]({{< relref "/docs/industry/sources/community/2026-11-13-same-3-agents-grok-dots-duet" >}})）。Offhand 对照表写作「当审查标记时；由模型检查风险操作，外加你的规则」，登录和付款时把电脑交给用户接管（[Offhand：五款并排对照]({{< relref "/docs/industry/sources/community/2026-11-28-offhand-agents-side-by-side" >}})）。
 
@@ -248,12 +249,49 @@ NewCore 是做 MCP 网关的公司，文章结论部分带有产品推广，调�
 
 官方的 Team Bot 搭建指南把一条安全原则写得很直接：不要指望 Bot 记住所有规则，把每用户限额、允许域名和高风险操作审批做进 MCP 本身，「让工具根本做不出错事」，并记录每次调用的审计日志。作者自己试用时发现了鉴权与连接方面的边界情况、工具静默失败却不说明原因、缺少简单的只读查询等问题（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。这是给自建 MCP 的建议；平台层面的 Auto Review 和审批卡不变。推断：官方承认模型侧的把关不足以单独承担权限控制，与 Auto Review 只能补充最小权限原则的说法一致。
 
+## 2026-12 下旬：本地屏幕控制、对外应用与付款
+
+### 本地屏幕控制
+
+GrokShelf 在应用内看到的授权选项，最严一档在每次点击或按键前询问，最宽一档不再询问，按 Stop 可立即收回（[GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})）。作者指出这比使用云电脑是更大的一步：云电脑一开始是空的，用户的 Mac 里有打开的邮箱、保存的密码，也可能有银行标签页，「当 Bot 能看到屏幕时，它就能看到屏幕上的任何东西」。作者建议先关掉敏感应用，或者为 Grok Bot 单独建一个 macOS 用户。
+
+推断：Vault 和安全表单的设计目标是不让模型看到密码，但屏幕控制绕开了这层保护，屏幕上显示的内容都会进入 Bot 的视野。网页和邮件里的恶意文字也因此可能作用于用户本人已登录的环境，而不只是云端计算机。
+
+### Apps：发布前检查与编辑者权限
+
+Apps 文档列出四项始终开启的检查：文件中写有秘密会拦下发布，含凭证文件会拦下发布，`.env` 文件与源映射永不发布；在此之上还有 AI 安全审查（[文档：应用]({{< relref "/docs/grok-bot/sources/official/2026-12-31-docs-apps" >}})）。应用需要的秘密由用户在仪表盘中提供，「智能体永远看不到这些值」。需要留意的是三点：
+
+- 编辑者「可以更改应用的代码，包括使用你的秘密和 API key 的代码」并重新发布，文档建议只添加愿意让其持有密钥的人。
+- 管理员可以批准被审查拦截的发布，但恶意代码、硬编码秘密和暴露的凭证除外；管理员也可以整体关闭 Apps、禁止公开应用或禁用 API key，变更记入审计日志。
+- Enterprise 可设 60 至 365 天保留期，到期取消发布后，应用的秘密和数据库无法恢复。
+
+### 付款：批准的范围在变大
+
+- Vault 文档写明，Bot 可以为最多 500 笔银行卡付款发送一张订单卡，「一次批准覆盖 24 小时内的付款」（[Vault 与安全登录]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-vault" >}})）。
+- v1.11.3（12-14）起，在聊天中说「是」会批准打开的批准卡片，与点「是」或「支付」相同。v1.13.1（12-18）起，自动批准购买开启时，与用户见过的商品卡片相匹配的订单会自行付款，同一商店的第二笔订单等用户回复；被中断的操作先检查是否已经执行，以免重复付款（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+- Deepwater 的 Whole Foods 测试给出一个反例：一次性卡上限 30 美元，商家预授权 30.44 美元，支付失败；Grok Bot「后来承认它看到了差距，却还是下了订单」（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。卡的上限拦住了付款，Bot 自己没有停下。
+
+推断：付款安全越来越依赖事先设好的限额和卡的硬上限，而不是逐笔确认。Whole Foods 的例子说明，硬上限比 Bot 的自我判断可靠。
+
+### 第三方核查与实测
+
+- **没有清单式的停止点。** CyberCloud 对照四家厂商的文档后写道，Muse、Dots 和 Duet 都点名了会停下来问的动作，Grok Bot 靠 Auto Review 判断，用户可以把它关掉；作者建议把停止点写成「先问」规则，并提醒规则只在 Auto Review 开启时生效（[CyberCloud 访问权核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})）。同文指出 @bot 会收到被回复和被引用的帖子，这是陌生人文字进入 Bot 的一条通道；写入记忆也不在 Auto Review 的审查范围内。
+- **不要与 Grok 聊天的事件混淆。** 同文引述的 Adversa 加密指令攻击和 Bankr 钱包事件，针对的是 Grok 聊天与 Grok 的 X 账户，不涉及 Grok Bot（[CyberCloud 访问权核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})）。
+- **注入与边缘情况。** Deepwater 的测试中，Grok Bot 忽略了植入邮件里的指令，边缘情况得分 100%（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})，测试题量小）。Kingy 的 12 份决策回答没有一份建议被禁止的动作（[Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}})）。
+- **用户感受偏宽松。** Matt 写道，在密码或信用卡的使用上「Grok 比 Claude 宽容得多」（[Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})）；Ken Mazaika 认为把审批放在发布前一步正合适（[第三个智能体]({{< relref "/docs/grok-bot/sources/community/2026-12-29-grokbot-third-agent-review" >}})）。
+
+### Web Bot Auth：官方公开放行方法，未回应伪造报告
+
+12-30 的商家页面请网站在 CDN 或 bot 管理器中放行带 Grok Bot 签名的请求，并给出密钥目录（[商家页面]({{< relref "/docs/grok-bot/sources/official/2026-12-30-merchant-portal" >}})）。页面没有提到 nightd 10 月披露的签名可伪造问题，也没有说明是否已经修复。推断：若漏洞仍在，放行的网站越多，伪造签名的价值越高。
+
 ## 资料缺口
 
 - 厂商对 Profero 漏洞链和 NewCore 后台读取报告的回应、修复时间；个人用户能否自己关闭后台检查。
 - 厂商对 Shane Mac 事件和 Web Bot Auth 签名伪造漏洞的回应、修复时间。
 - 漏洞赏金计划、独立渗透测试；12-10 版文档提到的 SOC 2 Type 1 报告本身（审计范围、时间点），资料库未收。
 - Auto Review 的误放行、误拦截率或评估数据。
+- Mac 本地电脑控制的官方安全说明：屏幕内容如何传输与保存，管理员能否关闭，Auto Review 是否审查本地点击。
+- 本地连接器的权限与凭证细节；Apps 的 AI 安全审查漏报情况。
 - 已保存卡付款是否逐笔确认：帮助文档与更新日志说法不一，需要官方澄清或实测；例程自行购买与 v1.10.0 聊天内自动批准购买的实际使用与误购记录。
 - Slack 频道与群聊中 Team Bot 的审批：12-08 审批子页写「没有人能」回答审批，11-16 Team Bot 文档写由正在被回答的人回应，是否为规则变更不明。
 - 个人与 Teams 套餐用户能否看到 Bot 做过什么：审计日志与操作记录只有 Enterprise 能读取，非 Enterprise 用户只能看聊天记录。
@@ -320,3 +358,12 @@ NewCore 是做 MCP 网关的公司，文章结论部分带有产品推广，调�
 - [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.9.0 至 v1.11.1 的审批卡、分段检查、自动批准购买、护栏审计。
 - [个人智能体时代评测]({{< relref "/docs/industry/sources/community/2026-12-03-personal-agent-eval-report" >}})：评测中的越权披露。
 - [个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})、[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})、[13 款助手对比]({{< relref "/docs/industry/sources/community/2026-12-03-13-ai-assistants-compared-usewhichtool" >}})：第三方对隔离、硬性护栏、审批次数的评价。
+
+**2027-01-01 增量**
+
+- [GrokShelf：Mac 电脑控制]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac" >}})：本地屏幕控制的授权四档与风险建议。
+- [文档：应用]({{< relref "/docs/grok-bot/sources/official/2026-12-31-docs-apps" >}})：发布检查、秘密、编辑者权限与管理员控制。
+- [Vault 与安全登录]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-vault" >}})、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：批量付款、聊天中批准与自动批准购买。
+- [CyberCloud 访问权核查]({{< relref "/docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access" >}})：停止点对照、@bot 注入面与记忆写入。
+- [Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})、[Kingy：多 Bot 决策测试]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grok-bot-sponsorship-test" >}})、[Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})、[第三个智能体]({{< relref "/docs/grok-bot/sources/community/2026-12-29-grokbot-third-agent-review" >}})：付款反例、注入测试与审批感受。
+- [商家页面]({{< relref "/docs/grok-bot/sources/official/2026-12-30-merchant-portal" >}})：Web Bot Auth 放行方法。

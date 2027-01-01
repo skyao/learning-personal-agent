@@ -2,8 +2,8 @@
 title: "Grok Bot：连接器"
 linkTitle: "连接器"
 weight: 40
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
   Grok Bot 用「应用」（OAuth 连接器）、与 Cursor 通用的 MCP 服务器、插件和技能接入第三方服务，没有应用时退回到云端电脑上的浏览器；令牌留在 Cursor 的连接器后端，Bot 拿不到。连接器面向工作场景，覆盖办公、开发、数据和 CRM，企业管理沿用 Cursor 的团队市场策略。
 ---
@@ -21,6 +21,7 @@ description: >
 - 2026-11 底至 12 月初的变化：MCP 支持页（最后修改 11-27）写明三种传输、OAuth 2.1 等认证方式和 MCP Apps 卡片，令牌同样不进 Bot 的电脑；用户可在桌面端自行添加自定义连接器；12-02 官方公告面向小企业的 12 个连接器，新加 QuickBooks、Google Search Console、Google Analytics、Google Ads（[文档：MCP 支持]({{< relref "/docs/grok-bot/sources/official/2026-11-27-docs-mcp-support" >}})、[docs.x.ai：电脑与应用]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-computer-and-apps" >}})、[小企业连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-02-grok-bot-small-business-connectors" >}})）。
 - 外部阻力主要在购物和社交网站：据报道亚马逊阻止 Grok Bot 下单；Grok Bot 用 Web Bot Auth 签名向网站表明身份，并接入了 Shop Pay、Link、X Money 等智能体付款通道。
 - 2026-12-03 的官方 Team Bot 搭建指南建议把已有 API 封装成 MCP（指南称 MCP「在 Grok Bot 里也叫 App」），把每用户限额、允许域名、高风险操作审批做成 MCP 里的硬约束，并让 Bot 能读每次调用的审计日志（[搭建 Team Bot 最佳实践]({{< relref "/docs/grok-bot/sources/official/2026-12-03-guide-best-practices-team-bots" >}})）。
+- 12 月下旬又多了一条接入路径：12-23 团队成员宣布本地连接器上线，Bot 可直接与用户电脑上的本地 MCP 工具和服务器通信，不必再把服务器托管到远端或经隧道暴露（[本地连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-23-local-connectors" >}})）。商家一侧，12-30 的官方页面首次公开 Grok Bot 请求用 Web Bot Auth 签名，并给出放行方法与商品目录入口（[商家页面]({{< relref "/docs/grok-bot/sources/official/2026-12-30-merchant-portal" >}})）。
 
 ## 应用、MCP 与浏览器三条路径
 
@@ -201,13 +202,30 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 
 这些是写给拥有底层 API 的团队的做法，审计日志和防护由自建的 MCP 服务器实现，不是 Grok Bot 平台提供的功能。
 
+## 2026-12 下旬：本地连接器、商家目录与新应用
+
+**本地连接器（12-23）。** 官方团队成员的 X 帖写道：「现在，你的 bot 可以直接与运行在你电脑上的本地 MCP 工具和服务器通信」，此前连接自定义 MCP 服务器要托管在远端，或者经隧道暴露到互联网（[本地连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-23-local-connectors" >}})）。资料库只收到帖文的开头，权限、凭证存放等细节未能复核。可以旁证的是更新日志 v1.12.1（12-16）：企业团队和组织管理员可以设置桌面本地连接器模式、localhost 允许列表和远程触发器，标为 Enterprise（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+
+推断：MCP 服务器现在有三个运行位置，远端 URL、共用的云端计算机（stdio），以及用户自己的电脑。后者让只在本机可用的软件也能接入，代价是电脑须在线，而且 Bot 的工具调用会直接作用于用户的机器。
+
+**新应用与触发（12-14 至 12-20）。** 更新日志列出：新邮件到达已连接的 Outlook 账户时可启动例程；可连接 OneNote 读写笔记本、分区和页面；可从 Outlook 与 Greenhouse 下载附件；已有连接器的网站优先走连接器；在消息框输入 @ 加应用名，能找到尚未连接的应用（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+
+**商家侧：Web Bot Auth 有了官方说明（12-30）。** 商家页面写「Grok Bot 使用 Web Bot Auth 为其请求签名」，签名代理为 `https://cursorusercontent.com`，并给出密钥目录地址，请商家在 CDN 或 bot 管理器中放行；商家还可登录门户认领网站、添加商品目录（[商家页面]({{< relref "/docs/grok-bot/sources/official/2026-12-30-merchant-portal" >}})）。这与 nightd 10 月的社区发现一致，此前只有这一个来源。页面没有提到 nightd 报告的签名伪造问题（见[安全]({{< relref "/docs/grok-bot/analysis/security" >}})）。
+
+**购物实测：换一家店继续。** Deepwater 的测试里，Amazon 是唯一没有任何智能体完成结账的商家，它的页面告诉 Grok，未经授权的 AI agent 继续访问违反使用条件；Grok Bot 把订单转到 Target 完成。九次购买它完成八次，是唯一完成 Target 订单的产品（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。推断：亚马逊的拦截到 12 月仍未解除，但对用户的影响部分被换店抵消。
+
+**1Password 与 X。** Matt 11 月试用时 1Password 连接器不可用，帮助页当时写不支持商业账户，他改在虚拟机上安装 1Password 命令行工具（[Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})）。Ken Mazaika 则因为 Grok Bot 能直接访问 X、不必为 X API 按量付费，才在 Hermes 与 OpenClaw 之外留下它（[第三个智能体]({{< relref "/docs/grok-bot/sources/community/2026-12-29-grokbot-third-agent-review" >}})）。
+
+**第三方连接器对测。** Social Scraper 把自家连接器接到 Grok Bot 与 Muse 上，12-28 跑四项相同任务，两边全部完成，点数互有高低（[Social Scraper 对测]({{< relref "/docs/industry/sources/community/2026-12-30-grok-bot-vs-muse-tested" >}})，厂商自测，每项各一次）。
+
 ## 资料缺口
 
 - 连接器总数与完整目录（第三方口径约 400 与超过 500 个并存）；第三方开发者能否上架 Grok Bot 的应用或 Bot 模板，审核与分成规则；Grok Build 插件市场与「连接应用」目录的关系。
 - Gmail 多账户的变化：早期评测和 09-11 官方指南说可连多个，11-05 帮助中心说一次一个，缺官方变更说明。
 - 亚马逊拦截的官方回应，以及 xAI 与零售、社交平台（LinkedIn、Zillow 等）是否有合作或授权。
 - 连接器调用的失败率、限流、配额（X API 免费额度的具体数量）。
-- Web Bot Auth 签名的官方说明；nightd 的发现只是单一社区来源。
+- 本地连接器的官方文档：权限粒度、凭证存放、开放套餐（资料库只收到 X 帖开头）。
+- Web Bot Auth 已有官方说明（12-30 商家页面），但没有回应签名伪造报告；有多少网站据此放行，没有资料。
 - 无人对话时的读取类调用：Auto-review 是否检查只读调用；个人用户能否查看 Bot 后台读取了什么（Action Recording 仅限 Enterprise 且默认关闭）。
 - 共享聊天里能否用请求者自己的应用：11-16 Team Bot 文档与 12-08 审批文档说法不同，缺变更说明。
 - Apple Health 数据的保留期限、是否用于训练；手机离线时例程能否读取；Android 是否有对应的健康连接器。
@@ -271,3 +289,9 @@ Teams 与 Enterprise 的连接器策略继承自 Cursor 的团队市场，被阻
 - [Grok Bot 详解]({{< relref "/docs/grok-bot/sources/community/2026-08-20-grok-bot-explained-stacktree" >}})、[Grok Bot招聘寻源测试]({{< relref "/docs/industry/sources/community/2026-12-11-sengi-grok-bot-recruiting-test" >}})：自定义 MCP 连接器实测、Grok Build 插件市场。
 - [Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})：插件数量、断线通知、X 整合。
 - [Feisworld：纪录片长测]({{< relref "/docs/grok-bot/sources/community/2026-12-13-feisworld-grok-bot-documentary" >}})：Dropbox、Google Photos、ElevenLabs、Instagram 的实际使用。
+
+**2027-01-01 增量**
+
+- [本地连接器]({{< relref "/docs/grok-bot/sources/official/2026-12-23-local-connectors" >}})、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：本地连接器、Outlook、OneNote 与 Greenhouse。
+- [商家页面]({{< relref "/docs/grok-bot/sources/official/2026-12-30-merchant-portal" >}})：Web Bot Auth 放行方法与商品目录。
+- [Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})、[Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})、[第三个智能体]({{< relref "/docs/grok-bot/sources/community/2026-12-29-grokbot-third-agent-review" >}})、[Social Scraper 对测]({{< relref "/docs/industry/sources/community/2026-12-30-grok-bot-vs-muse-tested" >}})：购物拦截、1Password、X 访问与连接器对测。

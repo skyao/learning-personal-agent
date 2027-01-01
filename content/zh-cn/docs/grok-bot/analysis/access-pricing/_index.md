@@ -2,16 +2,16 @@
 title: "Grok Bot：开放与价格"
 linkTitle: "开放与价格"
 weight: 100
-analyzedAt: 2026-12-14
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  Grok Bot 没有单独的订阅，一直作为套餐权益提供：先随 Cursor 与 SuperGrok 套餐，2026-10-12 起新客户改从 The X Subscription 的 Premium（每月 30 美元）、Super（100 美元）、Ultra（200 美元）入手，用量与 Cursor、Grok 应用共用每周池；2026-11-11 的 1.0 把 Team Bot 和会议限定在 Team、Enterprise 等档位。用量上限是用户最集中的抱怨，11 月初 Musk 以成本「高得不可持续」为由收紧了限额。截至 2026-12-12 的资料，价格没有再变，新功能也没有另设档位；12-10 版官方文档把旧 Cursor 套餐统一改称 Grok Build。
+  Grok Bot 没有单独的订阅，一直作为套餐权益提供：先随 Cursor 与 SuperGrok 套餐，2026-10-12 起新客户改从 The X Subscription 的 Premium（每月 30 美元）、Super（100 美元）、Ultra（200 美元）入手，用量与 Cursor、Grok 应用共用每周池；2026-11-11 的 1.0 把 Team Bot 和会议限定在 Team、Enterprise 等档位。用量上限是用户最集中的抱怨，11 月初 Musk 以成本「高得不可持续」为由收紧了限额。截至 2026-12-12 的资料，价格没有再变，新功能也没有另设档位；12-10 版官方文档把旧 Cursor 套餐统一改称 Grok Build。12 月下旬周额度翻倍至 2027-01-04，8 美元的 Plus 开始缓慢放量，官方文档仍写 Plus 不含。
 ---
 
 ## 概要
 
 - Grok Bot 不单独售卖，是套餐里的一项权益。2026-08-11 以 beta 发布后，先后随 Cursor 个人与 Teams 套餐、SuperGrok 系列和 X Premium+ 开放，09-03 向全部 Enterprise 团队开放，09-28 推出面向 Teams 与 Enterprise 的 Team Bots（[更多套餐]({{< relref "/docs/grok-bot/sources/official/2026-08-26-grok-bot-more-plans" >}})、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
-- 2026-10-12 起新客户统一从 The X Subscription 开始：Premium、Super、Ultra 含 Grok Bot，Plus 和 Free 不含。官方发布稿列出的价格是 Premium 每月 30 美元，Super 100 美元，Ultra 200 美元，Plus 8 美元，团队按与个人相同的每席位价格（[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})）。原先每月 20 美元的 Cursor Pro 入口对新客户关闭，老用户可保留原套餐，也可切换并按比例退还旧套餐费用（[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})、[四款智能体入门成本]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})）。
+- 2026-10-12 起新客户统一从 The X Subscription 开始：Premium、Super、Ultra 含 Grok Bot，Plus 和 Free 不含（Plus 自 12-31 起有账号陆续开通，见[12 月下旬](#2026-12-下旬plus-放量与额度翻倍)）。官方发布稿列出的价格是 Premium 每月 30 美元，Super 100 美元，Ultra 200 美元，Plus 8 美元，团队按与个人相同的每席位价格（[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})）。原先每月 20 美元的 Cursor Pro 入口对新客户关闭，老用户可保留原套餐，也可切换并按比例退还旧套餐费用（[The X Subscription 发布]({{< relref "/docs/grok-bot/sources/official/2026-10-12-x-subscription" >}})、[四款智能体入门成本]({{< relref "/docs/industry/sources/community/2026-10-01-dots-muse-grok-bot-duet-costs" >}})）。
 - 2026-11-11 的 1.0 没有调价，但把新功能按档位划分：Team Bot 面向 Team 与 Enterprise，会议面向 Team、Enterprise 与 Ultra（会议文档另加 Super）；Okta 等团队设置脚本仅限 Enterprise（[Grok Bot 1.0 发布]({{< relref "/docs/grok-bot/sources/official/2026-11-11-grok-bot-1-0" >}})、[文档：会议]({{< relref "/docs/grok-bot/sources/official/2026-11-23-xai-docs-meetings" >}})、[文档：Okta FastPass]({{< relref "/docs/grok-bot/sources/official/2026-11-11-xai-docs-okta-fastpass" >}})）。
 - 计量方式也随之改变。旧套餐下，Grok Bot 用量独立计算，不占 Cursor 与 Grok 的额度。新套餐下，它与 Cursor 编码、Grok 聊天共用同一个每周池，池用完后扣预付额度。xAI 没有公布 Grok Bot 专属的用量数字。
 - 用量是最主要的不满。Enterpret 的帖子统计中，Grok Bot 在「为智能体付费」一项垫底，用量限制占其用户发言的 14%。2026-10-31 至 11-01 的周末，有用户的每周额度在没有使用的情况下被耗尽，Musk 称服务成本相对收入「高得不可持续」（[TechCrunch：用量限制收紧]({{< relref "/docs/grok-bot/sources/media/2026-11-02-techcrunch-throttles-limits" >}})）。
@@ -19,6 +19,7 @@ description: >
 - 12-10 版 FAQ 与 Teams 部署文档把全文的 Cursor 改称 Grok Build：旧套餐写作「旧版 Grok Build 套餐」，用量记在 Grok Build 账号上；据资料页收录说明，FAQ 删去了指向 Plans and billing 和 Link SuperGrok 两个帮助页的链接（[FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})、[文档：Teams 与 Enterprise]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-teams" >}})）。套餐规则本身没有变化。
 - 12 月上中旬的第三方核查（Toolcolumn 12-11、Bloomberg 12-09、Secmunch 12-06、NeatRead 与業務システム.com 12-12 等）给出的价格都是 Premium 每月 30 美元起、没有免费档。用量仍是最集中的抱怨：Bloomberg 记者近一个月实测五款，称 Grok「比其他产品更快触及每周上限」（[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})）。
 - 地区方面，官方只对在 X 上 @bot 的功能列出不可用地区（澳大利亚、英国、欧盟、冰岛、列支敦士登、挪威），没有公布 Grok Bot 本身的国家清单。几篇第三方资料把 Grok Bot 视为美国以外、包括中国用户较容易用上的选择；12 月的台湾、日本资料都写当地可用，日本一篇另提醒作业用电脑在美国。
+- 12 月下旬有两处变化。12-22 官方把周额度翻倍，持续到 2027-01-04（[周额度翻倍]({{< relref "/docs/grok-bot/sources/official/2026-12-22-weekly-limits-doubled" >}})）。12-31 有每月 8 美元的 Plus 用户获得 Grok Bot，X 的一位产品工程师回复「正在缓慢放量」，GrokShelf 用自有 Plus 账号核实已开通；同日官方套餐文档和定价页仍写 Plus 不含（[GrokShelf：Plus 放量]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-plus-plan" >}})）。30、100、200 美元三档的价格没有变。
 
 ## 没有独立订阅，开放范围随套餐扩张
 
@@ -53,7 +54,7 @@ Datawhale 的综述称 Grok Bot 在 8 月 21 日、8 月 26 日「两度扩大�
 | 档位 | 价格（官方发布稿） | 每周池（相对 Plus） | 含 Grok Bot |
 | --- | --- | --- | --- |
 | Free | 0 | — | 否 |
-| Plus | 每月 8 美元 | 1 倍 | 否 |
+| Plus | 每月 8 美元 | 1 倍 | 否（12-31 起部分账号开通，官方文档未改） |
 | Premium | 每月 30 美元（第三方另列每年 300 美元） | 4 倍 | 是 |
 | Super | 每月 100 美元 | 15 倍 | 是 |
 | Ultra | 每月 200 美元 | 50 倍 | 是 |
@@ -139,6 +140,25 @@ Grok Bot 没有单独订阅，因此也没有单独的退款路径。The X Subsc
 
 推断：10-12 改为共用池、11 月初收紧限额，两件事方向一致，都在减少每份订阅能消耗的 Bot 算力。从 Musk「成本相对收入」的说法看，可能还会有调整。依据是上面两处资料，以及官方始终不公布 Grok Bot 专属额度这一事实。
 
+## 2026-12 下旬：Plus 放量与额度翻倍
+
+**Plus 缓慢放量（12-31）。** 一名 Plus 订阅者在 X 上问为何自己突然有了 Grok Bot，个人资料写着在 X 从事产品工程的 Mridul Singhai 回复：「正在缓慢放量。希望对你有所帮助。」GrokShelf 随后检查自有的一个 Plus 账号，也已开通。作者同日核查，官方套餐页仍写「The Plus plan doesn't include Grok Bot」，定价页也从 Premium 起列出 Grok Bot，所以作者建议暂时不要为了它去买 Plus。Plus 与 Grok、Grok Build 共用同一个每周池，池的大小是基准档，Premium 为 4 倍、Super 15 倍、Ultra 50 倍（[GrokShelf：Plus 放量]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-plus-plan" >}})）。12-30 版的聊天与协作文档在 X Chat 一节也仍写 Plus 不包含 Grok Bot（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。
+
+推断：若 Plus 正式纳入，入门价会从 30 美元降到 8 美元，但池只有 Premium 的四分之一。已有多位 Premium 以上用户抱怨额度不够，Plus 能支撑的可能只是轻量问答和少数例程。
+
+**旧 X Premium 也能用（12-14）。** v1.11.3 写明「X Premium 计划的用户可以获得一台 Bot 电脑和带有每周额度的例程，并在达到额度时升级到 SuperGrok」（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。这里指 X 平台原有的 Premium 订阅，与 The X Subscription 里 30 美元的 Premium 同名，不是同一个套餐（[GrokShelf：Plus 放量]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-plus-plan" >}})）。
+
+**周额度翻倍（12-22 至 2027-01-04）。** 官方 X 帖写「我们已把全部 Grok Bot 用户的周额度翻倍，持续到 1 月 4 日」（[周额度翻倍]({{< relref "/docs/grok-bot/sources/official/2026-12-22-weekly-limits-doubled" >}})）。GrokShelf 指出帖子说的是全部用户，配图说的是个人套餐，是否含新开通的 Plus 无法判断（[GrokShelf：Plus 放量]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-plus-plan" >}})）。这是临时措施，12 月下旬的用量体验不能直接当作常态。官方团队成员的假期功能汇总视频另列有推荐奖励（Referrals）一节，帖文没有写规则（[假期版功能汇总]({{< relref "/docs/grok-bot/sources/official/2026-12-28-holiday-edition-roundup" >}})）。
+
+**用量的新报告。** 两份都是单人体验，方向一致：
+
+- Matt 用 Ultra 运营整个业务，「大约 30 小时就烧光了整个 Ultra 套餐」，之后按用量付费，「很容易一天就花掉 100 美元」；11-02 用量耗尽后，他让所有 Bot 暂停到 11-05 重置（[Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})，主体写于 2026-11-05，价格核于 12-22）。
+- Ken Mazaika 在额度翻倍的圣诞周使用每月 30 美元的计划，到周二已用掉四分之一，「而且没跑任何重的 cron 任务」（[第三个智能体]({{< relref "/docs/grok-bot/sources/community/2026-12-29-grokbot-third-agent-review" >}})）。
+
+12 月中下旬的更新日志也在处理用量提示：v1.12.1 让由管理员负责账单的成员在接近上限时看到「请求升级」或「请求提高上限」，v1.13.1 在到达每周上限之前提供「优化用量」（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+
+**下旬的价格核查。** Matt（12-22）、Social Scraper（12-30）和英国选购指南（12-28）给出的都是 30、100、200 美元，没有免费档（[Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})、[Social Scraper 对测]({{< relref "/docs/industry/sources/community/2026-12-30-grok-bot-vs-muse-tested" >}})、[英国选购指南]({{< relref "/docs/industry/sources/community/2026-12-28-uk-buyers-guide" >}})）。英国选购指南写 Grok Bot 在英国可用，只是英国账号在 X 上不能 @bot。
+
 ## 第三方价格口径不一
 
 资料中「Grok Bot 多少钱」的说法相差较大，多数差别来自套餐改制前后：
@@ -189,6 +209,8 @@ The AI Spotlight 让四款智能体做同一组三项任务后，认为每月 30
 - The X Subscription Free 上的新账户能否领试用；Premium 两周推荐试用的官方说明。
 - Team 档位的完整说明：Team Bot 的共享计算机与后台检查算谁的用量；会议功能是否含 Super（会议文档与 12 月初、12-10 的部署文档都含 Super，1.0 发布稿与 [七款智能体对照]({{< relref "/docs/industry/sources/community/2026-11-29-grok-bot-muse-openclaw-dots-best-ai-agent" >}}) 截至 11-13 的整理都只写 Team、Enterprise、Ultra；[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}}) 12-02 复核时、[协作Projects测试中]({{< relref "/docs/grok-bot/sources/media/2026-12-11-testingcatalog-collaborative-projects" >}}) 12-11 据文档都写含 Super；官方没有说明 1.0 发布稿为何不含）。
 - 群聊、多 Bot 并行等用法各占多少用量的官方说明；目前只有单个用户的核查（群聊占一周用量 32%）。
+- Plus 含 Grok Bot 的官方说明：开放范围、国家、完成时间，以及额度翻倍是否适用。
+- 2027-01-04 之后的额度是否恢复原状；推荐奖励的规则；Apps 的构建与托管是否计入每周用量。
 
 ## 主要资料
 
@@ -241,3 +263,10 @@ The AI Spotlight 让四款智能体做同一组三项任务后，认为每月 30
 - [docs：推荐配置]({{< relref "/docs/grok-bot/sources/official/2026-12-04-docs-recommended-configuration" >}})、[docs：网络与连接]({{< relref "/docs/grok-bot/sources/official/2026-12-04-docs-network-and-connectivity" >}})、[docs：日志与审计]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-logging-and-audit" >}})、[docs：审批与自动审查]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-approvals-and-auto-review" >}})：Teams 不能关闭 Grok Bot、Enterprise 专有的网络与审计功能、模板分享默认值。
 - [六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})、[Bloomberg五款一月实测]({{< relref "/docs/industry/sources/media/2026-12-09-bloomberg-agents-mainstream-pick" >}})、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[四款中小企业同题实测]({{< relref "/docs/industry/sources/community/2026-12-12-gyomu-four-agents-sme-test" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})、[七款智能体套餐对照]({{< relref "/docs/industry/sources/community/2026-10-22-ai-personal-agents-by-plan" >}})、[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})（后两篇重收）：12 月上中旬的价格、试用与地区核查。
 - [群聊回来了]({{< relref "/docs/grok-bot/sources/community/2026-11-30-grok-bot-group-chat-removed" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})、[Grok Bot 与 Duet 配置]({{< relref "/docs/industry/sources/community/2026-12-11-crumpy-grok-bot-duet-setup" >}})、[四智能体同题实测]({{< relref "/docs/industry/sources/media/2026-12-02-four-agent-same-prompt-test" >}})、[Grok Bot 详解]({{< relref "/docs/grok-bot/sources/community/2026-08-20-grok-bot-explained-stacktree" >}})、[5 款智能体 11 月评测]({{< relref "/docs/industry/sources/community/2026-11-01-best-personal-ai-agents-top5apps" >}})：群聊用量、个人用量报告、旧套餐计量口径与早期价格说法。
+
+**2027-01-01 增量**
+
+- [周额度翻倍]({{< relref "/docs/grok-bot/sources/official/2026-12-22-weekly-limits-doubled" >}})、[假期版功能汇总]({{< relref "/docs/grok-bot/sources/official/2026-12-28-holiday-edition-roundup" >}})、[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：临时额度翻倍、推荐奖励、旧 X Premium 与用量提示。
+- [GrokShelf：Plus 放量]({{< relref "/docs/grok-bot/sources/community/2026-12-31-grokshelf-plus-plan" >}})：Plus 放量的首个可核记录，以及与官方文档的出入。
+- [Matt 的长期评测]({{< relref "/docs/grok-bot/sources/community/2026-12-22-marketer-matt-review" >}})、[第三个智能体]({{< relref "/docs/grok-bot/sources/community/2026-12-29-grokbot-third-agent-review" >}})：Ultra 与 Premium 的用量体验。
+- [Social Scraper 对测]({{< relref "/docs/industry/sources/community/2026-12-30-grok-bot-vs-muse-tested" >}})、[英国选购指南]({{< relref "/docs/industry/sources/community/2026-12-28-uk-buyers-guide" >}})：12 月下旬的价格与英国可用性。

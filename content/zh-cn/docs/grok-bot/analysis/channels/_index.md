@@ -2,10 +2,10 @@
 title: "Grok Bot：交互渠道"
 linkTitle: "交互渠道"
 weight: 50
-analyzedAt: 2026-12-13
-sourcesUntil: 2026-12-13
+analyzedAt: 2027-01-01
+sourcesUntil: 2026-12-31
 description: >
-  Grok Bot 以自有的桌面和手机应用为主入口，用类似消息应用的聊天线程与多个 Bot 对话，另向外延伸到 X（X Chat 与帖子中 @bot）、Slack 和 Microsoft Teams，1.0 起还能加入 Meet、Zoom、Teams 会议，并可在美国替用户给商家打电话；Bot 可认领一个永久的 mail.grokbot.com 邮箱，但非用户当场要求的外发邮件一律停在草稿，没有无人值守发送。
+  Grok Bot 以自有的桌面和手机应用为主入口，用类似消息应用的聊天线程与多个 Bot 对话，另向外延伸到 X（X Chat 与帖子中 @bot）、Slack 和 Microsoft Teams，1.0 起还能加入 Meet、Zoom、Teams 会议，并可在部分国家替用户给商家打电话；2026-12-22 起进入 iMessage 单聊与群聊；Bot 可认领一个永久的 mail.grokbot.com 邮箱，但非用户当场要求的外发邮件一律停在草稿，没有无人值守发送。
 ---
 
 ## 概要
@@ -18,7 +18,8 @@ description: >
 - 对外沟通默认以草稿为闸门：邮件和 Slack 消息默认先出可编辑草稿卡，群聊中不出现审批卡、密钥请求和草稿。12-08 的审批文档写明，Slack 频道、讨论串和群聊里的 Team Bot 用共享电脑和所有者添加的连接器，没有人能审批（[docs：审批与自动审查]({{< relref "/docs/grok-bot/sources/official/2026-12-08-docs-approvals-and-auto-review" >}})）。
 - 群聊 11-30 被改为只读、提示即将取消，当天撤回；12-02 团队成员 Eric Zakariasson 称不再弃用群聊，「可预见的未来」保留，之后可能重新审议（据 AgentMsgr 梳理的论坛与 X 帖，[群聊回来了]({{< relref "/docs/grok-bot/sources/community/2026-11-30-grok-bot-group-chat-removed" >}})）。官方更新日志和文档没有记这件事。
 - 2026-12 新增的入口与出口：12-10 Apple Watch 应用上线，可在手腕上与 Bot 语音通话（[登陆 Apple Watch]({{< relref "/docs/grok-bot/sources/media/2026-12-10-grok-bot-apple-watch" >}})）；12-07 的 Pages 文档让 Bot 做的页面可经 `pages.grok.bot` 链接分享给队友、组织或任何有链接的人（[docs：制作并分享页面]({{< relref "/docs/grok-bot/sources/official/2026-12-07-docs-make-and-share-a-page" >}})）；macOS 的「指向即问（Point and Chat）」可从菜单栏或快捷键唤起（v1.11.1，12-11，[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。TestingCatalog 12-11 在 macOS 隐藏界面里发现 Projects 侧边栏与会议账号设置，均未开放（[协作Projects测试中]({{< relref "/docs/grok-bot/sources/media/2026-12-11-testingcatalog-collaborative-projects" >}})）。
-- 语音是 2026-11 底的重点。11-30 的官方语音指南把口述、语音备忘、通话、车载（CarPlay、Tesla）、代打电话和会议旁听串成一条线（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})），更新日志 v1.4.0 至 v1.7.0（11-30 至 12-03）连续改进语音通话（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。代打电话已有官方说明：仅在美国提供，每通先确认，用户可接管（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。2026-11-30 版本页曾把电话列为官方没有说明，12-05 更新时修正。12-09 至 12-11 的更新日志又加了不拨打「Do Not Call」名单上的号码、拨打用户自己已验证的号码不再出批准卡等细节（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+- 语音是 2026-11 底的重点。11-30 的官方语音指南把口述、语音备忘、通话、车载（CarPlay、Tesla）、代打电话和会议旁听串成一条线（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})），更新日志 v1.4.0 至 v1.7.0（11-30 至 12-03）连续改进语音通话（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。代打电话已有官方说明：12-30 版文档由「仅美国」改为「在部分国家可用」，每通先确认，用户可接管（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。2026-11-30 版本页曾把电话列为官方没有说明，12-05 更新时修正。12-09 至 12-11 的更新日志又加了不拨打「Do Not Call」名单上的号码、拨打用户自己已验证的号码不再出批准卡等细节（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+- 12 月下旬入口继续外扩：12-22 官方宣布进入 iMessage，可单聊，也可加入用户与朋友的群聊（[进入 iMessage]({{< relref "/docs/grok-bot/sources/official/2026-12-22-imessage-launch" >}})）；12-20 的 v1.14.0 让用户在 Slack 任意线程里 @Bot 召来自己的 Bot，不再只有 Team Bot 能进频道（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）；12-18 iPhone 应用正式支持 CarPlay（[9to5Mac：CarPlay]({{< relref "/docs/grok-bot/sources/media/2026-12-18-grok-bot-carplay" >}})）。
 
 ## 自有应用：类似消息应用的多 Bot 聊天
 
@@ -26,7 +27,7 @@ description: >
 
 交互形态是聊天线程。Claire Vo 2026-08-18 上手时形容其沿用「熟悉的 iMessage 风格聊天体验」，并鼓励为不同工作创建多个专门 Bot（[Claire Vo 上手]({{< relref "/docs/grok-bot/sources/community/2026-08-18-chatprd-claire-vo-grokbot" >}})）。官方文档列出的对话方式包括 @ 提及、回复特定消息、回应（reactions）、工作进行中追加指令；对话记录中与普通消息并列显示工具活动、计算机使用、生成的文件、问题、批准请求和语音备忘（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。
 
-- **语音**：官方称语音聊天「一次只与一个 Bot 进行，不能在群聊中使用」，桌面端也可与共享 Bot 语音聊天；更新日志记有断线后自动重连、语音通话可利用此前通话和近期聊天（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})；[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+- **语音**：官方称语音聊天「一次只能与一个 Bot 进行，不能在群聊中使用」，桌面端也可与共享 Bot 语音聊天；更新日志记有断线后自动重连、语音通话可利用此前通话和近期聊天（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})；[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 - **语音的后续改进**：官方语音指南（2026-11-30，作者 John Bai）称口述留在已有聊天里、Bot 可回发语音备忘；通话不占满屏幕，用户「可以配置 Bot、继续聊天，甚至关掉应用而不结束通话」，结束后聊天里留摘要和完整文字稿；声音可在声音选择器中自定义（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})）。更新日志随后加入：通话中关闭 Quick Chat 后留一个带静音、挂断的小胶囊，新声音 Claudia（v1.4.0，11-30）；语速滑块 0.5 至 2.0 倍、通话结束后 Bot 可从主聊天回看通话内容（v1.6.0，12-01）；最多 5 秒的停顿仍算同一段话（v1.7.0，12-03）（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 - **附件与分享**：桌面端一条消息最多 20 个附件；iPhone 可通过系统分享面板把照片、文件、链接、文本发进 Grok Bot，Android 分享面板早先只收文本，截至 12-08 重收的文档已改为可分享文字、照片、视频、音频或 PDF（[文件与结果文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-files-and-results" >}})）。更新日志记 0.70.2 起单条消息附件上限从 6 个升到 20 个，文件最大 250 MB、视频最大 1 GB（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 - **通知**：用户在 Mac 或 Windows 上使用时，回复通知发到电脑而不是手机（0.70.2 起）；iPhone 上推送投递截至 11-05「正在逐步推出」（[设置文档]({{< relref "/docs/grok-bot/sources/official/2026-11-05-docs-settings" >}})）。
@@ -35,7 +36,7 @@ description: >
 
 ## 群聊：多个 Bot 在一个线程里分工
 
-用户可把多个 Bot 拉进群组，用 @ 提及、回复或 @everyone 指派任务。官方文档写明「审批请求、密钥和登录请求，以及邮件或 Slack 草稿不会出现在群里」，Bot 发到群里的交接消息只有文本（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。更新日志记有 Bot 之间可以互发消息，团队管理员可在「Bot 能力」下关闭 Bot 间消息传递（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+用户可把多个 Bot 拉进群组，用 @ 提及、回复或 @everyone 指派任务。官方文档写明「审批请求、密钥和登录请求，以及电子邮件或 Slack 草稿不会出现在群里」，Bot 发到群里的交接消息只有文本（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。更新日志记有 Bot 之间可以互发消息，团队管理员可在「Bot 能力」下关闭 Bot 间消息传递（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
 
 用户实例：一位作者展示了 5 个 Bot 组成的群协作写小说，「经过好几小时的折腾，一本小说就写完了」（[archieli]({{< relref "/docs/industry/sources/community/2026-11-11-archieli-grok-bot-work-mode" >}})）。另一种用法是收敛入口：官方博客中的用户设置了 Inbox Manager、Calendar EA、Intel Scout 三个 Bot，再由「作为唯一入口的 Bot Boss」汇总它们的汇报，避免被多个 Bot 分别打扰（[工作中的 Grok Bot]({{< relref "/docs/grok-bot/sources/official/2026-09-24-guide-grok-bot-for-work" >}})）。
 
@@ -61,7 +62,7 @@ AgentMsgr 2026-11-30 的评测曾写群聊已改为只读（[AgentMsgr 深度评
 
 ## X：X Chat 与帖子中的 @bot
 
-- **X Chat**：用户可在 iOS、Android 的 X 应用和 x.com 的 X Chat 中与 Bot 聊天，官方称「它们与你在 Grok Bot 应用中使用的是同一批 Bot」。官方称该支持「正在逐步推出」，需要最新版 X 应用；方案上需 The X Subscription 的 Premium、Super 或 Ultra，Plus 不包含 Grok Bot（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。
+- **X Chat**：用户可在 iOS、Android 的 X 应用和 x.com 的 X Chat 中与 Bot 聊天，官方称「它们就是你在 Grok Bot 应用中使用的同一个 Bot」。官方称该支持「正在逐步推出」，需要最新版 X 应用；方案上需 The X Subscription 的 Premium、Super 或 Ultra，Plus 不包含 Grok Bot（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）。
 - **帖子中标记 @bot**：在帖子或回复中标记 @bot，即把该帖（连同被回复帖、引用帖，含静态照片）交给用户自己的 Bot；@bot 只在 X 上发一条确认，结果留在应用中。请求消耗 Grok Bot 用量，首次通过时 X 会通知用户；别人共享的 Bot 不能接收标记请求（[@bot 文档]({{< relref "/docs/grok-bot/sources/official/2026-10-07-xai-docs-tag-on-x" >}})）。
 - **地区与沉默条件**：@bot「尚不适用于位于澳大利亚、英国、欧盟、冰岛、列支敦士登或挪威的账号」，按 X 记录的账号国家判断，当前位置和 VPN 都没有影响；帖子同时标记 @grok、含视频或 GIF、未通过内部审核，或每周用量已用完时，@bot 不回应（同上）。
 
@@ -139,9 +140,9 @@ AgentMsgr 2026-11-30 的评测曾写群聊已改为只读（[AgentMsgr 深度评
 
 **电话。** 帮助文档写明，Bot 可以替用户给商家打电话，例如订位或询问订单，并回报结果（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）：
 
-- 仅在美国提供，桌面和手机应用均可用。首次使用要同意通话条款，其中包括只拨打「已同意接听你电话的商家和个人」。
+- 12-30 版文档写「电话功能在部分国家可用」，桌面和手机应用均支持，「可以问你的 Bot 它能打到哪里」；此前的版本写仅在美国提供。首次使用要同意通话条款，其中包括只联系「同意接听电话的商家和个人」。
 - 每通电话前，卡片显示打给谁，用户选 Call 或 Cancel。通话中卡片显示状态和实时文字稿，可结束通话或接管（Take over）。对方问到 Bot 答不上的问题时，卡片显示问题和剩余回应时间，用户在 Your answer 中输入或跳过；Bot 想向对方提供更多细节时先问用户。
-- 结束后可读文字稿、播放录音，桌面端可导出文字稿、下载录音。文档称「无论你的隐私设置如何，Bot 拨打的电话都不会用于训练」SpaceXSI 的模型。
+- 结束后可读文字稿、播放录音，桌面端可导出文字稿、下载录音。文档称「无论你的隐私设置如何，Bot 拨打的电话都不会用于训练 SpaceX 模型」。
 
 官方语音指南（11-30）称「我们最近做了一个让 Grok Bot 代你打这些电话的方式」，强调接听方要知道是谁、为什么打来，并有审批和事后回顾（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})）。更新日志 v1.4.0（11-30）称呼出电话打给华盛顿或伊利诺伊的人或号码时「不再被拒绝」，没有说明此前限制的原因；同一版本还写道已验证的来电号码 30 天后过期，从临时号码打来的通话结束后，Bot 会提议设置用户自己的号码（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。从这条看，用户也可以打电话给 Bot，但没有资料说明拨入的方式。
 
@@ -149,13 +150,15 @@ AgentMsgr 2026-11-30 的评测曾写群聊已改为只读（[AgentMsgr 深度评
 
 一份社区安装指南按文档转述电话规则，补充「通话会表明 Bot 是虚拟助手，可能会被录音，责任由你承担」，作者未测试电话，并称费用未公布（[实测：Grok Bot 指南]({{< relref "/docs/grok-bot/sources/community/2026-11-15-grok-bot-setup-running-bots-office" >}})）。
 
-结论变化：2026-11-30 版本页依据更新日志的通话卡片与特工宇宙「不能替人打电话」的说法，判断电话可能尚未对所有用户开放、缺官方说明。截至 2026-12-03 的资料，官方已有完整说明，开放范围是美国。特工宇宙那句来自 11-10 的投资人使用比较（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})），可能早于该功能开放，也可能是测试者不在美国，资料无法区分。
+结论变化：2026-11-30 版本页依据更新日志的通话卡片与特工宇宙「不能替人打电话」的说法，判断电话可能尚未对所有用户开放、缺官方说明。截至 2026-12-03 的资料，官方已有完整说明，开放范围是美国；12-30 版文档又放宽到部分国家，没有列出清单。特工宇宙那句来自 11-10 的投资人使用比较（[特工宇宙]({{< relref "/docs/industry/sources/community/2026-11-10-tegongyuzhou-investor-daily-life" >}})），可能早于该功能开放，也可能是测试者不在美国，资料无法区分。
 
-**车载。** Not a Tesla App 2026-10-15 的报道提到「上个月 Tesla 将 Grok Bot 集成到其车辆中」（[Not a Tesla App]({{< relref "/docs/grok-bot/sources/media/2026-10-15-notateslaapp-amazon-blocked" >}})）。官方语音指南写「CarPlay 与 Tesla 把同样的机会带到车里」，在路上告诉 Bot 需要什么、到达后再接着做，附一张 CarPlay 截图，界面以音频和一眼可读的反馈为主（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})）。第三方横评也列出 Tesla 汽车为可用平台之一（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。具体的车载交互方式仍无文档。
+**车载。** Not a Tesla App 2026-10-15 的报道提到「上个月 Tesla 将 Grok Bot 集成到其车辆中」（[Not a Tesla App]({{< relref "/docs/grok-bot/sources/media/2026-10-15-notateslaapp-amazon-blocked" >}})）。官方语音指南写「CarPlay 与 Tesla 把同样的机会带到车里」，在路上告诉 Bot 需要什么、到达后再接着做，附一张 CarPlay 截图，界面以音频和一眼可读的反馈为主（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})）。第三方横评也列出 Tesla 汽车为可用平台之一（[四款横评：谁值得付费]({{< relref "/docs/industry/sources/community/2026-12-02-dots-muse-duet-grok-bot-compared" >}})）。
+
+CarPlay 在 12-18 正式开放。据 9to5Mac，iPhone 应用更新后支持 CarPlay，演示中用户让 Bot 把 10 点的会议改到 10:30，双方说的话显示在屏幕上，可静音或结束通话；它与 5 月已支持 CarPlay 的 Grok 应用是两个应用（[9to5Mac：CarPlay]({{< relref "/docs/grok-bot/sources/media/2026-12-18-grok-bot-carplay" >}})）。Tesla 一侧，英国选购指南写 2026 Holiday Update（软件 2026.44.25）让已经拥有 Grok Bot 的车主可以从驾驶座与 Bot 对话，并说明车内自带的 Grok 助手与 Grok Bot 相互独立（[英国选购指南]({{< relref "/docs/industry/sources/community/2026-12-28-uk-buyers-guide" >}})，案头整理）。官方仍没有车载文档。
 
 ## 2026-12 的新入口：Apple Watch、页面链接与 macOS 指向即问
 
-**Apple Watch（12-10）。** 据 9to5Mac，Grok Bot 上了 Apple Watch，「把你与 Bot 的语音通话带到手腕上」；手表应用有通话按钮、设置，以及在对话中以文字显示 Bot 回复的界面，可在手表上静音或结束通话。官方 @bot 账号同日发帖宣布（[登陆 Apple Watch]({{< relref "/docs/grok-bot/sources/media/2026-12-10-grok-bot-apple-watch" >}})）。the5krunner 的说法是手表充当遥控器，用户说出指令，工作在别处的电脑上完成（[Grok Bot 手表与健康数据]({{< relref "/docs/grok-bot/sources/community/2026-12-10-the5krunner-apple-watch-health" >}})）。9to5Mac 推测 CarPlay「可能是下一个」；官方 11-30 的语音指南已提到 CarPlay 并附截图（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})），CarPlay 是否已向用户开放，资料没有交代。手表与 Apple Health 的细节见[设备]({{< relref "/docs/grok-bot/analysis/devices" >}})。
+**Apple Watch（12-10）。** 据 9to5Mac，Grok Bot 上了 Apple Watch，「把你与 Bot 的语音通话带到手腕上」；手表应用有通话按钮、设置，以及在对话中以文字显示 Bot 回复的界面，可在手表上静音或结束通话。官方 @bot 账号同日发帖宣布（[登陆 Apple Watch]({{< relref "/docs/grok-bot/sources/media/2026-12-10-grok-bot-apple-watch" >}})）。the5krunner 的说法是手表充当遥控器，用户说出指令，工作在别处的电脑上完成（[Grok Bot 手表与健康数据]({{< relref "/docs/grok-bot/sources/community/2026-12-10-the5krunner-apple-watch-health" >}})）。9to5Mac 推测 CarPlay「可能是下一个」；官方 11-30 的语音指南已提到 CarPlay 并附截图（[指南：给 Bot 声音]({{< relref "/docs/grok-bot/sources/official/2026-11-30-giving-grok-bot-a-voice" >}})），CarPlay 随后在 12-18 正式开放，见上文。手表与 Apple Health 的细节见[设备]({{< relref "/docs/grok-bot/analysis/devices" >}})。
 
 **页面链接（12-07）。** Pages 原是「文件与结果」文档里的一节，12-07 起拆成独立的两页文档（[docs：页面]({{< relref "/docs/grok-bot/sources/official/2026-12-07-docs-pages" >}})、[docs：制作并分享页面]({{< relref "/docs/grok-bot/sources/official/2026-12-07-docs-make-and-share-a-page" >}})）。页面以卡片发在聊天里；分享时可选邀请的人、团队所有人、组织所有人或「任何有链接的人」，分享出去的页面在 `pages.grok.bot` 上有自己的地址，只有最后一种无需登录（[docs：制作并分享页面]({{< relref "/docs/grok-bot/sources/official/2026-12-07-docs-make-and-share-a-page" >}})）。这给了 Bot 一个聊天之外的交付渠道：报告或仪表盘以链接发给不用 Grok Bot 的人。页面按钮只有所有者能用，且不能在群聊中使用（同上）。
 
@@ -178,6 +181,28 @@ AgentMsgr 2026-11-30 的评测曾写群聊已改为只读（[AgentMsgr 深度评
 - OpenAssistant 的 15 款对照（12-02 复核）写 Grok Bot「没有自己的电话号码或邮箱」，需要它的桌面或移动应用之一（[十五款个人助理对照]({{< relref "/docs/industry/sources/community/2026-10-03-15-personal-assistants-openassistant" >}})）。邮箱一项与官方文档不一致：每个用户可在 mail.grokbot.com 下认领一个永久地址，供自己的所有 Bot 使用（[Agent Email 帮助]({{< relref "/docs/grok-bot/sources/official/2026-11-05-help-agent-email" >}})）。推断：该文以 Manus Cue「为每个智能体配备自己的邮箱、电话号码」为参照，地址属于用户而不属于单个 Bot，可能因此被写成没有邮箱。
 - 12 月中旬几份第三方对照对入口的写法互有出入：Crumpy.net 12-11 写在 macOS、Windows、Linux 桌面应用、iOS、Slack 和 X 上，「Android 标注为即将推出」（[Grok Bot 与 Duet 配置]({{< relref "/docs/industry/sources/community/2026-12-11-crumpy-grok-bot-duet-setup" >}})）；NeatRead 12-12 写「无免费方案、无网页应用」（[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})）。官方 FAQ 列有 iOS/Android 配套应用（[FAQ]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-faq" >}})），Android 的说法与官方不符；没有网页版这一点与官方入口清单一致。Vaul Labs 的作者转述同事推荐 Grok Bot 的理由是「就是太方便了，我什么事都能用手机做完」（[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})）。
 
+## 2026-12 下旬：iMessage、Slack 中的个人 Bot
+
+**iMessage（12-22）。** 官方 X 帖只有两句：「Grok Bot 现已进入 iMessage」，「直接给你的 Bot 发短信，或者让它加入你和朋友的群聊」（[进入 iMessage]({{< relref "/docs/grok-bot/sources/official/2026-12-22-imessage-launch" >}})）。9to5Mac 描述了官方演示：八人群聊找聚餐地点，Bot 用 iMessage 投票给出三个选项，胜出后给每人发一个含安排的链接；单聊中安排两晚 Big Sur 行程、预订木屋并设提醒。功能需要更新 iPhone 应用，文章内容来自演示，不是实测（[9to5Mac：iMessage]({{< relref "/docs/grok-bot/sources/media/2026-12-22-grok-bot-imessage" >}})）。更新日志与文档没有对应条目，群聊里其他成员的消息如何处理、由谁审批，都没有说明。
+
+结论变化：12-13 版本页写库中未见 Grok Bot 支持短信、iMessage 的说法，12-22 起 iMessage 已获支持。短信一侧仍不完整：Deepwater 的测试中，Grok Bot 能起草文本消息，不能代用户发送（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。两件事不同：前者是用户在 iMessage 里找 Bot，后者是 Bot 替用户给别人发消息。
+
+**Slack 中的个人 Bot（12-20）。** 此前 Slack 频道主要由 Team Bot 进入。v1.14.0 起（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）：
+
+- 用户在任何 Slack 线程中标记 @Bot，自己的 Bot 就以它自己的名字和头像回复；多人在同一线程标记时，每人得到自己的 Bot。也可以在 Slack 里私聊。
+- 它能读取用户其他 Bot 的工作作为上下文并转交任务，能找合适的队友来标记、私信多名队友收集答复，知道谁在线和各人的当地时间，也能听语音片段、发语音备忘。
+- 在大型频道里除非被标记否则保持安静，回复前再看一遍线程，已有队友作答就退让。Team Bot 则会在已加入的线程中持续回复，无需再次标记。
+
+文档与更新日志有出入：12-30 版聊天与协作文档的交接表仍写，个人 Bot 在 Slack 频道线程中不能给其他 Bot 发消息，「Bot 会说自己做不到」（[聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})）；更新日志写 @Bot 可以把任务转交给最合适的那个 Bot。哪一个是现状，资料没有说明。
+
+**Microsoft Teams 频道（12-18）。** v1.13.1 起，经团队所有者或管理员批准，频道例程可以在没有提及 Bot 的帖子上运行（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+
+**电话的管理与规则。** v1.12.1 给团队管理员一个「电话通话」开关，默认开启；关闭后成员的 Bot 不能拨打电话、接听短信专线，也不能注册成员自己的来电显示号码（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。Deepwater 的实测中 Grok Bot 对真实商家的 9 次通话全部成功，每次约 2 分钟，报告称它是「唯一能自己打电话的 agent」（[Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})）。
+
+**朗读（12-18）。** Bot 回复的菜单提供「朗读（Read aloud）」（[更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})）。
+
+推断：iMessage 与 Slack 中的个人 Bot 把使用场景从 Grok Bot 自己的线程移到已有的对话里，别人也能看到、也能影响 Bot 的工作。群聊中的审批与隐私边界随之变得重要，而这正是官方尚未写明的部分。
+
 ## 资料缺口
 
 - 群聊只读与恢复的官方说明：经过只见于 AgentMsgr 整理的论坛帖与 X 帖，官方文档与更新日志均未记载；「可预见的未来」之后是否再收窄。
@@ -187,8 +212,10 @@ AgentMsgr 2026-11-30 的评测曾写群聊已改为只读（[AgentMsgr 深度评
 - 电话的费用与是否计入用量；通话条款全文；v1.4.0 前对华盛顿、伊利诺伊的呼出限制原因；用户拨入 Bot 的方式（更新日志只提到「已验证的来电号码」）。
 - X Chat 与 @bot 的使用情况、逐步推出的进度，以及地区排除的原因。
 - 会议功能的开放档位（Super 是否包含）；会议转录的保存期限、参会者是否知情并同意。
-- Tesla 与 CarPlay 车载集成的交互方式与开放范围（官方语音指南只有一句和一张 CarPlay 截图，Not a Tesla App 引用的原报道未收；9to5Mac 12-10 仍称 CarPlay「可能是下一个」）。
-- 短信、iMessage、WhatsApp 等渠道：库中未见 Grok Bot 支持的说法，也没有资料说明不支持的原因。
+- CarPlay 与 Tesla 车载集成的官方文档：CarPlay 已于 12-18 开放，Tesla 一侧只有第三方的一句说明。
+- iMessage 的官方文档：开放地区与套餐，群聊中由谁审批，其他成员的消息如何保存；WhatsApp 与普通短信渠道仍未见官方说法。
+- 个人 Bot 在 Slack 频道里能否把任务转交给其他 Bot：更新日志 v1.14.0 与 12-30 版文档说法不一。
+- 电话可拨打的国家清单。
 - iPhone 推送逐步推出等移动端限制的后续变化（Android 分享面板 12-08 版文档已不再只收文本）。
 - OpenAssistant 称 Grok Bot 没有自己的邮箱与官方邮箱文档的出入；Bot 是否有可拨入的固定号码。
 
@@ -255,3 +282,11 @@ AgentMsgr 2026-11-30 的评测曾写群聊已改为只读（[AgentMsgr 深度评
 - [协作Projects测试中]({{< relref "/docs/grok-bot/sources/media/2026-12-11-testingcatalog-collaborative-projects" >}})：Projects 与 Meeting accounts（测试中）。
 - [文件与结果文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-files-and-results" >}})：Android 分享面板。
 - [六款智能体接管一天]({{< relref "/docs/industry/sources/media/2026-12-06-six-agents-run-your-day" >}})、[十款常驻智能体对照]({{< relref "/docs/industry/sources/community/2026-12-03-beyond-chatbot-always-on-agents" >}})、[个人 AI 代理人完整比较]({{< relref "/docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve" >}})、[四款并行两周体验]({{< relref "/docs/industry/sources/community/2026-12-10-vaullabs-fall-for-grokbot" >}})、[Grok Bot 与 Duet 配置]({{< relref "/docs/industry/sources/community/2026-12-11-crumpy-grok-bot-duet-setup" >}})、[NeatRead 四款实测对照]({{< relref "/docs/industry/sources/community/2026-12-12-neatread-duet-dots-muse-grok" >}})：第三方对入口与渠道的归纳。
+
+**2027-01-01 增量**
+
+- [进入 iMessage]({{< relref "/docs/grok-bot/sources/official/2026-12-22-imessage-launch" >}})、[9to5Mac：iMessage]({{< relref "/docs/grok-bot/sources/media/2026-12-22-grok-bot-imessage" >}})：iMessage 单聊、群聊与投票演示。
+- [更新日志]({{< relref "/docs/grok-bot/sources/official/2026-11-06-changelog" >}})：v1.12.1 至 v1.14.0 的 Slack、Teams、电话开关与朗读。
+- [聊天与协作文档]({{< relref "/docs/grok-bot/sources/official/2026-10-28-xai-docs-chat-and-collaboration" >}})（12-30 版）：电话范围改为部分国家、Slack 交接表。
+- [9to5Mac：CarPlay]({{< relref "/docs/grok-bot/sources/media/2026-12-18-grok-bot-carplay" >}})、[英国选购指南]({{< relref "/docs/industry/sources/community/2026-12-28-uk-buyers-guide" >}})：CarPlay 开放与 Tesla 车内使用。
+- [Deepwater 六款实测]({{< relref "/docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark" >}})：电话实测与文本消息的限制。
