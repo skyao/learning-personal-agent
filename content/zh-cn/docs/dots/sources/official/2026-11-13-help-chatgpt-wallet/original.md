@@ -1,11 +1,11 @@
 来源：https://help.openai.com/en/articles/20001654-making-purchases-with-chatgpt-wallet
-取文：2026-12-10，直接下载
+取文：2026-12-31，直接下载
 
 Learn how to add a card to ChatGPT Wallet, review and approve purchases, manage saved cards, and get help.
 
-Updated: 14 hours ago
+Updated: 2 hours ago
 
-Dots are rolling out gradually on ChatGPT Plus. If you’re an eligible ChatGPT Plus or Pro user in the United States and you have a dot, you can use Wallet. Ask your dot to help you add a card.
+ChatGPT Wallet is temporarily unavailable. We’re working to get it back up and running as soon as possible.
 
 ## Overview
 
