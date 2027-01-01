@@ -1,8 +1,6 @@
 来源：https://medium.com/@sergio.reis/i-spent-10-hours-testing-claude-duet-heres-what-happens-when-ai-stops-waiting-for-your-prompts-5baeda9f5fd6
 取文：2026-12-31，Medium 官方 RSS 取得全文（正文 HTML 转为 Markdown）
 
-# I Spent 10 Hours Testing Claude Duet — Here’s What Happens When AI Stops Waiting for Your Prompts
-
 For the last few years, working with AI has followed a predictable, exhausting rhythm: open a tab, write a prompt, wait for an answer, copy-paste the output, repeat. Even the smartest models sat completely idle until you typed something.
 
 ![](images/img-01-527af6.jpg)

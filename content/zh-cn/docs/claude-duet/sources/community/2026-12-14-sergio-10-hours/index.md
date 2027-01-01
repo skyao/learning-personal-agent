@@ -2,7 +2,7 @@
 title: "我花 10 小时测试 Claude Duet"
 linkTitle: "10 小时实测"
 date: 2026-12-14
-originalTitle: "I Spent 10 Hours Testing Claude Duet"
+originalTitle: "I Spent 10 Hours Testing Claude Duet — Here’s What Happens When AI Stops Waiting for Your Prompts"
 sourceUrl: "https://medium.com/@sergio.reis/i-spent-10-hours-testing-claude-duet-heres-what-happens-when-ai-stops-waiting-for-your-prompts-5baeda9f5fd6"
 author: "Sergio Reis"
 publisher: "Medium"
@@ -23,8 +23,6 @@ products: [claude-duet]
 **保留理由**：窗口内一手工作日实测。
 
 ---
-
-我花了 10 小时测试 Claude Duet——当 AI 不再等你的提示时会发生什么
 
 过去几年，与 AI 一起工作一直遵循一种可预测又令人疲惫的节奏：打开标签页，写一条提示，等回答，复制粘贴输出，再来一遍。即便是最聪明的模型，也会在你敲出任何内容之前完全闲置着。
 

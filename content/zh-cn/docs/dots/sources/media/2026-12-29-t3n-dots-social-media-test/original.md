@@ -1,8 +1,6 @@
 来源：https://t3n.de/news/openai-dots-ki-assistent-social-media-test-1778934
 取文：2026-12-31，直接下载后抽取，付费墙，仅取得导语与正文开头
 
-# OpenAIs KI-Assistent Dots: Was passiert, wenn man einer KI die Social-Media-Kanäle überlässt
-
 OpenAI verkauft Dots als persönlichen Assistenten. Aber bietet das Tool auch im Business-Kontext echten Mehrwert? Unser Autor hat die KI-Assistenz als Social-Media-Planer eingesetzt – mit durchwachsenen Ergebnissen.
 
 ![OpenAIs KI-Assistent Dots: Was passiert, wenn man einer KI die Social-Media-Kanäle überlässt](images/img-01-4ebb6e.jpg)

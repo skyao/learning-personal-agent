@@ -1,8 +1,6 @@
 来源：https://medium.com/@anishcp663/i-turned-on-claude-duet-and-let-it-watch-my-email-and-calendar-for-a-week-066fb2630125
 取文：2026-12-31，Medium 官方 RSS 取得全文（正文 HTML 转为 Markdown）
 
-# I Turned On Claude Duet and Let It Watch My Email and Calendar for a Week
-
 *It’s the first AI tool I’ve used that keeps working after I close the laptop. That’s exactly why I went in more carefully than usual.*
 
 ![](images/img-01-9b6a39.jpg)

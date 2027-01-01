@@ -24,8 +24,6 @@ products: [dots]
 
 ---
 
-OpenAI 的 AI 助手 Dots：把社交媒体频道交给 AI 会发生什么
-
 OpenAI 把 Dots 作为个人助手来卖。但这个工具在商业场景里是否也带来真正的价值？我们的作者把这套 AI 助手当作社交媒体策划来用——结果参差。
 
 ![OpenAI 的 AI 助手 Dots：把社交媒体频道交给 AI 会发生什么](images/img-01-4ebb6e.jpg)
