@@ -4,7 +4,7 @@
 
 **当前计划（用户 2027-01-01 决定，取代下面 2026-12-13 的计划）**：写作又耽误了两周，12-14 以来的资料已补收、翻译完，先把分析补到最新，再继续写作。**本轮资料截止 2027-01-01**：collectedAt 晚于这一天的资料留给下一轮，不追。顺序：
 
-1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始（**muse 已于 2027-01-01 做完，`--new` 为 0**，下一个 grok-bot）。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
+1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始（**muse 已于 2027-01-01 做完，`--new` 为 0**；**grok-bot 同日做完，`--new` 为 0**，下一个 claude-duet）。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
 2. **主题维度**：12 个产品都更新完后，14 个主题页只更新受影响的，做法同下面 2026-12-13 计划第 2 步。预计主要是安全与隐私、交互渠道、开放与价格、持续执行，以产品页的实际改动为准。
 3. **继续写作**：回到 `skills/write-blog/references/series.md`，先按新分析修订 01 Muse 二稿（正文、配图、演讲版），交用户细审，再写 10 灵光。文章截止日期改为 2027 年 1 月 1 日，`series.md`「事实纪律」里的「截至 2026 年 12 月 14 日」到时一并改。
 
@@ -62,6 +62,8 @@
 
 **2026-12-15 资料页问题清理与 Muse 一篇**（开写前检查后用户要求）：「资料页问题」表中处理栏为空或写着「待收集一侧」的 79 条全部处理：改 50 多篇资料页（tags、products、摘要、dateNote、收录说明加注），FreshSynapse 重复页合并到 12-06 一页（13 处引用改指），Linkloud 一页删去抽取时重复的约 100 行；有些条目此前已改、只是表里没记，这次核对后补记。products 新补的产品（腾讯科技一文补 muse、dots、manus-cue，Tech星球一文补 muse、lingguang）只是顺带提到，记入 uncited。Muse 订阅帮助页重收未成（正文由脚本渲染），留给 muse 收集会话。海峡时报 11-06「新加坡三机构提示」报道（collectedAt 12-15）经用户决定纳入介绍篇系列，补进 Muse 连接器页（三机构提示一段与主要资料）。12 个产品 `--new` 均为 0。
 
+**2027-01-01 Grok Bot 增量**：`--new` 19 篇（grok-bot 13 篇、industry 6 篇，collectedAt 12-30、12-31），另有 3 篇已引用资料重收：更新日志（补 v1.11.3 至 v1.14.0）、docs.x.ai 聊天与协作（12-30 版，重译）、维络曲线比较（12-19 版）。正文约 210 KB，主对话直接读完，未派子 agent；用折叠稿和「旧文本恰好出现一次才替换」的脚本改了总览和 12 个主题页。形态判断：仍是叠加功能，按增量处理；若 Mac 本地控制与 Plus 套餐正式发布，下一轮要重看总览「定位」。主要新内容：iMessage、CarPlay、Slack 中的个人 Bot；电话由仅美国改为部分国家；本地连接器；Mac 版 1.17.0「Control this computer」与 8 美元 Plus 放量（都只有 GrokShelf 核查，官方文档未改）；Apps 由 Grok Build 云端智能体构建托管；商家页面首次给出 Web Bot Auth 官方说明；周额度翻倍至 01-04。结论变化：Deepwater 六款 93% 居首、购物与电话领先，改写此前日常与消费类任务居中游的判断；Kingy 单 Bot 6/6、三 Bot 团队 1/6，加重对多 Bot 协作的怀疑。重译后失效的旧引语已按现文改（channels、privacy、runtime、security）。总览 description 的篇数改为按页面实际引用数（109 与 69），此前的 97 与 75 口径不同，不能直接相减。`--new` 为 0。
+
 **2027-01-01 Muse 增量**：`--new` 32 篇（muse 20 篇、industry 12 篇，collectedAt 12-30、12-31），另有 VelocityCurve 横评重收（12-19 版，runtime、security 两页的引用仍成立）。3 组 Sonnet 提取（330 条），4 个 general-purpose 子 agent 各改 3 页折叠稿，主对话改总览，13 页全改，形态未变按增量处理。主要新内容：12-18 Interests 连接器（兴趣摘要可用于 Meta 广告，「不进广告系统」的旧结论改写，各页统一为「12-18 起有例外」）；12-21 Muse Network 与共享 Spaces；Windows 11 应用；印度、以色列上线；英国 CMA 12-14 临时措施与印度 CCI 投诉；Signal 拟议集体诉讼、佛罗里达传票、荷兰与德国消费者组织的警告；两名以色列用户的 Muse 被合并；Deepwater 六款同题实测（Muse 免费档 86.1%，第三，购物 9 单成 3 单）。此前并列的「12-14 后 Muse 是否仍在 WhatsApp」有了旁证，CNET「包括 Muse」的说法基本可以排除。「」检查新增行 0 条未匹配（任务说明里写明检查脚本并要求子 agent 自查，写回时不必返工）。`--new` 为 0，没有记入 uncited 的。资料页问题 6 条、资料缺口 8 条记入下表。主题页受影响的预计有：privacy、security、channels、connectors、access-pricing、business、reliability，等 12 个产品做完后统一更新。多产品横评（Deepwater、CyberCloud、软银 Slack 一个月、Wattetheria、英国买家指南）其他产品开工时要用，Tom's Guide 的合计数不要引。
 
 ## 产品维度
@@ -73,7 +75,7 @@
 | muse | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 |
 | dots | 12-13 | 12-13 | 12-13 | 12-14 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | claude-duet | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 | 12-13 | 12-13 | 12-13 | — | 12-13 |
-| grok-bot | 12-13 | 12-13 | 12-13 | 12-14 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
+| grok-bot | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 |
 | manus-cue | 12-13 | 12-04 | 12-14 | 12-14 | 12-13 | 12-13 | 12-04 | — | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
 | lingguang | 12-12 | 12-03 | 12-12 | 12-12 | 12-12 | 12-03 | — | 12-03 | 12-12 | — | 12-03 | 12-12 | 12-12 |
 | today | 12-11 | 12-14 | 12-11 | 12-08 | 12-08 | 12-11 | 12-08 | 12-08 | 12-04 | 12-04 | 12-11 | 12-14 | 12-07 |
@@ -421,6 +423,15 @@
 | 2027-01-01 | muse | Muse Network 的用户实测、独立安全评估、WhatsApp 内上线时间 | 目前只有 12-21 两篇官方稿 |
 | 2027-01-01 | muse | Confidential VM 年底是否已上线：切换帮助页与隐私帮助页说法不一 | /docs/muse/sources/official/2026-12-03-help-confidential-virtual-machine、/docs/muse/sources/community/2026-12-31-aiklaar-muse-europe |
 | 2027-01-01 | muse | Deepwater 日活 2000 万至 2500 万的推算方法 | /docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark |
+| 2027-01-01 | grok-bot | Mac 本地电脑控制的官方文档、开放范围与独立实测；屏幕画面的传输、保存与训练；Windows 版何时开通 | /docs/grok-bot/sources/community/2026-12-31-grokshelf-computer-use-mac 仅核实应用内文字 |
+| 2027-01-01 | grok-bot | Plus 含 Grok Bot 的官方说明（范围、国家、额度翻倍是否适用）；01-04 之后的额度；推荐奖励规则 | /docs/grok-bot/sources/community/2026-12-31-grokshelf-plus-plan、/docs/grok-bot/sources/official/2026-12-22-weekly-limits-doubled |
+| 2027-01-01 | grok-bot | iMessage 的官方文档：地区、套餐、群聊中谁审批、其他成员消息如何处理 | /docs/grok-bot/sources/official/2026-12-22-imessage-launch 只有两句 |
+| 2027-01-01 | grok-bot | 本地连接器 X 帖全文或官方文档（权限粒度、凭证存放、套餐） | /docs/grok-bot/sources/official/2026-12-23-local-connectors 被截断 |
+| 2027-01-01 | grok-bot | v1.15 至 v1.17 的更新说明；电话可拨打的国家清单 | /docs/grok-bot/sources/official/2026-11-06-changelog 停在 12-20 的 v1.14.0 |
+| 2027-01-01 | grok-bot | 商家门户的费用与排序规则；Web Bot Auth 签名伪造问题是否修复 | /docs/grok-bot/sources/official/2026-12-30-merchant-portal |
+| 2027-01-01 | grok-bot | Apps 构建与托管是否计入用量；托管区域与资源上限 | /docs/grok-bot/sources/official/2026-12-31-docs-apps |
+| 2027-01-01 | grok-bot | Pew 关于 Grok 使用率的调查原文（问的是 Grok 还是 Grok Bot） | /docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark 转引 |
+| 2027-01-01 | grok-bot | 11 月「重置换训练同意」弹窗的其他来源 | /docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive 单一来源 |
 
 ## 分析中发现的资料页问题
 
@@ -678,3 +689,8 @@
 | 2027-01-01 | /docs/muse/sources/media/2026-12-28-verbraucherzentrale-mahnung | 收录说明称已去掉广告，正文第 35 行仍残留一条广告链接（5 个 2027 年的强劲开局者） |  |
 | 2027-01-01 | /docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100 | 摘要照录作者合计（Dots 133.64、Muse 32.36 英镑），未提示原文算法有误：食品差价每月 84.64 英镑在 Dots 一侧加、Muse 一侧减，计了两次，且每六个月的杂志续订 70 英镑当作每月节省；建议加注 |  |
 | 2027-01-01 | /docs/industry/sources/official/2026-12-14-uk-cma-whatsapp-interim-measures、/docs/muse/sources/media/2026-12-22-india-cci-complaint-techcrunch | 标签含「安全」，正文是竞争法临时措施与反垄断投诉，没有安全内容；CMA 一篇可改「商业与规模」，CCI 一篇去掉「安全」即可 |  |
+| 2027-01-01 | /docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark | 原文称 11% 美国男性、4% 美国女性用过 Grok Bot，推出 2500 万试用者，与同文「约有 100 万」注册用户相差悬殊，疑为 Grok 聊天的数据；译文忠实，建议在收录说明或摘要中提示，勿作 Grok Bot 用户规模引用 |  |
+| 2027-01-01 | /docs/grok-bot/sources/community/2026-12-22-marketer-matt-review | `date` 为 2026-12-22，正文署 2026-11-05，12-22 只是价格核对日；dateNote 未写明发表日，建议补上或改 date |  |
+| 2027-01-01 | /docs/grok-bot/sources/media/2026-12-22-grok-bot-imessage | 收录说明称官方 X 帖另收为「仅链接」页，该页现已有正文，说法过时 |  |
+| 2027-01-01 | /docs/grok-bot/sources/official/2026-12-23-local-connectors | 内容摘要所列权限、keychain、企业版默认关等细节超出现有正文（帖文被截断），摘要中没有标明未复核 |  |
+| 2027-01-01 | /docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive | Grok Bot 段写 1.0 为 11-02、新定价档为 11-08，与官方的 11-11、10-12 不符，原文如此；摘要可提示日期有误 |  |
