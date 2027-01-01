@@ -3,7 +3,7 @@ title: "灵光事务托管量突破 1000 万"
 linkTitle: "托管量破 1000 万"
 date: 2026-12-29
 sourceUrl: "https://feng.ifeng.com/c/8zFQSGUpM8l"
-altUrls: ["https://www.163.com/tech/article/LFAHG16000098IEO.html", "https://www.xinhuanet.com/tech/20261229/e682a927d03f48a0b47e25d418bb2ee7/c.html", "https://www.pingwest.com/w/321275", "https://36kr.com/newsflashes/4132723719055112"]
+altUrls: ["https://www.163.com/tech/article/LFAHG16000098IEO.html", "https://www.xinhuanet.com/tech/20261229/e682a927d03f48a0b47e25d418bb2ee7/c.html", "https://www.pingwest.com/w/321275", "https://36kr.com/newsflashes/4132723719055112", "https://www.antgroup.com/en/news-media/press-releases/1798533000000"]
 author: "凤凰网大风号"
 publisher: "凤凰网"
 language: zh
@@ -16,7 +16,7 @@ products: [lingguang]
 
 {{< source-info >}}
 
-**收录说明**：直接下载后用 extract.py 抽取全文存档。
+**收录说明**：直接下载后用 extract.py 抽取全文存档。2026-12-31 补入蚂蚁集团英文新闻稿原文地址（altUrls），与本页为同一官方披露。
 
 **内容摘要**：官方披露经媒体刊发：2.0 上线 60 天托管量破 1000 万项（此前口径 300 万）；财务消费、学习工作占比最高，深度用户平均手动创建 2.8 项；蔡伟称评判 Personal Agent 不能只看用户规模与对话数据。完成质量、撤销率、留存未披露。
 
