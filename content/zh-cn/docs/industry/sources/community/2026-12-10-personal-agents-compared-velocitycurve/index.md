@@ -19,7 +19,7 @@ dateNote: "原文为繁体中文；文中称每月更新，2026-12-31 发现原�
 
 **收录说明**：直接下载繁体中文原文抽取正文，删去站内导航、作者卡片与文末订阅推广；相对链接已改为绝对地址。作者自述资料来自各家官方公告、说明文件、媒体报道与公开用户评测，治理评分卡依官方文件整理、非实际渗透测试；文中另讨论 Gemini Minis、Hermes Agent 与 OpenClaw，均不在跟踪清单内。
 
-**内容摘要**：维络曲线完整比较（2026-12-19 更新版） Muse、ChatGPT Dots、Claude Duet、Grok Bot、Gemini Tasks、新版 Gemini agent、Gemini Minis、Microsoft Autopilot、Hermes Agent 与 OpenClaw 的功能、价格、执行环境、安全护栏与台湾可用性。文中称台湾现在能用的是 Muse、Dots、Grok Bot 与 Gemini Tasks，Claude Duet 与 Microsoft Autopilot 尚未在台湾开放。作者以治理评分卡按代理人身份、权限隔离、高风险动作、凭证保护、活动纪录与企业管理逐项对照五款云端产品，并称只有 Gemini Minis 与 Microsoft Autopilot 让代理人拥有自己的企业账号。文中还按执行环境、技能沉淀、安全护栏与成本四点讨论各产品差异，并附企业选型建议表。
+**内容摘要**：维络曲线完整比较（2026-12-19 更新版） Muse、ChatGPT Dots、Claude Duet、Grok Bot、Gemini Tasks、新版 Gemini agent、Gemini Minis、Microsoft Autopilot、Hermes Agent 与 OpenClaw 的功能、价格、执行环境、安全护栏与台湾可用性。文中称台湾现在能用的是 Muse、Dots（Plus 方案）、Claude Duet（需付费 Claude 方案）、Grok Bot 与 Gemini Tasks（是否在内以 App 显示为准），Microsoft Autopilot 与 12 月 14 日推出的新版 Gemini agent 尚未在台湾开放。作者以治理评分卡按代理人身份、权限隔离、高风险动作、凭证保护、活动纪录与企业管理逐项对照五款云端产品，并称只有 Gemini Minis 与 Microsoft Autopilot 让代理人拥有自己的企业账号。文中还按执行环境、技能沉淀、安全护栏与成本四点讨论各产品差异，并附企业选型建议表。
 
 **保留理由**：这是中文圈少有的六款跟踪产品同表对照，含治理评分卡与台湾可用性，是已收英文案头对照之外的中文视角。
 
