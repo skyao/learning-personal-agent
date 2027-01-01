@@ -4,7 +4,7 @@
 
 **当前计划（用户 2027-01-01 决定，取代下面 2026-12-13 的计划）**：写作又耽误了两周，12-14 以来的资料已补收、翻译完，先把分析补到最新，再继续写作。**本轮资料截止 2027-01-01**：collectedAt 晚于这一天的资料留给下一轮，不追。顺序：
 
-1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始（**muse 已于 2027-01-01 做完，`--new` 为 0**；**grok-bot 同日做完，`--new` 为 0**；**claude-duet 同日做完，`--new` 为 0**，下一个 dots）。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
+1. **产品维度**，共 6 个会话：muse、grok-bot、claude-duet、dots 各一个；instinct 与 gemini-spark 合一个；lingguang、today、workbuddy、manus-cue、microsoft-autopilot、poke 合一个。从 muse 开始（**muse 已于 2027-01-01 做完，`--new` 为 0**；**grok-bot 同日做完，`--new` 为 0**；**claude-duet 同日做完，`--new` 为 0**；**dots 同日做完，`--new` 为 0**，下一个 instinct 与 gemini-spark，合一个会话）。每个产品做到本轮资料的 `--new` 为 0。2027-01-01 的 `--new` 篇数：muse 32、grok-bot 19、claude-duet 18、dots 17、instinct 9、gemini-spark 9、lingguang 7、today 6、workbuddy 6、manus-cue 3、microsoft-autopilot 2、poke 1（横评计入多个产品，去重后 100 篇）。`--new` 看不到已引用资料的原文更新，开工时照 SKILL「增量更新」第 1 步另查，本轮已知有 grok-bot 的 chat-and-collaboration、manus-cue 的套餐与价格、邀请码和 Wallet 帮助页、dots 的 Wallet 帮助页、workbuddy 更新日志、today 的 App Store 页。
 2. **主题维度**：12 个产品都更新完后，14 个主题页只更新受影响的，做法同下面 2026-12-13 计划第 2 步。预计主要是安全与隐私、交互渠道、开放与价格、持续执行，以产品页的实际改动为准。
 3. **继续写作**：回到 `skills/write-blog/references/series.md`，先按新分析修订 01 Muse 二稿（正文、配图、演讲版），交用户细审，再写 10 灵光。文章截止日期改为 2027 年 1 月 1 日，`series.md`「事实纪律」里的「截至 2026 年 12 月 14 日」到时一并改。
 
@@ -70,6 +70,10 @@
 
 主题维度待更新时，Duet 影响的页：models（Pro 可选模型）、privacy（Sift，涉及整个 Claude 账号）、security（保存登录的密钥归属、明说寄出不再出卡）、access-pricing 与 continuous-execution（空闲消耗、检查次数）、channels 与 devices（CarPlay、Android Auto）、reliability（XDA 对照）。
 
+**2027-01-01 Dots 增量**：`--new` 17 篇（dots、industry 两个目录，collectedAt 12-30、12-31），另有 2 篇已引用资料重收：Wallet 帮助页（12-31 版，页首改写为暂时不可用）、维络曲线比较（12-19 版，旧引语逐条核对仍在）。主对话直接读正文，未派子 agent，用折叠稿和「旧文本恰好出现一次才替换」的脚本改了总览和 12 个主题页。形态判断：仍是叠加功能，按增量处理。主要新内容：12-15 邮箱扩到 Plus，且 Plus、Pro、Business 可代主人给他人发新邮件、读回复；12-17 Apple Watch 应用与 iPhone 四个系统应用插件；12-22 会议跟随（macOS，Business 与 Enterprise）；12-14 ChatGPT 与 Codex 额度合并，dot 自己的工作目前不扣共享额度（EPOGRAPH 转述）；12 月下旬触限报告。结论变化：「不能给别人新写邮件、不读他人回复」改为只对 12-15 之前和 Enterprise 成立；「没有手表支持」「Dots 不能接 Apple Home」改写；会议协助由预告改为已上线；主动性一项补入 XDA 的反面结论（Duet 更主动）；韩国 8 家平台合作改引 AI Times，不再写没有对应资料。邮箱帮助页、企业安全文档的存档早于 12-15，与发布说明不一致处以发布说明为准，两页重收后要再核对 channels 与 security。Tom's Guide 的月度合计有误，只引逐项金额。总览 description 的篇数改为按页面实际引用数（72 与 99），此前的 62 与 92 口径不同，不能直接相减。`--new` 为 0，没有新记入 uncited 的。资料缺口 9 条、资料页问题 1 条记入下表。
+
+主题维度待更新时，Dots 影响的页：channels（94 行邮箱规则、会议跟随、Apple Watch）、security（178 行邮箱规则、明说寄出即直接寄）、access-pricing（122 行邮箱 Plus、额度合并与触限）、devices（手表、iPhone 插件）、continuous-execution（会议、暂停与定时、与 Duet 的主动性对照）、privacy（会议转写、欧盟驻留边界）、connectors（Wallet 暂停、多账号）、reliability、business。
+
 ## 产品维度
 
 格中填写分析时覆盖到的最晚 `collectedAt`（例如 `11-10`）；「—」表示资料不足、只在总览里写了一两句；空格表示未做。
@@ -77,7 +81,7 @@
 | 产品 | 总览 | runtime | memory | continuous-execution | connectors | channels | devices | models | security | privacy | access-pricing | business | reliability |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | muse | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 |
-| dots | 12-13 | 12-13 | 12-13 | 12-14 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
+| dots | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 |
 | claude-duet | 01-01 | 01-01 | 01-01 | 01-01 | 01-01 | 01-01 | — | 01-01 | 01-01 | 01-01 | 01-01 | — | 01-01 |
 | grok-bot | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 | 12-31 |
 | manus-cue | 12-13 | 12-04 | 12-14 | 12-14 | 12-13 | 12-13 | 12-04 | — | 12-13 | 12-13 | 12-13 | 12-13 | 12-13 |
@@ -444,6 +448,15 @@
 | 2027-01-01 | claude-duet | CarPlay 支持的官方说明；Android Auto 计划；手机端语音通话时长上限 | /docs/claude-duet/sources/media/2026-12-12-duet-carplay、/docs/claude-duet/sources/media/2026-12-28-android-police-note-taking |
 | 2027-01-01 | claude-duet | 多账号连接的现状（Asana 可接两个，Gmail 是否仍限一个）；Outlook 在 Duet 中是否可用 | /docs/industry/sources/media/2026-12-30-xda-duet-dots-month |
 | 2027-01-01 | claude-duet | 浏览器接管、Mac computer use、保存登录、Opus 5.6 与 Fable 5.2 对比的实测 | — |
+| 2027-01-01 | dots | 邮箱帮助页与企业安全文档在 12-15 之后的版本：代发新邮件的规则、发送上限、他人回复的保存 | /docs/dots/sources/official/2026-12-15-relnotes-email-plus；库内邮箱帮助页仍是 12-10 前后的版本 |
+| 2027-01-01 | dots | 12-14 ChatGPT 与 Codex 额度合并的官方原文（发布说明、共享用量帮助页）；dot 触限后能否聊天；每日上限 12 月下旬是否下调 | /docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit 转述 |
+| 2027-01-01 | dots | ChatGPT Wallet 暂停的原因、开始时间与恢复时间 | /docs/dots/sources/official/2026-11-13-help-chatgpt-wallet，12-31 版页首 |
+| 2027-01-01 | dots | 会议跟随的帮助页：支持的会议软件、录音与转写的保存、是否进入记忆、何时给 Plus 与 Pro；第三方实测 | /docs/dots/sources/official/2026-12-22-relnotes-meeting-follow |
+| 2027-01-01 | dots | 数据驻留指南与 Controller Policy 原文；Enterprise 固定费率的价目 | /docs/dots/sources/community/2026-12-31-aiklaar-dots-europe 转述 |
+| 2027-01-01 | dots | GPT-6.3 Astra 是否曾用于 dots、12-18 是否停用 | /docs/dots/sources/community/2026-12-30-dots-codex-allowance-limit 转述的用户帖 |
+| 2027-01-01 | dots | 暂停期间到期的计划任务是否运行；删除后是否自动出现新 dot；本地电脑任务为何不在活动记录里（都只有一例） | /docs/dots/sources/community/2026-12-18-my2cents-hands-on |
+| 2027-01-01 | dots | t3n 两周社媒实测的付费墙后正文 | /docs/dots/sources/media/2026-12-29-t3n-dots-social-media-test |
+| 2027-01-01 | dots | Apple Watch 应用、iPhone 四个插件、dot 代发邮件的第三方实测 | — |
 
 ## 分析中发现的资料页问题
 
@@ -710,3 +723,4 @@
 | 2027-01-01 | /docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access | 原文称 Muse、dots、Duet 的清单都没提签署文件；Duet 10-21 发布稿写明签署文件前等待批准。译文忠实，建议收录说明加注 | 2027-01-01 收录说明加注，正文照录 |
 | 2027-01-01 | /docs/industry/sources/media/2026-12-30-xda-duet-dots-month | 内容摘要称作者能给 Duet 包括大学邮箱在内的个人图景；正文只说想接 Outlook、ChatGPT 一侧需管理员批准，没有明写已在 Duet 连上，建议改窄 | 2027-01-01 摘要改窄，写明文中没有明写已接上 |
 | 2027-01-01 | /docs/claude-duet/sources/community/2026-12-22-analytics-vidhya-review | 12-22 更新的正文仍写 Pro 固定 Opus 5.5、11 月额度 12-31 结束，与 12-21 更新日志和推广额度页不符；原文如此，建议收录说明加注 | 2027-01-01 收录说明加注，正文照录 |
+| 2027-01-01 | /docs/dots/sources/community/2026-12-25-code-tw-dots-review | 正文「無法用手機建立」与官方 10-09 起可在手机应用创建 dot 不符；所引漏看紧急邮件、未经确认寄信等案例没有给一手出处。原文如此，建议收录说明加注 | |
