@@ -695,17 +695,17 @@
 | 2026-12-14 | /docs/industry/sources/media/2026-12-11-pcwatch-email-speed-test | 保留理由称「巡回间隔的实测数字」，正文是三款被问到时自述的检查间隔（dots「Gmail 有新邮件就确认」、Muse「每 15 分钟」、Duet「每 1 小时」），实测时延只在图中 | 已处理（2026-12-15）：保留理由改为「各款自述的巡检间隔与图中的实测时延」 |
 | 2026-12-14 | /docs/industry/sources/community/2026-12-09-linkloud-talk-personal-agent-us | 正文第 438–537 行与第 538–637 行逐行相同（星主画像、AI 使用阶段、Instinct 每天早上对话等约 50 段重复一遍），疑为抽取时拼接重复；收录说明未提 | 已处理（2026-12-15）：删去重复的一份，收录说明注明 |
 | 2026-12-15 | /docs/industry/sources/media/2026-12-05-techstar-office-agent-personal-agent、/docs/industry/sources/community/2026-12-10-qwenwork-organizational-path | products 只列 workbuddy；Tech星球一文正文 Muse 出现 8 次、灵光 2 次，讲 Muse Charm 与灵光 2.0 的段落不止一句，products 可补 muse、lingguang（千问办公一文以 WorkBuddy 为主，可不改） | 已处理（2026-12-15）：Tech星球一文 products 补 muse、lingguang，两产品下记入 uncited（无新事实）；千问办公一文不改 |
-| 2027-01-01 | /docs/muse/sources/community/2026-12-30-aiprotivity-muse-review | 内容摘要称一周纠正 5 次「包括重复发言、提醒命名错误、活动列表误报「已预订」」；正文所列 5 次是自己打电话、二次索要资料、催开文字稿、提示词漏写距离、自查照片和菜单，那三项是 5 次之外的小故障 |  |
-| 2027-01-01 | /docs/muse/sources/community/2026-12-31-note-kit-muse-free-limits | 内容摘要把视频「约近 7 日合计 2 分钟上下即锁定」标为作者 12-29 亲历；正文中 2 分钟是归纳他人记录，作者亲历的只是用完当周视频额度 |  |
-| 2027-01-01 | /docs/muse/sources/community/2026-12-21-trustycrouton-muse-signal-lawsuit | 站点是夹带戏仿内容的幽默体裁，虚构人物与事实混排，收录说明与摘要未提示；建议加注只有诉状与公开记录部分可引 |  |
-| 2027-01-01 | /docs/muse/sources/media/2026-12-28-verbraucherzentrale-mahnung | 收录说明称已去掉广告，正文第 35 行仍残留一条广告链接（5 个 2027 年的强劲开局者） |  |
-| 2027-01-01 | /docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100 | 摘要照录作者合计（Dots 133.64、Muse 32.36 英镑），未提示原文算法有误：食品差价每月 84.64 英镑在 Dots 一侧加、Muse 一侧减，计了两次，且每六个月的杂志续订 70 英镑当作每月节省；建议加注 |  |
-| 2027-01-01 | /docs/industry/sources/official/2026-12-14-uk-cma-whatsapp-interim-measures、/docs/muse/sources/media/2026-12-22-india-cci-complaint-techcrunch | 标签含「安全」，正文是竞争法临时措施与反垄断投诉，没有安全内容；CMA 一篇可改「商业与规模」，CCI 一篇去掉「安全」即可 |  |
-| 2027-01-01 | /docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark | 原文称 11% 美国男性、4% 美国女性用过 Grok Bot，推出 2500 万试用者，与同文「约有 100 万」注册用户相差悬殊，疑为 Grok 聊天的数据；译文忠实，建议在收录说明或摘要中提示，勿作 Grok Bot 用户规模引用 |  |
-| 2027-01-01 | /docs/grok-bot/sources/community/2026-12-22-marketer-matt-review | `date` 为 2026-12-22，正文署 2026-11-05，12-22 只是价格核对日；dateNote 未写明发表日，建议补上或改 date |  |
-| 2027-01-01 | /docs/grok-bot/sources/media/2026-12-22-grok-bot-imessage | 收录说明称官方 X 帖另收为「仅链接」页，该页现已有正文，说法过时 |  |
-| 2027-01-01 | /docs/grok-bot/sources/official/2026-12-23-local-connectors | 内容摘要所列权限、keychain、企业版默认关等细节超出现有正文（帖文被截断），摘要中没有标明未复核 |  |
-| 2027-01-01 | /docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive | Grok Bot 段写 1.0 为 11-02、新定价档为 11-08，与官方的 11-11、10-12 不符，原文如此；摘要可提示日期有误 |  |
+| 2027-01-01 | /docs/muse/sources/community/2026-12-30-aiprotivity-muse-review | 内容摘要称一周纠正 5 次「包括重复发言、提醒命名错误、活动列表误报「已预订」」；正文所列 5 次是自己打电话、二次索要资料、催开文字稿、提示词漏写距离、自查照片和菜单，那三项是 5 次之外的小故障 | 2027-01-01 摘要按正文重写 5 次介入，小故障另列 |
+| 2027-01-01 | /docs/muse/sources/community/2026-12-31-note-kit-muse-free-limits | 内容摘要把视频「约近 7 日合计 2 分钟上下即锁定」标为作者 12-29 亲历；正文中 2 分钟是归纳他人记录，作者亲历的只是用完当周视频额度 | 2027-01-01 摘要区分他人记录的归纳与作者亲历 |
+| 2027-01-01 | /docs/muse/sources/community/2026-12-21-trustycrouton-muse-signal-lawsuit | 站点是夹带戏仿内容的幽默体裁，虚构人物与事实混排，收录说明与摘要未提示；建议加注只有诉状与公开记录部分可引 | 2027-01-01 收录说明加注戏仿体裁与可引范围，正文照录 |
+| 2027-01-01 | /docs/muse/sources/media/2026-12-28-verbraucherzentrale-mahnung | 收录说明称已去掉广告，正文第 35 行仍残留一条广告链接（5 个 2027 年的强劲开局者） | 2027-01-01 译文与 original.md 各删去一行残留广告 |
+| 2027-01-01 | /docs/industry/sources/media/2026-12-28-tomsguide-dots-muse-save-100 | 摘要照录作者合计（Dots 133.64、Muse 32.36 英镑），未提示原文算法有误：食品差价每月 84.64 英镑在 Dots 一侧加、Muse 一侧减，计了两次，且每六个月的杂志续订 70 英镑当作每月节省；建议加注 | 2027-01-01 收录说明加注合计算法有误，摘要与正文照录 |
+| 2027-01-01 | /docs/industry/sources/official/2026-12-14-uk-cma-whatsapp-interim-measures、/docs/muse/sources/media/2026-12-22-india-cci-complaint-techcrunch | 标签含「安全」，正文是竞争法临时措施与反垄断投诉，没有安全内容；CMA 一篇可改「商业与规模」，CCI 一篇去掉「安全」即可 | 2027-01-01 两篇去掉「安全」，CMA 一篇补「商业与规模」 |
+| 2027-01-01 | /docs/industry/sources/community/2026-12-17-deepwater-agent-benchmark | 原文称 11% 美国男性、4% 美国女性用过 Grok Bot，推出 2500 万试用者，与同文「约有 100 万」注册用户相差悬殊，疑为 Grok 聊天的数据；译文忠实，建议在收录说明或摘要中提示，勿作 Grok Bot 用户规模引用 | 2027-01-01 收录说明加注，正文照录 |
+| 2027-01-01 | /docs/grok-bot/sources/community/2026-12-22-marketer-matt-review | `date` 为 2026-12-22，正文署 2026-11-05，12-22 只是价格核对日；dateNote 未写明发表日，建议补上或改 date | 2027-01-01 date 改为 2026-11-05，补 updatedAt 与 dateNote（目录名不改） |
+| 2027-01-01 | /docs/grok-bot/sources/media/2026-12-22-grok-bot-imessage | 收录说明称官方 X 帖另收为「仅链接」页，该页现已有正文，说法过时 | 2027-01-01 收录说明与保留理由改为官方帖已收正文 |
+| 2027-01-01 | /docs/grok-bot/sources/official/2026-12-23-local-connectors | 内容摘要所列权限、keychain、企业版默认关等细节超出现有正文（帖文被截断），摘要中没有标明未复核 | 2027-01-01 摘要与保留理由收窄到现有正文，未复核的细节移入收录说明 |
+| 2027-01-01 | /docs/industry/sources/community/2026-12-19-ahuan-24-agents-deep-dive | Grok Bot 段写 1.0 为 11-02、新定价档为 11-08，与官方的 11-11、10-12 不符，原文如此；摘要可提示日期有误 | 2027-01-01 收录说明加注日期有误，正文照录 |
 | 2027-01-01 | /docs/industry/sources/community/2026-12-10-personal-agents-compared-velocitycurve | 内容摘要仍称 Claude Duet 尚未在台湾开放，12-19 版正文已改为台湾可用（12-13 更新记录）；摘要需改 | 2027-01-01 摘要按 12-19 版正文改为台湾可用 |
 | 2027-01-01 | /docs/industry/sources/community/2026-12-27-cybercloud-personal-agents-access | 原文称 Muse、dots、Duet 的清单都没提签署文件；Duet 10-21 发布稿写明签署文件前等待批准。译文忠实，建议收录说明加注 | 2027-01-01 收录说明加注，正文照录 |
 | 2027-01-01 | /docs/industry/sources/media/2026-12-30-xda-duet-dots-month | 内容摘要称作者能给 Duet 包括大学邮箱在内的个人图景；正文只说想接 Outlook、ChatGPT 一侧需管理员批准，没有明写已在 Duet 连上，建议改窄 | 2027-01-01 摘要改窄，写明文中没有明写已接上 |
